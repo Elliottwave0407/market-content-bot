@@ -6,6 +6,7 @@ from matplotlib.patches import FancyBboxPatch
 import theme
 from theme import HEAD, BG, PANEL, BORDER, TEXT, MUTED, GREEN, RED, AMBER, BLUE, BAR_OLD, RATING_COLORS, BADGE_NAME
 import quarter_rating as qr
+import verdict_v21 as v21
 import json, os
 _CODE2SYM = None
 def fin_kind(ticker):
@@ -47,17 +48,26 @@ def opm(m):
     return None if not m or m.get("ebitda") is None or not m.get("revenue") else m["ebitda"] / m["revenue"] * 100
 
 _RAW = {}
+_VER = qr.RATING_VERSION
 LAST = {}
 
 def rating(q, basis, yprev=None, half=False):
-    """Quarter rating (Quarterly Verdict v2.0 = quarter_rating.rate6(v11, v12, v2)): Blockbuster / Excellent / Strong / Steady / Weak / Poor, or None when not ratable
+    """Quarter rating (Quarterly Verdict v2.1 = verdict_v21.rate21 for quarters; v2.0 = quarter_rating.rate6 for half-yearly): Blockbuster / Excellent / Strong / Steady / Weak / Poor, or None when not ratable
     (missing numbers, no operating-profit row e.g. banks/NBFCs). q: newest-first quarters; basis: the one basis used for every quarter on the card."""
     mk = lambda i: dict(q[i]["m"], basis=basis) if len(q) > i and q[i].get("m") else None
     cur, prev, yago = mk(0), mk(1), mk(4)
     yprev = dict(yprev, basis=basis) if yprev else None      # the quarter before the year-ago one, for the seasonality adjustment (optional)
     if not (cur and prev and yago): return None
-    r = qr.rate6(cur, prev, yago, yprev, v11=True, half=half, v12=True, v2=True)
-    global _RAW
+    global _RAW, _VER
+    r = None; _VER = qr.RATING_VERSION
+    if not half:      # Quarterly Verdict v2.1 (live from 29 Nov 2026) = v2.0 + rules R1/R1b/R2/R3 + tags; half-yearly cards stay on v2.0 (rules were calibrated on quarterly data)
+        try:
+            r = v21.rate21(cur, prev, yago, yprev)
+            _VER = v21.RATING_VERSION
+        except Exception:
+            r = None; _VER = qr.RATING_VERSION
+    if r is None:
+        r = qr.rate6(cur, prev, yago, yprev, v11=True, half=half, v12=True, v2=True)
     _RAW = r
     return r.get("tier")
 
@@ -85,7 +95,7 @@ def render(name, ticker, basis, quarters, out_path, filed_note="", yprev=None, h
     global _RAW
     _RAW = {}
     rate = rating(quarters, basis, yprev, half)
-    LAST.clear(); LAST.update({"name": name, "ticker": ticker, "basis": basis, "half": half, "quarters": quarters, "yprev": yprev, "rating": dict(_RAW or {}), "rating_version": qr.RATING_VERSION})
+    LAST.clear(); LAST.update({"name": name, "ticker": ticker, "basis": basis, "half": half, "quarters": quarters, "yprev": yprev, "rating": dict(_RAW or {}), "rating_version": _VER})
     fig = plt.figure(figsize=(16, 10), dpi=100, facecolor=BG)
     nfs = 30
     rend = fig.canvas.get_renderer()
