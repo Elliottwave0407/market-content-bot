@@ -55,8 +55,13 @@ def log_result(route, caption, resp, card_last=None, filed=None):
     """After a result card was accepted by Telegram. card_last = card.LAST (set by card.render)."""
     try:
         L = card_last or {}
+        nm = (L.get("name") or "").strip()
+        if L and not (nm and (caption or "").startswith(nm[:12])):     # card.LAST is stale (a stub or half-year post that rendered no card of its own): never log another company's numbers under this caption
+            L = {"stale_card_state": True}
         qs = L.get("quarters") or []
         key = f"{L.get('ticker', '?')}|{qs[0]['q'] if qs else '?'}|{L.get('basis', '?')}"
+        if L.get("stale_card_state"):
+            import hashlib; key = "stale|" + hashlib.md5((caption or "").encode()).hexdigest()[:12]
         rt = L.get("rating") or {}
         put("results", key, {"route": route, "name": L.get("name"), "ticker": L.get("ticker"), "basis": L.get("basis"), "half_yearly": bool(L.get("half")),
                              "unit": "INR_crore (eps in INR)", "quarters": [{"q": q["q"], **(_cr(q.get("m")) or {})} for q in qs],
