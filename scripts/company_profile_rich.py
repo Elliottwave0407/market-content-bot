@@ -199,21 +199,17 @@ def prow(d, me=False):
 PEERH = prow(ME, True) + "".join(prow(d) for d in PEERS)
 PEERW = "".join(f"<li><b>{e(d['name'])}</b> {e(d['why'])}</li>" for d in PEERS)
 
-# ---- rating: six checks, fixed thresholds, recomputed on every build. Not a buy or sell view.
+# ---- key measures: six topics, each a plain factual line from the filings. No grades, no score, no overall label.
 yoy_inc = g(c["inc"], y["inc"]); yoy_pat = g(c["pat"], y["pat"])
 CHK = [
-    ("Growth", "Strong" if yoy_inc >= 25 and yoy_pat >= 25 else "Fair" if yoy_inc >= 10 else "Weak", f"Income {pc(yoy_inc)}, profit {pc(yoy_pat)} on H1 FY26."),
-    ("Profitability", "Strong" if TTM_OPM >= 18 and ROCE >= 18 else "Fair" if TTM_OPM >= 10 else "Weak", f"EBITDA margin {TTM_OPM:.1f}% (TTM), ROCE {ROCE:.0f}% in FY26."),
-    ("Balance sheet", "Strong" if DE <= 0.5 and CURR >= 1.5 else "Fair" if DE <= 1 else "Weak", f"Debt to equity {DE:.2f}, current ratio {CURR:.2f}; borrowings ₹41 Cr to ₹10.6 Cr in six months."),
-    ("Cash conversion", "Strong" if OCF_PAT >= 80 else "Fair" if OCF_PAT >= 60 else "Weak", f"Cash from operations was {OCF_PAT:.0f}% of profit in H1 FY27."),
-    ("Governance", "Weak", "BSE surveillance Stage I, auditor remarks on director-linked loans and rent, promoter-group transactions, a director, the CFO and the auditor left within five months."),
-    ("Track record", "Weak", "Listed 1 Apr 2026: one annual report, two results, two calls. Claims due in 2027 and later cannot be checked yet."),
+    ("Growth", f"Income {pc(yoy_inc)}, profit {pc(yoy_pat)} on H1 FY26."),
+    ("Profitability", f"EBITDA margin {TTM_OPM:.1f}% (TTM), ROCE {ROCE:.0f}% in FY26."),
+    ("Balance sheet", f"Debt to equity {DE:.2f}, current ratio {CURR:.2f}; borrowings ₹41 Cr to ₹10.6 Cr in six months."),
+    ("Cash conversion", f"Cash from operations was {OCF_PAT:.0f}% of profit in H1 FY27."),
+    ("Governance", "On BSE surveillance (Stage I); auditor remarks on director-linked loans and rent; promoter-group transactions; a director, the CFO and the auditor left within five months."),
+    ("Track record", "Listed 1 Apr 2026: one annual report, two results, two calls. Claims due in 2027 and later cannot be checked yet."),
 ]
-SC = {"Strong": 2, "Fair": 1, "Weak": 0}
-TOT = sum(SC[v] for _, v, _ in CHK)
-_st = [a.lower() for a, v, _ in CHK if v == "Strong"]; _wk = [a.lower() for a, v, _ in CHK if v == "Weak"]
-OVER = ("Strong on " + ", ".join(_st) if _st else "No strong checks") + ("; weak on " + ", ".join(_wk) if _wk else "")
-CHKH = "".join(f'<div class="ck"><span class="tag {v.lower()}">{v}</span><div><b>{a}</b><p>{e(t)}</p></div></div>' for a, v, t in CHK)
+CHKH = "".join(f'<div class="ck"><b>{a}</b><p>{e(t)}</p></div>' for a, t in CHK)
 PROS = [f"Income {pc(yoy_inc)} and profit {pc(yoy_pat)} on H1 FY26; EBITDA margin {c['opm']:.1f}% against {y['opm']:.1f}% a year earlier.",
         f"Debt to equity down from 1.13 to {DE:.2f}; borrowings ₹41 Cr to ₹10.6 Cr by 30 Sep; IPO money used for debt repayment, as stated.",
         f"ROCE {ROCE:.0f}% and ROE {ROE:.0f}% in FY26; order book up from ₹76 Cr at March to “more than ₹100 Cr” for Tipco alone, by management's account.",
@@ -262,7 +258,7 @@ a{{color:var(--acc)}} .tn{{padding:12px 0;border-bottom:1px solid var(--line);di
 
 .rts{{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}} .rt{{display:grid;gap:1px;background:var(--bg);border-radius:8px;padding:9px 11px}} .rt span{{font-size:11.5px;color:var(--mut)}} .rt b{{font:600 17px var(--fd)}} .rt small{{font-size:11.5px}}
 tr.me th,tr.me td{{background:var(--bg);font-weight:600}}
-.ck{{display:grid;grid-template-columns:78px 1fr;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}} .ck p{{margin:2px 0 0;font-size:13.5px;color:var(--mut)}} .tag{{height:fit-content;text-align:center;border-radius:6px;padding:3px 0;font:600 12px var(--fm)}} .tag.strong{{background:color-mix(in srgb,var(--up) 18%,transparent);color:var(--up)}} .tag.fair{{background:var(--warnbg);color:var(--warn)}} .tag.weak{{background:color-mix(in srgb,var(--dn) 16%,transparent);color:var(--dn)}}
+.ck{{display:grid;display:block;padding:10px 0;border-bottom:1px solid var(--line)}} .ck p{{margin:2px 0 0;font-size:13.5px;color:var(--mut)}} .tag{{height:fit-content;text-align:center;border-radius:6px;padding:3px 0;font:600 12px var(--fm)}} .tag.strong{{background:color-mix(in srgb,var(--up) 18%,transparent);color:var(--up)}} .tag.fair{{background:var(--warnbg);color:var(--warn)}} .tag.weak{{background:color-mix(in srgb,var(--dn) 16%,transparent);color:var(--dn)}}
 .over{{font:600 19px/1.25 var(--fd);margin:0 0 4px}} .pc{{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:16px}} .pc h3{{margin:0 0 8px;font:600 14px var(--fb)}}
 @media (max-width:480px){{h1{{font-size:24px}} .px{{text-align:left}}}}
 </style>
@@ -310,10 +306,10 @@ tr.me th,tr.me td{{background:var(--bg);font-weight:600}}
 <section><h2>Read this before anything else</h2><dl class="long">{GOVH}</dl>
  <p class="note">From the annual report FY26 (auditor's report, directors' report, related-party note), the 28 Nov call, and the BSE surveillance lists.</p></section>
 
-<section><h2>FinGod rating and investment thesis</h2>
- <p class="over">{OVER}</p><p class="note" style="margin:0 0 6px">Six fixed checks, recomputed on every build from the figures above. {TOT} of 12 points. A reading of the business and its filings, not a buy or sell view.</p>
+<section><h2>What the filings show</h2>
+ <p class="note" style="margin:0 0 6px">Six measures taken straight from the filings and recomputed on every build. No grade or score is given. Not a buy or sell view.</p>
  {CHKH}
- <div class="pc"><div><h3>What supports the case</h3><ul>{LI(PROS)}</ul></div><div><h3>What argues against</h3><ul>{LI(CONS)}</ul></div></div>
+ <div class="pc"><div><h3>Positives in the filings</h3><ul>{LI(PROS)}</ul></div><div><h3>Concerns in the filings</h3><ul>{LI(CONS)}</ul></div></div>
  <h3 style="margin:18px 0 8px;font:600 14px var(--fb)">What to watch next</h3><ul>{LI(WATCH)}</ul>
  <p class="note">Every line comes from the annual report, the calls, the presentations or the price files shown on this page. Management claims are labelled as theirs.</p></section>
 
