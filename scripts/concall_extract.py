@@ -85,6 +85,10 @@ def call_mistral(model, text):
                     _MDEAD[0] = True
                     print("mistral: allowance used up (repeated 429) - switching to NVIDIA readers for this run", flush=True)
                     return None
+            if r.status_code in (401, 402, 403):
+                _MDEAD[0] = True    # 1 Jan 2027: free-plan API keys get 402 payment-required -> stop calling Mistral, NVIDIA readers carry on
+                print(f"mistral: HTTP {r.status_code} (no API access on this plan) - switching to NVIDIA readers for this run", flush=True)
+                return None
             if r.status_code in (429, 500, 502, 503, 504):
                 time.sleep(5 * (attempt + 1)); continue
             if r.status_code != 200:
