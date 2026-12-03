@@ -7,11 +7,17 @@ from ci_out import p, publish
 os.makedirs("store/mcap", exist_ok=True)
 try:
     from bse import BSE
-    out = {}; sample = None
+    out = {}; sample = None; failed = []
+    try: OLD = json.load(open("store/mcap/mcap.json"))
+    except Exception: OLD = {}
     with BSE(download_folder=tempfile.mkdtemp()) as b:
         for g in ("A", "B", "X", "XT", "T", "Z", "M", "MT", "MS", "P", "R", "F", "IF", "XD", "ZP", "SS", "ST", "Y"):
             try:
-                rows = b.listSecurities(group=g)
+                for _try in range(3):   # a group can time out; retry before giving up
+                    try: rows = b.listSecurities(group=g); break
+                    except Exception as _e:
+                        if _try == 2: raise
+                        time.sleep(8 * (_try + 1))
                 if rows and sample is None: sample = {k: rows[0][k] for k in list(rows[0])[:25]}
                 for r in rows:
                     i = r.get("ISIN_NUMBER")
@@ -19,8 +25,16 @@ try:
                     except Exception: m = None
                     if i: out[i] = {"m": m, "s": str(r.get("SCRIP_CD")).strip(), "g": g, "n": r.get("scrip_id")}
                 p("BSE group", g, len(rows))
-            except Exception as e: p("BSE group", g, "none", type(e).__name__)
+            except Exception as e:
+                p("BSE group", g, "none", type(e).__name__)
+                if any(v.get("g") == g for v in OLD.values()): failed.append(g)
     p("sample row:", sample)
+    # Never lose a whole group: if a group that had members last time failed now, keep its previous rows (flagged stale) and say so.
+    kept = 0
+    for i, v in OLD.items():
+        if v.get("g") in failed and i not in out: out[i] = dict(v, stale=True); kept += 1
+    if failed: p("WARNING groups failed, kept previous rows:", failed, kept)
+    if OLD and len(out) < 0.9 * len(OLD): p("ERROR new snapshot much smaller than previous, not overwriting:", len(out), len(OLD)); publish(); sys.exit(1)
     json.dump(out, open("store/mcap/mcap.json", "w"), separators=(",", ":"))
     p("isins:", len(out), "with mcap:", sum(1 for v in out.values() if v["m"]))
     ms = sorted(v["m"] for v in out.values() if v["m"])
