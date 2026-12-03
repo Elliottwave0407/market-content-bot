@@ -1,0 +1,35 @@
+name: data-integrity
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 22 * * *"     # 04:00 IST daily; posts nothing; fails (red) when something we hold has shrunk or is wrong
+permissions:
+  contents: write
+concurrency:
+  group: data-integrity
+  cancel-in-progress: false
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Elliottwave0407/fingod-company-data
+          path: company-data
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check
+        env:
+          DATA_DIR: ${{ github.workspace }}/company-data
+        run: python scripts/data_integrity.py --save | tee integrity.txt
+      - name: Save baseline
+        if: success()
+        run: |
+          git config user.name market-content-bot && git config user.email bot@users.noreply.github.com
+          git add store/_integrity 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Integrity baseline"
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep 4; done
