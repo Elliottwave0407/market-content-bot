@@ -55,6 +55,7 @@ FY26 = dict(inc=146.07, ebitda=38.90, pat=25.31, opm=26.63)
 def g(a, b): return None if not b else (a / b - 1) * 100
 n0 = lambda v: "-" if v is None else f"{v:,.0f}"
 n1 = lambda v: "-" if v is None else f"{v:,.1f}"
+DL = lambda d: f"{int(d[8:])} " + ["", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][int(d[5:7])]
 pc = lambda v: "-" if v is None else f"{v:+,.0f}%"
 cl = lambda v: "" if v is None else ("up" if v > 0 else "dn" if v < 0 else "")
 c, p, y = FIN["H1 FY27"], FIN["H2 FY26"], FIN["H1 FY26"]
@@ -66,16 +67,20 @@ FTAB = (frow("Income", "inc") + frow("EBITDA", "ebitda") +
 ttm = FIN["H2 FY26"]["pat"] + FIN["H1 FY27"]["pat"]
 PE_TTM = MC["m"] / ttm; PE_FY = MC["m"] / FY26["pat"]; SHARES = MC["m"] / PX   # Cr shares implied by market cap / close
 
-def bars(key, title, color):
+def bars(key, title, color, fmt=None):
+    fmt = fmt or n0
     labs = list(FIN); vals = [FIN[k][key] for k in labs]; mx = max(vals)
     W, H, pad, base = 300, 118, 14, 92; bw = (W - 2 * pad) / len(labs); out = []
     for i, (lab, v) in enumerate(zip(labs, vals)):
         x = pad + i * bw + bw * 0.2; w = bw * 0.6; h = max(2, v / mx * 62); last = i == len(labs) - 1
         out.append(f'<rect x="{x:.1f}" y="{base - h:.1f}" width="{w:.1f}" height="{h:.1f}" rx="2" fill="{color if last else "var(--bar)"}"/>')
-        out.append(f'<text x="{x + w / 2:.1f}" y="{base - h - 5:.1f}" text-anchor="middle" class="bv{" bl" if last else ""}">{n0(v)}</text>')
+        out.append(f'<text x="{x + w / 2:.1f}" y="{base - h - 5:.1f}" text-anchor="middle" class="bv{" bl" if last else ""}">{fmt(v)}</text>')
         out.append(f'<text x="{x + w / 2:.1f}" y="{base + 15}" text-anchor="middle" class="bx">{lab}</text>')
     return f'<figure><figcaption>{title}</figcaption><svg viewBox="0 0 {W} {H + 4}" role="img" aria-label="{title} by half-year">{"".join(out)}</svg></figure>'
-CHARTS = bars("inc", "Total income", "var(--c1)") + bars("ebitda", "EBITDA", "var(--c2)") + bars("pat", "Net profit", "var(--c3)")
+for v in FIN.values(): v["npm"] = v["pat"] / v["inc"] * 100
+pcf = lambda v: f"{v:.1f}%"
+CHARTS = (bars("inc", "Total income", "var(--c1)") + bars("ebitda", "EBITDA", "var(--c2)") + bars("pat", "Net profit", "var(--c3)") +
+          bars("opm", "EBITDA margin %", "var(--c2)", pcf) + bars("npm", "Net profit margin %", "var(--c3)", pcf))
 
 # ---- price chart
 def pxchart():
@@ -151,8 +156,76 @@ CUST = "Berger, Kansai Nerolac, Asian Paints, JK Maxx, JK Cement, UltraTech, MBT
 cash = [("Operating cash flow, H1 FY27", "₹8.3 Cr", "against net profit of ₹16.5 Cr"), ("Trade receivables", "₹67 Cr → ₹48 Cr", "31 Mar to 30 Sep 2026"), ("Total borrowings", "₹41 Cr → ₹10.6 Cr", "31 Mar to 30 Sep 2026"),
         ("Inventory", "₹31 Cr → ₹21 Cr", "FY26"), ("Cash and bank, 31 Mar", "₹60 Cr", "of which ₹48 Cr IPO money in escrow"), ("Debt to equity", "1.13 → 0.41", "FY25 to FY26")]
 CASHH = "".join(f"<div><dt>{e(a)}</dt><dd>{e(b)}<small>{e(c_)}</small></dd></div>" for a, b, c_ in cash)
-facts = [("Employees", "101"), ("Promoter holding, 31 Mar", f"{AR['governance']['promoter_holding_pct']}%"), ("Sonipat utilisation, FY26", "89%"), ("ROCE, FY26", "27.1%"), ("Dividend", "none"), ("Clients", "26 states and UTs")]
+facts = [("Employees", "101"), ("Promoter holding, 31 Mar", f"{AR['governance']['promoter_holding_pct']}%"), ("Sonipat utilisation, FY26", "89%"), ("Dividend", "none"), ("Clients", "26 states and UTs")]
 FACTH = "".join(f"<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>" for a, b in facts)
+
+
+# ---- as-of stamp, TTM, ratios
+import datetime
+BUILT = datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=5, minutes=30)
+TTM_INC = FIN["H2 FY26"]["inc"] + FIN["H1 FY27"]["inc"]; TTM_EB = FIN["H2 FY26"]["ebitda"] + FIN["H1 FY27"]["ebitda"]
+TTM_OPM = TTM_EB / TTM_INC * 100; TTM_NPM = ttm / TTM_INC * 100
+OCF, DE, ROE, ROCE, CURR, DSCR, EPS = 8.3, 0.41, 38.0, 27.1, 2.04, 5.53, 16.44   # annual report FY26 and 28 Nov call
+OCF_PAT = OCF / FIN["H1 FY27"]["pat"] * 100
+RAT = [("Market cap", f"₹{MC['m']:,.0f} Cr", "close " + DL(PXD)), ("P/E, last two halves", f"{PE_TTM:.0f}x", f"profit ₹{ttm:.1f} Cr"), ("P/E, FY26", f"{PE_FY:.0f}x", f"EPS ₹{EPS:.2f}"),
+       ("EBITDA margin, TTM", f"{TTM_OPM:.1f}%", f"net margin {TTM_NPM:.1f}%"), ("ROE · ROCE, FY26", f"{ROE:.0f}% · {ROCE:.0f}%", "annual report"), ("Debt to equity", f"{DE:.2f}", f"borrowings ₹10.6 Cr at 30 Sep"),
+       ("Cash from operations", f"{OCF_PAT:.0f}% of profit", "H1 FY27: ₹8.3 Cr vs ₹16.5 Cr"), ("Current ratio", f"{CURR:.2f}", f"debt service cover {DSCR:.1f}x")]
+RATH = "".join(f'<div class="rt"><span>{e(a)}</span><b>{e(b)}</b><small>{e(c_)}</small></div>' for a, b, c_ in RAT)
+
+# ---- nearest listed process-equipment makers (not exact peers). TTM = last four reported quarters, consolidated, from the stores at build time.
+DATA = os.environ.get("DATA_DIR", "/home/claude/fingod-company-data") + "/pages/"
+MCAP = json.load(open(R + "mcap/mcap.json"))
+def peer(isin, why):
+    q = None; nm = MCAP.get(isin, {}).get("n", isin)
+    try:
+        pg = json.load(open(DATA + isin + ".json")); nm = pg["name"].replace(" Limited", "").replace(" Ltd", ""); q = [(x["q"], x["revenue"], x["ebitda"], x["pat"]) for x in pg["quarters"]][-4:]
+    except Exception:
+        rows = {}
+        for l in open(R + "results_if/numbers.jsonl"):
+            if isin not in l: continue
+            r = json.loads(l)
+            if r.get("cons") == "Consolidated" and (r["n"].get("ctx_days") or 0) < 100: rows[datetime.datetime.strptime(r["to"].title(), "%d-%b-%Y")] = r
+        ks = sorted(rows)[-4:]; q = [(k.strftime("%b-%y"), rows[k]["n"]["inc"], rows[k]["n"]["ebitda"], rows[k]["n"]["pat"]) for k in ks]
+        nm = {"INE541A01023": "GMM Pfaudler"}.get(isin, nm)
+    inc = sum(x[1] for x in q); eb = sum(x[2] for x in q); pat = sum(x[3] for x in q); m = MCAP[isin]["m"]
+    return dict(name=nm, why=why, m=m, inc=inc, opm=eb / inc * 100, npm=pat / inc * 100, pe=(m / pat if pat > 0 else None), per=f"{q[0][0]} to {q[-1][0]}")
+PEERS = [peer("INE541A01023", "Glass-lined reactors, mixing and process equipment for pharma and chemicals. Named by Tipco as a competitor."),
+         peer("INE461D01028", "Glass-lined equipment, filtration, drying and heat transfer for chemical and pharma plants."),
+         peer("INE074A01025", "Process plants for bioenergy, ethanol and biogas. Named by Tipco as a competitor.")]
+ME = dict(name="Tipco", m=MC["m"], inc=TTM_INC, opm=TTM_OPM, npm=TTM_NPM, pe=PE_TTM, per="H2 FY26 and H1 FY27")
+def prow(d, me=False):
+    pe = "loss" if d["pe"] is None else f"{d['pe']:.0f}x"
+    return f'<tr class="{"me" if me else ""}"><th scope="row">{e(d["name"])}<br><small>{e(d["per"])}</small></th><td>{d["m"]:,.0f}</td><td>{d["inc"]:,.0f}</td><td>{d["opm"]:.1f}%</td><td>{d["npm"]:.1f}%</td><td>{pe}</td></tr>'
+PEERH = prow(ME, True) + "".join(prow(d) for d in PEERS)
+PEERW = "".join(f"<li><b>{e(d['name'])}</b> {e(d['why'])}</li>" for d in PEERS)
+
+# ---- rating: six checks, fixed thresholds, recomputed on every build. Not a buy or sell view.
+yoy_inc = g(c["inc"], y["inc"]); yoy_pat = g(c["pat"], y["pat"])
+CHK = [
+    ("Growth", "Strong" if yoy_inc >= 25 and yoy_pat >= 25 else "Fair" if yoy_inc >= 10 else "Weak", f"Income {pc(yoy_inc)}, profit {pc(yoy_pat)} on H1 FY26."),
+    ("Profitability", "Strong" if TTM_OPM >= 18 and ROCE >= 18 else "Fair" if TTM_OPM >= 10 else "Weak", f"EBITDA margin {TTM_OPM:.1f}% (TTM), ROCE {ROCE:.0f}% in FY26."),
+    ("Balance sheet", "Strong" if DE <= 0.5 and CURR >= 1.5 else "Fair" if DE <= 1 else "Weak", f"Debt to equity {DE:.2f}, current ratio {CURR:.2f}; borrowings ₹41 Cr to ₹10.6 Cr in six months."),
+    ("Cash conversion", "Strong" if OCF_PAT >= 80 else "Fair" if OCF_PAT >= 60 else "Weak", f"Cash from operations was {OCF_PAT:.0f}% of profit in H1 FY27."),
+    ("Governance", "Weak", "BSE surveillance Stage I, auditor remarks on director-linked loans and rent, promoter-group transactions, a director, the CFO and the auditor left within five months."),
+    ("Track record", "Weak", "Listed 1 Apr 2026: one annual report, two results, two calls. Claims due in 2027 and later cannot be checked yet."),
+]
+SC = {"Strong": 2, "Fair": 1, "Weak": 0}
+TOT = sum(SC[v] for _, v, _ in CHK)
+_st = [a.lower() for a, v, _ in CHK if v == "Strong"]; _wk = [a.lower() for a, v, _ in CHK if v == "Weak"]
+OVER = ("Strong on " + ", ".join(_st) if _st else "No strong checks") + ("; weak on " + ", ".join(_wk) if _wk else "")
+CHKH = "".join(f'<div class="ck"><span class="tag {v.lower()}">{v}</span><div><b>{a}</b><p>{e(t)}</p></div></div>' for a, v, t in CHK)
+PROS = [f"Income {pc(yoy_inc)} and profit {pc(yoy_pat)} on H1 FY26; EBITDA margin {c['opm']:.1f}% against {y['opm']:.1f}% a year earlier.",
+        f"Debt to equity down from 1.13 to {DE:.2f}; borrowings ₹41 Cr to ₹10.6 Cr by 30 Sep; IPO money used for debt repayment, as stated.",
+        f"ROCE {ROCE:.0f}% and ROE {ROE:.0f}% in FY26; order book up from ₹76 Cr at March to “more than ₹100 Cr” for Tipco alone, by management's account.",
+        "New lines beyond paints: cosmetics and pharma mixing under a German partnership, defence dispersion with DRDO, exports up from 2.6% to 7.1% of revenue.",
+        f"On the last two halves it trades at {PE_TTM:.0f}x profit, against {min(d['pe'] for d in PEERS if d['pe']):.0f}x to {max(d['pe'] for d in PEERS if d['pe']):.0f}x for the three nearest listed names (which earn {min(d['opm'] for d in PEERS):.0f}–{max(d['opm'] for d in PEERS):.0f}% EBITDA margins, against {TTM_OPM:.0f}%)."]
+CONS = ["BSE has had it on enhanced surveillance (Stage I) since 24 Apr 2026; the auditor's report flags interest-free director-linked loans and non-arm's-length rent.",
+        f"Profit is not turning into cash: ₹8.3 Cr from operations against ₹16.5 Cr profit in H1 FY27 (receivables fell ₹67 Cr to ₹48 Cr, which should help).",
+        "Promoter-group dealings are large: ₹18.7 Cr property sale to the Chairman and co-promoter, purchases from Hanutech, and the Ranks and Hanutech acquisitions paid from a ₹169 Cr preferential issue (about 59.9 lakh new shares and warrants).",
+        "Half-year income swings (₹50 Cr, ₹96 Cr, ₹74 Cr), customer concentration (top ten clients 67% of revenue) and a plan that changed between June and November (new Pune plant became a leased shed plus Satara land).",
+        "Management's long-term targets (₹300 Cr run rate in FY28, ₹100–150 Cr profit by FY29) are far from today's ₹33 Cr TTM profit; no filed number checks them yet."]
+WATCH = ["Operating cash flow in the FY27 annual report against reported profit.", "Whether the Ranks and Hanutech acquisitions close on the stated terms and what they add to income.", "The ₹9 Cr semiconductor and defence order book becoming 4–5x by about March 2027.", "BSE surveillance status at the next review, and the new auditor's first report."]
+LI = lambda L: "".join(f"<li>{e(x)}</li>" for x in L)
 
 PAGE = f"""<title>Tipco Engineering profile</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -186,15 +259,22 @@ dl.long{{grid-template-columns:1fr;gap:0}} dl.long>div{{padding:12px 0;border-bo
 ul{{margin:0;padding-left:18px;display:grid;gap:6px}} ul.due{{list-style:none;padding:0;gap:0}} ul.due li{{display:grid;gap:2px;padding:10px 0;border-bottom:1px solid var(--line)}} ul.due li:last-child{{border-bottom:0}} ul.due em{{font-style:normal;font-size:12.5px;color:var(--mut)}}
 .two{{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}}
 a{{color:var(--acc)}} .tn{{padding:12px 0;border-bottom:1px solid var(--line);display:grid;gap:6px}} .tn h3{{margin:0;font:600 15px var(--fb)}} .tn p{{margin:0;font-size:14px;display:grid;grid-template-columns:78px 1fr;gap:8px}} .tn p b{{font:500 11px var(--fm);text-transform:uppercase;letter-spacing:.05em;color:var(--mut);padding-top:3px}} .tn .rec{{color:var(--ink);background:var(--bg);border-radius:6px;padding:6px 8px;grid-template-columns:70px 1fr}} footer{{font-size:12px;color:var(--mut);display:grid;gap:4px;padding:4px 2px}}
+
+.rts{{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}} .rt{{display:grid;gap:1px;background:var(--bg);border-radius:8px;padding:9px 11px}} .rt span{{font-size:11.5px;color:var(--mut)}} .rt b{{font:600 17px var(--fd)}} .rt small{{font-size:11.5px}}
+tr.me th,tr.me td{{background:var(--bg);font-weight:600}}
+.ck{{display:grid;grid-template-columns:78px 1fr;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}} .ck p{{margin:2px 0 0;font-size:13.5px;color:var(--mut)}} .tag{{height:fit-content;text-align:center;border-radius:6px;padding:3px 0;font:600 12px var(--fm)}} .tag.strong{{background:color-mix(in srgb,var(--up) 18%,transparent);color:var(--up)}} .tag.fair{{background:var(--warnbg);color:var(--warn)}} .tag.weak{{background:color-mix(in srgb,var(--dn) 16%,transparent);color:var(--dn)}}
+.over{{font:600 19px/1.25 var(--fd);margin:0 0 4px}} .pc{{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:16px}} .pc h3{{margin:0 0 8px;font:600 14px var(--fb)}}
 @media (max-width:480px){{h1{{font-size:24px}} .px{{text-align:left}}}}
 </style>
 <main>
 <header>
  <div class="top"><div><h1>{e(NAME)}</h1><div class="sub">BSE SME · {CODE} · {ISIN} · listed 1 Apr 2026</div></div>
- <div class="px"><b>₹{PX:,.0f}</b><small>close {PXD[8:]} Nov · market cap ₹{MC['m']:,.0f} Cr</small></div></div>
+ <div class="px"><b>₹{PX:,.0f}</b><small>close {DL(PXD)} · market cap ₹{MC['m']:,.0f} Cr</small></div></div>
  <div class="chips">{f'<span class="warn">BSE surveillance: ESM Stage I</span>' if ESM_ROW else ''}<span>Half-yearly filer</span><span>2 concalls · 1 annual report · 2 presentations read</span></div>
  <p class="lede">{e(BIZ['description'])} Customers are mostly paint, cement and construction-chemical makers; new lines are cosmetics and pharma mixing under a German partnership, and defence dispersion work with DRDO.</p>
+ <div class="rts">{RATH}</div>
  <dl>{FACTH}</dl>
+ <small class="mut">Data as of: price {DL(PXD)} {PXD[:4]} close · results to 30 Sep 2026 · page built {BUILT:%d %b %Y, %H:%M} IST. Prices and ratios recompute on every rebuild; the page does not update itself.</small>
 </header>
 
 <section><h2>Results · H1 FY27 · ₹ Crore</h2>
@@ -209,13 +289,18 @@ a{{color:var(--acc)}} .tn{{padding:12px 0;border-bottom:1px solid var(--line);di
 
 <section><h2>The stock since listing</h2>
  {PXSVG}
- <p class="note">Closing price on BSE, 1 Apr to {PXD[8:]} Nov 2026. Low ₹{LO[3]:,.0f} ({LO[0][8:]} Apr), high ₹{HI[2]:,.0f} ({HI[0][8:]} Nov). Dashed lines mark the two result filings. About {PX / FIRST[1]:.1f}x the first-day close of ₹{FIRST[1]:,.0f}.</p>
+ <p class="note">Closing price on BSE, 1 Apr to {DL(PXD)} {PXD[:4]}. Low ₹{LO[3]:,.0f} ({DL(LO[0])}), high ₹{HI[2]:,.0f} ({DL(HI[0])}). Dashed lines mark the two result filings. About {PX / FIRST[1]:.1f}x the first-day close of ₹{FIRST[1]:,.0f}.</p>
  <div class="scroll" style="margin-top:12px"><table><thead><tr><th></th><th>Before</th><th>+1d</th><th>+5d</th><th>+20d</th></tr></thead><tbody>{REACT}</tbody></table></div>
- <p class="note">Absolute moves with no market benchmark, since this stock has no index series here. The last 20 trading days before the 28 Nov call were +{(ser[-1][1] / ser[-21][1] - 1) * 100:.0f}%.</p></section>
+ <p class="note">Absolute moves with no market benchmark, since this stock has no index series here. The last 20 trading days to {DL(PXD)} were +{(ser[-1][1] / ser[-21][1] - 1) * 100:.0f}%.</p></section>
 
 <section><h2>What it makes and who buys it</h2>
  <div class="two"><div><ul>{PRODH}</ul></div><div><div class="scroll"><table><thead><tr><th></th><th>Then</th><th>Now</th></tr></thead><tbody>{MIXH}</tbody></table></div>
- <p class="note">Customers named: {e(CUST)}. Priced at about 60% of comparable European equipment (management), above domestic peers. Competitors named by the company: NETZSCH, Bühler, WAB, GMM Pfaudler, Tetra Pak, VIB; domestic Raj Process, Praj. No true listed peer is in the {1368:,} annual reports read so far, so no peer table yet.</p></div></div></section>
+ <p class="note">Customers named: {e(CUST)}. Priced at about 60% of comparable European equipment (management), above domestic peers. Competitors named by the company: NETZSCH, Bühler, WAB, GMM Pfaudler, Tetra Pak, VIB; domestic Raj Process, Praj.</p></div></div></section>
+
+<section><h2>Nearest listed names (not like-for-like)</h2>
+ <div class="scroll"><table><thead><tr><th></th><th>Mcap ₹Cr</th><th>TTM inc</th><th>EBITDA</th><th>Net</th><th>P/E</th></tr></thead><tbody>{PEERH}</tbody></table></div>
+ <ul style="margin-top:12px">{PEERW}</ul>
+ <p class="note">No listed company makes the same bead mills, dispersers and mixers for paints at this size; these are the closest listed process-equipment makers and two of them are named by Tipco itself. They are {min(d['m'] for d in PEERS)/MC['m']:.0f}–{max(d['m'] for d in PEERS)/MC['m']:.0f}x Tipco in market cap and {min(d['inc'] for d in PEERS)/TTM_INC:.0f}–{max(d['inc'] for d in PEERS)/TTM_INC:.0f}x in income, run on much lower margins and carry different mixes, so read the margin and P/E gaps as a spread, not as a discount or premium. TTM is the last four reported quarters (consolidated) for peers, last two halves for Tipco, from the stores at build time. P/E is market cap divided by TTM net profit. Where a peer's latest quarter is not yet in the store, its window ends earlier.</p></section>
 
 <section><h2>Said in June, said in November</h2>
  <div class="tnl">{TN}</div>
@@ -224,6 +309,13 @@ a{{color:var(--acc)}} .tn{{padding:12px 0;border-bottom:1px solid var(--line);di
 
 <section><h2>Read this before anything else</h2><dl class="long">{GOVH}</dl>
  <p class="note">From the annual report FY26 (auditor's report, directors' report, related-party note), the 28 Nov call, and the BSE surveillance lists.</p></section>
+
+<section><h2>FinGod rating and investment thesis</h2>
+ <p class="over">{OVER}</p><p class="note" style="margin:0 0 6px">Six fixed checks, recomputed on every build from the figures above. {TOT} of 12 points. A reading of the business and its filings, not a buy or sell view.</p>
+ {CHKH}
+ <div class="pc"><div><h3>What supports the case</h3><ul>{LI(PROS)}</ul></div><div><h3>What argues against</h3><ul>{LI(CONS)}</ul></div></div>
+ <h3 style="margin:18px 0 8px;font:600 14px var(--fb)">What to watch next</h3><ul>{LI(WATCH)}</ul>
+ <p class="note">Every line comes from the annual report, the calls, the presentations or the price files shown on this page. Management claims are labelled as theirs.</p></section>
 
 <footer><span>Sources: annual report FY26 (read in full, 9 chunks), concalls 3 Jun and 28 Nov 2026, presentations 20 Jun and 27 Nov 2026, BSE price files, BSE surveillance lists.</span><span>For educational purpose only. Not an investment advice.</span><span>FinGod research desk · prototype page, machine-read sources; check figures against the filings.</span></footer>
 </main>
