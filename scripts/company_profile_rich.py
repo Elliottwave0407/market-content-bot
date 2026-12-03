@@ -221,6 +221,9 @@ CONS = ["BSE has had it on enhanced surveillance (Stage I) since 24 Apr 2026; th
         "Half-year income swings (₹50 Cr, ₹96 Cr, ₹74 Cr), customer concentration (top ten clients 67% of revenue) and a plan that changed between June and November (new Pune plant became a leased shed plus Satara land).",
         "Management's long-term targets (₹300 Cr run rate in FY28, ₹100–150 Cr profit by FY29) are far from today's ₹33 Cr TTM profit; no filed number checks them yet."]
 WATCH = ["Operating cash flow in the FY27 annual report against reported profit.", "Whether the Ranks and Hanutech acquisitions close on the stated terms and what they add to income.", "The ₹9 Cr semiconductor and defence order book becoming 4–5x by about March 2027.", "BSE surveillance status at the next review, and the new auditor's first report."]
+TAKE = (f"In H1 FY27, income rose {yoy_inc:.0f}% and net profit {yoy_pat:.0f}% on the same half a year earlier, EBITDA margin reached {c['opm']:.1f}%, and borrowings fell from ₹41 Cr to ₹10.6 Cr. "
+        f"Set against that: cash from operations was {OCF_PAT:.0f}% of profit, the stock is on BSE surveillance (Stage I), the auditor flagged director-linked loans and rent, and the company has one annual report and two results since listing. "
+        f"The next filings that settle these points are the FY27 annual report (cash flow, related-party notes), the closing of the Ranks and Hanutech acquisitions, and the order-book update due around March 2027.")
 LI = lambda L: "".join(f"<li>{e(x)}</li>" for x in L)
 
 PAGE = f"""<title>Tipco Engineering profile</title>
@@ -306,8 +309,9 @@ tr.me th,tr.me td{{background:var(--bg);font-weight:600}}
 <section><h2>Read this before anything else</h2><dl class="long">{GOVH}</dl>
  <p class="note">From the annual report FY26 (auditor's report, directors' report, related-party note), the 28 Nov call, and the BSE surveillance lists.</p></section>
 
-<section><h2>What the filings show</h2>
- <p class="note" style="margin:0 0 6px">Six measures taken straight from the filings and recomputed on every build. No grade or score is given. Not a buy or sell view.</p>
+<section><h2>Final takeaway</h2>
+ <p class="over" style="font-size:16px;line-height:1.5;font-weight:500">{e(TAKE)}</p>
+ <p class="note" style="margin:6px 0 10px">A summary of the facts on this page, not a buy or sell view. The six measures below are taken straight from the filings and recomputed on every build; no grade or score is given.</p>
  {CHKH}
  <div class="pc"><div><h3>Positives in the filings</h3><ul>{LI(PROS)}</ul></div><div><h3>Concerns in the filings</h3><ul>{LI(CONS)}</ul></div></div>
  <h3 style="margin:18px 0 8px;font:600 14px var(--fb)">What to watch next</h3><ul>{LI(WATCH)}</ul>
