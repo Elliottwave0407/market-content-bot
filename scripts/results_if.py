@@ -21,7 +21,7 @@ def symbols():
             r = S.get(url, headers=H, timeout=60); n0 = len(out)
             for row in csv.DictReader(io.StringIO(r.text)):
                 row = {k.strip(): (v or "").strip() for k, v in row.items() if k}
-                if row.get("SYMBOL"): out.append((idx, row["SYMBOL"], row.get("ISIN NUMBER", "")))
+                if row.get("SYMBOL"): out.append((idx, row["SYMBOL"], row.get("ISIN NUMBER") or row.get("ISIN_NUMBER") or ""))
             p("symbol list", idx, r.status_code, len(out) - n0)
         except Exception as e: p("symbol list failed", idx, type(e).__name__)
     return out

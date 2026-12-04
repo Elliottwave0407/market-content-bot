@@ -42,6 +42,7 @@ if nn < 1500 or ns < 200: print("PROBLEM: NSE lists look short; refusing"); sys.
 mc = json.load(open(os.path.join(S, "mcap", "mcap.json")))
 BSE_SME = {"M", "MT", "MS"}
 for i, v in mc.items(): add(i, v.get("n"), None, "BSE SME" if v.get("g") in BSE_SME else "BSE mainboard")
+sym2isin = {d["sym"]: i for i, d in U.items() if d.get("sym")}
 held = collections.defaultdict(set)   # isin -> quarters
 def jl(p):
     for l in open(p, encoding="utf-8", errors="ignore"):
@@ -50,11 +51,11 @@ def jl(p):
             try: yield json.loads(l)
             except Exception: pass
 for r in jl(os.path.join(S, "results_if", "numbers.jsonl")):
-    if r.get("isin"): held[r["isin"]].add(r.get("to"))
+    i = r.get("isin") or sym2isin.get(r.get("sym"))
+    if i: held[i].add(r.get("to"))
 for f in ("results_bse", "results_hist"):
     for r in jl(os.path.join(S, f, "numbers.jsonl")):
         if r.get("isin"): held[r["isin"]].add(r.get("q"))
-sym2isin = {d["sym"]: i for i, d in U.items() if d.get("sym")}
 posted = set()
 for f in glob.glob(os.path.join(S, "results", "*.jsonl")):
     for r in jl(f):
