@@ -6,15 +6,15 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 601576,
  "chunks": 16,
- "chunks_ok": 15,
+ "chunks_ok": 16,
  "facts": {
   "business": {
    "description": "The Ruby Mills Limited is engaged in textile manufacturing with plants at Dhamni and Kharsundi in Raigad district, Maharashtra.",
    "products": [
     {
-     "name": "Textile",
+     "name": "Textile manufacturing",
      "share_of_revenue_pct": null,
-     "note": "Cost audit of textile manufacturing units at Dhamni and Kharsundi"
+     "note": "Cost audit for textile manufacturing units at Dhamni and Kharsundi"
     },
     {
      "name": "Cotton/Blended Yarn",
@@ -27,14 +27,14 @@
      "note": ""
     },
     {
-     "name": "Textiles (fabrics)",
+     "name": "Textile fabrics",
      "share_of_revenue_pct": null,
      "note": "Revenue from textile activity was Rs. 29,227 Lakhs in FY 2025-26"
     },
     {
-     "name": "Real Estate & related activity",
+     "name": "Real estate and related activity",
      "share_of_revenue_pct": null,
-     "note": "Revenue from real estate activity was Rs. 6,633 Lakhs in FY 2025-26"
+     "note": "Revenue from real estate was Rs. 6,633 Lakhs in FY 2025-26"
     },
     {
      "name": "Premium fabrics and interlinings",
@@ -49,17 +49,22 @@
     {
      "name": "Garment products",
      "share_of_revenue_pct": null,
-     "note": "Credit period for garment related trade receivables ranges from 60 days to 120 days"
+     "note": "Credit period for garment related trade receivables ranges from 60 to 120 days"
+    },
+    {
+     "name": "Commercial property leasing",
+     "share_of_revenue_pct": null,
+     "note": "Rental income from investment property was Rs 5,692.02 lakhs in FY 2025-26"
+    },
+    {
+     "name": "Real estate services",
+     "share_of_revenue_pct": null,
+     "note": "License Fees and Other Amenities Rs 6,274.70 lakhs; Grant of development rights Rs 357.96 lakhs in FY2026"
     },
     {
      "name": "Textile items",
      "share_of_revenue_pct": 81.5,
-     "note": "Revenue of Rs 29,226.90 lakhs out of total Rs 35,859.56 lakhs for FY 2026"
-    },
-    {
-     "name": "Real estate and related",
-     "share_of_revenue_pct": 18.5,
-     "note": "Revenue of Rs 6,632.66 lakhs out of total Rs 35,859.56 lakhs for FY 2026"
+     "note": "Revenue of Rs 29,226.90 lakhs out of total textile revenue of Rs 29,226.90 lakhs for FY2026"
     },
     {
      "name": "ERP Software",
@@ -79,7 +84,7 @@
     {
      "name": "Real estate and related services",
      "share_of_revenue_pct": 18.5,
-     "note": "Revenue from real estate and related activities is Rs 6,632.66 lakhs out of total revenue of Rs 35,859.56 lakhs for FY 2025-26"
+     "note": "Revenue from real estate and related activities was Rs 6,632.66 lakhs out of total revenue of Rs 35,859.56 lakhs for FY 2025-26"
     }
    ],
    "plants": [
@@ -104,15 +109,15 @@
      "capacity": ""
     },
     {
-     "location": "Kharsundi (Process House)",
+     "location": "Kharsundi",
      "capacity": ""
     },
     {
-     "location": "Village Dhamni, Off. Savroli Kharpada Road, Savroli, Taluka Khalapur, Dist. Raigad. Pin: 410202",
+     "location": "Village Dhamni, Off. Savroli Kharpada Road, Taluka Khalapur, Dist. Raigad, Pin: 410202",
      "capacity": ""
     },
     {
-     "location": "Village Kharsundi, Savroli Kharpada Road, Taluka Khalapur, Dist. Raigad. Pin: 410202",
+     "location": "Village Kharsundi, Savroli Kharpada Road, Taluka Khalapur, Dist. Raigad, Pin: 410202",
      "capacity": ""
     },
     {
@@ -121,6 +126,18 @@
     },
     {
      "location": "Kharsundi, Khopoli",
+     "capacity": ""
+    },
+    {
+     "location": "Dhamni Unit",
+     "capacity": "Open access solar power plant installation underway, approximately 12 MW capacity addition"
+    },
+    {
+     "location": "Kharsundi Unit",
+     "capacity": "Open access solar power plant installation underway, approximately 12 MW capacity addition"
+    },
+    {
+     "location": "Dhamini and Kharsundi",
      "capacity": ""
     },
     {
@@ -135,6 +152,10 @@
    "value_chain_position": "manufacturer",
    "geographies": [
     {
+     "name": "Direct Export",
+     "share_pct": null
+    },
+    {
      "name": "Domestic (India)",
      "share_pct": null
     },
@@ -144,11 +165,7 @@
     },
     {
      "name": "India",
-     "share_pct": 99.2
-    },
-    {
-     "name": "Outside India",
-     "share_pct": 0.8
+     "share_pct": null
     },
     {
      "name": "India",
@@ -160,28 +177,35 @@
     }
    ],
    "end_markets": [
-    "Textile",
-    "Real Estate",
+    "textile",
+    "real estate",
     "Textiles",
+    "Textile market",
+    "Garment market",
+    "Commercial real estate leasing",
     "Textile consumers",
     "Real estate buyers"
-   ],
-   "brands_or_certifications": [
-    "ISO (implied by quality standards)",
-    "Micro Dot Fusible Interlining (collaboration with Gygli Textile AG)",
-    "The Ruby (commercial asset)"
    ],
    "raw_materials": [
     "Stores, Spares",
     "Raw Materials",
-    "Capital Goods"
+    "Capital Goods",
+    "Raw materials for textile manufacturing (specific types not detailed)"
+   ],
+   "brands_or_certifications": [
+    "The Ruby (commercial asset)"
    ],
    "customers": [
-    "Widely distributed customer base for Textile division",
-    "Single customer contributing 57% of Real estate revenue in FY 2026",
+    "Ernst & Young Services Pvt. Ltd (lessee of 5th floor)",
+    "Various textile and garment customers",
+    "Widely distributed customer base economically and geographically for textile business",
+    "One major customer contributing 57% of real estate revenue in FY2026 (99% in FY2025)",
     "Textile division customers on 21 days credit term",
     "Garment division customers on 60-120 days credit term",
-    "Real estate business has one major customer contributing 57% of segment revenue"
+    "Real estate business has one major customer contributing 57% of revenue in FY 2025-26"
+   ],
+   "competitors_named": [
+    "Siyaram Silk Mills Limited"
    ]
   },
   "subsidiaries": [
@@ -197,13 +221,13 @@
    },
    {
     "name": "Ruby Greentech K Private Limited",
-    "holding_pct": 100,
-    "business": "Operations yet to commence (incorporated 18th March 2026)"
+    "holding_pct": null,
+    "business": "Operations yet to commence; incorporated on 18th March, 2026"
    },
    {
     "name": "Ruby Greentech T Private Limited",
-    "holding_pct": 100,
-    "business": "Operations yet to commence (incorporated 18th March 2026)"
+    "holding_pct": null,
+    "business": "Operations yet to commence; incorporated on 18th March, 2026"
    },
    {
     "name": "Ruby Greentech K Private Limited",
@@ -227,6 +251,16 @@
    },
    {
     "name": "Ruby Greentech T Private Limited",
+    "holding_pct": 100,
+    "business": "Not specified in provided text"
+   },
+   {
+    "name": "Ruby Greentech K Private Limited",
+    "holding_pct": 100,
+    "business": "Not specified in provided text"
+   },
+   {
+    "name": "Ruby Greentech T Private Limited",
     "holding_pct": null,
     "business": ""
    },
@@ -234,6 +268,11 @@
     "name": "Ruby Greentech K Private Limited",
     "holding_pct": null,
     "business": ""
+   },
+   {
+    "name": "Management Certified subsidiaries",
+    "holding_pct": null,
+    "business": "Not specified in this part"
    },
    {
     "name": "Two wholly-owned subsidiaries",
@@ -280,204 +319,252 @@
    {
     "lender_or_type": "Total Borrowings (Non-current and Current)",
     "amount_cr": 372.7106,
-    "note": "As at 31st March 2026, includes non-current borrowings of Rs 33,278.84 lakhs and current borrowings of Rs 3,992.22 lakhs"
+    "note": "As at 31st March 2026: Non-current borrowings Rs 33,278.84 lakhs, Current borrowings Rs 3,992.22 lakhs. Reconciliation shows opening Rs 32,760.60 lakhs, cash flow Rs 4,553.62 lakhs, foreign exchange Rs -43.17 lakhs"
    },
    {
     "lender_or_type": "IndusInd Bank - Term Loan",
-    "amount_cr": 3.1942,
-    "note": "Rs 1,000 lakhs repayable in 84 monthly instalments from June 2021; secured by registered mortgage of premises at 9th Floor, Wing A, Ruby House, Dadar (West), Mumbai and personal guarantee of two promoter directors"
+    "amount_cr": 3.19,
+    "note": "Rs 1,000 lakhs, 9.25%, secured by mortgage of 9th Floor Wing A Ruby House and personal guarantee of two promoter directors"
    },
    {
     "lender_or_type": "HDFC Limited - LRD Loan",
-    "amount_cr": 101.8012,
-    "note": "Rs 25,000 lakhs sanctioned, Rs 23,000 lakhs availed; repayable in 144 monthly instalments from January 2017; secured by first exclusive charge through registered mortgage on leased premises of 1,82,348 sq.ft. at 'The Ruby', Dadar (W), Mumbai, assignment of receivables through escrow account, and personal guarantee of two promoter directors"
+    "amount_cr": 101.8,
+    "note": "Rs 25,000 lakhs sanctioned, Rs 23,000 lakhs availed, 8.50%, secured by mortgage of leased premises (1,82,348 sq ft) at The Ruby, assignment of receivables, personal guarantee"
    },
    {
     "lender_or_type": "IndusInd Bank - LRD DLOD Loan",
-    "amount_cr": 10.3011,
-    "note": "Rs 3,000 lakhs sanctioned and availed; repayable in 144 monthly instalments from January 2019; secured by collateral exclusive charge through registered mortgage on commercial property at 6th floor, south wing with 9 car parking at 'The Ruby', Dadar (W), Mumbai, escrow of rent from lessee, assignment of receivables through escrow account, and personal guarantee of two promoter directors"
+    "amount_cr": 10.3,
+    "note": "Rs 3,000 lakhs sanctioned and availed, 9.25%, secured by mortgage of 6th floor south wing at The Ruby, escrow of rent, assignment of receivables, personal guarantee"
    },
    {
     "lender_or_type": "IndusInd Bank - LRD DLOD Loan",
-    "amount_cr": 6.0978,
-    "note": "Rs 1,558 lakhs sanctioned and availed; repayable in 156 monthly instalments from June 2019; secured by collateral exclusive charge through registered mortgage on commercial property at 5th floor, North East wing with 5 car parking at 'The Ruby', Dadar (W), Mumbai, escrow of rent from M/s. Ernst & Young Services Pvt. Ltd, assignment of receivables through escrow account, and personal guarantee of two promoter directors"
+    "amount_cr": 6.1,
+    "note": "Rs 1,558 lakhs sanctioned and availed, 9.25%, secured by mortgage of 5th floor North East wing at The Ruby, escrow of rent from Ernst & Young, assignment of receivables, personal guarantee"
    },
    {
     "lender_or_type": "Union Bank of India - LRD Loan",
-    "amount_cr": 244.3955,
-    "note": "Rs 25,000 lakhs sanctioned and availed; repayable in 144 monthly instalments from January 2025; secured by 1st charge by way of hypothecation of future lease rental pertaining to office premises on 26th to 29th floor at 'The Ruby', Dadar (W), Mumbai, assignment of receivables through escrow cum current account, and personal guarantee of two promoter directors"
+    "amount_cr": 244.4,
+    "note": "Rs 25,000 lakhs sanctioned and availed, 8.25%, secured by hypothecation of future lease rentals of 26th-29th floors at The Ruby, assignment of receivables, personal guarantee"
    },
    {
-    "lender_or_type": "Mercedes Benz Financial Services Private Ltd",
-    "amount_cr": 0.924,
-    "note": "Rs 118 lakhs repayable in 60 equal monthly instalments; secured by vehicle"
+    "lender_or_type": "Mercedes Benz Financial Services - Vehicle Loan",
+    "amount_cr": 0.92,
+    "note": "Rs 118 lakhs, 8.60%, 60 monthly installments"
    },
    {
-    "lender_or_type": "From Banks - Parties",
-    "amount_cr": 0.7718,
-    "note": ""
+    "lender_or_type": "Unsecured loans from others",
+    "amount_cr": 5.85,
+    "note": "As at 31st March 2026"
    },
    {
-    "lender_or_type": "Unsecured - From others",
+    "lender_or_type": "Daimler Financial Services India Private Limited",
+    "amount_cr": 0.8249,
+    "note": "Loan of Rs 82.49 lakhs at 6.85%, repayable in 60 equal monthly instalments from 02nd February 2022, secured against hypothecation of specified vehicle"
+   },
+   {
+    "lender_or_type": "Bank of India",
+    "amount_cr": 0,
+    "note": "Cash credit/overdraft facility - NIL as at 31st March 2026 (Rs 4.91 lakhs as at 31st March 2025)"
+   },
+   {
+    "lender_or_type": "Bank of Baroda",
+    "amount_cr": 0,
+    "note": "Cash credit/overdraft facility - NIL as at 31st March 2026 (Rs 435.89 lakhs as at 31st March 2025)"
+   },
+   {
+    "lender_or_type": "State Bank of India",
+    "amount_cr": null,
+    "note": "Quarterly returns filed for inventory and trade receivables"
+   },
+   {
+    "lender_or_type": "Inter Corporate Deposits (Related Parties)",
     "amount_cr": 5.8499,
-    "note": ""
+    "note": "Unsecured borrowings at 8%-13%, long term loans repayable after 31st March 2026"
    },
    {
-    "lender_or_type": "Total Borrowings (including current maturities of long term borrowings)",
+    "lender_or_type": "Inter Corporate Deposits (Others)",
+    "amount_cr": 6.3499,
+    "note": "Unsecured borrowings, short term in nature repayable on demand"
+   },
+   {
+    "lender_or_type": "Term Loans - Banks",
+    "amount_cr": 366.8606,
+    "note": "Total secured borrowings (I+II) as at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Current maturities of long term borrowings - Banks",
+    "amount_cr": 39.6231,
+    "note": "As at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Current maturities of long term borrowings - Other parties",
+    "amount_cr": 0.2991,
+    "note": "As at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Term loans (fixed rate)",
+    "amount_cr": 1.07,
+    "note": "As at 31st March, 2026"
+   },
+   {
+    "lender_or_type": "Term loans (variable rate)",
+    "amount_cr": 365.79,
+    "note": "As at 31st March, 2026"
+   },
+   {
+    "lender_or_type": "Other loans (fixed rate)",
+    "amount_cr": 5.85,
+    "note": "As at 31st March, 2026"
+   },
+   {
+    "lender_or_type": "Short term borrowings (variable rate)",
+    "amount_cr": 0,
+    "note": "As at 31st March, 2026"
+   },
+   {
+    "lender_or_type": "Total borrowings (including current maturities)",
     "amount_cr": 372.71,
-    "note": "As at 31st March 2026; Variable rate: Rs 365.79 cr, Fixed rate: Rs 6.92 cr"
+    "note": "As at 31st March, 2026"
+   },
+   {
+    "lender_or_type": "Total Borrowings (Non-current + Current)",
+    "amount_cr": 372.71,
+    "note": "Non-current borrowings Rs 332.79 cr, Current borrowings Rs 39.92 cr as at 31st March 2026"
+   },
+   {
+    "lender_or_type": "IndusInd Bank - Term Loan",
+    "amount_cr": 3.19,
+    "note": "Rs 1,000 lakhs, 9.25%, repayable in 84 monthly instalments from June 2021; secured by registered mortgage of premises at 9th Floor, Wing A, Ruby House, Dadar (West), Mumbai and personal guarantee of two promoter directors."
+   },
+   {
+    "lender_or_type": "HDFC Limited - LRD Loan",
+    "amount_cr": 101.8,
+    "note": "Rs 25,000 lakhs sanctioned, Rs 23,000 lakhs availed, 8.50%, repayable in 144 monthly instalments from January 2017; secured by first exclusive charge through registered mortgage on leased premises of 1,82,348 sq.ft. at 'The Ruby', Dadar (W), Mumbai, assignment of receivables through escrow, personal guarantee of two promoter directors, corporate guarantee of developer."
+   },
+   {
+    "lender_or_type": "IndusInd Bank - LRD DLOD Loan",
+    "amount_cr": 10.3,
+    "note": "Rs 3,000 lakhs sanctioned and availed, 9.25%, repayable in 144 monthly instalments from January 2019; secured by collateral exclusive charge through registered mortgage on commercial property at 6th floor, south wing, 'The Ruby', Dadar (W), Mumbai, escrow of rent, assignment of receivables, personal guarantee of two promoter directors, corporate guarantee of developer."
+   },
+   {
+    "lender_or_type": "IndusInd Bank - LRD DLOD Loan",
+    "amount_cr": 6.1,
+    "note": "Rs 1,558 lakhs sanctioned and availed, 9.25%, repayable in 156 monthly instalments from June 2019; secured by collateral exclusive charge through registered mortgage on commercial property at 5th floor, north east wing, 'The Ruby', Dadar (W), Mumbai, escrow of rent from Ernst & Young Services Pvt. Ltd, assignment of receivables, personal guarantee of two promoter directors."
+   },
+   {
+    "lender_or_type": "Union Bank of India - LRD Loan",
+    "amount_cr": 244.4,
+    "note": "Rs 25,000 lakhs sanctioned and availed, 8.25%, repayable in 144 monthly instalments from January 2025; secured by 1st charge by way of hypothecation of future lease rental pertaining to office premises on 26th to 29th floor at 'The Ruby', Dadar (W), Mumbai, assignment of receivables through escrow cum current account, personal guarantee of two promoter directors, corporate guarantee of developer."
+   },
+   {
+    "lender_or_type": "Mercedes Benz Financial Services Private Ltd - Vehicle Loan",
+    "amount_cr": 0.92,
+    "note": "Rs 118 lakhs, 8.60%, repayable in 60 equal monthly instalments from 14th November 2024, secured against hypothecation of specified vehicle."
+   },
+   {
+    "lender_or_type": "Daimler Financial Services India Private Limited - Vehicle Loan",
+    "amount_cr": 0.15,
+    "note": "Rs 82.49 lakhs, 6.85%, repayable in 60 equal monthly instalments from 2nd February 2022, secured against hypothecation of specified vehicle."
+   },
+   {
+    "lender_or_type": "Unsecured - Inter corporate deposits from others",
+    "amount_cr": 5.85,
+    "note": "Interest rate 8% - 13%, long term loans repayable after 31st March 2026, short term loans repayable on demand."
+   },
+   {
+    "lender_or_type": "Current maturities of long term borrowings (Banks)",
+    "amount_cr": 39.62,
+    "note": "As at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Current maturities of long term borrowings (Other parties)",
+    "amount_cr": 0.3,
+    "note": "As at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Total Borrowings",
+    "amount_cr": 372.71,
+    "note": "Includes long term borrowings, short term borrowings and current maturities of long term borrowings"
+   },
+   {
+    "lender_or_type": "Variable rate term loans",
+    "amount_cr": 365.79,
+    "note": "Floating interest rate obligations"
+   },
+   {
+    "lender_or_type": "Fixed rate term loans",
+    "amount_cr": 1.07,
+    "note": "Fixed interest rate obligations"
+   },
+   {
+    "lender_or_type": "Other loans (fixed rate)",
+    "amount_cr": 5.85,
+    "note": "Fixed interest rate obligations"
    },
    {
     "lender_or_type": "Lease Liability",
     "amount_cr": 2.33,
     "note": "As at 31st March 2026"
-   },
-   {
-    "lender_or_type": "Other Loans (Fixed rate)",
-    "amount_cr": 5.85,
-    "note": "As at 31st March 2026"
-   },
-   {
-    "lender_or_type": "Total Borrowings (Non-current + Current)",
-    "amount_cr": 372.71,
-    "note": "Non-current borrowings Rs 332.79 cr, Current borrowings Rs 39.92 cr as at March 31, 2026"
-   },
-   {
-    "lender_or_type": "Lease liabilities",
-    "amount_cr": null,
-    "note": "Initially measured at present value of future lease payments discounted using interest rate implicit in lease or incremental borrowing rates; subsequently remeasured for interest and lease payments"
-   },
-   {
-    "lender_or_type": "Borrowings for qualifying assets",
-    "amount_cr": null,
-    "note": "Borrowing costs attributable to acquisition/construction of qualifying assets are capitalized; other borrowing costs charged to Profit and Loss"
-   },
-   {
-    "lender_or_type": "IndusInd Bank - Term Loan",
-    "amount_cr": 3.19,
-    "note": "Rs 1,000 lakhs, 9.25%, repayable in 84 monthly instalments from June 2021; secured by registered mortgage of premises at 9th Floor, Wing A, Ruby House, Dadar (W), Mumbai and personal guarantee of two promoter directors."
-   },
-   {
-    "lender_or_type": "HDFC Limited - LRD Loan",
-    "amount_cr": 101.8,
-    "note": "Sanctioned Rs 25,000 lakhs, availed Rs 23,000 lakhs, 8.50%, repayable in 144 monthly instalments from January 2017; secured by first exclusive charge on leased premises of 1,82,348 sq.ft. at 'The Ruby', Dadar (W), assignment of receivables, personal guarantee of two promoter directors, corporate guarantee of Developer."
-   },
-   {
-    "lender_or_type": "IndusInd Bank - LRD DLOD Loan",
-    "amount_cr": 10.3,
-    "note": "Sanctioned and availed Rs 3,000 lakhs, 9.25%, repayable in 144 monthly instalments from January 2019; secured by collateral exclusive charge on commercial property at 6th floor, south wing, 'The Ruby', Dadar (W), ESCROW of rent, assignment of receivables, personal guarantee of two promoter directors, corporate guarantee of Developer."
-   },
-   {
-    "lender_or_type": "IndusInd Bank - LRD DLOD Loan",
-    "amount_cr": 6.1,
-    "note": "Sanctioned and availed Rs 1,558 lakhs, 9.25%, repayable in 156 monthly instalments from June 2019; secured by collateral exclusive charge on commercial property at 5th floor, north east wing, 'The Ruby', Dadar (W), ESCROW of rent from Ernst & Young, assignment of receivables, personal guarantee of two promoter directors."
-   },
-   {
-    "lender_or_type": "Union Bank of India - LRD Loan",
-    "amount_cr": 244.4,
-    "note": "Sanctioned and availed Rs 25,000 lakhs, 8.25%, repayable in 144 monthly instalments from January 2025; secured by 1st charge on future lease rental of office premises 26th-29th floor at 'The Ruby', Dadar (W), assignment of receivables, personal guarantee of two promoter directors, corporate guarantee of Developer."
-   },
-   {
-    "lender_or_type": "Mercedes Benz Financial Services Private Ltd - Vehicle Loan",
-    "amount_cr": 0.92,
-    "note": "Rs 118 lakhs, 8.60%, repayable in 60 equal monthly instalments from 14th November 2024; secured against hypothecation of specified vehicle."
-   },
-   {
-    "lender_or_type": "Daimler Financial Services India Private Limited - Vehicle Loan",
-    "amount_cr": 0.15,
-    "note": "Rs 82.49 lakhs, 6.85%, repayable in 60 equal monthly instalments from 2nd February 2022; secured against hypothecation of specified vehicle."
-   },
-   {
-    "lender_or_type": "Unsecured - Inter corporate deposits from related parties",
-    "amount_cr": null,
-    "note": "Interest 8%-13%; long term loans repayable after 31st March 2026, short term on demand."
-   },
-   {
-    "lender_or_type": "Unsecured - From others",
-    "amount_cr": 5.85,
-    "note": "Long term loans repayable after 31st March 2026."
-   },
-   {
-    "lender_or_type": "Term loans (variable rate)",
-    "amount_cr": 365.79,
-    "note": "Variable rate financial liabilities"
-   },
-   {
-    "lender_or_type": "Term loans (fixed rate)",
-    "amount_cr": 1.07,
-    "note": "Fixed rate financial liabilities"
-   },
-   {
-    "lender_or_type": "Other loans (fixed rate)",
-    "amount_cr": 5.85,
-    "note": "Fixed rate financial liabilities"
-   },
-   {
-    "lender_or_type": "Total borrowings",
-    "amount_cr": 372.71,
-    "note": "As at 31st March 2026"
    }
   ],
   "auditor": {
    "name": "M/s. C N K & Associates LLP, Chartered Accountants, Mumbai",
-   "opinion": "Unqualified - The Auditors' Report does not contain any qualification, reservation, adverse remark or disclaimer.",
+   "opinion": "The Auditors' Report does not contain any qualification, reservation, adverse remark or disclaimer.",
+   "qualifications_or_emphasis": [
+    "There are no qualifications in the Auditor's Report on the financial statements to the Shareholders of the Company.",
+    "Modified opinion on the adequacy and operating effectiveness of the Company's internal financial controls with reference to Standalone Financial Statements",
+    "Material weakness in internal financial controls over financial reporting due to ERP migration and lack of integration with other software, affecting material management, inventory valuation, and customer/vendor master updates requiring manual intervention",
+    "Title deeds of freehold land at Dhamni (Gross Block Rs 31.80 lakhs, Net Block Rs 31.80 lakhs) deposited with bank are not traceable",
+    "Undisputed provident fund amount of Rs 7.18 lakhs not deposited due to exit date auto-generated by portal",
+    "Audit trail feature in accounting software not operating for inventory module, changes made through specific access and direct database changes",
+    "Modified opinion on adequacy and operating effectiveness of internal financial controls due to material weakness from ERP migration not fully stabilized and lack of integration with other software/old ERP",
+    "Reporting under Rule 11(g): audit trail feature not operating in inventory module and for changes made through specific access and direct database changes"
+   ],
    "key_audit_matters": [
     "Information Technology (IT) Systems and controls over financial reporting",
     "Development agreement / settlement agreement",
     "Litigations, Provisions and Contingent Liabilities",
-    "Information Technology (IT) Systems and controls over financial reporting (ERP migration)",
-    "Development agreement/Settlement Agreement accounting and recoverability"
-   ],
-   "qualifications_or_emphasis": [
-    "Modified opinion on the adequacy and operating effectiveness of the Company's internal financial controls with reference to Standalone Financial Statements",
-    "Material weakness in internal financial controls due to ERP migration and lack of integration, affecting material management, inventory valuation, and customer/vendor master updates requiring manual intervention.",
-    "Audit trail feature not operating in inventory module and for changes made through specific access and direct database changes.",
-    "Modified opinion on adequacy and operating effectiveness of internal financial controls due to material weakness from ERP migration and lack of integration",
-    "CARO qualifications for Holding Company: Clause i(c) and Clause vii(b)",
-    "Audit trail feature not operating in inventory module and for specific access/direct database changes"
+    "Information Technology (IT) Systems and controls over financial reporting (ERP migration in FY2022-23, not fully implemented)",
+    "Development agreement/Settlement Agreement with developer for property at Dadar (terminated via mediation during the year)",
+    "Litigations, Provisions and Contingent Liabilities (Income Tax, Indirect Taxes, real estate, FEMA)"
    ]
   },
   "governance": {
    "director_changes": [
     "Shri Paras K. Savla appointed as Non-Executive Independent Director w.e.f 27.12.2025",
-    "Mr. Rahul Gautam Divan appointed as Independent Director for second term (30 Sep 2025 to 29 Sep 2030)",
-    "Mrs. Jasvanti Amar Patel re-appointed as Independent Director for second term (4 Mar 2025 to 3 Mar 2030)",
-    "Mr. Paras K. Savla appointed as Non-Executive Independent Director w.e.f 27 Dec 2025",
-    "Mr. Yogen S. Lathia ceased as Non-executive Independent Director w.e.f 28 Dec 2025",
+    "Mr. Rahul Gautam Divan appointed as Independent Director for second term of five years from 30th September, 2025 to 29th September, 2030",
+    "Mrs. Jasvanti Amar Patel re-appointed as Independent Director for second term of five years from March 4, 2025 to March 3, 2030",
+    "Mr. Paras K. Savla appointed as Non-Executive Independent Director w.e.f 27th December, 2025",
+    "Mr. Yogen S. Lathia ceased as Non-executive Independent director w.e.f 28th December 2025",
     "Shri Yogen S. Lathia completed his second term as Independent Director on 28th December, 2025",
     "Shri Paras K. Savla appointed as Independent Non-Executive Director w.e.f. 27th December, 2025",
     "Shri Yogen S. Lathia completed his second term as Independent Director on 28th December 2025",
     "Shri Paras K. Savla appointed as Independent Director w.e.f. 27th December 2025",
-    "Shri Deepak Rameshchandra Shah appointed as member of Nomination and Remuneration Committee w.e.f. 27th December 2025",
+    "Shri Deepak Rameshchandra Shah appointed as member of Audit Committee and Nomination and Remuneration Committee w.e.f. 27th December 2025",
     "Shri Mehernosh Rusi Currawalla appointed as Chairman of Nomination and Remuneration Committee w.e.f. 27th December 2025",
-    "Shri Paras K. Savla appointed as member of Audit Committee w.e.f. 27th December 2025",
+    "Shri Rahul Gautam Divan re-appointed as Independent Director for second term of five years at 109th AGM on 09 September 2025",
+    "Mrs. Jasvanti Amar Patel re-appointed as Independent Director via postal ballot on 30th April 2025",
+    "Shri Paras K. Savla appointed as Independent Director via EGM on 26th March 2026",
+    "Yogen S. Lathia (Independent Director Upto 28th December, 2025)",
+    "Paras Savla (Independent Director w.e.f 27th December 2025)",
     "Yogen S. Lathia ceased as Independent Director on 28th December 2025",
     "Paras Savla appointed as Independent Director w.e.f 27th December 2025"
    ],
-   "auditor_change": "No change; M/s. CNK & Associates LLP reappointed at 106th AGM (23 Sep 2022) until 111th AGM",
    "top_shareholders": [
     {
-     "name": "Shri Hiren M. Shah",
-     "pct": 2.93
-    },
-    {
      "name": "Shri Bharat M. Shah",
-     "pct": 4.67
+     "pct": null
     },
     {
      "name": "Shri Viraj M. Shah",
-     "pct": 4.05
+     "pct": null
+    },
+    {
+     "name": "Shri Hiren M. Shah",
+     "pct": null
     },
     {
      "name": "Shri Purav Hiren Shah",
-     "pct": 2.3
-    },
-    {
-     "name": "Mr. Rishabh V. Shah",
-     "pct": 1.87
-    },
-    {
-     "name": "Shri Mehernosh Rusi Currawalla",
      "pct": null
     },
     {
@@ -493,24 +580,24 @@
      "pct": 4.22
     },
     {
-     "name": "HUF",
-     "pct": 1.62
-    },
-    {
      "name": "NRIs",
      "pct": 0.66
-    },
-    {
-     "name": "IEPF",
-     "pct": 0.079
     },
     {
      "name": "Clearing Members",
      "pct": 0.03
     },
     {
+     "name": "IEPF",
+     "pct": 0.079
+    },
+    {
      "name": "Foreign Portfolio Investors (Category \u2013 I)",
      "pct": 0.0011
+    },
+    {
+     "name": "HUF",
+     "pct": 1.62
     },
     {
      "name": "Manubhai and Sons Investment Company Private Limited",
@@ -547,7 +634,7 @@
     },
     {
      "name": "Shri Purav Hiren Shah",
-     "role": "Executive Director, CEO & CFO"
+     "role": "Chief Executive Officer & Chief Financial Officer, Executive Director"
     },
     {
      "name": "Ms. Anuradha Tendulkar",
@@ -575,47 +662,43 @@
     },
     {
      "name": "Shri Deepak Shah",
-     "role": "Non-Executive, Non-Independent Director"
+     "role": "Non-Executive Non-Independent Director"
     },
     {
-     "name": "Hiren M. Shah",
+     "name": "Shri. Hiren M. Shah",
      "role": "Executive Chairman"
     },
     {
-     "name": "Bharat M. Shah",
+     "name": "Shri. Bharat M. Shah",
      "role": "Managing Director"
     },
     {
-     "name": "Viraj M. Shah",
+     "name": "Shri. Viraj M. Shah",
      "role": "Managing Director"
     },
     {
-     "name": "Purav Hiren Shah",
+     "name": "Shri. Purav Hiren Shah",
      "role": "CEO, Whole Time Director and CFO"
     },
     {
-     "name": "Mr. Hiren M Shah",
+     "name": "Mr. Hiren M. Shah",
      "role": "Executive Chairman"
     },
     {
-     "name": "Mr. Bharat M Shah",
+     "name": "Mr. Bharat M. Shah",
      "role": "Managing Director"
     },
     {
-     "name": "Mr. Viraj M Shah",
+     "name": "Mr. Viraj M. Shah",
      "role": "Managing Director"
     },
     {
-     "name": "Mr. Purav H Shah",
-     "role": "CEO & CFO"
-    },
-    {
-     "name": "Mr. Rishabh V. Shah",
-     "role": "President"
+     "name": "Mr. Purav H. Shah",
+     "role": "CEO & CFO, Executive Director"
     },
     {
      "name": "Shri Purav H. Shah",
-     "role": "Executive Director, CEO & Chief Financial Officer"
+     "role": "Executive Director, CEO & CFO"
     },
     {
      "name": "Mr. Rishab V. Shah",
@@ -686,32 +769,28 @@
      "role": "Chief Financial Officer, Chief Executive Officer & Whole time Director"
     },
     {
-     "name": "Anuradha Tendulkar",
-     "role": "Company Secretary"
-    },
-    {
-     "name": "Purav H. Shah",
-     "role": "Chief Financial Officer"
-    },
-    {
      "name": "Bharat M. Shah",
-     "role": "Managing Director & Whole time Director (DIN: 00071248)"
+     "role": "Managing Director"
     },
     {
      "name": "Anuradha Tendulkar",
-     "role": "Company Secretary (Membership No. 55173)"
-    },
-    {
-     "name": "Bharat M. Shah",
-     "role": "Managing Director & Whole time Director"
+     "role": "Company Secretary"
     },
     {
      "name": "Managing Director",
      "role": "Group chief operating decision maker for segment reporting"
     },
     {
+     "name": "Hiren M. Shah",
+     "role": "Executive Chairman"
+    },
+    {
+     "name": "Viraj M. Shah",
+     "role": "Managing Director"
+    },
+    {
      "name": "Purav H. Shah",
-     "role": "Whole Time Director, Chief Executive Officer and Chief Financial Officer"
+     "role": "Executive Director, Chief Executive Officer and Chief Financial Officer"
     },
     {
      "name": "Aruna M. Shah",
@@ -735,11 +814,39 @@
     },
     {
      "name": "Paras Savla",
-     "role": "Independent Director (w.e.f 27th December 2025)"
+     "role": "Independent Director w.e.f 27th December 2025"
     },
     {
      "name": "Rishabh V. Shah",
      "role": "President"
+    },
+    {
+     "name": "Purav H. Shah",
+     "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Bharat M. Shah",
+     "role": "Managing Director & Whole time Director (DIN: 00071248)"
+    },
+    {
+     "name": "Anuradha Tendulkar",
+     "role": "Company Secretary (Membership No. 55173)"
+    },
+    {
+     "name": "Bharat M. Shah",
+     "role": "Managing Director & Whole time Director"
+    },
+    {
+     "name": "Managing Director",
+     "role": "Group chief operating decision maker"
+    },
+    {
+     "name": "Purav H. Shah",
+     "role": "Whole Time Director, Chief Executive Officer and Chief Financial Officer"
+    },
+    {
+     "name": "Paras Savla",
+     "role": "Independent Director (w.e.f 27th December 2025)"
     }
    ],
    "employees": 244
@@ -747,74 +854,74 @@
   "dividend_per_share": 2.5,
   "other_notable": [
    "AGM scheduled for 24th September 2026 at 04:30 p.m. IST through VC/OAVM",
-   "Cost Auditor remuneration of Rs. 3,75,000 plus taxes for FY 2026-27 approved for ratification",
-   "Remuneration approvals sought for Executive Chairman, two Managing Directors, and CEO/CFO/Whole Time Director",
+   "Cost Auditor remuneration of Rs. 3,75,000 plus taxes for FY 2026-27",
+   "Remuneration approvals for Executive Chairman, Managing Directors, and CEO/CFO for periods from 2027-2029",
    "Two wholly owned subsidiaries incorporated on 18th March 2026",
    "Consolidated financial results for previous year not available due to recent subsidiary incorporation",
-   "Financial data presented in lakhs (Rs.)",
-   "Total Revenue (Standalone) for 2025-26: Rs. 37,615 lakhs",
-   "Profit After Tax (Standalone) for 2025-26: Rs. 4,358 lakhs",
    "Cost Auditor: Shri Dakshesh H. Zaveri of M/s. D.H. Zaveri, Cost Accountants appointed for Textile manufacturing units at Dhamni and Kharsundi for FY 2026-27.",
    "AGM cut-off date for e-voting: 17th September, 2026.",
    "Scrutinizer for e-voting: Smt. Anuja Parikh (FCS: 13520) or failing her Smt. Urvashi Pandya (FCS No. 11797) of M/s Parikh & Associates.",
-   "Registered Office: Ruby House, J. K. Sawant Marg, Dadar (W), Mumbai-400028.",
-   "CIN: L17120MH1917PLC000447.",
-   "Financial performance (Rs. in Lakhs) for year ended 31st March 2026 (Standalone): Total Revenue 37,615; Finance Costs (1,542); Depreciation & Amortization (2,448); Profit before Tax 5,304; Provision for Tax (528); Provision for Deferred Tax (418); Profit after Tax 4,358.",
-   "Final dividend of 50% (Rs. 2.5 per equity share on face value Rs. 5) recommended for FY 2025-26, aggregating Rs. 836.00 Lakh",
+   "Company incorporated on 9th January, 1917; commencement of business 12th September, 1921.",
+   "CIN: L17120MH1917PLC000447",
+   "Registered Office: Ruby House, J. K. Sawant Marg, Dadar (W), Mumbai-400028",
+   "Final dividend of 50% i.e., Rs. 2.5/- per equity share on 3,34,40,000 fully paid up equity shares of Rs. 5/- each aggregating to 836.00 Lakh recommended for FY 2025-26",
    "No amount transferred to General Reserve during FY 2025-26",
-   "Company has not accepted public deposits under Section 73 of Companies Act, 2013",
+   "Company has not accepted deposits from the public under Section 73 of Companies Act, 2013",
    "Board met 7 times during FY 2025-26",
-   "Unclaimed dividend of Rs. 74,977 transferred to IEPF during FY 2025-26",
-   "Solar power plant of 4815 KWH installed at cost of Rs. 1092 Lakhs in 2023-24; generated 29,99,973 units during reporting period",
-   "Development Deed for 'The Ruby' tower at Dadar cancelled in 2025; Developer's account settled; all leased and office inventory now belongs to Company",
-   "Occupation Certificate renewed for upper floors, restaurants and food outlets of 'The Ruby' tower at Dadar, Mumbai",
-   "Building converted from DCR 1991 to DCPR 2034 regulations",
-   "ERP system migration in progress with manual interventions being managed",
+   "Solar power plant installed at cost of Rs. 1092 Lakhs during 2023-24 with installed capacity of 4815 KWH; energy produced during reporting period: 29,99,973 units (KWH)",
+   "Additional solar power plant with installed capacity 8370 KWH in process of installation",
+   "Unclaimed dividend of Rs. 74,977/- transferred to IEPF during FY 2025-26",
    "No cases of sexual harassment received during the year",
-   "Compliance with Maternity Benefit Act, 1961 confirmed",
-   "Non-executive directors had no pecuniary relationship with Company",
-   "Listing fees paid to BSE and NSE for 2025-26",
-   "Insider Trading Code updated per SEBI amendments",
-   "Cost Auditor: Shri. Dakshesh H. Zaveri appointed for Textile Segment for FY 2025-26",
-   "Secretarial Auditor: M/s. Vikas R. Chomal & Associates appointed for FY 2025-26; report has no qualifications",
-   "Textile Upgradation Fund Scheme (TUFS) modernization implemented",
-   "New generation Process House and testing equipment installed for improved fabric quality per international standards",
-   "Micro Dot Fusible Interlining collaboration with Gygli Textile AG",
-   "Del Credre marketing system implemented for rural market penetration",
+   "Company complied with Secretarial Standards SS-1 and SS-2 during FY 2025-26",
+   "Migrated to new ERP system for certain processes; actively managing manual interventions during transition",
    "CSR obligation for FY 2025-26: Rs. 83,94,877; Amount spent: Rs. 85,30,000; Excess spent: Rs. 1,35,123 available for set-off",
-   "Foreign Exchange Earnings (Direct Export FOB): Rs. 275.17 Lakhs (Current Year), Rs. 117.89 Lakhs (Previous Year)",
+   "Foreign Exchange Earnings (Export FOB): Rs. 275.17 Lakhs (Current Year), Rs. 117.89 Lakhs (Previous Year)",
    "Foreign Exchange Outgo: Stores & Spares Rs. 81.09 Lakhs, Raw Materials Rs. 1319.48 Lakhs, Capital Goods Rs. 492.22 Lakhs, Travelling Rs. 86.85 Lakhs (Current Year)",
    "R&D expenditure forms part of project cost and cannot be quantified separately",
-   "Strategic investment partnership with Isprava for premium residential/hospitality in Alibaug",
-   "Investments via 360 ONE WAM alongside Blackstone, Brookfield in commercial real estate and warehousing across Mumbai, Bengaluru, Chennai",
-   "Appointed Gaurav Kapoor Ventures for leasing and monetisation of 'The Ruby' commercial asset",
-   "Revenue growth of approximately 40% year-on-year in FY 2025-26 for Textiles division",
-   "Board recommended final dividend of 50% i.e. Rs 2.5 per share on 3,34,40,000 equity shares of Rs 5/- each aggregating to Rs 836.00 Lakh for FY 2025-26",
-   "Annual General Meeting scheduled for Thursday, 24th September at 4:30 pm through VC/OAVM",
+   "Textiles division revenue growth of approximately 40% year-on-year in FY 2025-26",
+   "Secretarial Audit conducted by Vikas R Chomal and Associates for FY ended 31.03.2026",
+   "Median remuneration of employees decreased by 7.20% in FY 2025-26 due to increase in number of employees",
+   "Average percentile increase in salaries of non-managerial employees: 4.63%",
+   "Board has 11 directors: 4 Executive, 7 Non-Executive (6 Independent)",
+   "Audit Committee met 5 times during FY 2025-26",
+   "Nomination and Remuneration Committee met 2 times during FY 2025-26",
+   "Stakeholders Relationship Committee met 1 time during FY 2025-26",
+   "CSR Committee met 1 time during FY 2025-26",
+   "Independent Directors meeting held on 27th February 2026",
+   "109th AGM held on 09 September 2025 via VC/OAVM",
+   "EGM held on 26 March 2026 via VC/OAVM",
+   "Postal ballot conducted on 30 April 2025 for re-appointment of Mrs. Jasvanti Amar Patel",
+   "No material subsidiary as on date",
+   "No preferential allotment or QIP during FY 2025-26",
    "Company follows April-March financial year",
    "Quarterly results published in The Financial Express and Navshakti",
    "Website: https://rubymills.com/investors",
-   "Code of Conduct affirmed by all Board Members and Senior Management for FY 2025-26",
-   "Whistle Blower and Vigil Mechanism policy in place",
-   "No materially significant related party transactions during the year",
-   "No non-compliance, penalties or strictures by stock exchanges in last three years",
-   "No preferential allotment or qualified institutions placement during the year",
-   "Company does not have any material subsidiary",
-   "No stock option scheme",
-   "Independent Directors meeting held on 27th February 2026",
-   "Postal ballot conducted on 30th April 2025 for re-appointment of Mrs. Jasvanti Amar Patel as Independent Director (99.9905% votes in favour)",
-   "Extra-Ordinary General Meeting held on 26th March 2026 for appointment of Shri Paras K. Savla as Independent Director",
-   "Equity shares listed on BSE Limited and National Stock Exchange of India Ltd. Listing fees for 2025-26 paid in April 2025.",
-   "Registrar and Share Transfer Agent: Bigshare Services Private Limited."
+   "Next AGM scheduled for 24 September 2026 at 4:30 pm via VC/OAVM",
+   "Final dividend recommended at 50% i.e. Rs 2.5 per share on 3,34,40,000 equity shares of Rs 5 each aggregating to Rs 836.00 Lakh",
+   "Sitting fees: Rs 60,000 per Board/Audit Committee meeting, Rs 20,000 per other committee meeting",
+   "Commission paid to Non-Executive Directors for FY 2025-26",
+   "Code of Conduct affirmed by all Board members and Senior Management for FY 2025-26",
+   "Whistle Blower/Vigil Mechanism policy in place",
+   "Internal Auditor reports directly to Audit Committee",
+   "Risk Management Committee includes President (non-director) as member",
+   "Familiarisation Programme for Independent Directors available on website",
+   "Policy on Related Party Transactions available on website",
+   "Policy on Material Subsidiaries disclosed (no material subsidiary)",
+   "Natural hedging for foreign exchange exposure through exports",
+   "No penalties or strictures from stock exchanges/SEBI in last three years",
+   "Equity shares listed on BSE Limited and National Stock Exchange of India Ltd.",
+   "Listing fees for 2025-26 paid in April 2025.",
+   "Registrar and Share Transfer Agent: Bigshare Services Private Limited.",
+   "Securities transferred only in dematerialised form per SEBI regulations."
   ],
   "outlook": [
    {
     "statement": "The profitability will largely depend on business environment in the domestic and global markets, cost of inputs and general state of economy as a whole.",
-    "period": "FY 2026-27 onwards"
+    "period": "ongoing"
    },
    {
     "statement": "The productivity is expected to increase during the current years.",
-    "period": "Current years"
+    "period": "current years"
    },
    {
     "statement": "Management remains positively hopeful regarding medium and long-term prospects for Textiles division, backed by over 109 years of trust, quality, and adaptability.",
@@ -825,8 +932,8 @@
     "period": "Long-term"
    },
    {
-    "statement": "The Company has undertaken installation of two open access solar power plants for its Dhamni and Kharsundi Unit. This will enable reduction in cost and at the same time shift to renewable sources of energy. The Capacity addition will be approximately 12 Mwb in addition to the rooftop solar already installed.",
-    "period": "FY 2025-26"
+    "statement": "The Company has undertaken installation of two open access solar power plants for its Dhamni and Kharsundi Unit. This will enable reduction in cost and at the same time shift to renewable sources of energy.",
+    "period": "FY 2025-26 onwards"
    },
    {
     "statement": "The Company has undertaken installation of two Open Access Solar Power plants for its Dhamni and Kharsundi Unit. This will Enable reduction in cost and at the same time shift to renewable sources of energy. The capacity addition will be approximately 12 Mwb in addition to the rooftop solar already installed.",
@@ -837,14 +944,7 @@
    {
     "item": "Additional solar power plant installation",
     "amount_cr": null,
-    "timeline": "In progress",
-    "note": "Installed capacity 8370 KWH (partial figure from text)"
-   },
-   {
-    "item": "Solar Park installation",
-    "amount_cr": null,
-    "timeline": "In progress",
-    "note": "Step to reduce power cost"
+    "timeline": "in progress"
    },
    {
     "item": "Solar energy initiatives (captive consumption)",
@@ -857,7 +957,7 @@
     "timeline": "Under evaluation"
    },
    {
-    "item": "Evaluating Automation in Ring frame and winding department",
+    "item": "Automation in Ring frame and winding department",
     "amount_cr": null,
     "timeline": "Under evaluation"
    },
@@ -869,12 +969,17 @@
    {
     "item": "Development of land parcel adjoining The Ruby (over 1 million sq ft potential)",
     "amount_cr": null,
-    "timeline": "Under evaluation"
+    "timeline": "Evaluating optimal development strategy"
    },
    {
-    "item": "Installation of two open access solar power plants for Dhamni and Kharsundi Unit",
+    "item": "Installation of two open access solar power plants at Dhamni and Kharsundi Units",
     "amount_cr": null,
-    "timeline": "FY 2025-26"
+    "timeline": "Underway, capacity addition approximately 12 MW"
+   },
+   {
+    "item": "Capital work in progress",
+    "amount_cr": 93.17,
+    "timeline": "As at 31st March 2026, CWIP of Rs 9,317.36 lakhs includes projects in progress"
    },
    {
     "item": "Estimated amount of contracts remaining to be executed on capital account",
@@ -893,10 +998,7 @@
    }
   ],
   "risks": [
-   "Business environment in domestic and global markets",
-   "Cost of inputs",
-   "General state of economy",
-   "Transition risks during ERP migration",
+   "At present there is no identifiable risk which in the opinion of the Board may threaten the existence of the Company.",
    "Geopolitical tensions",
    "Volatility in energy markets",
    "Inflationary pressures",
@@ -905,44 +1007,166 @@
    "Weak market sentiments and cautious procurement behaviour",
    "financial, operational, sectoral, sustainability (particularly, ESG related risks), information, cyber security risks",
    "The Company does not carry out any commodity hedging activities and is not exposed to commodity to commodity risks.",
-   "Material weakness in internal financial controls due to ERP migration and lack of integration with other software/old ERP, affecting material management, inventory valuation, and customer/vendor master updates requiring manual intervention.",
-   "Audit trail feature not operating in inventory module and for changes made through specific access and direct database changes.",
-   "Freehold Land of Dhamni Unit amounting to Rs 31.80 lacs - original title documents deposited with bank for mortgage reported as untraceable; bank informed FIR and newspaper publication completed",
-   "Company is in the process of reconciling balances of some parties; believes no material adjustments necessary on completion",
-   "Credit risk: Customer concentration in real estate (57% revenue from one customer)",
+   "Material weakness in internal financial controls due to ERP migration and lack of integration with other software, affecting material management, inventory valuation, and customer/vendor master updates requiring manual intervention",
+   "Title deeds of freehold land at Dhamni (Gross Block Rs 31.80 lakhs, Net Block Rs 31.80 lakhs) deposited with bank are not traceable",
+   "Undisputed provident fund amount of Rs 7.18 lakhs not deposited due to exit date auto-generated by portal",
+   "Disputed statutory dues pending at various forums including Income Tax, Service Tax, Central Excise, Customs, and GST totaling Rs 1,835.63 lakhs",
+   "Title documents for Freehold Land of Dhamni Unit (Rs 31.80 lakhs) deposited with bank for mortgage reported as untraceable; FIR and newspaper publication completed",
+   "Trade receivables credit risk: allowance for expected credit loss increased to Rs 391.18 lakhs in FY 2025-26 from Rs 197.89 lakhs in FY 2024-25",
+   "Some trade receivable balances under reconciliation; Company believes no material adjustments necessary",
+   "Supplier finance arrangements disclosure requirements under Ind AS 7 amendment (no impact determined)",
+   "Credit risk: Customer concentration in real estate (57% revenue from one customer in FY2026)",
    "Liquidity risk: Managed through fund management, cash equivalents, borrowings and operating cash flows",
-   "Market risk: Currency risk (USD, EURO, JPY exposure), Interest rate risk (floating rate borrowings of Rs 36,578.99 lakhs), Price risk",
-   "IT systems and controls over financial reporting (new ERP migration)",
-   "Litigations, provisions and contingent liabilities (Income tax, Indirect taxes, real estate, FEMA)",
+   "Market risk: Currency risk (minimal exposure), Interest rate risk (variable rate borrowings of Rs 36,578.99 lakhs), Price risk",
+   "IT systems and controls over financial reporting (ERP migration in FY2022-23, not fully implemented)",
    "Development agreement/settlement agreement recoverability risk",
-   "Material weakness in internal financial controls due to migration to a new ERP system not integrated with other software/old ERP, requiring manual intervention for material management, inventory valuation, and updation of customer/vendor masters.",
+   "Litigations, provisions and contingent liabilities (Income tax, indirect taxes, real estate, FEMA)",
+   "Material weakness in internal financial controls due to ERP migration not fully stabilized and lack of integration with other software/old ERP, requiring manual intervention for material management, inventory valuation, and customer/vendor master updates.",
    "Foreign currency fluctuation exposure on interest rate and foreign exchange rates managed via derivative financial instruments",
-   "Credit risk on financial assets measured at amortised cost and debt instruments at FVOCI, with loss allowance measured at lifetime ECL for trade receivables and 12-month ECL for other financial assets unless significant deterioration in credit risk",
-   "Liquidity risk concentration from supplier finance arrangements (per Ind AS 7/107 amendments)",
    "Impairment risk on non-financial assets reviewed at each Balance Sheet date",
-   "Contingent liabilities not recognized but disclosed unless outflow is remote",
-   "Title documents for Freehold Land of Dhamni Unit amounting to Rs 31.80 lakhs reported untraceable by bank; FIR and newspaper publication completed.",
-   "Company is in the process of reconciling balances of some parties for trade receivables and trade payables; believes no material adjustments necessary.",
-   "New Labour Code introduced; State Government rules awaited; additional provision of Rs 185 lakhs made for gratuity and earned leave liability.",
+   "Credit risk on financial assets measured via Expected Credit Loss (ECL) model",
+   "Liquidity risk concentration from supplier finance arrangements (per Ind AS 107 amendment)",
+   "Freehold Land of Dhamni Unit amounting to Rs 31.80 lacs - part of original title documents deposited with bank for mortgage reported as untraceable; bank informed FIR and newspaper publication completed.",
+   "Company is in the process of reconciling balances of some parties for trade receivables and trade payables; believes no material adjustments necessary on completion.",
    "Credit risk: Customer concentration in real estate business (57% revenue from one customer)",
    "Liquidity risk: Managed through effective fund management",
-   "Market risk: Currency risk (minimal exposure), interest rate risk (variable rate borrowings of Rs 36,578.99 lakhs), price risk",
-   "Contingent liabilities: Income tax matters (Rs 1,529.14 lakhs), GST matters (Rs 90.65 lakhs), Excise/service tax/customs (Rs 286.04 lakhs), FEMA (Rs 14.00 lakhs), Labour matters (Rs 130.65 lakhs), Bank guarantees (Rs 569.43 lakhs)"
+   "Market risk: Currency risk, interest rate risk, and price risk",
+   "Interest rate risk: Significant exposure to variable rate borrowings (Rs 36,578.99 lakhs)"
   ],
   "related_party": [
    {
-    "party": "Promoters, Directors, Key Managerial Personnel, other Designated Persons",
-    "nature": "All Related Party Transactions were on arm's length basis and in ordinary course of business; no material significant transactions with potential conflict",
+    "party": "Related Parties",
+    "nature": "All Related Party Transactions entered into during FY 2025-26 were on arm's length basis and in the ordinary course of business. No material significant transactions with Promoters, Directors, KMP or other Designated Persons.",
+    "amount_cr": null
+   },
+   {
+    "party": "Promoter directors (two)",
+    "nature": "Personal guarantee for multiple term loans",
     "amount_cr": null
    },
    {
     "party": "Director",
-    "nature": "Vehicle purchased in the name of director and used for business purposes",
-    "amount_cr": 0.2029
+    "nature": "Vehicle purchased in name of director for business use (Rs 20.29 lakhs in FY 2025-26, Rs 132.00 lakhs in FY 2024-25)",
+    "amount_cr": 0.2
+   },
+   {
+    "party": "Dawn Enterprise",
+    "nature": "Other payables / Labour Charges",
+    "amount_cr": 0.0729
+   },
+   {
+    "party": "Industrial Roler Corporation",
+    "nature": "Other payables / Labour Charges",
+    "amount_cr": 0.1723
+   },
+   {
+    "party": "Industrial Enterprise",
+    "nature": "Labour Charges",
+    "amount_cr": 0.0152
+   },
+   {
+    "party": "Fairway Sports Private Ltd",
+    "nature": "Labour Charges",
+    "amount_cr": 0.0006
+   },
+   {
+    "party": "Shri Hiren M. Shah",
+    "nature": "Other payables / Remuneration / Dividend Paid",
+    "amount_cr": 2.0148
+   },
+   {
+    "party": "Shri Bharat M. Shah",
+    "nature": "Other payables / Rent / Remuneration / Dividend Paid",
+    "amount_cr": 2.0148
+   },
+   {
+    "party": "Shri Viraj M. Shah",
+    "nature": "Other payables / Rent / Security Deposit Received / CAM Income / Remuneration / Dividend Paid",
+    "amount_cr": 2.0148
+   },
+   {
+    "party": "Shri Purav H. Shah",
+    "nature": "Other payables / Remuneration / Dividend Paid",
+    "amount_cr": 1.41
+   },
+   {
+    "party": "Shri Rishabh V. Shah",
+    "nature": "Other payables / Remuneration / Dividend Paid",
+    "amount_cr": 1.2756
+   },
+   {
+    "party": "Smt. Anuradha Tendulkar",
+    "nature": "Remuneration",
+    "amount_cr": 0.03
+   },
+   {
+    "party": "Smt. Aruna M. Shah",
+    "nature": "Dividend Paid",
+    "amount_cr": 0.4647
+   },
+   {
+    "party": "Manubhai & Sons Investment Company Private Limited",
+    "nature": "Dividend Paid",
+    "amount_cr": 0.8361
+   },
+   {
+    "party": "Hiren Bros. Investment Company Private Limited",
+    "nature": "Dividend Paid",
+    "amount_cr": 0.8361
+   },
+   {
+    "party": "M C Shah & Sons Investment Company Private Limited",
+    "nature": "Dividend Paid",
+    "amount_cr": 0.8359
+   },
+   {
+    "party": "Smt Sushilaben R Mehta and Sir Kikabhai premchand Cardiac Institute",
+    "nature": "CSR Expenses",
+    "amount_cr": 0.55
+   },
+   {
+    "party": "Shree Saurashtra Dashashrimali Seva Sangh",
+    "nature": "CSR Expenses",
+    "amount_cr": 0.1
+   },
+   {
+    "party": "Shri Deepak Shah",
+    "nature": "Sitting Fees / Director Commission / Professional Fees",
+    "amount_cr": 0.116
+   },
+   {
+    "party": "Shri Mehernosh Currawala",
+    "nature": "Sitting Fees / Director Commission / Dividend Paid",
+    "amount_cr": 0.092
+   },
+   {
+    "party": "Shri Yogen Lathia",
+    "nature": "Sitting Fees / Director Commission / Dividend Paid",
+    "amount_cr": 0.0835
+   },
+   {
+    "party": "Smt. Jasvanti Patel",
+    "nature": "Sitting Fees / Director Commission",
+    "amount_cr": 0.086
+   },
+   {
+    "party": "Shri Rahul Divan",
+    "nature": "Sitting Fees / Director Commission",
+    "amount_cr": 0.116
+   },
+   {
+    "party": "Shri Gurudas Aras",
+    "nature": "Sitting Fees / Director Commission",
+    "amount_cr": 0.09
+   },
+   {
+    "party": "Shri Paras Savla",
+    "nature": "Sitting Fees / Director Commission",
+    "amount_cr": 0.0365
    },
    {
     "party": "Jambavati Project Realty Two LLP",
-    "nature": "Inter-corporate deposit given at 15% interest",
+    "nature": "Inter-corporate deposit (ICD) given for business purpose at 15% interest",
     "amount_cr": 13.75
    },
    {
@@ -952,7 +1176,7 @@
    },
    {
     "party": "Developer group",
-    "nature": "Revenue Share Development Agreement for Dadar land; cost incurred by Company up to 11th December 2025 amounted to Rs 65,404 lakhs; cancellation agreement entered; share of Developer in unsold areas determined and part area handed over while settling monetary claims.",
+    "nature": "Revenue Share Development Agreement for Dadar land; cost incurred by Company up to 11th December 2025 for construction amounted to Rs 65,404 lakhs; cancellation agreement entered pursuant to mediation; share of developer in unsold areas determined and part area handed over while settling monetary claims.",
     "amount_cr": 654.04
    },
    {
@@ -962,13 +1186,13 @@
    },
    {
     "party": "Developer",
-    "nature": "Corporate guarantee for term loans from HDFC Limited, IndusInd Bank, and Union Bank of India.",
+    "nature": "Corporate guarantee for term loans from HDFC Limited and Union Bank of India.",
     "amount_cr": null
    },
    {
-    "party": "Related parties",
-    "nature": "Inter corporate deposits (unsecured borrowings) at 8%-13% interest; long term loans repayable after 31st March 2026.",
-    "amount_cr": null
+    "party": "Mercedes Benz Financial Services Private Ltd (previously Daimler Financial Services India Private Limited)",
+    "nature": "Vehicle loan secured against hypothecation of specified vehicle.",
+    "amount_cr": 0.92
    },
    {
     "party": "Dawn Enterprise",
@@ -1081,34 +1305,19 @@
     "amount_cr": 0.03
    },
    {
-    "party": "Smt Sushilaben R Mehta and Sir Kikabhai premchand Cardiac Institute",
-    "nature": "CSR expenses",
-    "amount_cr": 0.55
-   },
-   {
-    "party": "Shree Saurashtra Dashashrimali Seva Sangh",
-    "nature": "CSR expenses",
-    "amount_cr": 0.1
-   },
-   {
     "party": "Non-executive directors",
     "nature": "Sitting fees",
     "amount_cr": 0.37
    },
    {
     "party": "Non-executive directors",
-    "nature": "Director's commission",
+    "nature": "Director's Commission",
     "amount_cr": 0.25
    },
    {
-    "party": "Key Managerial Personnel (Executive)",
+    "party": "Key Managerial Personnel",
     "nature": "Remuneration",
     "amount_cr": 8.76
-   },
-   {
-    "party": "Key Managerial Personnel (Non-executive)",
-    "nature": "Remuneration (sitting fees & commission)",
-    "amount_cr": 0.65
    },
    {
     "party": "Promoter group",
@@ -1122,90 +1331,111 @@
    }
   ],
   "litigation": [
-   "No significant and material orders passed by regulators, courts or tribunals impacting going concern status and operations",
-   "No pendency of proceedings under Insolvency and Bankruptcy Code, 2016",
-   "No instances of one-time settlement with any bank or financial institution",
+   "During the year under review, no significant and material orders were passed by the regulators or courts or tribunals impacting the going concern status and the Company's operations.",
    "The Company has various pending litigations which include litigation on account of Income Tax, Indirect Taxes, real estate and related activities, FEMA etc.",
-   "Pending income tax disputes for multiple assessment years (2007-08 to 2023-24) with amounts involved ranging from Rs 0.30 lakhs to Rs 483.47 lakhs.",
-   "Pending service tax dispute for FY 2011-12 (Rs 260.08 lakhs).",
-   "Pending central excise duty disputes for FY 1993, 2000-01, 2001-02 (Rs 9.76 lakhs).",
-   "Pending customs duty dispute for FY 2012-13 (Rs 16.21 lakhs).",
-   "Pending GST, penalty and interest dispute for FY 2017-18 (Rs 90.65 lakhs).",
-   "Title deeds of freehold land at Dhamni (Gross Block Rs 31.80 lakhs, Net Block Rs 31.80 lakhs) deposited with bank and not traceable.",
-   "Freehold Land of Dhamni Unit amounting to Rs 31.80 lacs - original title documents deposited with bank for mortgage reported as untraceable; bank informed FIR and newspaper publication completed",
-   "Income tax matters (Rs 15.29 cr)",
-   "GST matters (Rs 0.91 cr)",
-   "Excise, service tax and customs matters (Rs 2.86 cr)",
-   "FEMA (Rs 0.14 cr)",
-   "Labour matters (Rs 1.31 cr)",
+   "Income Tax disputes for Assessment Years 2007-08, 2009-10, 2013-14, 2017-18, 2020-21, 2022-23, 2008-09, 2018-19, 2023-24 pending at various forums",
+   "Service Tax dispute for Financial Year 2011-12 pending at Principal Commissioner of CGST & Excise",
+   "Central Excise Duty disputes for periods 1993, 2000-01, 2001-02 pending at Assistant Commissioner of Central Excise",
+   "Custom Duty dispute for Financial Year 2012-13 pending at Commissioner of Appeals (Customs)",
+   "GST, Penalty and Interest dispute for Financial Year 2017-18 pending under Central Goods and Service Tax Act, 2017",
+   "FIR filed and newspaper publication completed for untraceable title documents of Dhamni Unit land (Rs 31.80 lakhs) deposited with bank for mortgage",
+   "Income tax matters (Rs 1,529.14 lakhs)",
+   "GST matters (Rs 90.65 lakhs)",
+   "Excise, service tax and customs matters (Rs 286.04 lakhs)",
+   "FEMA (Rs 14.00 lakhs)",
+   "Labour matters (Rs 130.65 lakhs)",
    "RERA Act claims",
    "Ex-employee claims in labour court (amount not ascertainable)",
-   "Development agreement disputes with developer",
-   "Pending litigations impact disclosed in Consolidated Financial Statements (Refer Note 56(a))",
-   "Freehold Land of Dhamni Unit amounting to Rs 31.80 lakhs - part of original title documents deposited with bank for mortgage reported untraceable; bank informed FIR and newspaper publication completed.",
-   "Income tax matters: Rs 1,529.14 lakhs",
-   "GST matters: Rs 90.65 lakhs",
-   "Excise, service tax and customs matters: Rs 286.04 lakhs",
-   "FEMA: Rs 14.00 lakhs",
-   "Labour matters: Rs 130.65 lakhs",
-   "Claim against Company under RERA Act",
-   "Claim against the Company by ex employees pending in labour court not acknowledged as debt"
+   "Pending litigations impact disclosed in Consolidated Financial Statements \u2013 Refer Note 56(a)",
+   "Freehold Land of Dhamni Unit amounting to Rs 31.80 lacs - part of original title documents deposited with bank for mortgage reported as untraceable; bank informed FIR and newspaper publication completed.",
+   "Income tax matters: Rs 15.29 crore",
+   "GST matters: Rs 0.91 crore",
+   "Excise, service tax and customs matters: Rs 2.86 crore",
+   "FEMA: Rs 0.14 crore",
+   "Labour matters: Rs 1.31 crore",
+   "Claims by ex-employees pending in labour court (amount not ascertainable)"
+  ],
+  "orders_or_contracts": [
+   {
+    "statement": "Appointed Gaurav Kapoor Ventures to drive leasing and monetisation initiatives for The Ruby commercial property.",
+    "value_cr": null
+   },
+   {
+    "statement": "Strategic investment partnership with Isprava for premium residential and hospitality-led real estate in Alibaug region.",
+    "value_cr": null
+   },
+   {
+    "statement": "Participated in diversified real estate opportunities through 360 ONE WAM Wealth Asset Advisors alongside institutions like Blackstone, Brookfield across Mumbai, Bengaluru, Chennai.",
+    "value_cr": null
+   },
+   {
+    "statement": "During the year, the Holding company has executed a cancellation agreement with the Developer in relation to the determination and settlement of the Developer's revenue share pertaining to the commercial tower developed under the Development Agreement.",
+    "value_cr": null
+   },
+   {
+    "statement": "Revenue Share Development Agreement with Developer group for development of Dadar land, granting rights to develop a Commercial Tower. Cost incurred by Company up to 11th December 2025 amounted to Rs 65,404 lakhs.",
+    "value_cr": 654.04
+   },
+   {
+    "statement": "Cancellation agreement with Developer pursuant to mediation, determining Developer's share in unsold areas and settling monetary claims.",
+    "value_cr": null
+   }
   ],
   "contingent_liabilities": [
    {
-    "nature": "Income Tax and Interest for Assessment Year 2007-08",
+    "nature": "Income Tax and Interest for Assessment Year 2007-08 pending at Commissioner of Income Tax (Appeal)",
     "amount_cr": 3.8898
    },
    {
-    "nature": "Income Tax Penalty for Assessment Year 2009-10",
+    "nature": "Income Tax Penalty for Assessment Year 2009-10 pending at Commissioner of Income Tax (Appeal)",
     "amount_cr": 0.7101
    },
    {
-    "nature": "Income Tax Penalty and Interest for Assessment Year 2013-14",
+    "nature": "Income Tax Penalty and Interest for Assessment Year 2013-14 pending at Commissioner of Income Tax (Appeal)",
     "amount_cr": 0.003
    },
    {
-    "nature": "Income Tax and Interest for Assessment Year 2017-18",
+    "nature": "Income Tax and Interest for Assessment Year 2017-18 pending at Income Tax Officer",
     "amount_cr": 0.427
    },
    {
-    "nature": "Income Tax and Interest for Assessment Year 2020-21",
+    "nature": "Income Tax and Interest for Assessment Year 2020-21 pending at Commissioner of Income Tax (Appeal)",
     "amount_cr": 4.8229
    },
    {
-    "nature": "Income Tax for Assessment Year 2022-23",
+    "nature": "Income Tax for Assessment Year 2022-23 pending at Commissioner of Income Tax (Appeal)",
     "amount_cr": 0.2312
    },
    {
-    "nature": "Income Tax and Interest for Assessment Year 2009-10",
+    "nature": "Income Tax and Interest for Assessment Year 2009-10 pending at Income Tax Officer",
     "amount_cr": 0.0338
    },
    {
-    "nature": "Income Tax and Interest for Assessment Year 2008-09",
+    "nature": "Income Tax and Interest for Assessment Year 2008-09 pending at Income Tax Officer",
     "amount_cr": 0.3564
    },
    {
-    "nature": "Income Tax and Interest for Assessment Year 2018-19",
+    "nature": "Income Tax and Interest for Assessment Year 2018-19 pending at Income Tax Officer",
     "amount_cr": 4.8347
    },
    {
-    "nature": "Income Tax Penalty and Interest for Assessment Year 2023-24",
+    "nature": "Income Tax Penalty and Interest for Assessment Year 2023-24 pending at Income Tax Officer",
     "amount_cr": 0.0804
    },
    {
-    "nature": "Service Tax for Financial Year 2011-12",
+    "nature": "Service Tax for Financial Year 2011-12 pending at Principal Commissioner of CGST & Excise",
     "amount_cr": 2.6008
    },
    {
-    "nature": "Central Excise Duty for Financial Year 1993, 2000-01, 2001-02",
+    "nature": "Central Excise Duty for periods 1st April 1993 to 31st October 1993, 2000-01 and 2001-02 pending at Assistant Commissioner of Central Excise",
     "amount_cr": 0.0976
    },
    {
-    "nature": "Custom Duty for Financial Year 2012-13",
+    "nature": "Custom Duty for Financial Year 2012-13 pending at Commissioner of Appeals (Customs)",
     "amount_cr": 0.1621
    },
    {
-    "nature": "GST, Penalty and Interest for Financial Year 2017-18",
+    "nature": "GST, Penalty and Interest for Financial Year 2017-18 pending at Central Goods and Service Tax Act, 2017",
     "amount_cr": 0.9065
    },
    {
@@ -1225,15 +1455,15 @@
     "amount_cr": 0.14
    },
    {
-    "nature": "Labour matters",
+    "nature": "Claim against Company in Labour Matters",
     "amount_cr": 1.31
    },
    {
-    "nature": "RERA Act claims",
+    "nature": "Claim against Company under RERA Act",
     "amount_cr": null
    },
    {
-    "nature": "Ex-employee claims in labour court (not acknowledged as debt)",
+    "nature": "Claim against the Company by ex employees pending in labour court not acknowledged as debt",
     "amount_cr": null
    },
    {
@@ -1241,22 +1471,8 @@
     "amount_cr": 5.69
    },
    {
-    "nature": "Pending litigations impact disclosed in Consolidated Financial Statements (Refer Note 56(a))",
+    "nature": "Pending litigations impact disclosed in Consolidated Financial Statements",
     "amount_cr": null
-   },
-   {
-    "nature": "Contingent liabilities are possible obligations whose existence will only be confirmed by future events not wholly within the control of the Group, or present obligations where it is not probable that an outflow of resources will be required or the amount cannot be measured with sufficient reliability",
-    "amount_cr": null
-   },
-   {
-    "nature": "Claim against Company in Labour Matters",
-    "amount_cr": 1.31
-   }
-  ],
-  "orders_or_contracts": [
-   {
-    "statement": "During the year, the Holding company has executed a cancellation agreement with the Developer in relation to the determination and settlement of the Developer's revenue share pertaining to the commercial tower developed under the Development Agreement.",
-    "value_cr": null
    }
   ]
  }
