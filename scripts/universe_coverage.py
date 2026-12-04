@@ -16,7 +16,13 @@ def get(url):
         import time; time.sleep(5 * (t + 1))
     return None
 def rows(txt):
-    return [{k.strip(): (v or "").strip() for k, v in r.items() if k} for r in csv.DictReader(io.StringIO(txt))]
+    out = [{k.strip().upper(): (v or "").strip() for k, v in r.items() if k} for r in csv.DictReader(io.StringIO(txt))]
+    print("columns:", list(out[0].keys()) if out else None)
+    return out
+def isin_of(r):
+    for k, v in r.items():
+        if "ISIN" in k: return v
+    return ""
 nse = get("https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv")
 sme = get("https://nsearchives.nseindia.com/emerge/corporates/content/SME_EQUITY_L.csv")
 if not nse or not sme: print("PROBLEM: could not fetch the NSE lists (nse=%s sme=%s)" % (bool(nse), bool(sme))); sys.exit(1)
@@ -28,9 +34,9 @@ def add(i, name, sym, seg):
 nn = ns = 0
 for r in rows(nse):
     ser = r.get("SERIES", "")
-    add(r.get("ISIN NUMBER"), r.get("NAME OF COMPANY"), r.get("SYMBOL"), "NSE mainboard"); nn += 1
+    add(isin_of(r), r.get("NAME OF COMPANY"), r.get("SYMBOL"), "NSE mainboard"); nn += 1
 for r in rows(sme):
-    add(r.get("ISIN NUMBER"), r.get("NAME OF COMPANY"), r.get("SYMBOL"), "NSE SME"); ns += 1
+    add(isin_of(r), r.get("NAME OF COMPANY"), r.get("SYMBOL"), "NSE SME"); ns += 1
 print("NSE mainboard rows", nn, "| NSE SME rows", ns)
 if nn < 1500 or ns < 200: print("PROBLEM: NSE lists look short; refusing"); sys.exit(1)
 mc = json.load(open(os.path.join(S, "mcap", "mcap.json")))
