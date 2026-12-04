@@ -25,6 +25,8 @@ def symbols():
             p("symbol list", idx, r.status_code, len(out) - n0)
         except Exception as e: p("symbol list failed", idx, type(e).__name__)
     return out
+try: SYM2ISIN = json.load(open(os.path.join(store.ROOT, "coverage", "nse_symbol_isin.json")))
+except Exception: SYM2ISIN = {}
 SYMS = symbols()
 # add symbols seen in the concall coverage cache (covers any listing-file gaps)
 try:
@@ -38,6 +40,10 @@ try: done = json.load(open(STATE))
 except Exception: done = {}
 rows = []
 if os.path.exists(DATA): rows = [json.loads(l) for l in open(DATA, encoding="utf-8") if l.strip()]
+REFRESH = (os.environ.get("REFRESH") or "0") == "1"      # 4 Dec: re-list every symbol and add filings we do not hold yet (the store had stopped growing in Nov)
+HAVE = {(r.get("sym"), r.get("xbrl"), r.get("to"), r.get("cons")) for r in rows}
+if REFRESH: done = {}
+N_BEFORE = len(rows)
 def pd(s):
     for f in ("%d-%b-%Y", "%d-%B-%Y"):
         try: return datetime.strptime(s.title() if s.isupper() else s, f)
@@ -66,13 +72,18 @@ for idx, sym, isin in todo:
         if not isinstance(x, dict): continue
         qd = pd(x.get("qe_Date") or "")
         if not qd or qd < QFROM: continue
-        rows.append({"sym": sym, "idx": idx, "isin": isin, "name": x.get("cmName") or x.get("smName"), "to": x.get("qe_Date"), "audited": x.get("audited"), "cons": x.get("consolidated"), "filed": x.get("broadcast_Date"), "ixbrl": x.get("ixbrl"), "xbrl": x.get("xbrl"), "type": x.get("type_Sub") or x.get("type"), "rev": x.get("revised_Date")}); kept += 1
+        _k = (sym, x.get("xbrl"), x.get("qe_Date"), x.get("consolidated"))
+        if _k in HAVE: continue
+        HAVE.add(_k)
+        rows.append({"sym": sym, "idx": idx, "isin": isin or SYM2ISIN.get(sym, ""), "name": x.get("cmName") or x.get("smName"), "to": x.get("qe_Date"), "audited": x.get("audited"), "cons": x.get("consolidated"), "filed": x.get("broadcast_Date"), "ixbrl": x.get("ixbrl"), "xbrl": x.get("xbrl"), "type": x.get("type_Sub") or x.get("type"), "rev": x.get("revised_Date")}); kept += 1
     done[sym] = kept; n += 1
     if n % 100 == 0:
         json.dump(done, open(STATE, "w")); open(DATA, "w", encoding="utf-8").write("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows))
         p("progress", n, "symbols", len(rows), "filings", errs, "errors", f"{(time.time()-T0)/60:.0f} min")
     time.sleep(0.6)
-json.dump(done, open(STATE, "w")); open(DATA, "w", encoding="utf-8").write("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows))
+if len(rows) >= N_BEFORE:
+    json.dump(done, open(STATE, "w")); open(DATA, "w", encoding="utf-8").write("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows))
+else: p("PROBLEM: listing would shrink", N_BEFORE, "->", len(rows), "- not saved")
 import collections
 c = collections.Counter(r["to"] for r in rows)
 p("end: symbols done", len(done), "of", len(SYMS), "| filings kept", len(rows), "| errors", errs, "| with xbrl", sum(1 for r in rows if r["xbrl"] and r["xbrl"] != "None"))

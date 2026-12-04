@@ -1,0 +1,50 @@
+name: results-refresh
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "40 22 * * *"      # 04:10 IST daily: list new NSE integrated filings (equities + SME) and read their numbers (no AI)
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: results-refresh
+  cancel-in-progress: false
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 175
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: List new filings
+        env:
+          DRY: "0"
+          REFRESH: "1"
+          QFROM: "2025-03-31"
+          BUDGET_MIN: "80"
+        run: python scripts/results_if.py
+      - name: Save listing
+        if: always()
+        run: |
+          git config user.name market-content-bot && git config user.email bot@users.noreply.github.com
+          git add store/results_if; git diff --cached --quiet && exit 0
+          git commit -q -m "Results listing refresh"
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep 4; done
+      - name: Read numbers
+        env:
+          DRY: "0"
+          HIST: "results_if"
+          SRC_DIR: "results_if"
+          WORKERS: "4"
+          MAXN: "0"
+          BUDGET_MIN: "70"
+        run: python scripts/results_xbrl.py
+      - name: Save numbers
+        if: always()
+        run: |
+          git add store/results_if; git diff --cached --quiet && exit 0
+          git commit -q -m "Results numbers refresh"
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep 4; done
