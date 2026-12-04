@@ -6,7 +6,7 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 518731,
  "chunks": 13,
- "chunks_ok": 12,
+ "chunks_ok": 13,
  "facts": {
   "business": {
    "description": "GP Eco Solutions India Limited is a vertically integrated renewable energy company delivering comprehensive solutions across manufacturing, distribution and engineering, procurement and construction (EPC). The company manufactures advanced solar inverters and Battery Energy Storage Systems (BESS) under its flagship brand INVERGY at the Dasna Giga Factory.",
@@ -94,12 +94,7 @@
     {
      "name": "INVERGY branded solar inverters (on-grid, hybrid, off-grid)",
      "share_of_revenue_pct": null,
-     "note": "Manufactured by the Company"
-    },
-    {
-     "name": "Turnkey EPC services",
-     "share_of_revenue_pct": null,
-     "note": "Engineering, Procurement and Construction services"
+     "note": "Manufactured at Dasna Giga Factory"
     },
     {
      "name": "Energy-as-a-Service (EaaS) solutions",
@@ -127,14 +122,14 @@
      "note": "Manufacturing capacity being scaled at Dasna Giga factory"
     },
     {
-     "name": "Invergy Electric (LT and HT electrical panels)",
+     "name": "Sunergy SCADA and Energy Management System",
      "share_of_revenue_pct": null,
-     "note": "Next-generation panels under development"
+     "note": "Advanced SCADA and Energy Management System under development"
     },
     {
-     "name": "Sunergy (SCADA and Energy Management System)",
+     "name": "Invergy Electric panels",
      "share_of_revenue_pct": null,
-     "note": "Advanced system under development"
+     "note": "Range of next-generation LT and HT electrical panels under development"
     },
     {
      "name": "Solar plant",
@@ -164,7 +159,7 @@
     {
      "name": "Plant and Machinery",
      "share_of_revenue_pct": null,
-     "note": "15-year useful life"
+     "note": "Asset category with 15-year useful life"
     },
     {
      "name": "Traded goods",
@@ -172,9 +167,29 @@
      "note": "Inventories valued at weighted average cost"
     },
     {
+     "name": "Solar Panels",
+     "share_of_revenue_pct": null,
+     "note": "Authorized distributor for Saatvik and LONGi"
+    },
+    {
+     "name": "Invergy Brand Products",
+     "share_of_revenue_pct": null,
+     "note": "Hybrid solar inverters and lithium ferro phosphate batteries through wholly owned subsidiary Invergy India Private Limited"
+    },
+    {
      "name": "solar plant and its Ancillary products",
      "share_of_revenue_pct": null,
      "note": ""
+    },
+    {
+     "name": "Sale of goods",
+     "share_of_revenue_pct": null,
+     "note": "Revenue from sales of goods is recognised on output basis measured by units delivered, number of transactions etc."
+    },
+    {
+     "name": "Sale of services",
+     "share_of_revenue_pct": null,
+     "note": "Revenue from services is recognized in accordance with the terms of contract when the services are rendered and the related costs are incurred"
     },
     {
      "name": "Solar Inverters (Sungrow)",
@@ -185,11 +200,6 @@
      "name": "Solar Panels (Saatvik, LONGi)",
      "share_of_revenue_pct": null,
      "note": "Authorized distributor for Saatvik and LONGi solar panels"
-    },
-    {
-     "name": "Invergy Brand Products",
-     "share_of_revenue_pct": null,
-     "note": "Hybrid solar inverters and lithium ferro phosphate batteries under Invergy brand through wholly owned subsidiary Invergy India Private Limited"
     }
    ],
    "customers": [
@@ -204,12 +214,13 @@
     "EPC partners",
     "Sub-dealers",
     "B2B customers",
-    "Channel partners and authorised dealers",
+    "Channel partners",
+    "Authorised dealers",
+    "OEM partners",
     "Residential customers",
     "Commercial customers",
     "Industrial customers",
     "Utility-scale customers",
-    "Channel partners",
     "Solar system integrators",
     "Installers",
     "Commercial",
@@ -263,16 +274,20 @@
     {
      "name": "India",
      "share_pct": null
+    },
+    {
+     "name": "North India region",
+     "share_pct": null
     }
    ],
    "plants": [
     {
      "location": "Dasna, Ghaziabad District, Uttar Pradesh",
-     "capacity": "3 GWh BESS manufacturing capacity (Phase 1 operational); Target 5 GWh by FY2028 (Phase 2 targeted completion by September 30, 2026); Built-up area: 4.5 Acres"
+     "capacity": "3 GWh BESS manufacturing capacity (Phase 1 operational); Target 5 GWh by FY2028; Built-up area: 4.5 Acres"
     },
     {
-     "location": "Dasna (Invergy GIGA Factory)",
-     "capacity": "3 GWh Automated Manufacturing Capacity (Target 5 GWh by FY28)"
+     "location": "Dasna Giga Factory",
+     "capacity": "3 GWh Automated Manufacturing Capacity (Target Capacity by FY28: 5 GWh)"
     },
     {
      "location": "Dasna, Uttar Pradesh",
@@ -280,11 +295,11 @@
     },
     {
      "location": "Dasna, Uttar Pradesh",
-     "capacity": "BESS Giga Factory (commissioned during FY26)"
+     "capacity": "BESS Giga Factory (capacity not specified)"
     },
     {
      "location": "Dasna Giga factory",
-     "capacity": "Phase 1 commissioned and commercially operational in Q1 FY27; Phase 2 targeted for September 30, 2026, taking BESS capacity to 3 GWh; further scale-up to 5 GWh targeted by FY28"
+     "capacity": "Phase 1 commissioned and commercially operational in Q1 FY27; Phase 2 targeted for September 30, 2026 taking BESS capacity to 3 GWh; further scale-up to 5 GWh targeted by FY28"
     },
     {
      "location": "B-48, Sector-59, Noida, Gautam Budh Nagar, Uttar Pradesh \u2013 201301",
@@ -312,16 +327,23 @@
     "Residential",
     "Commercial & Industrial",
     "Utility-scale",
+    "Commercial & Industrial (C&I)",
+    "Rooftop",
+    "Ground-mounted",
+    "Hybrid",
+    "Off-grid",
     "Renewable energy",
     "Solar power",
     "Energy storage",
     "EPC projects",
     "Commercial solar",
-    "Residential solar"
+    "Residential solar",
+    "Commercial solar energy",
+    "Residential solar energy"
    ],
    "brands_or_certifications": [
     "INVERGY (flagship brand)",
-    "ISO 9001:2015",
+    "ISO 9001:2015 certified",
     "BIS Certification (progressing across BESS/inverter portfolio)",
     "IEC Certification (certified for INV 350/360 TP inverter; progressing across remaining portfolio)",
     "IP65 / IP67 Protection (on select inverter models)",
@@ -330,16 +352,17 @@
     "SCADA & EMS Integration",
     "INVERGY",
     "IEC Certified (INV 350/360 TP Inverter)",
+    "ISO 9001:2015",
     "Invergy",
     "GPES Solar",
     "GPES Green Projects",
     "Sungrow",
     "BIS certification (partly obtained, partly expected)",
     "IEC certification (partly obtained, partly expected)",
-    "Invergy (own brand)",
     "Authorized distributor for Sungrow",
     "Authorized distributor for Saatvik",
-    "Authorized distributor for LONGi"
+    "Authorized distributor for LONGi",
+    "Invergy (own brand through subsidiary)"
    ]
   },
   "outlook": [
@@ -348,7 +371,7 @@
     "period": "FY2026\u201327"
    },
    {
-    "statement": "The management remains confident that the phased commissioning of the Dasna Giga Factory will unlock the next wave of scale, profitability and value creation.",
+    "statement": "Planned scale-up to 5 GWh by FY2027\u201328, reinforcing GP Eco Solutions' long-term manufacturing vision.",
     "period": "FY2027\u201328"
    },
    {
@@ -360,39 +383,23 @@
     "period": "Going forward"
    },
    {
-    "statement": "GPES Green continues to strengthen its execution portfolio through an expanding pipeline of utility-scale, C&I and government-backed renewable energy projects.",
-    "period": "Upcoming"
-   },
-   {
     "statement": "As GP Eco Solutions expands, we remain steadfast in refining our CSR framework\u2014curating high-impact programs that reflect our core ethos while directly advancing India's broader social, environmental, and national development goals.",
     "period": "Going forward"
+   },
+   {
+    "statement": "GPES Green continues to strengthen its execution portfolio through an expanding pipeline of utility-scale, C&I and government-backed renewable energy projects.",
+    "period": "Upcoming"
    },
    {
     "statement": "The Board believes that the Company's diversified business model, expanding manufacturing capabilities, growing project portfolio and continued focus on innovation, operational excellence and sustainable growth provide a strong foundation for long-term value creation and position the Company to capitalise on the opportunities arising from India's accelerating transition towards clean and renewable energy.",
     "period": "Long-term"
    },
    {
-    "statement": "The Company remains committed to adopting sustainable and energy-efficient business practices and will continue to explore opportunities for further improving energy conservation across its operations.",
-    "period": "ongoing"
-   },
-   {
-    "statement": "The Company remains committed to fostering diversity and inclusion across its leadership structure and will continue to strengthen these principles at the Board level in line with evolving governance standards and business requirements.",
-    "period": "ongoing"
-   },
-   {
-    "statement": "Your Directors look forward to the continued support and cooperation of all stakeholders as the Company progresses towards achieving its long-term objectives and sustainable growth.",
-    "period": "ongoing"
-   },
-   {
     "statement": "RBI has projected FY 2026-27 growth to moderate to 6.6%, citing downside risks from the Middle East geopolitical crisis and the possibility of a below-normal monsoon; the Economic Survey 2025-26 offered a slightly wider official band of 6.8%\u20137.2% for FY27.",
     "period": "FY 2026-27"
    },
    {
-    "statement": "Global solar photovoltaic (PV) market was valued at USD 196.94 billion in 2025 and is estimated to reach USD 216.04 billion in 2026, growing toward approximately USD 484.85 billion by 2035 \u2014 a CAGR of 9.43% over 2026\u20132035.",
-    "period": "2026-2035"
-   },
-   {
-    "statement": "India's solar power market continues to undergo significant transformation, supported by a dynamic policy environment and a maturing investment landscape. The acceleration of solar investment \u2014 particularly in utility-scale and rooftop segments \u2014 has been catalysed by competitive panel pricing, improved access to financing, and rising electricity demand.",
+    "statement": "India's solar power market continues to undergo significant transformation supported by dynamic policy environment and maturing investment landscape; acceleration of solar investment particularly in utility-scale and rooftop segments catalysed by competitive panel pricing, improved access to financing, and rising electricity demand.",
     "period": "Ongoing"
    },
    {
@@ -404,15 +411,31 @@
     "period": "Ongoing"
    },
    {
+    "statement": "Continuing to invest in manufacturing capacity for solar inverters and BESS in line with rising demand for sustainable energy technologies",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "Certification progress (BIS and IEC) intended to unlock discom, government and institutional-financing-backed project opportunities",
+    "period": "As of June 2026 call"
+   },
+   {
+    "statement": "Company continues to develop Sunergy SCADA and Energy Management System, and Invergy Electric panels, moving toward more customised, comprehensive energy management solutions",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "Company continues to expand regional partnerships into Southern India and international markets, alongside advancing sustainability agenda through carbon credit policy development and energy-efficient, locally-sourced manufacturing practices",
+    "period": "Ongoing"
+   },
+   {
     "statement": "Previously stated 1.2 GW TopCon solar-module and 3 GW PV solar-cell manufacturing plans, described in FY25/H1 FY26 materials as deferred to FY27/28, were described by promoter/director Mr. Astik Mani Tripathi on the June 2026 call as \"dropped\u2026 as of now,\" in favour of remaining focused on BESS, inverters and EPC",
-    "period": "Current"
+    "period": "As of June 2026 call"
    }
   ],
   "capex_plans": [
    {
-    "item": "Phase II of INVERGY Giga Factory expansion to 3 GWh capacity",
+    "item": "Phase II of INVERGY Giga Factory completion, expanding manufacturing capacity to 3 GWh",
     "amount_cr": null,
-    "timeline": "Targeted completion by September 30, 2026"
+    "timeline": "Targeted for completion by September 30, 2026"
    },
    {
     "item": "Scale-up to 5 GWh manufacturing capacity",
@@ -420,9 +443,9 @@
     "timeline": "FY2027\u201328"
    },
    {
-    "item": "Invergy GIGA Factory capacity expansion",
+    "item": "Dasna Giga Factory capacity expansion",
     "amount_cr": null,
-    "timeline": "Target 5 GWh by FY28"
+    "timeline": "Target Capacity by FY28: 5 GWh"
    },
    {
     "item": "BESS Giga Factory at Dasna, Uttar Pradesh",
@@ -430,14 +453,14 @@
     "timeline": "Commissioned during FY2025-26"
    },
    {
-    "item": "Installation and upgradation of energy-efficient lighting systems and equipment",
+    "item": "installation and upgradation of energy-efficient lighting systems and equipment",
     "amount_cr": null,
-    "timeline": "Financial year 2025-26"
+    "timeline": "financial year 2025-26"
    },
    {
-    "item": "BESS Giga Factory at Dasna, Uttar Pradesh",
+    "item": "Dasna Giga Factory for BESS manufacturing",
     "amount_cr": null,
-    "timeline": "Commissioned during FY26"
+    "timeline": "Commissioned during FY2025-26"
    },
    {
     "item": "Dasna Giga factory Phase 2",
@@ -447,22 +470,12 @@
    {
     "item": "Dasna Giga factory further scale-up",
     "amount_cr": null,
-    "timeline": "5 GWh targeted by FY28"
+    "timeline": "Targeted 5 GWh by FY28"
    },
    {
-    "item": "Warehousing infrastructure",
-    "amount_cr": null,
-    "timeline": "Ongoing"
-   },
-   {
-    "item": "Manufacturing capacity for solar inverters and BESS",
-    "amount_cr": null,
-    "timeline": "Ongoing"
-   },
-   {
-    "item": "Capital Work In Progress",
-    "amount_cr": 8.13,
-    "timeline": "FY 2025-26"
+    "item": "Preferential issue proceeds for scaling Dasna Giga factory and EPC and manufacturing order book",
+    "amount_cr": 123.76,
+    "timeline": "Approved May 28, 2026, subject to shareholder approval"
    }
   ],
   "subsidiaries": [
@@ -474,7 +487,7 @@
    {
     "name": "AN3 Techno Power Limited (FuelON)",
     "holding_pct": 51,
-    "business": "Lithium-ion battery and energy storage solutions; provides lithium-based battery technology for INVERGY manufacturing"
+    "business": "Provides lithium-based battery technology and energy storage solutions for INVERGY manufacturing"
    },
    {
     "name": "AN3 TECHNO POWER LIMITED",
@@ -487,9 +500,9 @@
     "business": "Dedicated EPC arm of GP Eco Solutions India Limited, established in February 2024"
    },
    {
-    "name": "INVERGY (brand/manufacturing entity)",
+    "name": "INVERGY (GPES Solar)",
     "holding_pct": null,
-    "business": "Manufactures advanced solar inverters and lithium-based smart energy solutions; forms the manufacturing backbone of the Group"
+    "business": "Flagship brand for manufacturing advanced solar inverters and lithium-based smart energy solutions"
    },
    {
     "name": "Invergy India Private Limited",
@@ -497,152 +510,152 @@
     "business": "Flagship subsidiary; manufacturing of solar inverters and BESS; turnover Rs 129.61 Crore, PBT Rs 10.55 Crore, PAT Rs 7.89 Crore in FY2025-26"
    },
    {
-    "name": "Invergy Medicare Private Limited",
-    "holding_pct": 100,
-    "business": "Turnover Rs 1.55 Crore, PBT Rs 43.19 Lakh, PAT Rs 32.31 Lakh in FY2025-26"
-   },
-   {
     "name": "GPES Green Projects Private Limited",
     "holding_pct": null,
-    "business": "EPC/project execution; turnover Rs 66.05 Crore, PBT Rs 4.12 Crore, PAT Rs 3.13 Crore in FY2025-26; Material Subsidiary"
+    "business": "Renewable energy project execution; turnover Rs 66.05 Crore, PBT Rs 4.12 Crore, PAT Rs 3.13 Crore in FY2025-26"
+   },
+   {
+    "name": "Invergy Medicare Private Limited",
+    "holding_pct": null,
+    "business": "Healthcare/medicare operations; turnover Rs 1.55 Crore, PBT Rs 43.19 Lakh, PAT Rs 32.31 Lakh in FY2025-26"
    },
    {
     "name": "AN3 Techno Power Limited",
     "holding_pct": null,
-    "business": "Turnover Rs 9.71 Crore, PBT Rs 57.72 Lakh, PAT Rs 2.95 Crore in FY2025-26"
+    "business": "Technology/power operations; turnover Rs 9.71 Crore, PBT Rs 57.72 Lakh, PAT Rs 2.95 Crore in FY2025-26"
    },
    {
     "name": "GPES Solar 1 Private Limited",
-    "holding_pct": 100,
-    "business": "Project-specific activities"
+    "holding_pct": null,
+    "business": "Solar project SPV"
    },
    {
     "name": "GPES Solar 2 Private Limited",
-    "holding_pct": 100,
-    "business": "Project-specific activities"
+    "holding_pct": null,
+    "business": "Solar project SPV"
    },
    {
     "name": "GPES Solar 3 Private Limited",
-    "holding_pct": 100,
-    "business": "Project-specific activities"
+    "holding_pct": null,
+    "business": "Solar project SPV"
    },
    {
     "name": "GPES Solar 4 Private Limited",
-    "holding_pct": 100,
-    "business": "Project-specific activities"
+    "holding_pct": null,
+    "business": "Solar project SPV"
    },
    {
     "name": "GPES Solar 5 Private Limited",
-    "holding_pct": 100,
-    "business": "Project-specific activities"
+    "holding_pct": null,
+    "business": "Solar project SPV"
    },
    {
     "name": "GPES Solar 6 Private Limited",
     "holding_pct": null,
-    "business": "Project-specific activities"
+    "business": "Solar project SPV"
    },
    {
     "name": "GPES Solar 7 Private Limited",
     "holding_pct": null,
-    "business": "Project-specific activities"
+    "business": "Solar project SPV"
    },
    {
     "name": "GPES Solar 8 Private Limited",
     "holding_pct": null,
-    "business": "Project-specific activities"
+    "business": "Solar project SPV"
    },
    {
     "name": "GPES Solar 9 Private Limited",
-    "holding_pct": 100,
-    "business": "Project-specific activities"
+    "holding_pct": null,
+    "business": "Solar project SPV"
    },
    {
     "name": "GPES Solar 10 Private Limited",
-    "holding_pct": 100,
-    "business": "Project-specific activities"
+    "holding_pct": null,
+    "business": "Solar project SPV"
    },
    {
     "name": "INVERGY INDIA PRIVATE LIMITED",
     "holding_pct": 100.0,
-    "business": "Wholly Owned Subsidiary"
+    "business": "Wholly owned subsidiary"
    },
    {
     "name": "GPES GREEN PROJECTS PRIVATE LIMITED",
     "holding_pct": 51.0,
-    "business": "Subsidiary"
+    "business": "Majority-owned subsidiary"
    },
    {
     "name": "AN3 TECHNO POWER LIMITED",
     "holding_pct": 51.0,
-    "business": "Subsidiary"
+    "business": "Majority-owned subsidiary"
    },
    {
     "name": "INVERGY MEDICARE PRIVATE LIMITED",
     "holding_pct": 100.0,
-    "business": "Wholly Owned Subsidiary"
+    "business": "Wholly owned subsidiary"
    },
    {
     "name": "GPES SOLAR 1 PRIVATE LIMITED",
     "holding_pct": 100.0,
-    "business": "Wholly Owned Subsidiary"
+    "business": "Wholly owned subsidiary"
    },
    {
     "name": "GPES SOLAR 2 PRIVATE LIMITED",
     "holding_pct": 100.0,
-    "business": "Wholly Owned Subsidiary"
+    "business": "Wholly owned subsidiary"
    },
    {
     "name": "GPES SOLAR 3 PRIVATE LIMITED",
     "holding_pct": 100.0,
-    "business": "Wholly Owned Subsidiary"
+    "business": "Wholly owned subsidiary"
    },
    {
     "name": "GPES SOLAR 4 PRIVATE LIMITED",
     "holding_pct": 100.0,
-    "business": "Wholly Owned Subsidiary"
+    "business": "Wholly owned subsidiary"
    },
    {
     "name": "GPES SOLAR 5 PRIVATE LIMITED",
     "holding_pct": 100.0,
-    "business": "Wholly Owned Subsidiary"
+    "business": "Wholly owned subsidiary"
    },
    {
     "name": "GPES SOLAR 6 PRIVATE LIMITED",
     "holding_pct": 51.0,
-    "business": "Subsidiary"
+    "business": "Majority-owned subsidiary"
    },
    {
     "name": "GPES SOLAR 7 PRIVATE LIMITED",
     "holding_pct": 51.0,
-    "business": "Subsidiary"
+    "business": "Majority-owned subsidiary"
    },
    {
     "name": "GPES SOLAR 8 PRIVATE LIMITED",
     "holding_pct": 51.0,
-    "business": "Subsidiary"
+    "business": "Majority-owned subsidiary"
    },
    {
     "name": "GPES SOLAR 9 PRIVATE LIMITED",
     "holding_pct": 100.0,
-    "business": "Wholly Owned Subsidiary"
+    "business": "Wholly owned subsidiary"
    },
    {
     "name": "GPES SOLAR 10 PRIVATE LIMITED",
     "holding_pct": 100.0,
-    "business": "Wholly Owned Subsidiary"
+    "business": "Wholly owned subsidiary"
    },
    {
-    "name": "Subsidiary",
+    "name": "Wholly-owned subsidiaries",
+    "holding_pct": 100,
+    "business": "Investments in equity shares of Rs 2146.73 Lakhs and loans of Rs 777.18 Lakhs as at March 31, 2026"
+   },
+   {
+    "name": "Subsidiaries",
     "holding_pct": null,
-    "business": ""
+    "business": "Loans given of Rs 170.91 Lakhs as at March 31, 2026"
    },
    {
     "name": "Invergy Medicare Private Limited",
-    "holding_pct": null,
-    "business": ""
-   },
-   {
-    "name": "14 subsidiaries",
     "holding_pct": null,
     "business": ""
    },
@@ -654,7 +667,7 @@
    {
     "name": "Invergy India Private Limited",
     "holding_pct": null,
-    "business": "Wholly Owned Subsidiary - sells hybrid solar inverters and lithium ferro phosphate batteries under Invergy brand, OEM manufacturing for Hybrid and LFP products"
+    "business": "Wholly Owned Subsidiary - OEM manufacturing for Hybrid and LFP products under Invergy brand"
    },
    {
     "name": "Invergy Medicare Private Limited",
@@ -715,154 +728,39 @@
     "name": "GPES Solar 10 Private Limited",
     "holding_pct": null,
     "business": "Wholly Owned Subsidiary"
-   }
-  ],
-  "borrowings": [
-   {
-    "lender_or_type": "Preferential issue (May 2026)",
-    "amount_cr": 121.79,
-    "note": "Earmarked for working capital to support the scale-up"
    },
    {
-    "lender_or_type": "Prior preferential issue (June 2025)",
-    "amount_cr": 8.352,
-    "note": "Fully utilised toward working capital and corporate expenses"
+    "name": "14 subsidiaries",
+    "holding_pct": null,
+    "business": ""
    },
    {
-    "lender_or_type": "Combined long-term and short-term borrowings",
-    "amount_cr": 108.9691,
-    "note": "Increased from Rs 33.0857 crore to support working capital and continued investment in manufacturing capacity"
+    "name": "Invergy India Private Limited",
+    "holding_pct": null,
+    "business": "Wholly Owned Subsidiary - sells hybrid solar inverters and lithium ferro phosphate batteries under Invergy brand, deals in OEM manufacturing for Hybrid and LFP products"
    },
    {
-    "lender_or_type": "Banks or financial institutions",
-    "amount_cr": 42,
-    "note": "Working capital limits sanctioned in aggregate during the year on the basis of security of current assets"
-   },
-   {
-    "lender_or_type": "Term loans",
-    "amount_cr": null,
-    "note": "Term loan availed by the Company were applied for the purposes for which the loans were obtained"
-   },
-   {
-    "lender_or_type": "Long term Borrowings",
-    "amount_cr": 16.8341,
-    "note": "As at March 31, 2026"
-   },
-   {
-    "lender_or_type": "Short Term Borrowings",
-    "amount_cr": 40.7135,
-    "note": "As at March 31, 2026"
-   },
-   {
-    "lender_or_type": "SBI - Cash Credit",
-    "amount_cr": 12.5,
-    "note": "Repayable on demand, interest at External Benchmark Rate + 1.25% p.a., secured by hypothecation of current assets, fixed assets, equitable mortgage of factory land & building, fixed deposit of Rs. 0.54 cr, and personal guarantees of promoters"
-   },
-   {
-    "lender_or_type": "IndusInd Bank - Cash Credit",
-    "amount_cr": 6.0,
-    "note": "Repayable on demand, interest at Repo-rate + 3.40% p.a., secured by pari-passu charge on current and fixed assets, equitable mortgage of residential properties at Sector 33, Noida, fixed deposits, and personal guarantees of promoters"
-   },
-   {
-    "lender_or_type": "HDFC Bank - OD Facility",
-    "amount_cr": 3.0,
-    "note": "Secured by hypothecation of stock, book debts, fixed deposits, equitable mortgage of industrial property at Dasna Industrial Area, Ghaziabad (owned by Invergy Medicare Private Limited), and personal guarantees of promoters and Pradeep Kumar Pandey"
-   },
-   {
-    "lender_or_type": "Satin Finserv Limited - Business Loan",
-    "amount_cr": 7.5,
-    "note": "Interest at 16.50% p.a., secured by lien on fixed deposit of 75 lakhs, pledge of shares of promoter Mrs. Anju Pandey with 2.5x security cover, and personal guarantees of promoters and Pradeep Kumar Pandey"
-   },
-   {
-    "lender_or_type": "Rajasthan Securities Pvt Ltd - Term Loan",
-    "amount_cr": 10.0,
-    "note": "Interest at 16.00% p.a., secured by pledge of shares of promoter Mrs. Anju Pandey with 2.5x security cover, and personal guarantees of promoters"
-   },
-   {
-    "lender_or_type": "AU Small Finance Bank - Term Loan (Jhalawar Project under PM Kusum Yojna)",
-    "amount_cr": 9.16,
-    "note": "Interest at 9.75% p.a., secured by first & exclusive charge on Jhalawar project, and personal guarantees of promoters"
-   },
-   {
-    "lender_or_type": "Tata Capital Ltd - Business Loan",
-    "amount_cr": 0.2914,
-    "note": "Interest at 11.95% p.a., secured by exclusive mortgage on commercial property at DLF Corporate Greens, Sector 74A, Gurgaon (in name of Deepak Pandey), and personal guarantees of promoters"
-   },
-   {
-    "lender_or_type": "Long term Borrowings",
-    "amount_cr": 43.1821,
-    "note": "As at March 31, 2026"
-   },
-   {
-    "lender_or_type": "Short Term Borrowings",
-    "amount_cr": 65.787,
-    "note": "As at March 31, 2026"
-   },
-   {
-    "lender_or_type": "Secured Loan - From Banks",
-    "amount_cr": 25.42,
-    "note": "Long Term Borrowings as at 31.03.2026"
-   },
-   {
-    "lender_or_type": "Secured Loan - From Others",
-    "amount_cr": 18.39,
-    "note": "Long Term Borrowings as at 31.03.2026"
-   },
-   {
-    "lender_or_type": "Unsecured Loan - From Banks",
-    "amount_cr": 2.97,
-    "note": "Long Term Borrowings as at 31.03.2026"
-   },
-   {
-    "lender_or_type": "Unsecured Loan - From Others",
-    "amount_cr": 8.58,
-    "note": "Long Term Borrowings as at 31.03.2026"
-   },
-   {
-    "lender_or_type": "Secured Bank overdraft/Cash Credit - From Banks",
-    "amount_cr": 28.39,
-    "note": "Short Term Borrowings as at 31.03.2026"
-   },
-   {
-    "lender_or_type": "Secured Bank overdraft/Cash Credit - From Others",
-    "amount_cr": 23.33,
-    "note": "Short Term Borrowings as at 31.03.2026"
-   },
-   {
-    "lender_or_type": "Unsecured Loan - From Others",
-    "amount_cr": 1.91,
-    "note": "Short Term Borrowings as at 31.03.2026"
-   },
-   {
-    "lender_or_type": "Cash Credit",
-    "amount_cr": null,
-    "note": "Interest on Cash Credit: Rs 392.04 lakh for current period"
-   },
-   {
-    "lender_or_type": "Car Loan",
-    "amount_cr": null,
-    "note": "Interest on Car Loan: Rs 31.18 lakh for current period"
-   },
-   {
-    "lender_or_type": "Business Loan",
-    "amount_cr": null,
-    "note": "Interest on Business Loan: Rs 190.67 lakh for current period"
+    "name": "GPES Green Projects private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary"
    }
   ],
   "auditor": {
    "name": "Mr. Naveen Kumar Mittal",
-   "opinion": "The audit report issued by them is free from any qualification, reservation, adverse remark, disclaimer of opinion or emphasis of matter requiring any comments or explanation from the Board.",
+   "opinion": "audit report issued by them is free from any qualification, reservation, adverse remark, disclaimer of opinion or emphasis of matter requiring any comments or explanation from the Board",
    "qualifications_or_emphasis": [
-    "Some instances of delays in filing returns (Secretarial Audit)",
+    "Some instances of delays in filing returns during the period under review",
     "No emphasis of matter raised (stated as \"Nil\" in both audit reports)",
     "No going-concern qualification",
-    "Monthly returns or statements filed by the company with banks and financial institutions for working capital limits were not made available for review, therefore unable to express opinion on same",
-    "Internal financial controls need more strong ERP system for recovery from debtors and stock management",
-    "Internal financial controls need more effectiveness",
+    "Slight delay in Income Tax and Provident Fund statutory dues deposits",
+    "Monthly returns/statements for working capital limits not made available for auditor review",
+    "Internal financial controls over financial reporting need more strong ERP system for recovery from debtors and stock management or internal financial controls system over financial reporting were operating and need more effectiveness as at 31st March 2026",
     "Company has, in all material respects and as per the size of the company, needs more strong ERP system for recovery from debtors and stock management or internal financial controls system over financial reporting were operating and need more effectiveness as at 31st March 2026"
    ],
    "key_audit_matters": [
-    "Impairment assessment of Company's investments in and loans to subsidiaries and associates: As at March 31, 2026, the Company's carrying value of investments in subsidiaries (equity shares) is \u20b92146.73 Lakhs, and \u20b9777.18 Lakhs loans given to wholly-owned subsidiaries and \u20b9170.91 Lakhs loans given to subsidiaries. Under AS 13, long term investments are carried at cost unless there is a decline, other than temporary, in their value; under AS 28, assets are tested for impairment when indicators exist and recoverable amount is the higher of net selling price and value-in-use. Management has concluded that no impairment is required as at 31 March 2026.",
+    "Impairment assessment of Company's investments in and loans to subsidiaries and associates: As at March 31, 2026, carrying value of investments in subsidiaries (equity shares) is Rs 2146.73 Lakhs, and Rs 777.18 Lakhs loans given to wholly-owned subsidiaries and Rs 170.91 Lakhs loans given to subsidiaries. Management concluded no impairment required as at March 31, 2026",
+    "Revenue Recognition for EPC contracts",
+    "Capitalization of ongoing renewable projects",
     "Capitalization of Property, Plant and Equipment and Capital Work-in-Progress"
    ]
   },
@@ -873,16 +771,16 @@
     "Mr. Pavitra Khandelwal appointed as Non-Executive Director w.e.f. 12/05/2025",
     "Mr. Kuljit Singh Popli ceased as Non-Executive Director due to demise on 18/04/2025",
     "Mr. Tushar Kansal ceased as Non-Executive Independent Director (resignation) w.e.f. 01/08/2025",
-    "Mr. Akhilesh Kumar Jain resigned as Independent Director w.e.f. 12/08/2026",
-    "Mrs. Neha Garg resigned as CFO w.e.f. 31/07/2026; Mr. Vikash Kumar Misra appointed as CFO",
+    "Mr. Akhilesh Kumar Jain resigned as Independent Director w.e.f. August 12, 2026",
+    "Mrs. Neha Garg resigned as CFO w.e.f. July 31, 2026; Mr. Vikash Kumar Misra appointed as CFO",
     "Mrs. Anju Pandey redesignated from Whole-Time Director to Non-Executive Director",
     "Mr. Pavitra Khandelwal appointed as Whole-Time Director (subject to shareholder approval)",
     "Changes in the composition of the Board of Directors that took place during the period under review were carried out in compliance with the provisions of the Act",
     "Mr. Pradeep Kumar Pandey (DIN: 09558317) retires by rotation and offers himself for re-appointment",
     "Mr. Pavitra Khandelvwal (DIN: 08764693) retires by rotation and offers himself for re-appointment",
-    "Change in designation of Mr. Pavitra Khandelvwal (DIN: 08764693) from Director (Non-Executive, Non-Independent) to Whole-time Director for a period of 5 years with effect from August 13, 2026, subject to approval of Members."
+    "Change in designation of Mr. Pavitra Khandelvwal (DIN: 08764693) from Director (Non-Executive, Non-Independent) to Whole-time Director for a period of 5 years with effect from August 13, 2026, approved by Board on August 12, 2026, subject to member approval."
    ],
-   "auditor_change": "The Members of the Company, at their Annual General Meeting held on September 30, 2025, approved the appointment of the Statutory Auditor of the Company, in accordance with the provisions of Section 139 of the Companies Act, 2013.",
+   "auditor_change": "There has not been a resignation of the previous statutory auditors during the year.",
    "promoter_holding_pct": 60.89,
    "top_shareholders": [
     {
@@ -900,6 +798,10 @@
     {
      "name": "Other Shareholders",
      "pct": 39.11
+    },
+    {
+     "name": "Mr. Pradeep Kumar Pandey",
+     "pct": null
     }
    ]
   },
@@ -946,12 +848,12 @@
      "role": "Director"
     },
     {
-     "name": "Prasoon Chaudhary",
-     "role": "Director - INVERGY & GPES Green Projects"
-    },
-    {
      "name": "Pavitra Khandelwal",
      "role": "Director"
+    },
+    {
+     "name": "Prasoon Chaudhary",
+     "role": "Director - INVERGY & GPES Green Projects, Managing Director"
     },
     {
      "name": "Neha Garg",
@@ -971,7 +873,7 @@
     },
     {
      "name": "Prashant Shukla",
-     "role": "Head- Marketing / General Manager - Strategic Marketing & Communication"
+     "role": "Head- Marketing, General Manager - Strategic Marketing & Communication"
     },
     {
      "name": "Amit Kumar Singh",
@@ -999,11 +901,11 @@
     },
     {
      "name": "Mrs. Neha Garg",
-     "role": "Chief Financial Officer (resigned w.e.f. 31/07/2026)"
+     "role": "Chief Financial Officer (resigned w.e.f. July 31, 2026)"
     },
     {
      "name": "Mr. Vikash Kumar Misra",
-     "role": "Chief Financial Officer (appointed w.e.f. 31/07/2026)"
+     "role": "Chief Financial Officer (appointed w.e.f. July 31, 2026)"
     },
     {
      "name": "Mrs. Tanushree",
@@ -1027,7 +929,7 @@
     },
     {
      "name": "Astik Mani Tripathi",
-     "role": "Non-Executive Director, Member of Nomination and Remuneration Committee, CSR Committee, Chairman of Stakeholders Relationship Committee, Member of Executive Board Committee"
+     "role": "Non-Executive Director, Member of Nomination and Remuneration Committee, Member of CSR Committee, Chairman of Stakeholders Relationship Committee, Member of Executive Board Committee"
     },
     {
      "name": "Akhilesh Kumar Jain",
@@ -1035,7 +937,7 @@
     },
     {
      "name": "Deepak Pandey",
-     "role": "Non-Executive Independent Director, Member of CSR Committee, Chairman of Executive Board Committee"
+     "role": "Non-Executive Independent Director, Member of CSR Committee, Member of Stakeholders Relationship Committee, Chairman of Executive Board Committee"
     },
     {
      "name": "Rajeev Ranjan",
@@ -1050,16 +952,24 @@
      "role": "CFO"
     },
     {
-     "name": "Pavitra Khandelwal",
+     "name": "Pavitra Khandelvwal",
      "role": "CS"
     },
     {
      "name": "Akhilesh Kumar Jain",
-     "role": ""
+     "role": "Director"
     },
     {
      "name": "Pradeep Kumar Pandey",
-     "role": ""
+     "role": "Director"
+    },
+    {
+     "name": "Upendra Nath Tripathi",
+     "role": "Non-Executive Independent Director, Chairman of CSR Committee"
+    },
+    {
+     "name": "Astik Mani Tripathi",
+     "role": "Non-Executive Director, Member of CSR Committee"
     },
     {
      "name": "Mr. Astik Mani Tripathi",
@@ -1110,6 +1020,18 @@
      "role": "Whole-time Director (Executive Director)"
     },
     {
+     "name": "Mr. Pradeep Kumar Pandey",
+     "role": "Director"
+    },
+    {
+     "name": "Mrs. Anju Pandey",
+     "role": "Director & Promoter"
+    },
+    {
+     "name": "Mr. Deepak Pandey",
+     "role": "Managing Director & Promoter"
+    },
+    {
      "name": "CS Naveen Shree Pandey",
      "role": "Scrutinizer (Company Secretary in Practice)"
     }
@@ -1117,66 +1039,66 @@
    "employees": 223
   },
   "other_notable": [
-   "Successfully listed on NSE Emerge (June 2024)",
-   "Inverters supplied to date: 90+ MW (+125% YoY)",
-   "Batteries supplied to date: 50+ MWh",
+   "Successfully listed on NSE Emerge in June 2024",
    "Manufacturing's share of consolidated revenue increased from 17% in FY25 to 31% in FY26",
-   "Revenue from Operations FY2025\u201326: \u20b9414.38 crore (+68.15% YoY)",
-   "Profit Before Tax FY2025\u201326: \u20b953.96 crore (+283% YoY)",
-   "Profit After Tax FY2025\u201326: \u20b940.12 crore (+287% YoY)",
-   "EBITDA FY2025\u201326: \u20b962.59 crore (+271% YoY)",
-   "EBITDA margin FY2025\u201326: 14.98% (vs ~6.8% in FY25)",
-   "Earnings Per Share: \u20b933.91",
-   "14+ states covered, 350+ cities, 40+ channel partners",
+   "Revenue from Operations: Rs 414.38 crore (+68.15% YoY)",
+   "Profit Before Tax: Rs 53.96 crore (+283% YoY)",
+   "Profit After Tax: Rs 40.12 crore (+287% YoY)",
+   "EBITDA: Rs 62.59 crore (+271% YoY), EBITDA margin expanded from ~6.8% to 14.98%",
+   "Inverters supplied: 90+ MW (+125% YoY)",
+   "Batteries supplied: 50+ MWh",
+   "Preferential issue of Rs 121.79 crore in May 2026 earmarked for working capital to support scale-up",
+   "Prior preferential issue of Rs 8.352 crore (835.20 lakh) in June 2025 fully utilised toward working capital and corporate expenses",
+   "Operations span 14+ states, 350+ cities, 40+ channel partners",
    "15+ years operating experience since incorporation",
-   "Quality testing regime includes station-level traceability, in-line testing, real-time monitoring, SCADA & EMS integration",
+   "Quality testing includes station-level traceability, in-line testing, real-time monitoring, SCADA and EMS integration",
    "Warranty commitments: 8-year on inverters and 10-year on BESS across select product portfolios",
-   "CSR Spend FY2025-26: 18.90 Lakh (Implementing Agency: Respect India)",
+   "CSR Spend FY2025-26: 18.90 Lakh",
+   "CSR Implementing Agency: Respect India",
+   "CSR Focus Areas: Preventive Healthcare, Community Development, Cultural & Social Initiatives, Gender Equality & Inclusion, Community Outreach",
    "Logistics & Operations FY2025-26: Orders Processed 3350+, Shipments Dispatched 3130+, Dispatch Accuracy 99.99%, On-Time Delivery 98.5%, Inventory Accuracy 98.5%, Average Dispatch Time 2-3 days, Warehouse Capacity Utilization 90%, Vendor Partners Managed 30+, States Served PAN India, Distribution Partners Supported 40+, Customer Deliveries Completed 3130+, Average Invoice Processing Time 12-24 hours, Invoice Accuracy 99.99%",
-   "Marketing FY2025-26: Campaign Reach 5 Cr+, Video Views 3.5 Cr+, 150 Campaign Exposure Points, 38+ Target Cities Covered, 1200+ Marketing Leads Generated, 10 Major Renewable Energy Exhibitions, 1000+ Business Interactions, LinkedIn/Instagram/Facebook follower growth",
-   "Service FY2025-26: Service Team Strength 21, Repairs Completed 601 (Hybrid Inverter 298, On-Grid 265, OGH 38), Goodwill Replacements 299, Technical Support Engineers 11, Customer Support Executives 4, Repair Team Members 4",
-   "Procurement Principles: Quality First, Assured Availability, Responsive Supply Chain, Strategic Brand Alignment, Value-Driven Sourcing",
+   "Service Team Strength: 21, Repairs Completed: 601 (Hybrid Inverter: 298, On-Grid Inverter: 265, OGH Inverter: 38), Goodwill Replacements: 299, Technical Support Engineers: 11, Customer Support Executives: 4, Repair Team Members: 4",
+   "Marketing Performance FY2025-26: Campaign Reach 5 Cr+, Video Views 3.5 Cr+, 150 Campaign Exposure Points, 38+ Target Cities Covered, 1200+ Marketing Leads Generated, 10 Major Renewable Energy Exhibitions, 10+ Major Industry Expos, 1000+ Business Interactions, Multiple Leadership Forums & Industry Recognition Platforms",
+   "Social Media Growth: LinkedIn +15,000 followers, Instagram +14,000 followers, Facebook +7,000 followers",
+   "Key Project Highlights: Positron Biogenics Kanpur 191 kW, Oberoi Solar Plant Rajgarh 1.5 MW, GP Eco Solar IPP Rajasthan 2.67 MW, Nahar Rooftop Punjab 6.6 MW AC/8 MW DC, GPES Solar 7 Etawah 2.3 MW AC, Nahar Industries Punjab 7.5 MW AC/10 MW DC, Paradip Port Authority Odisha 10 MW AC/12 MW DC, Garg Acrylics Punjab 11.5 MW AC/15.96 MW DC",
+   "Manufacturing Excellence: IEC Certification of INV 350/360 TP Inverter, Automated production, In-line inspections, Multi-stage testing, Proprietary quality and reliability protocol",
    "O&M Framework: Continuous Monitoring, Preventive Maintenance, Rapid Response (field response typically within 24-48 hours)",
-   "Financial Snapshot FY2023-26 (Standalone unless noted): Revenue 104.47, 136.56, 241.06, 414.38*; EBITDA 6.68, 11.92, 16.45, 62.59*; PBT 5.06, 9.59, 13.70, 53.96*; PAT 3.73, 7.02, 10.24, 40.12 (*FY2026 consolidated actuals)",
+   "Procurement Principles: Quality First, Assured Availability, Responsive Supply Chain, Strategic Brand Alignment, Value-Driven Sourcing",
    "Preferential allotment of 1,20,000 equity shares to Mr. Kumar Vishwas at Rs 348/share (Rs 4.176 Crore) during FY2025-26",
-   "In-principle approval received for preferential issue of 5,36,000 equity shares and 28,47,000 fully convertible warrants at Rs 364 each (aggregate up to Rs 123.14 Crore); 4,99,000 equity shares allotted, listing approval under process",
+   "In-principle approval received for preferential issue of 5,36,000 equity shares and 28,47,000 fully convertible warrants at Rs 364 each (post year-end)",
+   "Allotment of 4,99,000 equity shares completed post year-end; listing approval under process",
    "Authorised share capital increased from Rs 12 Crore to Rs 25 Crore",
-   "Acquired remaining 500 equity shares of Invergy India Private Limited from Mr. Deepak Pandey, making it a wholly owned subsidiary",
+   "Acquired remaining 500 equity shares of Invergy India Private Limited, making it a wholly owned subsidiary",
    "Strategic investments in GPES Solar 1-5, 9, 10 Private Limited, Invergy Medicare Private Limited, AN3 Techno Power Limited during FY2025-26",
-   "Consolidated revenue from operations Rs 41,438.42 lakh (68.15% YoY growth); consolidated profit (excl. exceptional items) Rs 4,012.16 lakh (287.09% YoY growth)",
-   "Standalone revenue from operations Rs 38,567.47 lakh (60.63% YoY growth); standalone profit attributable to shareholders Rs 2,938.88 lakh (186.80% YoY growth)",
+   "Invergy India Private Limited and GPES Green Projects Private Limited qualify as Material Subsidiaries per SEBI LODR Regulations",
    "7 Board meetings held during FY2025-26",
-   "Independent Directors meeting held on 07/03/2026",
-   "Quality Management System certified under ISO 9001:2015",
-   "Multiple awards received in FY2025-26 including World's Most Advanced Energy Storage Technology Award, Bharat Gaurav Award, Indo-UK Excellence Award 2025, India's Greatest Brands & Leaders Award 2024",
-   "Company has constituted Audit Committee, Nomination and Remuneration Committee, CSR Committee, Stakeholders Relationship Committee, and Executive Board Committee.",
-   "Audit Committee met 3 times during FY 2025-26 (May 12, 2025; September 4, 2025; November 6, 2025).",
-   "Nomination and Remuneration Committee met 2 times during FY 2025-26 (May 12, 2025; August 1, 2025).",
-   "CSR Committee met once during FY 2025-26 (September 4, 2025).",
-   "Stakeholders Relationship Committee met once during FY 2025-26 (March 3, 2026).",
-   "Executive Board Committee met 16 times during FY 2025-26.",
-   "Statutory Auditor: M/s. N.K.M.R. & Co., Chartered Accountants (Firm Registration No.: 015467), appointed for 5 consecutive years (FY 2025-26 to 2030-31).",
-   "Secretarial Auditor: M/s. KKS & Associates, Practicing Company Secretaries for FY 2025-26.",
-   "Internal Auditor: M/s. GSM & Co., Chartered Accountants for FY 2025-26.",
-   "Cost records and cost audit not applicable for FY 2025-26.",
-   "No frauds reported under Section 143(12) of Companies Act, 2013.",
-   "CSR Policy available at: https://gpecosolutions.com/wp-content/uploads/2026/08/csr-policy.pdf",
-   "Nomination and Remuneration Policy available at: https://gpecosolutions.com/wp-content/uploads/2026/08/nomination-remuneration-policy.pdf",
-   "Risk Management Policy available at: https://gpecosolutions.com/wp-content/uploads/2026/08/risk-management-policy.pdf",
-   "Related Party Transactions Policy available at: https://gpecosolutions.com/wp-content/uploads/2026/08/materiality-of-rpt.pdf",
-   "Whistle Blower Policy available at: https://gpecosolutions.com/wp-content/uploads/2026/08/whistle-blower-policy.pdf",
-   "Company has ESOP 2024 scheme in force.",
-   "Foreign Exchange Earned: Nil; Foreign Exchange Outgo: Imports USD 38.18 Lakhs (Rs. 3,363.67 Lakhs), Imports CNY 36.73 Lakhs (Rs. 488.46 Lakhs), Foreign Travel USD 0.17 Lakhs (Rs. 14.92 Lakhs).",
-   "Corporate Governance provisions under Regulation 15 of SEBI LODR not applicable to the Company.",
-   "No complaints of sexual harassment received during FY 2025-26.",
-   "Vigil Mechanism/Whistle Blower Policy established.",
-   "Directors' Responsibility Statement confirmed compliance with accounting standards, internal financial controls, and systems for legal compliance.",
-   "Board evaluation conducted for FY 2025-26 as per Companies Act, 2013 and SEBI LODR Regulations.",
-   "Company has at least one Woman Director on Board as per Section 149(1).",
-   "Secretarial Standards compliance systems in place.",
-   "Loans, guarantees, securities and investments made under Section 186 within statutory limits, details in Note 14 and Note 19 to standalone financial statements.",
-   "No One-Time Settlement with any bank or financial institution during FY 2025-26.",
-   "Internal Financial Controls adequate and operating effectively."
+   "Independent Directors meeting held on March 7, 2026",
+   "Workforce: 223 total employees, 158 new hires in FY2025-26, 243.8% YoY growth, 20% women representation, 7,400 training hours delivered",
+   "Campus recruitment partnerships with Chandigarh University, Greater Noida Institute of Technology, JSS Academy of Technical Education, ABES Engineering College, Ajay Kumar Garg Engineering College",
+   "HR systems: Zoho People, Zoho Payroll, Zoho Expense, Unolo, Spring Verify, Biometric Attendance Systems",
+   "Employee engagement: 28 working Saturdays + 9 festival celebrations, INVERGY Cricket League, INVERGY Badminton League",
+   "Awards received in FY2025-26: World's Most Advanced Energy Storage Technology Award, Smart Technology Innovation of the Year (Energy Storage Solution, ESS, Inverter), State Award for Excellence in Integrated Energy Solutions, Excellence in Solar Energy Integration Award, Moment of Appreciation for Sustainable Power Solutions, Indo-UK Excellence Award 2025, India's Greatest Brands & Leaders Award 2024, Company Excellence Award, Industry Leadership Conclave Recognition, Vocal for Local Award \u2013 Advanced Energy Storage Solution, Bharat Gaurav Award, RE Leaders of Tomorrow \u2013 Top 40 Under 40, Green Future Leadership Summit Recognition, Make In India Award",
+   "Company has constituted Audit Committee, Nomination and Remuneration Committee, CSR Committee, Stakeholders Relationship Committee, and Executive Board Committee",
+   "Annual performance evaluation of Board, Committees and individual Directors carried out for FY 2025-26",
+   "Separate meeting of Independent Directors held during the year",
+   "Company has adopted various policies including CSR Policy, Nomination and Remuneration Policy, Risk Management Policy, Policy on Materiality of Related Party Transactions, Whistle Blower Policy, and Policy on Prevention of Sexual Harassment",
+   "GPECO Employee Stock Option Scheme \u2013 2024 (ESOP 2024) in force",
+   "No frauds reported by Statutory Auditors or Secretarial Auditor under Section 143(12) during FY 2025-26",
+   "No whistle blower complaints having material impact received during FY 2025-26",
+   "No complaints of sexual harassment received during FY 2025-26",
+   "No One-Time Settlement with any bank or financial institution during FY 2025-26",
+   "Company has adequate Internal Financial Controls with reference to financial statements",
+   "Corporate Governance provisions under Regulation 27 of SEBI LODR not applicable to the Company",
+   "Cost records and cost audit not applicable for FY 2025-26",
+   "Foreign Exchange Earned: Nil",
+   "Foreign Exchange Outgo: Imports USD 38.18 Lakhs (Rs. 3,363.67 Lakhs), Imports CNY 36.73 Lakhs (Rs. 488.46 Lakhs), Foreign Travel USD 0.17 Lakhs (Rs. 14.92 Lakhs)",
+   "Statutory Auditor: M/s. N.K.M.R. & Co., Chartered Accountants (Firm Registration No.: 015467) appointed for 5 consecutive years (FY 2025-26 till 2030-32)",
+   "Secretarial Auditor: M/s. KKS & Associates, Practicing Company Secretaries for FY 2025-26",
+   "Internal Auditor: M/s. GSM & Co., Chartered Accountants for FY 2025-26",
+   "Company has ensured presence of at least one Woman Director on Board",
+   "Board comprises Directors with diverse qualifications across finance, legal, operations, strategy and corporate governance",
+   "Company transformed from pure-play solar products distributor to integrated solar and energy storage solutions provider during FY2025-26",
+   "Commissioned BESS Giga Factory at Dasna, Uttar Pradesh during FY2025-26"
   ],
   "orders_or_contracts": [
    {
@@ -1208,59 +1130,57 @@
     "value_cr": null
    },
    {
-    "statement": "Substantial expansion of its EPC order book during FY26",
+    "statement": "Substantial expansion of EPC order book during FY2025-26",
     "value_cr": null
    },
    {
-    "statement": "Preferential issue of up to 2,40,000 securities comprising of 1,20,000 Equity Shares to persons/entities belonging to the \"Public\" category and up to 1,20,000 Fully Convertible Warrants to persons/entities belonging to the \"Promoter\" category",
+    "statement": "Preferential issue of up to 2,40,000 securities comprising 1,20,000 Equity Shares to persons/entities belonging to the Public category and up to 1,20,000 Fully Convertible Warrants to persons/entities belonging to the Promoter category",
     "value_cr": null
    },
    {
-    "statement": "Allotted 1,20,000 Equity Shares on 17 June 2025 on preferential basis to persons/entities belonging to the \"Public\" category",
+    "statement": "Allotted 1,20,000 Equity Shares on 17 June 2025 on preferential basis to persons/entities belonging to the Public category",
     "value_cr": null
    },
    {
     "statement": "GP Eco Solutions Bags 5 MW Solar PPA in Madhya Pradesh Under Surya Mitra Krishi Feeder Yojana",
     "value_cr": null
+   },
+   {
+    "statement": "Term loan for Jhalawar Project under PM Kusum Yojna from AU Small Finance Bank, carrying interest at 9.75% per annum aggregating to 9.16 crores",
+    "value_cr": 9.16
    }
   ],
   "risks": [
-   "Foreign exchange risks",
-   "Business risks identified through division-specific risk management procedures",
-   "Leadership continuity risks addressed through succession planning",
+   "foreign exchange risks",
    "Supply chain disruptions \u2014 fluctuations in the supply of polysilicon, wafers and inverters, often tied to geopolitical issues or production constraints, can delay project execution timelines",
-   "Grid integration and stability \u2014 higher solar penetration is placing growing demands on grid infrastructure, requiring continued investment in grid management, flexibility and transmission",
-   "Land and environmental conflicts \u2014 large-scale utility projects continue to face land-use constraints, permitting delays and competing land needs",
-   "Workforce and skill gaps \u2014 demand for skilled labour, including engineers, installers and technicians, continues to outpace supply",
-   "Downside risks from Middle East geopolitical crisis and possibility of below-normal monsoon",
-   "Elevated public debt and eroding institutional credibility in a number of economies",
-   "Delays in filing returns (as noted in Secretarial Audit)",
-   "Forward-looking statements based on certain assumptions and expectations of future events; actual results could differ materially due to influence of external factors beyond the control of the Company",
-   "Certification progress (BIS and IEC) partly obtained and partly expected - intended to unlock discom, government and institutional-financing-backed project opportunities",
-   "Previously stated solar module and cell manufacturing plans dropped as of now",
-   "Internal financial controls over financial reporting need more strong ERP system for recovery from debtors and stock management",
-   "Internal financial controls need more effectiveness as at 31st March 2026",
+   "Grid integration and stability \u2014 higher solar penetration placing growing demands on grid infrastructure",
+   "Land and environmental conflicts \u2014 large-scale utility projects face land-use constraints, permitting delays and competing land needs",
+   "Workforce and skill gaps \u2014 demand for skilled labour including engineers, installers and technicians continues to outpace supply",
+   "Global economic risks: longer or broader Middle East conflict, deeper geopolitical fragmentation, reassessment of AI-driven productivity expectations, renewed trade tensions, elevated public debt, eroding institutional credibility",
+   "Downside risks from Middle East geopolitical crisis and possibility of below-normal monsoon for Indian economy",
+   "Forward-looking statements based on assumptions and expectations of future events; actual results could differ materially due to external factors beyond company's control",
+   "Impairment assessment of investments in and loans to subsidiaries and associates requires significant judgement about business performance, future cash flows, timing of projects, discount rates, terminal values, and sensitivity to sector risks",
+   "Slight delay in Income Tax and Provident Fund statutory dues deposits",
+   "Monthly returns/statements for working capital limits not made available for auditor review",
+   "Internal financial controls over financial reporting need more strong ERP system for recovery from debtors and stock management or internal financial controls system over financial reporting were operating and need more effectiveness as at 31st March 2026",
    "Foreign exchange fluctuations",
-   "Dependence on promoter guarantees for borrowings",
-   "High trade payables to MSMEs and others",
-   "Concentration of promoter shareholding",
-   "Use of significant judgments in revenue recognition involving identification of distinct performance obligations",
-   "Estimation uncertainty in useful lives of property, plant and equipment",
-   "Employee benefits valuation dependent on actuarial assumptions (discount rates, salary increases, mortality rates)",
-   "Taxation provisions and deferred tax recoverability involve significant assumptions and judgements",
-   "Provisions and contingencies measurement involves critical judgements",
-   "Impairment of trade receivables based on Expected Credit Loss provision matrix",
-   "Foreign exchange transaction risks",
+   "Taxation uncertainties and open tax assessments/litigations",
+   "Impairment of trade receivables based on expected credit loss",
+   "Provisions and contingencies measurement uncertainty",
+   "Employee benefit obligations subject to actuarial assumptions",
+   "Liquidity risk",
+   "Counterparty default risk",
+   "Actuarial assumption risks for defined benefit plans",
+   "Transfer pricing adjustments risk",
    "Liquidity and counterparty default risks in defined benefit obligations",
    "Actuarial assumption risks in gratuity and leave encashment plans (discount rate, salary escalation, attrition rate)"
   ],
   "litigation": [
-   "No application was made or proceeding was pending against the Company under the Insolvency and Bankruptcy Code, 2016 during the financial year under review.",
+   "no application was made or proceeding was pending against the Company under the Insolvency and Bankruptcy Code, 2016 during the financial year under review",
    "No significant or material orders were passed by any regulatory authority, court or tribunal during the financial year under review that would have a material bearing on the Company's going concern status or materially affect its future operations",
-   "The Company does not have any pending litigations which would impact its financial position (as per auditor's report)",
-   "No fraud by the Company or on the Company by its officers or employees has been noticed or reported during the period covered under audit.",
-   "No report under sub-section (12) of section 143 of the Act, has been filed in Form ADT-4 with the Central Government, during the year and up to the date of this report.",
-   "No whistle blower complaints have been received during the year by the company.",
+   "Company does not have any pending litigations which would impact its financial position (per auditor report)",
+   "Open tax assessments / litigations mentioned in critical accounting judgements",
+   "Dispute pertaining to non-supply of material to customer (amount not specified)",
    "The Group does not have any pending litigations which would impact its consolidated financial position.",
    "Dispute pertaining to non-supply of material to customer (contingent liability)"
   ],
@@ -1306,11 +1226,6 @@
     "amount_cr": 3.9541
    },
    {
-    "party": "Subsidiary",
-    "nature": "Loan granted and investment made",
-    "amount_cr": 21.4673
-   },
-   {
     "party": "Deepak Pandey",
     "nature": "Personal guarantee for borrowings",
     "amount_cr": null
@@ -1327,13 +1242,183 @@
    },
    {
     "party": "Pradeep Kumar Pandey",
-    "nature": "Personal guarantee for borrowings; property mortgage for loans",
+    "nature": "Personal guarantee for borrowings; property owner for collateral",
     "amount_cr": null
    },
    {
     "party": "Invergy Medicare Private Limited",
-    "nature": "Equitable mortgage of industrial property for HDFC Bank OD facility",
+    "nature": "Property owner for collateral (industrial property at Dasna)",
     "amount_cr": null
+   },
+   {
+    "party": "Deepak Pandey",
+    "nature": "Key Management Personnel - Unsecured Loan returned",
+    "amount_cr": 6.6089
+   },
+   {
+    "party": "Deepak Pandey",
+    "nature": "Key Management Personnel - Unsecured Loan Given",
+    "amount_cr": 6.6089
+   },
+   {
+    "party": "Deepak Pandey",
+    "nature": "Key Management Personnel - Director Remuneration",
+    "amount_cr": 1.47
+   },
+   {
+    "party": "Sneha Bajpai",
+    "nature": "Key Management Personnel - Salary Expenses",
+    "amount_cr": 0.24
+   },
+   {
+    "party": "SAR Renewables",
+    "nature": "Enterprise over which KMP exercise Significant Influence - Purchases of Material",
+    "amount_cr": 0.0488
+   },
+   {
+    "party": "GP Electronics",
+    "nature": "Enterprise over which KMP exercise Significant Influence - Purchases of Material",
+    "amount_cr": 0
+   },
+   {
+    "party": "Invergy India Pvt. Ltd.",
+    "nature": "Wholly Owned Subsidiary - Purchases of Material",
+    "amount_cr": 53.429
+   },
+   {
+    "party": "Invergy India Pvt. Ltd.",
+    "nature": "Wholly Owned Subsidiary - Purchases of Services",
+    "amount_cr": 0
+   },
+   {
+    "party": "Invergy India Pvt. Ltd.",
+    "nature": "Wholly Owned Subsidiary - Sales of Material & Service",
+    "amount_cr": 56.899
+   },
+   {
+    "party": "GPES Green Projects Pvt. Ltd.",
+    "nature": "Subsidiary - Purchases of Material",
+    "amount_cr": 55.7075
+   },
+   {
+    "party": "GPES Green Projects Pvt. Ltd.",
+    "nature": "Subsidiary - Sale of Material",
+    "amount_cr": 0.0666
+   },
+   {
+    "party": "Invergy India Pvt. Ltd.",
+    "nature": "Wholly Owned Subsidiary - Investment",
+    "amount_cr": 0.0075
+   },
+   {
+    "party": "GPES Green Projects Private Limited",
+    "nature": "Subsidiary - Investment",
+    "amount_cr": 0.0046
+   },
+   {
+    "party": "GPES Solar 1 Pvt Ltd",
+    "nature": "Wholly Owned Subsidiary - Investment",
+    "amount_cr": 0.0049
+   },
+   {
+    "party": "GPES Solar 2 Pvt Ltd",
+    "nature": "Wholly Owned Subsidiary - Investment",
+    "amount_cr": 0.0049
+   },
+   {
+    "party": "GPES Solar 3 Pvt Ltd",
+    "nature": "Wholly Owned Subsidiary - Investment",
+    "amount_cr": 0.0049
+   },
+   {
+    "party": "GPES Solar 4 Pvt Ltd",
+    "nature": "Wholly Owned Subsidiary - Investment",
+    "amount_cr": 0.0049
+   },
+   {
+    "party": "GPES Solar 5 Pvt Ltd",
+    "nature": "Wholly Owned Subsidiary - Investment",
+    "amount_cr": 0.0049
+   },
+   {
+    "party": "GPES Solar 7 Pvt Ltd",
+    "nature": "Subsidiary - Investment",
+    "amount_cr": 0.0051
+   },
+   {
+    "party": "GPES Solar 9 Pvt Ltd",
+    "nature": "Wholly Owned Subsidiary - Investment",
+    "amount_cr": 0.0049
+   },
+   {
+    "party": "GPES Solar 10 Pvt Ltd",
+    "nature": "Wholly Owned Subsidiary - Investment",
+    "amount_cr": 10.4749
+   },
+   {
+    "party": "Invergy Medicare Pvt Ltd",
+    "nature": "Wholly Owned Subsidiary - Investment",
+    "amount_cr": 0.1
+   },
+   {
+    "party": "AN3 Techno Power Ltd",
+    "nature": "Subsidiary - Investment",
+    "amount_cr": 2.9569
+   },
+   {
+    "party": "Purvanchal Power Trading",
+    "nature": "Enterprise over which KMP exercise Significant Influence - Purchase of Material",
+    "amount_cr": 0.3214
+   },
+   {
+    "party": "Purvanchal Power Trading",
+    "nature": "Enterprise over which KMP exercise Significant Influence - Sale of Material",
+    "amount_cr": 2.1245
+   },
+   {
+    "party": "GPES Solar 10 Pvt Ltd",
+    "nature": "Wholly Owned Subsidiary - Advance Received",
+    "amount_cr": 4.37
+   },
+   {
+    "party": "GPES Solar 01 Pvt Ltd",
+    "nature": "Wholly Owned Subsidiary - Loan Given",
+    "amount_cr": 0.001
+   },
+   {
+    "party": "GPES Solar 06 Pvt Ltd",
+    "nature": "Subsidiary - Loan Given",
+    "amount_cr": 1.5265
+   },
+   {
+    "party": "GPES Solar 06 Pvt Ltd",
+    "nature": "Subsidiary - Loan Returned",
+    "amount_cr": 0.0663
+   },
+   {
+    "party": "GPES Solar 07 Pvt Ltd",
+    "nature": "Subsidiary - Loan Given",
+    "amount_cr": 0.1599
+   },
+   {
+    "party": "GPES Solar 08 Pvt Ltd",
+    "nature": "Subsidiary - Loan Given",
+    "amount_cr": 0.089
+   },
+   {
+    "party": "Invergy Medicare Private Limited",
+    "nature": "Wholly Owned Subsidiary - Loan Given",
+    "amount_cr": 8.3708
+   },
+   {
+    "party": "Invergy Medicare Private Limited",
+    "nature": "Wholly Owned Subsidiary - Loan Returned",
+    "amount_cr": 0.6
+   },
+   {
+    "party": "AN3 Techno Power Limited",
+    "nature": "Subsidiary - Sale",
+    "amount_cr": 3.9541
    },
    {
     "party": "Related party",
@@ -1343,22 +1428,17 @@
    {
     "party": "Deepak Pandey",
     "nature": "Key Management Personnel - Unsecured Loan returned",
-    "amount_cr": 12.58
+    "amount_cr": 12.5789
    },
    {
     "party": "Deepak Pandey",
     "nature": "Key Management Personnel - Unsecured Loan Given",
-    "amount_cr": 12.68
+    "amount_cr": 12.6789
    },
    {
     "party": "Deepak Pandey",
     "nature": "Key Management Personnel - Interest on loan received",
-    "amount_cr": 0.05
-   },
-   {
-    "party": "Deepak Pandey",
-    "nature": "Key Management Personnel - Director Remuneration",
-    "amount_cr": 1.47
+    "amount_cr": 0.0536
    },
    {
     "party": "Sneha Bajpai",
@@ -1368,47 +1448,32 @@
    {
     "party": "SAR Renewables (Prop. Sneha Bajpai)",
     "nature": "Enterprise over which KMP exercise Significant Influence - Purchases of Material",
-    "amount_cr": 0.05
-   },
-   {
-    "party": "GP Electronics",
-    "nature": "Enterprise over which KMP exercise Significant Influence - Purchases of Material",
-    "amount_cr": 0.0
-   },
-   {
-    "party": "Purvanchal Power Trading",
-    "nature": "Enterprise over which KMP exercise Significant Influence - Purchase of Material",
-    "amount_cr": 0.32
-   },
-   {
-    "party": "Purvanchal Power Trading",
-    "nature": "Enterprise over which KMP exercise Significant Influence - Sale of Material",
-    "amount_cr": 2.12
+    "amount_cr": 0.0488
    },
    {
     "party": "Astik Mani Tripathi",
     "nature": "Key Management Personnel - Consulting Services",
-    "amount_cr": 0.96
+    "amount_cr": 0.958
    },
    {
     "party": "Astik Mani Tripathi",
     "nature": "Key Management Personnel - Unsecured Loan to",
-    "amount_cr": 4.91
+    "amount_cr": 4.9096
    },
    {
     "party": "Astik Mani Tripathi",
     "nature": "Key Management Personnel - Returned of Loan from",
-    "amount_cr": 5.82
+    "amount_cr": 5.8196
    },
    {
     "party": "Astik Mani Tripathi",
     "nature": "Key Management Personnel - Interest on loan received",
-    "amount_cr": 0.11
+    "amount_cr": 0.1061
    },
    {
     "party": "Kavita Tripathi",
     "nature": "Relative of KMP - Salary Expenses",
-    "amount_cr": 0.05
+    "amount_cr": 0.048
    },
    {
     "party": "Pradeep Kumar Pandey",
@@ -1418,22 +1483,164 @@
    {
     "party": "Pradeep Kumar Pandey",
     "nature": "Key Management Personnel - Unsecured Loan returned",
-    "amount_cr": 2.11
+    "amount_cr": 2.1095
    },
    {
     "party": "Pradeep Kumar Pandey",
     "nature": "Key Management Personnel - Interest on loan received",
-    "amount_cr": 0.06
+    "amount_cr": 0.059469
    },
    {
     "party": "Invergy Power General Trading Co LLC",
     "nature": "Enterprise over which KMP exercise Significant Influence - Import",
-    "amount_cr": 0.0
+    "amount_cr": 0
+   }
+  ],
+  "borrowings": [
+   {
+    "lender_or_type": "Consolidated borrowings (long-term and short-term combined)",
+    "amount_cr": 108.9691,
+    "note": "Increased from Rs 33.0857 crore to support working capital and continued investment in manufacturing capacity"
+   },
+   {
+    "lender_or_type": "Banks/financial institutions",
+    "amount_cr": 42,
+    "note": "Working capital limits sanctioned in aggregate during the year on basis of security of current assets"
+   },
+   {
+    "lender_or_type": "Term loans",
+    "amount_cr": null,
+    "note": "Additional borrowings availed during the year to support business expansion, capital expenditure, and working capital requirements; term loans applied for purposes for which loans were obtained"
+   },
+   {
+    "lender_or_type": "Long term Borrowings",
+    "amount_cr": 16.8341,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Short Term Borrowings",
+    "amount_cr": 40.7135,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "SBI - Cash Credit",
+    "amount_cr": 12.5,
+    "note": "Repayable on demand, interest at External Benchmark Rate + 1.25% p.a., secured by hypothecation of current assets, fixed assets, equitable mortgage of factory land & building at B-48 Sector-59 Noida, fixed deposit of Rs. 0.54 cr, personal guarantees of promoters"
+   },
+   {
+    "lender_or_type": "IndusInd Bank - Cash Credit",
+    "amount_cr": 6.0,
+    "note": "Repayable on demand, interest at Repo-rate + 3.40% p.a., secured by pari-passu charge on current and fixed assets, equitable mortgage of residential properties A-17 & A-18 Sector 33 Noida, fixed deposits, personal guarantees of promoters"
+   },
+   {
+    "lender_or_type": "HDFC Bank - OD Facility",
+    "amount_cr": 3.0,
+    "note": "Secured by hypothecation of stock, book debts, fixed deposits, equitable mortgage of industrial property at Dasna Industrial Area Ghaziabad owned by Invergy Medicare Private Limited, personal guarantees of promoters and Pradeep Kumar Pandey"
+   },
+   {
+    "lender_or_type": "Satin Finserv Limited - Business Loan",
+    "amount_cr": 7.5,
+    "note": "Interest at 16.50% p.a., secured by lien on fixed deposit of 75 lakhs, pledge of shares of promoter Mrs. Anju Pandey with 2.5x security cover, personal guarantees of promoters and Pradeep Kumar Pandey"
+   },
+   {
+    "lender_or_type": "Rajasthan Securities Pvt Ltd - Term Loan",
+    "amount_cr": 10.0,
+    "note": "Interest at 16.00% p.a., secured by pledge of shares of promoter Mrs. Anju Pandey with 2.5x security cover, personal guarantees of promoters"
+   },
+   {
+    "lender_or_type": "AU Small Finance Bank - Term Loan (Jhalawar Project under PM Kusum Yojna)",
+    "amount_cr": 9.16,
+    "note": "Interest at 9.75% p.a., secured by first & exclusive charge on Jhalawar project, personal guarantees of promoters"
+   },
+   {
+    "lender_or_type": "Tata Capital Ltd - Business Loan",
+    "amount_cr": 0.2914,
+    "note": "Interest at 11.95% p.a., aggregating to 29.14 lacs, secured by exclusive mortgage on commercial property at DLF Corporate Greens Sector 74A Gurgaon in name of Deepak Pandey, personal guarantees of promoters"
+   },
+   {
+    "lender_or_type": "Long term Borrowings",
+    "amount_cr": 43.1821,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Short Term Borrowings",
+    "amount_cr": 65.787,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Secured Loan - From Banks",
+    "amount_cr": 25.4157,
+    "note": "Long Term Borrowings as at 31.03.2026"
+   },
+   {
+    "lender_or_type": "Secured Loan - From Others",
+    "amount_cr": 18.3856,
+    "note": "Long Term Borrowings as at 31.03.2026"
+   },
+   {
+    "lender_or_type": "Unsecured Loan - From Banks",
+    "amount_cr": 2.9662,
+    "note": "Long Term Borrowings as at 31.03.2026"
+   },
+   {
+    "lender_or_type": "Unsecured Loan - From Others",
+    "amount_cr": 8.576,
+    "note": "Long Term Borrowings as at 31.03.2026"
+   },
+   {
+    "lender_or_type": "Short Term Borrowings - Secured Loans From Banks",
+    "amount_cr": 1.5213,
+    "note": "As at 31.03.2026"
+   },
+   {
+    "lender_or_type": "Short Term Borrowings - Secured Loans From Others",
+    "amount_cr": 9.478,
+    "note": "As at 31.03.2026"
+   },
+   {
+    "lender_or_type": "Short Term Borrowings - Unsecured Business Loan From Banks",
+    "amount_cr": 0.8738,
+    "note": "As at 31.03.2026"
+   },
+   {
+    "lender_or_type": "Short Term Borrowings - Unsecured Business Loan From Others",
+    "amount_cr": 0.2882,
+    "note": "As at 31.03.2026"
+   },
+   {
+    "lender_or_type": "Other Short Term Loans - Secured Bank overdraft/Cash Credit From Banks",
+    "amount_cr": 28.3878,
+    "note": "As at 31.03.2026"
+   },
+   {
+    "lender_or_type": "Other Short Term Loans - Secured Bank overdraft/Cash Credit From Others",
+    "amount_cr": 23.3312,
+    "note": "As at 31.03.2026"
+   },
+   {
+    "lender_or_type": "Other Short Term Loans - Unsecured Loan From Others",
+    "amount_cr": 1.9066,
+    "note": "As at 31.03.2026"
+   },
+   {
+    "lender_or_type": "Cash Credit",
+    "amount_cr": 3.9204,
+    "note": "Interest on Cash Credit for half year ended March 31, 2026: Rs 247.95 lakh; for half year ended September 30, 2025: Rs 144.09 lakh"
+   },
+   {
+    "lender_or_type": "Car Loan",
+    "amount_cr": 0.3118,
+    "note": "Interest on Car Loan for half year ended March 31, 2026: Rs 18.61 lakh; for half year ended September 30, 2025: Rs 12.58 lakh"
+   },
+   {
+    "lender_or_type": "Business Loan",
+    "amount_cr": 1.9067,
+    "note": "Interest on Business Loan for half year ended March 31, 2026: Rs 177.12 lakh; for half year ended September 30, 2025: Rs 13.55 lakh"
    }
   ],
   "contingent_liabilities": [
    {
-    "nature": "Claims against the company not acknowledged as debt (dispute pertaining to non-supply of material to customer)",
+    "nature": "Claims against the company not acknowledged as debt",
     "amount_cr": null
    },
    {
@@ -1442,7 +1649,15 @@
    },
    {
     "nature": "Other money for which the company is contingently liable (Corporate guarantees in favor of Subsidiaries & Associates)",
-    "amount_cr": 28.92
+    "amount_cr": 25.2687
+   },
+   {
+    "nature": "Claims against the company not acknowledged as debt (dispute pertaining to non-supply of material to customer)",
+    "amount_cr": null
+   },
+   {
+    "nature": "Other money for which the company is contingently liable (Corporate guarantees in favor of Subsidiaries & Associates)",
+    "amount_cr": 28.9233
    }
   ]
  }

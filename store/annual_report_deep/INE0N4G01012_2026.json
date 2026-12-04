@@ -6,21 +6,26 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 207410,
  "chunks": 6,
- "chunks_ok": 5,
+ "chunks_ok": 6,
  "facts": {
   "business": {
-   "description": "Paragon Fine and Speciality Chemical Limited is engaged in the manufacturing of specialty chemicals and dyes intermediates. The company operates a manufacturing facility at Viramgam, Gujarat.",
+   "description": "Paragon Fine and Speciality Chemical Limited is engaged in the manufacturing of chemicals. The company operates a manufacturing facility at Viramgam Co. op. Ind. Estate Ltd, Plot no. 4 & 5, Situated at Survey No. 1359, 1360 Village-Viramgam Taluka- Viramgam, District-Ahmedabad-382150, Gujarat.",
+   "plants": [
+    {
+     "location": "Viramgam Co. op. Ind. Estate Ltd, Plot no. 4 & 5, Situated at Survey No. 1359, 1360 Village-Viramgam Taluka- Viramgam, District-Ahmedabad-382150, Gujarat",
+     "capacity": ""
+    },
+    {
+     "location": "Ahmedabad, Gujarat, India",
+     "capacity": ""
+    },
+    {
+     "location": "",
+     "capacity": "Pilot plant with two glass line assembly and three reactors installed, for batch reaction technology"
+    }
+   ],
+   "value_chain_position": "manufacturer",
    "products": [
-    {
-     "name": "Dyes intermediates",
-     "share_of_revenue_pct": null,
-     "note": "Mentioned in related party transactions as goods traded"
-    },
-    {
-     "name": "Specialty chemicals",
-     "share_of_revenue_pct": null,
-     "note": "Core business area per company description"
-    },
     {
      "name": "Pharma Intermediates",
      "share_of_revenue_pct": null,
@@ -45,23 +50,18 @@
      "name": "Dye Intermediates",
      "share_of_revenue_pct": null,
      "note": ""
-    }
-   ],
-   "plants": [
-    {
-     "location": "Viramgam Co. op. Ind. Estate Ltd, Plot no. 4 & 5, Survey No. 1359, 1360 Village-Viramgam Taluka- Viramgam, District-Ahmedabad-382150, Gujarat",
-     "capacity": ""
     },
     {
-     "location": "Ahmedabad, Gujarat, India",
-     "capacity": ""
+     "name": "Manufactured Goods",
+     "share_of_revenue_pct": 78.3,
+     "note": "Revenue from manufactured goods for FY 2025-26"
     },
     {
-     "location": "",
-     "capacity": "Pilot plant with two glass line assembly and three reactors installed, for batch reaction technology"
+     "name": "Traded Goods",
+     "share_of_revenue_pct": 21.7,
+     "note": "Revenue from traded goods for FY 2025-26"
     }
    ],
-   "value_chain_position": "manufacturer",
    "customers": [
     "Indian and global customers"
    ],
@@ -125,6 +125,14 @@
     {
      "name": "Germany",
      "share_pct": null
+    },
+    {
+     "name": "Domestic",
+     "share_pct": 59.4
+    },
+    {
+     "name": "Export",
+     "share_pct": 40.6
     }
    ],
    "end_markets": [
@@ -142,17 +150,17 @@
   "related_party": [
    {
     "party": "Chemtech Dyes and Intermediate",
-    "nature": "Sale, purchase, Jobwork of goods",
+    "nature": "Sale, purchase, Jobwork of goods: Purchases of Goods, Sales of Goods, Jobwork or supply of any goods or materials",
     "amount_cr": 100
    },
    {
     "party": "Chemtech Dyes Private Limited",
-    "nature": "Sale, purchase, Jobwork of goods",
+    "nature": "Sale, purchase, Jobwork of goods: Purchases of Goods, Sales of Goods, Jobwork or supply of any goods or materials",
     "amount_cr": 100
    },
    {
     "party": "Shree Rasayan Enterprise",
-    "nature": "Sale, purchase, Jobwork of goods",
+    "nature": "Sale, purchase, Jobwork of goods: Purchases of Goods, Sales of Goods, Jobwork or supply of any goods or materials",
     "amount_cr": 100
    },
    {
@@ -169,6 +177,176 @@
     "party": "Shree Rasayan Enterprise",
     "nature": "Enterprise over which KMP / their relatives able to exercise significant influence",
     "amount_cr": 4.4307
+   },
+   {
+    "party": "Vallabhbhai Ratnaji Savaliya",
+    "nature": "Director's Remuneration",
+    "amount_cr": 0.8784
+   },
+   {
+    "party": "Kishor Panchabhai Patolia",
+    "nature": "Director's Remuneration",
+    "amount_cr": 0.8784
+   },
+   {
+    "party": "Pravinchandra Jasmat Vasolia",
+    "nature": "Director's Remuneration",
+    "amount_cr": 0.8784
+   },
+   {
+    "party": "Rutesh V Savaliya",
+    "nature": "Director's Remuneration",
+    "amount_cr": 0.2773
+   },
+   {
+    "party": "Shivam K Patolia",
+    "nature": "Director's Remuneration",
+    "amount_cr": 0.2773
+   },
+   {
+    "party": "Jasmin J Patel",
+    "nature": "Director's Remuneration",
+    "amount_cr": 0.006
+   },
+   {
+    "party": "Insiya Nalawala",
+    "nature": "Director's Remuneration",
+    "amount_cr": 0.006
+   },
+   {
+    "party": "Kishan D Tilva",
+    "nature": "Director's Remuneration",
+    "amount_cr": 0.006
+   },
+   {
+    "party": "Nikita K Muliya",
+    "nature": "CFO Remuneration",
+    "amount_cr": 0.1257
+   },
+   {
+    "party": "Shankumar Dhandhara",
+    "nature": "Company Secretary Remuneration",
+    "amount_cr": 0.0203
+   },
+   {
+    "party": "Sonal J Yadav",
+    "nature": "Company Secretary Remuneration",
+    "amount_cr": 0
+   },
+   {
+    "party": "Sarthak Patel",
+    "nature": "Company Secretary Remuneration",
+    "amount_cr": 0.0066
+   },
+   {
+    "party": "Chemtech Dyes and Intermediates",
+    "nature": "Purchases",
+    "amount_cr": 17.8451
+   },
+   {
+    "party": "Chemtech Dyes and Intermediates",
+    "nature": "Sales",
+    "amount_cr": 14.8504
+   },
+   {
+    "party": "Hindparagon Polyresins Pvt.Ltd.",
+    "nature": "Purchases",
+    "amount_cr": 0
+   },
+   {
+    "party": "Hindparagon Polyresins Pvt.Ltd.",
+    "nature": "Sales",
+    "amount_cr": 0
+   },
+   {
+    "party": "Shree Rasayan Enterprise",
+    "nature": "Job Work Expenses",
+    "amount_cr": 4.4307
+   },
+   {
+    "party": "Chemtech Dyes Private limited",
+    "nature": "Purchases",
+    "amount_cr": 1.2158
+   },
+   {
+    "party": "Chemtech Dyes Private limited",
+    "nature": "Sales",
+    "amount_cr": 4.5178
+   },
+   {
+    "party": "Vallabhbhai Ratnaji Savaliya",
+    "nature": "Reimbursement of Expense",
+    "amount_cr": 0.0283
+   },
+   {
+    "party": "Kishor Panchabhai Patolia",
+    "nature": "Reimbursement of Expense",
+    "amount_cr": 0.0423
+   },
+   {
+    "party": "Pravinchandra Jasmat Vasolia",
+    "nature": "Reimbursement of Expense",
+    "amount_cr": 0.0753
+   },
+   {
+    "party": "Shivam K Patolia",
+    "nature": "Reimbursement of Expense",
+    "amount_cr": 0
+   },
+   {
+    "party": "Rutesh V Savaliya",
+    "nature": "Reimbursement of Expense",
+    "amount_cr": 0.0506
+   },
+   {
+    "party": "Nikita K Muliya",
+    "nature": "Reimbursement of Expense",
+    "amount_cr": 0.0027
+   },
+   {
+    "party": "Vallabhbhai Ratnaji Savaliya",
+    "nature": "Outstanding Payment of Reimbursement of Expense",
+    "amount_cr": 0.0105
+   },
+   {
+    "party": "Pravinchandra Jasmat Vasolia",
+    "nature": "Outstanding Payment of Reimbursement of Expense",
+    "amount_cr": 0.0158
+   },
+   {
+    "party": "Vallabhbhai Ratnaji Savaliya",
+    "nature": "Unsecured Loan Outstanding at end of Year",
+    "amount_cr": 0.0037
+   },
+   {
+    "party": "Kishor Panchabhai Patolia",
+    "nature": "Unsecured Loan Outstanding at end of Year",
+    "amount_cr": 0.0069
+   },
+   {
+    "party": "Pravinchandra Jasmat Vasolia",
+    "nature": "Unsecured Loan Outstanding at end of Year",
+    "amount_cr": 0.6029
+   },
+   {
+    "party": "Nitaben Vasolia",
+    "nature": "Unsecured Loan Outstanding at end of Year",
+    "amount_cr": 0.077
+   },
+   {
+    "party": "Priyadarshana Patolia",
+    "nature": "Unsecured Loan Outstanding at end of Year",
+    "amount_cr": 0.0932
+   },
+   {
+    "party": "Bansari k patolia",
+    "nature": "Unsecured Loan Outstanding at end of Year",
+    "amount_cr": 0.0168
+   },
+   {
+    "party": "Hemanshi P Vasolia",
+    "nature": "Unsecured Loan Outstanding at end of Year",
+    "amount_cr": 0.0168
    }
   ],
   "auditor": {
@@ -181,10 +359,9 @@
    ],
    "qualifications_or_emphasis": [
     "We draw attention to the accompanying audited financial statements, wherein the Company has recognized an amount of Rs. 28.26 lakhs under \"Other Income\" representing redemption proceeds received on maturity of insurance policy/claim during the period under review. Our conclusion is not modified in respect of this matter.",
-    "Accounting software does not have feature of recording audit trail (edit log) facility of each and every transaction, creating an edit log of each change made in books of account along with the date when such changes were made.",
-    "Company has not filed Stock Statement to the bank as company does not use the working capital limits during the current year.",
-    "Company has availed working capital limits aggregating \u20b938.00 crores during the current year, secured by a charge on current assets. However, the company has registered a charge with the Registrar of Companies for only \u20b935.00 crores. The company has not filed a modification of charge for the additional \u20b93.00 crores. In auditor's opinion, this constitutes a default in creation of charge under Section 77 of the Companies Act, 2013.",
-    "Statutory dues: CGST Act, 2017 Interest and Penalty Rs. 96,26,534 for 2020-21; CGST Act, 2017 Interest and Penalty Rs. 25,60,838 for 2019-20. Company is preparing detailed submissions against the orders."
+    "The company is maintaining books of accounts using accounting software which does not have feature of recording audit trail (edit log) facility of each and every transaction, creating an edit log of each change made in books of account along with the date when such changes were made.",
+    "The company has availed working capital limits aggregating \u20b938.00 crores during the current year, secured by a charge on current assets. However, the company has registered a charge with the Registrar of Companies for only \u20b935.00 crores. The company has not filed a modification of charge for the additional \u20b93.00 crores. In our opinion, this constitutes a default in creation of charge under Section 77 of the Companies Act, 2013.",
+    "Undisputed statutory dues: CGST Act, 2017 Interest and Penalty Rs. 96,26,534 for 2020-21; CGST Act, 2017 Interest and Penalty Rs. 25,60,838 for 2019-20."
    ]
   },
   "governance": {
@@ -195,10 +372,42 @@
     "Shankumar Jigeshkumar Dhandhara resigned as Company Secretary w.e.f. 30th December 2025",
     "Mr. Sarthak Patel was appointed as the Company Secretary and Compliance officer of the Company w.e.f. January, 05th, 2026.",
     "Mr. Shankumar Jigeshkumar Dhandhara resigned as the Company Secretary and Compliance officer of the Company w.e.f. December, 30th, 2025.",
-    "Chetna Rahul Vyas has been appointed as Additional independent director w.e.f 27th May 2026",
-    "Insiya Qaidjohar Nalawala has been resigned as independent director w.e.f 07th April 2026"
+    "Chetna Rahul Vyas has been appointed as Additional independent director w.e.f 27th May 2026.",
+    "Insiya Qaidjohar Nalawala has resigned as independent director w.e.f 07th April 2026.",
+    "Insiya Nalawala: Cessation w.e.f. 07.04.2026",
+    "Chetna Rahul Vyas: Appointed w.e.f. 27.05.2026",
+    "Sonal J Yadav: Cessation w.e.f. 30/09/2024",
+    "Shankumar Dhandhara: Cessation w.e.f. 31/12/2025",
+    "Sarthak Patel: Appointed w.e.f. 05/01/2026"
    ],
-   "auditor_change": "There has been no resignation of the statutory auditors of the company during the year"
+   "auditor_change": "There has been no resignation of the statutory auditors of the company during the year",
+   "promoter_holding_pct": 65.72,
+   "top_shareholders": [
+    {
+     "name": "Pravinchandra Jasmat Vasolia",
+     "pct": 25.26
+    },
+    {
+     "name": "Kishor Panchabhai Patolia",
+     "pct": 16.35
+    },
+    {
+     "name": "Vallabhbhai Ratnaji Savaliya",
+     "pct": 11.98
+    },
+    {
+     "name": "Shivam Kishorbhai Patoliya",
+     "pct": 6.13
+    },
+    {
+     "name": "Rutesh Vallabhbhai Savaliya",
+     "pct": 6.0
+    },
+    {
+     "name": "Zankar Vallabhbhai Savaliya",
+     "pct": 5.99
+    }
+   ]
   },
   "people": {
    "key_management": [
@@ -271,12 +480,72 @@
      "role": "Company Secretary"
     },
     {
+     "name": "PRAVINCHANDRA JASMAT VASOLIA",
+     "role": "MANAGING DIRECTOR"
+    },
+    {
+     "name": "VALLABH RATANJI SAVALIYA",
+     "role": "WHOLE-TIME DIRECTOR"
+    },
+    {
      "name": "Kishorkumar Panchabhai Patolia",
      "role": "Promoter"
     },
     {
      "name": "Kishankumar Dhirajlal Tilva",
-     "role": "Non-executive Independent Director, Chairman CSR Committee"
+     "role": "Chairperson, CSR Committee"
+    },
+    {
+     "name": "Pravinchandra Vasolia",
+     "role": "Managing Director (DIN: 02896534)"
+    },
+    {
+     "name": "Vallabhbhai Savaliya",
+     "role": "Whole-time Director (DIN: 00155542)"
+    },
+    {
+     "name": "Nikita Muliya",
+     "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Sarthak Patel",
+     "role": "Company Secretary (ACS- A74971)"
+    },
+    {
+     "name": "Vallabhbhai Ratnaji Savaliya",
+     "role": "Whole-time Director"
+    },
+    {
+     "name": "Kishor Panchabhai Patolia",
+     "role": "Whole-time Director"
+    },
+    {
+     "name": "Rutesh V Savaliya",
+     "role": "Whole-time Director"
+    },
+    {
+     "name": "Shivam K. Patolia",
+     "role": "Whole-time Director"
+    },
+    {
+     "name": "Jasmin J Patel",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Kishan D Tilva",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Soumitra Sachipati Banerjee",
+     "role": "Professional Director"
+    },
+    {
+     "name": "Chetna Rahul Vyas",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Nikita K Muliya",
+     "role": "Chief Financial Officer"
     },
     {
      "name": "Pravinchandra Vasolia",
@@ -285,78 +554,74 @@
     {
      "name": "Vallabhbhai Savaliya",
      "role": "Whole-time Director"
-    },
-    {
-     "name": "Nikita Muliya",
-     "role": "Chief Financial Officer"
     }
    ],
    "employees": 51
   },
   "other_notable": [
-   "8th Annual General Meeting scheduled for September 17, 2026 at 12:00 Noon IST via VC/OAVM",
+   "8th Annual General Meeting scheduled for Thursday, September 17, 2026 at 12:00 Noon (IST) through VC/OAVM",
+   "Book closure from September 11, 2026 to September 17, 2026 (both days inclusive)",
+   "Remote e-voting period: September 14, 2026 (9:00 A.M. IST) to September 16, 2026 (5:00 P.M. IST)",
+   "Cut-off date for e-voting eligibility: September 10, 2026",
+   "Registrar & Share Transfer Agent: M/s Bigshare Services Private Limited",
    "Cost Auditor for FY 2026-27: M/s. Divyesh Vagadiya & Associates, Cost Accountants",
    "Secretarial Auditors: M/s. Govil Rathi & Associates, Practicing Company Secretaries",
    "Internal Auditors: M/s. K A R M A & CO LLP, Chartered Accountants",
-   "Registrar & Share Transfer Agent: M/s Bigshare Services Private Limited",
    "CIN: L24304GJ2018PLC105071",
    "Website: www.paragonind.com",
    "The Board of Directors have not recommended any dividend for the year under review (Previous Year: Nil).",
    "The Company has not accepted deposits from the public during the year under review.",
    "During the year under review, there is no change in capital structure.",
-   "The Company does not have subsidiary company, joint venture or associate companies during the year.",
-   "The Board of Directors of the Company duly met 6 (Six) times during the year.",
+   "The Company has complied with the applicable Secretarial Standards issued by the Institute of Company Secretaries of India on Board Meetings and General Meetings.",
+   "No complaints pursuant to the provisions of the Sexual Harassment of Women at the Workplace (Prevention, Prohibition and Redressal) Act, 2013 have been received during the year under review.",
+   "The Company has in place a Vigil Mechanism Policy (Whistle Blower Policy) for Directors and employees to report genuine concerns. During the year under review, no complaints or instances in this regard have been reported.",
+   "The Board of Directors of the Company duly met 6 (Six) times during the year under review.",
    "The Company has the following 4 (Four) Board Committees: Audit Committee, Nomination and Remuneration Committee, Stakeholders Relationship Committee, Corporate Social Responsibility Committee.",
    "M/s. Govil Rathi & Associates, Practicing Company Secretaries, is appointed as the Secretarial Auditors for the financial year ended on March 31, 2026.",
    "M/s Divyesh Vagadiya & Associates, Cost Accountants have been duly re-appointed as the Cost Auditors for the financial year 2026-27.",
    "M/s. K A R M A & CO LLP, Chartered Accountants have been duly re-appointed as the Internal Auditors for the financial year 2026-27.",
-   "No complaints pursuant to the provisions of the Sexual Harassment of Women at the Workplace (Prevention, Prohibition and Redressal) Act, 2013 have been received during the year under review.",
-   "The Company has complied with the applicable Secretarial Standards issued by the Institute of Company Secretaries of India on Board Meetings and General Meetings.",
-   "As per the requirement of the Maternity Benefit Act, 1961 and rules made thereunder, your company has complied with the provisions.",
-   "There is no proceeding pending under the Insolvency and Bankruptcy Code, 2016.",
+   "The Annual Return as on 31st March, 2026 is available on the Company's website i.e. www.paragonind.com under investor section.",
+   "The Company has adopted the Dividend Distribution Policy and the said policy is available on the website of the Company i.e. www.paragonind.com under investor section.",
+   "The Nomination and remuneration policy for the Directors, Key Managerial Personnel and Senior Management Personnel is available on the website of the Company i.e. www.paragonind.com under investor section.",
+   "The CSR Policy of the Company as approved by the Board on the recommendation of the CSR Committee are available on the website of the Company i.e. www.paragonind.com under investor section.",
+   "The Vigil Mechanism Policy (Whistle Blower Policy) is available on the Company's Website i.e. www.paragonind.com under investor section.",
    "Foreign Exchange Earnings: Rs. 4,339.51 Lakhs",
    "Foreign Exchange Outgo: Rs. 794.03 Lakhs",
-   "CSR Expenditure: Rs. 27.76 Lakhs spent on Jay Harihar Krupa Foundation (CSR00078243) in Ahmedabad, Gujarat",
-   "Average net profit for last three financial years (Section 135(5)): Rs. 1,387.83 Lakh",
-   "Prescribed CSR expenditure: Rs. 27.76 Lakhs (2% of Average Net Profit)",
-   "Total income for year: Rs. 11,088.92 Lakh (previous year: Rs. 11,711.85 Lakh)",
-   "Net profit after tax: Rs. 904.58 Lakh (previous year: Rs. 591.80 Lakh)",
-   "Net profit before tax: Rs. 1,214.82 Lakh (previous year: Rs. 828.19 Lakh)",
-   "Product portfolio expanded from around 100 products in Fiscal 2021 to around 140 products in Fiscal 2023 and as of March 31, 2025",
-   "As of March 31, 2026, product portfolio comprised of around 140 products",
+   "CSR expenditure: Rs. 27.76 Lakhs (2% of Average Net Profit of Rs. 1,387.83 Lakh)",
+   "Total income: Rs. 11,088.92 Lakh (FY2026) vs Rs. 11,711.85 Lakh (FY2025)",
+   "Net profit after tax: Rs. 904.58 Lakh (FY2026) vs Rs. 591.80 Lakh (FY2025)",
+   "Product portfolio expanded from around 100 products in Fiscal 2021 to around 140 products in Fiscal 2023 and as of March 31, 2026",
    "R&D team of 14 technocrats as of March 31, 2025",
    "Chemistry capabilities: Acetylation, Amination, Catalytic hydrogenation, Chlorosulfonation, Methoxylation, Nitration, Amidation, Ethoxylation, Sulphonation",
-   "No capital investment on energy conservation equipment during the year",
-   "Technology absorption: Management regularly keeps watch on latest technological developments; will work on import of new technology after evaluation of requirement in future; Benefits derived: Not Applicable; Imported technology details: Not Applicable",
-   "Company has not declared or paid dividend during the year.",
-   "Company does not have any subsidiary/associate/JV and no consolidated financial statements are required to be prepared.",
-   "Company has made and maintained the cost records as prescribed by the Central Government under section 148(1) of the Act.",
-   "Company has an internal audit system commensurate with the nature and size of the business. Company has appointed internal auditor for the period covered under audit as required under the provisions of section 138 of the Companies Act, 2013.",
+   "The company has not declared or paid dividend during the year.",
+   "The Company does not have any pending litigations which would impact its financial position (as per Auditor's Report under Rule 11).",
+   "The Company did not have any long-term contracts including derivative contracts for which there were any material foreseeable losses.",
+   "There were no amounts which were required to be transferred to the Investor Education and Protection Fund.",
+   "The Company has not made any investment in, provided any guarantee or security or granted any loans or advances in the nature of loans, secured or unsecured, to companies, firms and limited liability partnership or other parties covered under the register maintained under section 189 of the Companies Act, 2013.",
+   "The Company has not accepted deposits (including deemed deposits) from the public within the meaning of Sections 73 to 76 of the Act.",
+   "The Company has made and maintained the cost records as prescribed by the Central Government under section 148(1) of the Act.",
+   "The Company has not defaulted in repayment of any loans or other borrowings or in the payment of interest thereon to any lender.",
+   "The Company has not been declared willful defaulter by any bank or financial institution or other lender.",
    "No fraud by the Company and no material fraud on the Company has been noticed or reported during the year.",
-   "No whistle blower complaints received by the Company during the year.",
-   "Company has not incurred cash losses during the financial year covered by audit and the immediately preceding financial year.",
-   "Identification of the components of Property, Plant & Equipments as required under revised AS 10 is under process.",
-   "IPO of 51,66,000 equity shares aggregating to Rs 516.60 Million; listed on NSE SME Platform on 03rd November 2023",
-   "IPO expenses of Rs 476.59 Lakhs adjusted against securities premium account",
-   "IPO proceeds utilization (net of offer expenses) total Rs 5,166.00 Lakhs; utilized Rs 5,041.94 Lakhs; unutilized Rs 124.06 Lakhs as of 31st March 2026",
-   "Repayment of borrowings Rs 1,290.00 Lakhs fully utilized from IPO proceeds",
-   "Working capital funding Rs 1,300.00 Lakhs fully utilized from IPO proceeds",
-   "General corporate purpose Rs 1,220.90 Lakhs fully utilized from IPO proceeds",
-   "Issue related expenses Rs 467.62 Lakhs fully utilized",
-   "Current Ratio improved to 9.86 from 6.96 (42% variance) due to repayment of borrowings from IPO proceeds and increase in current assets",
-   "Debt Equity Ratio improved to 0.01 from 0.04 (-69% variance) due to early repayment of long-term borrowings from IPO proceeds and increase in shareholders' equity",
-   "Debt Service Coverage Ratio improved to 30.87 from 19.65 (57% variance) due to improved profitability and reduced debt service obligations",
-   "Return on Equity (ROE) improved to 0.10 from 0.07 (41% variance) due to improved operational efficiency",
-   "Trade Receivables Turnover Ratio declined to 2.61 from 3.52 (-26% variance) due to extended credit periods offered to customers",
-   "Trade Payables Turnover Ratio improved to 9.31 from 7.33 (27% variance) due to early settlement of vendor dues utilizing IPO proceeds",
-   "Net Profit Ratio improved to 8.46% from 5.18% (63% variance) due to better cost control and improved operational efficiency",
-   "Return on Capital Employed (ROCE) improved to 12.31% from 9.02% (37% variance) due to improved operational performance",
-   "Trade Payables ageing as at 31st March 2026: MSME Rs 155.50 Lakhs, Others Rs 494.92 Lakhs, Total Rs 650.42 Lakhs (all less than 1 year)",
-   "Trade Receivables ageing as at 31st March 2026: Undisputed considered good Rs 4,257.99 Lakhs (Rs 4,191.34 Lakhs less than 6 months, Rs 23.67 Lakhs 6 months-1 year, Rs 42.98 Lakhs 1-2 years)",
-   "Revenue from sale of products for 2025-26: Rs 10,688.65 Lakhs; for 2024-25: Rs 11,430.61 Lakhs"
+   "The Company has not incurred cash losses during the financial year covered by our audit and the immediately preceding financial year.",
+   "The company does not have any subsidiary/associate/JV and no consolidated financial statements are required to be prepared.",
+   "Revenue from Operations for FY 2025-26: \u20b910,998.45 Lakhs (\u20b9109.98 Crore); FY 2024-25: \u20b911,610.88 Lakhs (\u20b9116.11 Crore).",
+   "Profit for the period FY 2025-26: \u20b9904.58 Lakhs (\u20b99.05 Crore); FY 2024-25: \u20b9591.80 Lakhs (\u20b95.92 Crore).",
+   "Earnings Per Equity Share (Basic & Diluted) FY 2025-26: \u20b94.62; FY 2024-25: \u20b93.02.",
+   "Total Equity and Liabilities as at 31st March 2026: \u20b910,828.69 Lakhs (\u20b9108.29 Crore).",
+   "Total Assets as at 31st March 2026: \u20b910,828.69 Lakhs (\u20b9108.29 Crore).",
+   "IPO completed in FY 2023-24: 51,66,000 equity shares at Rs.100 per share aggregating Rs.516.60 Million",
+   "Bonus shares issued: 35,00,000 in FY 2022-23 and 1,08,00,000 in FY 2023-24",
+   "CSR expenditure: Rs.27.76 lakhs in FY 2025-26 (fully spent)",
+   "No material discrepancies in quarterly returns filed with banks for working capital facilities",
+   "Company has not utilized working capital facilities from HDFC Bank as at 31 March 2026",
+   "Mrs. Nitaben Vasolia (spouse of Director) expired on 20.09.2025; shares and loan outstanding pending transmission/settlement",
+   "IPO of 51,66,000 equity shares aggregating to Rs. 516.60 Million; listed on SME Platform of NSE on 03rd November, 2023.",
+   "IPO expenses of Rs. 476.59 Lakhs adjusted against securities premium account.",
+   "IPO proceeds utilization (net of offer expenses) total Rs. 5,166.00 Lakhs; utilized Rs. 5,041.94 Lakhs; unutilized Rs. 124.06 Lakhs as of 31st March, 2026."
   ],
   "risks": [
-   "The Company recognizes that the emerging and identified risks need to be managed and mitigated to (a) protect its shareholders and other stakeholders' interest; (b) achieve its business objectives; and (c) enable sustainable growth.",
+   "The Company recognizes that the emerging and identified risks need to be managed and mitigated to (a) protect its shareholders and other stakeholders' interest; (b) achieve its business objectives; and (c) enable sustainable growth. The details of various risks that are being faced by the Company are provided in Management Discussion and Analysis Report.",
    "General economic and business conditions in the markets in which we operate and in the local, regional, national and international economies",
    "Inability to promptly identify and respond to changing customer preferences or evolving trends and If one or more of our major customers choose not to source their requirements from us or to terminate our long-term contracts",
    "Our ability to effectively manage the operations of and costs associated with our manufacturing facilities",
@@ -383,23 +648,42 @@
    "Any adverse outcome in the legal proceedings in which we are involved",
    "Concentration of ownership among our Promoters",
    "Other factors beyond our control",
-   "Accounting software does not have feature of recording audit trail (edit log) facility of each and every transaction, creating an edit log of each change made in books of account along with the date when such changes were made.",
-   "Company has not filed Stock Statement to the bank as company does not use the working capital limits during the current year.",
-   "Company has availed working capital limits aggregating \u20b938.00 crores during the current year, secured by a charge on current assets. However, the company has registered a charge with the Registrar of Companies for only \u20b935.00 crores. The company has not filed a modification of charge for the additional \u20b93.00 crores. In auditor's opinion, this constitutes a default in creation of charge under Section 77 of the Companies Act, 2013.",
-   "Statutory dues: CGST Act, 2017 Interest and Penalty Rs. 96,26,534 for 2020-21; CGST Act, 2017 Interest and Penalty Rs. 25,60,838 for 2019-20. Company is preparing detailed submissions against the orders."
+   "The company is maintaining books of accounts using accounting software which does not have feature of recording audit trail (edit log) facility of each and every transaction, creating an edit log of each change made in books of account along with the date when such changes were made.",
+   "The company has availed working capital limits aggregating \u20b938.00 crores during the current year, secured by a charge on current assets. However, the company has registered a charge with the Registrar of Companies for only \u20b935.00 crores. The company has not filed a modification of charge for the additional \u20b93.00 crores. In our opinion, this constitutes a default in creation of charge under Section 77 of the Companies Act, 2013.",
+   "The Company has been served an Order under section 74 of the CGST Act, 2017 \u2013 In form of GST DRC-07 dated:-02/05/2025. According to the department, demand is created for the various reasons as mentioned in the said order along with the interest and penalty liabilities thereon for tax period April-20 to Mar-21 amounting to Rs. 96,26,534/-. The Company is preparing a detailed submission against the said order.",
+   "The Company has been served an Order under section 74 of the CGST Act, 2017 \u2013 In form of GST DRC-07 dated:-22/01/2026. According to the department, demand is created for the various reasons as mentioned in the said order along with the interest and penalty liabilities thereon for tax period April-19 to Mar-20 amounting to Rs. 25,60,838/-. The Company is preparing a detailed submission against the said order.",
+   "Geopolitical tensions and war-related situations in certain regions may impact export activities",
+   "Pending GST litigations for FY 18-19 and FY 19-20",
+   "Impact of Labour Codes implementation (assessment ongoing)"
   ],
   "subsidiaries": [
    {
-    "name": "The Company does not have subsidiary company, joint venture or associate companies during the year.",
+    "name": "",
     "holding_pct": null,
-    "business": ""
+    "business": "The Company does not have subsidiary company, joint venture or associate companies during the year."
+   },
+   {
+    "name": "Papillion Impex Private Limited",
+    "holding_pct": null,
+    "business": "The company strike off as on reporting date"
    }
   ],
-  "dividend_per_share": 0,
+  "litigation": [
+   "There is no proceeding pending under the Insolvency and Bankruptcy Code, 2016.",
+   "No significant or material orders passed by the regulators, courts, tribunals impacting the going concern status and Company's operations in future.",
+   "The Company has been served an Order under section 74 of the CGST Act, 2017 \u2013 In form of GST DRC-07 dated:-02/05/2025. According to the department, demand is created for the various reasons as mentioned in the said order along with the interest and penalty liabilities thereon for tax period April-20 to Mar-21 amounting to Rs. 96,26,534/-. The Company is preparing a detailed submission against the said order.",
+   "The Company has been served an Order under section 74 of the CGST Act, 2017 \u2013 In form of GST DRC-07 dated:-22/01/2026. According to the department, demand is created for the various reasons as mentioned in the said order along with the interest and penalty liabilities thereon for tax period April-19 to Mar-20 amounting to Rs. 25,60,838/-. The Company is preparing a detailed submission against the said order.",
+   "Litigation Pending with GST Authorities FY 19-20: Demand of Rs. 96,26,534 under section 74 of CGST Act, 2017 (Order dated 02/05/2025)",
+   "Litigation Pending with GST Authorities FY 18-19: Demand of Rs. 25,60,838 under section 74 of CGST Act, 2017 (Order dated 22/01/2026)"
+  ],
   "outlook": [
    {
     "statement": "Our company is well-poised to capitalize on opportunities and initiatives by the Government of India, creating value for all of the stakeholders involved, in the process. We believe a significant demand for our products is generated in India owing to our government's objective to enhance domestic sourcing as well as self-reliance, and that our ability to supply chemical intermediates enables us to tap growth opportunities. We also intend to capitalize on the unutilized capacity at our manufacturing facilitiy to further increase production of our current portfolio and take advantage of the experience of our sales and marketing team to increase our visibility in the domestic and international market.",
     "period": ""
+   },
+   {
+    "statement": "The management has assessed the potential impact of the ongoing geopolitical tensions and war-related situations in certain regions on the Company's business operations, particularly with respect to its export activities. Based on the current evaluation, the Company does not foresee any material adverse impact on its export business or operations.",
+    "period": "foreseeable future"
    }
   ],
   "capex_plans": [
@@ -409,51 +693,79 @@
     "timeline": "During the year"
    },
    {
+    "item": "Capital Advances",
+    "amount_cr": 0.8471,
+    "timeline": "As at 31st March, 2026"
+   },
+   {
     "item": "Funding capital expenditure towards civil construction work in the existing premises of factory",
     "amount_cr": 1.0006,
-    "timeline": "Utilized up to 31st March 2026"
+    "timeline": "Utilized up to 31st March, 2026"
    },
    {
     "item": "Funding Capital Expenditure towards installation of additional plant and machinery for Expansion",
     "amount_cr": 7.8742,
-    "timeline": "Utilized up to 31st March 2026"
+    "timeline": "Utilized up to 31st March, 2026; Unutilized Rs. 1.2406 crore"
    }
   ],
   "contingent_liabilities": [
    {
-    "nature": "CGST Act, 2017 Interest and Penalty demand for tax period April-20 to Mar-21",
+    "nature": "CGST Act, 2017 - Interest and Penalty demand for tax period April-20 to Mar-21 (Order dated 02/05/2025)",
     "amount_cr": 0.9626534
    },
    {
-    "nature": "CGST Act, 2017 Interest and Penalty demand for tax period April-19 to Mar-20",
+    "nature": "CGST Act, 2017 - Interest and Penalty demand for tax period April-19 to Mar-20 (Order dated 22/01/2026)",
     "amount_cr": 0.2560838
+   },
+   {
+    "nature": "Claims against the company not acknowledged as debts (GST Default)",
+    "amount_cr": 1.2187
+   },
+   {
+    "nature": "Litigation Pending with GST Authorities FY 19-20",
+    "amount_cr": 0.9627
+   },
+   {
+    "nature": "Litigation Pending with GST Authorities FY 18-19",
+    "amount_cr": 0.2561
    }
   ],
   "borrowings": [
    {
     "lender_or_type": "Banks/Financial Institutions (Working Capital Limits)",
     "amount_cr": 38.0,
-    "note": "Secured by charge on current assets; charge registered with ROC for only \u20b935.00 crores; modification for additional \u20b93.00 crores not filed"
+    "note": "Secured by charge on current assets; charge registered with ROC for only \u20b935.00 crores, modification for additional \u20b93.00 crores not filed"
    },
    {
     "lender_or_type": "Long-Term Borrowings",
-    "amount_cr": 0.8709,
+    "amount_cr": 8.709,
     "note": "As per Balance Sheet as at 31st March 2026"
    },
    {
     "lender_or_type": "Short-Term Borrowings",
-    "amount_cr": 0.284,
+    "amount_cr": 2.84,
     "note": "As per Balance Sheet as at 31st March 2026"
+   },
+   {
+    "lender_or_type": "HDFC Bank Limited - Vehicle Loans (Secured)",
+    "amount_cr": 0.0536,
+    "note": "Repayable in 60 monthly instalments, interest rates 6.85%-8.85%, secured by hypothecation of respective vehicles"
+   },
+   {
+    "lender_or_type": "Directors & Relatives (Unsecured)",
+    "amount_cr": 0.8173,
+    "note": "Interest-free, repayable on demand, classified as non-current based on management's assessment of repayment upon surplus cash flows"
+   },
+   {
+    "lender_or_type": "HDFC Bank Limited - Working Capital Facilities (Sanctioned)",
+    "amount_cr": 38,
+    "note": "Sanctioned fund-based and non-fund-based facilities aggregating to \u20b938.00 Crores; no utilization as at 31 March 2026"
    },
    {
     "lender_or_type": "Long-Term Borrowings",
     "amount_cr": 0.8709,
-    "note": "Reduced from Rs 3.1259 crore due to early repayment from IPO proceeds"
+    "note": "Reduced from Rs. 3.1259 crore due to early repayment from IPO proceeds"
    }
-  ],
-  "litigation": [
-   "CGST Act, 2017 Interest and Penalty demand for tax period April-20 to Mar-21 amounting to Rs. 96,26,534. Company is preparing a detailed submission against the said order.",
-   "CGST Act, 2017 Interest and Penalty demand for tax period April-19 to Mar-20 amounting to Rs. 25,60,838. Company is preparing a detailed submission against the said order."
   ]
  }
 }
