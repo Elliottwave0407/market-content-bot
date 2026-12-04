@@ -56,7 +56,7 @@ def log_result(route, caption, resp, card_last=None, filed=None):
     try:
         L = card_last or {}
         nm = (L.get("name") or "").strip()
-        if L and not (nm and (caption or "").startswith(nm[:12])):     # card.LAST is stale (a stub or half-year post that rendered no card of its own): never log another company's numbers under this caption
+        if not (nm and (caption or "").startswith(nm[:12])):     # 4 Dec: also when there is no card state at all (L empty) -> every stub used to share the key "?|?|?" and overwrite each other.   # card.LAST is stale (a stub or half-year post that rendered no card of its own): never log another company's numbers under this caption
             L = {"stale_card_state": True}
         qs = L.get("quarters") or []
         key = f"{L.get('ticker', '?')}|{qs[0]['q'] if qs else '?'}|{L.get('basis', '?')}"
