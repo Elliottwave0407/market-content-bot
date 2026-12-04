@@ -1,0 +1,70 @@
+"""Universe coverage audit (4 Dec 2026). usage: python3 scripts/universe_coverage.py
+Why: on 4 Dec a coverage table was built from the BSE-only market-cap file and missed NSE-only and NSE SME (Emerge) companies. This builds the real universe:
+  NSE mainboard (EQUITY_L.csv), NSE SME (SME_EQUITY_L.csv), BSE (store/mcap/mcap.json, every BSE group), counted ONCE per ISIN,
+then reports for every segment how many companies we hold results for (numbers stores results_if / results_bse / results_hist, and result posts store/results) and how many quarters.
+Writes store/coverage/universe_results.json (never overwritten by a partial universe: refuses if NSE lists come back short)."""
+import os, sys, io, csv, json, glob, collections, requests
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+S = os.path.join(ROOT, "store")
+H = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/124 Safari/537.36", "Accept": "text/csv,*/*", "Referer": "https://www.nseindia.com/"}
+def get(url):
+    for t in range(3):
+        try:
+            r = requests.get(url, headers=H, timeout=60)
+            if r.status_code == 200 and len(r.content) > 5000: return r.text
+        except Exception as ex: print("fetch error", type(ex).__name__)
+        import time; time.sleep(5 * (t + 1))
+    return None
+def rows(txt):
+    return [{k.strip(): (v or "").strip() for k, v in r.items() if k} for r in csv.DictReader(io.StringIO(txt))]
+nse = get("https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv")
+sme = get("https://nsearchives.nseindia.com/emerge/corporates/content/SME_EQUITY_L.csv")
+if not nse or not sme: print("PROBLEM: could not fetch the NSE lists (nse=%s sme=%s)" % (bool(nse), bool(sme))); sys.exit(1)
+U = {}   # isin -> {name, sym, seg set}
+def add(i, name, sym, seg):
+    if not i or not i.startswith("INE") and not i.startswith("INF") and not i[:2] == "IN": return
+    d = U.setdefault(i, {"name": name, "sym": sym, "seg": set()}); d["seg"].add(seg)
+    if sym and not d.get("sym"): d["sym"] = sym
+nn = ns = 0
+for r in rows(nse):
+    ser = r.get("SERIES", "")
+    add(r.get("ISIN NUMBER"), r.get("NAME OF COMPANY"), r.get("SYMBOL"), "NSE mainboard"); nn += 1
+for r in rows(sme):
+    add(r.get("ISIN NUMBER"), r.get("NAME OF COMPANY"), r.get("SYMBOL"), "NSE SME"); ns += 1
+print("NSE mainboard rows", nn, "| NSE SME rows", ns)
+if nn < 1500 or ns < 200: print("PROBLEM: NSE lists look short; refusing"); sys.exit(1)
+mc = json.load(open(os.path.join(S, "mcap", "mcap.json")))
+BSE_SME = {"M", "MT", "MS"}
+for i, v in mc.items(): add(i, v.get("n"), None, "BSE SME" if v.get("g") in BSE_SME else "BSE mainboard")
+held = collections.defaultdict(set)   # isin -> quarters
+def jl(p):
+    for l in open(p, encoding="utf-8", errors="ignore"):
+        l = l.strip()
+        if l:
+            try: yield json.loads(l)
+            except Exception: pass
+for r in jl(os.path.join(S, "results_if", "numbers.jsonl")):
+    if r.get("isin"): held[r["isin"]].add(r.get("to"))
+for f in ("results_bse", "results_hist"):
+    for r in jl(os.path.join(S, f, "numbers.jsonl")):
+        if r.get("isin"): held[r["isin"]].add(r.get("q"))
+sym2isin = {d["sym"]: i for i, d in U.items() if d.get("sym")}
+posted = set()
+for f in glob.glob(os.path.join(S, "results", "*.jsonl")):
+    for r in jl(f):
+        t = (r.get("ticker") or "").upper()
+        if t in sym2isin: posted.add(sym2isin[t])
+by = collections.defaultdict(lambda: [0, 0, 0, 0])   # total, numbers store, posts only, nothing
+for i, d in U.items():
+    key = " + ".join(sorted(d["seg"]))
+    by[key][0] += 1
+    if held.get(i): by[key][1] += 1
+    elif i in posted: by[key][2] += 1
+    else: by[key][3] += 1
+print("%-34s %6s %8s %9s %8s" % ("segment (listed on)", "total", "numbers", "posts-only", "nothing"))
+for k, v in sorted(by.items(), key=lambda x: -x[1][0]): print("%-34s %6d %8d %9d %8d" % (k, *v))
+print("TOTAL unique ISINs", len(U))
+os.makedirs(os.path.join(S, "coverage"), exist_ok=True)
+json.dump({"unique_isins": len(U), "by_segment": {k: dict(total=v[0], numbers_store=v[1], posts_only=v[2], nothing=v[3]) for k, v in by.items()},
+           "missing": sorted([{"isin": i, "name": d["name"], "sym": d.get("sym"), "seg": sorted(d["seg"])} for i, d in U.items() if not held.get(i)], key=lambda x: x["isin"])},
+          open(os.path.join(S, "coverage", "universe_results.json"), "w"), indent=0)
