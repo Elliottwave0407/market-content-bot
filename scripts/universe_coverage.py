@@ -69,16 +69,23 @@ for f in glob.glob(os.path.join(S, "concall_facts*", "*.jsonl")):
         if c in s2i: cc.add(s2i[c])
         if sy in sym2isin: cc.add(sym2isin[sy])
         if c.startswith("NSE:") and c[4:] in sym2isin: cc.add(sym2isin[c[4:]])
+import re
+nm2isin = {re.sub(r"[^a-z0-9]", "", (d.get("name") or "").lower()): i for i, d in U.items() if d.get("name")}
 pp_l, pp_r, ar_l = set(), set(), set()
 for f in glob.glob(os.path.join(S, "ppt_listing", "*.jsonl")):
     for r in jl(f):
-        if r.get("isin"): pp_l.add(r["isin"])
+        i = r.get("isin") or sym2isin.get(r.get("symbol"))
+        if i: pp_l.add(i)
 for f in glob.glob(os.path.join(S, "ppt_facts", "*.jsonl")):
     for r in jl(f):
-        if r.get("isin"): pp_r.add(r["isin"])
+        i = r.get("isin") if r.get("isin") not in (None, "None") else None
+        if not i and str(r.get("key", "")).startswith("N:"): i = nm2isin.get(str(r["key"])[2:].split("|")[0])
+        if not i: i = nm2isin.get(re.sub(r"[^a-z0-9]", "", (r.get("name") or "").lower()))
+        if i: pp_r.add(i)
 for f in glob.glob(os.path.join(S, "annual_reports", "*.jsonl")):
     for r in jl(f):
-        if r.get("isin"): ar_l.add(r["isin"])
+        i = r.get("isin") or sym2isin.get(r.get("symbol"))
+        if i: ar_l.add(i)
 ar_r = {os.path.basename(f)[:12] for f in glob.glob(os.path.join(S, "annual_report_deep", "INE*.json"))}
 by = collections.defaultdict(lambda: collections.Counter())
 for i, d in U.items():
