@@ -70,17 +70,23 @@ for l in open(R + "annual_reports/merged.jsonl"):
 PRI = R + "annual_report_deep/_priority.json"
 want = [x for x in os.environ.get("ISINS", "").split(",") if x] or (json.load(open(PRI)) if os.path.exists(PRI) else list(recs))
 t0 = time.time(); n = 0
-for isin in want:
-    if n >= MAXN or time.time() - t0 > BUDGET: break
+import threading
+_lk = threading.Lock(); OUTER = int(os.environ.get("OUTER", "3"))      # 4 Dec: read several reports at once (one report at a time took ~2 min each; calls are latency-bound, 429s were rare)
+todo = [x for x in want if recs.get(x) and not os.path.exists(OUT + "%s_%d.json" % (x, FY))]
+def one(isin):
+    global n
+    with _lk:
+        if n >= MAXN or time.time() - t0 > BUDGET: return
+        n += 1
     r = recs.get(isin); fn = OUT + "%s_%d.json" % (isin, FY)
-    if not r or os.path.exists(fn): continue
-    n += 1
     try:
         pdf = fetch(r["url"]); t = text_of(pdf) if pdf else ""
-        if len(t) < 8000: json.dump({"isin": isin, "fy": FY, "src": r["url"], "skip": "no_text_or_unfetchable", "chars": len(t)}, open(fn, "w")); print(isin, "skip", len(t)); continue
+        if len(t) < 8000: json.dump({"isin": isin, "fy": FY, "src": r["url"], "skip": "no_text_or_unfetchable", "chars": len(t)}, open(fn, "w")); print(isin, "skip", len(t)); return
         cs, total = chunks(t); acc = {}; ok = 0
         with ThreadPoolExecutor(int(os.environ.get("WORKERS", "6"))) as ex:
             res = list(ex.map(ask, cs))
+        for k_i, f in enumerate(res):          # one more try for any chunk that failed (14% of reports had a failed chunk)
+            if not f: res[k_i] = ask(cs[k_i])
         for f in res:
             if f: merge(acc, f); ok += 1
         for f_ in (acc.get("business") or {},):      # tidy: case-insensitive duplicate names, cap noisy lists
@@ -92,6 +98,8 @@ for isin in want:
                 if k_ in f_: f_[k_] = L
         if "other_notable" in acc: acc["other_notable"] = acc["other_notable"][:60]
         json.dump({"isin": isin, "name": r["name"], "fy": FY, "src": r["url"], "model": MODEL, "chars": total, "chunks": len(cs), "chunks_ok": ok, "facts": acc}, open(fn, "w"), indent=1)
-        print(isin, r["name"][:26], "chars", total, "chunks %d/%d" % (ok, len(cs)), "%ds" % (time.time() - t0))
+        print(isin, r["name"][:26], "chars", total, "chunks %d/%d" % (ok, len(cs)), "%ds" % (time.time() - t0), flush=True)
     except Exception as e: print(isin, "error", str(e)[:80])
+with ThreadPoolExecutor(OUTER) as pool:
+    list(pool.map(one, todo))
 print("done", n)

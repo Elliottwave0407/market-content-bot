@@ -32,7 +32,7 @@ for k in 0 1 2 3 4 5 6; do
       concall-reread)     gh api -X POST repos/$R/actions/workflows/concall-reread.yml/dispatches -f ref=main -f 'inputs[dry]=0' -f 'inputs[maxn]=0' -f 'inputs[budget_min]=150' -f 'inputs[workers]=6' -f 'inputs[schema_v]=3' ;;
       concall-supplement) gh api -X POST repos/$R/actions/workflows/concall-supplement.yml/dispatches -f ref=main -f 'inputs[n]=400' -f 'inputs[budget_min]=100' -f 'inputs[workers]=6' -f 'inputs[auto]=1' ;;
       ar-read)            gh api -X POST repos/$R/actions/workflows/ar-read.yml/dispatches -f ref=main -f 'inputs[dry]=0' -f 'inputs[maxn]=700' -f 'inputs[budget_min]=100' ;;
-      ar-deep)            gh api -X POST repos/$R/actions/workflows/ar-deep.yml/dispatches -f ref=main -f 'inputs[dry]=0' -f 'inputs[maxn]=40' -f 'inputs[budget_min]=110' ;;
+      ar-deep)            gh api -X POST repos/$R/actions/workflows/ar-deep.yml/dispatches -f ref=main -f 'inputs[dry]=0' -f 'inputs[maxn]=120' -f 'inputs[budget_min]=110' ;;
       ppt-ingest)         gh api -X POST repos/$R/actions/workflows/ppt-ingest.yml/dispatches -f ref=main -f 'inputs[dry]=0' -f 'inputs[maxn]=0' -f 'inputs[budget_min]=100' -f 'inputs[workers]=8' ;;
     esac && echo "started $e"
     exit 0
