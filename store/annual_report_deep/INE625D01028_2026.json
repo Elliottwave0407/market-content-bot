@@ -6,13 +6,13 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 652404,
  "chunks": 17,
- "chunks_ok": 15,
+ "chunks_ok": 17,
  "facts": {
   "business": {
    "description": "Standard Capital Markets Limited (SCML) is a public limited company incorporated on 19 February 1987, listed on BSE since March 1995, and registered with RBI as a Non-Banking Financial Company (NBFC) - Non-Deposit Accepting since March 2003. The company provides innovative and responsible financial solutions to businesses, entrepreneurs, and individuals.",
    "products": [
     {
-     "name": "Personal Loan (Personal Credit)",
+     "name": "Personal Loan",
      "share_of_revenue_pct": null,
      "note": "Flexible personal loan facility with pre-approved credit limit that can be drawn multiple times, repaid at own pace, and reused."
     },
@@ -34,12 +34,12 @@
     {
      "name": "Education Loans",
      "share_of_revenue_pct": null,
-     "note": "Portfolio targeted for growth"
+     "note": "Part of portfolio growth strategy"
     },
     {
      "name": "Customer Durables Loans",
      "share_of_revenue_pct": null,
-     "note": "Business targeted for expansion"
+     "note": "Business expansion area"
     },
     {
      "name": "Business Loans",
@@ -57,34 +57,69 @@
      "note": "Principal business activity is to give loans"
     },
     {
-     "name": "Financial assets (loans, investments)",
+     "name": "Secured Loans",
      "share_of_revenue_pct": null,
-     "note": "Revenue from interest on financial assets measured at amortised cost and FVTPL, delayed payment interest on realisation basis"
+     "note": "Includes purchase of financial assets and term loans"
     },
     {
-     "name": "Equity investments",
+     "name": "Unsecured Loans",
      "share_of_revenue_pct": null,
-     "note": "Dividend income recognised when right to receive payment is established; fair value changes through OCI or P&L"
+     "note": "Includes standard, sub-standard, and doubtful assets"
+    },
+    {
+     "name": "Overdraft Facilities",
+     "share_of_revenue_pct": null,
+     "note": "To related parties and others"
+    },
+    {
+     "name": "Investment in Security Receipts",
+     "share_of_revenue_pct": null,
+     "note": "Classified at fair value through P&L"
+    },
+    {
+     "name": "Investment in Debentures",
+     "share_of_revenue_pct": null,
+     "note": "Compulsorily Convertible Debentures at amortized cost"
+    },
+    {
+     "name": "Equity Investments",
+     "share_of_revenue_pct": null,
+     "note": "Strategic investments designated at FVOCI and trading portfolio at FVTPL"
+    },
+    {
+     "name": "Financial assets (loans, investments)",
+     "share_of_revenue_pct": null,
+     "note": "Revenue from interest on financial assets measured at amortised cost and FVTPL"
     },
     {
      "name": "Fee and commission services",
      "share_of_revenue_pct": null,
-     "note": "Fees and commission expenses for value added services, product distribution, recovery charges, portfolio management fees recognised on accrual basis"
+     "note": "Fees and commission expenses not directly linked to sourcing of financial assets"
     },
     {
-     "name": "Loans and Advances",
+     "name": "Loans and Advances (Secured and Unsecured)",
      "share_of_revenue_pct": null,
-     "note": "Includes secured and unsecured loans, term loans, and purchase of financial assets"
+     "note": "Includes standard, sub-standard, and doubtful assets; major revenue from interest on loans"
     },
     {
-     "name": "Investment in Security Receipts, Debentures, CCPS, and Equity Shares",
+     "name": "Investment in Debentures (CCD)",
      "share_of_revenue_pct": null,
-     "note": "Measured at fair value through P&L, OCI, or amortized cost"
+     "note": "Compulsorily Convertible Debentures measured at amortised cost"
     },
     {
-     "name": "Investments in shares and securities",
+     "name": "Investment in Equity Shares (Unquoted)",
      "share_of_revenue_pct": null,
-     "note": "Quoted and unquoted equity, debentures, mutual funds, government securities, security receipts"
+     "note": "Measured at fair value through OCI; includes Pind Hospitality, VI Exports, VI Farm Organics, Horizon Global, Landsmill Holding, Sunbridge Solar"
+    },
+    {
+     "name": "Loan Arrangement and Syndication Fees",
+     "share_of_revenue_pct": null,
+     "note": "Fee-based income from loan syndication"
+    },
+    {
+     "name": "Commission on Corporate Guarantee",
+     "share_of_revenue_pct": null,
+     "note": "Fee income from corporate guarantee commissions"
     }
    ],
    "customers": [
@@ -92,19 +127,31 @@
     "entrepreneurs",
     "businesses",
     "Small & Medium Enterprises (SMEs)",
-    "Retail customers",
-    "Corporate borrowers",
     "MSMEs",
-    "Underserved and unbanked segments",
+    "retail customers",
+    "corporate borrowers",
+    "underserved and unbanked segments",
     "Retail",
     "SME",
     "Corporate",
     "Underbanked populations in rural and semi-urban geographies",
-    "Other than related parties"
+    "Loan customers",
+    "Banks",
+    "Asset reconstruction companies",
+    "Borrowers",
+    "Investors",
+    "Counterparties in financial transactions",
+    "Borrowers (corporate and others)",
+    "Investee companies (via security receipts, debentures, equity)",
+    "Counterparties for loan syndication and corporate guarantees"
    ],
    "geographies": [
     {
      "name": "India",
+     "share_pct": null
+    },
+    {
+     "name": "semi-urban and rural markets",
      "share_pct": null
     }
    ],
@@ -113,27 +160,29 @@
     "financial services",
     "NBFC sector",
     "MSME sector",
-    "Education finance",
-    "Consumer durables finance",
-    "Semi-urban and rural markets",
+    "education finance",
+    "consumer durables finance",
+    "financial inclusion",
     "Retail",
     "SME",
     "Corporate",
-    "Financial inclusion",
     "Lending",
     "Investment management",
-    "Borrowers seeking loans and advances"
+    "Corporate borrowers",
+    "Financial institutions",
+    "Special purpose vehicles / trusts"
    ],
    "brands_or_certifications": [
     "RBI registered NBFC - Non-Deposit Accepting",
-    "BSE Listed (Scrip Code: 511700)",
+    "BSE listed (Scrip Code: 511700)",
     "CIN: L74899DL1987PLC027057",
-    "NBFC-Middle Layer registration with RBI",
-    "ISO certification not mentioned",
-    "Certificate of Registration from Reserve Bank of India (RBI) to carry on the business of Non-Banking Financial Institution",
-    "RBI registered NBFC"
+    "NBFC-Middle Layer classification by RBI",
+    "Scale-Based Regulation (SBR) framework compliant",
+    "Certificate of Registration from Reserve Bank of India (RBI) to carry on the business of Non-Banking Financial Institution"
    ],
    "competitors_named": [
+    "banks",
+    "fintech",
     "Scheduled commercial banks",
     "Technology-first digital lenders",
     "New-age fintech platforms"
@@ -149,8 +198,8 @@
     "period": "ongoing"
    },
    {
-    "statement": "The overall industry outlook improved tangibly during FY2025-26. The Company anticipates meaningful opportunities in diversifying into new financial products and deepening penetration across semi-urban and rural markets. Committed to growing MSME and Education Loan portfolios, expanding Customer Durables Loans business, improving Net Interest Margins (NIM), and augmenting fee-based income streams. Intends to leverage advanced analytics and automate key operational processes for faster turnaround and superior customer experience. Long-term outlook for NBFC sector remains distinctly positive, anchored in India's structural growth narrative and sustained demand for innovative, inclusive financial solutions.",
-    "period": "Medium term"
+    "statement": "The overall industry outlook improved tangibly during FY2025-26. The Company anticipates meaningful opportunities in diversifying into new financial products and deepening penetration across semi-urban and rural markets. Committed to growing MSME and Education Loan portfolios, expanding Customer Durables Loans business, improving Net Interest Margins (NIM), and augmenting fee-based income streams. Intends to leverage advanced analytics capabilities and automate key operational processes for faster turnaround and superior customer experience. Long-term outlook for NBFC sector remains distinctly positive, anchored in India's structural growth narrative and sustained demand for innovative, inclusive financial solutions.",
+    "period": "medium term"
    },
    {
     "statement": "The Indian economy continues to demonstrate commendable resilience, underpinned by robust domestic demand, sustained government-led infrastructure spending, and rapid digital adoption across sectors. The NBFC sector is well-positioned to play a pivotal role in supporting credit growth, advancing financial inclusion, and ensuring last-mile delivery of financial services to India's vast and diverse population.",
@@ -201,22 +250,42 @@
    {
     "name": "Standard Capital Advisors Limited",
     "holding_pct": 100,
-    "business": "Subsidiary with share capital of Rs 1,000 lakhs, other equity of Rs -19,246.51 lakhs, total assets of Rs 18,301.04 lakhs, total liabilities of Rs 18,301.04 lakhs, zero turnover, loss before tax of Rs 18,589.03 lakhs, loss after tax of Rs 18,589.03 lakhs"
+    "business": "Subsidiary with share capital of Rs 1,000 lakhs, other equity of Rs -19,246.51 lakhs, total assets Rs 18,301.04 lakhs, total liabilities Rs 18,301.04 lakhs, zero turnover, loss before tax Rs 18,589.03 lakhs"
    },
    {
     "name": "Standard Insurance Broking Limited",
     "holding_pct": 100,
-    "business": "Subsidiary with share capital of Rs 100,000 lakhs"
+    "business": "Subsidiary with share capital of Rs 100,000 lakhs, other equity Rs -150.53 lakhs, total assets Rs 150.53 lakhs, total liabilities Rs 150.53 lakhs, zero turnover, loss before tax Rs 150.53 lakhs"
    },
    {
     "name": "Standard ARC Limited",
     "holding_pct": 100,
-    "business": "Subsidiary with share capital of Rs 10,000 lakhs, other equity of Rs -150.53 lakhs, total assets of Rs 150.53 lakhs, total liabilities of Rs 150.53 lakhs, zero turnover, loss before tax of Rs 150.53 lakhs, loss after tax of Rs 150.53 lakhs"
+    "business": "Subsidiary with share capital of Rs 10,000 lakhs, other equity Rs -150.53 lakhs, total assets Rs 150.53 lakhs, total liabilities Rs 150.53 lakhs, zero turnover, loss before tax Rs 150.53 lakhs"
    },
    {
     "name": "KRV Brooms Private Limited",
     "holding_pct": 100,
-    "business": "Subsidiary with share capital of Rs 1,000 lakhs, other equity of Rs -51,511.77 lakhs, total assets of Rs 1,86,690.62 lakhs, total liabilities of Rs 2,38,202.39 lakhs, turnover of Rs 325 lakhs, loss before tax of Rs 22,702.70 lakhs, loss after tax of Rs 22,377.70 lakhs. Divested entire shareholding to Standard Infracap Services Limited effective April 1, 2026, ceased to be subsidiary."
+    "business": "Subsidiary with share capital of Rs 1,000 lakhs, other equity Rs -51,511.77 lakhs, total assets Rs 1,86,690.62 lakhs, total liabilities Rs 2,38,202.39 lakhs, turnover Rs 325 lakhs, loss before tax Rs 22,702.70 lakhs. Divested entire shareholding to Standard Infracap Services Limited effective April 1, 2026, ceased to be subsidiary"
+   },
+   {
+    "name": "KRV Brooms Private Limited",
+    "holding_pct": null,
+    "business": "Not specified"
+   },
+   {
+    "name": "Standard Insurance Broking Ltd",
+    "holding_pct": null,
+    "business": "Insurance broking"
+   },
+   {
+    "name": "Standard Capital Advisor Pvt Ltd",
+    "holding_pct": null,
+    "business": "Capital advisory"
+   },
+   {
+    "name": "Standard ARC Limited",
+    "holding_pct": null,
+    "business": "Asset reconstruction"
    },
    {
     "name": "Standard Insurance Broking Ltd",
@@ -229,7 +298,7 @@
     "business": ""
    },
    {
-    "name": "Subsidiary (not named in this part)",
+    "name": "",
     "holding_pct": null,
     "business": ""
    },
@@ -257,17 +326,17 @@
   "related_party": [
    {
     "party": "M/s Titanium Unlisted Assets Private Limited",
-    "nature": "Material Related Party Transaction approval sought for FY2026-27",
+    "nature": "Material related party transaction approval sought for FY2026-27",
     "amount_cr": 500
    },
    {
     "party": "M/s Titanium Holding India Private Limited",
-    "nature": "Material Related Party Transaction approval sought for FY2026-27",
+    "nature": "Material related party transaction approval sought for FY2026-27",
     "amount_cr": 500
    },
    {
     "party": "Titanium Unlisted Assets Private Limited",
-    "nature": "Loans and Advances (short term, long term, secured, unsecured) - Given / Availed",
+    "nature": "Loans and Advances (short term, long term, secured, unsecured) - Given / Availed, purchase and sale of goods and/or services, rendering and availing of services, investments",
     "amount_cr": 500
    },
    {
@@ -282,18 +351,28 @@
    },
    {
     "party": "Standard Infracap Services Limited",
-    "nature": "Group company, purchaser of KRV Brooms Private Limited shares",
+    "nature": "Group company - purchased KRV Brooms Private Limited",
     "amount_cr": null
    },
    {
     "party": "Related parties",
-    "nature": "Contracts/arrangements/transactions entered during the year; prior approval of shareholders obtained wherever required; details disclosed in Financial Statements; none in conflict with company's interests",
+    "nature": "The Company entered into certain contracts/arrangements/transactions with related parties. Prior approval of the shareholders was duly obtained in the General Meeting, wherever required. The details of Related Party Transactions have also been appropriately disclosed in the Financial Statements. None of the transactions entered into with related parties were in conflict with the interests of the Company.",
     "amount_cr": null
    },
    {
     "party": "related parties",
     "nature": "all transactions with the related parties are in compliance with section 177 and 188 of the Act, where applicable and the details have been disclosed in the standalone financial statements as required by the applicable accounting standards",
     "amount_cr": null
+   },
+   {
+    "party": "Overdraft facilities to Related Parties",
+    "nature": "Loan",
+    "amount_cr": 0.566
+   },
+   {
+    "party": "Unsecured loans from Related Parties",
+    "nature": "Borrowing",
+    "amount_cr": 2.4844
    },
    {
     "party": "Amplitude Infrastructure Pvt Ltd",
@@ -324,11 +403,6 @@
     "party": "Standard Infra cap Services Pvt Ltd",
     "nature": "Enterprises owned or significantly influenced by key management personnel or their relatives",
     "amount_cr": 0.3143
-   },
-   {
-    "party": "Gauravjindal",
-    "nature": "Enterprises owned or significantly influenced by key management personnel or their relatives",
-    "amount_cr": 0.0094
    },
    {
     "party": "Titanium Unlisted Assets Pvt Ltd",
@@ -407,11 +481,11 @@
    },
    {
     "party": "Srikaya Foundation",
-    "nature": "CSR Expenditure",
+    "nature": "Enterprises owned or significantly influenced by key management personnel or their relatives",
     "amount_cr": 0.2373
    },
    {
-    "party": "Mr. Gauravjindal",
+    "party": "Mr. Gaurav Jindal",
     "nature": "Material RPT",
     "amount_cr": null
    },
@@ -521,6 +595,11 @@
     "amount_cr": 38.82
    },
    {
+    "party": "Related Parties (Overdraft facilities)",
+    "nature": "Overdraft facilities to related parties",
+    "amount_cr": 0.0
+   },
+   {
     "party": "Standard Infracap Services Pvt Ltd",
     "nature": "Borrowing from Related Parties",
     "amount_cr": 12.51
@@ -561,158 +640,8 @@
     "amount_cr": 0.24
    },
    {
-    "party": "Anshita Sharma",
-    "nature": "Remuneration",
-    "amount_cr": 0.06
-   },
-   {
-    "party": "Ram Gopal Jindal",
-    "nature": "Remuneration",
-    "amount_cr": 0.52
-   },
-   {
-    "party": "Vineeta Gautam",
-    "nature": "Remuneration",
-    "amount_cr": 0.11
-   },
-   {
-    "party": "Ayushi Sikka",
-    "nature": "Remuneration",
-    "amount_cr": 0.01
-   },
-   {
-    "party": "Chhavi Dixit",
-    "nature": "Remuneration",
-    "amount_cr": 0.01
-   },
-   {
-    "party": "Divya Kwatra",
-    "nature": "Remuneration",
-    "amount_cr": 0.01
-   },
-   {
-    "party": "Akash Bhatia",
-    "nature": "Remuneration",
-    "amount_cr": 0.1
-   },
-   {
-    "party": "Ghanshyam Prasad Gupta",
-    "nature": "Remuneration",
-    "amount_cr": 0.01
-   },
-   {
-    "party": "Akshay Saxena",
-    "nature": "Remuneration",
-    "amount_cr": 0.0
-   },
-   {
-    "party": "Krishnan",
-    "nature": "Remuneration",
-    "amount_cr": 0.12
-   },
-   {
     "party": "Mr. Gaurav Jindal",
-    "nature": "Material RPT - Approval of Material RPT",
-    "amount_cr": null
-   },
-   {
-    "party": "Mr. Ram Gopal Jindal",
-    "nature": "Material RPT - Approval of Material RPT",
-    "amount_cr": null
-   },
-   {
-    "party": "M/S. Quicktouch Technologies Limited",
-    "nature": "Material RPT - Approval of Material RPT",
-    "amount_cr": null
-   },
-   {
-    "party": "M/S. Genius Township Private Limited",
-    "nature": "Material RPT - Approval of Material RPT",
-    "amount_cr": null
-   },
-   {
-    "party": "M/S. Bir Foods & Restaurants Private Limited",
-    "nature": "Material RPT - Approval of Material RPT",
-    "amount_cr": null
-   },
-   {
-    "party": "M/S. Standard Infracap Services Limited",
-    "nature": "Material RPT - Approval of Material RPT",
-    "amount_cr": null
-   },
-   {
-    "party": "M/S. Standard Capital Advisors Limited",
-    "nature": "Material RPT - Approval of Material RPT",
-    "amount_cr": null
-   },
-   {
-    "party": "M/S. KRV Brooms Private Limited",
-    "nature": "Material RPT - Approval of Material RPT",
-    "amount_cr": null
-   },
-   {
-    "party": "M/S. Hilum Commodities Private Limited",
-    "nature": "Material RPT - Approval of Material RPT",
-    "amount_cr": null
-   },
-   {
-    "party": "M/S. Vein India Scholars Private Limited",
-    "nature": "Material RPT - Approval of Material RPT",
-    "amount_cr": null
-   },
-   {
-    "party": "M/S. Amplitude Infrastructure Private Limited",
-    "nature": "Material RPT - Approval of Material RPT",
-    "amount_cr": null
-   },
-   {
-    "party": "M/S. Intuition Infrastructure Private Limited",
-    "nature": "Material RPT - Approval of Material RPT",
-    "amount_cr": null
-   },
-   {
-    "party": "M/S. Standard Insurance Broking Limited",
-    "nature": "Material RPT - Approval of Material RPT",
-    "amount_cr": null
-   },
-   {
-    "party": "M/S. Titanium Unlisted Assets Private Limited",
-    "nature": "Material RPT - Approval of Material RPT",
-    "amount_cr": null
-   },
-   {
-    "party": "M/S. Titanium Holdings India Private Limited",
-    "nature": "Material RPT - Approval of Material RPT",
-    "amount_cr": null
-   },
-   {
-    "party": "M/S. Standard ARC Limited",
-    "nature": "Material RPT - Approval of Material RPT",
-    "amount_cr": null
-   },
-   {
-    "party": "M/S. ND A Securities Limited",
-    "nature": "Material RPT - Approval of Material RPT",
-    "amount_cr": null
-   },
-   {
-    "party": "M/S. N D A Commodity Brokers Private Limited",
-    "nature": "Material RPT - Approval of Material RPT",
-    "amount_cr": null
-   },
-   {
-    "party": "M/S. N D A Research and Technologies Private Limited",
-    "nature": "Material RPT - Approval of Material RPT",
-    "amount_cr": null
-   },
-   {
-    "party": "M/S. Earth Leasing and Finance Private Limited",
-    "nature": "Material RPT - Approval of Material RPT",
-    "amount_cr": null
-   },
-   {
-    "party": "M/S. Srikaya Foundation",
-    "nature": "Material RPT - Approval of Material RPT",
+    "nature": "Material RPT - Conversion of loan into equity shares",
     "amount_cr": null
    }
   ],
@@ -720,22 +649,47 @@
    {
     "lender_or_type": "Secured, redeemable Non-Convertible Debentures (NCDs)",
     "amount_cr": null,
-    "note": "Issued via private placement during FY2025-26 to strengthen balance sheet and financial capacity; certain NCDs redeemed during the year per terms."
+    "note": "Issued during FY2025-26 via private placement; certain NCDs redeemed during the year per terms."
    },
    {
     "lender_or_type": "Borrowing limit",
     "amount_cr": 1000,
-    "note": "Approval to increase existing borrowing limit up to INR 1000 crores u/s 180(1)(c) passed at 36th AGM on 28th September 2023"
+    "note": "To increase the existing borrowing limit of the company up to INR 1000 crores u/s 180(1)(c) - approved in 36th AGM held on 28th September 2023"
    },
    {
-    "lender_or_type": "Secured, Unlisted, Unrated, Redeemable Non-Convertible Debentures (NCDs)",
+    "lender_or_type": "Non-Convertible Debentures (NCDs)",
     "amount_cr": 900,
-    "note": "Face value of Rs 1,00,000 each, in Five series, on a private placement basis. Proceeds utilised towards General Corporate Purposes."
+    "note": "Secured, Unlisted, Unrated, Redeemable NCDs issued on private placement basis; proceeds utilised towards General Corporate Purposes."
    },
    {
     "lender_or_type": "Borrowings",
     "amount_cr": 2175.1,
     "note": "As at March 31, 2026 (Rs. 2,17,509.91 Lacs)"
+   },
+   {
+    "lender_or_type": "Redeemable Non-Convertible Debentures (NCDs)",
+    "amount_cr": 863.0,
+    "note": "Multiple series with 10% coupon, various maturities from 2028-2031, secured"
+   },
+   {
+    "lender_or_type": "Secured loans from Limited Companies",
+    "amount_cr": 317.947,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Secured loans from Bank",
+    "amount_cr": 1.6205,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Unsecured loans from Limited Companies",
+    "amount_cr": 1307.9942,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Unsecured loans from Related Parties",
+    "amount_cr": 2.4844,
+    "note": "As at March 31, 2026"
    },
    {
     "lender_or_type": "HDFC Bank Ltd",
@@ -745,61 +699,60 @@
    {
     "lender_or_type": "Debentures (Secured)",
     "amount_cr": 863.0,
-    "note": "Outstanding as at 31.03.2025"
+    "note": "Outstanding as on 31.03.2025"
    },
    {
     "lender_or_type": "Term Loans",
     "amount_cr": 1.62,
-    "note": "Outstanding as at 31.03.2025"
+    "note": "Outstanding as on 31.03.2025"
    },
    {
     "lender_or_type": "Inter-corporate loans & borrowing",
     "amount_cr": 1307.99,
-    "note": "Outstanding as at 31.03.2025"
+    "note": "Outstanding as on 31.03.2025"
    },
    {
     "lender_or_type": "Other Loans",
     "amount_cr": 2.48,
-    "note": "Outstanding as at 31.03.2025"
+    "note": "Outstanding as on 31.03.2025"
    },
    {
-    "lender_or_type": "Financial liabilities including long-term and short-term loans and borrowings, derivative financial liabilities, bank overdrafts",
+    "lender_or_type": "Financial liabilities including long-term and short-term loans and borrowings",
     "amount_cr": null,
     "note": "Borrowing costs recognised using effective interest rate (EIR) method"
    },
    {
     "lender_or_type": "Secured loans from Limited Companies",
     "amount_cr": 0.0,
-    "note": "As at March 31, 2026: Rs 0.00 lakh; As at March 31, 2025: Rs 31,794.70 lakh"
+    "note": "Outstanding as at March 31, 2025: Rs 31,794.70 lakh; nil as at March 31, 2026"
    },
    {
     "lender_or_type": "Secured loans from Bank",
     "amount_cr": 1.62,
-    "note": "As at March 31, 2026: Rs 162.05 lakh; As at March 31, 2025: Rs 199.73 lakh"
+    "note": "As at March 31, 2026: Rs 162.05 lakh; as at March 31, 2025: Rs 199.73 lakh"
    },
    {
-    "lender_or_type": "Redeemable Non-Convertible Debentures (NCDs)",
+    "lender_or_type": "Redeemable Non-Convertible Debentures (NCDs) - Secured",
     "amount_cr": 863.0,
-    "note": "As at March 31, 2026: Rs 86,300.00 lakh; As at March 31, 2025: Rs 70,030.00 lakh. Includes multiple series with varying maturity dates and repayment terms amended to redemption upon receipt of receivables from hypothecated/pledged/charged securities."
+    "note": "As at March 31, 2026: Rs 86,300 lakh; includes multiple series (NCD-1 to NCD-7) with varying maturity dates and repayment terms amended to redemption upon receipt of receivables from hypothecated/pledged/charged securities"
    },
    {
     "lender_or_type": "Unsecured loans from Limited Companies",
     "amount_cr": 1307.99,
-    "note": "As at March 31, 2026: Rs 1,30,799.42 lakh; As at March 31, 2025: Rs 11,342.18 lakh"
+    "note": "As at March 31, 2026: Rs 1,30,799.42 lakh; as at March 31, 2025: Rs 11,342.18 lakh"
    },
    {
     "lender_or_type": "Unsecured loans from Directors",
     "amount_cr": 2.51,
-    "note": "As at March 31, 2026: Rs 251.18 lakh; As at March 31, 2025: Rs 2.74 lakh"
+    "note": "As at March 31, 2026: Rs 251.18 lakh; as at March 31, 2025: Rs 2.74 lakh"
    },
    {
     "lender_or_type": "HDFC Bank Ltd",
-    "nature": "Vehicle Loan",
-    "amount_cr": 1.62,
-    "note": ""
+    "note": "Vehicle Loan",
+    "amount_cr": 1.62
    },
    {
-    "lender_or_type": "Debentures (Secured)",
+    "lender_or_type": "Secured Debentures",
     "amount_cr": 863.0,
     "note": "Amount outstanding as on 31.03.2026"
    },
@@ -811,19 +764,19 @@
    {
     "lender_or_type": "Inter-corporate loans & borrowing",
     "amount_cr": 1307.99,
-    "note": "Amount outstanding as on 31.03.2026"
+    "note": "Amount outstanding as on 31.03.2026; Amount overdue: 113.42 crore"
    },
    {
     "lender_or_type": "Other Loans",
     "amount_cr": 2.51,
-    "note": "Amount outstanding as on 31.03.2026"
+    "note": "Amount outstanding as on 31.03.2026; Amount overdue: 113.45 crore"
    }
   ],
   "auditor": {
    "name": "M/s. Krishan Rakesh & Co., Chartered Accountants",
-   "opinion": "There is no qualification, reservation, adverse remark or disclaimer made by M/s Krishan Rakesh & Co, Chartered Accountant, Statutory Auditor of the Company in their Report for the financial year 2025-26.",
+   "opinion": "There is no qualification, reservation, adverse remark or disclaimer made by M/s Krishan Rakesh & Co, Chartered Accountant, Statutory Auditor of the Company and M/S. Virender Kumar & Associates, Company Secretaries, Secretarial Auditor of the Company in their Report for the financial year 2025-26.",
    "qualifications_or_emphasis": [
-    "Qualification or Adverse remark included in the Standalone CARO Report of the Standard Capital Markets Limited",
+    "CARO qualifications or adverse remarks included in Annexure-I (details not provided in this part)",
     "Standard Capital Markets Limited: Outstanding statutory dues for Income Tax AY 2024-25 of Rs. 235.55 lakh outstanding for more than six months.",
     "Standard Insurance Broking Limited: Cash losses incurred during the current financial year of Rs. 15,90,992.",
     "Standard Insurance Broking Limited: Cash losses incurred during the current financial year of Rs. 28,15,781.",
@@ -832,47 +785,25 @@
   },
   "governance": {
    "director_changes": [
-    "Appointment of Mr. Krishnan (DIN: 07034128) as Managing Director (from Executive Director) for 5 years effective 30th September 2026, subject to shareholder approval.",
-    "Appointment and change in designation of Mr. Krishnan (DIN: 07034128) from Executive Director to Managing Director for a period of five years with effect from 30th September, 2026 to 29th September, 2031, approved by Board on September 07, 2026, subject to Member approval.",
+    "Appointment of Mr. Krishnan (DIN: 07034128) as Managing Director (from Executive Director) for 5 years w.e.f. 30th September 2026, subject to shareholder approval.",
+    "Re-appointment of Mr. Ghanshyam Prasad Gupta (DIN: 00287019) and Mr. Krishnan (DIN: 07034128) as Directors retiring by rotation.",
+    "Re-appointment of Mr. Ghanshyam Prasad Gupta (DIN: 00287019) as Non-Executive, Non-Independent Director liable to retire by rotation",
+    "Re-appointment of Mr. Krishnan (DIN: 07034128) as Executive Director liable to retire by rotation",
+    "Appointment and change in designation of Mr. Krishnan (DIN: 07034128) from Executive Director to Managing Director for a period of five years with effect from 30th September, 2026 to 29th September, 2031, approved by Board on September 07, 2026, subject to shareholder approval.",
     "On December 18, 2025, Mr. Ram Gopal Jindal resigned from the position of Chairperson of the Company due to his unwillingness to continue in such capacity. However, he continued to remain associated with the Company in his existing capacity as Managing Director.",
     "Consequent upon the aforesaid change, the Board of Directors appointed Mr. Gaurav Jindal as the Chairperson of the Company with effect from December 18, 2025.",
     "Subsequently, Mr. Gaurav Jindal resigned from the position of Chairperson with effect from March 31, 2026, owing to his pre-occupation with other professional commitments. In recognition of his valuable experience, guidance and contribution to the Company, the Board appointed him as Advisor to the Board with effect from March 31, 2026.",
-    "Board proposed re-appointment of M/s Krishan Rakesh & Co. as Statutory Auditors for second term of 5 years from conclusion of 35th AGM till conclusion of 40th AGM",
-    "Revision in remuneration of Mr. Ram Gopal Jindal, Managing Director, reducing monthly remuneration from Rs 5,00,000 to Rs 1,00,000 effective February 1, 2026, at his voluntary request",
-    "On December 18, 2025, Mr. Ram Gopal Jindal resigned from the position of Chairperson due to unwillingness to continue; continued as Managing Director.",
-    "Board appointed Mr. Gauravjindal as Chairperson with effect from December 18, 2025.",
-    "Mr. Gauravjindal resigned as Chairperson with effect from March 31, 2026, due to pre-occupation; appointed as Advisor to the Board from March 31, 2026.",
-    "No change in composition of Board of Directors or KMP during FY 2025-26 except Chairperson changes.",
-    "Krishnan Additional Executive Director Appointment 27/082024",
-    "Akshay Saxena Additional Independent Director Appointment 27/082024",
-    "Krishnan Executive Director Change in Designation-Appointment 30/09/2024",
-    "Akshay Saxena Independent Director Change in Designation-Appointment 30/09/2024",
+    "Board approved revision in remuneration of Mr. Ram Gopal Jindal (Managing Director) reducing monthly remuneration from Rs 5,00,000 to Rs 1,00,000 effective February 1, 2026, at his voluntary request",
+    "On December 18, 2025, Mr. Ram Gopal Jindal resigned from the position of Chairperson due to unwillingness to continue; he continued as Managing Director.",
+    "Consequent upon the aforesaid change, the Board appointed Mr. Gauravjindal as Chairperson with effect from December 18, 2025.",
+    "Subsequently, Mr. Gauravjindal resigned from the position of Chairperson with effect from March 31, 2026, owing to pre-occupation with other professional commitments; appointed as Advisor to the Board with effect from March 31, 2026.",
     "Ram Gopal Jindal Chairman Resignation 18th December 2025",
     "Gauravjindal Chairman Appointment 18th December 2025",
     "Gauravjindal Chairman Resignation 31st March 2025",
-    "Anshita Sharma appointed as Chairperson of NRC on 29/06/2023",
-    "Ghanshyam Prasad Gupta appointed as Member of NRC on 09/01/2024",
-    "Divya Kwatra appointed as Member of NRC on 27/09/2023",
-    "Ayushi Sikka appointed as Chairperson of SCBMF on 27/09/2023",
-    "Chhavi Dixit appointed as Member of SCBMF on 18/01/2024",
-    "Ghanshyam Prasad Gupta appointed as Member of SCBMF on 09/01/2024",
-    "Ram Gopal Jindal appointed as Chairperson of SCBMF on 27.08.2024",
-    "Divya Kwatra appointed as Member of SCBMF on 27.08.2024",
-    "Akshay Saxena appointed as Member of SCBMF on 27.08.2024",
-    "Anshita Sharma appointed as Chairperson of Consumer Protection Committee on 27.08.2024",
-    "Akash Bhatia appointed as Member of Consumer Protection Committee on 27.08.2024",
-    "Vineeta Gautam appointed as Member of Consumer Protection Committee on 27.08.2024",
-    "Krishnan appointed as Chairperson of Identification Committee on 27.08.2024",
-    "Anshita Sharma appointed as Member of Identification Committee on 27.08.2024",
-    "Akash Bhatia appointed as Member of Identification Committee on 27.08.2024",
-    "Ram Gopal Jindal appointed as Chairperson of ALCO on 27.08.2024",
-    "Krishnan appointed as Member of ALCO on 27.08.2024",
-    "Akash Bhatia appointed as Member of ALCO on 27.08.2024",
-    "Ram Gopal Jindal appointed as Chairperson of Review Committee on 27.08.2024",
-    "Akshay Saxena appointed as Member of Review Committee on 27.08.2024",
-    "Divya Kwatra appointed as Member of Review Committee on 27.08.2024",
-    "Krishnan Additional Executive Director Appointment 27/08/2024",
-    "Akshay Saxena Additional Independent Director Appointment 27/08/2024"
+    "Krishnan Additional Executive Director Appointment 27/082024",
+    "Akshay Saxena Additional Independent Director Appointment 27/082024",
+    "Krishnan Executive Director Change in Designation-Appointment 30/09/2024",
+    "Akshay Saxena Independent Director Change in Designation-Appointment 30/09/2024"
    ],
    "auditor_change": "M/s. Verma Priyanka & Co., Chartered Accountants, New Delhi, resigned as the Internal Auditors of the Company with effect from December 18, 2025. Consequent upon the aforesaid resignation and based on the recommendation of the Audit Committee, the Board of Directors, at its meeting held on December 18, 2025, appointed M/s. J J Patel & Associates, Chartered Accountants (Firm Registration No. 133005W), as the Internal Auditors of the Company to conduct the internal audit for the Financial Year 2025-26.",
    "top_shareholders": [
@@ -901,24 +832,28 @@
      "pct": 1.93
     },
     {
-     "name": "Public - Key Managerial Personnel",
-     "pct": 0.0
+     "name": "Flash Merchandise Pvt. Ltd.",
+     "pct": 8.34
     },
     {
      "name": "Regenci Wealth Management & Advisory Pvt Ltd",
      "pct": 13.46
     },
     {
-     "name": "Flash Merchandise Pvt. Ltd.",
-     "pct": 8.34
-    },
-    {
      "name": "Sony Sebastian",
      "pct": 5.2
     },
     {
-     "name": "Gauravjindal",
+     "name": "Shark Suppliers Private Limited",
+     "pct": 7.67
+    },
+    {
+     "name": "Gaurav Jindal",
      "pct": 2.59
+    },
+    {
+     "name": "Ram Gopal Jindal",
+     "pct": 0.05
     },
     {
      "name": "Manohar Lal Arora",
@@ -927,10 +862,6 @@
     {
      "name": "Manoj Vij",
      "pct": 0.0
-    },
-    {
-     "name": "Ram Gopal Jindal",
-     "pct": 0.05
     }
    ],
    "promoter_holding_pct": 2.65
@@ -978,16 +909,24 @@
      "role": "Managing Director & Promoter"
     },
     {
+     "name": "Anshita Sharma",
+     "role": "Director"
+    },
+    {
+     "name": "Ghanshyam Prasad Gupta",
+     "role": "Non-Executive, Non-Independent Director"
+    },
+    {
+     "name": "Krishnan",
+     "role": "Executive Director"
+    },
+    {
      "name": "Pinki Jindal",
      "role": "Director of Titanium Holding India Private Limited (Relative of Mr. Ram Gopal Jindal)"
     },
     {
      "name": "Mr. Krishnan",
      "role": "Executive Director (proposed Managing Director)"
-    },
-    {
-     "name": "Anshita Sharma",
-     "role": "Director"
     },
     {
      "name": "Mrs. Anshita Sharma",
@@ -1042,10 +981,6 @@
      "role": "Independent Director"
     },
     {
-     "name": "Krishnan",
-     "role": "Executive Director"
-    },
-    {
      "name": "Vineeta Gautam",
      "role": "Company Secretary"
     },
@@ -1062,6 +997,10 @@
      "role": "Independent Director"
     },
     {
+     "name": "Vineeta Gautam",
+     "role": "Company Secretary & Compliance Officer"
+    },
+    {
      "name": "Divya Kwatra",
      "role": "Independent Director"
     },
@@ -1076,34 +1015,6 @@
     {
      "name": "Krishnan",
      "role": "Non-Independent Director"
-    },
-    {
-     "name": "Vineeta Gautam",
-     "role": "Company Secretary & Compliance Officer"
-    },
-    {
-     "name": "Ghanshyam Prasad Gupta",
-     "role": "Director"
-    },
-    {
-     "name": "Ayushi Sikka",
-     "role": "Director"
-    },
-    {
-     "name": "Divya Kwarta",
-     "role": "Director"
-    },
-    {
-     "name": "Chhavi Dixit",
-     "role": "Non-Executive Independent Director, Chairperson CSR Committee"
-    },
-    {
-     "name": "Krishnan",
-     "role": "Director"
-    },
-    {
-     "name": "Akshay Saxena",
-     "role": "Director"
     },
     {
      "name": "Ram Gopal Jindal",
@@ -1159,67 +1070,69 @@
     },
     {
      "name": "Krishnan",
-     "role": "Director (Chairperson of Asset Liability Management Committee)"
+     "role": "Director"
     },
     {
      "name": "Akshay Saxena",
-     "role": "Director (Member of Review Committee)"
+     "role": "Director"
     },
     {
      "name": "Divya Kwatra",
-     "role": "Director (Member of Review Committee)"
+     "role": "Director"
     }
    ],
    "employees": 14
   },
   "other_notable": [
    "AUM over Rs 3,000 crore as of FY2025-26.",
-   "Preferential allotment of equity shares and private placement of secured NCDs undertaken during FY2025-26.",
-   "39th AGM scheduled for 29 September 2026 via VC/OAVM.",
+   "Preferential allotment of equity shares and private placement of secured NCDs undertaken during FY2025-26 to strengthen balance sheet and capital base.",
+   "39th AGM scheduled for 29 September 2026 at 12:00 PM via VC/OAVM.",
    "Registrar & Share Transfer Agent: Skyline Financial Services Private Limited.",
    "Internal Auditor: M/s. J J Patel & Associates, Chartered Accountants.",
    "Secretarial Auditor: M/s. Virender Kumar & Associates, Company Secretaries.",
    "Bankers: Axis Bank, ICICI Bank, Indian Overseas Bank.",
+   "AGM scheduled for 29th September 2026 through VC/OAVM",
+   "Cut-off date for e-voting: Tuesday, September 22, 2026",
+   "Scrutinizer appointed: M/s Nitika G & Associates, Practicing Company Secretary (C.P No. 24785)",
+   "E-voting facility provided by CDSL",
+   "Material Related Party Transaction approval sought for FY 2026-27 with Titanium Unlisted Assets Private Limited for aggregate value up to Rs 500 Crore",
+   "Previous transactions with Titanium Unlisted Assets Private Limited during last financial year: Loans and Advances availed approx Rs 109 Crore",
+   "Titanium Unlisted Assets Private Limited financials FY 2024-25: Turnover Rs 38,465.50 hundred, Profit After Tax Rs (334,561.09) hundred, Net worth Rs 94,07,191.39 hundred",
    "Authorised Share Capital increased from Rs 200 Crore to Rs 2,000 Crore on April 02, 2025.",
    "Allotted 72,45,74,640 Equity Shares of face value Rs 1/- each at issue price of Rs 1.30/- per share pursuant to conversion of loan into equity on April 02, 2025.",
    "Paid-up Share Capital increased from Rs 173,00,03,000 to Rs 245,45,77,640.",
    "Registered Office shifted from G-17, Krishna Apra Business Square, Netaji Subhash Place, Pitampura, New Delhi - 110034 to Unit No. 226, 2nd Floor, D Mall, Plot No. A-1, Netaji Subhash Place, Pitampura, Delhi -110034 during FY 2025-26.",
    "No dividend declared or paid for FY 2025-26; Board has not recommended any dividend for FY 2025-26.",
    "Company did not accept or invite any public deposits during FY 2025-26.",
-   "Total Revenue (Standalone) for FY 2025-26: Rs 39,578.14 lakhs (392.73% increase YoY).",
-   "Profit After Tax (Standalone) for FY 2025-26: Rs 8,049.23 lakhs (283.95% increase YoY).",
-   "Material Related Party Transactions with Titanium Unlisted Assets Private Limited and Titanium Holding India Private Limited up to Rs 500 Crore each for FY 2026-27 proposed for Member approval.",
+   "Total Income (Standalone) for FY 2025-26: Rs 39,578.14 lakh (392.73% increase YoY).",
+   "Profit After Tax (Standalone) for FY 2025-26: Rs 8,049.23 lakh (283.95% increase YoY).",
+   "Material Related Party Transactions with Titanium Unlisted Assets Private Limited and Titanium Holding India Private Limited up to Rs 500 Crore each for FY 2026-27 require shareholder approval.",
    "Proposed interest rate for loans to/from related parties: 8-10% (Titanium Unlisted Assets) and 7-9% (Titanium Holding India).",
-   "Tenure of proposed transactions: 36 months; Repayment: Generally Bullet; Secured: Unsecured; Purpose: Generally Corporate Purpose.",
-   "During the financial year 2025-26, the Board of Directors met 13 (Thirteen) times.",
+   "Tenure of proposed transactions: 36 months; Repayment: Generally Bullet; Security: Unsecured; Purpose: Generally Corporate Purpose.",
+   "During the financial year 2025-26, the Board of Directors met 13 (Thirteen) times on the following dates: 11th April 2025, 30th April 2025, 28th May 2025, 21st June 2025, 1st August 2025, 21st August 2025, 5th September 2025, 15th September 2025, 14th November 2025, 18th December 2025, 21st January 2026, 12th February 2026 and 31st March 2026.",
    "During the financial year 2025-26, one meeting of the Independent Directors of the Company was held on 26th March 2026.",
    "During the financial year 2025-26, 9 (Nine) meetings of the Audit Committee were held.",
-   "During the financial year 2025-26, 4 (Four) meetings of the Nomination and Remuneration Committee were held.",
+   "During the financial year 2025-26, 4 (Four) meetings of the Nomination and Remuneration Committee were held on 21st June 2025, 15th September 2025, 2nd February 2026 and 31st March 2026.",
    "During the financial year 2025-26, one (1) meeting of the Stakeholders Relationship Committee was held on 21st June 2025.",
-   "During the financial year 2025-26, no whistle blower complaints were received.",
+   "During FY 2025-26, there were no pecuniary relationship/transactions of any non-executive directors with the Company, other than receiving remuneration as directors.",
+   "The Board of Directors approved the revision in the remuneration of Mr. Ram Gopal Jindal (DIN: 06583160), Managing Director of the Company, by reducing his monthly remuneration from Rs 5,00,000/- (Rupees Five Lakh Only) to Rs 1,00,000/- (Rupees One Lakh Only) with effect from 1st February, 2026, for the remaining tenure of his appointment.",
    "The Company has formulated and implemented a Fair Practices Code (FPC) in accordance with the applicable guidelines and directions issued by the Reserve Bank of India (RBI).",
    "The Company, being a Non-Banking Financial Company (NBFC) registered with RBI.",
-   "The Board of Directors approved the revision in the remuneration of Mr. Ram Gopal Jindal (DIN: 06583160), Managing Director of the Company, by reducing his monthly remuneration from Rs 5,00,000/- (Rupees Five Lakh Only) to Rs 1,00,000/- (Rupees One Lakh Only) with effect from 1st February, 2026, for the remaining tenure of his appointment.",
-   "M/s. Virender Kumar & Associates, Practising Company Secretaries (ACS No. 67835; Certificate of Practice No. 25458), were appointed as the Secretarial Auditors of the Company for a term of five consecutive financial years commencing from Financial Year 2025-26 to Financial Year 2029-30.",
+   "During the financial year 2025-26, no whistle blower complaints were received.",
    "The Secretarial Audit Report does not contain any qualification, reservation, adverse remark or disclaimer.",
-   "During the year under review, the Company undertook CSR initiatives with a focus on healthcare infrastructure and medical equipment, with the objective of promoting access to healthcare facilities and supporting the well-being of economically weaker sections of society.",
-   "The Company actively implemented its CSR initiative in collaboration with the Srikaya Foundation.",
-   "Company is registered with RBI as NBFC-Middle Layer, governed by RBI Scale Based Regulation Directions, 2025",
+   "Company is registered with RBI as NBFC-Middle Layer under Scale-Based Regulation Directions 2025",
    "Maintained CRAR of 14.94% as at March 31, 2026",
-   "Complied with RBI prudential norms on income recognition, asset classification, provisioning, ALM, liquidity risk management, risk management framework, regulatory compliance, corporate governance, fair practices code",
-   "Internal Complaints Committee constituted in January 2025 upon employee strength exceeding 10 employees",
-   "No complaints received under POSH Act during FY2025-26",
-   "Vigil Mechanism/Whistle Blower Policy available on website",
-   "Risk Management Policy available on website",
-   "Code of Conduct for Prevention of Insider Trading implemented",
-   "Structured Digital Database (SDD) maintained using Archive Compliance Software for UPSI sharing",
-   "Annual Return for FY ended March 31, 2025 available on website",
-   "Secretarial Standards SS-1 and SS-2 complied with",
-   "No deposits accepted, no differential voting rights shares issued, no sweat equity shares issued, no ESOP issued, no provision for purchase of own shares by employees",
-   "Cost records maintenance not applicable",
-   "Conservation of energy and technology absorption not applicable (NBFC)",
+   "Complied with RBI prudential norms on income recognition, asset classification, provisioning",
+   "Established Asset Liability Management (ALM) framework and ALCO committee",
+   "Internal Complaints Committee constituted in January 2025 upon employee strength exceeding 10",
+   "No frauds reported by Statutory Auditors to Audit Committee/Board under Section 143(12) during FY2025-26",
    "No foreign exchange earnings and outgo",
-   "Website: https://www.stancap.co.in/",
+   "No deposits accepted, no cost records maintenance required",
+   "Securities not suspended from trading, no default in loan repayment",
+   "Median remuneration of employees increased by 75.15% to Rs 2.89 lakhs per annum",
+   "Average employee remuneration increase 14.24%, managerial remuneration decreased by 59.05%",
+   "Code of Conduct for Prevention of Insider Trading implemented with Structured Digital Database (SDD) using Archive Compliance Software",
+   "Corporate Governance Report annexed as Annexure-IV, Management Discussion and Analysis as Annexure-III",
    "AUM stood at Rs 2,28,621.99 Lakhs as at 31st March 2026, compared to Rs 1,31,885.49 Lakhs as at 31st March 2025",
    "Revenue from Operations: Rs 22,178.58 Lakhs (FY 2025-26) vs Rs 6,424.92 Lakhs (FY 2024-25)",
    "Total Revenue: Rs 39,578.14 Lakhs (FY 2025-26) vs Rs 10,077.65 Lakhs (FY 2024-25)",
@@ -1230,75 +1143,65 @@
    "Operating Profit Margin: 29.39% (FY 2025-26) vs 32.12% (FY 2024-25)",
    "Net Profit Margin: 20.34% (FY 2025-26) vs 28.13% (FY 2024-25)",
    "Return on Net Worth: 18.51% (FY 2025-26) vs 8.02% (FY 2024-25)",
-   "13 Board meetings held during FY 2025-26",
-   "Audit Committee met 9 times during FY 2025-26",
-   "Nomination & Remuneration Committee met 4 times during FY 2025-26"
-  ],
-  "orders_or_contracts": [
-   {
-    "statement": "Pursuant to the Board Resolution passed on March 31, 2026, the Company approved the divestment of its entire shareholding in KRV Brooms Private Limited. Accordingly, the Company entered into a Share Purchase Agreement dated April 4, 2026, with Standard Infracap Services Limited, a group company, for the sale of its entire shareholding in KRV Brooms Private Limited.",
-    "value_cr": null
-   },
-   {
-    "statement": "Issuance of 72,45,74,640 equity shares to the persons belonging to \"non-promoter\" category on preferential basis upon conversion of loan.",
-    "value_cr": null
-   },
-   {
-    "statement": "Approval for conversion of loan into equity shares under section 62(3) of the Companies Act, 2013.",
-    "value_cr": null
-   },
-   {
-    "statement": "The Company issued Secured, Unlisted, Unrated, Redeemable Non-Convertible Debentures (NCDs) having a face value of Rs 1,00,000 each, aggregating up to Rs 900,00,00,000 (Indian Rupees Nine Hundred Crores Only), in Five series, on a private placement basis.",
-    "value_cr": 900
-   },
-   {
-    "statement": "During the year, the Company issued up to 72,45,74,640 equity shares upon conversion of loans, to persons belonging to the non-promoter category, on a preferential basis.",
-    "value_cr": null
-   }
+   "13 Board meetings held during FY 2025-26"
   ],
   "risks": [
    "Credit Risk: Risk of non-recovery of principal or interest from counterparties",
    "Rising interest rate pressures",
    "Competitive intensification from banks and fintech",
    "Continuous evolution of regulatory framework",
+   "Market risk, liquidity risk, operational risk (as per Risk Management Framework)",
    "Regulatory Changes: Increasingly stringent compliance requirements, enhanced capital adequacy norms, and an evolving regulatory landscape may elevate operational and compliance costs",
-   "Asset Quality Risks: Deterioration in asset quality, particularly within unsecured lending portfolios and stress-affected industry segments",
-   "Liquidity Pressures: Structural dependence on external wholesale borrowings, coupled with market-driven fluctuations in funding availability",
-   "Competitive Intensity: Intensifying competition from scheduled commercial banks, technology-first digital lenders, and new-age fintech platforms",
-   "Macroeconomic Uncertainty: Inflationary headwinds, interest rate volatility, and global economic disruptions",
-   "Cybersecurity Risks: Growing dependence on digital infrastructure exposes NBFCs to heightened technology and data security risks",
-   "Market Risk: Adverse market movements, including interest rate fluctuations and concentration risks",
-   "Operational Risk: Inadequate or failed internal processes, systems, and controls",
-   "Compliance Risk: Legal penalties, financial losses, and reputational damage from failure to comply with applicable laws, regulations, internal policies, and industry best practices",
-   "Technology Risk: Rapid technological change",
-   "Financial, operational, sectoral, sustainability (particularly Environmental, Social and Governance (ESG) related risks), information technology, cyber security risks",
-   "Liquidity risk, interest rate risk, funding strategy, balance sheet risks",
-   "Fraud risk",
-   "Consumer protection and fair practices compliance risk",
-   "Wilful defaulter identification and classification risk",
+   "Asset Quality Risks: Deterioration in asset quality, particularly within unsecured lending portfolios and stress-affected industry segments, remains a material concern with potential implications for profitability and capital adequacy",
+   "Liquidity Pressures: Structural dependence on external wholesale borrowings, coupled with market-driven fluctuations in funding availability, could adversely impact the liquidity position of NBFCs during periods of financial stress",
+   "Competitive Intensity: Intensifying competition from scheduled commercial banks, technology-first digital lenders, and new-age fintech platforms may exert sustained pressure on net interest margins and market share",
+   "Macroeconomic Uncertainty: Inflationary headwinds, interest rate volatility, and global economic disruptions pose risks to credit demand and the repayment capacity of borrowers across segments",
+   "Cybersecurity Risks: Growing dependence on digital infrastructure exposes NBFCs to heightened technology and data security risks, necessitating continuous investment in robust cybersecurity frameworks and incident response capabilities",
+   "The Risk Management Committee oversees strategic, operational, financial, legal, regulatory, information technology, cyber security and sustainability-related risks to ensure that the Company's business objectives are achieved while maintaining an effective internal control environment.",
    "Your Company does not have commodity price risk hence no commodity hedging is done.",
+   "Credit risk on loan portfolio",
+   "Interest rate risk",
+   "Liquidity risk",
+   "Regulatory risk from RBI prudential norms",
+   "Impairment of financial assets",
+   "Fair value measurement uncertainty",
+   "Tax regulation interpretation risk",
    "Credit risk on financial assets",
    "Impairment of financial and non-financial assets",
    "Foreign currency exchange rate risk",
    "Interest rate risk on borrowings",
-   "Liquidity risk",
    "Regulatory and tax changes",
-   "Contingent liabilities and decommissioning obligations",
+   "Contingent liabilities",
+   "Decommissioning liabilities",
+   "Credit risk on loans and advances (standard, sub-standard, doubtful assets)",
+   "Impairment risk on financial assets (ECL provisions)",
+   "Market risk on fair value investments (security receipts, equity instruments)",
+   "Liquidity risk (high borrowings, NCD repayments dependent on receivables from pledged securities)",
+   "Concentration risk (large exposures to related parties and specific trusts)",
+   "Regulatory risk (RBI prudential norms, CRAR requirements)",
    "Interest rate risk on Net Interest Income and Market Value of Equity",
-   "Liquidity risk and rollover risks",
-   "Credit risk from non-performing assets",
-   "Willful defaulter risk",
-   "Regulatory compliance risk with RBI guidelines"
+   "Liquidity risk including rollover risks and funding mix",
+   "Credit risk including wilful defaulters and NPA management",
+   "Regulatory compliance risk with RBI reporting framework"
   ],
   "litigation": [
-   "No significant and material orders passed by any Regulators or Courts or Tribunals against the Company impacting its going-concern status and operations in future",
-   "No application made or proceeding pending under Insolvency and Bankruptcy Code, 2016",
-   "No one-time settlement of loans availed from Banks or Financial Institutions",
-   "During the last three financial years, the Company received a penalty from BSE Limited on account of a delay of one day in submission of Shareholding Pattern for quarter ended 30 June 2025. Penalty of Rs 2,360 levied and paid. No other penalties or strictures by Stock Exchange, SEBI or any statutory authority on capital market matters.",
+   "No significant and material orders passed by any Regulators or Courts or Tribunals against the Company impacting its going-concern status and operations in future. No application made or proceeding pending under Insolvency and Bankruptcy Code, 2016.",
+   "During the last three financial years, the Company received a penalty from BSE Limited on account of a delay of one day in the submission of the Shareholding Pattern for the quarter ended 30 June 2025. The Shareholding Pattern was submitted on 2 September 2025, resulting in the levy of a penalty of Rs 2,360, which has been duly paid by the Company. Except for the aforesaid instance, no penalties or strictures have been imposed on the Company by any Stock Exchange, SEBI or any other statutory authority on any matter relating to the capital markets during the last three financial years.",
    "The Company does not have any pending litigations on its financial position in its financial statements.",
    "There are no proceedings has been initiated or pending against the entity under the Benami Transactions (Prohibitions) Act, 1988.",
    "The entity has not entered into any transaction with such entities whose name has been stuck off u/s 248 of the Act.",
+   "Pending litigations disclosed in Note 30 to Consolidated Financial Statements",
    "There are no proceedings initiated or pending against the entity under the Benami Transactions (Prohibitions) Act, 1988."
+  ],
+  "orders_or_contracts": [
+   {
+    "statement": "The Company issued Secured, Unlisted, Unrated, Redeemable Non-Convertible Debentures (NCDs) having a face value of Rs 1,00,000 each, aggregating up to Rs 900,00,00,000 (Indian Rupees Nine Hundred Crores Only), in Five series, on a private placement basis. The proceeds from this issuance were similarly utilised towards General Corporate Purposes.",
+    "value_cr": 900
+   },
+   {
+    "statement": "During the year, the Company issued up to 72,45,74,640 equity shares upon conversion of loans, to persons belonging to the non-promoter category, on a preferential basis. The underlying funds pertaining to this issuance had already been deployed prior to allotment.",
+    "value_cr": 724.57
+   }
   ],
   "contingent_liabilities": [
    {
@@ -1310,7 +1213,7 @@
     "amount_cr": 0.0
    },
    {
-    "nature": "Pending litigations impact on consolidated financial position",
+    "nature": "Pending litigations",
     "amount_cr": null
    },
    {

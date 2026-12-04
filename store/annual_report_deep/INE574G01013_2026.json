@@ -6,10 +6,10 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 570548,
  "chunks": 15,
- "chunks_ok": 12,
+ "chunks_ok": 15,
  "facts": {
   "business": {
-   "description": "Shri Vasuprada Plantations Limited (formerly Joonktollee Tea & Industries Ltd.) is engaged in plantation activities including tea, coffee, and rubber estates.",
+   "description": "Shri Vasuprada Plantations Limited (formerly Joonktollee Tea & Industries Ltd.) operates tea, coffee, and rubber estates in India.",
    "products": [
     {
      "name": "Tea",
@@ -27,9 +27,9 @@
      "note": ""
     },
     {
-     "name": "Minor Produce",
+     "name": "Minor produce",
      "share_of_revenue_pct": null,
-     "note": "Finished goods inventory includes Minor Produce"
+     "note": ""
     },
     {
      "name": "Green Leaf",
@@ -45,6 +45,69 @@
      "name": "Timber",
      "share_of_revenue_pct": null,
      "note": ""
+    },
+    {
+     "name": "Others",
+     "share_of_revenue_pct": 0.94,
+     "note": "Segment revenue for 2025-26: Rs 135.43 lakhs out of total Rs 14,361.93 lakhs"
+    }
+   ],
+   "geographies": [
+    {
+     "name": "India",
+     "share_pct": null
+    },
+    {
+     "name": "Assam",
+     "share_pct": null
+    },
+    {
+     "name": "Karnataka",
+     "share_pct": null
+    },
+    {
+     "name": "Kerala",
+     "share_pct": null
+    },
+    {
+     "name": "India (Domestic)",
+     "share_pct": null
+    },
+    {
+     "name": "Middle East (Iraq, UAE)",
+     "share_pct": null
+    },
+    {
+     "name": "Russia",
+     "share_pct": null
+    },
+    {
+     "name": "US and European Union",
+     "share_pct": null
+    },
+    {
+     "name": "Tamil Nadu",
+     "share_pct": null
+    },
+    {
+     "name": "India",
+     "share_pct": 97.2
+    },
+    {
+     "name": "Outside India",
+     "share_pct": 2.8
+    },
+    {
+     "name": "Outside India",
+     "share_pct": null
+    },
+    {
+     "name": "Within India",
+     "share_pct": 97.35
+    },
+    {
+     "name": "Outside India",
+     "share_pct": 2.65
     }
    ],
    "plants": [
@@ -145,15 +208,15 @@
      "capacity": ""
     },
     {
-     "location": "Cowcoody Coffee Estate",
-     "capacity": ""
-    },
-    {
      "location": "Pullikanam Estate",
      "capacity": ""
     },
     {
      "location": "Azizbagh Tea Estate",
+     "capacity": ""
+    },
+    {
+     "location": "Cowcoody Coffee Estate",
      "capacity": ""
     },
     {
@@ -170,74 +233,27 @@
     }
    ],
    "value_chain_position": "manufacturer",
-   "geographies": [
-    {
-     "name": "Assam",
-     "share_pct": null
-    },
-    {
-     "name": "Karnataka",
-     "share_pct": null
-    },
-    {
-     "name": "Kerala",
-     "share_pct": null
-    },
-    {
-     "name": "India (Assam and South India)",
-     "share_pct": null
-    },
-    {
-     "name": "Export markets (Middle East, Russia, UAE, Iraq, UK, etc.)",
-     "share_pct": null
-    },
-    {
-     "name": "India",
-     "share_pct": null
-    },
-    {
-     "name": "Tamil Nadu",
-     "share_pct": null
-    },
-    {
-     "name": "India",
-     "share_pct": 96.7
-    },
-    {
-     "name": "Outside India",
-     "share_pct": 2.8
-    },
-    {
-     "name": "U.A.E.",
-     "share_pct": null
-    },
-    {
-     "name": "Germany",
-     "share_pct": null
-    },
-    {
-     "name": "North East states",
-     "share_pct": null
-    },
-    {
-     "name": "Outside India",
-     "share_pct": null
-    }
-   ],
    "brands_or_certifications": [
     "ISO 9001:2015",
     "ISO 22000:2018",
-    "Rainforest Alliance Certificate"
+    "Rainforest Alliance Certificate",
+    "Assam Gratuity Fund Scheme under The Assam Gratuity Act, 1992"
    ],
    "end_markets": [
-    "beverages (tea, coffee)",
-    "rubber products and automotive industries",
+    "Beverages (Tea, Coffee)",
+    "Automotive and Industrial (Rubber)",
+    "Electric Vehicle segment (Rubber)",
     "Domestic tea market",
     "Domestic rubber market",
     "Domestic coffee market",
-    "Export markets (U.A.E., Germany)",
-    "Domestic (India)",
-    "Export"
+    "Export markets (UAE, Germany)",
+    "Domestic",
+    "Export",
+    "Tea",
+    "Coffee",
+    "Rubber",
+    "tea market",
+    "rubber market"
    ],
    "raw_materials": [
     "harvested tea leaves",
@@ -254,7 +270,8 @@
     "Green Leaf"
    ],
    "customers": [
-    "J.Thomas and Co.Pvt.Ltd. (21.28% of revenue in FY2026)"
+    "J.Thomas and Co.Pvt.Ltd. (21.28% of revenue in FY2026)",
+    "J.Thomas and Co.Pvt.Ltd."
    ]
   },
   "borrowings": [
@@ -284,16 +301,6 @@
     "note": "Working capital limits in excess of Rs. 5 crores sanctioned on security of current assets"
    },
    {
-    "lender_or_type": "Bank of India",
-    "amount_cr": null,
-    "note": "Trade Receivables and Inventories data provided for quarters ending Dec 30, 2025, Mar 31, 2025, Mar 31, 2026"
-   },
-   {
-    "lender_or_type": "HDFC/Union Bank",
-    "amount_cr": null,
-    "note": "Trade Receivables and Inventories data provided for quarters ending Dec 30, 2025, Mar 31, 2025, Mar 31, 2026"
-   },
-   {
     "lender_or_type": "Non-current borrowings",
     "amount_cr": 30.6845,
     "note": "As at March 31, 2026"
@@ -304,49 +311,59 @@
     "note": "As at March 31, 2026"
    },
    {
+    "lender_or_type": "Lease liabilities (non-current)",
+    "amount_cr": 0.8864,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Lease liabilities (current)",
+    "amount_cr": 0.2076,
+    "note": "As at March 31, 2026"
+   },
+   {
     "lender_or_type": "9% Non Convertible Redeemable Debentures",
-    "amount_cr": 23.0,
-    "note": "Secured by exclusive charge on title deeds of Cowcoody Coffee Estate, redeemable within 10 years from allotment"
+    "amount_cr": 23,
+    "note": "Secured by exclusive charge on title deeds of Cowcoody Coffee Estate; redeemable within 10 years from allotment (FY 2022-23); interest payable half-yearly"
    },
    {
-    "lender_or_type": "HDFC Bank Ltd - Working Capital",
-    "amount_cr": 1.66,
-    "note": "Secured by exclusive charge on immovable properties, plant & machinery of Jamirah Tea Estate, hypothecation of stock and book debts of Jamirah and Pullikanam Estate, interest @ 8.33% p.a."
+    "lender_or_type": "HDFC Bank Ltd - Working Capital Loan",
+    "amount_cr": 1.6601,
+    "note": "Secured by exclusive charge on immovable properties, hypothecation of plant & machinery of Jamirah Tea Estate, hypothecation of stock and book debts of Jamirah Tea Estate and Pullikanam Estate; interest @ 8.33% p.a."
    },
    {
-    "lender_or_type": "Yes Bank - Working Capital",
-    "amount_cr": 3.0,
-    "note": "Secured by exclusive charge on title deeds of Nilmoni Tea Estate and current assets of Karnataka division, interest @ 9% p.a."
+    "lender_or_type": "Yes Bank - Working Capital Loan",
+    "amount_cr": 3.0008,
+    "note": "Secured by exclusive charge on title deeds of Nilmoni Tea Estate and current assets of Karnataka division; interest @ 9% p.a."
    },
    {
     "lender_or_type": "Yes Bank - Short Term Loan",
-    "amount_cr": 17.0,
-    "note": "Secured by exclusive charge on title deeds of Nilmoni Tea Estate and current assets of Karnataka division, interest @ 8.60% p.a."
+    "amount_cr": 17,
+    "note": "Secured by exclusive charge on title deeds of Nilmoni Tea Estate and current assets of Karnataka division; interest @ 8.60% p.a."
    },
    {
-    "lender_or_type": "Union Bank of India - Working Capital",
-    "amount_cr": 6.95,
-    "note": "Secured by exclusive charge over current assets of Joonktollee and Nilmoni Tea Estates, equitable mortgage of commercial land/building in Coimbatore belonging to Cowcoody Builders Pvt Ltd, interest @ 9.30% p.a."
+    "lender_or_type": "Union Bank of India - Working Capital Loan",
+    "amount_cr": 6.953,
+    "note": "Secured by exclusive charge over entire current assets of Joonktollee Tea Estate and Nilmoni Tea Estate, second charge on entire current assets of company, equitable mortgage of commercial land and building in Coimbatore belonging to Cowcoody Builders Pvt.Ltd.; interest @ 9.30% p.a."
    },
    {
     "lender_or_type": "Central Bank of India - Term Loan",
-    "amount_cr": 0.58,
-    "note": "Secured by exclusive charge on plant & machinery purchased, first pari-passu charge on title deeds of Azizbagh Tea Estate owned by KPPL, repayable in 24 equal instalments of Rs.21.87 lakh, interest @ 8.30% p.a."
+    "amount_cr": 0.5837,
+    "note": "Secured by exclusive charge on plant & machineries to be purchased and first pari-passu charge on title deeds of Azizbagh Tea Estate owned by KPPL; repayable in 24 equal instalments of Rs 21.87 lakh; interest @ 8.30% p.a."
    },
    {
     "lender_or_type": "HDFC Bank Ltd - Vehicle Loan",
-    "amount_cr": 0.04,
-    "note": "Secured against vehicle purchased, payable in 17 instalments of Rs.0.27 lakhs including interest @ 7.75% p.a."
+    "amount_cr": 0.0428,
+    "note": "Secured against vehicle purchased; payable in remaining 17 instalments of Rs 0.27 lakhs including interest @ 7.75% p.a."
    },
    {
-    "lender_or_type": "Inter corporate loans from related parties",
+    "lender_or_type": "Related Parties (Bodies Corporate) - Inter Corporate Loans",
     "amount_cr": 2.8,
-    "note": "Unsecured, interest @ 9% p.a. payable quarterly, payable by March 2028"
+    "note": "Unsecured; interest @ 9% p.a. payable quarterly; payable by March 2028"
    },
    {
     "lender_or_type": "Liability Component of Compound Financial Instrument (Preference Shares)",
-    "amount_cr": 4.27,
-    "note": "6% Redeemable Non-convertible non cumulative preference shares of Rs. 100/- each"
+    "amount_cr": 4.2711,
+    "note": "6% Redeemable Non-convertible non cumulative preference shares of Rs 100 each; equity component disclosed under Other Equity"
    },
    {
     "lender_or_type": "Term Loans from Bank",
@@ -361,7 +378,7 @@
    {
     "lender_or_type": "Debentures (Non-Convertible)",
     "amount_cr": 10.0,
-    "note": "Interest expense Rs 207.00 lakhs in FY2026; Rs 1,000 lakhs held by related parties"
+    "note": "Interest expense Rs 207.00 lakhs in FY2026; Rs 1,000 lakhs outstanding to related parties"
    },
    {
     "lender_or_type": "Preference Shares (6% Redeemable Non-Cumulative Non-Convertible)",
@@ -370,23 +387,18 @@
    },
    {
     "lender_or_type": "Loan from Subsidiary (KPPL)",
-    "amount_cr": null,
-    "note": "Interest expense Rs 16.51 lakhs in FY2026"
+    "amount_cr": 0.08,
+    "note": "Interest expense Rs 16.51 lakhs in FY2026; Outstanding Rs 7.60 lakhs"
    },
    {
     "lender_or_type": "Loan from Body Corporates",
-    "amount_cr": null,
-    "note": "Interest expense Rs 24.03 lakhs in FY2026"
+    "amount_cr": 2.8,
+    "note": "Interest expense Rs 24.03 lakhs in FY2026; Outstanding Rs 280 lakhs to related parties"
    },
    {
     "lender_or_type": "Lease Obligations",
     "amount_cr": 1.09,
-    "note": "Interest expense Rs 12.53 lakhs in FY2026; Weighted average incremental borrowing rate 10.50%"
-   },
-   {
-    "lender_or_type": "Total Borrowings (Amortised Cost)",
-    "amount_cr": 59.31,
-    "note": "As at 31st March 2026"
+    "note": "Interest expense Rs 12.53 lakhs in FY2026; Total lease liability Rs 109.40 lakhs"
    },
    {
     "lender_or_type": "Term loan from banks",
@@ -424,44 +436,49 @@
     "note": "As at 31st March 2026"
    },
    {
-    "lender_or_type": "9% Secured Non-Convertible Redeemable Debentures",
+    "lender_or_type": "Non Current Borrowings",
+    "amount_cr": 30.68,
+    "note": "Consolidated Balance Sheet as at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Current Borrowings",
+    "amount_cr": 29.09,
+    "note": "Consolidated Balance Sheet as at 31st March 2026"
+   },
+   {
+    "lender_or_type": "9% Secured Listed Non-Convertible Debentures",
     "amount_cr": 23.0,
-    "note": "Secured by exclusive charge on title deeds of Cowcoody Coffee Estate; redeemable within 10 years from allotment (FY2022-23)"
+    "note": "Secured by exclusive charge on title deeds of Cowcoody Coffee Estate; redeemable within 10 years"
    },
    {
-    "lender_or_type": "HDFC Bank Ltd. - Working Capital Loan",
+    "lender_or_type": "HDFC Bank Ltd.",
     "amount_cr": 1.6601,
-    "note": "Secured by exclusive charge on immovable properties, plant & machinery of Jamirah Tea Estate and hypothecation of stock and book debts of Jamirah and Pullikanam Estates; interest @ 8.33% p.a."
+    "note": "Working capital loan secured by exclusive charge on immovable properties, plant & machinery of Jamirah Tea Estate and hypothecation of stock and book debts of Jamirah and Pullikanam Estates; interest @ 8.33% p.a."
    },
    {
-    "lender_or_type": "Yes Bank - Working Capital Loan",
-    "amount_cr": 3.0008,
-    "note": "Secured by exclusive charge on title deeds of Nilmoni Tea Estate and current assets of Karnataka division; interest @ 9% p.a."
+    "lender_or_type": "Yes Bank",
+    "amount_cr": 20.0008,
+    "note": "Working capital loan Rs 300.08 lakhs and short term loan Rs 1,700 lakhs secured by exclusive charge on title deeds of Nilmoni Tea Estate and current assets of Karnataka division; interest @ 9% and 8.60% p.a. respectively"
    },
    {
-    "lender_or_type": "Yes Bank - Short Term Loan",
-    "amount_cr": 17.0,
-    "note": "Secured by exclusive charge on title deeds of Nilmoni Tea Estate and current assets of Karnataka division; interest @ 8.60% p.a."
-   },
-   {
-    "lender_or_type": "Union Bank of India - Working Capital Loan",
+    "lender_or_type": "Union Bank of India",
     "amount_cr": 6.953,
-    "note": "Secured by exclusive charge over current assets of Joonktollee and Nilmoni Tea Estates, equitable mortgage of commercial land/building in Coimbatore belonging to Cowcoody Builders Pvt. Ltd.; interest @ 9.30% p.a."
+    "note": "Working capital loan secured by exclusive charge over current assets of Joonktollee and Nilmoni Tea Estates, second charge on current assets of company, equitable mortgage of commercial land/building of Cowcoody Builders Pvt. Ltd.; interest @ 9.30% p.a."
    },
    {
-    "lender_or_type": "Central Bank of India - Term Loan",
-    "amount_cr": 0.5837,
-    "note": "Secured by exclusive charge on plant & machinery purchased and first pari-passu charge on title deeds of Azizbagh Tea Estate (owned by KPPL); repayable in 24 equal instalments of Rs 21.87 lakh; interest @ 8.30% p.a."
+    "lender_or_type": "Central Bank of India",
+    "amount_cr": 0.7917,
+    "note": "Term loan Rs 58.37 lakhs for plant & machinery secured by exclusive charge on proposed plant & machinery and first pari-passu charge on title deeds of Azizbagh Tea Estate (KPPL); working capital loan Rs 20.80 lakhs secured by equitable mortgage of Azizbagh Tea Estate and hypothecation of stock/book debts; overdraft Rs 25.37 lakhs secured against LIC policy of Mr. Hemant Bangur"
    },
    {
-    "lender_or_type": "Central Bank of India - Working Capital Loan",
-    "amount_cr": 0.208,
-    "note": "Secured by equitable mortgage of Azizbagh Tea Estate and hypothecation of entire stock and book debts; interest @ 9.75% p.a."
+    "lender_or_type": "Federal Bank Ltd.",
+    "amount_cr": 0.0,
+    "note": "Working Capital Term Loan (GECL) prepaid during year; working capital loan closed during year"
    },
    {
-    "lender_or_type": "HDFC Bank Ltd. - Vehicle Loan",
+    "lender_or_type": "Vehicle Loans (HDFC Bank Ltd.)",
     "amount_cr": 0.0428,
-    "note": "Secured against vehicle; payable in 17 instalments of Rs 0.27 lakh including interest @ 7.75% p.a."
+    "note": "Secured against vehicle; payable in 17 instalments of Rs 0.27 lakhs including interest @ 7.75% p.a."
    },
    {
     "lender_or_type": "Inter-corporate loans from related parties (body corporates)",
@@ -471,22 +488,22 @@
    {
     "lender_or_type": "Liability Component of Compound Financial Instrument (Preference Shares)",
     "amount_cr": 4.2711,
-    "note": "6% Redeemable Non-convertible non-cumulative preference shares of Rs 100 each; equity component separately disclosed"
+    "note": "6% Redeemable Non-convertible non-cumulative preference shares of Rs 100 each"
    },
    {
-    "lender_or_type": "Central Bank of India - Overdraft Facility",
+    "lender_or_type": "Term loan from Body Corporate",
+    "amount_cr": 2.8,
+    "note": "As at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Working Capital loans repayable on demand",
+    "amount_cr": 11.8219,
+    "note": "As at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Overdraft Facility from Bank",
     "amount_cr": 0.2537,
-    "note": "Secured against LIC Policy in name of Mr. Hemant Bangur (Director); interest @ 7.60% p.a."
-   },
-   {
-    "lender_or_type": "Working Capital Loans from Banks (Total Current)",
-    "amount_cr": 29.0756,
-    "note": "Includes HDFC, Yes Bank, Union Bank, Central Bank; secured by hypothecation of inventories and trade receivables"
-   },
-   {
-    "lender_or_type": "Short Term Loan from Bank (Yes Bank)",
-    "amount_cr": 17.0,
-    "note": "Secured by exclusive charge on title deeds of Nilmoni Tea Estate and current assets of Karnataka division"
+    "note": "As at 31st March 2026"
    },
    {
     "lender_or_type": "Borrowings at floating rate",
@@ -500,32 +517,33 @@
    }
   ],
   "auditor": {
-   "name": "Singhi & Co., Chartered Accountants Kolkata",
+   "name": "Singhi & Co., Chartered Accountants, Kolkata",
    "opinion": "Unqualified",
    "key_audit_matters": [
-    "Investment in Associate and Subsidiaries - valuation/impairment testing of investments amounting to INR 3586.38 lakhs (net of impairment charge of Rs. 408.36 lakhs)",
-    "Valuation of Biological Assets - standing timber, unharvested green leaf measured at fair value less costs to sell",
-    "Disclosure of contingent liabilities - pending legal cases for Income tax under appeal, Seigniorage Charges, lease rent and other material contingent liabilities",
+    "Investment in Associate and Subsidiaries - total investments in subsidiary and associate amounted to INR 3586.38 lakhs (net of impairment charge on investment in subsidiary Rs. 408.36 lakhs)",
+    "Valuation of Biological Assets - includes standing timber, unharvested green leaf measured at fair value less costs to sell",
+    "Disclosure of contingent liabilities - significant pending legal cases with respect to Income tax under appeal, Seigniorage Charges, lease rent and other material contingent liabilities",
     "Valuation of Biological Assets",
     "Disclosure of contingent liabilities"
    ],
    "qualifications_or_emphasis": [
-    "Title deeds of certain immovable properties not held in the name of the company (Shreemoni Tea Company Private Limited, Various Individuals, The Cochin Malabar Estates & Industries Limited)",
-    "Audit trail feature not enabled at database level in accounting software",
+    "Audit trail feature was not enabled at database level in accounting software",
+    "Title deeds of certain immovable properties not held in the name of the company (Shreemoni Building Rs. 617.29 lakhs, Shreemoni Lease Hold Land Rs. 14.92 lakhs, Various Lease Hold Land Rs. 2.25 lakhs, The Cochin Malabar Estates & Industries Limited Lease Hold Land Rs. 10.60 lakhs)",
     "Current liabilities exceed current assets by Rs. 1302.41 Lakhs as at March 31, 2026",
-    "Cash loss of Rs. 167.52 Lakhs incurred during the year",
-    "No fraud noticed or reported during the year",
-    "No whistle blower complaints received",
-    "Audit trail feature was not enabled at database level in case of Parent & Subsidiary Company"
+    "Company incurred cash loss of Rs. 167.52 Lakhs in FY 2025-26",
+    "Statutory dues disputed and not deposited",
+    "Audit trail feature was not enabled at database level in case of Parent & Subsidiary Company",
+    "CARO 2020 qualification for Shri Vasuprada Plantations Limited (Parent Company): clauses (i)(c), (ii)(b)",
+    "CARO 2020 qualification for The Cochin Malabar Estates and Industries Limited (Associate): clauses (i)(b), (i)(c), (xix)"
    ]
   },
   "governance": {
    "director_changes": [
-    "Re-appointment of Mr. Indrajit Roy as Executive Director for 3 years w.e.f 11th November 2025",
-    "Re-appointment of Ms. Komal Bhotika as Independent Director for 5 years w.e.f 26th August 2025",
-    "Mr. Pradeep Tewari, President Plantations (upto 31.03.26)",
-    "Mr. Richard Francis, President Plantations (w.e.f. 01.04.26)",
-    "Mr. Subhasish Basu, Marketing Manager (upto 31.03.26)"
+    "Re-Appointment of Mr. Indrajit Roy (DIN: 09760378) as Wholetime Director Designated as Executive Director for a period of three years w.e.f 11th November, 2025 to 10th November, 2028",
+    "Re-Appointment of Ms. Komal Bhotika as Independent Director for a period of five years w.e.f 26th August, 2025 to 25th August, 2030",
+    "Mr. Pradeep Tewari President Plantations (upto 31.03.26)",
+    "Mr. Richard Francis President Plantations (w.e.f. 01.04.26)",
+    "Mr. Subhasish Basu Marketing Manager (upto 31.03.26)"
    ],
    "promoter_holding_pct": 74.8941,
    "top_shareholders": [
@@ -639,12 +657,12 @@
      "role": "Independent Director"
     },
     {
-     "name": "Mr. Hemant Bangur",
-     "role": "Chairman (Non-Executive)"
-    },
-    {
      "name": "Mr. Sharad Bagree",
      "role": "GM (Finance) & Company Secretary"
+    },
+    {
+     "name": "Mr. Pradeep Tewari",
+     "role": "President Plantations (upto 31.03.26)"
     },
     {
      "name": "Mr. Richard Francis",
@@ -653,6 +671,10 @@
     {
      "name": "Mr. P.N. Ravunni",
      "role": "President"
+    },
+    {
+     "name": "Mr. Subhasish Basu",
+     "role": "Marketing Manager (upto 31.03.26)"
     },
     {
      "name": "Mr. S. Das",
@@ -689,71 +711,83 @@
     {
      "name": "Hemant Bangur",
      "role": "Director"
+    },
+    {
+     "name": "Ashok Vardhan Bagree",
+     "role": "Independent Director of Holding Company & Director of Keshava Plantations Pvt. Ltd"
+    },
+    {
+     "name": "Sayansiddha Das",
+     "role": "Chief Financial Officer of Holding Company & Director of Keshava Plantations Pvt. Ltd"
+    },
+    {
+     "name": "Sharad Bagree",
+     "role": "Company Secretary of Holding Company & Director of Keshava Plantations Pvt. Ltd"
     }
    ],
    "employees": 2818
   },
   "other_notable": [
-   "AGM scheduled for 31st August 2026 through VC/OAVM",
-   "Cost Auditor M/s. Dipak Lal & Associates appointed for FY 2026-27 at remuneration of \u20b91,50,000 plus taxes and expenses",
-   "Register of members closed from August 25, 2026 to August 31, 2026",
+   "AGM scheduled for 31st August 2026 via VC/OAVM",
+   "Cost auditor M/s. Dipak Lal & Associates appointed for FY 2026-27 at remuneration of \u20b91,50,000 plus taxes and expenses",
+   "Register of members closed from 25th August 2026 to 31st August 2026",
    "Unpaid/unclaimed dividend up to FY 2017-18 transferred to IEPF",
    "Shares with unpaid dividend for 7+ years transferred to IEPF during FY 2025-26",
    "6% Non-Convertible Redeemable Preference Shareholders have voting rights due to 3 years unpaid dividend",
-   "Remote e-voting period: August 28, 2026 (9 AM) to August 30, 2026 (5 PM)",
-   "Cut-off date for e-voting: August 24, 2026",
-   "Scrutinizer: Ms. Sweety Kapoor, Practising Company Secretary (FCS: 6410, CP No: 5738)",
-   "No dividend proposed for FY 2025-26 due to accumulated losses",
-   "Preference shareholders acquired voting rights due to 3 years of unpaid dividends on 6% Non-Convertible Redeemable Preference Shares",
-   "Company voluntarily delisted from Calcutta Stock Exchange w.e.f 14th August 2025",
-   "CSR not applicable due to negative average net profits in preceding three years",
-   "Credit ratings: IVR BB/Stable (long-term), IVR A4 (short-term) from Infomerics; IND BB/Stable from India Ratings for NCDs",
-   "Unclaimed dividend of Rs. 53,895 and 29,437 equity shares transferred to IEPF in FY 2025-26",
+   "Remote e-voting period: 28th August 2026 (9 AM) to 30th August 2026 (5 PM)",
+   "Cut-off date for e-voting: 24th August 2026",
+   "Scrutinizer: Ms. Sweety Kapoor, Practising Company Secretary (FCS: 6410, CP: 5738)",
+   "RTA: Maheshwari Datamatics Pvt. Ltd., Kolkata",
+   "Dividends on 6% Non-Convertible Redeemable Preference Shares unpaid for 3 years; preference shareholders acquired voting rights under Section 47(2) of Companies Act, 2013",
+   "No dividend proposed for equity or preference shareholders for FY 2025-26 due to accumulated losses",
+   "No amount transferred to General Reserve during FY 2025-26",
+   "Turnover: \u20b913,385.40 lacs (FY 2025-26) vs \u20b912,257.99 lacs (FY 2024-25)",
+   "Net loss: \u20b9699.03 lacs (FY 2025-26) vs Net profit: \u20b9568.66 lacs (FY 2024-25)",
+   "Company voluntarily delisted from Calcutta Stock Exchange Limited w.e.f. 14th August, 2025",
+   "Credit ratings: IVR BB (Stable) for long-term bank facilities, IVR A4 for short-term bank facility from Infomerics; IND BB/Stable for listed NCDs from India Ratings",
+   "CSR provisions applicable from FY 2025-26 but no spend required due to negative average net profits in preceding three years",
+   "No complaints under Sexual Harassment of Women at Workplace Act during FY 2025-26",
+   "Unclaimed dividend of Rs. 53,895 and 29,437 equity shares transferred to IEPF during FY 2025-26",
    "The Company did not import any technology during the last 3 financial years.",
-   "The Company incurred R&D expenditure of Rs. 7.68 lacs paid to Tea Research Association (TRA), Karnataka Planters Association (KPA), Association of Planters of Kerala (APK) and United Planters Association of Southern India (UPASI).",
-   "Foreign exchange earnings were Rs. 380.28 lacs and foreign exchange outgo was Rs. 1.08 lacs during FY2026.",
-   "Implementation of new software system has helped in bringing visibility, transparency and traceability in day-to-day operations, providing better analytical reports and a collaborative platform.",
+   "The Company incurred an expenditure of Rs. 7.68 lacs paid to Tea Research Association (TRA), Karnataka Planters Association (KPA), Association of Planters of Kerala (APK) and United Planters Association of Southern India (UPASI) for R&D activities.",
+   "Foreign exchange earnings were Rs. 380.28 lacs and foreign exchange outgo was Rs. 1.08 lacs during the year.",
+   "Implementation of new software system has helped in bringing visibility, transparency and traceability in day-to-day operations, providing better analytical reports and a collaborative platform for decision making.",
    "Significant changes in key financial ratios in FY2026: Interest Service Coverage Ratio declined 79% (0.72 vs 3.11), Operating Profit Margin declined 57% (1.54% vs 3.58%), Net Profit Margin declined 213% (-5.22% vs 4.64%), Return on Net Worth declined 154% (-0.01 vs 0.01).",
    "No significant change in Debtors Turnover Ratio, Inventory Turnover Ratio, Current Ratio, Debt Equity Ratio compared to previous year.",
    "Board composition as on 31st March 2026: 6 Directors (2 women, 50% Independent Directors).",
    "Four Board Meetings held during FY2026: 17th May 2025, 5th August 2025, 10th November 2025, 12th February 2026.",
-   "Mr. Hemant Bangur and Mrs. Vinita Bangur are related to each other as per Section 2(77) of Companies Act, 2013.",
-   "Independent Directors' separate meeting held on 6th February 2026.",
-   "Audit Committee composition: Mrs. Komal Bhotika (Chairperson), Mr. Ashok Vardhan Bagree, Mr. Hemant Bangur. Met 4 times during FY2026.",
-   "Nomination & Remuneration Committee composition: Mr. Manish Kumar Bihani (Chairman), Mr. Ashok Vardhan Bagree, Mr. Hemant Bangur. Met 4 times during FY2026.",
-   "Remuneration paid to Directors in FY2026 (Rs. lakhs): Mr. Hemant Bangur 0.80, Mrs. Vinita Bangur 0.45, Mrs. Komal Bhotika 0.60, Mr. Ashok Vardhan Bagree 0.85 (all sitting fees only).",
+   "Audit Committee comprises Mrs. Komal Bhotika (Chairperson), Mr. Ashok Vardhan Bagree, Mr. Hemant Bangur; met 4 times during the year.",
+   "Nomination & Remuneration Committee comprises Mr. Manish Kumar Bihani (Chairman), Mr. Ashok Vardhan Bagree, Mr. Hemant Bangur; met 4 times during the year.",
+   "Independent Directors meeting held on 6th February 2026.",
+   "Sitting fees paid to Directors in FY2026: Mr. Hemant Bangur Rs. 0.80 lakhs, Mrs. Vinita Bangur Rs. 0.45 lakhs, Mrs. Komal Bhotika Rs. 0.60 lakhs, Mr. Ashok Vardhan Bagree Rs. 0.85 lakhs.",
    "The Company has been delisted w.e.f 14/08/2025 from the official list of The Calcutta Stock Exchange Limited.",
-   "Annual listing fee for the year 2026-27 has been paid to BSE Limited.",
+   "Annual listing fee for the year 2026-27 has been paid by the company to BSE Limited.",
    "The Company does not have a stock option scheme.",
    "No severance fees is payable to the Executive Director.",
-   "The agreement with Executive Director may be terminated by the Company or the Executive Director by giving six months notice in writing.",
-   "Total fees paid/payable to Statutory Auditor M/s. Singhi & Co. on consolidated basis: Rs. 34.38 lacs (Statutory Audit fees 18.25, Other Services 13.20, Reimbursement of out-of-pocket expenses 0.43, Tax Audit fees 2.50).",
-   "Credit Ratings: Infomerics Valuation and Rating Pvt. Ltd. - Long Term Bank Facilities Rs. 33.00 Crore IVR BB/Stable, Short Term Bank Facility Rs. 17.00 Crore IVR A4 (19th August, 2025); India Ratings & Research Pvt. Ltd. - Non-Convertible Debentures Rs. 50.00 Crore IND BB/Stable (23rd December, 2025).",
-   "Debenture Trustee: Vardhman Trusteeship Pvt Ltd.",
-   "Dividend of Rs. 53,895/- remaining unclaimed for FY 2017-18 transferred to IEPF during FY 2025-26; 29,437 shares transferred to IEPF.",
-   "Equity Shares in Unclaimed Suspense Account: 1 shareholder, 436 shares as on 31st March, 2026.",
-   "No complaints received under Whistle Blower Policy during the year.",
-   "No materially significant related party transactions with potential conflict of interest.",
-   "No penalties or strictures imposed by Stock Exchanges, SEBI, or any statutory authority in last three years.",
-   "Company has complied with all applicable mandatory requirements of SEBI LODR Regulations.",
-   "No loans and advances given to entities in which directors are interested.",
-   "No outstanding GDRs/ADRs/Warrants/Convertible Instruments as on 31st March, 2026.",
-   "AGM scheduled for 31st August, 2026 at 11.30 A.M. through Video Conferencing.",
-   "Book Closure: Tuesday 25/08/2026 to Monday 31/08/2026.",
-   "Registrar & Share Transfer Agent: M/s. Maheshwari Datamatics Pvt. Ltd., Kolkata.",
-   "Dedicated email for shareholders: investors@svpl.in",
-   "Company website: www.svpl.in",
-   "Corporate Governance compliance certified by Practising Company Secretary Sweety Kapoor for year ended 31st March 2026",
-   "Secretarial Audit of subsidiary Keshava Plantations Pvt. Ltd. conducted by MAHESWARI SONI KAPOOR & ASSOCIATES",
-   "Ratio of remuneration of Executive Director to median employee remuneration: 7.94 with 25% increase in 2025-26",
-   "Percentage increase in median remuneration of employees: 8.47%",
-   "Average percentage increase for non-managerial personnel: 10.41%, managerial personnel: 8.73%",
-   "No dividend declared in current year or previous year",
-   "Independent Director of parent company appointed on subsidiary board as per material subsidiary requirements",
-   "Cost records maintained for Tea, Rubber and Coffee units as prescribed under section 148(1) of Companies Act, 2013",
-   "Company has not accepted any deposits from public",
-   "No loans granted to parties under Section 185; complied with Section 186",
-   "No default in repayment of loans and interest; not declared willful defaulter"
+   "The agreement may be terminated by the Company or the Executive Director by giving six months notice in writing.",
+   "The Company has obtained a Certificate from a Practicing Company Secretary confirming that none of the Directors has been debarred or disqualified from being appointed or continuing on the Board as Directors of any Company by any statutory authority.",
+   "The Company has a separate software for maintaining Structural Digital Data base containing the details of persons/entities with whom unpublished price sensitive information is shared.",
+   "The Company has adopted Policy for Determination of Materiality of Events or Information and Policy on Document Preservation & Archival of Documents which are available on website of the Company.",
+   "The Company has uploaded relevant SEBI circulars and link to Online Dispute Resolution (ODR) portal on its website.",
+   "There are no agreements entered into by the shareholders, promoters, promoter group entities, related parties, directors, key managerial personnel, employees of the listed entity or of its holding, subsidiary or associate company, among themselves or with the Company or with a third party, solely or jointly, which, either directly or indirectly or potentially or whose purpose and effect is to, impact the management or control of the listed entity or impose any restriction or create any liability upon the Company.",
+   "The Company's Financial Statements have been accompanied with unmodified audit opinion \u2013 both on quarterly and yearly basis and also both on standalone and consolidated basis.",
+   "The Internal Auditors of the Company are independent and their Reports are placed before the Audit Committee.",
+   "The Company has a Non-Executive Chairman, Mr. Hemant Bangur. Mr. Indrajit Roy is the Executive Director of the Company.",
+   "In terms of Regulation 21 of Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements), Regulations, 2015, the Company is not required to constitute a Risk Management Committee.",
+   "The Company has complied with all the applicable mandatory requirements as stipulated in regulation 17 to 27 and Clauses (b) to (i) and (t) of Regulation 46(2) and Para C, D and E of Schedule V to the SEBI (Listing Obligations & Disclosure Requirements) Regulations, 2015.",
+   "No penalties or strictures have been imposed on the Company by Stock Exchanges or SEBI or any statutory authority on any matter related to capital markets for non-compliance by the Company during the last three years.",
+   "No personnel has been denied access to the Audit Committee.",
+   "Further, no complaints were received during the year under the Whistle Blower Policy.",
+   "During the year under review, there were no instances where the Board had not accepted any recommendation of any committee of the Board which is mandatorily required.",
+   "The Company and its subsidiary has not given any loans and advances in the nature of loans to any firms/companies in which Directors of the Company are interested.",
+   "Number of complaints filed during the FY 2025-26 NIL",
+   "Number of complaints disposed of during the FY 2025-26 NIL",
+   "Number of complaints pending as on end of the FY 2025-26 NIL",
+   "The Company has obtained the Annual Secretarial Compliance Report for the Financial Year 31st March, 2026 from a Practising Company Secretary confirming compliance of applicable SEBI Regulations and circulars thereunder.",
+   "SEBI has launched the new version of SEBI Complaint Redress System (SCORES-2.0) on 01.04.2024.",
+   "The IEPF Authority launched a 100 day campaign, Saksham Niveshak in July 2025 to enhance investor awareness and expedite resolution of pending matters relating to unclaimed dividends, shares transferred to IEPF and updating of KYC & nomination details.",
+   "In support of this initiative, the Company published newspaper advertisements urging Shareholders to update their KYC and claim their unclaimed dividend(s).",
+   "The Ministry of Corporate Affairs has taken a Green Initiative in Corporate Governance by allowing Companies to send documents to their shareholders in electronic mode."
   ],
   "capex_plans": [
    {
@@ -762,19 +796,19 @@
     "timeline": "FY 2025-26"
    },
    {
-    "item": "Capital Work in Progress - Bearer Plant",
-    "amount_cr": 5.3,
-    "timeline": "As at March 31, 2026"
+    "item": "Bearer Plant",
+    "amount_cr": 5.2953,
+    "timeline": "CWIP ageing as at March 31, 2026"
    },
    {
-    "item": "Capital Work in Progress - Building",
-    "amount_cr": 0.54,
-    "timeline": "As at March 31, 2026"
+    "item": "Building",
+    "amount_cr": 0.5447,
+    "timeline": "CWIP ageing as at March 31, 2026"
    },
    {
-    "item": "Capital Work in Progress - Plant and Machinery",
-    "amount_cr": 0.81,
-    "timeline": "As at March 31, 2026"
+    "item": "Plant and Machinery",
+    "amount_cr": 0.807,
+    "timeline": "CWIP ageing as at March 31, 2026"
    },
    {
     "item": "Estimated amount of contracts remaining to be executed on Capital Account (net of advances)",
@@ -782,21 +816,31 @@
     "timeline": "As at 31st March 2026"
    },
    {
-    "item": "Term Loan for plant & machinery from Central Bank of India",
+    "item": "Term Loan for Plant & Machinery from Central Bank of India",
     "amount_cr": 0.5837,
     "timeline": "Repayable in 24 equal instalments of Rs 21.87 lakh"
+   },
+   {
+    "item": "Estimated amount of contracts remaining to be executed on Capital Account (net of advances)",
+    "amount_cr": 3.0145,
+    "timeline": "As at 31st March 2026"
    }
   ],
   "subsidiaries": [
    {
     "name": "Keshava Plantations Pvt. Ltd.",
     "holding_pct": 100,
-    "business": "Plantation (Tea estate - Azizbagh Tea Estate)"
+    "business": "Plantations (Tea)"
+   },
+   {
+    "name": "The Cochin Malabar Estates And Industries Ltd.",
+    "holding_pct": null,
+    "business": "Associate company"
    },
    {
     "name": "Keshava Plantations Private Limited",
     "holding_pct": null,
-    "business": "Material non-listed subsidiary"
+    "business": "material non-listed subsidiary"
    },
    {
     "name": "Keshava Plantations Pvt. Ltd.",
@@ -804,19 +848,19 @@
     "business": "Tea plantation company, material subsidiary of Shri Vasuprada Plantations Limited"
    },
    {
-    "name": "",
+    "name": "Investment in Subsidiaries & Associate",
     "holding_pct": null,
     "business": ""
    },
    {
     "name": "Keshava Plantations Private Limited",
     "holding_pct": 100,
-    "business": "Plantation company, wholly owned subsidiary"
+    "business": "Plantation company; wholly owned subsidiary; reported cash profits during current and previous financial years; impairment provision of Rs 408.36 lakhs recognized in earlier years"
    },
    {
     "name": "Keshava Plantations Private Limited (KPPL)",
     "holding_pct": null,
-    "business": "Subsidiary of the Company"
+    "business": "Subsidiary company"
    },
    {
     "name": "Keshava Plantations Pvt. Ltd",
@@ -826,17 +870,17 @@
    {
     "name": "Keshava Plantations Private Limited (KPPL)",
     "holding_pct": null,
-    "business": "Wholly owned subsidiary; owns Azizbagh Tea Estate"
+    "business": "Wholly owned subsidiary company; owns Azizbagh Tea Estate"
+   },
+   {
+    "name": "Keshava Plantations Pvt. Ltd",
+    "holding_pct": null,
+    "business": "Plantation"
    },
    {
     "name": "Keshava Plantations Pvt. Ltd.",
     "holding_pct": 100,
-    "business": "Plantation activities (turnover Rs. 1,349.22 lakhs, loss after tax Rs. 12.82 lakhs for 2025-26)"
-   },
-   {
-    "name": "The Cochin Malabar Estates And Industries Limited",
-    "holding_pct": 24.68,
-    "business": "Associate company (investment Rs. 423.66 lakhs, networth attributable to shareholding Rs. -51.95 lakhs, loss for year Rs. 11.36 lakhs not considered in consolidation)"
+    "business": "Tea plantation operations"
    }
   ],
   "outlook": [
@@ -855,32 +899,43 @@
    {
     "statement": "The India-UK comprehensive Economic and Trade Agreement is expected to significantly benefit India's natural rubber and rubber products industry by providing tariff-free access to the UK market, potentially boosting exports and economic growth.",
     "period": "2026"
+   },
+   {
+    "statement": "The global GDP growth is projected to moderate to 3.1% in 2026 reflecting the adverse impact of the conflict in the Middle East.",
+    "period": "2026"
+   },
+   {
+    "statement": "The Reserve Bank of India (RBI) has retained its financial year 2026 GDP growth projection at 7.6% while moderating its forecast for financial year 2027 to 6.9% reflecting expectations of slower growth during the first half of the year.",
+    "period": "FY2026-FY2027"
    }
   ],
   "risks": [
-   "Input cost fluctuations across agricultural commodities, including tea and coffee, continued to exert pressure on industry margins and pricing strategies",
-   "Potential escalation of geopolitical conflicts, renewed trade tensions and climate related disruptions that could adversely affect commodity production and global supply chains",
-   "Escalating geopolitical tensions, elevated crude oil prices and global economic uncertainties could pose downside risks to the country's growth outlook",
-   "Adverse weather, ageing plantations, disease outbreaks and limited replanting in key producing nations constraining rubber production growth",
-   "Supply deficit in natural rubber continuing due to demand growing faster than supply",
+   "Potential escalation of geopolitical conflicts",
+   "Renewed trade tensions",
+   "Climate related disruptions affecting commodity production and global supply chains",
+   "Escalating geopolitical tensions",
+   "Elevated crude oil prices",
+   "Global economic uncertainties",
+   "Adverse weather conditions impacting crop yields",
+   "Supply chain disruptions",
+   "Cost inflation and margin pressure",
+   "Global market volatility",
    "The Company is exposed to the foreign exchange risk for export of finished goods and engages in currency forward contracts with Banks in order to protect its foreign currency exposure from exchange fluctuations.",
    "Current liabilities exceed current assets by Rs. 1302.41 Lakhs as at March 31, 2026",
-   "Cash loss of Rs. 167.52 Lakhs incurred during the year",
-   "Disputed statutory dues pending at various forums",
-   "Title deeds of immovable properties not held in name of the company for Shreemoni Tea Factory, Shreemoni Land, Joonktollee Tea Estate, Chemoni & Pudukad Estate",
-   "Net worth of associate company The Cochin Malabar Estates & Ind. Ltd. completely eroded",
+   "Company incurred cash loss of Rs. 167.52 Lakhs in FY 2025-26",
+   "Statutory dues disputed and not deposited (Income Tax, Provident Fund, Plantation Tax)",
+   "Title deeds of immovable properties not held in name of the company for Shreemoni Tea Factory, Shreemoni Tea Company Private Limited (since January 2012), Joonktollee Tea Estate (various individual holders), Chemoni & Pudukad Rubber Estate (The Cochin Malabar Estates & Industries Limited, an associate company, since 2011)",
    "Differences between quarterly returns filed with banks and books of accounts for inventories and trade receivables",
-   "Provision for doubtful advances of Rs. 12.46 lakhs",
-   "Dividends on preference shares unpaid for 3 years giving preference shareholders voting rights",
+   "Net worth of associate company The Cochin Malabar Estates & Industries Ltd completely eroded as at March 31, 2026",
+   "Dividends on 6% Non-convertible redeemable preference shares unpaid for 3 years, giving preference shareholders voting rights",
    "Interest rate risk on defined benefit obligations",
    "Salary inflation risk on defined benefit obligations",
    "Demographic risk on defined benefit obligations",
    "Lease rent dispute with Government of Kerala (subjudice)",
    "Income tax demands under appeal",
    "Provident fund damages claim",
+   "Plantation tax demand",
    "Seigniorage charges dispute with Kerala Forest Department",
-   "Plantation tax dispute",
-   "Other claims not acknowledged as debts",
    "adverse weather conditions",
    "logistic problems inherent to remote areas",
    "fluctuation of selling price of finished goods viz. tea, coffee and rubber due to increase in supply/availability",
@@ -888,15 +943,22 @@
    "foreign currency risk on export sales",
    "credit risk from counterparties",
    "liquidity risk",
-   "pending litigations and contingent liabilities",
-   "Continuing losses in associate (The Cochin Malabar Estates & Ind. Ltd.) leading to NIL carrying value of investment",
-   "Unpaid dividends on preference shares for 3 years giving preference shareholders voting rights",
-   "Provision for doubtful advances and obsolescence on stores and spares",
+   "pending litigations including Income tax under appeal, Seigniorage Charges, lease rent and other material contingent liabilities",
+   "impact of New Labour Codes effective from 21st November 2025",
+   "Unabsorbed depreciation and carried forward business losses",
+   "Continuing losses in associate leading to NIL carrying value of investment",
+   "Provision for doubtful advances and obsolescence",
+   "Adverse weather conditions affecting agricultural output",
+   "Logistic problems inherent to remote areas",
+   "Fluctuation of selling price of finished goods (tea, coffee, rubber) due to increase in supply/availability",
+   "Credit risk from counterparties",
+   "Liquidity risk",
+   "Market risk including commodity risk and foreign currency risk",
    "Interest rate risk on floating rate borrowings",
-   "Foreign currency risk (though exposure was insignificant as at balance sheet date)",
+   "Foreign currency risk (though exposure insignificant)",
    "Logistics problems affecting consumable stores",
    "Adverse weather conditions affecting cultivation",
-   "Potential impact from New Labour Codes effective from 21st November 2025"
+   "Impact of New Labour Codes effective from 21st November 2025"
   ],
   "contingent_liabilities": [
    {
@@ -918,6 +980,14 @@
    {
     "nature": "Kerala Plantation Tax Act, 1960 for 2000-01 to 2015-16",
     "amount_cr": 0.2189
+   },
+   {
+    "nature": "Payment under protest in respect of lease rent and Seigniorage Charges Rs 237.89 lakhs (PY Rs 237.89 lakhs) included in Other non-current assets",
+    "amount_cr": 2.3789
+   },
+   {
+    "nature": "Income tax paid under protest/adjusted for appeal Rs 235.13 lakhs (PY Rs 235.13 lakhs) included in Non-current tax assets",
+    "amount_cr": 2.3513
    },
    {
     "nature": "Income Tax under appeal",
@@ -952,12 +1022,24 @@
     "amount_cr": 0.22
    },
    {
-    "nature": "Income tax under section 80-IC pending before Hon'ble High Court (AY 2004-05 to 2013-14)",
-    "amount_cr": 1.756
+    "nature": "Income tax under appeal",
+    "amount_cr": null
    },
    {
-    "nature": "Income tax under appeal, Seigniorage Charges, lease rent and other material contingent liabilities",
+    "nature": "Seigniorage Charges",
     "amount_cr": null
+   },
+   {
+    "nature": "Lease rent",
+    "amount_cr": null
+   },
+   {
+    "nature": "Other material contingent liabilities",
+    "amount_cr": null
+   },
+   {
+    "nature": "Entitlement under section 80-IC of Income Tax Act, 1961 pending before Hon'ble High Court",
+    "amount_cr": 1.756
    },
    {
     "nature": "Income tax paid under protest/adjusted for appeal",
@@ -968,8 +1050,44 @@
     "amount_cr": 2.3789
    },
    {
+    "nature": "Income Tax demand under appeal",
+    "amount_cr": 6.7981
+   },
+   {
+    "nature": "Karnataka Agriculture Income Tax demand under Appeal",
+    "amount_cr": 0.008
+   },
+   {
+    "nature": "Claims of Creditors & workers",
+    "amount_cr": 0.3875
+   },
+   {
+    "nature": "Seigniorage Charges (KERALA Forest Dept.) (100% paid under protest)",
+    "amount_cr": 1.7702
+   },
+   {
+    "nature": "Provident Fund Damages",
+    "amount_cr": 0.518
+   },
+   {
+    "nature": "Lease Rent (Paid under protest Rs.60.87 lakhs)",
+    "amount_cr": 2.2916
+   },
+   {
+    "nature": "Other claims not acknowledged as debts",
+    "amount_cr": 0.5903
+   },
+   {
+    "nature": "Plantation Tax",
+    "amount_cr": 0.2189
+   },
+   {
     "nature": "Income tax entitlement under section 80-IC pending before Hon'ble High Court since AY 2004-05 to 2013-14",
     "amount_cr": 1.756
+   },
+   {
+    "nature": "Transfer of assets/liabilities from transferor companies/demerged units under scheme of arrangement/amalgamation still in process",
+    "amount_cr": null
    }
   ],
   "litigation": [
@@ -978,75 +1096,92 @@
    "Karnataka Agricultural Income Tax dispute for A.Y. 2012-13 pending at Joint Commissioner of Commercial Taxes (Appeal)",
    "Employees' Provident Fund disputes for multiple periods pending at Hon. High Court, Ernakulam",
    "Kerala Plantation Tax disputes for 2000-01 to 2015-16 pending at Hon. High Court, Ernakulam",
-   "Payment under protest for lease rent and Seigniorage Charges Rs. 237.89 lakhs",
-   "Income tax paid under protest/adjusted for appeal Rs. 235.13 lakhs",
+   "Appeal filed for income tax matter with Rs 235.13 lakhs paid under protest",
+   "Lease rent and Seigniorage Charges dispute with Rs 237.89 lakhs paid under protest",
    "Income Tax appeals (Rs 679.81 lakhs)",
    "Karnataka Agriculture Income Tax appeal (Rs 0.80 lakhs)",
    "Lease rent dispute with Government of Kerala (subjudice, Rs 229.16 lakhs)",
    "Seigniorage charges dispute with Kerala Forest Department (Rs 177.02 lakhs, 100% paid under protest)",
    "Provident Fund damages claim (Rs 51.80 lakhs)",
-   "Plantation tax dispute (Rs 21.89 lakhs)",
+   "Plantation tax demand (Rs 21.89 lakhs)",
    "Other claims not acknowledged as debts (Rs 59.03 lakhs)",
-   "Income tax entitlement under section 80-IC pending before Hon'ble High Court since assessment year 2004-05 to 2013-14",
+   "Income tax under appeal",
+   "Seigniorage Charges",
+   "Lease rent",
+   "Other material contingent liabilities",
+   "Entitlement of Rs. 175.60 lakhs under section 80-IC of Income Tax Act, 1961 pending before Hon'ble High Court since assessment year 2004-05 to 2013-14",
    "Income tax appeal (Rs 235.13 lakhs paid under protest)",
    "Lease rent and Seigniorage Charges dispute (Rs 237.89 lakhs paid under protest)",
-   "Parent Company's entitlement of Rs. 175.60 Lakhs under section 80-IC of Income Tax Act, 1961 pending before Hon'ble High Court since assessment year 2004-05 to 2013-14"
+   "Income Tax demand under appeal",
+   "Karnataka Agriculture Income Tax demand under Appeal",
+   "Claims of Creditors & workers",
+   "Seigniorage Charges (KERALA Forest Dept.)",
+   "Provident Fund Damages",
+   "Lease Rent dispute with Government of Kerala",
+   "Other claims not acknowledged as debts",
+   "Plantation Tax",
+   "Income tax entitlement of Rs. 175.60 Lakhs under section 80-IC pending before Hon'ble High Court since assessment year 2004-05 to 2013-14"
   ],
   "related_party": [
    {
-    "party": "Cowcoody Builders Pvt. Ltd.",
-    "nature": "Related party, provided corporate guarantee for Union Bank of India borrowings, commercial land and building in Coimbatore mortgaged",
+    "party": "Related parties",
+    "nature": "Transactions with related parties",
+    "amount_cr": null
+   },
+   {
+    "party": "Cowcoody Builders Pvt.Ltd.",
+    "nature": "Related party; commercial land and building in Coimbatore belonging to them used as security for Union Bank of India loan; provided corporate guarantee for borrowings from Union Bank of India",
     "amount_cr": null
    },
    {
     "party": "Keshava Plantations Private Limited",
-    "nature": "Wholly owned subsidiary, provided corporate guarantee for Central Bank of India borrowings, title deeds of Azizbagh Tea Estate charged",
+    "nature": "Wholly owned subsidiary; provided corporate guarantee for borrowings from Central Bank of India; title deeds of Azizbagh Tea Estate owned by KPPL used as security",
     "amount_cr": null
    },
    {
-    "party": "The Cochin Malabar Estates & Ind. Ltd.",
-    "nature": "Associate company, investment of Rs. 423.66 lakhs",
-    "amount_cr": 4.24
+    "party": "The Cochin Malabar Estates & Industries Limited",
+    "nature": "Associate company; title deeds of Chemoni & Pudukad Rubber Estate held in their name since 2011",
+    "amount_cr": null
    },
    {
-    "party": "Pranav Infradev Co. Pvt. Ltd.",
-    "nature": "Unquoted equity investment",
-    "amount_cr": 2.09
+    "party": "Shreemoni Tea Company Private Limited",
+    "nature": "Title deeds of Shreemoni Tea Factory and Lease Hold Land held in their name since January 2012",
+    "amount_cr": null
    },
    {
-    "party": "Inter corporate loans from related parties",
-    "nature": "Loan from related parties (bodies corporates)",
+    "party": "Related parties (bodies corporate)",
+    "nature": "Inter corporate loans of Rs 280 lakhs (PY Rs 250 lakhs) taken from related parties at 9% p.a. interest, payable by March 2028",
     "amount_cr": 2.8
    },
    {
     "party": "Keshava Plantations Private Limited (KPPL)",
-    "nature": "Subsidiary - Loan Taken, Interest Paid, Security against Term Loan, Investment in Rights Issue, Sale of Green Leaf, Purchase of Green Leaf, Service Charges, Purchase of Plants, Purchase of Tea",
+    "nature": "Subsidiary - Loan taken, interest paid, security against term loan, fees for corporate guarantee, sale of green leaf, purchase of green leaf, service charges, purchase of plants, purchase of tea",
+    "amount_cr": 9.36
+   },
+   {
+    "party": "The Cochin Malabar Estates And Industries Limited (TCMEIL)",
+    "nature": "Associate",
     "amount_cr": null
    },
    {
     "party": "Cowcoody Builders Private Limited (CBPL)",
-    "nature": "Entity over which KMP exercise control - Fees for Corporate Guarantee, Security against Working Capital Loan",
-    "amount_cr": null
+    "nature": "Entity over which KMP exercise control - Fees for corporate guarantee, security against working capital loan",
+    "amount_cr": 15.0
    },
    {
     "party": "The Oriental Company Limited (TOCL)",
-    "nature": "Entity over which KMP exercise control - Rent Paid",
-    "amount_cr": null
+    "nature": "Entity over which KMP exercise control - Rent paid",
+    "amount_cr": 0.06
    },
    {
     "party": "Key Management Personnel",
-    "nature": "Remuneration and Sitting Fees",
+    "nature": "Remuneration and sitting fees",
     "amount_cr": 1.68
    },
    {
     "party": "Relatives of Key Management Personnel",
-    "nature": "Professional Fees",
+    "nature": "Professional fees",
     "amount_cr": 0.36
-   },
-   {
-    "party": "Entities over which KMP exercise control (various)",
-    "nature": "Loan Taken, Loan Repaid, Interest Paid, Fees for Corporate Guarantee, Security against Loans, Investment in Rights Issue of KPPL, Sale of Investment",
-    "amount_cr": null
    },
    {
     "party": "Keshava Plantations Pvt. Ltd (Subsidiary)",
@@ -1054,8 +1189,8 @@
     "amount_cr": -0.076
    },
    {
-    "party": "M/s. Cowcoody Builders Pvt.Ltd.",
-    "nature": "Related party; provided equitable mortgage of commercial land and building in Coimbatore as security for Union Bank of India loan",
+    "party": "Cowcoody Builders Pvt. Ltd.",
+    "nature": "Related party; provided equitable mortgage of commercial land and building for Union Bank of India loan",
     "amount_cr": null
    },
    {
@@ -1065,8 +1200,133 @@
    },
    {
     "party": "Mr. Hemant Bangur (Director)",
-    "nature": "LIC Policy in his name provided as security for overdraft facility from Central Bank of India",
+    "nature": "LIC Policy in his name used as security for overdraft facility from Central Bank of India",
     "amount_cr": 0.2537
+   },
+   {
+    "party": "Hemant Bangur",
+    "nature": "Chairman - Key Management Personnel",
+    "amount_cr": null
+   },
+   {
+    "party": "Vinita Bangur",
+    "nature": "Non Executive Director - Key Management Personnel",
+    "amount_cr": null
+   },
+   {
+    "party": "Komal Bhotika",
+    "nature": "Independent Director - Key Management Personnel",
+    "amount_cr": null
+   },
+   {
+    "party": "Ashok Vardhan Bagree",
+    "nature": "Independent Director of Holding Company & Director of Keshava Plantations Pvt. Ltd - Key Management Personnel",
+    "amount_cr": null
+   },
+   {
+    "party": "Manish Kumar Bihani",
+    "nature": "Independent Director - Key Management Personnel",
+    "amount_cr": null
+   },
+   {
+    "party": "Indrajit Roy",
+    "nature": "Executive Director - Key Management Personnel",
+    "amount_cr": null
+   },
+   {
+    "party": "Sayansiddha Das",
+    "nature": "Chief Financial Officer of Holding Company & Director of Keshava Plantations Pvt. Ltd - Key Management Personnel",
+    "amount_cr": null
+   },
+   {
+    "party": "Sharad Bagree",
+    "nature": "Company Secretary of Holding Company & Director of Keshava Plantations Pvt. Ltd - Key Management Personnel",
+    "amount_cr": null
+   },
+   {
+    "party": "Credwyn Holdings (I) Private Limited (CHPL)",
+    "nature": "Entities over which Key Management Personnels are able to exercise control/joint control/significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "The Oriental Company Limited (TOCL)",
+    "nature": "Entities over which Key Management Personnels are able to exercise control/joint control/significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Madhav Trading Corporation Limited (MTCL)",
+    "nature": "Entities over which Key Management Personnels are able to exercise control/joint control/significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Wind Power Vinimay Private Limited (WPVPL)",
+    "nature": "Entities over which Key Management Personnels are able to exercise control/joint control/significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "PDGD Investment & Trading Private Limited",
+    "nature": "Entities over which Key Management Personnels are able to exercise control/joint control/significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Lancer Properties Pvt.Ltd. (LPPL)",
+    "nature": "Entities over which Key Management Personnels are able to exercise control/joint control/significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Alpha Textiles Pvt. Ltd. (ATPL)",
+    "nature": "Entities over which Key Management Personnels are able to exercise control/joint control/significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Kherapati Vanijya Ltd.(KVL)",
+    "nature": "Entities over which Key Management Personnels are able to exercise control/joint control/significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Mugneeram Bangur & Company LLP (MB)",
+    "nature": "Entities over which Key Management Personnels are able to exercise control/joint control/significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "The Cambay Investment Corporation Limited (TCICL)",
+    "nature": "Entities over which Key Management Personnels are able to exercise control/joint control/significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Gloster Limited (GL)",
+    "nature": "Entities over which Key Management Personnels are able to exercise control/joint control/significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Cowcoody Builders Private Limited (CBPL)",
+    "nature": "Entities over which Key Management Personnels are able to exercise control/joint control/significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Julie Roy",
+    "nature": "Spouse of Indrajit Roy - Relatives of Key Management Personnels",
+    "amount_cr": null
+   },
+   {
+    "party": "Dipanwita Das",
+    "nature": "Spouse of Sayansiddha Das - Relatives of Key Management Personnels",
+    "amount_cr": null
+   },
+   {
+    "party": "Rashmi Bagree",
+    "nature": "Spouse of Sharad Bagree - Relatives of Key Management Personnels",
+    "amount_cr": null
+   },
+   {
+    "party": "Bangur Superannuation Fund",
+    "nature": "Post Employment Benefit Plan",
+    "amount_cr": null
+   },
+   {
+    "party": "Joonktollee Tea & Industries Limited Gratuity Fund",
+    "nature": "Post Employment Benefit Plan",
+    "amount_cr": null
    }
   ]
  }

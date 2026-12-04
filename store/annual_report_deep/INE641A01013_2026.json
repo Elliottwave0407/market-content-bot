@@ -6,7 +6,7 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 704556,
  "chunks": 18,
- "chunks_ok": 14,
+ "chunks_ok": 18,
  "facts": {
   "business": {
    "description": "Nexome Capital Markets Limited (formerly SMIFS Capital Markets Limited) is a listed company engaged in capital markets activities.",
@@ -16,22 +16,24 @@
     "corporate fundraising",
     "mergers and acquisitions",
     "debt syndication",
-    "M&A advisory",
-    "Project finance",
-    "capital market",
+    "Corporate finance",
+    "Infrastructure",
+    "Manufacturing",
+    "Data centres",
     "investment banking",
     "real estate",
     "financial services"
    ],
    "brands_or_certifications": [
     "Category I Merchant Banker",
-    "SEBI registered"
+    "Category I Merchant Banker registration",
+    "SEBI (Merchant Bankers) Regulations compliance"
    ],
    "products": [
     {
      "name": "Merchant Banking Services",
      "share_of_revenue_pct": null,
-     "note": "Includes mergers and acquisitions, project advisory, debt syndication, equity and debenture placement"
+     "note": "Includes M&A advisory, project advisory, debt syndication, equity/debenture placement"
     },
     {
      "name": "Sale of shares and Securities",
@@ -42,6 +44,16 @@
      "name": "Investment Banking Operations",
      "share_of_revenue_pct": null,
      "note": "Revenue of Rs 4,473.81 lakhs in FY2026"
+    },
+    {
+     "name": "Capital Market Operations",
+     "share_of_revenue_pct": null,
+     "note": "External segment revenue Rs 321.03 lakhs in FY2026 vs Rs 3,685.63 lakhs in FY2025"
+    },
+    {
+     "name": "Real Estate Business (Unallocated)",
+     "share_of_revenue_pct": null,
+     "note": "External segment revenue Rs 291.75 lakhs in FY2026 vs Rs 501.43 lakhs in FY2025"
     },
     {
      "name": "Investment in Equity Shares (Quoted & Unquoted)",
@@ -71,18 +83,13 @@
     {
      "name": "Investment Banking Operation",
      "share_of_revenue_pct": 100,
-     "note": "As per NIC code classification in MGT-9"
-    },
-    {
-     "name": "Capital Market Operations",
-     "share_of_revenue_pct": null,
-     "note": "No revenue reported for the period ended 31st March 2026"
+     "note": "As per NIC Code classification in MGT-9"
     }
    ],
    "customers": [
     "Indian corporations",
     "Family offices",
-    "Global capital pools"
+    "Companies seeking capital raising"
    ],
    "geographies": [
     {
@@ -105,12 +112,22 @@
    {
     "name": "Nexome Capital Services Limited (Formerly SMIFS Capital Services Limited)",
     "holding_pct": 100,
-    "business": "Wholly-owned subsidiary"
+    "business": "Wholly-owned subsidiary; financial performance shown for FY2025-26 and FY2024-25"
    },
    {
     "name": "Nexome Wealth Management Limited",
     "holding_pct": 100,
-    "business": "Wholly-owned subsidiary incorporated on July 22, 2025 with the objective of providing corporate advisory services in wealth management and related areas"
+    "business": "Wholly-owned subsidiary incorporated on July 22, 2025, with objective of providing corporate advisory services in wealth management and related areas"
+   },
+   {
+    "name": "Nexome Capital Services Limited (Formerly SMIFS Capital Services Limited)",
+    "holding_pct": null,
+    "business": "Wholly Owned Subsidiary Company"
+   },
+   {
+    "name": "Nexome Wealth Management Limited",
+    "holding_pct": null,
+    "business": "Wholly owned subsidiary incorporated on July 22, 2025 with the objective of providing all kinds of corporate advisory services in the areas of wealth management and related advisory services."
    },
    {
     "name": "Nexome Capital Services Limited (formerly SMIFS Capital Services Limited)",
@@ -121,6 +138,11 @@
     "name": "Nexome Wealth Management Limited",
     "holding_pct": 100,
     "business": "Wealth management"
+   },
+   {
+    "name": "Subsidiaries",
+    "holding_pct": null,
+    "business": ""
    },
    {
     "name": "Nexome Capital Services Limited",
@@ -138,14 +160,24 @@
     "business": ""
    },
    {
-    "name": "Subsidiaries (wholly owned)",
-    "holding_pct": 100,
-    "business": "Not specified"
+    "name": "Nexome Capital Services Limited",
+    "holding_pct": null,
+    "business": "Subsidiary company"
+   },
+   {
+    "name": "Nexome Wealth Management Limited",
+    "holding_pct": null,
+    "business": "Subsidiary company"
+   },
+   {
+    "name": "Nexome Wealth Management Limited",
+    "holding_pct": null,
+    "business": "Wealth management (fellow subsidiary per related party disclosure)"
    },
    {
     "name": "Nexome Capital Markets Limited (Formerly SMIFS Capital Markets Limited)",
     "holding_pct": 100,
-    "business": ""
+    "business": "Holding company"
    }
   ],
   "auditor": {
@@ -153,34 +185,61 @@
    "opinion": "No qualification, reservation, adverse remark, or disclaimer",
    "key_audit_matters": [
     "Deferred Tax on revaluation of Investments (Note 17 and Note 32)",
-    "Valuation of investment in certain equity interests of listed and unlisted company (Note 3) - fair value estimated at Rs.12,751.93 lakhs at year end",
-    "Deferred Tax on revaluation of Investments - Deferred Tax Asset created during the year in respect of increased valuation of investment",
-    "Valuation of investment in certain equity interests of listed and unlisted company - Investment measured at fair value through other comprehensive loss, management estimated fair value at Rs.12,303.30 lakhs at year end",
+    "Valuation of investment in certain equity interests of listed and unlisted company measured at fair value through other comprehensive loss, estimated at Rs.12,751.93 lakhs at year end",
+    "Deferred Tax on revaluation of Investments (Refer Note 18 and 33 to the consolidated financial statements)",
+    "Valuation of investment in certain equity interests of listed and unlisted company (Refer Note 3 to the consolidated financial statements)",
     "Deferred Tax on revaluation of Investments (Refer Note 6 & 10)",
     "Valuation of investment in certain equity interests of listed and unlisted company measured at fair value through OCI, estimated at Rs 326.39 lakhs at year end (Refer Note 3)"
    ],
    "qualifications_or_emphasis": [
     "Rights issue of 29,38,500 fully paid-up equity shares of Rs. 10 each at Rs. 75 per share aggregating Rs. 2203.875 Lakhs, allotted on 24th March 2026 (Note 44)",
-    "Preferential allotment of 19,20,000 warrants to Promoter and Non-Promoters in previous year; subsequent conversion to equity shares on 20th April 2026 upon receipt of balance 75% consideration of Rs. 9,21,60,000 (Note 14)",
+    "Preferential allotment of 19,20,000 warrants to Promoter and Non-Promoters in previous year, converted to equity shares on 20th April 2026 after reporting date (Note 14)",
     "Provision of Rs 58.53 lakhs deposited with City Civil Court-Bombay with remote chances of recovery, matter sub judice (Note 5)",
-    "Ad hoc impairment provision at 6% on certain loans and advances outstanding as at 31 March 2026; fair value loss on certain investments recognized during the year (Note 4)",
-    "Emphasis of Matter 1: Rights issue of 29,38,500 fully paid-up equity shares of Rs. 10 each for cash at Rs. 75 per share aggregating up to Rs. 2203.875 Lakhs, allotted on 24th March 2026",
-    "Emphasis of Matter 2: Preferential allotment of 19,20,000 warrants to Promoter and Non-Promoters during previous year ended March 31, 2025; converted into 19,20,000 Equity Shares on 20th April 2026 upon receipt of balance 75% consideration aggregating to Rs. 9,21,60,000",
-    "Emphasis of Matter 3: Provision amounting to Rs 58.53 lakhs deposited with City Civil Court-Bombay where there are remote chances of recovery and matter is sub judice from a very long time",
-    "Emphasis of Matter 4: Management's assessment of loan and investment portfolio; recognised ad hoc impairment provision at rate of 6% on certain loans and advances outstanding as at 31 March 2026; recognised fair value loss on certain investments pursuant to independent valuation",
-    "Other Matter: Did not audit financial statements of subsidiaries reflecting total assets of Rs. 496.84 Lakhs, total revenue of Rs. 9.99 Lakhs, and net loss after tax of Rs. 85.84 Lakhs for year ended 31st March 2026; opinion based on reports of other auditor.",
-    "The Company does not have any Property, Plant and Equipment including Right to use Assets during the year under audit.",
+    "Ad hoc impairment provision at 6% on certain loans and advances outstanding as at 31 March 2026 and fair value loss on certain investments based on independent valuation (Note 4)",
+    "In the respect of loans given, there are loans without stipulation of schedule of repayment of principal and payment, hence we are unable to comment on the regularity of repayment of principal & payment of interest in such cases.",
+    "Emphasis of Matter 1: Rights issue of 29,38,500 fully paid-up equity shares of Rs. 10 each for cash at a price of Rs. 75 per rights equity share aggregating up to Rs. 2203.875 Lakhs, allotted on 24th March 2026",
+    "Emphasis of Matter 2: Preferential allotment of 19,20,000 warrants to a Promoter and Non-Promoters during previous year ended March 31, 2025; subsequent conversion into 19,20,000 Equity Shares on 20th April 2026 upon receipt of balance 75% consideration aggregating to Rs. 9,21,60,000",
+    "Emphasis of Matter 3: Provision amounting to Rs 58.53 lakhs deposited with City Civil Court-Bombay where there are remote chances of recovery and the matter is sub judice from a very long time",
+    "Emphasis of Matter 4: Management's assessment of the Company's loan and investment portfolio; recognised an ad hoc impairment provision at the rate of 6% on certain loans and advances outstanding as at 31 March 2026; recognised a fair value loss on certain investments during the year pursuant to an independent valuation",
+    "Other Matter: Did not audit financial statements of subsidiary reflecting total assets of Rs. 496.84 Lakhs, total revenue of Rs. 9.99 Lakhs, net loss after tax of Rs. 85.84 Lakhs for year ended 31st March 2026; opinion based on other auditor's report",
+    "No dividend has been paid or declared by the company during the year.",
+    "The Company has maintained its books of account using accounting software which has a feature of recording audit trail (edit log) facility. The audit trail feature has been enabled and operated throughout the year for all transactions recorded in the software. No instance of the audit trail feature being tampered with was found. The audit trail records have been preserved by the Company as per the statutory requirements for record retention under applicable law.",
+    "The company has incurred cash losses of Rs. 77.85 lakhs in current financial year whereas in the immediately preceding financial year there were no cash losses.",
     "The Company does not have any intangible assets in its books of accounts.",
+    "The Company does not have immovable properties held as Property, Plant and Equipment.",
+    "The Company has not revalued any of its Property, Plant and Equipment (including right-of-use assets) and intangible assets during the year.",
+    "No proceedings have been initiated during the year or are pending against the Company as at March 31, 2026 for holding any benami property under the Benami Transactions (Prohibition) Act, 1988.",
     "The Company does not have any physical inventories.",
-    "The Company has not been sanctioned working capital limits in excess of Rs 5 crore.",
+    "The Company has not been sanctioned working capital limits in excess of Rs 5 crore, in aggregate, at any points of time during the year, from banks or financial institutions on the basis of security of current assets.",
     "The Company has not granted any loan secured or unsecured to companies and other parties covered in the register maintained u/s 189 of the Companies Act 2013.",
     "The Company has not accepted any deposits or amounts which are deemed to be deposits from the public during the year.",
-    "The maintenance of cost records has not been specified by the Central Government under sub-section (1) of section 148 of the Companies Act, 2013.",
+    "The maintenance of cost records has not been specified by the Central Government under sub-section (1) of section 148 of the Companies Act, 2013 for the business activities carried out by the Company.",
+    "The Company has generally been regular in depositing undisputed statutory dues. No undisputed amounts payable in respect of the aforesaid dues were outstanding as at 31st March, 2026 for a period of more than six months from the date of becoming payable.",
+    "There were no transactions relating to previously unrecorded income that have been surrendered or disclosed as income during the year in the tax assessments under the Income Tax Act, 1961.",
+    "The company has not defaulted in repayment of loans or other borrowings or in the payment of interest thereon to any lender.",
+    "The Company has not been declared wilful defaulter by any bank or financial institution or government or any government authority.",
+    "Term loans availed by the Company were applied by the Company during the year for the purposes for which the loans were obtained.",
+    "Funds raised on short term basis have, prima facie, not been used during the year for long-term purposes by the Company.",
+    "The Company has not taken any funds from any entity or person on account of or to meet the obligations of its subsidiary.",
+    "The Company has not raised any loans during the year.",
+    "The Company has not raised any money by way of initial public offer and further public offer (including debt instruments) during the year.",
+    "The Company has not made any preferential allotment or private placement of shares or convertible debentures during the year.",
+    "No fraud by the Company and no material fraud on the Company has been noticed or reported during the year.",
+    "No report under sub-section (12) of section 143 of the Companies Act has been filed in Form ADT-4 as prescribed under rule 13 of Companies (Audit and Auditors) Rules, 2014 with the Central Government, during the year and up to the date of this report.",
     "The company is not a Nidhi Company.",
+    "The Company has not entered into non-cash transactions with the directors or persons as per section 192 of the Companies Act, 2013.",
     "The Company is not required to be registered under section 45-IA of the Reserve Bank of India Act 1934.",
+    "To the best of knowledge, there is no core investment company within the Group (as defined in the Core Investment Companies (Reserve Bank) Directions, 2016).",
+    "There has been no resignation of the statutory auditors of the Company during the year.",
+    "Based on financial ratios, ageing and expected dates of realisation of financial assets and payment of financial liabilities, nothing has come to attention which causes to believe that any material uncertainty exists as on the date of the audit report indicating that Company is not capable of meeting its liabilities existing at the date of balance sheet as and when they fall due within a period of one year from the balance sheet date.",
+    "Section 135 of the Companies Act, 2013 is not applicable to the company.",
+    "The requirements of internal audit system is not applicable on the company for the year under consideration as per the governing provisions.",
+    "The Company does not have any Property, Plant and Equipment including Right to use Assets during the year under audit.",
+    "The Company has not been sanctioned working capital limits in excess of Rs 5 crore.",
+    "The maintenance of cost records has not been specified by the Central Government under sub-section (1) of section 148 of the Companies Act, 2013.",
+    "To the best of our knowledge, there is no core investment company within the Group.",
     "The company has incurred cash losses in current financial year of Rs. 3.40 Lakhs. However, the year under audit being the first year of incorporation of the company the question of incurring cash losses in the preceding financial year does not arise herein.",
-    "Section 135 of the said Companies Act, 2013 is not applicable to the company.",
-    "The requirements of internal audit system is not applicable on the company for the year under consideration as per the governing provisions."
+    "Section 135 of the said Companies Act, 2013 is not applicable to the company."
    ]
   },
   "governance": {
@@ -188,18 +247,23 @@
     "Mr. Samarth Parekh appointed as Joint Managing Director w.e.f. 08.04.2025",
     "Mr. Saharsh Parekh appointed as Non Executive Director w.e.f. 23.05.2025",
     "Mr. Anil Kumar Murarka appointed as Independent Director w.e.f. 04.04.2025",
-    "Mr. Kishor Shah (DIN: 00170502) continuation as Managing Director after attaining age of 70 years approved by Board on May 25, 2026 for remainder of term up to March 31, 2027",
-    "Mr. Saharsh Parekh (DIN: 03315239) appointed as Director on May 23, 2025, liable to retire by rotation and seeking re-appointment",
-    "Mr. Samarth Parekh and Mr. Anil Kumar Murarka appointed as Additional Directors on April 04, 2025; regularized via Postal Ballot on May 09, 2025 as Joint Managing Director and Non-Executive Independent Director respectively",
-    "Mr. Ajay Kumar Kayan resigned as Non-Executive, Non-Independent Director w.e.f. May 23, 2025",
-    "Mr. Saharsh Parekh appointed as Non-Executive, Non-Independent, Promoter Director on May 23, 2025",
-    "Mr. Utsav Parekh is Non-Executive Chairman",
-    "Mr. Saharsh Parekh retires by rotation and offers himself for re-appointment",
-    "Mrs. Poonam Bhatia resigned as Company Secretary cum Compliance Officer w.e.f. October 11, 2025",
-    "Mrs. Sanjana Gupta appointed as Company Secretary cum Compliance Officer w.e.f. November 04, 2025",
+    "Mr. Kishor Shah (DIN: 00170502) continuation as Managing Director after attaining age of 70 years (on August 30, 2026) for remainder of existing term up to March 31, 2027 approved by Board on May 25, 2026",
+    "Mr. Saharsh Parekh (DIN: 03315239) appointed as Director on May 23, 2025, liable to retire by rotation and seeking re-appointment at forthcoming AGM",
+    "Mr. Samarth Parekh appointed as Additional Director and Joint Managing Director (April 4, 2025; regularized May 9, 2025)",
+    "Mr. Anil Kumar Murarka appointed as Additional Director and Non-Executive Independent Director (April 4, 2025; regularized May 9, 2025)",
+    "Mr. Ajay Kumar Kayan resigned as Non-Executive Non-Independent Director (w.e.f. May 23, 2025)",
+    "Mr. Saharsh Parekh appointed as Non-Executive Non-Independent Promoter Director (May 23, 2025)",
+    "Mrs. Poonam Bhatia resigned as Company Secretary cum Compliance Officer (w.e.f. October 11, 2025)",
+    "Mrs. Sanjana Gupta appointed as Company Secretary cum Compliance Officer (w.e.f. November 4, 2025)",
     "Mr. Samarth Parekh appointed as Additional Director and Joint Managing Director on April 04, 2025, regularized via Postal Ballot on May 09, 2025",
     "Mr. Anil Kumar Murarka appointed as Additional Director on April 04, 2025, regularized via Postal Ballot on May 09, 2025 as Non-Executive Independent Director",
     "Mr. Saharsh Parekh appointed as Additional Director on May 23, 2025, confirmed in AGM on August 20, 2025 as Non-Executive Non-Independent Promoter Director",
+    "Mrs. Poonam Bhatia resigned as Company Secretary cum Compliance Officer w.e.f. October 11, 2025",
+    "Mrs. Sanjana Gupta appointed as Company Secretary cum Compliance Officer w.e.f. November 04, 2025",
+    "Mr. Saharsh Parekh was appointed as an Additional Director by the Company at the Board Meeting held on May 23, 2025, and Mr. Ajay Kumar Kayan resigned from directorship w.e.f. May 23, 2025. Mr. Saharsh Parekh's appointment was confirmed in AGM on August 20, 2025, as a Non-Executive, Non-Independent Promoter Director.",
+    "Mr. Anil Kumar Murarka was appointed as Additional Director of the Company in the Board Meeting held on April 04, 2025. His appointment was confirmed via Postal Ballot on May 09, 2025, as Non-Executive Independent Director.",
+    "Mr. Samarth Parekh was appointed as Additional Director of the Company in the Board Meeting held on April 04, 2025. He was appointed as the Joint Managing Director w.e.f. April 08, 2025, for a period of three years. His appointment was confirmed via Postal Ballot on May 09, 2025, as Joint Managing Director of the Company.",
+    "The Board of Directors in their meeting held on February 09, 2024 re-appointed Mr. Kishor Shah as Managing Director with effect from April 01, 2024 for a further period of three years by a Special Resolution. Approval of the members through a Special Resolution was obtained for the same on August 31, 2024.",
     "Mr. Samarth Parekh appointed as Joint Managing Director on 04/04/2025",
     "Mr. Saharsh Parekh appointed as Director on 23/05/2025",
     "Mr. Anil Kumar Murarka appointed as Director on 04/04/2025",
@@ -209,11 +273,32 @@
     "Mr. Anil Kumar Murarka - Director (w.e.f 04-04-2025)",
     "Mrs. Poonam Bhatia - Company Secretary-cum-Compliance Officer (Resigned w.e.f. 11-10-2025)",
     "Mrs. Sanjana Gupta - Company Secretary-cum-Compliance Officer (Appointed w.e.f. 04-11-2025)",
-    "Mrs. Sanjana Gupta resigned as Company Secretary w.e.f. November 03, 2025; appointed as Company Secretary cum Compliance Officer in holding company Nexome Capital Markets Limited on November 04, 2025",
-    "Mr. Kishor Shah retires by rotation and being eligible offers himself for re-appointment."
+    "Mrs. Sanjana Gupta resigned as Company Secretary w.e.f. November 03, 2025 and appointed as Company Secretary cum Compliance Officer in Holding Company Nexome Capital Markets Limited on November 04, 2025",
+    "Mr. Nitin Daga appointed as Director w.e.f. 05-11-2025",
+    "Ms. Sanjana Gupta ceased as Company Secretary w.e.f. 03-11-2025",
+    "Mr. Kishor Shah retires by rotation and being eligible offers himself for re-appointment"
    ],
-   "auditor_change": "There has been no resignation of the statutory auditors of the Company during the year",
    "top_shareholders": [
+    {
+     "name": "Indian Promoters: a) Individuals",
+     "pct": 3.73
+    },
+    {
+     "name": "Indian Promoters: b) Corporate Bodies",
+     "pct": 52.45
+    },
+    {
+     "name": "Indian Promoters: c) Trust",
+     "pct": 2.5
+    },
+    {
+     "name": "Corporate Bodies-Domestic",
+     "pct": 18.7
+    },
+    {
+     "name": "Resident Individuals",
+     "pct": 20.84
+    },
     {
      "name": "Mackertich Consultancy Services Pvt Ltd.",
      "pct": 6.32
@@ -243,6 +328,34 @@
      "pct": 6.32
     },
     {
+     "name": "Utsav Parekh",
+     "pct": null
+    },
+    {
+     "name": "Lend Lease Company (India) Ltd.",
+     "pct": null
+    },
+    {
+     "name": "Progressive Star Finance Pvt Ltd",
+     "pct": null
+    },
+    {
+     "name": "Stewart Investment and Financial Private Limited",
+     "pct": null
+    },
+    {
+     "name": "Nilangi Parekh",
+     "pct": null
+    },
+    {
+     "name": "Vivaan and Keya Trust",
+     "pct": null
+    },
+    {
+     "name": "Araiya and Kiaan Trust",
+     "pct": null
+    },
+    {
      "name": "Nexome Capital Markets Limited (Formerly SMIFS Capital Markets Limited)",
      "pct": 99.99
     },
@@ -255,14 +368,15 @@
      "pct": 0.0
     },
     {
-     "name": "Mr. Samarth Parekh",
-     "pct": 0.0
-    },
-    {
      "name": "Nexome Capital Markets Limited",
      "pct": 100
+    },
+    {
+     "name": "Mr. Samarth Parekh",
+     "pct": 0.0
     }
    ],
+   "auditor_change": "There has been no resignation of the statutory auditors of the Company during the year",
    "promoter_holding_pct": 99.99,
    "promoter_pledge_pct": 0
   },
@@ -326,7 +440,15 @@
     },
     {
      "name": "Mr. Saharsh Parekh",
-     "role": "Non-Executive, Non-Independent, Promoter Director"
+     "role": "Non-Executive Non-Independent Promoter Director"
+    },
+    {
+     "name": "Mrs. Pushpa Mishra",
+     "role": "Independent Non-Executive Director"
+    },
+    {
+     "name": "Mr. Nitin Daga",
+     "role": "Independent Non-Executive Director (Audit Committee Chairman)"
     },
     {
      "name": "Mr. Utsav Parekh",
@@ -349,8 +471,36 @@
      "role": "Non-Executive Independent Director"
     },
     {
+     "name": "Mr. Utsav Parekh",
+     "role": "Non-Executive - Non-Independent Director"
+    },
+    {
+     "name": "Mrs. Pushpa Mishra",
+     "role": "Non-Executive - Independent Director"
+    },
+    {
+     "name": "Mr. Nitin Daga",
+     "role": "Non-Executive - Independent Director"
+    },
+    {
+     "name": "Mr. Anil Kumar Murarka",
+     "role": "Non-Executive - Independent Director"
+    },
+    {
      "name": "Mr. Saharsh Parekh",
-     "role": "Non-Executive Non-Independent Promoter Director"
+     "role": "Non-Executive, Non-Independent Promoter Director"
+    },
+    {
+     "name": "Mr. Pratik Ghose",
+     "role": "Non-Executive Director"
+    },
+    {
+     "name": "Mrs. Sanjana Gupta",
+     "role": "Company Secretary-cum-Compliance Officer"
+    },
+    {
+     "name": "Mr. Shreemanta Banerjee",
+     "role": "CFO-cum-Vice President (Finance and Taxation)"
     },
     {
      "name": "Mr. Utsav Parekh",
@@ -377,10 +527,6 @@
      "role": "Director"
     },
     {
-     "name": "Mr. Shreemanta Banerjee",
-     "role": "CFO-cum-Vice President (Finance and Taxation)"
-    },
-    {
      "name": "UTSAV PAREKH",
      "role": "Chairman"
     },
@@ -395,10 +541,6 @@
     {
      "name": "SHREEMANTA BANERJEE",
      "role": "CFO-cum-Vice President Finance & Taxation"
-    },
-    {
-     "name": "Mrs. Sanjana Gupta",
-     "role": "Company Secretary-cum-Compliance Officer"
     },
     {
      "name": "Mr. Kishor Shah",
@@ -417,31 +559,39 @@
      "role": "Non-Executive, Non-Independent Director"
     },
     {
-     "name": "Shreemanta Banerjee",
-     "role": "Director (DIN: 03019159)"
-    },
-    {
      "name": "Kishor Shah",
      "role": "Director (DIN: 00170502)"
     },
     {
-     "name": "Samarth Parekh",
-     "role": "Director"
-    },
-    {
-     "name": "Pushpa Mishra",
-     "role": "Director"
+     "name": "Shreemanta Banerjee",
+     "role": "Director (DIN: 03019159)"
     },
     {
      "name": "Mr Kishor Shah",
      "role": "Director"
     },
     {
-     "name": "Mr Samarth Parekh",
+     "name": "Mr. Shreemanta Banerjee",
      "role": "Director"
     },
     {
-     "name": "Mr. Shreemanta Banerjee",
+     "name": "Mr. Nitin Daga",
+     "role": "Director (Appointed w.e.f. 05-11-2025)"
+    },
+    {
+     "name": "Ms. Sanjana Gupta",
+     "role": "Company Secretary (Upto 03-11-2025)"
+    },
+    {
+     "name": "Samarth Parekh",
+     "role": "Non-Executive, Non-Independent Director"
+    },
+    {
+     "name": "Pushpa Mishra",
+     "role": "Non-Executive, Non-Independent Director"
+    },
+    {
+     "name": "Mr Samarth Parekh",
      "role": "Director"
     }
    ],
@@ -454,61 +604,61 @@
    "Final dividend of Rs.1.50 per equity share of face value Rs.10 recommended for FY ended March 31, 2026",
    "Record date for dividend: July 31, 2026",
    "Register of Members and Share Transfer Books closed from August 5, 2026 to August 11, 2026",
+   "Special resolution for continuation of Mr. Kishor Shah as Managing Director after attaining age of 70 years on August 30, 2026",
    "Remote e-voting period: August 8, 2026 (9:00 AM) to August 10, 2026 (5:00 PM)",
    "Cut-off date for e-voting: August 4, 2026",
-   "Special resolution for continuation of Mr. Kishor Shah as Managing Director after attaining age of 70 years on August 30, 2026",
-   "Registrar & Share Transfer Agent: M/s Maheshwari Datamatics Private Ltd",
+   "Scrutinizer: Mr. Sudhansu Sekhar Panigrahi, Practising Company Secretary",
    "Bankers: HDFC Bank Ltd., State Bank of India, ICICI Bank",
-   "Registered Office: \"Vaibhav\" (4F), 4 Lee Road, Kolkata - 700 020",
-   "CIN: L74300WB1983PLC036342",
-   "Website: www.nexomecap.com",
-   "E-mail: ncml@nexomegroup.com, smifcap@gmail.com",
+   "Registrar & Share Transfer Agent: M/s Maheshwari Datamatics Private Ltd",
    "Company changed name from 'SMIFS Capital Markets Limited' to 'Nexome Capital Markets Limited' effective April 17, 2025",
-   "Rights Issue during FY2025-26: Raised Rs. 2,203.88 lakhs through allotment of 29,38,500 equity shares at Rs. 75 per share (face value Rs. 10, premium Rs. 65)",
-   "Preferential allotment of 19,20,000 Equity Convertible Warrants on October 25, 2024 at Rs. 64 per warrant; converted to equity shares on April 20, 2026 upon receipt of balance 75% aggregating Rs. 921.60 lakhs",
-   "Paid-up Equity Share Capital increased from Rs. 587.70 lakhs to Rs. 881.55 lakhs during FY2025-26; further increased to Rs. 1,073.55 lakhs as of report date",
-   "Shares delisted from The Calcutta Stock Exchange Limited effective January 12, 2026 through Voluntary Delisting Application",
+   "Rights Issue during FY2025-26: Raised Rs. 2,203.88 lakhs via allotment of 29,38,500 equity shares at Rs. 75 per share (face value Rs. 10, premium Rs. 65)",
+   "Preferential allotment of 19,20,000 Equity Convertible Warrants on October 25, 2024 at Rs. 64 per warrant; converted to equity shares on April 20, 2026 upon receipt of balance 75% (Rs. 921.60 lakhs)",
+   "Paid-up Equity Share Capital increased from Rs. 587.70 lakhs to Rs. 881.55 lakhs (as on March 31, 2026) and further to Rs. 1,073.55 lakhs (as on report date)",
+   "Shares delisted from The Calcutta Stock Exchange Limited effective January 12, 2026 via voluntary delisting",
    "Investment in mutual fund schemes as on March 31, 2026: Rs. 834.03 lakhs (Previous Year: Rs. 164.90 lakhs)",
    "Cash and bank balances as on March 31, 2026: Rs. 658.88 lakhs (Previous Year: Rs. 104.17 lakhs)",
    "Net Worth as on March 31, 2026: Rs. 14,603.95 lakhs (Previous Year: Rs. 11,294.30 lakhs)",
    "Profit Before Tax for FY2025-26: Rs. 1,567.48 lakhs (Previous Year: Rs. 205.82 lakhs), increase of 661.55%",
    "Profit After Tax for FY2025-26: Rs. 1,157.13 lakhs (Previous Year: Rs. 117.96 lakhs)",
-   "Implementation of Cybersecurity and Cyber Resilience Framework (CSCRF) w.e.f. April 1, 2025 per SEBI Circular",
-   "No material fraud reported by auditors during the year",
+   "Board decided to implement Cybersecurity and Cyber Resilience Framework (CSCRF) w.e.f. April 1, 2025 per SEBI Circular",
+   "No material fraud reported by auditors under Section 143(12) of Companies Act, 2013",
    "No deposits accepted from public under Section 73 of Companies Act, 2013",
-   "Reclassification of Promoter/Promoter Group requests received on May 26, 2025 from Ajay Kumar Kayan Group",
-   "Rights Issue of 29,38,500 equity shares at Rs. 75 per share (face value Rs. 10, premium Rs. 65) raising Rs. 2,203.88 Lakhs; record date March 05, 2026; ratio 1:2; proceeds for investing in shares/securities/mutual funds, liquid mutual funds/government securities for SEBI liquid net worth compliance, and general corporate purposes",
-   "Reclassification of 9.48% paid-up share capital from Promoter/Promoter Group to Public category approved by Board on June 04, 2025; initially rejected by BSE due to typographical error in Corporate Governance Report for quarter ended March 31, 2025; rectified and approved via Postal Ballot concluded November 07, 2025; BSE and CSE granted formal approval on September 17, 2025 and September 23, 2025 respectively",
-   "CSR provisions become applicable from FY 2026-27; CSR Committee constituted on May 25, 2026 with Mr. Anil Kumar Murarka (Chairperson), Mr. Kishor Shah, Mr. Utsav Parekh, Mrs. Pushpa Mishra as members; CSR Policy formulation in process",
-   "Secretarial Auditor: Mr. Sudhansu Sekhar Panigrahi (ICSI Membership No. 23187, COP No. 19649) appointed for FY 2025-26 to 2029-30; no qualifications in Secretarial Audit Report",
+   "All related party transactions on arm's length basis and in ordinary course of business; no materially significant transactions",
+   "Compliance with Significant Beneficial Ownership requirements under Section 90 of Companies Act, 2013",
+   "Rights Issue of 29,38,500 equity shares at Rs. 75/share (face value Rs. 10, premium Rs. 65) raising Rs. 2,203.88 Lakhs; record date March 5, 2026; ratio 1:2",
+   "Promoter reclassification: 9.48% of paid-up share capital reclassified from Promoter/Promoter Group to Public category under Regulation 31A SEBI LODR; approved by Board June 4, 2025; shareholder approval via Postal Ballot concluded November 7, 2025; BSE approval September 17, 2025; CSE approval September 23, 2025",
+   "CSR provisions become applicable from FY 2026-27; CSR Committee constituted May 25, 2026 with Mr. Anil Kumar Murarka as Chairperson",
+   "Secretarial Auditor: Mr. Sudhansu Sekhar Panigrahi (ICSI Membership No. 23187, COP No. 19649) appointed for FY 2025-26 to 2029-30",
    "Internal Auditor: M/s D.P. Sen & Co., Chartered Accountants for FY 2025-26",
-   "Vigil Mechanism in place for directors and employees; details in Corporate Governance Report and on website",
-   "No complaints reported under Sexual Harassment of Women at Workplace Act, 2013 during the year",
+   "Board composition: 8 Directors (4 Independent, 50%); 8 Board meetings, 5 Audit Committee meetings, 5 NRC meetings, 1 Stakeholders Relationship Committee meeting, 1 Independent Directors meeting held during the year",
+   "No complaints reported under Sexual Harassment of Women at Workplace Act, 2013",
    "Compliance with Maternity Benefit Act, 1961 confirmed",
-   "Conservation of energy and technology absorption not applicable; no foreign exchange earnings or outgo",
-   "Eight Board Meetings, five Audit Committee Meetings, five Nomination and Remuneration Committee Meetings, one Stakeholders Relationship Committee Meeting, one Independent Directors Meeting held during the year",
-   "Audit Committee comprises Mr. Nitin Daga (Chairman), Mr. Utsav Parekh, Mrs. Pushpa Mishra, Mr. Anil Kumar Murarka; all recommendations accepted by Board",
-   "Annual Return for FY 2025-26 uploaded on website www.nexomecap.com",
-   "Nomination & Remuneration Policy placed on website www.nexomecap.com",
+   "Cost records maintenance not applicable",
+   "Vigil Mechanism in place for directors and employees",
+   "Secretarial Standards SS-1 and SS-2 complied with",
+   "Annual Return for FY 2025-26 uploaded on company website www.nexomecap.com",
    "Company delisted its Equity Shares from The Calcutta Stock Exchange Limited (CSE) during the year",
    "Market capitalization as on March 31, 2026 was Rs. 7211.08 (Rs. 4360.15 as on March 31, 2025)",
    "Price Earnings Ratio was 4.20 as at March 31, 2026 and 35.84 as at March 31, 2025",
-   "Profit before Tax increased by 661.55% to Rs. 1567.48 lakhs in FY 2025-2026 (Rs. 205.82 lakhs in FY 2024-2025)",
+   "Profit Before Tax increased by 661.55% to Rs. 1567.48 lakhs in FY 2025-2026 (Rs. 205.82 lakhs in FY 2024-2025)",
    "Total remuneration of Key Managerial Personnel increased by 66.57% from Rs.150.07 Lakhs to Rs.249.96 Lakhs",
    "Median remuneration of employees for 2025-2026 is Rs. 5.87 Lakhs",
-   "Eight Board Meetings held during the year, gap between meetings did not exceed 120 days",
+   "Eight Board Meetings held during the year with gap not exceeding 120 days",
    "Five Audit Committee meetings and five Nomination and Remuneration Committee meetings held during the year",
    "Company sends Annual Report and statutory communications primarily in electronic mode",
    "Internal control system aimed at promoting operational efficiencies and adherence to Board policies",
    "Cautionary statement regarding forward-looking statements in Management Discussion and Analysis",
-   "Rights issue completed: 29,38,500 equity shares allotted on 24th March 2026 at Rs. 75 per share (including Rs. 65 premium) aggregating Rs. 2203.875 Lakhs",
-   "Preferential allotment of 19,20,000 warrants in previous year; converted to equity shares on 20th April 2026",
-   "No dividend paid or declared during the year",
-   "BRSR provisions not applicable",
-   "Risk Management Committee provisions not applicable",
-   "Dividend Distribution Policy not applicable",
-   "Credit ratings not applicable/no ratings obtained",
-   "Commodity price risk and foreign exchange risk not applicable"
+   "The Company changed its name from SMIFS Capital Markets Limited to Nexome Capital Markets Limited.",
+   "The Company applied for Voluntary Delisting of Shares from The Calcutta Stock Exchange Limited on November 21, 2025. The Company's shares have been delisted from The Calcutta Stock Exchange Limited with effect from January 12, 2026.",
+   "During the Financial Year 2025-26, the Company successfully raised an aggregate amount of Rs. 2,203.88 Lakhs through a Rights Issue of Equity Shares. The issue involved the allotment of 29,38,500 fully paid-up Equity Shares at an issue price of Rs. 75/- per share (inclusive of a premium of Rs. 65/- per share).",
+   "During the year, pursuant to the approval of the Board of Directors on September 11, 2024, and the Members via Postal Ballot on October 25, 2024, the Company raised funds through a preferential issue on a private placement basis. The allotments included: Equity Shares: 2,92,000 Equity Shares of face value Rs. 10/- each at an issue price of Rs. 64/- each to Merlin Resources Private Limited, aggregating to Rs. 186.88 lakhs. Equity Convertible Warrants: 19,20,000 Warrants at an issue price of Rs. 64/- each to individuals and entities including Mr. Utsav Parekh, Panchganga Advisors Pvt Ltd, Monet Securities Pvt Ltd, Forbes EMF, and Chivas Trading Pvt Ltd. The total size of the warrant issue aggregated to Rs. 1228.80 lakhs.",
+   "The outstanding shares as on March 31, 2026, are 88,15,500. On April 20, 2026, 19,20,000 warrants have been converted into 19,20,000 equity shares as the Company received the complete issuance amount. After the allotment, the issued, subscribed, and paid-up capital has increased from 88,15,500 equity shares to 1,07,35,500 equity shares.",
+   "The Board of Directors, after due consideration, took on record the request letters dated May 26, 2025, received from Mr. Ajay Kumar Kayan, Mrs. Lalita Kayan, Mr. Rahul Kayan, Mrs. Payal Saraf, Mrs. Suman Bhartia, Ajay Kumar Kayan HUF, Gauri Shankar Ajay Kumar (HUF), and Mackertich Consultancy Services Private Limited (collectively referred to as the 'Outgoing Promoter Group Shareholders'). These entities, previously forming part of the 'Promoter and Promoter Group', sought the reclassification of their status from the 'Promoter Group' category to the 'Public' category. The approval of the Members of the Company was obtained through Postal Ballot dated November 07, 2025.",
+   "Pursuant to Section 135(1) of the Companies Act, 2013, Corporate Social Responsibility provisions became applicable to the Company as its net profit, as per the Audited Financial Statements for the Financial Year ended March 31, 2026, computed in accordance with Section 198 of the Companies Act, 2013, exceeded the prescribed threshold during the immediately preceding financial year. Consequently, the provisions relating to Corporate Social Responsibility (CSR) became applicable to the Company for the first time for the Financial Year 2026-27.",
+   "The unclaimed dividend of Rs. 30,663/- for the Financial Year 2017-18 was transferred to the IEPF authority on 06.05.2025.",
+   "BSE Limited imposed monetary penalty of Rs.2.01 lakhs for non-compliance with Regulation 19(1)/19(2) regarding Nomination and Remuneration Committee constitution for quarter ended March 31, 2025; penalty waived after revised filing and waiver application",
+   "Company maintains Structured Digital Database per SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "No material subsidiary as per Regulation 16 of SEBI LODR Regulations"
   ],
   "outlook": [
    {
@@ -518,20 +668,23 @@
    {
     "statement": "Cautious view for FY 2026-27 due to macro headwinds from geopolitical situation; mix of slowing growth, widening BoP stress, and sticky inflation may force RBI policy reversal. Sustained government capex, resilient domestic consumption, and proactive policy reforms expected to maintain buoyancy of Indian capital markets, presenting expansive growth opportunities for advisory and syndication verticals, though markets will likely face pressure from rising rates and weaker currency, particularly in rate-sensitive sectors like BFSI, real estate, and capital-intensive industries.",
     "period": "FY 2026-27"
+   },
+   {
+    "statement": "nothing has come to our attention, which causes us to believe that any material uncertainty exists as on the date of the audit report indicating that Company is not capable of meeting its liabilities existing at the date of balance sheet as and when they fall due within a period of one year from the balance sheet date",
+    "period": "one year from the balance sheet date"
    }
   ],
   "risks": [
    "Geopolitical situation (Iran war) causing oil price volatility and supply chain disruptions",
    "Slowing GDP growth and widening Balance of Payments stress",
-   "Sticky inflation and potential RBI policy reversal",
-   "Rising interest rates and weaker currency",
-   "Pressure on rate-sensitive sectors like BFSI, real estate, and capital-intensive industries",
-   "Foreign Institutional Investors (FIIs) net selling of Indian equities",
-   "Rupee depreciation against US Dollar",
-   "Sub-par monsoon rainfall expectations",
+   "Sticky inflation and potential RBI policy unwind (rate hikes)",
+   "Rupee depreciation and foreign institutional capital outflows",
+   "Higher interest rates impacting rate-sensitive sectors (BFSI, real estate, capital-intensive industries)",
+   "Sub-par monsoon rainfall weighing on growth outcomes",
+   "Private capex revival slowdown if cash flows remain under pressure",
    "Imported inflation from elevated global energy prices and freight costs",
-   "Capital flow volatility from heightened global uncertainties and sustained high interest rates in developed markets",
-   "Weather-related uncertainties including El-Nino risks and deficient monsoon",
+   "Capital flow volatility from heightened global uncertainties and sustained high rates in developed markets",
+   "Weather-related uncertainties including El Nino risks for 2026 monsoon",
    "External balance vulnerabilities from surging repatriation, outward FDI, and profit/dividend outflows",
    "Geopolitical escalations and energy shock from Iran war and Strait of Hormuz closure",
    "International trade disruptions from Middle East conflict",
@@ -541,15 +694,22 @@
    "Provision of Rs 58.53 lakhs deposited with City Civil Court-Bombay with remote chances of recovery, matter sub judice for a long time",
    "Ad hoc impairment provision at 6% on certain loans and advances outstanding as at 31 March 2026",
    "Fair value loss on certain investments recognized during the year based on independent valuation",
-   "Market risk comprising interest rate risk, currency risk and other price risks",
+   "loans without stipulation of schedule of repayment of principal and payment, hence we are unable to comment on the regularity of repayment of principal & payment of interest in such cases",
+   "Market risk: interest rate risk, equity price risk, currency risk",
    "Credit risk from financing activities, investment in mutual funds and other financial instruments",
-   "Liquidity risk - risk that the Company may not be able to meet its financial obligations",
-   "Equity price risk related to change in market reference price of investments in equity securities",
-   "Interest rate risk relating to long term debt obligations with fixed interest rates",
+   "Liquidity risk: risk that the Company may not be able to meet its financial obligations",
+   "Labour Codes impact: potential impact on employee-related costs, social security contributions, gratuity, provident fund, and other employee benefit obligations",
+   "Impairment of non-financial assets: recoverable amount sensitive to discount rate, expected future cash-inflows and growth rate",
+   "Fair value measurement of financial instruments: judgements include considerations of inputs such as liquidity risk, credit risk and volatility",
    "Impairment of non-financial assets assessed at each reporting date",
    "Expected credit losses on financial assets including trade receivables",
    "Ad hoc provision of 6% on outstanding loans and advances as a measure of prudence",
    "Provision for doubtful receivables from leased assets and other receivables",
+   "Market risk including interest rate risk, equity price risk",
+   "Liquidity risk",
+   "Impact of Labour Codes on employee-related costs, social security contributions, gratuity, provident fund, and other employee benefit obligations",
+   "Equity Price Risk related to change in market reference price of investments in equity securities",
+   "Liquidity risk - risk of shortage of funds",
    "Market risk (interest rate risk, currency risk, other price risks)",
    "Liquidity risk - shortage of funds"
   ],
@@ -560,9 +720,9 @@
     "note": "As on 31st March, 2026 (Previous Year: Rs. 297.32 lakhs)"
    },
    {
-    "lender_or_type": "Borrowings (standalone)",
-    "amount_cr": 3.53,
-    "note": "As per 10 Years' Highlights for 2025-26 (Rs. in Million)"
+    "lender_or_type": "term loans",
+    "amount_cr": null,
+    "note": "term loans availed by the Company were, applied by the Company during the year for the purposes for which the loans were obtained"
    },
    {
     "lender_or_type": "Non-current borrowings",
@@ -607,32 +767,7 @@
    {
     "lender_or_type": "Fixed rate borrowings",
     "amount_cr": 3.5301,
-    "note": "As at 31st March 2026"
-   },
-   {
-    "lender_or_type": "Fixed rate borrowings",
-    "amount_cr": 2.9732,
-    "note": "As at 31st March 2025"
-   },
-   {
-    "lender_or_type": "Borrowings - Less than 1 year",
-    "amount_cr": 1.1821,
-    "note": "As at 31st March 2026"
-   },
-   {
-    "lender_or_type": "Borrowings - More than 1 year",
-    "amount_cr": 2.3481,
-    "note": "As at 31st March 2026"
-   },
-   {
-    "lender_or_type": "Borrowings - Less than 1 year",
-    "amount_cr": 0.8388,
-    "note": "As at 31st March 2025"
-   },
-   {
-    "lender_or_type": "Borrowings - More than 1 year",
-    "amount_cr": 2.1344,
-    "note": "As at 31st March 2025"
+    "note": "Non-current borrowings Rs 234.81 lakhs, Current maturities of long term borrowings Rs 118.21 lakhs as at 31st March 2026"
    },
    {
     "lender_or_type": "Current borrowings",
@@ -640,14 +775,74 @@
     "note": "As at 31st March 2026"
    },
    {
+    "lender_or_type": "HDFC Bank Ltd. (Term Loan a)",
+    "amount_cr": 0.02,
+    "note": "Repayable in 48 monthly installments of Rs 14,903 from May 2023"
+   },
+   {
+    "lender_or_type": "BMW Financial Services",
+    "amount_cr": 0.62,
+    "note": "Repayable in 36 monthly installments of Rs 5,51,626 from September 2024"
+   },
+   {
+    "lender_or_type": "ICICI Bank Ltd.",
+    "amount_cr": 0.29,
+    "note": "Repayable in 60 monthly installments of Rs 3,15,028 from March 2025"
+   },
+   {
+    "lender_or_type": "HDFC Bank Ltd. (Term Loan d)",
+    "amount_cr": 0.02,
+    "note": "Repayable in 39 monthly installments of Rs 18,303 from January 2026"
+   },
+   {
+    "lender_or_type": "HDFC Bank Ltd. (Term Loan e)",
+    "amount_cr": 0.13,
+    "note": "Repayable in 60 monthly installments of Rs 1,53,332 from March 2026"
+   },
+   {
+    "lender_or_type": "HDFC Bank Ltd. (Term Loan f)",
+    "amount_cr": 0.12,
+    "note": "Repayable in 60 monthly installments of Rs 1,34,140 from October 2025"
+   },
+   {
+    "lender_or_type": "HDFC Bank Ltd. (Term Loan g)",
+    "amount_cr": 0.01,
+    "note": "Repayable in 39 monthly installments of Rs 16,357 from August 2023"
+   },
+   {
+    "lender_or_type": "Total Secured Loans from banks",
+    "amount_cr": 3.54,
+    "note": "As at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Current Maturity of Long term Debt",
+    "amount_cr": 1.19,
+    "note": "As at 31st March 2026"
+   },
+   {
     "lender_or_type": "Secured Loan",
     "amount_cr": 0.011108434,
-    "note": "Indebtedness at end of financial year: Principal Amount Rs 111,084.34 (from MGT-9). Opening secured loan Rs 288,294.94, reduction of Rs 177,210.60 during year."
+    "note": "Indebtedness at end of financial year: Principal Amount Rs 111,084.34 (from MGT-9). Opening secured loan Rs 288,294.94, reduction Rs 177,210.60 during year."
+   },
+   {
+    "lender_or_type": "Short-term borrowings",
+    "amount_cr": 0.0111,
+    "note": "Current borrowings as at 31st March 2026: Rs 1.11 lakhs"
+   },
+   {
+    "lender_or_type": "Long-term borrowings",
+    "amount_cr": 0.0,
+    "note": "Non-current borrowings as at 31st March 2026: Nil"
+   },
+   {
+    "lender_or_type": "HDFC Bank Ltd - Vehicle Loan",
+    "amount_cr": 0.0111,
+    "note": "Secured by hypothecation of vehicles, repayable in 39 monthly installments of Rs 16,357 from August 2023"
    },
    {
     "lender_or_type": "Secured Loan",
     "amount_cr": 0.0288295,
-    "note": "Indebtedness at end of period (principal amount) per MGT-9; opening secured loan Rs 4,50,064, reduction Rs 1,61,769"
+    "note": "Indebtedness at end of period (Rs 288,295); beginning Rs 450,064; reduction Rs 161,769 during period"
    }
   ],
   "litigation": [
@@ -655,27 +850,41 @@
    "No application made or proceeding pending under Insolvency and Bankruptcy Code, 2016",
    "No instances of one-time settlement with any Bank or Financial Institution",
    "Provision of Rs 58.53 lakhs deposited with City Civil Court-Bombay, matter sub judice from a very long time with remote chances of recovery",
-   "BSE Limited imposed monetary penalty of Rs.2.01 lakhs for non-compliance with Regulation 19(1)/19(2) of SEBI Listing Regulations regarding constitution of Nomination and Remuneration Committee for quarter ended March 31, 2025; penalty subsequently waived by BSE",
    "no proceedings have been initiated during the year or are pending against the Company as at March 31, 2026 for holding any benami property under the Benami Transactions (Prohibition) Act, 1988 (as amended in 2016) and rules made thereunder",
    "Other receivable is the amount which has been deposited with the Prothonotary and Senior master as per the direction of the Hon'ble High Court, Bombay.",
    "Provision amounting to Rs 58.53 lakhs deposited with City Civil Court-Bombay where there are remote chances of recovery and the matter is sub judice from a very long time",
+   "Bad debt written off of Rs 1303.98 lakhs based on an arbitration order dated 25th March 2026",
    "There were no pending litigations which would impact the consolidated financial position of the Group.",
-   "No pending litigation impacting financial position (per auditor's report under Rule 11)",
-   "No significant material orders passed by regulators/courts impacting going concern status",
+   "The Company has written off a loan amount of Rs 1303.98 lakhs as bad debt, which was provided in earlier quarters, based on an arbitration order dated 25th March 2026.",
+   "No significant material orders passed by Regulators/Courts impacting going concern status",
+   "Company does not have any pending litigation which would impact its financial position (per auditor)",
    "The Company does not have any pending litigation which would impact its financial position in its standalone financial statements.",
    "No proceedings have been initiated during the year or are pending against the Company as at March 31, 2026 for holding any benami property under the Benami Transactions (Prohibition) Act, 1988 (as amended in 2016) and rules made thereunder.",
    "There were no transactions relating to previously unrecorded income that have been surrendered or disclosed as income during the year in the tax assessments under the Income Tax Act, 1961.",
    "To the best of our knowledge, no fraud by the Company and no material fraud on the Company has been noticed or reported during the year.",
    "To the best of our knowledge, no report under sub-section (12) of section 143 of the Companies Act has been filed in Form ADT-4 as prescribed under rule 13 of Companies (Audit and Auditors) Rules, 2014 with the Central Government, during the year and up to the date of this report.",
-   "The Company do not have any Benami property, where any proceeding have been initiated or pending against the Company for holding any Benami property.",
-   "The Company do not have any transactions with companies struck off.",
-   "The Company do not have any changes or satisfaction which is yet to be registered with ROC beyond the statutory period."
+   "No Benami property proceedings",
+   "No transactions with struck off companies",
+   "No charges/satisfaction pending registration with ROC beyond statutory period",
+   "No crypto/virtual currency trading or investment",
+   "No undisclosed income surrendered in tax assessments",
+   "Not declared as willful defaulter"
   ],
   "related_party": [
+   {
+    "party": "Promoters, Directors or Key Managerial Personnel or their Relatives",
+    "nature": "Related party transactions for the year",
+    "amount_cr": null
+   },
    {
     "party": "Promoters, Directors, Key Managerial Personnel, or other designated persons",
     "nature": "Related Party Transactions in ordinary course of business and on arm's length basis",
     "amount_cr": null
+   },
+   {
+    "party": "related parties as defined in clause (76) of section 2 of the Companies Act, 2013",
+    "nature": "loans granted",
+    "amount_cr": 0
    },
    {
     "party": "Nexome Capital Services Limited (Subsidiary Company)",
@@ -695,32 +904,32 @@
    {
     "party": "Lend Lease Company (India) Limited",
     "nature": "Entities where Key Management Personnel and their relatives are able to exercise significant influence",
-    "amount_cr": null
+    "amount_cr": 8.7149
    },
    {
     "party": "Progressive Star Finance Pvt. Ltd.",
     "nature": "Entities where Key Management Personnel and their relatives are able to exercise significant influence",
-    "amount_cr": null
+    "amount_cr": 4.6014
    },
    {
     "party": "Stewart Investment & Financial Pvt. Ltd.",
     "nature": "Entities where Key Management Personnel and their relatives are able to exercise significant influence",
-    "amount_cr": null
+    "amount_cr": 3.1571
    },
    {
     "party": "Vivaan and Keya Trust",
     "nature": "Entities where Key Management Personnel and their relatives are able to exercise significant influence",
-    "amount_cr": null
+    "amount_cr": 0.2795
    },
    {
     "party": "Araiya and Kiaan Trust",
     "nature": "Entities where Key Management Personnel and their relatives are able to exercise significant influence",
-    "amount_cr": null
+    "amount_cr": 0.2719
    },
    {
     "party": "Mr. Utsav Parekh - Chairman",
     "nature": "Key Management Personnel",
-    "amount_cr": null
+    "amount_cr": 0.3608
    },
    {
     "party": "Mr. Kishor Shah - Managing Director",
@@ -775,7 +984,7 @@
    {
     "party": "Mrs. Nilangi Parekh - Director's Relative",
     "nature": "Relatives of Key Management Personnel",
-    "amount_cr": null
+    "amount_cr": 0.4613
    },
    {
     "party": "Mr. Shreemanta Banerjee - CFO-cum-Vice President (Finance & Taxation)",
@@ -793,9 +1002,129 @@
     "amount_cr": null
    },
    {
-    "party": "Nexome Capital Markets Limited (Formerly SMIFS Capital Markets Limited)",
-    "nature": "Holding company (100% shares held)",
+    "party": "Nexome Capital Services Limited",
+    "nature": "Subsidiary Company",
     "amount_cr": null
+   },
+   {
+    "party": "Nexome Wealth Management Limited",
+    "nature": "Subsidiary Company",
+    "amount_cr": null
+   },
+   {
+    "party": "SMIFS Limited",
+    "nature": "Entity where KMP and relatives exercise significant influence (upto 23-05-2025)",
+    "amount_cr": null
+   },
+   {
+    "party": "Lend Lease Company (India) Limited",
+    "nature": "Entity where KMP and relatives exercise significant influence",
+    "amount_cr": 8.71
+   },
+   {
+    "party": "Progressive Star Finance Pvt. Ltd.",
+    "nature": "Entity where KMP and relatives exercise significant influence",
+    "amount_cr": 4.6
+   },
+   {
+    "party": "Stewart Investment & Financial Pvt. Ltd.",
+    "nature": "Entity where KMP and relatives exercise significant influence",
+    "amount_cr": 3.16
+   },
+   {
+    "party": "Vivaan and Keya Trust",
+    "nature": "Entity where KMP and relatives exercise significant influence",
+    "amount_cr": 0.28
+   },
+   {
+    "party": "Araiya and Kiaan Trust",
+    "nature": "Entity where KMP and relatives exercise significant influence",
+    "amount_cr": 0.27
+   },
+   {
+    "party": "Mr. Utsav Parekh",
+    "nature": "Chairman",
+    "amount_cr": 0.36
+   },
+   {
+    "party": "Mrs. Nilangi Parekh",
+    "nature": "Director's Relative",
+    "amount_cr": 0.46
+   },
+   {
+    "party": "Mr. Kishor Shah",
+    "nature": "Managing Director",
+    "amount_cr": null
+   },
+   {
+    "party": "Mr. Samarth Parekh",
+    "nature": "Joint Managing Director (w.e.f. 04-04-2025)",
+    "amount_cr": null
+   },
+   {
+    "party": "Mr. Saharsh Parekh",
+    "nature": "Director (Appointed w.e.f. 23-05-2025)",
+    "amount_cr": null
+   },
+   {
+    "party": "Mr. Nitin Daga",
+    "nature": "Director",
+    "amount_cr": null
+   },
+   {
+    "party": "Mr. Pratik Ghose",
+    "nature": "Director",
+    "amount_cr": null
+   },
+   {
+    "party": "Mrs. Pushpa Mishra",
+    "nature": "Director",
+    "amount_cr": null
+   },
+   {
+    "party": "Mr. Anil Kumar Murarka",
+    "nature": "Director (w.e.f 04-04-2025)",
+    "amount_cr": null
+   },
+   {
+    "party": "Mr. Shreemanta Banerjee",
+    "nature": "CFO-cum-Vice President (Finance & Taxation)",
+    "amount_cr": null
+   },
+   {
+    "party": "Mrs. Poonam Bhatia",
+    "nature": "Company Secretary-cum-Compliance Officer (Resigned w.e.f. 11-10-2025)",
+    "amount_cr": null
+   },
+   {
+    "party": "Mrs. Sanjana Gupta",
+    "nature": "Company Secretary-cum-Compliance Officer (Appointed w.e.f. 04-11-2025)",
+    "amount_cr": null
+   },
+   {
+    "party": "Nexome Capital Markets Limited (Formerly SMIFS Capital Markets Limited)",
+    "nature": "Holding Company (100% shares held)",
+    "amount_cr": null
+   },
+   {
+    "party": "Related parties",
+    "nature": "Transactions with related parties are in compliance with sections 177 and 188 of the Companies Act, 2013, where applicable, and details of such transactions have been disclosed in the Standalone Financial Statements, as required by the applicable Indian Accounting Standards.",
+    "amount_cr": null
+   },
+   {
+    "party": "Nexome Capital Markets Limited",
+    "nature": "Holding Company",
+    "amount_cr": null
+   },
+   {
+    "party": "Nexome Wealth Management Ltd",
+    "nature": "Fellow Subsidiary Company",
+    "amount_cr": null
+   },
+   {
+    "party": "Key Management Personnel",
+    "nature": "Salary & Wages",
+    "amount_cr": 0.048
    },
    {
     "party": "Nexome Capital Markets Limited (Holding Company)",
@@ -809,8 +1138,16 @@
     "amount_cr": 0.5853
    },
    {
-    "nature": "Contingent Liabilities",
+    "nature": "no proceedings have been initiated during the year or are pending against the Company as at March 31, 2026 for holding any benami property under the Benami Transactions (Prohibition) Act, 1988 (as amended in 2016) and rules made thereunder",
     "amount_cr": 0
+   },
+   {
+    "nature": "Unclaimed liabilities on partly paid shares",
+    "amount_cr": 0.0298
+   },
+   {
+    "nature": "Unclaimed liabilities on partly paid shares",
+    "amount_cr": 0.03
    }
   ]
  }

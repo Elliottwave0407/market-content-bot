@@ -6,10 +6,10 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 344716,
  "chunks": 9,
- "chunks_ok": 8,
+ "chunks_ok": 9,
  "facts": {
   "business": {
-   "description": "Akar Auto Industries Limited is an Indian listed company with manufacturing units in Aurangabad and Jalna, Maharashtra. The company appears to be in the auto components/engineering sector based on its name and certifications.",
+   "description": "Akar Auto Industries Limited is an Indian listed company with manufacturing units in Maharashtra. The company appears to be in the auto components/engineering sector based on its name and certifications.",
    "plants": [
     {
      "location": "E-5, MIDC Area, Waluj, Chh. Sambhaji Nagar (Aurangabad), M.S \u2013 431136",
@@ -30,6 +30,10 @@
     {
      "location": "Chh. Sambhaji Nagar (Aurangabad), Maharashtra",
      "capacity": ""
+    },
+    {
+     "location": "Maharashtra",
+     "capacity": "5 MWp Solar Open Access Project"
     },
     {
      "location": "E-5, MIDC, Waluj Area, Chh. Sambhaji Nagar (Aurangabad) \u2013 431136, Maharashtra",
@@ -64,7 +68,7 @@
      "capacity": ""
     },
     {
-     "location": "Plot No. C-5&6, Waluj MIDC, Aurangabad (Gupta Concast Ltd)",
+     "location": "Plot No. C-5&6, Waluj MIDC, Aurangabad (in name of Gupta Concast Ltd)",
      "capacity": ""
     },
     {
@@ -90,12 +94,22 @@
      "note": "Sale of finished goods, semi-finished goods, scrap, by-products, rejected materials"
     },
     {
+     "name": "Ratchet",
+     "share_of_revenue_pct": null,
+     "note": "Developed in hand tools business segment, enabled strengthening of product portfolio and acquisition of business opportunities in international markets."
+    },
+    {
+     "name": "Advanced Spanner",
+     "share_of_revenue_pct": null,
+     "note": "Incorporates improved design and performance features to meet evolving customer requirements and enhance competitiveness in domestic and overseas markets."
+    },
+    {
      "name": "Leaf Springs",
      "share_of_revenue_pct": null,
      "note": ""
     },
     {
-     "name": "Forged Components",
+     "name": "Forged components",
      "share_of_revenue_pct": null,
      "note": ""
     },
@@ -137,7 +151,7 @@
     {
      "name": "Other Operating Revenues",
      "share_of_revenue_pct": 5.9,
-     "note": "Rs 2,029.36 lakhs in FY2026"
+     "note": "Rs 2,029.36 lakhs in FY2026 including export incentives, scrap sales, forex gains, and miscellaneous income"
     },
     {
      "name": "commercial automotive forgings",
@@ -145,14 +159,21 @@
      "note": ""
     }
    ],
-   "customers": [
-    "R. L. Steels & Energy Limited",
-    "OEMs",
-    "Aftermarket customers"
-   ],
    "geographies": [
     {
-     "name": "Chh. Sambhaji Nagar (Aurangabad), Maharashtra, India",
+     "name": "Chh. Sambhaji Nagar (Aurangabad), Maharashtra",
+     "share_pct": null
+    },
+    {
+     "name": "International markets",
+     "share_pct": null
+    },
+    {
+     "name": "Domestic markets",
+     "share_pct": null
+    },
+    {
+     "name": "India",
      "share_pct": null
     },
     {
@@ -199,14 +220,25 @@
     "allied materials"
    ],
    "end_markets": [
-    "Automotive",
-    "Engineering",
-    "Commercial Vehicle",
-    "Trailer",
-    "Agricultural Equipment",
-    "Industrial Engineering",
-    "Construction",
-    "Mining"
+    "hand tools",
+    "international markets",
+    "domestic markets",
+    "automotive",
+    "engineering",
+    "commercial vehicle",
+    "trailer",
+    "agricultural equipment",
+    "industrial engineering",
+    "construction",
+    "mining"
+   ],
+   "customers": [
+    "OEMs",
+    "aftermarket customers",
+    "commercial vehicle",
+    "trailer",
+    "agricultural equipment",
+    "industrial engineering segments"
    ]
   },
   "related_party": [
@@ -216,89 +248,84 @@
     "amount_cr": null
    },
    {
-    "party": "R. L. Steels & Energy Limited",
+    "party": "R L Steels & Energy Limited",
     "nature": "Purchase of Raw Material and Sale of Goods/Scrap/Other",
     "amount_cr": 230
    },
    {
-    "party": "Related parties (details in Note No. 37 of Notes to Accounts)",
-    "nature": "Transactions at arm's length price and in ordinary course of business",
-    "amount_cr": null
-   },
-   {
     "party": "R.L.Steels Limited",
-    "nature": "Purchase of Raw Material, Sale of Goods/Scrap/Others and payment of services rendered",
+    "nature": "Related Party in terms of Section 2(76) of Companies Act, 2013. Purchase of Raw Material, Sale of Goods/Scrap/Others and payment of services rendered. Purchase of steel and other raw materials for manufacturing operations.",
     "amount_cr": 115.64
    },
    {
     "party": "Akar Industries Private Limited",
-    "nature": "Purchase of Raw Material, Sale of Goods/Scrap/Others",
+    "nature": "Related Party in terms of Section 2(76) of Companies Act, 2013. Purchase of Raw Material, Sale of Goods/Scrap/Others. No transactions relating to purchase or sale of goods, raw materials, scrap undertaken during FY 2025-26.",
     "amount_cr": 0
-   },
-   {
-    "party": "Related parties",
-    "nature": "Transactions with related parties",
-    "amount_cr": null
    },
    {
     "party": "Gupta Concast Limited",
     "nature": "Corporate guarantee for borrowings; Investment in equity (FVTOCI)",
-    "amount_cr": 0.06
+    "amount_cr": 0.063
    },
    {
     "party": "Mr. N K Gupta",
     "nature": "Personal guarantee for borrowings; Director; Unsecured loan from director",
-    "amount_cr": 2.64
-   },
-   {
-    "party": "Directors",
-    "nature": "Unsecured loans",
-    "amount_cr": 2.64
+    "amount_cr": 2.6384
    },
    {
     "party": "Related Parties",
     "nature": "Unsecured loans",
-    "amount_cr": 3.0
+    "amount_cr": 3.0044
    },
    {
     "party": "R.L. Steels & Energy Ltd.",
     "nature": "Sale of Goods",
-    "amount_cr": 18.6852
+    "amount_cr": 18.69
    },
    {
     "party": "R.L. Steels & Energy Ltd.",
     "nature": "Purchase of Goods",
-    "amount_cr": 79.2155
+    "amount_cr": 79.22
+   },
+   {
+    "party": "R.L. Steels & Energy Ltd.",
+    "nature": "Trade Payable",
+    "amount_cr": 16.45
    },
    {
     "party": "Meevin Agromech Pvt Ltd",
     "nature": "Sale of Goods",
-    "amount_cr": 0.489
+    "amount_cr": 0.49
    },
    {
     "party": "Meevin Agromach",
     "nature": "Purchase of Goods",
-    "amount_cr": 7.6314
+    "amount_cr": 7.63
+   },
+   {
+    "party": "Meevin Agromach",
+    "nature": "Trade Payable",
+    "amount_cr": 0.15
    },
    {
     "party": "Aurangabad Forgings P Ltd.",
     "nature": "Rent Expenses",
-    "amount_cr": 0.3253
+    "amount_cr": 0.33
+   },
+   {
+    "party": "Aurangabad Forgings P Ltd.",
+    "nature": "Trade Payable",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Aurangabad Forgings P Ltd.",
+    "nature": "Security Deposits (Against Rent)",
+    "amount_cr": 0.14
    },
    {
     "party": "Gupta Concast Ltd",
     "nature": "Rent Expenses",
     "amount_cr": 0.06
-   },
-   {
-    "party": "Shatrunji Investments Pvt Ltd",
-    "nature": "Rent Expenses",
-    "amount_cr": 0.0078
-   },
-   {
-    "party": "Akar Industries Pvt Ltd",
-    "nature": "Interest Expenses",
-    "amount_cr": 0.1184
    },
    {
     "party": "Gupta Concast Ltd",
@@ -306,56 +333,120 @@
     "amount_cr": 0.16
    },
    {
+    "party": "Gupta Concast Ltd",
+    "nature": "Trade Payable",
+    "amount_cr": 0.05
+   },
+   {
+    "party": "Gupta Concast Ltd",
+    "nature": "Security Deposits (Against Rent)",
+    "amount_cr": 2.5
+   },
+   {
+    "party": "Gupta Concast Ltd",
+    "nature": "Unsecured Loan",
+    "amount_cr": 1.6
+   },
+   {
+    "party": "Gupta Concast Ltd",
+    "nature": "Investment in Shares (Unquoted)",
+    "amount_cr": 0.06
+   },
+   {
+    "party": "Shatrunji Investments Pvt Ltd",
+    "nature": "Rent Expenses",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Shatrunji Investments Pvt Ltd",
+    "nature": "Trade Payable",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Akar Industries Pvt Ltd",
+    "nature": "Interest Expenses",
+    "amount_cr": 0.12
+   },
+   {
+    "party": "Akar Industries Pvt Ltd",
+    "nature": "Unsecured Loan",
+    "amount_cr": 1.18
+   },
+   {
+    "party": "N K Gupta",
+    "nature": "Unsecured Loan",
+    "amount_cr": 2.64
+   },
+   {
     "party": "Sunil Todi",
     "nature": "Remuneration",
-    "amount_cr": 1.1611
+    "amount_cr": 1.16
+   },
+   {
+    "party": "Sunil Todi",
+    "nature": "Managerial Remuneration (Payable)",
+    "amount_cr": -0.07
    },
    {
     "party": "Pradeep Nijampurkar",
     "nature": "Remuneration",
-    "amount_cr": 0.1934
+    "amount_cr": 0.0
    },
    {
-    "party": "Usha Gupta",
-    "nature": "Remuneration",
-    "amount_cr": 0.1264
+    "party": "Pradeep Nijampurkar",
+    "nature": "Managerial Remuneration (Payable)",
+    "amount_cr": 0.0
    },
    {
     "party": "Pawan Kumar Gupta",
     "nature": "Remuneration",
-    "amount_cr": 0.7096
+    "amount_cr": 0.71
+   },
+   {
+    "party": "Pawan Kumar Gupta",
+    "nature": "Managerial Remuneration (Payable)",
+    "amount_cr": -0.05
    },
    {
     "party": "Radhyeshyam Rathi",
     "nature": "Remuneration",
-    "amount_cr": 0.0582
+    "amount_cr": 0.06
+   },
+   {
+    "party": "Radhyeshyam Rathi",
+    "nature": "Managerial Remuneration (Payable)",
+    "amount_cr": 0.0
    },
    {
     "party": "Deepak Kala",
     "nature": "Remuneration",
-    "amount_cr": 0.0849
+    "amount_cr": 0.08
+   },
+   {
+    "party": "Deepak Kala",
+    "nature": "Managerial Remuneration (Payable)",
+    "amount_cr": -0.01
+   },
+   {
+    "party": "Usha Gupta",
+    "nature": "Remuneration",
+    "amount_cr": 0.13
+   },
+   {
+    "party": "Usha Gupta",
+    "nature": "Managerial Remuneration (Payable)",
+    "amount_cr": -0.01
    }
   ],
   "auditor": {
    "name": "M/s Singh Mundada & Associates",
-   "opinion": "The Independent Auditors Report for the financial year ended 31st March, 2026 does not contain any adverse remark or reservation.",
+   "opinion": "The Independent Auditors Report for the financial year ended 31st March, 2026 does not contain any adverse remark or reservation",
    "key_audit_matters": [
-    "Foreign exchange fluctuation and export policies of the Government of India and other countries"
+    "Foreign exchange fluctuation and export policies of the Government of India and other countries are considered to be Key Audit Matters. A significant portion of revenue is generated through export of products of the company. Any change in the duty structure, import and export policy has significant bearing on revenue realisation of the Company. Fluctuation in exchange rate of Indian currency has significant bearing on profitability of the company."
    ]
   },
   "governance": {
-   "director_changes": [
-    "Mr. Narendrakumar Gupta (DIN: 00062268) retiring by rotation and seeking re-appointment at 37th AGM",
-    "Mrs. Bhavna Saboo ceased as Independent Director w.e.f September 29, 2025",
-    "Mrs. Shobha Prasad appointed as Independent Director w.e.f January 30, 2026 (approved via postal ballot results announced April 1, 2026)",
-    "Mr. Radhyeshyam Rathi resigned as Company Secretary and Compliance Officer w.e.f 19th June 2025",
-    "Mr. Ghanshyam Sharma resigned as Group Purchase Head w.e.f 20th September 2025",
-    "Mr. Dipak Kala appointed as Company Secretary and Compliance Officer w.e.f 17th September 2025",
-    "Mrs. Bhavna Saboo ceased to be Member of the CSR Committee w.e.f September 29, 2025",
-    "Mr. Anil Kumar Gupta appointed as Member of the CSR Committee w.e.f October 01, 2025",
-    "Mrs. Shobha Prasad appointed as Director w.e.f 30/01/2026"
-   ],
-   "auditor_change": "Re-appointment of M/s Singh Mundada & Associates as Statutory Auditors for second term of 5 years from conclusion of 37th AGM until conclusion of 42nd AGM",
+   "auditor_change": "Reappointment of M/s Singh Mundada & Associates as Statutory Auditors for second term of five years from conclusion of 37th AGM until conclusion of 42nd AGM",
    "top_shareholders": [
     {
      "name": "Mr. Narendrakumar Gupta",
@@ -366,11 +457,11 @@
      "pct": 15.55
     },
     {
-     "name": "Individual/HUF (Promoters)",
+     "name": "Promoters (Indian Individuals/HUF)",
      "pct": 53.97
     },
     {
-     "name": "Body Corporate (Promoters)",
+     "name": "Promoters (Body Corporate)",
      "pct": 19.09
     },
     {
@@ -394,7 +485,31 @@
      "pct": 5.88
     }
    ],
-   "promoter_holding_pct": 15.55
+   "director_changes": [
+    "Mrs. Bhavna Saboo ceased to be Independent Director w.e.f. September 29, 2025 upon completion of her second term",
+    "Mrs Shobha Prasad appointed as Additional Director (Non-Executive, Independent) w.e.f. January 30, 2026; regularised by shareholders via postal ballot on March 31, 2026 for term January 30, 2026 to January 29, 2031",
+    "Mr Sunil Todi re-appointed as Managing Director for 5 years from September 16, 2025 to September 15, 2030, approved by shareholders at AGM on September 30, 2025",
+    "Mr Narendrakumar Gupta (DIN: 00062268) retires by rotation and offers himself for re-appointment",
+    "Mr. Radhyeshyam Rathi resigned as Company Secretary and Compliance Officer w.e.f. June 19, 2025",
+    "Mr. Dipak Kala appointed as Company Secretary and Compliance Officer w.e.f. September 17, 2025",
+    "Mrs. Bhavna Saboo ceased to be Member as well as Chairperson of the Audit Committee w.e.f September 29, 2025.",
+    "Mr. B R Galgali redesignated as Chairman of the Audit Committee w.e.f October 1, 2025.",
+    "Mr. Anil Kumar Gupta appointed as Member of the Audit Committee w.e.f October 1, 2025.",
+    "Mrs. Bhavna Saboo ceased to be Member of the Nomination and Remuneration Committee w.e.f September 29, 2025.",
+    "Mrs. Shobha Prasad appointed as Member of the Nomination and Remuneration Committee w.e.f January 30, 2026.",
+    "Mrs. Bhavna Saboo ceased to be Member as well as Chairperson of the Stakeholders Relationship Committee w.e.f September 29, 2025.",
+    "Mr. N K Gupta redesignated as Chairman of the Stakeholders Relationship Committee w.e.f October 1, 2025.",
+    "Mr. Anil Kumar Gupta appointed as Member of the Stakeholders Relationship Committee w.e.f October 1, 2025.",
+    "Mrs. Bhavna Saboo ceased to be Member of the CSR Committee w.e.f September 29, 2025.",
+    "Mr. Anil Kumar Gupta appointed as Member of the CSR Committee w.e.f October 1, 2025.",
+    "Mr. Radhyeshyam Rathi resigned as Company Secretary and Compliance Officer w.e.f 19th June 2025.",
+    "Mr. Ghanshyam Sharma resigned as Group Purchase Head w.e.f 20th September 2025.",
+    "Mr. Dipak Kala appointed as Company Secretary and Compliance Officer w.e.f 17th September 2025.",
+    "Mrs. Bhavna Saboo ceased to be Member of the CSR Committee w.e.f September 29, 2025",
+    "Mr. Anil Kumar Gupta appointed as Member of the CSR Committee w.e.f October 01, 2025",
+    "Mrs. Shobha Prasad appointed as Director w.e.f 30/01/2026"
+   ],
+   "promoter_holding_pct": 73.06
   },
   "people": {
    "key_management": [
@@ -443,20 +558,40 @@
      "role": "Company Secretary & Compliance Officer"
     },
     {
-     "name": "Mr. N K Gupta",
-     "role": "Chairman, Promoter Director, Non-Executive Director"
+     "name": "Mr. P. M. Nijampurkar",
+     "role": "Whole-time Director"
     },
     {
-     "name": "Mr. Sunil Todi",
-     "role": "Managing Director, Executive Director"
+     "name": "Mr. Radhyeshyam Rathi",
+     "role": "Company Secretary (resigned w.e.f. June 19, 2025)"
+    },
+    {
+     "name": "Mr. Dipak Kala",
+     "role": "Company Secretary (appointed w.e.f. September 17, 2025)"
+    },
+    {
+     "name": "Mr. N K Gupta",
+     "role": "Chairman, Non-Executive Director"
     },
     {
      "name": "Mr. P M Nijampurkar",
-     "role": "Whole-time Director, Executive Director"
+     "role": "Whole-time Director"
     },
     {
      "name": "Mr. B R Galgali",
      "role": "Independent Director"
+    },
+    {
+     "name": "Mrs. Bhavna Saboo",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Mr. Radhyeshyam Rathi",
+     "role": "Company Secretary and Compliance Officer"
+    },
+    {
+     "name": "Mr. Ghanshyam Sharma",
+     "role": "Group Purchase Head"
     },
     {
      "name": "Mr. Dipak Kala",
@@ -476,7 +611,7 @@
     },
     {
      "name": "CA Balaji P Singh",
-     "role": "Partner, Singh Mundada & Associates (Auditor)"
+     "role": "Partner, Singh Mundada & Associates (Statutory Auditor)"
     },
     {
      "name": "N. K. Gupta",
@@ -499,15 +634,19 @@
      "role": "Director"
     },
     {
-     "name": "Pradeep Nijampurkar",
+     "name": "Mr. N. K. Gupta",
+     "role": "Chairman"
+    },
+    {
+     "name": "Mr. Pradeep Nijampurkar",
      "role": "Executive Director"
     },
     {
-     "name": "Pawan Kumar Gupta",
+     "name": "Mr. Pawan Kumar Gupta",
      "role": "CFO"
     },
     {
-     "name": "Radhyeshyam Rathi",
+     "name": "Mr. Radhyeshyam Rathi",
      "role": "CS"
     }
    ],
@@ -523,194 +662,129 @@
    "Cost Auditor M/s B. R. Chandak & Company appointed for FY 2026-27 at remuneration of Rs 55,000 plus taxes",
    "Registrar & Share Transfer Agent: Bigshare Services Private Limited",
    "Bankers: Canara Bank, HDFC Bank, State Bank of India",
-   "CIN: L29220MH1989PLC052305",
    "Registered Office: 304, Abhay Steel House, Baroda Street, Carnac Bunder, Mumbai - 400009",
+   "Corporate Office: E-5, MIDC Area, Waluj, Chh. Sambhaji Nagar (Aurangabad) - 431136",
+   "CIN: L29220MH1989PLC052305",
+   "Scrip Code: 530621, Scrip ID: AAIL on BSE",
    "Credit rating upgraded to IVR BBB (long term) and IVR A3+ (short term) by Infomerics Valuation and Rating Private Limited with stable outlook",
-   "Cost Auditor M/s B. R. Chandak & Co appointed for FY 2026-27 at remuneration of Rs 55,000 plus taxes",
-   "Secretarial Auditor M/s Nitin S. Sharma & Associates appointed for period April 1, 2025 to March 31, 2030",
-   "Company does not have any subsidiaries, associates or joint venture companies",
+   "Net Revenue from Operations declined 9.57% to Rs 34,107.66 Lakhs in FY 2025-26 from Rs 37,716.18 Lakhs in FY 2024-25",
+   "Profit After Tax declined to Rs 92.18 Lakhs in FY 2025-26 from Rs 645.49 Lakhs in FY 2024-25",
+   "Exceptional Items of Rs 113.82 Lakhs in FY 2025-26",
+   "Cost Auditor: M/s B R Chandak & Co. appointed for FY 2025-26 at remuneration of Rs 55,000 plus taxes",
+   "Secretarial Auditor: M/s Nitin S. Sharma & Associates appointed for period April 1, 2025 to March 31, 2030",
+   "Unclaimed dividend for 2017-18 of Rs 97,488 transferred to IEPF",
+   "Dividend for 2018-19 unclaimed will be transferred to IEPF after 24th September 2026",
    "Paid-up equity share capital: Rs 5,39,40,050 divided into 1,07,88,010 equity shares of Rs 5 each",
-   "Unclaimed dividend for 2017-18 (Rs 97,488) transferred to IEPF; dividend for 2018-19 due for transfer by 24th September 2026",
-   "Registrar and Transfer Agent: Bigshare Services Private Limited",
-   "E-voting Agency: Bigshare Services Private Limited",
-   "Scrutinizer: CS Nitin S. Sharma, Practising Company Secretary",
-   "Board met 4 times during FY 2025-26: 30th May 2025, 13th August 2025, 14th November 2025, 13th February 2026",
-   "Independent Directors met separately on 25th March 2026",
-   "Audit Committee met 4 times during FY 2025-26",
-   "Nomination and Remuneration Committee met 1 time on 13th August 2025",
-   "Stakeholders Relationship Committee met 1 time on 13th February 2026",
-   "CSR Committee met 1 time on 13th February 2026",
-   "AGM held on 30th September 2025 via VC/OAVM; Special Resolution passed for re-appointment of Mr. Sunil Todi as Managing Director",
-   "Postal ballot conducted for appointment of Mrs. Shobha Prasad as Independent Director; passed with 99.06% votes in favour",
-   "No penalties imposed by statutory authorities on capital market matters in last three years",
-   "Company listed on BSE (Scrip Code: 530621, ISIN: INE864E01021)",
-   "Registrar and Transfer Agent: Big Share Services Private Limited",
-   "Book Closure: 23rd September 2026 to 29th September 2026",
-   "Next AGM: Tuesday, 29th September 2026 at 11.30 am through VC/OAVM",
-   "Financial Year: 1st April 2025 to 31st March 2026",
-   "Total auditor fees for FY 2025-26: Rs 2.40 Lakhs (excluding GST)",
-   "One investor complaint received and resolved during FY 2025-26; no pending complaints or share transfer requests as on 31st March 2026",
-   "Code of Conduct for Board and Senior Management available at https://akarauto.com/pdf/Corporate-Governance/Code-of-Conduct.pdf",
-   "CSR Policy available at https://akarauto.com/pdf/Corporate-Governance/CorporateSocialResponsibilityPolicy.pdf",
-   "Familiarisation programme details for Independent Directors at https://akarauto.com/about/leadership/",
-   "Whistle Blower Policy / Vigil Mechanism in place",
-   "Prevention of Sexual Harassment Policy in place",
-   "Code of Prevention of Insider Trading in place per SEBI Regulations",
-   "Revenue from operations FY2025-26: \u20b934,108.12 Lakhs (decline of 9.57% from FY2024-25)",
-   "Profit Before Tax FY2025-26: \u20b9395.97 Lakhs",
-   "Profit After Tax FY2025-26: \u20b992.18 Lakhs",
-   "Credit Rating: Long-term IVR BBB (Stable), Short-term IVR A3+ (Stable) by Infomerics Valuation and Rating Private Limited",
-   "CSR Obligation FY2025-26: \u20b917.52 Lakhs, Amount Spent: \u20b917.52 Lakhs",
-   "98.90% shares held in Demat mode as on 31st March 2026",
-   "No outstanding GDRs/ADRs/Warrants or convertible instruments during FY2025-26",
-   "Company complies with Secretarial Standards SS-1 and SS-2",
-   "Company has not incurred cash losses in current and immediately preceding financial year",
-   "No material fraud noticed or reported during the year",
-   "Internal financial controls over financial reporting are adequate and operating effectively as at 31 March 2026",
-   "Accounting software has audit trail (edit log) facility operating throughout the year",
-   "No undisclosed income surrendered or disclosed during the year",
-   "No default in repayment of borrowings to banks/financial institutions",
-   "Company not declared wilful defaulter",
-   "Term loans applied for intended purposes",
-   "No funds raised via IPO/FPO/preferential allotment/private placement during the year",
-   "No benami property proceedings initiated or pending",
-   "Inventory physically verified by management; no material discrepancies"
+   "General Reserve increased to Rs 566.96 Lakhs as on 31st March 2026",
+   "Retained Earnings balance carried forward: Rs 3,626.32 Lakhs as on 31st March 2026",
+   "Board held 4 meetings during FY 2025-26",
+   "Committees: Audit Committee, Nomination & Remuneration Committee, Stakeholders Relationship Committee, Corporate Social Responsibility Committee",
+   "All related party transactions in ordinary course of business and on arm's length basis; placed before Audit Committee for review and approval; prior omnibus approval obtained for repetitive transactions",
+   "Material RPT threshold: exceeds 10% of annual consolidated turnover (for entities with turnover up to Rs 20,000 crore); members' approval taken during the year",
+   "No loans, guarantees, security provided or investments made under Section 186 during FY 2025-26",
+   "98.91% of share capital dematerialized as on March 31, 2026",
+   "CSR policy and initiatives detailed in ANNEXURE VII",
+   "Risk assessment conducted during the year; no major risks noticed threatening existence of the Company",
+   "No frauds reported by auditors under Section 143(12) during FY 2025-26",
+   "No deposits accepted under Chapter V of Companies Act, 2013",
+   "Compliance with Secretarial Standards SS-1 and SS-2 affirmed",
+   "No material changes affecting financial position between end of financial year and date of report",
+   "No change in nature of business",
+   "Familiarisation programmes for Independent Directors held; details on website",
+   "Shares listed on BSE Limited; listing fee for 2026-27 paid",
+   "Internal Complaints Committee in place under Sexual Harassment of Women at Workplace Act, 2013; no complaints received during the year",
+   "Full compliance with Maternity Benefit Act, 1961; formal policy adopted",
+   "Code of Conduct compliance confirmed by Directors, KMPs and Senior Management",
+   "Policy for preservation of documents and archival policy in place per Regulation 9 of SEBI LODR",
+   "Foreign Exchange Earned: Rs 5,650.44 lakh in FY 2025-26 (Rs 7,706.98 lakh in FY 2024-25, Rs 7,252.44 lakh in FY 2023-24)",
+   "Foreign Exchange Used: Rs 204.09 lakh in FY 2025-26 (Rs 290.90 lakh in FY 2024-25, Rs 415.70 lakh in FY 2023-24)",
+   "R&D expenditure: Not significant",
+   "No technology imported during previous three years",
+   "Energy conservation: 5 MWp Solar Open Access Project commissioned; rooftop solar installed; various energy saving measures implemented",
+   "Technology absorption: enhancing automation in manufacturing; developed Ratchet and advanced Spanner",
+   "Median remuneration of employees: Rs 3.63 lakh; ratio of MD remuneration to median: 32.00x",
+   "MD remuneration increase: 1.62%; CFO remuneration decrease: 2.33%; median employee remuneration increase: 4.86%",
+   "Average salary increase for non-managerial employees: 4.86% vs managerial 1.62%",
+   "Board met 4 times during FY 2025-26 on 30th May 2025, 13th August 2025, 14th November 2025, and 13th February 2026.",
+   "None of the Directors are related to each other.",
+   "Independent Directors met separately on 25th March 2026.",
+   "Code of Conduct for Board Members and Senior Management available at https://akarauto.com/pdf/Corporate-Governance/Code-of-Conduct.pdf.",
+   "Board evaluation carried out per Companies Act, 2013 and SEBI Listing Regulations.",
+   "Core skills/expertise/competencies matrix identified for Board members.",
+   "Audit Committee met 4 times during FY 2025-26.",
+   "Nomination and Remuneration Committee met 1 time on 13th August 2025.",
+   "Stakeholders Relationship Committee met once on 13th February 2026; one complaint received and resolved, no outstanding complaints or share transfer requests pending as on 31st March 2026."
   ],
   "orders_or_contracts": [
    {
-    "statement": "Proposed related party transactions with R. L. Steels & Energy Limited for FY 2027-28: Total Purchase - 200 Crores, Total Sale - 30 Crores",
+    "statement": "Proposed related party transactions with R L Steels & Energy Limited for FY 2027-28: Total Purchase - 200 Crores, Total Sale - 30 Crores",
     "value_cr": 230
    }
   ],
+  "subsidiaries": [
+   {
+    "name": "None",
+    "holding_pct": null,
+    "business": "The Company does not have any subsidiaries, associates or joint venture companies"
+   },
+   {
+    "name": "unlisted subsidiary incorporated in India",
+    "holding_pct": null,
+    "business": ""
+   }
+  ],
+  "capex_plans": [
+   {
+    "item": "5 MWp Solar Open Access Project",
+    "amount_cr": null,
+    "timeline": "commissioned and operationalized during FY 2025-26"
+   },
+   {
+    "item": "Rooftop solar power system at manufacturing plant",
+    "amount_cr": null,
+    "timeline": "operational"
+   }
+  ],
   "risks": [
-   "Company has a well-defined risk management policy and follows balanced risk to return strategy",
-   "Key risks and risk assessment/mitigation procedures periodically placed before Audit Committee and Board",
-   "No transaction entered into till date with material effect on company's financial position",
+   "economic environment",
+   "competition",
+   "regulations",
    "Volatility in prices of key raw materials, particularly steel and alloy steel",
    "Automotive industry cyclicality linked to economic activity, freight movement, infrastructure spending, and industrial production",
-   "Geopolitical tensions (Middle East, US-China trade relations) disrupting supply chains, increasing freight/logistics costs, energy price volatility, raw material availability/cost",
-   "Technological transformation (EV adoption, lightweight materials, alternative suspension technologies) risk of failure to adapt",
-   "Intense competition from domestic and international manufacturers on pricing, quality, delivery, customer retention",
-   "Customer concentration risk - reduction in business from key OEM or aftermarket customers",
+   "Geopolitical tensions including developments in the Middle East and evolving global trade policies",
    "Disruptions in global supply chains",
-   "Changes in international trade policies impacting availability, cost, movement of raw materials and finished goods",
-   "Slowdown in commercial vehicle demand, delays in infrastructure projects, reduced industrial activity, lower capital expenditure by OEMs and industrial customers",
-   "Foreign exchange fluctuation",
-   "Changes in duty structure, import and export policies of Government of India and other countries",
+   "Changes in tariff structures, export controls, or trade restrictions",
+   "Rapid technological transformation including EV adoption, lightweight materials, and alternative suspension technologies",
+   "Intense competition from domestic and international manufacturers",
+   "Customer concentration risk",
+   "Fluctuations in input prices, energy costs, freight charges, and foreign exchange rates",
    "Sales return liability estimation risk",
    "Credit risk from trade receivables",
    "Interest rate risk on borrowings",
    "Investment risk on gratuity plan assets",
    "Longevity risk on defined benefit plans",
    "Salary risk on defined benefit plans",
-   "Market risk (foreign currency exchange rates)",
-   "Credit risk",
-   "Liquidity risk",
-   "Equity risk (not material)",
-   "Interest risk (not material)"
-  ],
-  "outlook": [
-   {
-    "statement": "The Company expects demand from the commercial vehicle, trailer, agricultural equipment, and industrial engineering segments to remain stable over the medium term. Continued investment in roads, highways, railways, logistics infrastructure, construction, and mining is expected to support freight movement and transportation activity, thereby creating opportunities for manufacturers of leaf springs, forged components, and engineering products.",
-    "period": "Medium term"
-   }
-  ],
-  "litigation": [
-   "Fine of \u20b910,000/- plus applicable GST imposed by BSE Limited for delay in compliance with requirement relating to appointment of Woman Director. Fine paid and Woman Director subsequently appointed.",
-   "Pending income tax disputes for multiple assessment years (1999-00 to 2019-20) with various forums including CIT(A), ITAT, Assessing Officer, Deputy Commissioner",
-   "TDS default dispute for A.Y. 2012-13 to 2018-19 pending with Commissioner of Income Tax (Appeals)",
-   "Income Tax liabilities not acknowledged as debts: Rs 323.64 lakhs",
-   "TDS liabilities not acknowledged as debts: Rs 10.04 lakhs",
-   "Compounding application under section 441 of Companies Act, 2013 for matter arising from MCA inspection; not finalized"
+   "market risk",
+   "credit risk",
+   "liquidity risk",
+   "foreign currency risk"
   ],
   "contingent_liabilities": [
    {
-    "nature": "Income Tax Assessment Demand",
-    "amount_cr": 0.857028
-   },
-   {
-    "nature": "Income Tax Assessment Demand",
-    "amount_cr": 0.284199
-   },
-   {
-    "nature": "Income Tax Assessment Demand",
-    "amount_cr": 0.180792
-   },
-   {
-    "nature": "Income Tax Assessment Demand",
-    "amount_cr": 0.974042
-   },
-   {
-    "nature": "Income Tax Assessment Demand",
-    "amount_cr": 0.773266
-   },
-   {
-    "nature": "Income Tax Assessment Demand",
-    "amount_cr": 0.053536
-   },
-   {
-    "nature": "Income Tax Assessment Demand",
-    "amount_cr": 0.904873
-   },
-   {
-    "nature": "Income Tax Assessment Demand",
-    "amount_cr": 1.660769
-   },
-   {
-    "nature": "Income Tax Assessment Demand",
-    "amount_cr": 0.987711
-   },
-   {
-    "nature": "Income Tax Assessment Demand",
-    "amount_cr": 0.26329
-   },
-   {
-    "nature": "Income Tax Assessment Demand",
-    "amount_cr": 0.1405
-   },
-   {
-    "nature": "Income Tax Assessment Demand",
-    "amount_cr": 5.5765
-   },
-   {
-    "nature": "Income Tax Assessment Demand",
-    "amount_cr": 8.042453
-   },
-   {
-    "nature": "Income Tax Assessment Demand",
-    "amount_cr": 0.36261
-   },
-   {
-    "nature": "Income Tax Assessment Demand",
-    "amount_cr": 2.710764
-   },
-   {
-    "nature": "Income Tax Assessment Demand",
-    "amount_cr": 0.375669
-   },
-   {
-    "nature": "Income Tax Assessment Demand",
-    "amount_cr": 4.73643
-   },
-   {
-    "nature": "Income Tax Assessment Demand",
-    "amount_cr": 3.47968
-   },
-   {
-    "nature": "TDS Default",
-    "amount_cr": 1.0044068
+    "nature": "details given in Note No. 33 of the Notes to Financial Statements",
+    "amount_cr": null
    },
    {
     "nature": "Guarantees issued by banks on behalf of the company",
-    "amount_cr": 3.59
+    "amount_cr": 3.5932
    },
    {
     "nature": "Income Tax liabilities not acknowledged as debts",
-    "amount_cr": 3.24
+    "amount_cr": 3.2364
    },
    {
     "nature": "TDS liabilities not acknowledged as debts",
-    "amount_cr": 0.1
+    "amount_cr": 0.1004
    },
    {
     "nature": "Foreign Bills and Inland bills discounted and outstanding",
@@ -718,95 +792,128 @@
    },
    {
     "nature": "Letters of Credit for Purchases",
-    "amount_cr": 14.56
+    "amount_cr": 14.5594
    },
    {
-    "nature": "Compounding application under section 441 of Companies Act, 2013 for matter arising from MCA inspection; impact not ascertained",
+    "nature": "The company has decided to apply for compounding under section 441 of the Companies Act, 2013 of matter arose out of the inspection by MCA. Since the matter is not finalized by the Competent Authority, its impact on the account could not be ascertained.",
     "amount_cr": null
    }
   ],
+  "outlook": [
+   {
+    "statement": "The Company expects demand from the commercial vehicle, trailer, agricultural equipment, and industrial engineering segments to remain stable over the medium term. Continued investment in roads, highways, railways, logistics infrastructure, construction, and mining is expected to support freight movement and transportation activity, thereby creating opportunities for manufacturers of leaf springs, forged components, and engineering products.",
+    "period": "medium term"
+   },
+   {
+    "statement": "The outlook for the Indian economy remains positive, supported by sustained public infrastructure investment, increasing private capital expenditure, improving rural demand, and continued emphasis on domestic manufacturing under the Make in India and Atmanirbhar Bharat initiatives. India is expected to remain one of the fastest-growing major economies globally, providing a favourable environment for the automotive and engineering manufacturing sectors.",
+    "period": "FY26 and beyond"
+   }
+  ],
+  "litigation": [
+   "The Company was subject to a fine of \u20b910,000/- plus applicable GST imposed by BSE Limited in connection with the delay in compliance with the requirement relating to the appointment of a Woman Director on the Board of Directors. The Company has duly paid the fine and subsequently complied with the requirement.",
+   "Income Tax Assessment Demand for A.Y. 2005-06: Rs 857,028 (Full Demand Paid)",
+   "Income Tax Assessment Demand for A.Y. 2006-07: Rs 284,199 (Full Demand Paid)",
+   "Income Tax Assessment Demand for A.Y. 2007-08: Rs 180,792 (Full Demand Paid)",
+   "Income Tax Assessment Demand for A.Y. 1999-00: Rs 974,042 (Full Demand Paid)",
+   "Income Tax Assessment Demand for A.Y. 2000-01: Rs 773,266 (Full Demand Paid)",
+   "Income Tax Assessment Demand for A.Y. 2001-02: Rs 53,536 (Full Demand Paid)",
+   "Income Tax Assessment Demand for A.Y. 2002-03: Rs 904,873 (Full Demand Paid)",
+   "Income Tax Assessment Demand for A.Y. 2003-04: Rs 1,660,769 (Full Demand Paid)",
+   "Income Tax Assessment Demand for A.Y. 2004-05: Rs 987,711 (Full Demand Paid)",
+   "Income Tax Assessment Demand for A.Y. 2008-09: Rs 263,290 (Full Demand Paid)",
+   "Income Tax Assessment Demand for A.Y. 2012-13: Rs 140,500 (Full Demand Paid)",
+   "Income Tax Assessment Demand for A.Y. 2013-14: Rs 5,576,500 (20% Demand Paid, matter pending with CIT(A))",
+   "Income Tax Assessment Demand for A.Y. 2014-15: Rs 8,042,453 (20% Demand Paid, matter pending with CIT(A))",
+   "Income Tax Assessment Demand for A.Y. 2015-16: Rs 362,610 (Full Demand Paid)",
+   "Income Tax Assessment Demand for A.Y. 2016-17: Rs 2,710,764 (VSV Filled, waiting for Form 2)",
+   "Income Tax Assessment Demand for A.Y. 2018-19: Rs 375,669 (VSV Filled, waiting for Form 2)",
+   "Income Tax Assessment Demand for A.Y. 2017-18: Rs 4,736,430 (Matter pending with ITAT)",
+   "Income Tax Assessment Demand for A.Y. 2019-20: Rs 3,479,680 (Matter pending with ITAT)",
+   "TDS Default for A.Y. 2012-13 to A.Y. 2018-19: Rs 1,004,406.80 (Pending with Commissioner of Income Tax (Appeals))",
+   "Income Tax liabilities not acknowledged as debts: Rs 323.64 lakhs",
+   "TDS liabilities not acknowledged as debts: Rs 10.04 lakhs",
+   "The company has decided to apply for compounding under section 441 of the Companies Act, 2013 of matter arose out of the inspection by MCA. Since the matter is not finalized by the Competent Authority, its impact on the account could not be ascertained."
+  ],
   "borrowings": [
    {
-    "lender_or_type": "Banks/Financial Institutions",
-    "amount_cr": 92.5756,
-    "note": "Non-current borrowings Rs 3,139.42 lakh; Current borrowings Rs 6,118.14 lakh as at 31 March 2026"
+    "lender_or_type": "Non-current borrowings",
+    "amount_cr": 31.39,
+    "note": "As at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Current borrowings",
+    "amount_cr": 61.18,
+    "note": "As at 31st March 2026"
    },
    {
     "lender_or_type": "Canara Bank - Term Loan",
-    "amount_cr": 29.03,
-    "note": "Secured by hypothecation of P&M; mortgage of factory land & buildings at multiple Aurangabad locations; personal guarantee of Mr. N K Gupta; corporate guarantee of Gupta Concast Ltd"
+    "amount_cr": 29.0259,
+    "note": "Secured by hypothecation of P&M, mortgage of factory land & buildings at multiple Aurangabad locations, personal guarantee of Mr. N K Gupta, corporate guarantee of Gupta Concast Limited"
    },
    {
     "lender_or_type": "HDFC Bank - Term Loan for Solar and Vehicle Loan",
-    "amount_cr": 0.35,
+    "amount_cr": 0,
     "note": "Secured by hypothecation of P&M purchased out of bank finance"
    },
    {
     "lender_or_type": "State Bank of India - Term Loan for Solar",
-    "amount_cr": 0.0,
+    "amount_cr": 0,
     "note": "Secured by hypothecation of P&M purchased out of bank finance"
    },
    {
     "lender_or_type": "Punjab National Bank - Vehicle Loan",
-    "amount_cr": 0.35,
-    "note": "Secured by hypothecation of vehicle; personal guarantee of Mr. N K Gupta"
+    "amount_cr": 0.3495,
+    "note": "Secured by hypothecation of vehicle, personal guarantee of Mr. N K Gupta"
    },
    {
     "lender_or_type": "Siemens Financial Services Private Limited - Term Loan",
-    "amount_cr": 0.0,
+    "amount_cr": 0,
     "note": "Secured by hypothecation of assets purchased out of bank finance"
    },
    {
     "lender_or_type": "Indian Renewable Energy Development Agency Limited - Term Loan",
-    "amount_cr": 0.0,
+    "amount_cr": 0,
     "note": "Secured by mortgage of land at Nashik and hypothecation of movable assets pertaining to project"
    },
    {
     "lender_or_type": "Canara Bank - Working Capital Loan",
-    "amount_cr": 55.09,
-    "note": "Secured by hypothecation of stock and book debts; mortgage of factory land & buildings; personal guarantee of Mr. N K Gupta; corporate guarantee of Gupta Concast Ltd"
+    "amount_cr": 55.0904,
+    "note": "Secured by hypothecation of stock and book debts, mortgage of factory land & buildings, personal guarantee of Mr. N K Gupta, corporate guarantee of Gupta Concast Limited"
    },
    {
     "lender_or_type": "HDFC Bank - Working Capital Loan",
-    "amount_cr": 0.0,
-    "note": "Secured by hypothecation of stock and book debts; mortgage of factory land & buildings; personal guarantee of Mr. N K Gupta"
+    "amount_cr": 0,
+    "note": "Secured by hypothecation of stock and book debts, mortgage of factory land & buildings, personal guarantee of Mr. N K Gupta"
    },
    {
     "lender_or_type": "State Bank of India - FBWC-PCFC/EBR",
-    "amount_cr": 0.0,
-    "note": "Secured by hypothecation of stock and book debts; mortgage of factory land & buildings; personal guarantee of Mr. N K Gupta; corporate guarantee of Gupta Concast Ltd"
+    "amount_cr": 0,
+    "note": "Secured by hypothecation of stock and book debts, mortgage of factory land & buildings, personal guarantee of Mr. N K Gupta, corporate guarantee of Gupta Concast Limited"
    },
    {
     "lender_or_type": "Bajaj Finance Limited - Bill Discounting",
-    "amount_cr": 0.0,
-    "note": "First pari passu charge on current assets with Canara Bank and HDFC Bank; personal guarantee of Mr. N K Gupta"
+    "amount_cr": 0,
+    "note": "First pari passu charge on current assets with Canara Bank and HDFC Bank, personal guarantee of Mr. N K Gupta"
    },
    {
     "lender_or_type": "Unsecured Loan from Directors",
-    "amount_cr": 2.64,
-    "note": "Non-current"
+    "amount_cr": 2.6384,
+    "note": ""
    },
    {
     "lender_or_type": "Unsecured Loan from Related Parties",
-    "amount_cr": 3.0,
-    "note": "Non-current"
+    "amount_cr": 3.0044,
+    "note": ""
    },
    {
     "lender_or_type": "Unsecured Loan from Others",
-    "amount_cr": 2.47,
-    "note": "Non-current Rs 1.51 cr + Current Rs 0.95 cr"
+    "amount_cr": 2.468,
+    "note": "Includes current Rs 0.9536 cr and non-current Rs 1.5144 cr"
    },
    {
     "lender_or_type": "Term and working capital loans",
-    "amount_cr": 92.5756,
-    "note": "As at 31st March 2026; includes short term working capital limits from Banks generally renewed every year"
-   }
-  ],
-  "capex_plans": [
-   {
-    "item": "Capital Work in Progress",
-    "amount_cr": 1.26,
-    "timeline": "As at March 31, 2026"
+    "amount_cr": 92.58,
+    "note": "As at 31st March 2026; Borrowing includes short term working capital limits from Banks which generally get renewed every year."
    }
   ]
  }

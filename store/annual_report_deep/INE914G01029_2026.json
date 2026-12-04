@@ -6,7 +6,7 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 416392,
  "chunks": 11,
- "chunks_ok": 10,
+ "chunks_ok": 11,
  "facts": {
   "business": {
    "description": "Polyspin Exports Limited is a company listed on BSE Limited with registered office in Rajapalayam, Tamil Nadu.",
@@ -23,9 +23,14 @@
      "note": "Production: 52,560 Kgs (FY26), 23,918 Kgs (FY25); Sales: 52,560 Kgs (FY26), 23,918 Kgs (FY25)"
     },
     {
+     "name": "PP Yarn",
+     "share_of_revenue_pct": null,
+     "note": "Production: Nil; Sales: Nil"
+    },
+    {
      "name": "Multifilament Yarn",
      "share_of_revenue_pct": null,
-     "note": "Production: 7,56,175 Kgs (FY26), 8,90,125 Kgs (FY25); Sales: 995 Kgs (FY26), 33,287 Kgs (FY25); Captive consumption: 7,55,180 Kgs for FIBC bags production (FY26)"
+     "note": "Production: 7,56,175 Kgs (FY26), 8,90,125 Kgs (FY25); Sales: 995 Kgs (FY26), 33,287 Kgs (FY25); Captive consumption: 7,55,180 Kgs for FIBC bags production"
     },
     {
      "name": "FIBC Bags",
@@ -43,19 +48,9 @@
      "note": ""
     },
     {
-     "name": "PP Yarn",
-     "share_of_revenue_pct": null,
-     "note": ""
-    },
-    {
-     "name": "Solar Power",
-     "share_of_revenue_pct": null,
-     "note": "Installed capacity 1304 KW; Units Generated 17,00,056 KWH; Units captively consumed 17,00,056 KWH"
-    },
-    {
      "name": "FIBC Bags / Fabric / Yarn / Multifilament Yarn",
      "share_of_revenue_pct": null,
-     "note": "Export sales Rs 21,305.08 lakhs; Domestic sales Rs 975.31 lakhs in FY2026"
+     "note": "Export sales Rs 21,305.08 lakh (FY26); Domestic sales Rs 975.31 lakh (FY26)"
     },
     {
      "name": "PP Granules",
@@ -63,24 +58,34 @@
      "note": "Included in domestic sales"
     },
     {
+     "name": "Plastic Waste",
+     "share_of_revenue_pct": null,
+     "note": "Other operating income Rs 324.20 lakh (FY26)"
+    },
+    {
+     "name": "Solar power",
+     "share_of_revenue_pct": null,
+     "note": "Generated 17,00,056 KWH in FY2026, all captively consumed"
+    },
+    {
      "name": "Plastic Scrap",
      "share_of_revenue_pct": null,
-     "note": "Other operating income Rs 324.20 lakhs in FY2026"
+     "note": "Other operating income of Rs 324.20 lakhs in FY2026"
     },
     {
      "name": "PP Woven Fabric",
      "share_of_revenue_pct": null,
-     "note": "Sold to related parties"
+     "note": ""
     },
     {
      "name": "Sewing Yarn",
      "share_of_revenue_pct": null,
-     "note": "Sold to related parties"
+     "note": ""
     },
     {
      "name": "PP Strips / Yarn / Granules",
      "share_of_revenue_pct": null,
-     "note": "Sold to related parties"
+     "note": ""
     }
    ],
    "customers": [
@@ -89,11 +94,15 @@
     "Food processing industry",
     "Pharmaceuticals industry",
     "Construction industry",
-    "TNEB Grid",
-    "M/s. Lankaspin Private Limited, Sri Lanka",
+    "Export customers (FIBC division)",
+    "Domestic customers",
+    "M/s. Lankaspin Private Limited, Sri Lanka (associate)",
+    "M/s. Polyspin Private Limited",
     "M/s. Chola Packaging Private Limited",
     "M/s. Ganesh Agro Pack Private Limited",
-    "M/s. Energyspin Private Limited"
+    "M/s. Energyspin Private Limited",
+    "TNEB (Tamil Nadu Electricity Board)",
+    "M/s. Lankaspin Private Limited, Sri Lanka"
    ],
    "geographies": [
     {
@@ -113,15 +122,19 @@
      "share_pct": null
     },
     {
-     "name": "Sri Lanka",
-     "share_pct": null
-    },
-    {
      "name": "Export",
      "share_pct": null
     },
     {
      "name": "Domestic",
+     "share_pct": null
+    },
+    {
+     "name": "Tamil Nadu, India",
+     "share_pct": null
+    },
+    {
+     "name": "Sri Lanka",
      "share_pct": null
     },
     {
@@ -132,14 +145,10 @@
    "plants": [
     {
      "location": "Rajapalayam",
-     "capacity": "Installed 6 Nos. of Nova 62 Circular Looms at a cost of Rs.1.22 Crore replacing 6 old looms; 1.304 MW (1304 kWp) Roof Top Solar Power Plant generated 17,00,056 units for captive consumption"
+     "capacity": "Not specified; 6 Nova 62 Circular Looms installed at cost of Rs.1.22 Crore replacing 6 old looms; 1.304 MW Roof Top Solar Power Plant generated 17,00,056 units for captive consumption"
     },
     {
-     "location": "Unit - I, No.1, Railway Feeder Road, Cholapuram South - 626 139, Rajapalayam (Via), Virudhunagar District, Tamilnadu",
-     "capacity": ""
-    },
-    {
-     "location": "Unit - II",
+     "location": "No.1, Railway Feeder Road, Cholapuram South - 626 139, Rajapalayam (Via), Virudhunagar District, Tamilnadu",
      "capacity": ""
     },
     {
@@ -147,11 +156,11 @@
      "capacity": ""
     },
     {
-     "location": "Unit - III, 6/206 B, Indira Colony North Street, Cholapuram South - 626 139, Rajapalayam (via), Virudhunagar District, Tamilnadu",
+     "location": "Unit - III, 6/206 B, Indira Colony North Street, Cholapuram South - 626 139, Rajapalayam (Via), Virudhunagar District, Tamilnadu",
      "capacity": ""
     },
     {
-     "location": "Windmill Unit (250 KW), NH Road, Ambalavanapuram, Avarikulam - 627 133, Tirunelveli District",
+     "location": "Windmill Unit (250 KW), NH Road, Ambalavanapuram, Avarikulam - 627 133, Tirunelveli District, Tamilnadu",
      "capacity": "250 KW"
     },
     {
@@ -159,7 +168,11 @@
      "capacity": "10,800 MTS per annum"
     },
     {
-     "location": "",
+     "location": "NH Road, Ambalavanapuram, Avarikulam Post - 627 133, Tirunelveli District",
+     "capacity": "Wind Mill: 250 KW installed capacity; Roof top Solar Power plant (capacity not specified)"
+    },
+    {
+     "location": "Not specified in text",
      "capacity": "1304 KW"
     },
     {
@@ -180,8 +193,9 @@
     "Fabric / Knitted Fabric / FIBC Bag",
     "Laminated Woven Fabric",
     "Packaging Materials",
-    "Stitching Machines",
-    "Air Conditioner"
+    "Water",
+    "Air Conditioner",
+    "Stitching Machine"
    ],
    "end_markets": [
     "Chemicals",
@@ -189,12 +203,16 @@
     "Food processing",
     "Pharmaceuticals",
     "Construction",
+    "FIBC Bags export (100% EOU)",
+    "Domestic packaging",
+    "Power generation",
     "Export (100% E.O.U)",
     "Domestic"
    ],
    "brands_or_certifications": [
     "UN-certified FIBCs",
     "Anti-static FIBCs",
+    "100% EOU (Export Oriented Unit)",
     "100% EOU"
    ]
   },
@@ -205,24 +223,24 @@
     "Evaluation of uncertain tax positions",
     "Recoverability of indirect tax receivables",
     "Assessment of the Company's litigations and related disclosure of contingent liabilities",
-    "Management's assessment of litigations and related disclosures relating to contingent liabilities in the Standalone Financial Statements",
-    "Recoverability of Indirect tax receivables (Rs. 26.73 Lakhs)",
+    "Evaluation of management's assessment of litigations and related disclosures relating to contingent liabilities in the Standalone Financial Statements",
     "Assessment of the Group's litigations and related disclosure of contingent liabilities"
    ],
    "qualifications_or_emphasis": [
     "Emphasis of Matter: Status of confirmation of balance of Trade Debtors, Trade Creditors and other Parties (Note No.33.8)",
-    "Emphasis of Matter: Confirmation of balance of Trade Debtors, Trade Creditors and Other Parties (Note No. 35.6)"
+    "No qualifications or adverse remarks reported",
+    "Emphasis of Matter: Confirmation of balance of Trade Debtors, Trade Creditors and Other Parties (Note 35.6)"
    ]
   },
   "governance": {
    "director_changes": [
     "Shri R. Ramji, Managing Director & CEO (Upto May 2, 2026)",
-    "Smt. Durga Ramji appointed as Managing Director from May 29, 2026",
-    "Smt. Shwetha Ramji appointed as Additional Director from May 29, 2026",
+    "Smt. Durga Ramji, Managing Director (From May 29, 2026)",
+    "Smt. Shwetha Ramji (From May 29, 2026)",
     "Shri R. Ramji (DIN: 00109393) ceased to be Managing Director due to demise on May 3, 2026",
     "Smt. Durga Ramji (DIN: 00109397) appointed as Managing Director for 3 years w.e.f. May 29, 2026",
     "Smt. Shwetha Ramji (DIN: 07702567) appointed as Additional Director w.e.f. May 29, 2026",
-    "Shri S.R. Subramanian (DIN: 00122141) retires by rotation and is eligible for re-appointment",
+    "Shri S.R. Subramanian (DIN: 00122141) retires by rotation at ensuing AGM and is eligible for re-appointment",
     "Shri R. Ramji, Managing Director demised on May 3, 2026",
     "Smt. Durga Ramji appointed as Managing Director with effect from May 29, 2026 subject to approval of members at ensuing AGM",
     "Shri S. Pasupathy appointed as President - Marketing & Advisor with effect from March 16, 2026",
@@ -244,6 +262,18 @@
     {
      "name": "M/s. Polyspin Private Limited",
      "pct": 6.51
+    },
+    {
+     "name": "Smt. R. Sunethra",
+     "pct": 3.19
+    },
+    {
+     "name": "Shri S.R. Subramanian",
+     "pct": 2.28
+    },
+    {
+     "name": "M/s. Cholapackaging Private Limited",
+     "pct": 2.21
     }
    ]
   },
@@ -259,7 +289,35 @@
     },
     {
      "name": "Smt. Shwetha Ramji",
-     "role": "Additional Director (From May 29, 2026)"
+     "role": "Director (From May 29, 2026)"
+    },
+    {
+     "name": "Shri S.R. Subramanian",
+     "role": "Director"
+    },
+    {
+     "name": "Shri S.R. Venkatanarayana Raja",
+     "role": "Director"
+    },
+    {
+     "name": "Shri V.S. Jagdish",
+     "role": "Director"
+    },
+    {
+     "name": "Shri R. Sundaram",
+     "role": "Director"
+    },
+    {
+     "name": "Shri S.V. Ravi",
+     "role": "Director"
+    },
+    {
+     "name": "Shri Rajesh Devarajan",
+     "role": "Director"
+    },
+    {
+     "name": "Shri A. Emarajan",
+     "role": "Company Secretary"
     },
     {
      "name": "Shri B. Ponram",
@@ -271,39 +329,27 @@
     },
     {
      "name": "Shri A. Emarajan",
-     "role": "Company Secretary"
-    },
-    {
-     "name": "Shri A. Emarajan",
      "role": "Company Secretary & Compliance Officer"
     },
     {
      "name": "Smt. Durga Ramji",
-     "role": "Managing Director (appointed w.e.f. May 29, 2026)"
-    },
-    {
-     "name": "Shri S.V. Ravi",
-     "role": "Director"
-    },
-    {
-     "name": "Shri S.R. Subramanian",
-     "role": "Director"
+     "role": "Managing Director (w.e.f. May 29, 2026)"
     },
     {
      "name": "Shri S.R. Venkatanarayana Raja",
-     "role": "Director"
+     "role": "Independent Director"
     },
     {
      "name": "Shri R. Sundaram",
-     "role": "Director"
+     "role": "Independent Director"
     },
     {
      "name": "Shri V.S. Jagdish",
-     "role": "Director"
+     "role": "Independent Director"
     },
     {
      "name": "Shri Rajesh Devarajan",
-     "role": "Director"
+     "role": "Independent Director"
     },
     {
      "name": "Smt. Shwetha Ramji",
@@ -315,7 +361,7 @@
     },
     {
      "name": "Shri S. Pasupathy",
-     "role": "President - Marketing & Advisor (appointed w.e.f. March 16, 2026)"
+     "role": "President - Marketing & Advisor (w.e.f. March 16, 2026)"
     },
     {
      "name": "Shri R. Ramji",
@@ -323,27 +369,11 @@
     },
     {
      "name": "Smt. Durga Ramji",
-     "role": "Managing Director (as per certification dated May 29, 2026)"
+     "role": "Managing Director"
     },
     {
      "name": "Smt. Shwetha Ramji",
      "role": "Vice President (Operations)"
-    },
-    {
-     "name": "Shri R. Subramanian",
-     "role": "Vice President (Operations)"
-    },
-    {
-     "name": "Shri K. Samidurai",
-     "role": "Manager (Accounts)"
-    },
-    {
-     "name": "Shri A. Muralitharan",
-     "role": "Deputy Chief Financial Officer"
-    },
-    {
-     "name": "Shri R. Murugesan",
-     "role": "Manager - Production"
     },
     {
      "name": "DURGA RAMJI",
@@ -362,16 +392,12 @@
      "role": "Company Secretary"
     },
     {
-     "name": "DURGA RAMJI",
-     "role": "Managing Director (DIN: 00109397)"
-    },
-    {
-     "name": "S.V. RAVI",
-     "role": "Director (DIN: 00121742)"
-    },
-    {
      "name": "Shri R. Ramji",
      "role": "Managing Director and CEO"
+    },
+    {
+     "name": "Smt. Swetha Ramji",
+     "role": "Vice President - Operations"
     },
     {
      "name": "Shri V. S. Jagdish",
@@ -380,6 +406,22 @@
     {
      "name": "Smt. Durga Ramji",
      "role": "Director"
+    },
+    {
+     "name": "Durga Ramji",
+     "role": "Managing Director (DIN: 00109397)"
+    },
+    {
+     "name": "S.V. Ravi",
+     "role": "Director (DIN: 00121742)"
+    },
+    {
+     "name": "S. Seenivasa Varathan",
+     "role": "Chief Financial Officer"
+    },
+    {
+     "name": "A. Emarajan",
+     "role": "Company Secretary"
     },
     {
      "name": "Smt. Shwetha Ramji",
@@ -392,79 +434,71 @@
     {
      "name": "Shri R. Ramji",
      "role": "Managing Director & CEO"
-    },
-    {
-     "name": "Smt. Swetha Ramji",
-     "role": "Vice President - Operations"
-    },
-    {
-     "name": "Smt. Durga Ramji",
-     "role": "Managing Director"
     }
    ],
    "employees": 2080
   },
   "other_notable": [
    "41st Annual General Meeting scheduled for August 21, 2026 at 11:00 A.M. through Video Conferencing (VC) or Other Audio Visual Means (OAVM)",
+   "Cut-off date for voting eligibility: August 14, 2026",
    "Remote e-voting period: August 18, 2026 (9:00 A.M.) to August 20, 2026 (5:00 P.M.)",
-   "Cut-off date for voting: August 14, 2026",
-   "Smt. Durga Ramji appointed as Managing Director for 3 years from May 29, 2026 at remuneration equivalent to 5% of net profits, with minimum remuneration of Rs. 204 Lakhs per annum",
-   "Shri S.R. Subramanian (DIN: 00122141) retires by rotation and is eligible for re-appointment",
-   "Unclaimed dividends for FY 2018-19 (12%) due for transfer to IEPF by September 10, 2026",
-   "Registrar & Transfer Agent: M/s. Integrated Registry Management Services Private Limited, Chennai",
-   "E-voting facility provided by National Securities Depository Limited (NSDL)",
-   "Secretarial Auditor: Shri B. Subramanian, Practising Company Secretary",
+   "Scrutinizer for e-voting: Mr. B. Subramanian (Membership No. FCS 2152)",
+   "Registrar & Transfer Agent: M/s. Integrated Registry Management Services Private Limited",
    "Bankers: State Bank of India, Axis Bank Limited",
-   "CSR expenditure incurred: Rs. 6,13,500 against requirement of Rs. 4,33,814 for FY 2025-26; excess of Rs. 1,79,686 available for set off",
-   "Consolidated net profit after tax: Rs. 555.62 Lakhs (FY26) vs Rs. 410.22 Lakhs (FY25)",
-   "Consolidated Total Comprehensive Income: Rs. 550.20 Lakhs (FY26) vs Rs. 463.41 Lakhs (FY25)",
-   "Secretarial Auditor: Mr. B. Subramanian (CP No. 2275) appointed for 5 consecutive years from FY 2025-26",
+   "Secretarial Auditor: Shri B. Subramanian, Practising Company Secretary",
+   "Unclaimed dividend transfer to IEPF details provided for FY 2019-2022",
+   "SEBI mandate for dematerialization of shares effective April 1, 2019",
+   "Smt. Durga Ramji appointed as Managing Director for 3 years from May 29, 2026 at remuneration equivalent to 5% of net profits, with minimum of Rs. 204 Lakhs per annum in case of inadequate profits",
+   "Smt. Shwetha Ramji regularized as Director at AGM",
+   "CSR expenditure: Required Rs. 4,33,814; Actual spent Rs. 6,13,500; Excess Rs. 1,79,686 available for set off",
+   "Transfer to General Reserves: Rs. 1.50 Crores",
+   "Authorized Share Capital: Rs. 5,00,00,000 (1,00,00,000 equity shares of Rs. 5 each)",
+   "Paid-up Share Capital: Rs. 5 Crores (1,00,00,000 equity shares of Rs. 5 each)",
+   "Book Value per share: Rs. 59.43 as on 31.03.2026",
+   "Other Equity: Rs. 5,442.46 Lakhs as on 31.03.2026",
+   "Gross Block of Fixed Assets: Rs. 8,657.04 Lakhs as on 31.03.2026",
+   "Consolidated Net Profit after tax: Rs. 555.62 Lakhs for FY 2025-26",
+   "Consolidated Total Comprehensive Income: Rs. 550.20 Lakhs for FY 2025-26",
+   "Secretarial Auditor: Mr. B. Subramanian (CP No. 2275) appointed for 5 years from FY 2025-26",
    "Internal Auditor: Shri P. Ramadoss, FCA (MRN 201506)",
-   "Cost Audit not applicable for FY 2025-26",
-   "Company has complied with applicable Secretarial Standards",
-   "Audit Committee has four members, three of whom are Independent Directors",
-   "No loans, guarantees given or investments made in bodies corporate during the year",
-   "Company has constituted Internal Complaints Committee (ICC) under Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013. No complaints received during the year.",
-   "Company has not accepted any fixed deposits from the public during the year.",
-   "Vigil Mechanism / Whistle Blower Policy established and available on company website.",
-   "Risk Management Policy implemented; Internal Risk Management Committee formed. No element of risk threatening existence identified.",
-   "No material changes and commitments affecting financial position between end of financial year 2025-26 and date of report.",
-   "Unclaimed dividend of Rs. 2,66,196 for FY 2017-18 transferred to IEPF on 22.08.2025; 25,500 equity shares transferred to IEPF on 12.09.2025. Unclaimed dividend for FY 2018-19 to be transferred on or before 11.09.2026.",
-   "Total fees paid to Statutory Auditors: Rs. 2,36,000/-.",
-   "Credit Rating: CARE BB+; Stable for Long Term Bank Facilities (Rs. 13.50 Crores), CARE A4+ for Short Term Bank Facilities (Rs. 99 Crores).",
-   "Shares listed on BSE Limited. 91.73% shares in demat form as on 31.03.2026.",
-   "ISIN: INE914G01029",
-   "Registrar: M/s. Integrated Registry Management Services Private Limited, Chennai.",
+   "Cost Audit: Not applicable as Government has not notified products for Cost Audit",
+   "No loans, guarantees or investments made in bodies corporate during the year",
+   "Company website: www.polyspin.org",
+   "Unclaimed dividend of Rs. 2,66,196 for FY 2017-18 transferred to IEPF on 22.08.2025",
+   "25,500 Equity shares transferred to IEPF on 12.09.2025",
+   "Unclaimed dividend for FY 2018-19 to be transferred to IEPF on or before 11.09.2026",
+   "Total fees paid to Statutory Auditors: Rs. 2,36,000",
+   "No complaints received on sexual harassment during the year",
+   "No public deposits accepted during the year",
+   "No materially significant related party transactions",
+   "Vigil Mechanism / Whistle Blower Policy established",
+   "Risk Management Policy adopted and reviewed by Audit Committee and Board",
+   "Code of Conduct for Directors and Senior Management in place",
+   "Insider Trading Code implemented",
+   "Credit Rating revised by CARE on July 18, 2025",
+   "91.73% shares in demat form as on 31.03.2026",
+   "Shares listed on BSE Limited",
+   "Annual General Meeting scheduled for August 21, 2026 at 11:00 AM through Video Conference",
    "CSR obligation for FY 2025-26: Rs. 4.34 Lakhs; Actual spent: Rs. 6.14 Lakhs; Excess spent: Rs. 1.80 Lakhs available for set off",
-   "Unclaimed Suspense Account: 1,19,940 shares belonging to 242 shareholders as on 31-03-2026",
-   "Code of Conduct compliance affirmed by all Directors and Senior Management Personnel for year ended 31st March 2026",
-   "Corporate Governance compliance certified by Practicing Company Secretary B. Subramanian",
-   "Secretarial Audit conducted by B. Subramanian, Practicing Company Secretary (C.P.No.2275)",
-   "Certificate of Non-Disqualification of Directors issued by B. Subramanian confirming none of the Directors debarred or disqualified",
    "Foreign Exchange Earnings 2025-26: Rs. 21,035.08 Lakhs; Outgo: Rs. 9,385.09 Lakhs",
-   "Energy conservation measures: LED lights replacement, Energy Efficient Motors (IE2/IE3) installation, VFD installation for Looms",
-   "Annual energy savings: 18,480 Kwh (Rs. 1.76 Lakhs), 9,672 Kwh (Rs. 0.92 Lakhs), 5,150 Kwh (Rs. 0.49 Lakhs)",
-   "Technology absorption efforts: Nil; R&D expenditure: Nil",
-   "Median employee remuneration: Rs. 1,01,341 with 4% increase; Average salary increase for non-managerial: 5%; Managerial remuneration increase: 2%",
+   "Energy conservation measures: LED lights replacement (154 lights), Energy Efficient Motors (26 nos), VFD installation for Looms (10 nos) with annual savings of Rs. 3.17 Lakhs",
+   "No material related party transactions at arm's length basis during the year",
+   "Secretarial Audit confirms compliance with statutory provisions and proper Board processes",
+   "Certificate of Non-Disqualification of Directors confirms none debarred or disqualified",
+   "Code of Conduct compliance affirmed by all Directors and Senior Management Personnel",
+   "Unclaimed Suspense Account: 1,19,940 shares belonging to 242 shareholders as on 31-03-2026",
    "Company has not recommended any dividend for the financial year 2025-2026",
-   "Company has used accounting software with audit trail (edit log) facility operating throughout the year",
-   "No fraud noticed or reported during the year",
+   "Accounting software has audit trail (edit log) facility operating throughout the year for all relevant transactions",
+   "No material fraud noticed or reported during the year",
    "No whistle-blower complaints received during the year",
    "Company has not incurred cash losses during the financial year",
-   "Internal financial controls over financial reporting were operating effectively as at 31st March 2026",
-   "Functional and presentational currency: Indian Rupee (INR)",
-   "Amounts rounded off to the nearest rupees in lakhs as per Schedule III requirements",
-   "Operating cycle deemed as twelve months for Current/Non-Current classification",
-   "Power generated from windmill under wheeling and banking arrangement with TANGEDCO consumed at factories, not recognized as revenue",
-   "Power generated from solar power plant transferred to grid and adjusted by TANGEDCO in monthly power bill, not recognized as revenue",
-   "Investment in Associate (Lankaspin Private Limited, Sri Lanka) carried at cost",
-   "Company has transitioned to concessional Rate of Taxation u/s 115 BAA, MAT not applicable",
-   "No investment property as on Balance Sheet date",
-   "No non-current assets classified as held for sale",
-   "Recent accounting pronouncements (Ind AS 1, 101, 7, 12, 21 amendments) evaluated and applied where applicable, no impact on standalone financial statements",
-   "No dividend declared for FY 2025-26; Board wishes to conserve resources for future expansion",
-   "CSR obligation not applicable for FY 2025-26",
-   "No loans/advances to promoters, directors, KMPs or related parties"
+   "Cost records maintenance not specified by Central Government under section 148 of Companies Act, 2013",
+   "No proceedings initiated or pending for benami property under Benami Transactions (Prohibition) Act, 1988",
+   "No default in repayment of loans or borrowings or interest to any financial institution or bank",
+   "Company not declared as wilful defaulter by any bank or financial institution",
+   "Term loans not utilized for purposes other than those for which they were obtained",
+   "No funds advanced/loaned/invested to intermediaries or received from funding parties with understanding for lending/investing on behalf of ultimate beneficiaries",
+   "Functional and presentational currency: Indian Rupee (INR)"
   ],
   "outlook": [
    {
@@ -474,6 +508,10 @@
    {
     "statement": "It is expected that the sale volume will increase by 5% for the next financial year and the increase in the profit considerably, subject to the market conditions and other unforeseen circumstances.",
     "period": "Next financial year"
+   },
+   {
+    "statement": "The Board of Directors wish to conserve the resources for future expansion and growth of the Company.",
+    "period": "FY2026"
    },
    {
     "statement": "The Board of Directors wish to conserve resources for future expansion and growth of the Company. Hence, your Directors have decided not to declare any dividend for the financial year ended 31st March, 2026.",
@@ -502,22 +540,27 @@
    "Change in regulation or legislation may derail production strategy",
    "Inefficient operational practices could influence production cost and affect competitive position",
    "Currency market volatilities may impact margins",
-   "forex and interest rate",
+   "Forex and interest rate risks identified by Risk Management Committee",
+   "No element of risk identified which may threaten the existence and development of the Company",
    "Uncertain tax positions including matters under dispute involving significant judgement to determine possible outcome",
    "Recoverability of indirect tax receivables (withholding tax, GST and CESAT appeal Duty of Rs. 26.73 lakhs) pending adjudication",
    "Litigations and related disclosure of contingent liabilities where management judgement is required to assess probability of material outflow of economic resources",
-   "Litigations and contingent liabilities related to Central Excise duties",
-   "Disputed statutory dues pending at various forums",
-   "Material uncertain tax positions under dispute involving significant judgement",
-   "Recoverability of indirect tax receivables (withholding tax, GST, CESAT appeal duty) of Rs. 26.73 Lakhs pending adjudication",
-   "Litigations and contingent liabilities requiring management judgement and legal advice",
+   "Litigations and contingent liabilities related to Central Excise duties pending at various forums",
+   "Assessment of probability of material outflow considered remote by management for certain matters not disclosed as contingent liabilities",
    "Foreign currency exchange rate fluctuation risk",
    "Interest rate risk on floating rate borrowings",
    "Credit risk from trade receivables",
    "Liquidity risk",
+   "Contingent liabilities: Unexpired Letter of Credit Rs 2,588.65 lakh; Excise and customs duty challenge Rs 484.03 lakh plus interest and penalty",
+   "Uncertain tax positions involving significant judgement",
+   "Recoverability of indirect tax receivables (withholding tax, GST, CESAT appeal duty of Rs. 26.73 Lakhs)",
+   "Litigations and contingent liabilities requiring management judgement",
+   "Market Risk (foreign currency exchange rates and interest rates)",
+   "Credit Risk (trade receivables, deposits with banks)",
+   "Liquidity Risk (meeting cash and collateral obligations)",
    "Levy of duty of excise and customs aggregating to Rs. 484.03 Lakhs plus interest and penalty challenged by the company",
    "Impact of new labour codes (Code on Wages, Industrial Relations Code, Code on Social Security, Occupational Safety, Health and Working Conditions Code) effective 1st April 2026",
-   "Dependence on related party transactions for significant portion of sales and purchases",
+   "Dependence on related party transactions for significant purchases and sales",
    "Outstanding dues to Micro, Small and Medium Enterprises (Rs. 262.85 Lakhs as at 31st March 2026)"
   ],
   "subsidiaries": [
@@ -537,9 +580,14 @@
     "business": "Associate Company in Sri Lanka"
    },
    {
-    "name": "Associate (unnamed)",
+    "name": "M/s. Lankaspin Private Limited",
     "holding_pct": null,
-    "business": "Located outside India; total assets Rs. 3,611.55 Lakhs; total revenues Rs. 6,375.32 Lakhs; net profit after tax Rs. 459.42 Lakhs"
+    "business": "Associate company in Sri Lanka"
+   },
+   {
+    "name": "One associate (name not specified)",
+    "holding_pct": null,
+    "business": "Located outside India, total assets Rs. 3,611.55 Lakhs, total revenues Rs. 6,375.32 Lakhs, net profit after tax Rs. 459.42 Lakhs for FY2026"
    },
    {
     "name": "Lankaspin Private Limited",
@@ -554,19 +602,19 @@
    {
     "name": "Lankaspin Private Limited",
     "holding_pct": null,
-    "business": "Related party in Sri Lanka engaged in purchase of PP Woven Fabric, Sewing Yarn, and Assets; also pays Dividend"
+    "business": "Related party in Sri Lanka engaged in purchase/sale of PP Woven Fabric, Sewing Yarn, Assets, and Dividend receipt"
    }
   ],
   "borrowings": [
    {
     "lender_or_type": "Long Term Loan",
     "amount_cr": 21.8345,
-    "note": "As on 31st March 2026"
+    "note": "As on 31.03.2026"
    },
    {
     "lender_or_type": "Current Maturities of Long Term Borrowings",
     "amount_cr": 6.6351,
-    "note": "As on 31st March 2026"
+    "note": "As on 31.03.2026"
    },
    {
     "lender_or_type": "Long Term Bank Facilities",
@@ -581,37 +629,97 @@
    {
     "lender_or_type": "Long Term Borrowings",
     "amount_cr": 21.8345,
-    "note": "Non-current borrowings as at 31.03.2026"
+    "note": "As at 31.03.2026"
    },
    {
-    "lender_or_type": "Short Term Borrowings",
+    "lender_or_type": "Short Term Borrowings (Current)",
     "amount_cr": 49.0394,
-    "note": "Current borrowings as at 31.03.2026"
+    "note": "As at 31.03.2026"
+   },
+   {
+    "lender_or_type": "Axis Bank Limited - ECLGS Term Loan",
+    "amount_cr": 2.12,
+    "note": "Secured; repayable in 24 monthly installments from April 2026"
+   },
+   {
+    "lender_or_type": "Axis Bank Limited - Rupee Term Loan",
+    "amount_cr": 2.11,
+    "note": "Secured; includes Solar Power (Rs 233 lakh), Sulzer Loom Spares (Rs 38 lakh), Reimbursement of Machinery (Rs 54 lakh); repayable in 34 monthly installments from April 2026"
+   },
+   {
+    "lender_or_type": "Axis Bank Limited - Advance Against Term Deposits",
+    "amount_cr": 0.0,
+    "note": "Secured; nil balance as at 31.03.2026"
+   },
+   {
+    "lender_or_type": "Hire Purchase Loan",
+    "amount_cr": 0.51,
+    "note": "Secured by hypothecation of specified vehicles; multiple facilities with 17-39 monthly installments from April 2026"
+   },
+   {
+    "lender_or_type": "Asset Backed Loan (ABL)",
+    "amount_cr": 1.8,
+    "note": "Secured by hypothecation of personal property of Managing Director; repayable in 38 monthly installments from April 2026"
+   },
+   {
+    "lender_or_type": "Loan from Director (Shri R. Ramji)",
+    "amount_cr": 0.64,
+    "note": "Secured by personal guarantee; repayable in 20 monthly installments from April 2026"
+   },
+   {
+    "lender_or_type": "State Bank of India - Working Capital Term Loan (ECLGS)",
+    "amount_cr": 14.67,
+    "note": "Secured; repayment commences January 2027, 36 monthly installments"
+   },
+   {
+    "lender_or_type": "Axis Bank Limited - Export Credit Facilities (FBP/FBD/EBRD/PCFC)",
+    "amount_cr": 5.03,
+    "note": "Secured; current borrowing"
+   },
+   {
+    "lender_or_type": "Axis Bank Limited - Open Cash Credit",
+    "amount_cr": 0.18,
+    "note": "Secured; current borrowing"
+   },
+   {
+    "lender_or_type": "State Bank of India - Packing Credit",
+    "amount_cr": 16.95,
+    "note": "Secured; current borrowing"
+   },
+   {
+    "lender_or_type": "State Bank of India - FDBP",
+    "amount_cr": 20.25,
+    "note": "Secured; current borrowing"
+   },
+   {
+    "lender_or_type": "Current Liability for Long Term Debt",
+    "amount_cr": 6.64,
+    "note": "Current portion of non-current borrowings"
    },
    {
     "lender_or_type": "ECGS Working Capital Term Loan",
     "amount_cr": null,
-    "note": "Guaranteed by Govt of India to manage tariff-induced working capital shortages"
+    "note": "Guaranteed by Government of India to manage tariff-induced working capital shortages"
    },
    {
-    "lender_or_type": "Non-Current Borrowings",
+    "lender_or_type": "Non-current borrowings",
     "amount_cr": 21.8345,
     "note": "As at 31.03.2026"
    },
    {
-    "lender_or_type": "Current Borrowings",
+    "lender_or_type": "Current borrowings",
     "amount_cr": 49.0394,
     "note": "As at 31.03.2026"
    },
    {
     "lender_or_type": "Axis Bank Limited - ECLGS Term Loan",
     "amount_cr": 2.115,
-    "note": "Balance repayable in 24 monthly installments from April 2026"
+    "note": "Balance repayable in 24 equated monthly installments starting April 2026"
    },
    {
     "lender_or_type": "Axis Bank Limited - Rupee Term Loan",
     "amount_cr": 2.1083,
-    "note": "Includes Solar Power, Sulzer Loom Spares, Reimbursement of Machinery; repayable in 34 monthly installments from April 2026"
+    "note": "Includes Solar Power (Rs 233L), Sulzer Loom Spares (Rs 38L), Reimbursement of Machinery (Rs 54L); repayable in 34 EMIs starting April 2026"
    },
    {
     "lender_or_type": "Axis Bank Limited - Advance Against Term Deposits",
@@ -621,42 +729,42 @@
    {
     "lender_or_type": "Hire Purchase Loan",
     "amount_cr": 0.5093,
-    "note": "Secured by hypothecation of specified vehicles; multiple facilities with 17-39 monthly installments from April 2026"
+    "note": "Secured by hypothecation of specified vehicles; 7 facilities with varying tenures"
    },
    {
     "lender_or_type": "Asset Backed Loan (ABL)",
     "amount_cr": 1.7992,
-    "note": "Secured by hypothecation of personal property of Managing Director; repayable in 38 monthly installments from April 2026"
+    "note": "Secured by hypothecation of personal property of Managing Director; repayable in 38 EMIs starting April 2026"
    },
    {
     "lender_or_type": "Loan from Director",
     "amount_cr": 0.636,
-    "note": "Repayable in 20 monthly installments from April 2026"
+    "note": "Repayable in 20 EMIs starting April 2026"
    },
    {
     "lender_or_type": "Working Capital T/L SBI-ECLGS",
     "amount_cr": 14.6667,
-    "note": "Repayment commences January 2027, 36 monthly installments"
+    "note": "Repayment commences January 2027, repayable in 36 EMIs"
    },
    {
     "lender_or_type": "Axis Bank Limited - Export Credit Facilities (FBP/FBD/EBRD/PCFC)",
     "amount_cr": 5.03,
-    "note": "Current borrowings"
+    "note": "Current borrowing"
    },
    {
     "lender_or_type": "Axis Bank Limited - Open Cash Credit",
     "amount_cr": 0.1762,
-    "note": "Current borrowings"
+    "note": "Current borrowing"
    },
    {
     "lender_or_type": "State Bank of India - Packing Credit",
     "amount_cr": 16.9522,
-    "note": "Current borrowings"
+    "note": "Current borrowing"
    },
    {
     "lender_or_type": "State Bank of India - FDBP",
     "amount_cr": 20.246,
-    "note": "Current borrowings"
+    "note": "Current borrowing"
    },
    {
     "lender_or_type": "Current Liability for Long Term Debt",
@@ -671,19 +779,76 @@
   ],
   "litigation": [
    "No significant and material orders have been passed by the Regulators or Courts or Tribunals, which would impact the going concern status of the Company",
-   "Material uncertain tax positions under dispute",
-   "Indirect tax matters (withholding tax, GST and CESAT appeal Duty of Rs. 26.73 lakhs) pending adjudication",
-   "Various litigations requiring assessment of contingent liabilities",
-   "Central Excise Duty disputes for periods June 2008 to March 2017 pending at various forums including Commissioner of Central Excise, Madurai/Trichy and Assistant Commissioner of Central Excise, Rajapalayam",
-   "Indirect tax receivables (withholding tax, GST, CESAT appeal duty) of Rs. 26.73 Lakhs pending adjudication",
-   "Various litigations requiring contingent liability assessment (Note No. 35.1(ii))",
+   "Uncertain tax positions including matters under dispute",
+   "Indirect tax matters: withholding tax, GST and CESAT appeal Duty of Rs. 26.73 lakhs pending adjudication",
+   "Various litigations relating to relevant laws and regulations as per Note No. 33.3",
+   "Central Excise Duty disputes pending at various forums (Commissioner of Central Excise, Assistant Commissioner of Central Excise) for periods ranging from June 2008 to March 2017, total disputed amount Rs. 484.03 lakhs with pre-deposit of Rs. 26.71 lakhs",
+   "Excise and customs duty challenge aggregating Rs 484.03 lakh plus interest and penalty on wrong calculation of SION Norms for UV Master Batches (Imported) and LLDPE Granules for FIBC Bags meant for export (100% EOU); matter remanded back to original adjudicating authority",
+   "Pending litigations with uncertain tax positions",
+   "Indirect tax matters (withholding tax, GST, CESAT appeal duty of Rs. 26.73 Lakhs)",
+   "Contingent liabilities not provided for (Note 35.1(ii))",
    "The Company has challenged the levy of duty of excise and customs aggregating to Rs. 484.03 Lakhs plus interest and penalty (Previous Year Rs. 487.72 Lakhs plus interest and penalty) on wrong calculation of SION Norms for the consumption of UV Master Batches (Imported) and LLDPE granules for production of FIBC Bags meant for export (100% E.O.U) and the same is pending before the appropriate jurisdictional authorities. The Matter is remanded back to the original adjudicating authority to consider the submission of assesse and department afresh."
   ],
   "related_party": [
    {
     "party": "Related Parties",
-    "nature": "Transactions with related parties are in the ordinary course of business and on arm's length basis",
+    "nature": "Transactions in the ordinary course of business and on arm's length basis",
     "amount_cr": null
+   },
+   {
+    "party": "M/s. Polyspin Private Limited",
+    "nature": "Processing charges paid, factory rent paid, purchase of stitching machines, sale of assets, trade receivables, trade payables",
+    "amount_cr": 13.31
+   },
+   {
+    "party": "M/s. Chola Packaging Private Limited",
+    "nature": "Processing charges paid, sale of PP strips/yarn/granules, purchase of fabric/knitted fabric/FIBC bag, sale of sewing yarn, trade payables",
+    "amount_cr": 2.6
+   },
+   {
+    "party": "M/s. Energyspin Private Limited",
+    "nature": "Processing charges paid, purchase of air conditioner, purchase of fabric/knitted fabric/FIBC bag, trade payables",
+    "amount_cr": 2.34
+   },
+   {
+    "party": "M/s. Ganesh Agro Pack Private Limited",
+    "nature": "Processing charges paid, sale of PP strips/yarn/granules, purchase of laminated woven fabric, purchase of packaging materials, trade receivables",
+    "amount_cr": 1.8
+   },
+   {
+    "party": "M/s. Lankaspin Private Limited, Sri Lanka",
+    "nature": "Sale of PP woven fabric, sale of sewing yarn, assets sold, dividend received, purchase of fabric/knitted fabric/FIBC bag, trade receivables",
+    "amount_cr": 0.71
+   },
+   {
+    "party": "Shri R. Ramji (Managing Director & CEO)",
+    "nature": "Remuneration, office rent paid, interest paid, loan from director",
+    "amount_cr": 3.06
+   },
+   {
+    "party": "Shri B. Ponram (Chief Operating Officer)",
+    "nature": "Remuneration",
+    "amount_cr": 0.52
+   },
+   {
+    "party": "Smt. Swetha Ramji (Vice President - Operations)",
+    "nature": "Remuneration",
+    "amount_cr": 0.27
+   },
+   {
+    "party": "Shri S. Seenivasa Varathan (Chief Financial Officer)",
+    "nature": "Remuneration",
+    "amount_cr": 0.18
+   },
+   {
+    "party": "Shri A. Emarajan (Company Secretary)",
+    "nature": "Remuneration",
+    "amount_cr": 0.16
+   },
+   {
+    "party": "M/s. Ramji Investments Private Limited",
+    "nature": "Factory rent paid",
+    "amount_cr": 0.02
    },
    {
     "party": "M/s. Polyspin Private Limited",
@@ -707,8 +872,8 @@
    },
    {
     "party": "M/s. Chola Packaging Private Limited",
-    "nature": "Processing Charges Paid, Sale of PP Strips/Yarn/Granules, Sale of Sewing Yarn, Purchase of Fabric/Knitted Fabric/FIBC Bag, Purchase of Laminated Woven Fabric, Trade Receivables, Trade Payables",
-    "amount_cr": 5.29
+    "nature": "Processing Charges Paid, Sale of PP Strips/Yarn/Granules, Sale of Sewing Yarn, Purchase of Fabric/Knitted Fabric/FIBC Bag, Purchase of Laminated Woven Fabric",
+    "amount_cr": 5.27
    },
    {
     "party": "M/s. Energyspin Private Limited",
@@ -717,17 +882,17 @@
    },
    {
     "party": "M/s. Ganesh Agro Pack Private Limited",
-    "nature": "Processing Charges Paid, Sale of PP Strips/Yarn/Granules, Purchase of Laminated Woven Fabric, Trade Receivables",
-    "amount_cr": 1.66
+    "nature": "Processing Charges Paid, Sale of PP Strips/Yarn/Granules, Sale of Sewing Yarn, Purchase of Laminated Woven Fabric",
+    "amount_cr": 1.63
    },
    {
     "party": "M/s. Lankaspin Private Limited, Sri Lanka",
     "nature": "Sale of PP Woven Fabric, Sale of Sewing Yarn, Assets Sold, Dividend Received, Purchase of Fabric/Knitted Fabric/FIBC Bag, Trade Receivables",
-    "amount_cr": 1.34
+    "amount_cr": 0.94
    },
    {
     "party": "Shri R. Ramji",
-    "nature": "Remuneration, Interest Paid, Chennai Office Rent Paid",
+    "nature": "Remuneration, Chennai Office Rent Paid, Interest Paid",
     "amount_cr": 0.33
    },
    {
@@ -763,15 +928,15 @@
   ],
   "contingent_liabilities": [
    {
-    "nature": "Uncertain tax positions and disputes",
+    "nature": "Uncertain tax positions including matters under dispute",
     "amount_cr": null
    },
    {
-    "nature": "Indirect tax receivables (withholding tax, GST and CESAT appeal Duty)",
+    "nature": "Indirect tax receivables (withholding tax, GST and CESAT appeal Duty) pending adjudication",
     "amount_cr": 0.2673
    },
    {
-    "nature": "Litigations and contingent liabilities not provided for",
+    "nature": "Litigations relating to relevant laws and regulations",
     "amount_cr": null
    },
    {
@@ -779,17 +944,22 @@
     "amount_cr": 4.8403
    },
    {
-    "nature": "Uncertain tax positions and litigations (refer Note No. 35.1(ii))",
-    "amount_cr": null
-   },
-   {
     "nature": "Unexpired Letter of Credit",
     "amount_cr": 25.89
    },
    {
-    "nature": "Disputed levy of duty of excise and customs (including interest and penalty) on wrong calculation of SION Norms for UV Master Batches and LLDPE granules for FIBC Bags (100% E.O.U)",
+    "nature": "Excise and customs duty challenge (UV Master Batches and LLDPE Granules for FIBC export)",
+    "amount_cr": 4.84
+   },
+   {
+    "nature": "Uncertain tax positions and litigations (details in Note 35.1(ii))",
+    "amount_cr": null
+   },
+   {
+    "nature": "Levy of duty of excise and customs on wrong calculation of SION Norms for UV Master Batches and LLDPE granules for FIBC Bags (100% E.O.U)",
     "amount_cr": 4.84
    }
-  ]
+  ],
+  "dividend_per_share": 0
  }
 }

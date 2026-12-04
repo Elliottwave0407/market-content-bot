@@ -6,10 +6,10 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 320914,
  "chunks": 9,
- "chunks_ok": 8,
+ "chunks_ok": 9,
  "facts": {
   "business": {
-   "description": "Restile Ceramics Limited is engaged in the manufacturing of ceramic tiles with brands including Granamite, Mirrorstone, PeariRock, MarboGranit, Impacta, and Gripmax.",
+   "description": "Restile Ceramics Limited is engaged in the manufacturing of ceramic tiles under brands such as Granamite, Mirrorstone, PeariRock, MarboGranit, Impacta, and Gripmax.",
    "products": [
     {
      "name": "Granamite",
@@ -49,17 +49,21 @@
     {
      "name": "unpolished smooth tiles and Industrial Vitrified Tiles",
      "share_of_revenue_pct": null,
-     "note": "The Company operates in a single reportable segment \u2014 unpolished smooth tiles and Industrial Vitrified Tiles."
+     "note": "The Company operates in a single reportable segment"
     },
     {
-     "name": "Unglazed fully vitrified ceramic Tiles (traded goods)",
+     "name": "Unglazed fully vitrified ceramic Tiles (traded)",
      "share_of_revenue_pct": null,
-     "note": "Purchase of stock in trade Rs 448.33 lakhs in FY 2025-26"
+     "note": "Purchase of stock in trade Rs 448.33 lakhs in FY2025-26"
     }
    ],
    "plants": [
     {
      "location": "Malkapur Village, Hatnoora Mandal, Narsapur Taluk, Medak District-502296, Telangana",
+     "capacity": ""
+    },
+    {
+     "location": "Malkapur Village, Hatnoora Mandal, Narsapur Taluk, Medak District \u2013 502296, Telangana, India",
      "capacity": ""
     },
     {
@@ -75,26 +79,6 @@
     "MarboGranit",
     "Impacta",
     "Gripmax"
-   ],
-   "customers": [
-    "institutional and retail customers",
-    "Customer 1 (Rs 323.76 lakhs revenue in FY 2025-26)",
-    "Customer 2 (Rs 149.92 lakhs revenue in FY 2025-26)",
-    "Customer 1 (Rs 130.61 lakhs revenue in FY 2024-25)"
-   ],
-   "geographies": [
-    {
-     "name": "Indian and overseas markets",
-     "share_pct": null
-    },
-    {
-     "name": "India",
-     "share_pct": 100
-    },
-    {
-     "name": "India",
-     "share_pct": null
-    }
    ],
    "raw_materials": [
     "LPG",
@@ -115,11 +99,20 @@
    "end_markets": [
     "residential",
     "commercial",
-    "IT/ITeS",
-    "retail",
     "project and industrial segments",
     "Construction",
     "Building materials"
+   ],
+   "customers": [
+    "Customer 1 (Rs 323.76 lakhs in FY2025-26)",
+    "Customer 2 (Rs 149.92 lakhs in FY2025-26)",
+    "Customer 1 (Rs 130.61 lakhs in FY2024-25)"
+   ],
+   "geographies": [
+    {
+     "name": "India",
+     "share_pct": 100
+    }
    ]
   },
   "related_party": [
@@ -137,6 +130,16 @@
     "party": "Bell Granito Ceramica Limited (BGCL)",
     "nature": "Rent Paid",
     "amount_cr": 0.0024
+   },
+   {
+    "party": "Bell Granito Ceramica Limited (BGCL)",
+    "nature": "Purchase of Vitrified Tiles (Current FY up to quarter)",
+    "amount_cr": 1.5846
+   },
+   {
+    "party": "Bell Granito Ceramica Limited (BGCL)",
+    "nature": "Rent (Current FY up to quarter)",
+    "amount_cr": 0.0007
    },
    {
     "party": "Bell Granito Ceramica Limited",
@@ -160,7 +163,7 @@
    },
    {
     "party": "Directors",
-    "nature": "Unsecured borrowings (interest free, repayable on demand)",
+    "nature": "Interest free borrowing repayable on demand",
     "amount_cr": 36.8745
    },
    {
@@ -170,27 +173,42 @@
    },
    {
     "party": "Bell Granito Ceramica Ltd",
-    "nature": "Companies under Common Control",
+    "nature": "Companies under Common Control - Purchase of Materials",
     "amount_cr": 4.4833
    },
    {
+    "party": "Bell Granito Ceramica Ltd",
+    "nature": "Companies under Common Control - Rent Expense",
+    "amount_cr": 0.0024
+   },
+   {
+    "party": "Bell Granito Ceramica Ltd",
+    "nature": "Companies under Common Control - Payable to BGCL",
+    "amount_cr": 0.022
+   },
+   {
     "party": "Mr. Tribhuvan Simh Rathod",
-    "nature": "Chief Financial Officer",
+    "nature": "Key Management Personnel - Remuneration",
     "amount_cr": 0.0258
    },
    {
     "party": "Ms. Palak Kumari Jain",
-    "nature": "Compliance Officer and Company Secretary",
+    "nature": "Key Management Personnel - Remuneration",
     "amount_cr": 0.0345
    },
    {
     "party": "Ms. Bharati Rathod",
-    "nature": "Loan outstanding",
+    "nature": "Key Management Personnel - Loan outstanding",
     "amount_cr": 15.7306
    },
    {
     "party": "Ms. Shruti Rathod",
-    "nature": "Loan outstanding",
+    "nature": "Key Management Personnel - Loans Paid during the year",
+    "amount_cr": 1.1849
+   },
+   {
+    "party": "Ms. Shruti Rathod",
+    "nature": "Key Management Personnel - Loan outstanding",
     "amount_cr": 21.1439
    }
   ],
@@ -199,17 +217,19 @@
    "opinion": "qualified",
    "key_audit_matters": [
     "The Company has generated negative cashflows from operations in earlier years, incurred substantial operating losses and significant deterioration in value of assets used to generate cash flows all of which indicate existence of material uncertainty in the Company's ability to continue as a going concern for a reasonable period of time. The financial statements do not include any adjustments that might result had the above uncertainties been known and we are unable to comment on the impact of the estimate of the loss/reserves as at March 31, 2026.",
-    "Revenue Recognition (Ind AS 115, cut-off)",
-    "Inventory valuation (Ind AS 2, raw materials and finished goods)",
-    "Non-Payment/belated payment of Statutory Dues (including Income Tax)"
+    "The Company has generated negative cashflows from operations in earlier years, incurred substantial operating losses and significant deterioration in value of assets used to generate cash flows all of which indicate existence of material uncertainty in the Company's ability to continue as a going concern for a reasonable period of time. The attached financial statements do not include any adjustments that might result had the above uncertainties been known. And, we are unable to comment on the impact of the estimate of the loss/reserves as at March 31, 2026.",
+    "Revenue Recognition - focusing on cut-off and Ind AS 115 compliance",
+    "Inventory valuation - valuation of raw materials and finished goods under Ind AS 2 considering losses and ceased production",
+    "Non-payment/belated payment of statutory dues including Income Tax"
    ],
    "qualifications_or_emphasis": [
-    "BSE Limited has levied a fine for the delayed submission of Related Party Transactions (RPT) disclosures for the half year ended September 30, 2025, as required under Regulation 23(9) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
-    "BSE Limited levied fine for delayed submission of Related Party Transactions (RPT) disclosures for half year ended September 30, 2025 under Regulation 23(9) of SEBI (LODR) Regulations, 2015",
-    "Qualified opinion on financial statements",
-    "Material uncertainty related to going concern: company not capable of meeting its liabilities existing at the date of balance sheet as and when they fall due within a period of one year from the balance sheet date",
+    "BSE Limited has levied a fine for the delayed submission of Related Party Transactions (RPT) disclosures for the half year ended September 30, 2025, as required under Regulation 23(9) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "BSE Limited levied a fine for delayed submission of Related Party Transactions (RPT) disclosures for the half year ended September 30, 2025 under Regulation 23(9) of SEBI LODR Regulations, 2015",
+    "Qualified Opinion on Financial Statements: Material uncertainty related to going concern due to negative cashflows, substantial operating losses and significant deterioration in value of assets.",
+    "Qualified Opinion by Secretarial Auditors: BSE Limited levied a fine for delayed submission of Related Party Transactions (RPT) disclosures for the half year ended September 30, 2025, as required under Regulation 23(9) of the SEBI (LODR) Regulations, 2015.",
+    "Qualified opinion due to material uncertainty related to going concern - company not capable of meeting liabilities as they fall due within one year from balance sheet date",
     "Accounting software audit trail (edit log) facility not enabled",
-    "Cash losses incurred during the financial year covered by audit and for the immediately preceding financial year"
+    "Proper books of account kept except for matters stated in paragraph 1(i)(vi) on reporting under Rule 11(g)"
    ]
   },
   "governance": {
@@ -217,14 +237,32 @@
     "Mr. Nalinkant Amratlal Rathod resigned as Non-Executive Director \u2013 Non-Independent Director, Chairman w.e.f. March 30, 2026",
     "Mr. Nalinkant Amratlal Rathod (DIN: 00272129) tendered his resignation as the Non-Executive Director and Chairman of the Company with effect from March 30, 2026.",
     "Mr. Nalinkant Amratlal Rathod resigned as Non-Executive Director and Chairman with effect from March 30, 2026",
-    "Office of Chairman vacant as on March 31, 2026; Board in process of filling vacancy within timeline prescribed under Regulation 17(1E) of SEBI Listing Regulations",
-    "No resignation of the statutory auditors during the year",
+    "Mr. Nalinkant Amratlal Rathod resigned as Non-executive Director and Chairman with effect from March 30, 2026.",
+    "Mr. Balachandran Vishwanathan Kasi appointed as Independent Director on 07/08/2024.",
+    "Ms. Hasmita Taunk appointed as Non-Executive Non-Independent Director on 07/08/2024.",
+    "Mr. Rakesh Madanlal Bhatia appointed as Independent Director on 07/08/2024.",
     "Mr. Nalinkant Amratlal Rathod - Chairman (till 30.3.2026)"
    ],
    "top_shareholders": [
     {
      "name": "Mr. Nalinkant Amratlal Rathod",
      "pct": null
+    },
+    {
+     "name": "Promoter Group",
+     "pct": 63.69
+    },
+    {
+     "name": "Foreign Companies",
+     "pct": 16.53
+    },
+    {
+     "name": "Promoter",
+     "pct": 8.27
+    },
+    {
+     "name": "Resident Individuals",
+     "pct": 8.05
     },
     {
      "name": "Solomed Capital Pte Ltd - Holding Company",
@@ -235,12 +273,12 @@
      "pct": 8.27
     },
     {
-     "name": "Spring Board Pacific Enterprises Inc.",
+     "name": "Spring Board Pacific Enterprised Inc.",
      "pct": 14.58
     }
    ],
-   "auditor_change": "No resignation of the statutory auditors during the year",
-   "promoter_holding_pct": 86.54
+   "promoter_holding_pct": 71.96,
+   "auditor_change": "No resignation of statutory auditors during the year"
   },
   "people": {
    "key_management": [
@@ -270,11 +308,35 @@
     },
     {
      "name": "Ms. Hasmita Taunk",
-     "role": "Non-Executive\u2013Non-Independent, Woman Director"
+     "role": "Non-Executive\u2013 Non-Independent, Woman Director"
     },
     {
      "name": "Viren Rathod",
      "role": "Managing Director"
+    },
+    {
+     "name": "Tribhuvan Simh Rathod",
+     "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Palak Kumari",
+     "role": "Company Secretary and Compliance Officer"
+    },
+    {
+     "name": "Yash Kaushik Shah",
+     "role": "Non-Executive Independent Director"
+    },
+    {
+     "name": "Balachandran Vishwanathan Kasi",
+     "role": "Non-Executive Independent Director"
+    },
+    {
+     "name": "Hasmita Taunk",
+     "role": "Non-Executive Non-Independent Director"
+    },
+    {
+     "name": "Rakesh Madanlal Bhatia",
+     "role": "Non-Executive Independent Director"
     },
     {
      "name": "VIREN RATHOD",
@@ -289,16 +351,12 @@
      "role": "Director"
     },
     {
-     "name": "Tribhuvan Simh Rathod",
-     "role": "Chief Financial Officer"
-    },
-    {
      "name": "Palak Kumari",
      "role": "Company Secretary"
     },
     {
      "name": "Ms. Palak Kumari Jain",
-     "role": "Company Secretary"
+     "role": "Company Secretary / Compliance Officer"
     },
     {
      "name": "Ms. Hasmita Taunk",
@@ -308,66 +366,66 @@
    "employees": 9
   },
   "other_notable": [
-   "AGM scheduled for September 09, 2026 at 12:00 Noon (IST) through VC/OAVM",
-   "Book closure from September 03, 2026 to September 09, 2026",
-   "E-voting period: September 05, 2026 (10:00 a.m.) to September 08, 2026 (05:00 p.m.)",
+   "AGM scheduled for Wednesday, September 09, 2026 at 12:00 Noon (IST) through Video Conferencing/Other Audio Visual Means",
+   "Book Closure Date: September 03, 2026 to September 09, 2026",
+   "E-voting period: September 05, 2026 (10:00 a.m. IST) to September 08, 2026 (05:00 p.m. IST)",
    "Cut-off date for e-voting: September 02, 2026",
-   "Special resolution for borrowing up to Rs. 50 Crores in excess of paid-up share capital and free reserves",
-   "Special resolution for adoption of new Articles of Association as per Companies Act, 2013",
-   "Internal Auditors: M/s. R K Doshi & Co LLP, Chartered Accountants",
-   "Secretarial Auditor: M/s. Mitesh Shah & Co., Practicing Company Secretary",
-   "Bankers: State Bank of India",
-   "Registrar and Share Transfer Agents: M/s. Cameo Corporate Services Limited",
+   "Special Resolution for borrowing up to Rs. 50 Crores in excess of paid-up share capital and free reserves",
+   "Special Resolution for adoption of new set of Articles of Association as per Companies Act, 2013",
+   "Annual Report available at https://ir.restile.com/uploads/1786958875 Annual%20Report%2025-26.pdf and www.cdslindia.com",
    "Scheme of Amalgamation approved by Board on February 21, 2023 for amalgamation of Restile Ceramics Limited (Transferor Company) with Bell Granito Ceramica Limited (Transferee Company), subject to necessary approvals.",
-   "Proposed material Related Party Transaction with BGCL for Purchase of Vitrified Tiles up to Rs. 1,000 Lakhs for FY 2026-27, including Trade Advance of Rs. 100 Lakhs for 45 days tenure, self-liquidating.",
-   "BGCL financials for FY 2024-25: Turnover Rs. 7,784.51 Lakhs, Loss After Tax Rs. (2,005.90) Lakhs, Net worth Rs. 16,544.28 Lakhs.",
-   "Directors as on March 31, 2026: Mr. Viren Rathod (Managing Director), Mr. Yash Kaushik Shah (Independent), Mr. Balachandran Vishwanathan Kasi (Independent), Mr. Rakesh Madanlal Bhatia (Independent), Ms. Hasmita Taunk (Woman Director).",
-   "Board Meetings held during FY 2025-26: Four (4).",
+   "Proposed material Related Party Transaction with BGCL for Purchase of Vitrified Tiles up to Rs. 1,000 Lakhs for FY 2026-27, with omnibus approval sought.",
+   "Trade Advance proposed to BGCL of Rs. 100 Lakhs for 45 days tenure, self-liquidating.",
+   "Pricing for RPT based on prevailing market prices with 5% discount, cost benchmarks, scope, volume, quality, delivery timelines.",
+   "BGCL financials for FY 2024-25: Turnover Rs. 7,784.51 Lakhs, Loss After Tax Rs. (2,005.90) Lakhs, Net Worth Rs. 16,544.28 Lakhs.",
+   "Mr. Tribhuvan Simh Rathod (CFO) holds 90,00,000 shares in BGCL.",
    "No dividend recommended for FY 2025-26 due to losses.",
-   "Authorised Share Capital: Rs. 1,00,00,00,000 (10,00,00,000 equity shares of Rs. 10 each). Issued, Subscribed and Paid-up: Rs. 98,27,92,390 (9,82,79,239 equity shares of Rs. 10 each).",
+   "Retained earnings negative balance of Rs. 13,754.45 Lakhs as on March 31, 2026.",
+   "Authorised Share Capital: Rs. 100 Crore (10 Crore shares of Rs. 10 each). Paid-up Capital: Rs. 98.279 Crore (9.8279 Crore shares of Rs. 10 each).",
    "99.42% of paid-up capital in dematerialized form as on March 31, 2026.",
-   "Registered Office: 204, Sakar Complex, Opp. ABS Tower, Vaccine Crossing, Old Padra Road, Vadodara, Gujarat \u2013 390015, India.",
+   "No deposits accepted.",
+   "Board composition as on March 31, 2026: 1 Executive Director, 4 Non-Executive Independent Directors (including 1 Woman Director).",
+   "4 Board Meetings, 4 Audit Committee Meetings, 1 NRC Meeting, 4 Stakeholders Relationship Committee Meetings, 7 Share Transfer Committee Meetings held in FY 2025-26.",
    "The Company is in the process of amalgamation, which is expected to result in operational synergies, improved financial strength, better resource utilisation and enhanced business prospects, thereby enabling the Company to achieve sustainable profitability.",
    "No instances of fraud committed against the Company by its officers or employees were reported by the Statutory Auditors and Secretarial Auditors under Section 143(12) of the Act.",
    "During the Financial Year 2025-26, no cases under the Whistle Blower Policy were reported to the Company.",
-   "There are no significant and material orders passed by the Regulators / Courts / Tribunal which would impact the going concern status of the Company and its future operations.",
-   "There are no proceedings or appeals pending under Insolvency and Bankruptcy Code, 2016 during the year and at the end of the Financial Year 2025-26.",
-   "The Company has complied with the applicable Secretarial Standards with regard to Meeting of the Board of Directors (SS-1), General Meeting (SS-2), Secretarial Standard on Dividend (SS-3) and Secretarial Standard on Report of the Board of Directors (SS-4) issued by The Institute of Company Secretaries of India.",
-   "The Company has not issued Equity Shares with differential rights as to dividend, voting or otherwise.",
-   "The Company has not bought back its shares.",
-   "The Company has not issued any Sweat Equity Shares to its Directors or employees.",
-   "The Company has not failed to implement any corporate action.",
-   "The Company has not made any provisions of money or has not provided any loan to the employees of the Company for purchase of shares of the Company.",
-   "There was no revision of financial statements and Board's Report of the Company.",
-   "The securities were not suspended from trading during the year due to corporate actions or otherwise.",
-   "No candidate was nominated by small shareholders in terms of Section 151 of the Act.",
-   "None of the Auditors and/or Secretarial Auditors, resigned during the year.",
-   "There was no delay, in holding Annual General Meeting.",
-   "During the year, all recommendations made by the committees were approved by the Board.",
-   "The Company is not required to contribute funds for CSR as per the provisions of Section 135 of the Companies Act, 2013.",
-   "The Maintenance of the cost records, for the services rendered by the Company is not required pursuant to Section 148(1) of the Act, read with Rule 3 of the Companies (Cost Records and Audit) Rules, 2014 and accordingly it is not required to appoint Cost Auditor.",
-   "During the Year under review the company has not received any complaints on sexual harassment.",
-   "Total Foreign Exchange earnings and outgo by the Company is Nil for both Year Ended March 31, 2026 and Year Ended March 31, 2025.",
-   "There were no power and gas consumed as there was no production during the year.",
+   "The Company has not received any complaints on sexual harassment during the year.",
+   "The Company is not required to contribute funds for CSR as per Section 135 of the Companies Act, 2013.",
+   "The Maintenance of the cost records for the services rendered by the Company is not required pursuant to Section 148(1) of the Act, and accordingly it is not required to appoint Cost Auditor.",
+   "Foreign Exchange earnings: Nil; Foreign Exchange outgo: Nil for both FY 2025-26 and FY 2024-25.",
+   "There was no production during the year, hence no power and gas consumed.",
+   "The Company has complied with applicable Secretarial Standards (SS-1, SS-2, SS-3, SS-4) issued by ICSI.",
    "Company website: www.restile.com",
    "Investor relations website: https://ir.restile.com",
    "Registered Office: 204, Sakar Complex, Opp Abs Tower, Vaccine Crossing, Old Padra Road, Vadodara 390015, Gujarat",
-   "Secretarial Auditor: Mitesh Shah & Co., Company Secretaries (FCS No. 10070, C.P. No. 12891)",
+   "Secretarial Auditor: Mitesh Shah & Co., Company Secretaries",
    "Peer Review Certificate No. 6638/2025",
    "UDIN: F010070H000926546",
-   "Secretarial Audit Report dated July 24, 2026",
-   "Corporate Governance Report for financial year ended March 31, 2026",
-   "Board met 4 times during FY 2025-26: May 21, 2025; August 5, 2025; November 5, 2025; February 5, 2026",
-   "Audit Committee met 4 times during FY 2025-26",
-   "Nomination and Remuneration Committee met 1 time during FY 2025-26 (August 5, 2025)",
-   "Stakeholders' Relationship Committee met 4 times during FY 2025-26",
-   "Share Transfer Committee met 7 times during FY 2025-26",
-   "Independent Directors met 1 time during FY 2025-26 (February 5, 2026)",
-   "No investor complaints received during FY 2025-26",
-   "No material transactions with senior management having personal interest during FY 2025-26",
-   "No pecuniary relationship/transactions of non-executive directors with Company apart from sitting fees",
-   "Company does not have any stock option schemes for employees/directors",
-   "Notice period of 1 month for termination of appointment of Chairman/Whole-time Director/Executive Directors"
+   "The Company has not raised funds by issue of equity shares either on preferential basis or through Qualified Institutional Placement during FY 2025-26.",
+   "During FY 2025-26, the Company has not given any 'Loans and advances' in the nature of loans to firms/companies in which directors are interested.",
+   "The Company has not obtained any credit rating during the Financial Year 2025-26.",
+   "The Company has not issued any Global Depository Receipts, American Depository Receipts, warrants or any convertible instruments.",
+   "The equity shares of the Company were not suspended from trading on BSE Limited at any time during the Financial Year 2025-26.",
+   "No agreements of the nature specified in Part G of Schedule V read with clause 5A of paragraph A of Part A of Schedule III to the SEBI Listing Regulations were entered into and subsisting as on March 31, 2026.",
+   "Total fees of Rs. 3.50 Lakhs for all services paid to the Statutory Auditors by the Company during the Financial Year 2025-26.",
+   "The Company has complied with all applicable Accounting Standards issued by the Institute of Chartered Accountants of India in preparation of its financial statements pursuant to the amended Schedule III of Act.",
+   "During the year under review, the Company has not received any complaint under the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013.",
+   "The Company follows the financial year from April 01 to March 31.",
+   "The Company's shares are tradable in electronic form only; 99.42% of total equity capital is held in dematerialized form as on March 31, 2026.",
+   "Registrar & Share Transfer Agent: Cameo Corporate Services Limited, Subramanian Building No.1, Club House Road, Chennai-600002, Tamil Nadu, India.",
+   "Corporate Identity Number: L26931GJ1986PLC102350",
+   "Registered Office: 204, Sakar Complex, Opp. Abs Tower, Vaccine Crossing, Old Padra Road, Vadodara 390015 Gujarat.",
+   "Corporate Address: 2B, Devadaya Apartments, #67, Gandhi Nagar, 1st Main Road, Adyar, Chennai-600020 Tamil Nadu.",
+   "BSE Scrip Code: 515085, ISIN: INE298E01022",
+   "The Board of Directors does not propose any dividend for the F.Y. 2025-26 at ensuing Annual General Meeting.",
+   "The Company has appointed M/s. R K Doshi & Co LLP, Chartered Accountants, as Internal Auditor(s), who reports to the Audit Committee.",
+   "The Company has a Board approved Insider Trading Prohibition Code pursuant to SEBI (Prohibition of Insider Trading) Regulations, 2015.",
+   "The Policy on materiality of RPTs stipulating the threshold limits and also on dealing with RPTs has been approved by the Board and placed on the Company's website at www.restile.com.",
+   "Approval of Audit Committee was obtained for all RPTs entered during FY 2025-26.",
+   "The Company has complied with the mandatory requirements of Regulation 34 of SEBI Listing Regulations relating to Corporate Governance to the extent possible.",
+   "No dividend declared/paid during the year",
+   "Company has not raised any monies by way of initial public offer or further public offer during the year",
+   "Company has not made any preferential allotment or private placement of shares during the year"
   ],
   "subsidiaries": [
    {
@@ -378,7 +436,7 @@
    {
     "name": "None",
     "holding_pct": null,
-    "business": "Company does not have any subsidiary or associate company"
+    "business": "The Company does not have any subsidiary or associate Company"
    }
   ],
   "borrowings": [
@@ -388,19 +446,24 @@
     "note": "As at March 31, 2026"
    },
    {
-    "lender_or_type": "Current borrowings (short-term)",
-    "amount_cr": 36.87,
-    "note": "As per Balance Sheet: Borrowings under Current Financial Liabilities Rs. 3,687.45 Lakhs as at March 31, 2026"
+    "lender_or_type": "Total Borrowings",
+    "amount_cr": 38.0594,
+    "note": "As at March 31, 2025"
    },
    {
-    "lender_or_type": "Directors (unsecured, interest free, repayable on demand)",
+    "lender_or_type": "Borrowings (current financial liabilities)",
     "amount_cr": 36.8745,
-    "note": "Current borrowings from related parties"
+    "note": "As per Balance Sheet as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Directors (Unsecured, Related Parties)",
+    "amount_cr": 36.8745,
+    "note": "Interest free borrowing from directors repayable on demand"
    },
    {
     "lender_or_type": "Current borrowings",
     "amount_cr": 36.8745,
-    "note": "Net debt Rs 3,680.42 lakhs as at March 31, 2026; no borrowings from banks or financial institutions on security of current assets"
+    "note": "As at March 31, 2026; no borrowings from Banks or Financial Institutions on the basis of security of current assets"
    }
   ],
   "outlook": [
@@ -409,19 +472,30 @@
     "period": "FY 2026-27"
    },
    {
+    "statement": "The Company is in the process of amalgamation, which is expected to result in operational synergies, improved financial strength, better resource utilisation and enhanced business prospects, thereby enabling the Company to achieve sustainable profitability.",
+    "period": "future"
+   },
+   {
     "statement": "The issue of negative operating cash flows and incurrence of operating losses and the Company's ability to continue as Going concern are being addressed through restructuring of operations. The Company is in the process of obtaining requisite approvals for merger with another company to address the risk of uncertainties in continuing the business.",
     "period": "FY26"
    }
   ],
   "risks": [
-   "The Company relies on LPG, a petroleum product, for firing its tiles, and LPG prices are linked to international markets and subject to volatility.",
-   "Certain competitors with access to natural gas and applicable tax incentives enjoy a cost advantage.",
-   "Larger players with a wider range of products, finishes and colours could pose a threat to the Company's market position.",
-   "Rapidly changing market and design trends.",
-   "Economic slowdowns or recessionary business cycles, which can affect disposable income and business spending.",
-   "Competition from substitute flooring materials such as terracotta tiles and PVC flooring, which continue to gain share in certain markets.",
-   "The continued need to bring overall product and process quality standards up to international levels.",
-   "The vitrified tiles segment offers consistent growth and assured returns, which is drawing organised and unorganised players alike toward adopting the latest technology \u2014 a trend that could pressure realisations across the industry.",
+   "LPG prices are linked to international markets and subject to volatility",
+   "Certain competitors with access to natural gas and applicable tax incentives enjoy a cost advantage",
+   "Larger players with a wider range of products, finishes and colours could pose a threat to the Company's market position",
+   "Rapidly changing market and design trends",
+   "Economic slowdowns or recessionary business cycles",
+   "Competition from substitute flooring materials such as terracotta tiles and PVC flooring",
+   "The continued need to bring overall product and process quality standards up to international levels",
+   "BSE Limited levied a fine for delayed submission of Related Party Transactions (RPT) disclosures for the half year ended September 30, 2025",
+   "The Company has generated negative cashflows from operations in earlier years, incurred substantial operating losses and significant deterioration in value of assets used to generate cash flows all of which indicate existence of material uncertainty in the Company's ability to continue as a going concern for a reasonable period of time.",
+   "The Company did not undertake any manufacturing operations during the Financial Year 2025-26.",
+   "Material uncertainty exists indicating the company is not capable of meeting its liabilities existing at the date of balance sheet as and when they fall due within a period of one year from the balance sheet date",
+   "The company has incurred cash losses during the financial year covered by audit and for the immediately preceding financial year",
+   "Non-payment/belated payment of various undisputed statutory dues including Income Tax",
+   "Production of goods having ceased and passage of time lapsed affecting inventory valuation",
+   "Loss incurred and inability to have operating margins",
    "Market risk (interest rate risk, currency risk, other price risk)",
    "Credit risk from outstanding trade receivables",
    "Liquidity risk - inability to meet financial obligations",
@@ -429,46 +503,45 @@
    "Negative operating cash flows and operating losses",
    "Going concern uncertainty",
    "Negative equity (Rs -3,172.46 lakhs as at March 31, 2026)",
+   "High current borrowings (Rs 3,687.45 lakhs as at March 31, 2026)",
+   "Pending litigation regarding alleged sale and lease back of fixed assets since 1997",
    "Inventory provision risk: realisable value estimated lower than carrying value, based on prevailing sales prices and losses from obsolete/slow-moving/redundant items"
   ],
   "litigation": [
-   "The Company is exposed to a variety of different laws, regulations, positions and interpretations thereof which encompasses Direct/In-Direct taxation and legal matters. In the normal course of business, provisions and contingencies may arise due to uncertain tax positions and legal matters.",
-   "BSE Limited levied fine for delayed submission of Related Party Transactions (RPT) disclosures for half year ended September 30, 2025 under Regulation 23(9) of SEBI (LODR) Regulations, 2015",
-   "Pending litigations disclosed in Financial Statements (Refer Note 35)",
-   "Income Tax dispute: Interest on Income Tax demand Rs. 2.01 Lakhs for AY 2014-15",
-   "No proceedings initiated or pending for holding benami property under Benami Transactions (Prohibition) Act, 1988",
-   "Income Tax claim of Rs 2.01 lakhs not acknowledged as debt",
-   "Case filed in 1997 regarding alleged sale and lease back of certain fixed assets, pending before High Court"
+   "There are no significant and material orders passed by the Regulators / Courts / Tribunal which would impact the going concern status of the Company and its future operations.",
+   "There are no such proceedings or appeals pending under Insolvency and Bankruptcy Code, 2016 during the year and at the end of the Financial Year 2025-26.",
+   "BSE Limited levied a fine of Rs. 5,900/- plus applicable taxes on the Company vide its email dated December 16, 2025 for delayed submission of the disclosure of Related Party Transactions for the half year ended September 30, 2025 under Regulation 23(9) of the SEBI Listing Regulations. The Company paid the said fine on December 29, 2025.",
+   "Pending litigations disclosed in financial statements (Refer Note 35)",
+   "Income Tax interest demand of Rs 0.33 lakhs for 2009-10 (undisputed, outstanding >6 months)",
+   "Income Tax interest demand of Rs 2.01 lakhs for 2014-15 (disputed)",
+   "No proceedings have been initiated during the year or are pending against the Company as at March 31, 2026 for holding any benami property under the Benami Transactions (Prohibition) Act, 1988",
+   "A case has been filed against the Company in 1997 regarding alleged sale and lease back of certain fixed assets belonging to the company. The Company has disputed the veracity of the sale and lease back arrangement particularly since there was no evidence of appropriate approvals on behalf of the Company. The case is pending adjudication before the High Court and consequently, the said assets continue in possession of and properly reflected in the account, of the Company."
   ],
   "contingent_liabilities": [
    {
-    "nature": "Income Tax - Interest on Income Tax demand (undisputed, outstanding >6 months)",
-    "amount_cr": 0.0033
-   },
-   {
-    "nature": "Income Tax - Interest on Income Tax demand (disputed)",
-    "amount_cr": 0.0201
+    "nature": "Interest on Income Tax demand (disputed)",
+    "amount_cr": 0.000201
    },
    {
     "nature": "No proceedings initiated or pending for holding benami property under Benami Transactions (Prohibition) Act, 1988",
     "amount_cr": 0
    },
    {
-    "nature": "Income Tax",
+    "nature": "Income Tax claim not acknowledged as debt",
     "amount_cr": 0.0201
    },
    {
-    "nature": "Case filed in 1997 regarding alleged sale and lease back of certain fixed assets, pending before High Court",
+    "nature": "Case filed in 1997 regarding alleged sale and lease back of certain fixed assets - pending before High Court",
     "amount_cr": null
    }
   ],
-  "dividend_per_share": 0,
   "capex_plans": [
    {
     "item": "Capital commitments (net off advances)",
     "amount_cr": 0,
     "timeline": "As at March 31, 2026"
    }
-  ]
+  ],
+  "dividend_per_share": 0
  }
 }

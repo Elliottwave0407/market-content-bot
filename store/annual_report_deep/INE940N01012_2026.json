@@ -6,38 +6,31 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 382680,
  "chunks": 10,
- "chunks_ok": 9,
+ "chunks_ok": 10,
  "facts": {
   "business": {
-   "description": "Premier Synthetics Ltd is a company with a registered office in Ahmedabad, Gujarat and a factory at Plot No. 835-837, Nr. Rakanpur Chowkadi, Rakanpur, Tal. Kalol, Dist. Gandhinagar - 382721, Gujarat.",
+   "description": "Premier Synthetics Ltd is an Indian listed company with a factory at Plot No. 835-837, Nr. Rakanpur Chowkadi, Rakanpur, Tal. Kalol, Dist. Gandhinagar - 382721, Gujarat.",
    "plants": [
     {
      "location": "Plot No. 835-837, Nr. Rakanpur Chowkadi, Rakanpur, Tal. Kalol, Dist. Gandhinagar - 382721, Gujarat",
      "capacity": ""
+    },
+    {
+     "location": "",
+     "capacity": "Spinning plant for manufacturing of cotton yarn (discontinued from 08/11/2023)"
     }
    ],
    "value_chain_position": "manufacturer",
-   "raw_materials": [
-    "cotton",
-    "polyester",
-    "viscose",
-    "nylon",
-    "man-made fibers",
-    "Raw Materials",
-    "Stores, Spares Parts & Packing Materials"
-   ],
-   "end_markets": [
-    "textile",
-    "apparel",
-    "home textile",
-    "technical textiles",
-    "medical textiles"
-   ],
    "products": [
     {
      "name": "Cotton Yarn",
      "share_of_revenue_pct": null,
-     "note": ""
+     "note": "Manufacturing discontinued from 08/11/2023"
+    },
+    {
+     "name": "Cotton",
+     "share_of_revenue_pct": null,
+     "note": "Trading activity"
     },
     {
      "name": "Sale of Products",
@@ -59,6 +52,28 @@
      "share_of_revenue_pct": null,
      "note": "Segment: Trading of Raw Material consumed in manufacturing of Rubber Tubes"
     }
+   ],
+   "raw_materials": [
+    "Cotton",
+    "polyester",
+    "viscose",
+    "nylon",
+    "man-made fibers"
+   ],
+   "end_markets": [
+    "textile",
+    "apparel",
+    "home textile",
+    "technical textiles",
+    "medical textiles",
+    "textiles",
+    "rubber tubes manufacturing"
+   ],
+   "geographies": [
+    {
+     "name": "India",
+     "share_pct": null
+    }
    ]
   },
   "related_party": [
@@ -79,33 +94,23 @@
    },
    {
     "party": "M/s. Premier Spintex Private Limited",
-    "nature": "purchase, sale or supply of goods or services",
+    "nature": "purchase, sale or supply of goods or services at arm's length price",
     "amount_cr": 10
    },
    {
     "party": "M/s. Sun Insulators Private Limited",
-    "nature": "purchase, sale or supply of goods or services",
+    "nature": "purchase, sale or supply of goods or services at arm's length price",
     "amount_cr": 5
    },
    {
     "party": "M/s. Vijay Stationeries Private Limited",
-    "nature": "purchase, sale or supply of goods or services",
+    "nature": "purchase, sale or supply of goods or services at arm's length price",
     "amount_cr": 2.5
    },
    {
     "party": "Promoters, Directors, Key Managerial Personnel or other designated persons",
     "nature": "Related party transactions in ordinary course of business at arm's length basis",
     "amount_cr": null
-   },
-   {
-    "party": "Promoters",
-    "nature": "Business Advances Granted",
-    "amount_cr": 0
-   },
-   {
-    "party": "Other related parties",
-    "nature": "Business Advances Granted",
-    "amount_cr": 0.0875
    },
    {
     "party": "Related Parties",
@@ -115,12 +120,12 @@
    {
     "party": "Premier Spintex Private Limited",
     "nature": "Associate (Enterprise where KMP or family have significant influence)",
-    "amount_cr": null
+    "amount_cr": 0.73664
    },
    {
     "party": "Sun Insulators Private Limited",
     "nature": "Associate (Enterprise where KMP or family have significant influence)",
-    "amount_cr": null
+    "amount_cr": 0.0419092
    },
    {
     "party": "Vijay Stationeries Private Limited",
@@ -128,42 +133,18 @@
     "amount_cr": null
    },
    {
-    "party": "Mr. Gautamchand K. Surana",
-    "nature": "Key Managerial Person",
-    "amount_cr": null
-   },
-   {
-    "party": "Mr. Sanjay V. Majethia",
-    "nature": "Key Managerial Person",
-    "amount_cr": null
-   },
-   {
-    "party": "Mr. Sachin K. Kansal",
-    "nature": "Key Managerial Person",
-    "amount_cr": null
-   },
-   {
-    "party": "Mr. Sunny Singhi",
-    "nature": "Key Managerial Person",
-    "amount_cr": null
-   },
-   {
-    "party": "Mr. Jayesh Rajmal Jain",
-    "nature": "Key Managerial Person",
-    "amount_cr": null
-   },
-   {
-    "party": "Ms. Anusha Maheshwary",
-    "nature": "Key Managerial Person",
-    "amount_cr": null
+    "party": "Key Managerial Persons",
+    "nature": "Managerial Personnel",
+    "amount_cr": 0.1525
    }
   ],
   "auditor": {
    "name": "M/s. A H Mandaliya & Associates, Chartered Accountants (FRN 146705W)",
    "opinion": "The Auditors' Report for the financial year ended March 31, 2026 does not contain any qualification, reservation, or adverse remark.",
+   "key_audit_matters": [
+    "Based on the circumstances and facts of the audit and entity, there are no key audit matters to be communicated in our report."
+   ],
    "qualifications_or_emphasis": [
-    "This certificate is neither an assurance as to the future viability of the Company nor of the efficiency or effectiveness with which the management has conducted the affairs of the Company.",
-    "Ensuring the eligibility for the appointment/continuity of every Director on the Board is the responsibility of the management of the Company. Our responsibility is to express an opinion on these based on our verification.",
     "The Company does not have any pending litigations which would impact its financial position.",
     "The Company did not have any long-term contracts including derivative contracts; as such the question of commenting on any material foreseeable losses thereon does not arise.",
     "There has been no delay in transferring amounts, required to be transferred, to the Investor Education and Protection Fund by the company.",
@@ -182,7 +163,7 @@
     "Investments made, guarantees provided and securities given are, prima facie, not prejudicial to the Company's interest.",
     "In respect of loans and advances in the nature of loans, schedule of repayment of principal and payment of interest has not been stipulated.",
     "There is no overdue amount remaining outstanding as at the balance sheet date as the Company has not demanded such loans and advance in nature of loan.",
-    "None of the loans granted and advances in the nature of loans (including receivable in the nature of loan) by the Company have fallen due during the year as the Company has not demanded such loans and advance in nature of loan.",
+    "None of the loans granted and advances in the nature of loans have fallen due during the year as the Company has not demanded such loans and advance in nature of loan.",
     "The Company has granted loans or advances in the nature of loan either repayable on demand or without specifying any terms or period of repayment to related parties as defined in clause (76) of section 2 of the Companies Act, 2013. Business Advances Granted to promoters: Granted During the Year - Nil; O/s Bal. as on 31 March, 2026 - Nil. Business Advances Granted to other than promoters (related parties): Granted During the Year - Rs. 87.50 lacs; O/s Bal. as on 31 March, 2026 - Rs. 152.50 lacs. % of overall Business Advances granted of same nature: 100.00% (During the Year), 42.45% (O/s Bal.).",
     "The Company has complied with the provisions of Sections 185 and 186 of the Act with respect to the loans given and investments made. Further, there are no loans, guarantees and security given in respect of which provisions of section 185 and 186 of the Act are applicable.",
     "The Company has not accepted deposits from the public in terms of the provisions of sections 73 to 76 of the Act read with the Companies (Acceptance of Deposits) Rules 2014, as amended and other relevant provisions of the Act or under the directives issued by the Reserve Bank of India.",
@@ -196,35 +177,34 @@
     "On an overall examination of the financial statement no funds have been raised on short term basis which were utilized for long term purposes during the year hence this clause is not applicable to the company.",
     "The company has not taken any funds from any entity or person on account of or to meet the obligations of its subsidiaries, associates or joint ventures.",
     "The company has not raised loans during the year on the pledge of securities held in its subsidiaries, joint ventures or associate companies.",
-    "The Company has not raised moneys through initial public offer or further public offer (including debt instruments) during the year and hence reporting under clause 3 (x)(a) of the Order in not applicable.",
+    "The Company has not raised moneys through initial public offer or further public offer (including debt instruments) during the year.",
     "The Company has not made any preferential allotment or private placement of (fully or partly or optionally) convertible debenture during the year.",
     "No material fraud by the Company or on the Company by its officers or employees has been noticed or reported during the year.",
     "No report under sub-section (12) of section 143 of the Companies Act has been filed by the auditors in Form ADT-4 as prescribed under rule 13 of Companies (Audit and Auditors) Rules, 2014 with the Central Government during the year and up to date of this report.",
     "The company has not received any complaint from the whistle-blower hence it is not applicable.",
-    "The Company is not a Nidhi company. Therefore, the provisions of clause 3(xii) (a),(b),(c) of the Order are not applicable to the Company and hence not commented upon.",
-    "All transactions with the related parties are in compliance with Sections 177 and 188 of the Act, where applicable, and details of all transactions have been disclosed Financial Statements as required by the applicable Indian accounting standards.",
+    "The Company is not a Nidhi company. Therefore, the provisions of clause 3(xii) (a),(b),(c) of the Order are not applicable to the Company.",
+    "All transactions with the related parties are in compliance with Sections 177 and 188 of the Act, where applicable, and details of all transactions have been disclosed in Financial Statements as required by the applicable Indian accounting standards.",
     "The company has an adequate internal audit system commensurate with the size and nature of its business. We have considered internal audit report for the year under audit, issued to the company during the year, and till date in determining the nature, timing and extent of our audit procedure.",
     "During the year the company has not entered into any non-cash transactions with directors or persons connected with him as referred to in Section 192 of the Act.",
-    "The company is not required to be registered under provisions of Section 45-IA of the Reserve Bank of India Act, 1934. Hence, reporting under clause 3(xvi) (a), (b), (c) of the order is not applicable.",
-    "In our opinion, there is no core investment company within the group (as defined in the core investment Companies (Reserve Bank) Direction 2016) and accordingly reporting under clause 3 (xvi) (d) of the order in not applicable.",
+    "The company is not required to be registered under provisions of Section 45-IA of the Reserve Bank of India Act, 1934. Hence, reporting under clause 3(xvi) (a), (b), (c) of the order is not applicable. In our opinion, there is no core investment company within the group (as defined in the core investment Companies (Reserve Bank) Direction 2016) and accordingly reporting under clause 3(xvi) (d) of the order in not applicable.",
     "The Company has incurred cash loss of Rs.14.47 lacs in the current Financial Year. The company has not incurred any cash losses in immediate preceding financial year.",
     "There has been no resignation of the statutory auditors during the year.",
     "Nothing has come to our attention, which causes us to believe that any material uncertainty exists as on the date of the audit report that the Company is not capable of meeting its liabilities existing at the date of balance sheet as and when they fall due within period of one year from the balance sheet date.",
     "Provisions of section 135 is not applicable to the company. Accordingly, clauses 3(xx) (a) and 3(xx) (b) of the Order are not applicable.",
-    "In respect any qualifications or adverse remarks by the respective auditors in the Companies (Auditor's Report) Order (CARO) reports of the companies included in the consolidated financial statements in our opinion the company is not required to be prepared the consolidated financial statement hence clause 3(xxi) of the order is not applicable to the company."
-   ],
-   "key_audit_matters": [
-    "No key audit matters to be communicated in the report"
+    "In respect of any qualifications or adverse remarks by the respective auditors in the Companies (Auditor's Report) Order (CARO) reports of the companies included in the consolidated financial statements, in our opinion the company is not required to be prepared the consolidated financial statement hence clause 3(xxi) of the order is not applicable to the company."
    ]
   },
   "governance": {
    "director_changes": [
     "Mr. Sunny Sunil Singhi (DIN: 07210706) retires by rotation and offers himself for re-appointment",
     "Mr. Sunny Sunil Singhi (DIN: 07210706) retires by rotation and being eligible, offers himself for re-appointment",
+    "Ms. Anusha Maheshwary retired from the post of Independent Director due to completion of her tenure on 7th July, 2025.",
+    "Ms. Savita Gupta (DIN: 00148102) appointed as an Additional Director by the Board of Directors at their meeting held on 13th August, 2025 and regularized as an Independent Director in previous Annual General Meeting.",
+    "Mr. Vinod Rana appointed as Company Secretary w.e.f. 7th June, 2025",
     "Company Secretary appointed w.e.f. 7th June, 2025",
     "No change in Directorship and Key Managerial Personnel except above",
     "Mr. Sunny Sunil Singhi (DIN: 07210706) liable to retire by rotation at the ensuing AGM and has offered himself for re-appointment",
-    "Changes in the composition of the Board of Directors that took place during the period under review were carried out in compliance with the provisions of the Act."
+    "The changes in the composition of the Board of Directors that took place during the period under review were carried out in compliance with the provisions of the Act."
    ],
    "auditor_change": "M/s. A H Mandaliya & Associates, Chartered Accountants (FRN 146705W) proposed to be appointed as Statutory Auditor for a term of 5 years from conclusion of this AGM till conclusion of 61st AGM",
    "top_shareholders": [
@@ -245,12 +225,20 @@
      "role": "Company Secretary"
     },
     {
-     "name": "Sunny Sunil Singhi",
+     "name": "Mr. Gautamchand Surana",
+     "role": "Managing Director"
+    },
+    {
+     "name": "Mr. Sunny Sunil Singhi",
      "role": "Director"
     },
     {
-     "name": "Gautamchand Surana",
-     "role": "Managing Director"
+     "name": "Mr. Narayan D.D. Choudhary",
+     "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Mr. Vinod Rana",
+     "role": "Company Secretary"
     },
     {
      "name": "Mr. Sunny Sunil Singhi",
@@ -263,6 +251,10 @@
     {
      "name": "Sanjaykumar Vinodbhai Majethia",
      "role": "Executive Director"
+    },
+    {
+     "name": "Sunny Sunil Singhi",
+     "role": "Director"
     },
     {
      "name": "Savita Gupta",
@@ -285,16 +277,36 @@
      "role": "Company Secretary"
     },
     {
+     "name": "Gautamchand Surana",
+     "role": "Managing Director"
+    },
+    {
      "name": "Sunny Sunil Singhi",
      "role": "Non-Executive Director"
     },
     {
-     "name": "Gautamchand Surana",
-     "role": "Managing Director (DIN: 07013655)"
+     "name": "Gautamchand K. Surana",
+     "role": "Managing Director"
     },
     {
-     "name": "Sunny Sunil Singhi",
-     "role": "Non-Executive Director (DIN: 07210706)"
+     "name": "Sanjay V. Majethia",
+     "role": "Key Managerial Person"
+    },
+    {
+     "name": "Sachin K. Kansal",
+     "role": "Key Managerial Person"
+    },
+    {
+     "name": "Sunny Singhi",
+     "role": "Key Managerial Person / Non-Executive Director"
+    },
+    {
+     "name": "Jayesh Rajmal Jain",
+     "role": "Key Managerial Person"
+    },
+    {
+     "name": "Anusha Maheshwary",
+     "role": "Key Managerial Person"
     }
    ],
    "employees": 33
@@ -306,61 +318,74 @@
    "Remote e-voting period: 9.00 A.M. (IST) on Friday 25th September, 2026 to 5.00 P.M. (IST) on Sunday 27th September, 2026",
    "Scrutinizer: M/s. Jigar Trivedi & Co., Company Secretaries (COP No.18483)",
    "E-voting agency: MUFG Intime India Private Limited (MIIPL)",
-   "Dividend recommended on Non-Convertible Non-Cumulative Redeemable Preference Shares for financial year ended 31st March, 2026",
-   "Annual Report available at https://premiersyntheticsltd.com/wp-content/uploads/2026/08/Annual-Report-2025-26.pdf",
-   "AGM scheduled for Monday 28th September, 2026 at 11.00 AM at Registered Office: Surana House, B/h. Klassic Chambers, Near Swastik X Road, Opp. Narnarayan Complex, Navrangpura, Ahmedabad - 380009",
+   "Annual Report available at: https://premiersyntheticsltd.com/wp-content/uploads/2026/08/Annual-Report-2025-26.pdf",
+   "BSE Scrip Codes: 509835 && 715024",
    "CIN: L70200GJ1970PLC100829",
-   "Statutory Auditor appointment: M/s. A H Mandaliya & Associates, Chartered Accountants (FRN 146705W)",
-   "Dividend declaration on Non-convertible Non-Cumulative Redeemable Preference Shares for financial year ended 31st March, 2026",
-   "Remote e-voting facility provided through NSDL/CDSL/Depository Participant and InstaVote (MUFG Intime India Private Limited)",
+   "AGM scheduled for Monday, 28th September 2026 at 11:00 AM at registered office",
+   "Financial year ended 31st March 2026",
+   "Dividend declared on Non-convertible Non-Cumulative Redeemable Preference Shares for FY ended 31st March 2026",
+   "Special resolution required for approving related party transactions for FY 2026-27",
+   "Mr. Gautamchand Surana is interested in resolution for related party transactions to the extent of his shareholding",
+   "Remote e-voting facility provided through NSDL/CDSL/InstaVote platforms",
+   "RTA: MUFG Intime India Private Limited (formerly Link Intime India Private Limited)",
+   "Gross Revenue from Continuing Operations: Rs. 1,209.61 Lakhs (Previous Year: Rs. 1,710.33 Lakhs)",
+   "Net Profit/(Loss) for the period: Rs. (41.62) Lakhs (Previous Year: Rs. 149.06 Lakhs)",
+   "Authorized Capital: Rs. 30,00,00,000 (30 Crore) divided into 1,00,00,000 Equity Shares of Rs. 10 each and 20,00,000 Non-Convertible Non-Cumulative Redeemable Preference Shares of Rs. 100 each",
+   "Issued, Subscribed and Paid-up Capital: Rs. 14,09,32,000 (14.09 Crore) divided into 45,93,200 Equity Shares of Rs. 10 each and 9,50,000 Non-Convertible Non-Cumulative Redeemable Preference Shares of Rs. 100 each",
+   "Corporate Governance provisions not applicable as equity paid up share capital and net worth below threshold limits under SEBI (LODR) Regulations, 2015",
+   "CSR provisions not applicable as per Section 135 of Companies Act, 2013",
+   "Board met 6 times during FY 2025-26",
+   "Audit Committee met 5 times during FY 2025-26",
+   "Nomination & Remuneration Committee met 2 times during FY 2025-26",
+   "Stakeholder Relationship Committee met 4 times during FY 2025-26",
+   "Independent Directors met on 14th February, 2026",
+   "55th Annual General Meeting held on September 29, 2025",
+   "Annual Return available at: https://premiersyntheticsltd.com/annual-return/",
+   "MUFG Intime India Private Limited (Formerly Link Intime India Private Limited) is the RTA",
    "Company has not accepted any public deposits under Sections 73-76 of Companies Act, 2013",
-   "Loans, guarantees, investments under Section 186 detailed in Notes to Financial Statements",
-   "Related Party Transactions Policy hosted at https://premiersyntheticsltd.com/policy-related-party-transaction-revised/",
-   "Secretarial Auditor: M/s. Jigar Trivedi & Co., Practicing Company Secretaries (C.P. No.18483) for FY 2025-26 to FY 2029-30",
-   "Internal Auditor: M/s. Sanket S. Shah & Associates, Chartered Accountants (FRN No.155308W) for FY 2025-26",
-   "No capital expenditure on energy conservation equipment during the year",
-   "No expenditure on Research and Development during the year",
-   "Foreign Exchange Earned: NIL; Foreign Exchange Used: NIL for FY 2025-26 and FY 2024-25",
-   "No fraud instances reported during the year under Section 143(12)",
-   "Vigil Mechanism/Whistle Blower Policy hosted at https://premiersyntheticsltd.com/policy-whistle-blower-mechanism/",
-   "Company does not have female employees; Internal Complaints Committee (ICC) not constituted under POSH Act",
-   "Compliant with Secretarial Standards SS-1 and SS-2 of ICSI",
-   "Financial statements prepared under Ind AS per Section 133 of Companies Act, 2013",
-   "Familiarization Programme for Independent Directors policy hosted at https://premiersyntheticsltd.com/familiarization-programme-for-independent-directors/",
-   "No change in nature of business during the year",
+   "No capital expenditure incurred on energy conservation equipment during the year",
+   "No expenditure incurred on Research and Development during the year",
+   "Foreign Exchange Earned: NIL, Foreign Exchange Used: NIL for FY 2025-26 and FY 2024-25",
+   "No fraud instances reported during the financial year under review",
+   "Company does not have female employees, hence Internal Complaints Committee (ICC) under POSH Act not constituted",
    "No shares held in demat suspense account or unclaimed suspense account",
-   "No major insurance claims during the year",
+   "No major incidents or accidents warranting insurance claims during the year",
    "SDD software installed on 11th November, 2022 for SEBI (PIT) Regulations compliance",
-   "Proposed appointment of M/s. A H Mandaliya & Associates, Chartered Accountants (FRN 146705W) as Statutory Auditor for 5 years from conclusion of 56th AGM till 61st AGM, subject to shareholder approval",
+   "Financial statements prepared in accordance with Indian Accounting Standards (IND AS) under Section 133 of Companies Act, 2013",
    "CARE Ratings Limited maintained 'B' rating for Company's Non-Cumulative Non-Convertible Redeemable Preference shares",
-   "The Company is exempted from taking declaration signed by Chief Executive Officer stating that the Members of Board of Directors and Senior Management personnel have affirmed compliance with the Code of Conduct under regulation 15(2) read with regulation 17(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
-   "The policy for Code of Conduct has been posted on the website of the Company: https://premiersyntheticsltd.com/code-of-conduct-of-board-of-directors/",
+   "The company is exempted from taking declaration signed by Chief Executive Officer stating that the Members of Board of Directors and Senior Management personnel have affirmed compliance with the Code of Conduct under regulation 15(2) read with regulation 17(5) of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
    "The percentage increase in the median remuneration of the employees of the Company for the Financial Year 2025-26 is not calculated since the major employees resigned before 31st December, 2024.",
    "None of the Directors took any remuneration/sitting fees in the F.Y. 2025-26.",
-   "Remuneration paid to employees (excluding managerial personnel) for FY 2024-25: Rs. 8,12,368; for FY 2025-26: Rs. 3,11,685 (-62% change). Remuneration paid to managerial personnel for FY 2024-25: Rs. 9,97,600; for FY 2025-26: Rs. 12.99% change. Not comparable with Previous Year on account of closure of manufacturing operations of the company.",
+   "Remuneration paid to employees (excluding managerial personnel) for FY 2024-25: Rs. 8,12,368; for FY 2025-26: Rs. 3,11,685 (-62% change). Remuneration paid to managerial personnel for FY 2024-25: Rs. 9,97,600; for FY 2025-26: Rs. 12.99% change.",
    "The remuneration is as per the Remuneration Policy of the Company.",
-   "Registered office: Surana House, B/h. Klassic Chamber, Opp. Narnarayan Complex, Near Swastik X Road, Navrangpura, Ahmedabad - 380009.",
-   "Secretarial Audit Report for Financial Year ended March 31, 2026 by Jigar Trivedi & Co., Practicing Company Secretaries",
-   "Company has reasonably complied with provisions of Act, Rules, Regulations, Guidelines, Standards etc.",
-   "Board of Directors is duly constituted with proper balance of Executive, Non-Executive and Independent Directors",
-   "Adequate notice given to all Directors for Board Meetings; agenda sent at least seven days in advance",
-   "Majority decisions carried through; dissenting members' views captured and recorded",
-   "Adequate systems and processes commensurate with size and operations to monitor compliance",
-   "Compliance with financial laws not reviewed by secretarial auditor as subject to statutory audit",
-   "No specific events/actions during audit period having bearing on company's affairs",
-   "Independent Auditor's Report on Ind AS Financial Statements for year ended March 31, 2026",
-   "Financial statements comply with Indian Accounting Standards (Ind AS) under Section 133 of Companies Act, 2013",
-   "Proper books of account kept as required by law",
-   "Balance Sheet, Statement of Profit and Loss, Cash Flows, Changes in Equity agree with books of account",
-   "None of the directors disqualified as on March 31, 2026 under Section 164(2)",
-   "Report on internal financial controls over financial reporting under Section 143(3)(i)",
-   "Cash loss of Rs. 14.47 lacs incurred in current Financial Year (2025-26). No cash losses in immediate preceding financial year.",
-   "No dividend paid to directors during the year under Section 197.",
-   "Audit trail feature in accounting software operated throughout the year with no tampering instances.",
-   "No proceedings under Benami Transactions (Prohibition) Act.",
-   "No funds advanced/loaned/invested to intermediaries for benefit of ultimate beneficiaries (Management representation).",
-   "No funds received from funding parties with understanding to lend/invest to ultimate beneficiaries (Management representation)."
+   "Certificate of Non-Disqualification of Directors issued by Jigar Trivedi & Co. confirms none of the Directors on the Board have been debarred or disqualified from being appointed or continuing as Directors of Companies by SEBI, Ministry of Corporate Affairs, or any such other Statutory Authority as on 31.03.2026.",
+   "Financial statements authorized for issue by Board of Directors on 29 May 2026.",
+   "Operating cycle ascertained as 12 months for current/non-current classification.",
+   "Financial statements presented in thousands of rupees (Rs '000).",
+   "Cash flow statement prepared under indirect method.",
+   "Depreciation charged on Straight Line Method over useful lives specified in Schedule II of Companies Act, 2013.",
+   "Inventories valued at lower of cost and net realizable value.",
+   "Revenue recognized when control of goods or services are transferred (text cut off).",
+   "Revenue recognition policy: Sale of goods recognized when substantial risks and rewards of ownership transferred; services recognized when work performed; interest income on time basis using effective interest rate.",
+   "Taxation: Current tax measured at amount expected to be paid; deferred tax recognized for timing differences with prudence; assets and liabilities offset when legally enforceable right exists.",
+   "EPS: Basic and diluted EPS computed using weighted average shares; diluted includes potential equity shares from conversion of dilutive instruments.",
+   "Employee benefits: Defined benefit plans (Provident Fund, Gratuity) valued by independent actuarial valuation at year-end using assumptions on discount rate, salary increases, mortality, attrition.",
+   "Borrowing costs: Capitalized for qualifying assets; others charged to Statement of Profit and Loss.",
+   "Financial instruments: Classified at amortized cost, FVTOCI, FVTPL; impairment using expected credit loss model; trade receivables use practical expedient under Ind AS 109 with provision matrix based on historical loss experience and forward-looking information."
   ],
+  "subsidiaries": [
+   {
+    "name": "",
+    "holding_pct": null,
+    "business": "The Company does not have Joint Venture, Associate and Subsidiaries as per rule 6 of the Companies (Accounts) Rules, 2014."
+   },
+   {
+    "name": "None",
+    "holding_pct": null,
+    "business": "The Company does not have any subsidiary as envisaged under section 2(87) of the Companies Act, 2013"
+   }
+  ],
+  "dividend_per_share": "0.01% on Non-Cumulative Non-Convertible Redeemable Preference Shares of the face value of Rs. 100 each as dividend for the financial year 2025-26. No dividend recommended for equity shares.",
   "risks": [
    "No element of risk identified which may be of threat to the existence of the Company",
    "The primary threat crushing corporate margins is the massive gap between rising operational costs and stagnant selling prices.",
@@ -375,41 +400,42 @@
    "Upstream Monopoly Pressures: The consolidation of domestic man-made fiber production among a few massive conglomerates limits the bargaining power of smaller spinning and weaving units.",
    "Traceability Mandates: Tightening international ESG laws (like the EU's digital product passports) place a heavy financial burden on raw material suppliers to certify every step of fiber sourcing.",
    "Effect of economic and political conditions in India, volatility in interest rates, new regulations and Government policies that may impact the Company's business as well as its ability to implement the strategy.",
-   "Defined benefit obligation is highly sensitive to changes in assumptions such as discount rate, future salary increases, mortality rates, and attrition rate.",
-   "Credit risk from receivables and investment securities",
+   "Credit risk from trade receivables",
    "Liquidity risk managed through credit limits with banks",
    "Foreign currency risk primarily with respect to Euro from import of spare parts",
-   "Interest rate risk on debt obligations with floating interest rates"
+   "Interest rate risk on floating rate debt obligations and investments"
   ],
   "litigation": [
-   "No significant/material orders passed by Regulator/Courts/Tribunal impacting going concern status",
+   "No significant/material orders passed by Regulator/Courts/Tribunal impacting going concern status and operations",
    "During the year under review, there were no applications made or proceedings pending in the name of the Company under the Insolvency and Bankruptcy Code, 2016.",
    "There was no Penalties/ punishments/ compounding of offences for the year ended March 31, 2026.",
    "During the year under review, there has been no One Time Settlement of Loans taken from Banks and Financial Institutions.",
-   "Income-tax demand of Rs. 6,16,830 for A.Y. 2015-16 pending with CIT (A) - Appeal submitted and awaiting response.",
+   "The company has no specific events or actions which might have a bearing on the company's affairs in pursuance of the above referred laws, rules, regulations, guidelines, standards, etc.",
    "Income Tax Appeal pending before Commissioner of Income Tax (Appeals) for A.Y.2015-16",
    "Response submitted against outstanding demand for AY 2019-20"
   ],
+  "capex_plans": [
+   {
+    "item": "Energy conservation equipment",
+    "amount_cr": 0,
+    "timeline": "FY 2025-26"
+   }
+  ],
   "outlook": [
    {
-    "statement": "The Indian textile and apparel market is anticipated to grow at a strong CAGR of 10%, reaching USD 350 billion by 2030, with exports contributing USD 100 billion. The technical textiles sector is poised for substantial expansion, with the global market projected to hit approximately USD 309 billion by 2047. The Indian medical textiles segment is expected to grow at 15% annually.",
-    "period": "by 2030 / by 2047"
+    "statement": "Domestically, the Indian textile and apparel market is anticipated to grow at a strong CAGR of 10%, reaching USD 350 billion by 2030, with exports contributing USD 100 billion. The technical textiles sector is poised for substantial expansion, with the global market projected to hit approximately USD 309 billion by 2047. The Indian medical textiles segment is expected to grow at 15% annually.",
+    "period": "by 2030 / 2047"
    },
    {
-    "statement": "Domestic Multi Commodity Exchange (MCX) cotton prices are stabilizing toward a consensus target of approx. \u20b929,000 per bale (170 kg), down from previous highs, easing pressure on cotton yarn manufacturers. However, localized weather disruptions and uneven monsoon patterns continue to keep downside price risks alive.",
+    "statement": "Cotton prices are stabilizing toward a consensus target of approx. \u20b929,000 per bale (170 kg), down from previous highs, easing pressure on cotton yarn manufacturers. However, localized weather disruptions and uneven monsoon patterns continue to keep downside price risks alive.",
     "period": "current"
    },
    {
-    "statement": "Indian Polyester Staple Fiber (PSF) hovers around $1.25 per KG, significantly more expensive than global manufacturing benchmarks like China ($0.95 per KG). Anti-dumping duties and strict QCOs on imported man-made feedstock protect local raw material giants but starve downstream apparel makers of cheaper synthetic inputs. Persistent supply chain disruptions in West Asia keep crude oil derivatives volatile, keeping input expenses high for polyester and nylon variants.",
+    "statement": "Synthetic materials like polyester, viscose, and nylon face the most challenging operational environment due to raw material restrictions. Indian Polyester Staple Fiber (PSF) hovers around $1.25 per KG, significantly more expensive than global benchmarks like China ($0.95 per KG). Anti-dumping duties and strict QCOs on imported man-made feedstock protect local raw material giants but starve downstream apparel makers of cheaper synthetic inputs. Persistent supply chain disruptions in West Asia keep crude oil derivatives volatile, keeping input expenses high for polyester and nylon variants.",
     "period": "current"
    }
   ],
   "borrowings": [
-   {
-    "lender_or_type": "Banks",
-    "amount_cr": 0.05,
-    "note": "The Company has not been sanctioned any working capital limits in excess of Rs.5 Crores in aggregate from banks during the year on the basis of security of current assets of the Company."
-   },
    {
     "lender_or_type": "Axis Bank",
     "amount_cr": 0.1545,
@@ -427,25 +453,21 @@
    },
    {
     "lender_or_type": "Axis Bank - Working Capital Loan",
-    "amount_cr": 1.545144,
+    "amount_cr": 0.1545144,
     "note": "Rate of interest 8.35%, secured against exclusive charge by way of hypothecation on entire current assets (present and future), exclusive charge on immovable property at 10, Smrutikunj Society, Swastik Cross Road, Navangpura, Ahmedabad-380009, and personal guarantee of security provider"
    },
    {
     "lender_or_type": "Non-Current Borrowings",
-    "amount_cr": 4019.949,
-    "note": "As at March 31, 2026 (carrying amount in thousands)"
+    "amount_cr": 40.19949,
+    "note": "As at March 31, 2026 (carrying amount)"
    },
    {
     "lender_or_type": "Current Borrowings",
-    "amount_cr": 4380.709,
-    "note": "As at March 31, 2026 (carrying amount in thousands)"
+    "amount_cr": 43.80709,
+    "note": "As at March 31, 2026 (carrying amount)"
    }
   ],
   "contingent_liabilities": [
-   {
-    "nature": "Income-tax demand under dispute",
-    "amount_cr": 0.061683
-   },
    {
     "nature": "Bank Guarantee given by Bank on behalf of the Company",
     "amount_cr": 0.5915
@@ -454,14 +476,6 @@
     "nature": "Claims against the Company not acknowledged as debt: Income Tax Appeal pending before Commissioner of Income Tax (Appeals) for A.Y.2015-16 and response submitted against outstanding demand for AY 2019-20",
     "amount_cr": 6.2
    }
-  ],
-  "subsidiaries": [
-   {
-    "name": "None",
-    "holding_pct": null,
-    "business": "The Company does not have any subsidiary as envisaged under section 2(87) of the Companies Act, 2013"
-   }
-  ],
-  "dividend_per_share": 0.01
+  ]
  }
 }
