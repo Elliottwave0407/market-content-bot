@@ -34,9 +34,9 @@ def add(i, name, sym, seg):
 nn = ns = 0
 for r in rows(nse):
     ser = r.get("SERIES", "")
-    add(isin_of(r), r.get("NAME OF COMPANY"), r.get("SYMBOL"), "NSE mainboard"); nn += 1
+    add(isin_of(r), (r.get("NAME OF COMPANY") or r.get("NAME_OF_COMPANY")), r.get("SYMBOL"), "NSE mainboard"); nn += 1
 for r in rows(sme):
-    add(isin_of(r), r.get("NAME OF COMPANY"), r.get("SYMBOL"), "NSE SME"); ns += 1
+    add(isin_of(r), (r.get("NAME OF COMPANY") or r.get("NAME_OF_COMPANY")), r.get("SYMBOL"), "NSE SME"); ns += 1
 print("NSE mainboard rows", nn, "| NSE SME rows", ns)
 if nn < 1500 or ns < 200: print("PROBLEM: NSE lists look short; refusing"); sys.exit(1)
 mc = json.load(open(os.path.join(S, "mcap", "mcap.json")))
@@ -60,17 +60,36 @@ for f in glob.glob(os.path.join(S, "results", "*.jsonl")):
     for r in jl(f):
         t = (r.get("ticker") or "").upper()
         if t in sym2isin: posted.add(sym2isin[t])
-by = collections.defaultdict(lambda: [0, 0, 0, 0])   # total, numbers store, posts only, nothing
+# ---- the other three artifacts, per ISIN
+s2i = {v.get("s"): i for i, v in mc.items() if v.get("s")}
+cc = set()
+for f in glob.glob(os.path.join(S, "concall_facts*", "*.jsonl")):
+    for r in jl(f):
+        c = str(r.get("code") or ""); sy = r.get("symbol")
+        if c in s2i: cc.add(s2i[c])
+        if sy in sym2isin: cc.add(sym2isin[sy])
+        if c.startswith("NSE:") and c[4:] in sym2isin: cc.add(sym2isin[c[4:]])
+pp_l, pp_r, ar_l = set(), set(), set()
+for f in glob.glob(os.path.join(S, "ppt_listing", "*.jsonl")):
+    for r in jl(f):
+        if r.get("isin"): pp_l.add(r["isin"])
+for f in glob.glob(os.path.join(S, "ppt_facts", "*.jsonl")):
+    for r in jl(f):
+        if r.get("isin"): pp_r.add(r["isin"])
+for f in glob.glob(os.path.join(S, "annual_reports", "*.jsonl")):
+    for r in jl(f):
+        if r.get("isin"): ar_l.add(r["isin"])
+ar_r = {os.path.basename(f)[:12] for f in glob.glob(os.path.join(S, "annual_report_deep", "INE*.json"))}
+by = collections.defaultdict(lambda: collections.Counter())
 for i, d in U.items():
-    key = " + ".join(sorted(d["seg"]))
-    by[key][0] += 1
-    if held.get(i): by[key][1] += 1
-    elif i in posted: by[key][2] += 1
-    else: by[key][3] += 1
-print("%-34s %6s %8s %9s %8s" % ("segment (listed on)", "total", "numbers", "posts-only", "nothing"))
-for k, v in sorted(by.items(), key=lambda x: -x[1][0]): print("%-34s %6d %8d %9d %8d" % (k, *v))
+    k = " + ".join(sorted(d["seg"])); b = by[k]; b["total"] += 1
+    b["results"] += bool(held.get(i)); b["results_posts_only"] += (not held.get(i)) and i in posted
+    b["concall_read"] += i in cc; b["ppt_listed"] += i in pp_l; b["ppt_read"] += i in pp_r
+    b["ar_listed"] += i in ar_l; b["ar_read"] += i in ar_r
+cols = ["total", "results", "results_posts_only", "concall_read", "ppt_listed", "ppt_read", "ar_listed", "ar_read"]
+print("%-30s" % "segment" + "".join("%12s" % c[:11] for c in cols))
+for k, v in sorted(by.items(), key=lambda x: -x[1]["total"]): print("%-30s" % k + "".join("%12d" % v[c] for c in cols))
 print("TOTAL unique ISINs", len(U))
 os.makedirs(os.path.join(S, "coverage"), exist_ok=True)
-json.dump({"unique_isins": len(U), "by_segment": {k: dict(total=v[0], numbers_store=v[1], posts_only=v[2], nothing=v[3]) for k, v in by.items()},
-           "missing": sorted([{"isin": i, "name": d["name"], "sym": d.get("sym"), "seg": sorted(d["seg"])} for i, d in U.items() if not held.get(i)], key=lambda x: x["isin"])},
-          open(os.path.join(S, "coverage", "universe_results.json"), "w"), indent=0)
+gap = [{"isin": i, "name": d["name"], "sym": d.get("sym"), "seg": sorted(d["seg"]), "results": bool(held.get(i)), "concall": i in cc, "ppt": i in pp_r, "ar_listed": i in ar_l, "ar_read": i in ar_r} for i, d in U.items()]
+json.dump({"unique_isins": len(U), "by_segment": {k: dict(v) for k, v in by.items()}, "companies": sorted(gap, key=lambda x: x["isin"])}, open(os.path.join(S, "coverage", "universe_results.json"), "w"), indent=0)
