@@ -72,7 +72,12 @@ want = [x for x in os.environ.get("ISINS", "").split(",") if x] or (json.load(op
 t0 = time.time(); n = 0
 import threading
 _lk = threading.Lock(); OUTER = int(os.environ.get("OUTER", "3"))      # 4 Dec: read several reports at once (one report at a time took ~2 min each; calls are latency-bound, 429s were rare)
-todo = [x for x in want if recs.get(x) and not os.path.exists(OUT + "%s_%d.json" % (x, FY))]
+def _partial(x):      # 4 Dec: a report saved with failed chunks is incomplete: read it again (kept only if the new read is at least as complete)
+    fn = OUT + "%s_%d.json" % (x, FY)
+    try:
+        d = json.load(open(fn)); return (not d.get("skip")) and d.get("chunks_ok") is not None and int(d["chunks_ok"]) < int(d["chunks"])
+    except Exception: return False
+todo = [x for x in want if recs.get(x) and _partial(x)] + [x for x in want if recs.get(x) and not os.path.exists(OUT + "%s_%d.json" % (x, FY))]
 def one(isin):
     global n
     with _lk:
@@ -97,6 +102,11 @@ def one(isin):
                     if key and key not in seen: seen.add(key); L.append(x)
                 if k_ in f_: f_[k_] = L
         if "other_notable" in acc: acc["other_notable"] = acc["other_notable"][:60]
+        if os.path.exists(fn):
+            try:
+                old = json.load(open(fn))
+                if int(old.get("chunks_ok") or 0) >= ok and not old.get("skip") and ok < len(cs): print(isin, "re-read no better (%d/%d), kept old" % (ok, len(cs))); return
+            except Exception: pass
         json.dump({"isin": isin, "name": r["name"], "fy": FY, "src": r["url"], "model": MODEL, "chars": total, "chunks": len(cs), "chunks_ok": ok, "facts": acc}, open(fn, "w"), indent=1)
         print(isin, r["name"][:26], "chars", total, "chunks %d/%d" % (ok, len(cs)), "%ds" % (time.time() - t0), flush=True)
     except Exception as e: print(isin, "error", str(e)[:80])
