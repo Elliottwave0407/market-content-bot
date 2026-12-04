@@ -98,5 +98,6 @@ print("%-30s" % "segment" + "".join("%12s" % c[:11] for c in cols))
 for k, v in sorted(by.items(), key=lambda x: -x[1]["total"]): print("%-30s" % k + "".join("%12d" % v[c] for c in cols))
 print("TOTAL unique ISINs", len(U))
 os.makedirs(os.path.join(S, "coverage"), exist_ok=True)
+json.dump({d["sym"]: i for i, d in U.items() if d.get("sym")}, open(os.path.join(S, "coverage", "nse_symbol_isin.json"), "w"))
 gap = [{"isin": i, "name": d["name"], "sym": d.get("sym"), "seg": sorted(d["seg"]), "results": bool(held.get(i)), "concall": i in cc, "ppt": i in pp_r, "ar_listed": i in ar_l, "ar_read": i in ar_r} for i, d in U.items()]
 json.dump({"unique_isins": len(U), "by_segment": {k: dict(v) for k, v in by.items()}, "companies": sorted(gap, key=lambda x: x["isin"])}, open(os.path.join(S, "coverage", "universe_results.json"), "w"), indent=0)

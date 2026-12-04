@@ -15,6 +15,8 @@ nse, bse = rd(os.path.join(D, "nse_ar.jsonl")), rd(os.path.join(D, "bse_ar.jsonl
 m = json.load(open(os.path.join(store.ROOT, "mcap", "mcap.json")))
 code2isin = {str(v.get("s")): k for k, v in m.items() if v.get("s")}
 sym2isin = {str(v.get("n")).upper(): k for k, v in m.items() if v.get("n")}
+_sm = os.path.join(store.ROOT, "coverage", "nse_symbol_isin.json")      # 4 Dec: NSE SME records carry no ISIN; the NSE symbol lists (EQUITY_L + SME_EQUITY_L, saved by universe_coverage.py) give it
+if os.path.exists(_sm): sym2isin.update({k.upper(): v for k, v in json.load(open(_sm)).items()})
 def norm(n): return re.sub(r"[^a-z0-9]", "", re.sub(r"\b(limited|ltd|the)\b", "", (n or "").lower()))
 name2isin = {norm(v.get("n")): k for k, v in m.items() if v.get("n")}
 RX = re.compile(r"(20\d\d)\s*[-–/]\s*(?:20)?(\d\d)")
