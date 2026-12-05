@@ -4,9 +4,10 @@ company's numbers. This runs daily (and at every status check) and fails loudly.
   1. nothing we hold has shrunk against the last good baseline (store/_integrity/baseline.json; the baseline only ever moves up)
   2. market-cap file has the big BSE groups (A, B, X) and at least 95% of the baseline
   3. every posted-result row's stored company matches its caption, and no stub row carries numbers or a verdict
+  3b. stale-store rule (5 Dec 2026): the result, concall and presentation stores must have grown within 10 days in a result season (10 Jan-20 Feb, 10 Apr-31 May, 10 Jul-20 Aug, 10 Oct-20 Nov) or 45 days out of season; a store that sits still looks healthy, so this is how a stuck engine is caught
   4. every annual-report deep file and (if the data repo is present) every company page loads as JSON
 Exit 1 on any failure. --save writes the new baseline only when all checks pass."""
-import sys, os, json, glob
+import sys, os, json, glob, datetime
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
 S = os.path.join(ROOT, "store")
 BASE = os.path.join(S, "_integrity", "baseline.json")
@@ -38,6 +39,18 @@ for k, v in now.items():
     tol = 0.05 if k == "market-cap companies" else 0.02
     if b and v < b * (1 - tol): problems.append(f"{k} shrank: {v:,} now vs {b:,} at the last good check")
 notes.append(", ".join(f"{k} {v:,}" for k, v in now.items()))
+
+# 3b. stale-store rule: baseline["_grew"][store] = [last row count, date the count last changed]
+TODAY = datetime.date.today()
+def in_season(d):
+    return any((d.month, d.day) >= a and (d.month, d.day) <= b for a, b in (((1, 10), (2, 20)), ((4, 10), (5, 31)), ((7, 10), (8, 20)), ((10, 10), (11, 20))))
+LIMIT = 10 if in_season(TODAY) else 45
+grew = dict(base.get("_grew") or {})
+for k in ("results_if rows", "results_bse rows", "concall facts rows", "presentation facts rows"):
+    prev = grew.get(k)
+    if not prev or prev[0] != now.get(k): grew[k] = [now.get(k), TODAY.isoformat()]; continue
+    age = (TODAY - datetime.date.fromisoformat(prev[1])).days
+    if age > LIMIT: problems.append(f"{k} has not grown for {age} days (limit {LIMIT} days{' - result season' if LIMIT == 10 else ''}): its engine may be stuck")
 
 try:
     mc = json.load(open(os.path.join(S, "mcap", "mcap.json")))
@@ -86,7 +99,7 @@ for n in notes[1:]: print("note:", n)
 for p in problems: print("PROBLEM:", p)
 if "--save" in sys.argv and not problems:
     os.makedirs(os.path.dirname(BASE), exist_ok=True)
-    merged = {k: max(v, base.get(k, 0)) for k, v in now.items()}
+    merged = {k: max(v, base.get(k, 0)) for k, v in now.items()}; merged["_grew"] = grew
     json.dump(merged, open(BASE, "w"), indent=1)
     print("baseline saved")
 sys.exit(1 if problems else 0)

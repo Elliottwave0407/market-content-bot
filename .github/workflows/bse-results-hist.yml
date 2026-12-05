@@ -1,5 +1,7 @@
 name: bse-results-hist
 on:
+  schedule:
+    - cron: "20 20 * * *"   # daily refresh of the newest 2 quarters (REFRESH defaults to 1 on schedule)
   workflow_dispatch:
     inputs:
       dry:
@@ -37,14 +39,14 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - env:
-          DRY: ${{ github.event.inputs.dry }}
-          MAXN: ${{ github.event.inputs.maxn }}
+          DRY: ${{ github.event.inputs.dry || '0' }}
+          MAXN: ${{ github.event.inputs.maxn || '0' }}
           WORKERS: ${{ github.event.inputs.workers }}
-          BUDGET_MIN: ${{ github.event.inputs.budget_min }}
+          BUDGET_MIN: ${{ github.event.inputs.budget_min || '150' }}
           ALL: ${{ github.event.inputs.all }}
-          REFRESH: ${{ github.event.inputs.refresh }}
+          REFRESH: ${{ github.event_name == 'schedule' && '1' || github.event.inputs.refresh }}
           START: ${{ github.event.inputs.start }}
-          MAX_DAYS: ${{ github.event.inputs.maxn }}
+          MAX_DAYS: ${{ github.event.inputs.maxn || '0' }}
         run: |
           if [ "${{ github.event.inputs.events }}" = "1" ]; then
             if [ "${{ github.event.inputs.dry }}" = "1" ]; then export MAX_DAYS=${MAXN:-10}; else export MAX_DAYS=0; fi

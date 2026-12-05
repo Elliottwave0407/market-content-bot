@@ -1,6 +1,8 @@
 name: universe-coverage
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "50 23 * * *"
 permissions:
   contents: write
 concurrency:
