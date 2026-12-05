@@ -18,6 +18,17 @@ try:
             except Exception: continue
             if d.get("code"): codes.setdefault(str(d["code"]), d.get("name") or "")
     p("companies with concall transcripts:", len(codes))
+    # 5 Dec 2026: whole universe, not only companies with transcripts: every BSE scrip in the market-cap file, plus NSE symbols with no BSE code (NSE SME and NSE-only)
+    extra = {}
+    try:
+        mcap = json.load(open("store/mcap/mcap.json")); have_isin = set()
+        for isin, v in mcap.items():
+            have_isin.add(isin)
+            if v.get("s"): codes.setdefault(str(v["s"]), v.get("n") or "")
+        for sym, isin in json.load(open("store/coverage/nse_symbol_isin.json")).items():
+            if isin not in have_isin: codes.setdefault("N:" + sym, sym); extra["N:" + sym] = (isin, sym, sym)
+    except Exception as e: p("universe add failed", repr(e)[:80])
+    p("companies in the whole universe:", len(codes))
     nse = {}
     for n in ("ind_niftytotalmarket_list", "ind_nifty500list", "ind_niftymicrocap250_list", "ind_niftysmallcap250list"):
         try:
@@ -40,7 +51,7 @@ try:
     out = {}
     need = []
     for c, nm in codes.items():
-        isin, sym, bn = bse.get(c, (None, None, None))
+        isin, sym, bn = extra.get(c) or bse.get(c, (None, None, None))
         e = {"name": nm or bn, "isin": isin, "symbol": sym}
         if isin in nse: e["nse_sector"] = nse[isin][0]; e["nse_symbol"] = nse[isin][1]; e["src"] = "nse"
         out[c] = e
@@ -55,7 +66,7 @@ try:
         else:
             if time.time() - T0 > BUDGET: break
             v = {}
-            tries = ([f"{e['symbol']}.NS"] if e.get("symbol") else []) + [f"{c}.BO"] + ([f"{e['symbol']}.BO"] if e.get("symbol") else [])
+            tries = ([f"{e['symbol']}.NS"] if e.get("symbol") else []) + ([] if c.startswith("N:") else [f"{c}.BO"]) + ([f"{e['symbol']}.BO"] if e.get("symbol") and not c.startswith("N:") else [])
             for t in tries:
                 try:
                     i = yf.Ticker(t).get_info()
@@ -68,6 +79,9 @@ try:
         if v.get("sector") or v.get("industry"): e["yf_sector"] = v.get("sector"); e["yf_industry"] = v.get("industry"); e["src"] = "yahoo"
     json.dump(cache, open(f"{ROOT}/yahoo_cache.json", "w"))
     for c, e in out.items(): e.setdefault("src", "none")
+    try: before = len(json.load(open(f"{ROOT}/sector_map.json")))
+    except Exception: before = 0
+    if len(out) < before: raise SystemExit(f"refusing to shrink the sector map {before} -> {len(out)}")
     json.dump(out, open(f"{ROOT}/sector_map.json", "w"), separators=(",", ":"))
     import collections
     cnt = collections.Counter(e["src"] for e in out.values())

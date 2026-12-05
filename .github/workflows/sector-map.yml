@@ -1,10 +1,12 @@
 name: sector-map
 on:
+  schedule:
+    - cron: "30 21 * * 6"
   workflow_dispatch:
     inputs:
       budget_min:
         description: "minutes to spend on Yahoo lookups"
-        default: "40"
+        default: "100"
 permissions:
   contents: write
 concurrency:
@@ -13,7 +15,7 @@ concurrency:
 jobs:
   a:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 130
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -23,7 +25,7 @@ jobs:
           cache-dependency-path: requirements.txt
       - run: pip install -r requirements.txt
       - env:
-          BUDGET_MIN: ${{ github.event.inputs.budget_min || '40' }}
+          BUDGET_MIN: ${{ github.event.inputs.budget_min || '100' }}
         run: python scripts/sector_map.py
       - name: Save sector map
         if: always()
