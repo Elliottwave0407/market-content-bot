@@ -6,40 +6,40 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 350070,
  "chunks": 9,
- "chunks_ok": 8,
+ "chunks_ok": 9,
  "facts": {
   "business": {
-   "description": "Super Sales India Limited acts as a selling agent for LMW Limited's machinery, earning commission on sales of machinery, components, and erection charges. It also manufactures and supplies gears, gear boxes, and accessories through its Engineering Division, and provides services to LMW Limited. The company has a Textile Division and an Engineering Division - Gears unit.",
+   "description": "Super Sales India Limited acts as a selling agent for machineries manufactured by LMW Limited, earning commission on sales of machineries, components, and erection charges. The company also supplies gears, gear boxes, and accessories from its Engineering Division and provides services to LMW Limited.",
    "products": [
     {
-     "name": "Selling agent commission for machinery, components, erection charges",
+     "name": "Selling agent services for textile machinery, CNC/HMC machines, casting & aerospace components, spares and accessories",
      "share_of_revenue_pct": null,
-     "note": "Major part of revenue"
+     "note": "Commission-based revenue from sale of LMW Limited products"
     },
     {
      "name": "Gears, gear boxes, accessories",
      "share_of_revenue_pct": null,
-     "note": "Manufactured at Engineering Division"
+     "note": "Manufactured at Engineering Division and supplied to LMW Limited"
     },
     {
      "name": "Services to LMW Limited",
      "share_of_revenue_pct": null,
-     "note": ""
+     "note": "Provided by the company to LMW Limited"
     },
     {
      "name": "Textile spinning machinery (Agency)",
      "share_of_revenue_pct": null,
-     "note": "Agency Division revenue Rs.1801.10 Lakhs"
+     "note": "Agency Division revenue Rs. 1801.10 Lakhs in 2025-26"
     },
     {
      "name": "Yarn",
      "share_of_revenue_pct": null,
-     "note": "Textile Division revenue Rs.33581.33 Lakhs"
+     "note": "Textile Division revenue Rs. 33581.33 Lakhs in 2025-26"
     },
     {
      "name": "Gearboxes",
      "share_of_revenue_pct": null,
-     "note": "Engineering Division revenue Rs.6491.31 Lakhs"
+     "note": "Engineering Division revenue Rs. 6491.31 Lakhs in 2025-26"
     },
     {
      "name": "Textile spinning machinery (Agency Division)",
@@ -54,7 +54,7 @@
     {
      "name": "Gearboxes (Engineering Division)",
      "share_of_revenue_pct": null,
-     "note": "OEM business and gearbox manufacturing for industrial applications"
+     "note": "OEM business and gearbox manufacturing for industrial sectors"
     },
     {
      "name": "Commission and erection charges",
@@ -72,44 +72,14 @@
      "note": ""
     },
     {
-     "name": "Yarn - Direct Export",
-     "share_of_revenue_pct": null,
-     "note": "Export sales"
-    },
-    {
-     "name": "Yarn - Merchant Export",
-     "share_of_revenue_pct": null,
-     "note": "Export sales"
-    },
-    {
-     "name": "Gears - Direct Export",
-     "share_of_revenue_pct": null,
-     "note": "Export sales"
-    },
-    {
-     "name": "Yarn & Cotton",
-     "share_of_revenue_pct": null,
-     "note": "Domestic sales"
-    },
-    {
      "name": "Cotton Waste",
      "share_of_revenue_pct": null,
      "note": "Domestic sales"
     },
     {
-     "name": "Commission Receipts",
+     "name": "Services",
      "share_of_revenue_pct": null,
-     "note": "Sale of services"
-    },
-    {
-     "name": "Erection Charges Receipts",
-     "share_of_revenue_pct": null,
-     "note": "Sale of services"
-    },
-    {
-     "name": "Service Charges",
-     "share_of_revenue_pct": null,
-     "note": "Sale of services"
+     "note": "Commission receipts, erection charges, service charges"
     },
     {
      "name": "Agency",
@@ -130,30 +100,57 @@
    "customers": [
     "LMW Limited",
     "Spinning mills",
-    "Overseas customers (yarn exports)",
-    "Sectors: construction, cement, power, mining (gearboxes)",
+    "Overseas customers for yarn and gears",
+    "Sectors: construction, cement, power, mining (Engineering Division)",
     "Spinning mills (textile machinery)",
     "Yarn buyers (domestic and export)",
-    "OEM customers (gearboxes)",
+    "OEM customers (engineering division)",
     "Overseas customers (repeat orders for yarn and gears)",
     "The company derives revenue from transactions with one single external customer which is more than 10% of its total revenue in its Textile, Agency and Engineering segments and the total revenue from that single customer is Rs 5,031.74 Lakhs (Previous Period Rs. 5,284.47 Lakhs)."
    ],
+   "plants": [
+    {
+     "location": "Engineering Division - Gears unit",
+     "capacity": ""
+    },
+    {
+     "location": "Textile Division",
+     "capacity": ""
+    },
+    {
+     "location": "Jay Textiles \u2013 Unit I, Ayyampalayam, Pollachi - 642 005",
+     "capacity": ""
+    },
+    {
+     "location": "Jay Textiles \u2013 Unit II, Othakkalmandapam, Coimbatore - 641 032",
+     "capacity": ""
+    },
+    {
+     "location": "Engineering Division, Thekkampatti, Mettupalayam - 641 113",
+     "capacity": ""
+    },
+    {
+     "location": "Agency Division, Perumal Complex, 69, Nethaji Road, Pappanaickenpalayam, Coimbatore - 641 037",
+     "capacity": ""
+    }
+   ],
    "value_chain_position": "manufacturer",
    "end_markets": [
-    "Textile Machinery",
+    "Textile machinery",
     "CNC and HMC machines",
     "Casting & Aerospace Components",
-    "Textile",
+    "Textile industry",
     "Construction",
     "Cement",
     "Power",
     "Mining",
-    "Renewable energy",
+    "Technical textiles",
     "Textile spinning industry",
+    "Renewable energy",
     "Industrial automation",
-    "Textile industry",
-    "Engineering industry",
-    "Agency services"
+    "Textiles",
+    "Engineering",
+    "Agency"
    ],
    "geographies": [
     {
@@ -195,52 +192,44 @@
    ],
    "raw_materials": [
     "Imported cotton",
+    "Domestic cotton (not fully suitable for desired product standards)",
     "Steel rods and castings"
-   ],
-   "plants": [
-    {
-     "location": "Jay Textiles \u2013 Unit I, Ayyampalayam, Pollachi - 642 005",
-     "capacity": ""
-    },
-    {
-     "location": "Jay Textiles \u2013 Unit II, Othakkalmandapam, Coimbatore - 641 032",
-     "capacity": ""
-    },
-    {
-     "location": "Engineering Division, Thekkampatti, Mettupalayam - 641 113",
-     "capacity": ""
-    },
-    {
-     "location": "Agency Division, Perumal Complex, 69, Nethaji Road, Pappanaickenpalayam, Coimbatore - 641 037",
-     "capacity": ""
-    }
    ]
   },
   "orders_or_contracts": [
    {
-    "statement": "Approval sought for related party transactions with LMW Limited not exceeding Rs.200 Crores for the period from conclusion of this AGM till conclusion of next AGM",
+    "statement": "Approval sought for related party transactions with LMW Limited for an amount not exceeding Rs.200 Crores for the period from conclusion of 44th AGM till conclusion of next AGM",
     "value_cr": 200
+   },
+   {
+    "statement": "Purchase or sale of products, materials and goods, rendering and availing of services, purchase of machineries, its parts and components and leasing of properties, appointment of agency for purchase or sale of products, materials, services with LMW Limited",
+    "value_cr": 74.1075
    }
   ],
   "related_party": [
    {
     "party": "LMW Limited (formerly Lakshmi Machine Works Limited)",
-    "nature": "Selling agent for machinery, supplier of gears/gear boxes/accessories, service provider, purchaser of raw materials/machineries/spares",
+    "nature": "Selling agent for LMW machineries; supplier of gears, gear boxes, accessories; service provider; purchaser of raw materials, machineries and spares from LMW",
     "amount_cr": 200
    },
    {
     "party": "LMW Limited",
-    "nature": "Related party forming part of promoter group; Super Sales India Limited holds 2.15% equity; Directors and relatives hold 24.10% equity; LMW does not hold shares in Super Sales India Limited",
+    "nature": "Related party forming part of promoter group; Super Sales India Limited holds 2.15% equity; Directors and relatives hold 24.10% equity; Directors and relatives hold 59.43% equity in Company",
     "amount_cr": null
+   },
+   {
+    "party": "LMW Limited",
+    "nature": "Directors along with their relatives hold more than 2% of the Paid-up share capital of the Company and hence it is a related party. Purchase or sale of products, materials and goods, rendering and availing of services, purchase of machineries, its parts and components and leasing of properties, appointment of agency for purchase or sale of products, materials, services.",
+    "amount_cr": 74.1075
    },
    {
     "party": "Quattro Engineering India Limited (formerly Lakshmi Life Sciences Limited)",
     "nature": "Holding more than 10% share capital in Super Sales India Limited",
-    "amount_cr": 0
+    "amount_cr": null
    },
    {
     "party": "Ms. Shivali Jayavarthanavelu (Non-Executive Director)",
-    "nature": "Holding more than 10% share capital; paid sitting fee of Rs. 1.25 lakhs for attending Board Meetings",
+    "nature": "Holding more than 10% share capital; paid Rs. 1.25 lakhs sitting fee for Board meetings",
     "amount_cr": 0.0125
    },
    {
@@ -280,46 +269,46 @@
    },
    {
     "party": "LMW Limited",
-    "nature": "Purchase of goods, Purchase of Fixed Assets, Sale of goods, Services received, Services provided, Lease charges, Agency Arrangement, Remuneration to KMP, Contribution to Gratuity, Dividend Income, Dividend Paid",
+    "nature": "Purchase of goods, Purchase of Fixed Assets, Sale of goods, Services received, Services provided, Lease charges, Agency Arrangement, Remuneration to KMP, Contribution to Gratuity, Dividend Income, Dividend Paid, Outstanding",
     "amount_cr": 20.3075
    },
    {
     "party": "Lakshmi Electrical Drives Private Limited",
-    "nature": "Purchase of goods, Purchase of Fixed Assets, Sale of goods, Services received, Services provided",
+    "nature": "Purchase of goods, Purchase of Fixed Assets, Sale of goods, Services received, Services provided, Outstanding",
     "amount_cr": 4.2221
    },
    {
     "party": "Lakshmi Life Sciences Private Limited",
-    "nature": "Purchase of goods, Purchase of Fixed Assets, Sale of goods, Services received, Services provided",
-    "amount_cr": 0.81
+    "nature": "Purchase of goods, Purchase of Fixed Assets, Sale of goods, Services received, Services provided, Outstanding",
+    "amount_cr": 0.081
    },
    {
     "party": "Revantha Services Private Limited",
-    "nature": "Purchase of goods, Services received, Services provided",
-    "amount_cr": 0.0
+    "nature": "Purchase of goods, Services received, Services provided, Outstanding",
+    "amount_cr": 0
    },
    {
     "party": "Super Sales India Limited Employees Gratuity Fund",
-    "nature": "Contribution to Gratuity Fund",
+    "nature": "Contribution to Gratuity",
     "amount_cr": 0.3283
    },
    {
     "party": "Key Management Personnel",
-    "nature": "Short term employee benefits, Post-employment benefits",
+    "nature": "Remuneration",
     "amount_cr": 1.5962
    }
   ],
   "auditor": {
    "name": "M/s. Subbachar & Srinivasan, Chartered Accountants (Firm Registration No. 004083S)",
-   "opinion": "Certified that the Company has complied with the conditions of Corporate Governance as specified in the relevant Regulations of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as applicable during the year ended 31st March, 2026.",
+   "opinion": "There is no qualification, reservation, adverse remarks or disclaimer by the Statutory Auditors in their audit report",
    "qualifications_or_emphasis": [
     "Such compliance is neither an assurance as to the future viability of the Company nor as to the efficiency or effectiveness with which the Management has conducted the affairs of the Company."
    ],
    "key_audit_matters": [
-    "Evaluation of uncertain tax positions - disputed statutory dues of electricity generation tax of Rs. 371.05 lakhs",
-    "Recoverability of income tax assets and receivables from government authorities",
+    "Evaluation of uncertain tax positions - disputed electricity generation tax of Rs. 371.05 lakhs",
+    "Recoverability of income tax assets (Rs. 237.81 lakhs non-current, Rs. 26.78 lakhs current liability) and receivables from government authorities (Rs. 287.09 lakhs)",
     "Revenue from contracts with customers - commission and erection charges under selling agency arrangement",
-    "Assessment of carrying value of investments - listed equity instruments designated at FVTOCI with fair value changes through OCI of Rs. 23,280.69 lakhs"
+    "Assessment of carrying value of investments - listed equity instruments at FVTOCI with fair value changes of Rs. 23,280.69 lakhs"
    ]
   },
   "governance": {
@@ -329,19 +318,11 @@
      "pct": 3.15
     },
     {
-     "name": "Sri. Sanjay Jayavarthanavelu, Chairman",
+     "name": "Quattro Engineering India Limited",
      "pct": null
     },
     {
      "name": "Ms. Shivali Jayavarthanavelu",
-     "pct": null
-    },
-    {
-     "name": "Sri. Ravi Sam",
-     "pct": null
-    },
-    {
-     "name": "Quattro Engineering India Limited",
      "pct": null
     },
     {
@@ -358,20 +339,23 @@
     }
    ],
    "director_changes": [
-    "Appointment of M/s. S. Krishnamoorthy & Co, Chartered Accountants (Firm Registration No. 001496S) as Statutory Auditors for 5 years from FY 2026-27 to 2030-31, replacing M/s. Subbachar & Srinivasan",
+    "Appointment of M/s. S. Krishnamoorthy & Co, Chartered Accountants as Statutory Auditors for 5 years (2026-27 to 2030-31) in place of retiring M/s. Subbachar & Srinivasan",
     "Sri. Sanjay Jayavarthanavelu retires by rotation and offers himself for re-appointment",
-    "Sri. Sanjay Jayavarthanavelu, Director (DIN: 00004505) retires by rotation at the ensuing Annual General Meeting, being eligible, offers himself for re-appointment.",
-    "Sri. Sanjay Jayavarthanavelu, Chairman (DIN 00004505) is retiring at the ensuing annual general meeting and is eligible for re-appointment.",
-    "Sri. B. Lakshmi Narayana appointed as Independent Director for five years from 23rd October, 2023 to 22nd October, 2028 (approved at 41st AGM on 28.07.2023).",
-    "Sri. Gopinath Bala appointed as Independent Director for five years from 29th May, 2024 to 28th May, 2029 (approved at 42nd AGM on 02.08.2024).",
-    "Sri. G. Mani re-appointed as Managing Director for period from 24th October, 2024 to 23rd October, 2027 (approved at 42nd AGM on 02.08.2024).",
-    "Sri. Arun Selvaraj appointed as Independent Director from 31st January, 2025 to 30th January, 2030 (approved through Postal Ballot during 2024-25).",
+    "Sri. Sanjay Jayavarthanavelu, Director (DIN: 00004505) retires by rotation at ensuing AGM, offers himself for re-appointment",
+    "There is no appointment of Director, Key managerial Personnel and there is no change in the Key Managerial Personnel during the financial year 2025-26.",
+    "There is no resignation of any of the director or key managerial personnel during the year 2025-26.",
+    "Sri. Venkataraj Ramanujam, DGM - HR resigned effective 02.05.2025",
+    "Sri. Hariharan A J, DGM - HR appointed effective 31.12.2025",
+    "Sri. Hariharan A J, DGM - HR resigned effective 24.01.2026",
+    "Sri. K. Selvam, GM - Jay Textiles Unit I resigned effective 11.03.2026",
+    "Sri. Sanjay Jayavarthanavelu, Chairman retiring at ensuing AGM and eligible for re-appointment",
+    "Sri. Arun Selvaraj appointed as Independent Director from 31.01.2025 to 30.01.2030 (via Postal Ballot in 2024-25)",
     "Sri.S.Venkataraman, Non-executive, Independent Director (upto 26.08.2024)",
     "Sri.Vijayalakshmi Narendra, Non-executive, Independent Director (upto 01.02.2025)",
     "Sri.Gopinath Bala (with effect from 29.05.2024)",
     "Sri.Arun Selvaraj (with effect from 31.01.2025)"
    ],
-   "auditor_change": "M/s. S. Krishnamoorthy & Co appointed as Statutory Auditors for 5 years from FY 2026-27 to 2030-31, replacing M/s. Subbachar & Srinivasan",
+   "auditor_change": "M/s. S. Krishnamoorthy & Co, Chartered Accountants (Firm Registration No. 001496S) proposed as new Statutory Auditors for 5 years from 2026-27 to 2030-31, replacing M/s. Subbachar & Srinivasan",
    "promoter_holding_pct": 59.43
   },
   "people": {
@@ -403,6 +387,14 @@
     {
      "name": "S. K. Radhakrishnan",
      "role": "Company Secretary"
+    },
+    {
+     "name": "Sanjay Jayavarthanavelu",
+     "role": "Chairman"
+    },
+    {
+     "name": "G. Mani",
+     "role": "MD & Chairman of CSR Committee"
     },
     {
      "name": "Sri. C.V. Venkatesh",
@@ -484,66 +476,66 @@
    "employees": 1228
   },
   "other_notable": [
-   "AGM scheduled for 20th July 2026 at 3.30 PM IST through VC/OAVM",
+   "44th AGM scheduled for 20th July 2026 at 3.30 PM IST through VC/OAVM",
    "Register of Members and Share Transfer Books closed from 14th July 2026 to 20th July 2026",
    "Record date for dividend: 13th July 2026",
    "Cost Auditor remuneration: Rs. 1,50,000 plus out of pocket expenses and taxes for FY 2026-27",
-   "Proposed Statutory Auditor fees for FY 2026-27: Rs. 9,00,000 (previous: Rs. 6,50,000)",
-   "Unclaimed dividends from 2018-19 to 2024-25 to be transferred to IEPF after 7 years",
-   "Second 100 Days campaign 'Saksham Niveshak' from 1st April 2026 to 9th July 2026 for unclaimed dividends and KYC updates",
-   "Dividend payment only in electronic mode per SEBI regulations",
-   "Securities issuance only in demat form per SEBI Master Circular dated 6th February 2026",
+   "Proposed Statutory Auditor fees: Rs. 9,00,000 for FY 2026-27 (vs Rs. 6,50,000 paid to outgoing auditors)",
+   "Sri. Sanjay Jayavarthanavelu holds 96,838 equity shares (3.15% of paid-up capital) and beneficially holds 31.94% of share capital",
+   "Sri. Sanjay Jayavarthanavelu retired from Lakshmi Electrical Control Systems Limited effective 25.08.2025",
    "Company registered on SMART ODR Portal for investor grievance resolution",
-   "Proposed material related party transaction with LMW Limited up to Rs. 200 Crores for period from conclusion of 44th AGM till conclusion of next AGM in 2027 (approx 12-13 months), with year-wise limits of Rs. 100 Crores each for FY 2026-27 and FY 2027-28, fungible between years.",
-   "Previous FY transactions with LMW Limited: Purchase of Goods Rs.720.51 Lakhs, Purchase of Fixed Assets Rs.831.19 Lakhs, Sale of Goods Rs.4051.51 Lakhs, Receiving of Services Rs.3.47 Lakhs, Services Provided Rs.477.30 Lakhs, Lease Charges Rs.8.09 Lakhs, Agency Arrangement Rs.1318.68 Lakhs.",
-   "LMW Limited financial performance (immediately preceding FY): Turnover Rs.2,909.40 Crores, PBT Rs.286.87 Crores, PAT Rs.238.24 Crores, Net worth Rs.2,871.83 Crores.",
-   "44th AGM scheduled for Monday, 20th July 2026 at 3.30 PM via VC/OAVM.",
-   "Remote e-voting period: 17th July 2026 (9:00 AM) to 19th July 2026 (5:00 PM). Cut-off date: 13th July 2026.",
-   "Dividend record date: 13th July 2026.",
-   "Shares listed on BSE Limited, regularly traded, not suspended.",
-   "Industrial relations cordial.",
-   "Total fee for all services to statutory auditors and network entities: Rs. 6.50 Lakhs (consolidated basis).",
-   "No complaints filed, disposed, or pending under Sexual Harassment of Women at Workplace Act, 2013 during FY2025-26.",
-   "Company has not entered into any forward cover or hedging for commodity price risk or foreign exchange risk.",
-   "Commodity risk management policy: Maintain 2-3 months' stock of cotton; maintain average 2 months' stock of steel rods and castings with orders placed one month in advance.",
-   "Total exposure to commodities: Rs. 24,154.39 Lakhs (Cotton: Rs. 21,512.30 Lakhs, 12,922.71 tonnes; Steel rods and castings: Rs. 2,642.09 Lakhs, 518.98 tonnes).",
-   "No hedging undertaken for cotton or steel rods and castings.",
-   "Company has not obtained any credit rating during 2025-26.",
-   "No material significant related party transaction that would have been a potential conflict with the interests of the Company at large.",
-   "No penalty or strictures imposed by any Regulatory Authority for non-compliance relating to capital markets during last three years.",
-   "Vigil mechanism/whistle blower policy adopted; no person denied access to Audit Committee.",
-   "Company has complied with all applicable mandatory compliance requirements; not adopted any non-mandatory requirements under SEBI LODR Regulations, 2015.",
-   "Board accepted all recommendations of Committees during 2025-26.",
-   "Certificate obtained from Sri. M.R.L. Narasimha, Practising Company Secretary, confirming no director is debarred or disqualified by SEBI or MCA.",
-   "Company has complied with all requirements of SEBI LODR Regulations 2015 (Regulations 17-27) except Policy for deciding material subsidiary which is not applicable",
-   "No non-mandatory requirements adopted under SEBI LODR Regulations",
+   "Second 100 Days campaign 'Saksham Niveshak' from 1st April 2026 to 9th July 2026 for unclaimed dividends",
+   "Proposed Material Related Party Transaction with LMW Limited up to Rs. 200 Crores for period from conclusion of 44th AGM till conclusion of next AGM in 2027 (approx 12-13 months), with year-wise limits of Rs. 100 Crores each for FY 2026-27 and FY 2027-28, fungible between years",
+   "Previous FY transactions with LMW Limited: Purchase of Goods Rs. 720.51 Lakhs, Purchase of Fixed Assets Rs. 831.19 Lakhs, Sale of Goods Rs. 4051.51 Lakhs, Receiving of Services Rs. 3.47 Lakhs, Services Provided Rs. 477.30 Lakhs, Lease Charges Rs. 8.09 Lakhs, Agency Arrangement Rs. 1318.68 Lakhs",
+   "LMW Limited financial performance (immediately preceding FY): Turnover Rs. 2,909.40 Crores, PBT Rs. 286.87 Crores, PAT Rs. 238.24 Crores, Net worth Rs. 2,871.83 Crores",
+   "44th AGM scheduled for Monday, 20th July 2026 at 3:30 PM via VC/OAVM",
+   "Remote e-voting period: 17th July 2026 (9:00 AM) to 19th July 2026 (5:00 PM); Cut-off date: 13th July 2026",
+   "NSDL engaged as authorized agency for e-voting; Scrutinizer: Sri. M. D. Selvaraj, Company Secretary in Practice",
+   "Shares listed on BSE Limited; listing fee paid; shares regularly traded, not suspended",
+   "Industrial relations cordial",
+   "Statutory Auditors appointed for five years from FY 2021-22, retiring at conclusion of 44th AGM",
+   "The Company has invested in the equity shares of Aghanaswath Helios Energy Private Limited for Rs. 2.60 Lakhs, Jsalis Energy Private Limited for Rs. 16,000 and Mahalakshmi Green Energy Private Limited for Rs. 3,500 during the financial year 2025-26. All the investments made for the purpose of purchase of solar power to avail the benefit of group captive power concept.",
+   "The Company has utilized 69.44 % of energy requirements through wind and solar power.",
+   "Foreign Exchange Earned: Rs. 4257.03 Lakhs; Foreign Exchange Outgo: Rs. 2259.47 Lakhs",
+   "The Company has transferred the unclaimed dividend of Rs. 1,95,620/- after a period of seven years to the Investors Education and Protection Fund and 3378 shares have also been transferred to the Investors Education and Protection Fund.",
+   "The Company has established vigil mechanism and adopted whistle blower policy. During the year under review, there was no complaint received under this mechanism.",
+   "The Company has constituted Internal Complaints Committee under the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013. Number of complaints filed during the financial year - Nil; disposed of - Nil; pending - Nil.",
+   "The Company has spent Rs. 40.00 Lakhs on CSR activities during the financial year 2025-26 despite no obligation due to loss in preceding financial year.",
+   "Managing Director remuneration increased by 9.49%, CFO remuneration increased by 13.08% and Company Secretary remuneration increased by 9.05%. Median Employee remuneration increased by 8.99%.",
+   "The Board of Directors met 5 times during the year 2025-26.",
+   "The paid up share capital of the Company as at 31st March, 2026 stood at Rs. 307.15 Lakhs.",
+   "The Company has not accepted or holds any deposit from the public or directors or shareholders.",
+   "The Company has complied with the provisions of the Maternity Benefit Act, 1961.",
+   "Essential Commodities Act, 1955, with reference to \"Hank Yarn Packing Notification, 2003\" is specifically applicable to the Company.",
+   "Total fee for all services to statutory auditors and network entities: Rs. 6.50 Lakhs",
+   "No credit rating obtained for any debt instrument, fixed deposit or scheme during 2025-26",
+   "No GDR/ADR issued",
+   "No forward cover or hedging for commodity price risk or foreign exchange risk",
+   "Commodity risk management: Cotton - maintain 2-3 months stock; Steel rods and castings - maintain 2 months average stock, orders placed 1 month in advance",
+   "Total commodity exposure: Rs. 24,154.39 Lakhs (Cotton: Rs. 21,512.30 Lakhs, 12,922.71 tonnes; Steel rods and castings: Rs. 2,642.09 Lakhs, 518.98 tonnes)",
+   "No hedging undertaken for commodities",
+   "Zero investor complaints received and outstanding during FY2025-26",
+   "Zero sexual harassment complaints filed, disposed, or pending during FY2025-26",
+   "Board accepted all committee recommendations during 2025-26",
+   "Certificate obtained from Practising Company Secretary that no directors are debarred or disqualified",
+   "Familiarization programme for independent directors held on 30th March 2026",
+   "Skill matrix identified: Leadership, Board services & Corporate Governance, Business strategy, Technology & innovation, Financial, Sales & marketing, Human resources",
+   "Company complied with Regulations 17-27 of SEBI LODR except Policy for material subsidiary (not applicable)",
+   "No non-mandatory requirements adopted under SEBI LODR",
    "No material subsidiaries",
-   "Unclaimed shares transferred to IEPF during 2018-19; no unclaimed shares at beginning or end of year",
-   "No agreements binding on listed entity disclosed under clause 5A of Schedule III",
+   "Unclaimed shares transferred to IEPF in 2018-19; nil unclaimed shares at beginning/end of year",
+   "No agreements binding listed entity under clause 5A of Schedule III",
+   "Code of conduct compliance certified by Board members and Senior Management",
+   "CEO/CFO certified financial statements, internal controls, no fraud, no significant changes in accounting policies or internal controls",
    "Certificate of non-disqualification of directors obtained from Practising Company Secretary M.R.L. Narasimha",
-   "CEO & CFO certificate confirms no fraud, no significant changes in internal controls or accounting policies",
-   "Audit trail feature in accounting software operated throughout year except for standalone HR software",
-   "Cost records maintained as per Section 148 of Companies Act, 2013",
-   "No benami property proceedings, no deposits accepted, no loans/guarantees/investments made during year",
+   "Auditor's report includes CARO 2020 annexure with observations on inventory/receivable variances with bank returns (reconciled)",
+   "Cost records maintained as per Section 148",
+   "Statutory dues generally regular; no undisputed dues outstanding >6 months",
+   "No benami property proceedings, no unrecorded income surrendered, no wilful default",
+   "Audit trail feature in accounting software operated throughout year except HR software (non-editable at database level)",
    "No fraud by the Company or any fraud on the Company has been noticed or reported during the year.",
    "No whistle blower complaints were received by the company during the year.",
-   "The Company is in compliance with Section 177 and 188 of the Companies Act, 2013 with respect to applicable transactions with the related parties.",
-   "The company has an internal audit system commensurate with the size and nature of its business.",
-   "The company has not incurred cash losses during the financial year covered by audit and the immediately preceding financial year.",
-   "No unspent amounts towards Corporate Social Responsibility (CSR) on ongoing projects or other than ongoing projects.",
-   "The company is not required to prepare consolidated financial statements.",
-   "Exceptional items of Rs. 28.97 lakhs reported in FY 2025-26.",
-   "Dividends paid during FY 2025-26: Rs. 76.79 lakhs.",
-   "Revenue from Operations for FY 2025-26: Rs. 41,053.64 lakhs.",
-   "Profit for the period FY 2025-26: Rs. 356.56 lakhs.",
-   "Total Comprehensive Income for FY 2025-26: Rs. (7,745.95) lakhs.",
-   "Basic and Diluted EPS for FY 2025-26: Rs. 11.61 per share.",
-   "The company uses a provision matrix based on historically observed default rates adjusted for forward-looking estimates to determine impairment loss on trade receivables.",
-   "The company has funded its gratuity defined benefit plan with Life Insurance Corporation of India (LIC).",
-   "Intangible assets (ERP & Software) have an estimated useful life of 3 years.",
-   "The company has elected not to recognize right-of-use assets and lease liabilities for short-term leases (12 months or less) and leases of low-value assets.",
-   "No revaluation of Property, Plant and Equipment or intangible assets was carried out during the year.",
-   "No Capital Work in Progress projects are overdue or have exceeded cost compared to original plan, and no projects are suspended."
+   "The Company is in compliance with Section 177 and 188 of the Companies Act, 2013 with respect to applicable transactions with the related parties."
   ],
   "outlook": [
    {
@@ -569,14 +561,20 @@
    {
     "statement": "Gearbox manufacturing industry expected to witness steady growth over next few years, driven by increased government spending on infrastructure, industrial expansion and renewable energy projects. Rising demand from construction, cement, power and mining sectors, along with focus on domestic manufacturing and automation, expected to support healthy capacity utilization and sustainable business growth.",
     "period": "FY2026-27"
+   },
+   {
+    "statement": "The Company continues to monitor the finalization of Central/State Rules and clarifications from the Government on other aspects of the Labour Code as needed and would provide appropriate accounting effects on the basis of such developments as needed.",
+    "period": "ongoing"
    }
   ],
   "risks": [
    "Continued slowdown in textile industry",
-   "Customers adopting cautious approach towards capital expenditure",
+   "Customers adopting cautious approach towards capital expenditure and new machinery investments",
+   "Temporary impact of tariff rate revisions",
    "Global geopolitical uncertainties and war-related developments",
-   "Tariff rate revisions impact",
-   "Slower market off-take and postponement of delivery schedules by customers",
+   "Slower market off-take and postponement of delivery schedules by customers (Engineering Division)",
+   "Geopolitical uncertainties and tariff rate changes impacting global trade",
+   "Board is of the opinion that there is no risk which affects the existence of the Company.",
    "Geopolitical issues",
    "Weakening of rupee against dollar",
    "Increase in fuel prices",
@@ -585,32 +583,43 @@
    "War linked global scenario impacting input cost of materials",
    "Import duty posing threat to level playing field",
    "Higher turnout of migrant labour force raising training cost leading to higher cost & poor work culture",
-   "Uncertain tax positions regarding disputed statutory dues of electricity generation tax of Rs. 371.05 lakhs",
+   "Uncertain tax position of disputed statutory dues of electricity generation tax of Rs. 371.05 lakhs",
    "Recoverability of income tax assets and receivables from government authorities",
+   "Fair value fluctuations in listed equity instruments designated at FVTOCI",
+   "Increased credit risk and consequential default by customers including revisions in credit period",
+   "Current and anticipated future economic conditions relating to industries/business verticals the company deals with and countries where it operates",
    "Credit risk from unsecured trade receivables",
-   "Liquidity risk managed through undrawn borrowing facilities",
+   "Liquidity risk managed through committed credit facilities",
    "Market risk, liquidity risk, and credit risk exposure",
-   "Foreign currency risk primarily with respect to USD and EUR",
-   "Equity price risk from investments in equity securities measured at fair value through OCI",
-   "Interest rate risk on floating rate borrowings from banks",
-   "Regulatory risk from new Labour Codes implementation",
-   "Concentration risk from single customer contributing >10% of total revenue"
+   "Investment risk, interest risk, longevity risk, and salary risk from defined benefit plans",
+   "Foreign currency risk arising from foreign currency transactions, primarily with respect to the USD and balance in EURO",
+   "Equity price risk related to change in market reference price of investments in equity securities",
+   "Interest rate risk on floating rate borrowings from banks and fixed deposits with banks"
   ],
   "dividend_per_share": 2.5,
+  "capex_plans": [
+   {
+    "item": "energy conservation equipments",
+    "amount_cr": 0.0783,
+    "timeline": "2025-26"
+   },
+   {
+    "item": "Property, plant and equipment (Net of advances)",
+    "amount_cr": 0.4843,
+    "timeline": "As at 31.03.2026"
+   }
+  ],
+  "litigation": [
+   "There are no proceedings pending under the Insolvency and Bankruptcy Code, 2016.",
+   "There are no significant material orders passed by the regulators or courts or tribunals which affects the going concern status or operations in future.",
+   "No penalty or strictures imposed by any Regulatory Authority for non-compliance of any matter relating to capital markets during the last three years.",
+   "Disputed electricity generation tax of Rs. 371.05 lakhs pending before Supreme Court for period 2011-2025",
+   "Disputed tax dues are appealed before concerned appellate authorities."
+  ],
   "subsidiaries": [
    {
     "name": "The Company has no subsidiary",
     "holding_pct": null,
-    "business": ""
-   },
-   {
-    "name": "Srri Shamundi Spinners Private Limited",
-    "holding_pct": 26,
-    "business": ""
-   },
-   {
-    "name": "Aghanaswath Helios Energy Private Limited",
-    "holding_pct": 26,
     "business": ""
    }
   ],
@@ -621,14 +630,14 @@
    },
    {
     "nature": "Income Tax Dues",
-    "amount_cr": 0.0
+    "amount_cr": null
    }
   ],
   "borrowings": [
    {
     "lender_or_type": "Banks/financial institutions",
     "amount_cr": null,
-    "note": "Working capital limits in excess of Rs. 5 Crores sanctioned on basis of security of current assets; no default in repayment of loans or interest; no term loans availed during the year"
+    "note": "Working capital limits in excess of Rs. 5 Crores sanctioned on security of current assets; no default in repayment of loans or interest; no term loans availed during the year; short-term funds not used for long-term purposes"
    },
    {
     "lender_or_type": "Long term borrowings",
@@ -643,77 +652,77 @@
    {
     "lender_or_type": "Axis Bank - Term Loan",
     "amount_cr": 8.2978,
-    "note": "Secured by Plant and Machinery created out of Borrowings, Rate of interest 7.65%, Limit 1,000.00 Lakhs"
+    "note": "Secured by plant and machinery created out of borrowings, interest rate 7.65%, limit Rs. 1,000 lakhs"
    },
    {
-    "lender_or_type": "Indian Overseas Bank - Cash credit",
+    "lender_or_type": "Indian Overseas Bank - Cash Credit",
     "amount_cr": 13.861,
-    "note": "Secured, Rate of interest 8.55%, Limit 1,750.00 Lakhs"
+    "note": "Secured, interest rate 8.55%, limit Rs. 1,750 lakhs"
    },
    {
-    "lender_or_type": "Indian Bank - Cash credit",
+    "lender_or_type": "Indian Bank - Cash Credit",
     "amount_cr": 4.652,
-    "note": "Secured, Rate of interest 9.00%, Limit 1,500.00 Lakhs"
+    "note": "Secured, interest rate 9.00%, limit Rs. 1,500 lakhs"
    },
    {
-    "lender_or_type": "Indian Bank - Working capital Demand loan",
+    "lender_or_type": "Indian Bank - Working Capital Demand Loan",
     "amount_cr": 8.0,
-    "note": "Secured, Rate of interest 9.00%, Limit 1,000.00 Lakhs"
+    "note": "Secured, interest rate 9.00%, limit Rs. 1,000 lakhs"
    },
    {
-    "lender_or_type": "IDBI Bank - Cash credit",
+    "lender_or_type": "IDBI Bank - Cash Credit",
     "amount_cr": 5.5436,
-    "note": "Secured, Rate of interest 8.95%, Limit 1,300.00 Lakhs"
+    "note": "Secured, interest rate 8.95%, limit Rs. 1,300 lakhs"
    },
    {
-    "lender_or_type": "IDBI Bank - Working capital Demand loan",
+    "lender_or_type": "IDBI Bank - Working Capital Demand Loan",
     "amount_cr": 2.0,
-    "note": "Secured, Rate of interest 8.65%, Limit 200.00 Lakhs"
+    "note": "Secured, interest rate 8.65%, limit Rs. 200 lakhs"
    },
    {
-    "lender_or_type": "IDBI Bank - OCC- PCFC Loan",
+    "lender_or_type": "IDBI Bank - OCC-PCFC Loan",
     "amount_cr": 0.0,
-    "note": "Secured, Rate of interest 5.50%, Limit 500.00 Lakhs"
+    "note": "Secured, interest rate 5.50%, limit Rs. 500 lakhs"
    },
    {
     "lender_or_type": "Yes Bank - Working Capital Demand Loan",
     "amount_cr": 10.0,
-    "note": "Unsecured, Rate of interest 8.05%, Limit 1,500.00 Lakhs"
+    "note": "Unsecured, interest rate 8.05%, limit Rs. 1,500 lakhs"
    },
    {
     "lender_or_type": "AXIS Bank - Working Capital Demand Loan",
     "amount_cr": 9.5,
-    "note": "Unsecured, Rate of interest 7.75%, Limit 1,100.00 Lakhs"
+    "note": "Unsecured, interest rate 7.75%, limit Rs. 1,100 lakhs"
    },
    {
     "lender_or_type": "AXIS Bank - Cash Credit",
     "amount_cr": -0.2997,
-    "note": "Unsecured, Rate of interest 8.00%, Limit 400.00 Lakhs"
+    "note": "Unsecured, interest rate 8.00%, limit Rs. 400 lakhs"
    },
    {
-    "lender_or_type": "ICICI Bank - Working capital Demand Loan",
+    "lender_or_type": "ICICI Bank - Working Capital Demand Loan",
     "amount_cr": 10.1026,
-    "note": "Unsecured, Rate of interest 7.75%, Limit 1,011.00 Lakhs"
+    "note": "Unsecured, interest rate 7.75%, limit Rs. 1,011 lakhs"
    },
    {
-    "lender_or_type": "ICICI Bank - Working capital Demand Loan",
+    "lender_or_type": "ICICI Bank - Working Capital Demand Loan",
     "amount_cr": 4.8877,
-    "note": "Unsecured, Rate of interest 7.75%, Limit 489.00 Lakhs"
+    "note": "Unsecured, interest rate 7.75%, limit Rs. 489 lakhs"
    },
    {
-    "lender_or_type": "South Indian Bank - Working capital Demand loan",
+    "lender_or_type": "South Indian Bank - Working Capital Demand Loan",
     "amount_cr": 20.0,
-    "note": "Unsecured, Rate of interest 7.80%, Limit 2,000.00 Lakhs"
+    "note": "Unsecured, interest rate 7.80%, limit Rs. 2,000 lakhs"
    },
    {
-    "lender_or_type": "AXIS Bank - Working capital Demand Loan",
+    "lender_or_type": "AXIS Bank - Working Capital Demand Loan",
     "amount_cr": 10.9863,
-    "note": "Unsecured, Rate of interest 7.30%, Limit 3,500.00 Lakhs"
+    "note": "Unsecured, interest rate 7.30%, limit Rs. 3,500 lakhs"
    },
    {
-    "lender_or_type": "Federal Bank - Working capital Demand Loan",
+    "lender_or_type": "Federal Bank - Working Capital Demand Loan",
     "amount_cr": 2.3626,
-    "note": "Unsecured, Rate of interest 6.59%, Limit 1,500.00 Lakhs"
+    "note": "Unsecured, interest rate 6.59%, limit Rs. 1,500 lakhs"
    },
    {
     "lender_or_type": "Floating rate borrowings from banks",
@@ -723,18 +732,7 @@
    {
     "lender_or_type": "Lease Liabilities",
     "amount_cr": 0.4357,
-    "note": "As at 31.03.2026, effective interest rate 9%"
-   }
-  ],
-  "litigation": [
-   "Disputed electricity generation tax of Rs. 371.05 lakhs pending before Supreme Court for period 2011-2025",
-   "Disputed tax dues are appealed before concerned appellate authorities. The Company is advised that the cases are likely to be disposed off in favour of the Company and hence no provision is considered necessary therefor."
-  ],
-  "capex_plans": [
-   {
-    "item": "Property, plant and equipment (Net of advances)",
-    "amount_cr": 0.4843,
-    "timeline": "As at 31.03.2026"
+    "note": "Closing balance as at 31.03.2026"
    }
   ]
  }

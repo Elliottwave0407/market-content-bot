@@ -6,30 +6,30 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 241545,
  "chunks": 7,
- "chunks_ok": 5,
+ "chunks_ok": 6,
  "facts": {
   "business": {
    "description": "Valplast Technologies Ltd. is a specialist in large-scale tunneling and infrastructure projects, delivering cost-effective and technically sound solutions through a highly skilled team of engineers and consultants. The company provides end-to-end services under one roof, including tunnel construction, complete electro-mechanical works, fire safety and monitoring systems, chemical grouting for water ingress control, underground and submarine waterproofing, dam rehabilitation, retrofitting and structural repairs, core drilling, slope and coastal protection solutions, and precast construction.",
    "products": [
     {
+     "name": "Tunnel Construction",
+     "share_of_revenue_pct": null,
+     "note": "Includes earthwork excavation, rock bolting, shotcreting, design of blastless track, underground excavation, supply/installation of self-drilling bolts, lattice girders, steel reinforcement, steel ribs, sprayed concrete M25"
+    },
+    {
      "name": "Waterproofing",
      "share_of_revenue_pct": null,
-     "note": "Includes underground and submarine waterproofing, membrane and grouting sequence"
+     "note": "Underground and submarine waterproofing, membrane and grouting sequence"
     },
     {
      "name": "Injection Grouting",
      "share_of_revenue_pct": null,
-     "note": "Ground improvement, new construction, repair and retrofitting/renovation of old structures"
-    },
-    {
-     "name": "Tunnel Construction",
-     "share_of_revenue_pct": null,
-     "note": "Earthwork excavation, rock bolting, shotcreting, design of blastless track, primary lining, inner lining"
+     "note": "Ground improvement, new construction, repair and retrofitting/renovation of old structures, PU grouting operations for sealing water leakage"
     },
     {
      "name": "Tunnel Rehabilitation",
      "share_of_revenue_pct": null,
-     "note": "Comprehensive rehabilitation of Jawahar Tunnel (2.5 km twin-tube) on NH-44 in Jammu & Kashmir under EPC mode"
+     "note": "Comprehensive rehabilitation of Jawahar Tunnel (2.5 km twin-tube) on NH-44 in Jammu & Kashmir under EPC mode, including ventilation, lighting, CCTV, SCADA, PQC, concrete repair, PU grouting"
     },
     {
      "name": "Coastal Protection",
@@ -49,7 +49,7 @@
     {
      "name": "MEP (Mechanical, Electrical, Plumbing)",
      "share_of_revenue_pct": null,
-     "note": "Includes ventilation, lighting, CCTV, SCADA, fire detection, HVAC, BMS, tolling, O&M services"
+     "note": "Includes HV/MV/LV systems, instrumentation, DCS/PLC/SIS/ESD/SCADA, telecom, safety and security systems, fire-life-safety, fire detection and suppression, smoke management, traffic management, ventilation, tunnel ventilation, air-quality monitoring, incident detection, variable-message signs, CCTV, access control systems, control rooms, lifts, escalators, lighting, building-management, tolling, weigh-in-motion and O&M services"
     },
     {
      "name": "Dam Rehabilitation",
@@ -67,9 +67,14 @@
      "note": ""
     },
     {
-     "name": "Operation & Maintenance",
+     "name": "Site Induction & Safety",
      "share_of_revenue_pct": null,
-     "note": "Incl. Civil, E&M, MEP, Firefighting"
+     "note": "On-site induction for geological conditions, membrane and grouting sequence, safety protocols"
+    },
+    {
+     "name": "On-site Coordination",
+     "share_of_revenue_pct": null,
+     "note": "Supervisors coordinate with site crew and machinery operators before every shift"
     },
     {
      "name": "Waterproofing of underground structures, tunnels, hydraulic structures, dams, channels, shafts",
@@ -125,8 +130,8 @@
    "customers": [
     "Government of India",
     "NHAI (implied by NH-44 project)",
-    "Indian Railways / East Coast Railway (Waltair Division)",
-    "Public sector infrastructure clients"
+    "Indian Railways (East Coast Railway, Waltair Division)",
+    "Jammu & Kashmir (Jawahar Tunnel project)"
    ],
    "geographies": [
     {
@@ -134,11 +139,11 @@
      "share_pct": null
     },
     {
-     "name": "Jammu & Kashmir (Jawahar Tunnel project)",
+     "name": "Jammu & Kashmir (Jawahar Tunnel)",
      "share_pct": null
     },
     {
-     "name": "Andhra Pradesh / Odisha (Kottavalasa-Koraput doubling project)",
+     "name": "Andhra Pradesh/Odisha (Kottavalasa-Koraput Doubling, Waltair Division)",
      "share_pct": null
     },
     {
@@ -147,14 +152,17 @@
     }
    ],
    "raw_materials": [
-    "Cement (M25 design mix for sprayed concrete)",
-    "Steel reinforcement (Fe 500 grade)",
-    "Steel ribs and lattice girders",
+    "Cement concrete M25",
+    "Steel reinforcement Fe 500",
     "Self-drilling bolts",
-    "PU grouting materials",
+    "Lattice girders",
+    "Steel ribs",
     "Pavement Quality Concrete (PQC)",
-    "HDPE/PVC membranes (implied for waterproofing)",
-    "Jet fans, CCTV cameras, SCADA systems, fire sensors (for MEP)",
+    "PU grouting materials",
+    "Advanced jet fans",
+    "HD CCTV cameras",
+    "Smoke and fire sensors",
+    "SCADA system components",
     "Waterproofing raw materials",
     "Stores & spares"
    ],
@@ -162,12 +170,11 @@
    "end_markets": [
     "Roads and highways",
     "Railways and metro",
-    "Tunnels (road, rail, subway)",
+    "Tunnels",
     "Power transmission",
     "Renewable energy",
     "Dam rehabilitation",
-    "Urban infrastructure",
-    "Buildings (commercial/industrial)",
+    "Building construction",
     "Water and wastewater",
     "Oil & gas",
     "Mining",
@@ -175,7 +182,6 @@
     "infrastructure",
     "construction",
     "transportation infrastructure",
-    "tunnels",
     "hydro and hydraulic projects",
     "underground structures",
     "Landfills",
@@ -190,8 +196,28 @@
   },
   "outlook": [
    {
-    "statement": "The Government of India's continued focus on infrastructure investment, shift towards new-age technologies and sustainability, and vision of becoming a developed economy by 2047 broadens the opportunity set. The company is expanding into sectors aligned with national priorities including manufacturing of PVC membrane, clean energy infrastructure, renewable energy, dam rehabilitation, building construction, and energy transmission. Evaluating opportunities in adjacent high-growth infrastructure sectors including tunnels, water infrastructure and other specialized EPC segments to create a future-ready infrastructure platform.",
-    "period": "FY 2026-27 and beyond"
+    "statement": "The Government of India maintains its focus on infrastructure investment, with the country's industrial emphasis shifting decisively towards new-age technologies and sustainability, positioning India to become a global manufacturing and innovation hub by 2047. Roads, railways, urban infrastructure, renewable energy, transmission networks and logistics infrastructure remain central to the nation's vision of becoming a developed economy by 2047.",
+    "period": "FY 2025-26 and beyond"
+   },
+   {
+    "statement": "The company is expanding into sectors aligned with national priorities while accelerating investments in automation, digitalization and technology-led processes to enhance operational efficiency, enable faster decision-making and build a more agile and resilient organization.",
+    "period": "FY 2025-26 and beyond"
+   },
+   {
+    "statement": "Roads and railways tunnels, conventional and renewable energies continue to be the cornerstone of the business and a key driver of India's infrastructure growth, with sustained investments in economic corridors, expressways and multimodal connectivity creating significant opportunities. The company is equally optimistic about the rail and metro sector, where increasing investments in modernization, electrification, freight corridors and urban transit are expanding growth prospects.",
+    "period": "FY 2025-26 and beyond"
+   },
+   {
+    "statement": "Strategic expansion into manufacturing of PVC membrane, clean energy infrastructure, including renewable energy, dam rehabilitation, building construction, energy transmission, reflects the strategy of diversifying the business while contributing to India's energy transition and long-term sustainable development.",
+    "period": "FY 2025-26 and beyond"
+   },
+   {
+    "statement": "The company is evaluating opportunities in adjacent high-growth infrastructure sectors, including tunnels, water infrastructure and other specialized EPC segments, with the objective to create a future-ready infrastructure platform supported by deep engineering expertise and disciplined project management, capable of delivering sustainable growth across multiple sectors.",
+    "period": "FY 2025-26 and beyond"
+   },
+   {
+    "statement": "The Government's continued focus on capital expenditure, increasing private sector participation, rapid urbanisation, and the country's energy transition are creating significant opportunities across sustainable and scalable infrastructure businesses. With a diversified order book, strong execution capabilities, an experienced leadership team, and a clear strategic vision, the company is well positioned to capitalise on these opportunities and contribute to India's long-term infrastructure development.",
+    "period": "FY 2025-26 and beyond"
    },
    {
     "statement": "Your directors are optimist for the growth of the Company in upcoming years.",
@@ -204,7 +230,7 @@
   ],
   "orders_or_contracts": [
    {
-    "statement": "Comprehensive rehabilitation of 2.5 km long Jawahar Tunnel (Twin Tube-Single Lane) on NH-44 in Jammu & Kashmir under EPC mode",
+    "statement": "Comprehensive rehabilitation of the 2.5 Km Long Jawahar Tunnel, a Twin Tube-Single Lane Tunnel situated on NH-44 in the state of Jammu & Kashmir, implemented under EPC Mode",
     "value_cr": null
    },
    {
@@ -213,13 +239,11 @@
    }
   ],
   "risks": [
-   "Volatility, uncertainty, complexity and ambiguity in infrastructure sector",
+   "Volatility, uncertainty, complexity and ambiguity for the infrastructure sector",
    "Geopolitical uncertainties",
    "Supply chain disruptions",
    "Economic volatility",
-   "Challenging geological conditions in tunneling projects",
-   "Water ingress and leakage in underground structures",
-   "Board of Director had not identify any element of risk which in the opinion of the Board may threaten the existence of the company",
+   "The Board of Director had not identify any element of risk which in the opinion of the Board may threaten the existence of the company.",
    "Project execution risks",
    "Delays in project completion",
    "Fluctuations in the cost and availability of materials",
@@ -245,9 +269,14 @@
     "note": "During the financial year under review the Company has not taken or issued any unsupported bank borrowings or plain vanilla bonds or any debt instruments"
    },
    {
-    "lender_or_type": "Unsecured Loans from Directors (Mr. Rajeev Tyagi, Mr. Sanjay Kumar)",
-    "amount_cr": null,
-    "note": "Loans taken and repaid during the year; outstanding balance nil as at 31.03.2026"
+    "lender_or_type": "Unsecured Loan from Mr. Rajeev Tyagi",
+    "amount_cr": 0.03,
+    "note": "Taken during FY 2025-26"
+   },
+   {
+    "lender_or_type": "Unsecured Loan from Mr. Sanjay Kumar",
+    "amount_cr": 0,
+    "note": "No new loan taken during FY 2025-26"
    },
    {
     "lender_or_type": "Long-Term Borrowings",
@@ -262,63 +291,63 @@
    {
     "lender_or_type": "Vehicle Loan - Term loan from Banks",
     "amount_cr": 6.6227,
-    "note": "Non-current 437.08 + Current 225.19 lakhs as at 31.03.2026"
+    "note": "Non-current 437.08 Lakhs, Current 225.19 Lakhs as at 31.03.2026"
    },
    {
-    "lender_or_type": "Term loan from NBFC",
+    "lender_or_type": "Vehicle Loan - Term loan from NBFC",
     "amount_cr": 2.5749,
-    "note": "Non-current 132.90 + Current 124.59 lakhs as at 31.03.2026"
+    "note": "Non-current 132.90 Lakhs, Current 124.59 Lakhs as at 31.03.2026"
    },
    {
     "lender_or_type": "Other Secured Loan - Term loan from Banks",
     "amount_cr": 0.8198,
-    "note": "Non-current 76.44 + Current 5.54 lakhs as at 31.03.2026"
+    "note": "Non-current 76.44 Lakhs, Current 5.54 Lakhs as at 31.03.2026"
    },
    {
-    "lender_or_type": "Unsecured Business Loan - Term loan from Banks",
+    "lender_or_type": "Business Loan - Term loan from Banks",
     "amount_cr": 0.6698,
-    "note": "Non-current 32.70 + Current 34.28 lakhs as at 31.03.2026"
+    "note": "Non-current 32.70 Lakhs, Current 34.28 Lakhs as at 31.03.2026"
    },
    {
-    "lender_or_type": "Unsecured Business Loan - Term loan from NBFC",
+    "lender_or_type": "Business Loan - Term loan from NBFC",
     "amount_cr": 0.0473,
-    "note": "Non-current 25.91 + Current 4.73 lakhs as at 31.03.2026"
+    "note": "Non-current 25.91 Lakhs, Current 4.73 Lakhs as at 31.03.2026"
    },
    {
-    "lender_or_type": "Unsecured Loan from Related Parties",
+    "lender_or_type": "Business Loan - From Related Parties",
     "amount_cr": 0.4485,
-    "note": "Non-current 44.85 lakhs as at 31.03.2026"
+    "note": "Current 44.85 Lakhs as at 31.03.2026"
    },
    {
-    "lender_or_type": "Working capital limit from Bank",
+    "lender_or_type": "Working capital limit - From Bank",
     "amount_cr": 8.0486,
     "note": "As at 31.03.2026"
    },
    {
-    "lender_or_type": "Working capital limit from NBFC",
+    "lender_or_type": "Working capital limit - From NBFC",
     "amount_cr": 3.0234,
     "note": "As at 31.03.2026"
    }
   ],
   "auditor": {
-   "name": "M/s KRA & Co Chartered Accountants (FRN: 020266N)",
-   "opinion": "no qualifications, reservations, adverse remarks, disclaimer or emphasis",
+   "name": "M/s KRA & Co Chartered Accountants (FRN:020266N)",
+   "opinion": "During the year under review, there are no qualifications, reservations, adverse remarks, disclaimer or emphasis",
    "key_audit_matters": [
     "Utilisation of IPO Proceeds - Crores. The utilisation of IPO proceeds against the objects stated in the prospectus involves significant management judgement and regulatory compliance requirements."
    ]
   },
   "governance": {
    "director_changes": [
-    "Mrs. Madhunita appointed as Non-Executive Director w.e.f. August 20, 2024",
-    "Mr. Yogesh Jadon appointed as Additional Independent Director w.e.f. August 20, 2024, regularized September 30, 2024",
-    "Mr. Yatish Kumar Goel appointed as Additional Director (Non-Executive & Independent) w.e.f. January 15, 2026, proposed for regularization at 13th AGM for 5-year term",
+    "Mrs. Madhunita appointed as Non-executive Director since August 20, 2024",
+    "Mr. Yogesh Jadon appointed as Additional Independent Director on August 20, 2024 and regularised on September 30, 2024",
+    "Mr. Yatish Kumar Goel appointed as Additional Director (Non-Executive & Independent) with effect from 15th January, 2026",
     "Mr. Yatish Kumar Goel (DIN: 11467472) appointed as an additional director (Non-Executive Independent) with effect from 15th January 2026",
     "Mrs. Manisha Kide (DIN:10234211), Director resigned from the Company with effect from 18th December, 2025 due to her Personal and other Professional commitments",
     "Mr. Devendra Singh (DIN:07562295), Director and CFO, resigned from the Company with effect from 20th March, 2026 due to his Personal and other Professional commitments",
-    "Mr. Yatish Kumar Goel (DIN: 11467472) appointed as Independent Director w.e.f. 15th January 2026",
-    "Mrs. Manisha Kide (DIN: 10234211) resigned w.e.f. 18th December 2025",
-    "Mr. Devendra Singh resigned as Whole-time Director & CFO w.e.f. 20th March 2026",
-    "Mr. Rajeev Tyagi appointed as Member of Committee (Whole-time Director) in place of Mr. Devendra Singh"
+    "Mr. Yatish Kumar Goel (DIN: 11467472) appointed as Independent Director w.e.f 15th January 2026",
+    "Mrs. Manisha Kide (DIN: 10234211) resigned w.e.f 18th December 2025",
+    "Mr. Devendra Singh resigned as Whole-time Director & CFO w.e.f 20th March 2026",
+    "Mr. Rajeev Tyagi appointed as Member of Committee in place of Mr. Devendra Singh"
    ],
    "auditor_change": "No resignation of statutory auditors during the year",
    "promoter_holding_pct": 63.68,
@@ -336,64 +365,64 @@
   "people": {
    "key_management": [
     {
-     "name": "Sanjay Kumar",
+     "name": "Mr. Sanjay Kumar",
      "role": "Chairman & Managing Director"
     },
     {
-     "name": "Rajeev Tyagi",
+     "name": "Mr. Rajeev Tyagi",
      "role": "Whole-time Director"
     },
     {
-     "name": "Madhunita",
-     "role": "Director (Business Development) / Non-Executive Director"
+     "name": "Mrs. Madhunita",
+     "role": "Director (Business Development)"
     },
     {
-     "name": "Yogesh Jadon",
+     "name": "Mr. Yogesh Jadon",
      "role": "Independent Director"
     },
     {
-     "name": "Yatish Kumar Goel",
+     "name": "Mr. Yatish Kumar Goel",
      "role": "Independent Director"
     },
     {
-     "name": "Shivangi Dixit",
+     "name": "Ms. Shivangi Dixit",
      "role": "Company Secretary and Compliance Officer"
     },
     {
-     "name": "Raghuveer Prasad",
+     "name": "Mr. Raghuveer Prasad",
      "role": "Chief Financial Officer"
     },
     {
-     "name": "Anuj Garg",
+     "name": "ANUJ GARG",
      "role": "General Manager (Electrical)"
     },
     {
-     "name": "N K Singh",
+     "name": "N K SINGH",
      "role": "General Manager (Technical)"
     },
     {
-     "name": "Varun Singh",
+     "name": "VARUN SINGH",
      "role": "Assistant General Manager"
     },
     {
-     "name": "Manoj Grewal",
+     "name": "MANOJ GREWAL",
      "role": "Senior Manager (Waterproofing)"
     },
     {
-     "name": "Dinesh Verma",
+     "name": "DINESH VERMA",
      "role": "Senior Manager (Waterproofing)"
     },
     {
-     "name": "Tarun Panwar",
+     "name": "TARUN PANWAR",
      "role": "Senior Manager (Technical)"
     },
     {
-     "name": "Ajuvendra Singh",
+     "name": "AJUVENDRA SINGH",
      "role": "Manager MEP"
     },
     {
-     "name": "Dr. N. K. Pathak",
-     "role": "Advisor (CDIO, CISO, DPO & Wellness Coach)"
+     "name": "Dr. N. K. PATHAK",
+     "role": "Advisor - CDIO, CISO, DPO & Wellness Coach"
     },
     {
      "name": "Mr. Sanjay Kumar",
@@ -416,6 +445,14 @@
      "role": "Non-Executive Independent Director"
     },
     {
+     "name": "Mrs. Manisha Kide",
+     "role": "Non-Executive Independent Director (resigned w.e.f 18.12.2025)"
+    },
+    {
+     "name": "Mr. Devendra Singh",
+     "role": "Whole-Time Director and CFO (resigned w.e.f 20.03.2026)"
+    },
+    {
      "name": "Mr. Sanjay Kumar",
      "role": "Managing Director / Chairman CSR Committee"
     },
@@ -429,11 +466,11 @@
     },
     {
      "name": "Mrs. Madhunita",
-     "role": "Non-Executive Director / Chairperson of Committee"
+     "role": "Non-Executive Director / Chairperson Committee"
     },
     {
      "name": "Mr. Devendra Singh",
-     "role": "Whole-time Director & Chief Financial Officer (resigned w.e.f. 20th March 2026)"
+     "role": "Whole-time Director & Chief Financial Officer (resigned w.e.f 20th March 2026)"
     },
     {
      "name": "Mr. Rajeev Tyagi",
@@ -444,10 +481,6 @@
      "role": "Whole Time Director"
     },
     {
-     "name": "Mr. Raghuveer Prasad",
-     "role": "Chief Financial Officer"
-    },
-    {
      "name": "Mr. Sundar Singh",
      "role": "Company Secretary"
     }
@@ -455,66 +488,64 @@
    "employees": 176
   },
   "other_notable": [
-   "13th AGM scheduled for September 15, 2026 at 11:30 AM IST via VC/OAVM",
-   "Register of Members and Share Transfer Books closed from September 9-15, 2026",
-   "Cut-off date for voting eligibility: September 8, 2026",
-   "E-voting through BIGSHARE SERVICES PVT. LTD. i-VOTE platform",
-   "Scrutinizer: Mr. Rajat Mishra, Practicing Company Secretary (Membership No. A47538)",
-   "Proposed alteration of Main Object Clause (Clause III(A) of MOA) to insert new sub-clause 9 for expanded EPC activities in mechanical, electrical, plumbing, civil and infrastructure works",
-   "CSR focus on education, healthcare, women's empowerment, environmental sustainability, community development through Integrated Rural Development Programme",
-   "Internal Auditors: KSAA & Co Chartered Accountants (FRN: 038529C)",
-   "Secretarial Auditors: M/s Surendra Barnwal & Associates",
-   "Registrar and Share Transfer Agent: BIGSHARE",
-   "Registered Office: 1025 BH, 10th Floor, Puri Business HUB-81, High Street Sector 81, Faridabad, Haryana 121004",
-   "CIN: L45400HR2014PLC094931",
-   "ISIN: INE0QP701017",
-   "BSE Scrip Code: 544565",
-   "IPO completed during the year; paid-up equity share capital increased from Rs. 14,42,59,430 to Rs. 19,62,79,430 due to fresh allotment of 52,02,000 equity shares at a premium of Rs. 44 per share; shares listed on BSE SME platform effective 8th October 2025",
-   "Members approved variation in utilization of IPO proceeds towards General Corporate Purposes and Working Capital via Postal Ballot on 28 June 2026",
-   "CSR expenditure: required Rs. 13,72,080; spent Rs. 12,00,856; shortfall of Rs. 1.71 lakhs set off against excess CSR expenditure of previous years",
-   "Annual Return available at https://valplastech.com/ under investor relation section",
-   "12 Board meetings held during the year",
-   "Vigil mechanism/whistle blower policy accessible at www.valplastech.com",
-   "No frauds reported by auditors under Section 143(12)",
-   "No pending applications under Insolvency and Bankruptcy Code, 2016",
-   "Company complied with Secretarial Standards and Maternity Benefit Act, 1961",
-   "No cases filed under Sexual Harassment of Women at Workplace Act, 2013",
-   "Cost records maintained as prescribed under Section 148 of Companies Act, 2013",
-   "Internal Auditor: KSAA & Co, Chartered Accountants (FRN No. 038529C)",
-   "Secretarial Auditor: M/s Surendra Barnwal & Associates, Company Secretaries",
-   "E-voting period: 12 September 2026 (9:00 am IST) to 14 September 2026 (5:00 pm IST); cut-off date 8 September 2026",
-   "AGM/EGM can be attended via VC/OAVM at https://ivote.bigshareonline.com",
+   "13th AGM scheduled for Tuesday, September 15, 2026 at 11:30 A.M. (IST) through Video Conferencing (VC) / Other Audio-Visual Means (OAVM)",
+   "Register of Members and Share Transfer Books closed from 09th September, 2026 to 15th September, 2026 (both days inclusive)",
+   "Cut-off date for determining eligibility of Members for voting: 08th September, 2026",
+   "BIGSHARE SERVICES PVT. LTD. appointed through its i-VOTE E-VOTING PLATFORM to provide remote e-voting facilities",
+   "Mr. Rajat Mishra, Practicing Company Secretary (Membership No. A47538), appointed as Scrutinizer",
+   "Proposed alteration of Main Objects Clause to include engineering, procurement, construction, installation, commissioning, operation, maintenance, modernization, rehabilitation, asset management and project management in mechanical, electrical, plumbing (MEP), civil and infrastructure works",
+   "Regularisation of appointment of Mr. Yatish Kumar Goel as Independent Director for a term of five consecutive years",
+   "CSR initiatives focus on education, healthcare, women's empowerment, environmental sustainability, and community development through Integrated Rural Development Programme",
+   "Company leveraging digital tools, real-time project monitoring, automation, and data-driven decision-making",
+   "Strengthened operating model by creating cluster-wise business partner teams for better financial control, faster decision-making and consistent project execution",
+   "Focus on cost optimisation, strong governance and developing people through learning and development initiatives",
+   "During the financial year under review, the Company successfully completed its Initial Public Offering (IPO). Consequently, the Paid-up Equity Share Capital of the Company increased from Rs. 14,42,59,430 to Rs. 19,62,79,430. This increase was due to the fresh allotment of 5202000 Equity Shares of face value Rs.10.00/- each at a premium of Rs. 44.00/- per share. The shares were subsequently listed on the SME platform of BSE Limited effective from 8th October 2025.",
+   "The Board of Directors at its meeting held on 27 March 2026 approved a revision in the utilization schedule of a portion of the net proceeds of the Initial Public Offer disclosed in the Red Herring Prospectus. The utilization towards funding capital expenditure for purchase of machinery, originally proposed for FY 2025-26, has been deferred to FY 2026-27 due to efficient utilization of existing machinery.",
+   "Subsequent to the closure of the financial year, the Members of the Company, through Postal Ballot on 28 June 2026, approved the variation in the utilization of the proceeds raised through the Initial Public Offer (IPO), as stated in the Red Herring Prospectus dated 22 September 2025, towards General Corporate Purposes and Working Capital, subject to applicable provisions and approvals.",
+   "During the year under review pursuant to the provisions of Section 135 of the Companies Act, 2013, read with the Companies (Corporate Social Responsibility Policy) Rules, 2014, the Company was required to spend an amount of Rs. 13,72,080.00. However, company spend Rs. 12,00,856.00 towards Corporate Social Responsibility (CSR) activities during the Financial Year 2025-26. The shortfall amount of Rs. 1.71 lakhs pertaining to the current year has been set off against excess CSR expenditure of Rs. 1.71 lakhs incurred in previous years, in accordance with Rule 7(3) of the Companies (CSR Policy) Rules, 2014.",
+   "The Company has zero tolerance for sexual harassment at workplace. The Board of Directors constituted Committee and adopted a Policy on prevention, prohibition and redressal of sexual harassment at workplace in line with the provisions of the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 and the rules framed thereunder. During the year under review, there were no cases filed pursuant to the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013.",
+   "The Company had not made application or any proceeding pending under the Insolvency and Bankruptcy Code, 2016 (31 of 2016) during the year.",
+   "The Company maintains appropriate systems of internal control, including monitoring procedures, to ensure that all assets are safeguarded against loss from unauthorized use or disposition. Company policies, guidelines and procedures provide for adequate checks and balances and are meant to ensure that all transactions are the nature of its business and the size and complexity of its operations.",
+   "During the financial year under review the Company has not accepted/received any deposits during the year under report falling within the ambit of Section 73 of the Companies Act, 2013 and the Companies (Acceptance of Deposits) Rules, 2014.",
+   "The company maintained cost records as prescribed by Companies Act, 2013 and rules made thereunder.",
+   "During the year under review, Internal Audit of the Company has been carried out by KSAA & Co, Chartered Accountants, (FRN No. 038529C) appointed as an Internal Auditor of the Company for the financial year 2025-26.",
+   "The Board of Directors of the Company had appointed M/s Surendra Barnwal & Associates, Company Secretaries as Secretarial Auditor for the Financial Year 2025-26, to conduct Secretarial Audit of the Company and to furnish the Secretarial Audit Report.",
+   "As per the explanations given by the Auditors in their report no material fraud on or by the Company or any fraud in the Company by its officers or employees has been noticed or reported during the Financial Year 2025-26.",
+   "Pursuant to Section 177 of the Companies Act, 2013, the Board of Directors has adopted a vigil mechanism/whistle blower policy of the Company. The policy provides a framework for directors and employees to report genuine concerns about unethical behavior, actual or suspected fraud or violation of the Company's code of conduct or ethics policy. Protected disclosures can be made by a whistle blower through an email or to the Chairperson of the Audit Committee. The vigil mechanism/whistle blower policy can be accessed on the Company's website at the link: www.valplastech.com.",
+   "The Company has Complied with the applicable Secretarial Standards (as amended from time to time issued by The Institute of Company Secretaries of India and approved by Central Government under the Companies Act, 2013).",
+   "Conservation of energy is of utmost significance to the Company. Operations of the Company are not energy intensive. However, every effort is made to ensure optimum use of energy by using energy-efficient computers and other office equipment. Constant efforts are made through regular/ preventive maintenance and upkeep of existing electrical equipment to minimize breakdowns and loss of energy.",
+   "The Company is continuously making efforts for induction of innovative technologies and techniques required for the business activities.",
+   "Foreign Exchange Earnings and outgo is nil during the reporting period.",
+   "The Company confirms that it has fully complied with all provisions of the Maternity Benefit Act, 1961. During the reporting period, no female employees requested maternity benefits. However, the Company remains committed to providing maternity benefits in accordance with the law as and when required by any eligible female employee.",
    "IPO completed during FY 2025-26; equity shares listed on SME platform of BSE Limited effective 8 October 2025",
-   "Paid-up capital of 52,02,000 equity shares",
-   "IPO proceeds utilisation varied: proposed capital expenditure towards purchase of machinery deferred to FY 2026-27; members approved variation towards General Corporate Purposes and Working Capital through Postal Ballot on 28 June 2026",
-   "CSR obligation for FY 2025-26: Rs. 12,00,856; amount spent: Rs. 12,00,856",
-   "Average net profit for CSR calculation: Rs. 6,86,04,001",
-   "Secretarial Auditor: Surendra Barnwal & Associates (CS Surendra Barnwal, Membership No. F7979)",
+   "Paid-up capital of 52,02,000 equity shares post-IPO",
+   "IPO proceeds utilisation varied: proposed capex for machinery deferred to FY 2026-27; members approved variation towards General Corporate Purposes and Working Capital via Postal Ballot on 28 June 2026",
+   "CSR obligation for FY 2025-26: Rs 12,00,856; fully spent",
+   "Average net profit for CSR calculation: Rs 6,86,04,001",
+   "Secretarial Auditor: Surendra Barnwal & Associates (CS Surendra Barnwal, FCS 7979, CP 8036)",
    "Registered Office: 1025 BH 10th Floor Puri Business Hub 81, High Street Sector 81, Faridabad, Haryana - 121004",
-   "IPO proceeds raised during FY 2025-26: Rs 2,809.08 lakhs (Rs 28.09 crore)",
-   "IPO expenses incurred: Rs 367.80 lakhs (Rs 3.68 crore)",
-   "CSR: Company has spent the amount required under Section 135, no unspent amounts",
-   "No capital assets created through CSR amount",
-   "No whistle blower complaints received during the year",
+   "IPO proceeds utilization monitored as key audit matter",
+   "No capital assets created through CSR spending",
+   "Company has spent required CSR amount under Section 135",
+   "No unspent CSR amounts requiring transfer to specified funds",
+   "Internal financial controls over financial reporting adequate and operating effectively as at March 31, 2026",
+   "Accounting software has audit trail feature operating throughout the year without tampering",
    "No fraud noticed or reported during the year",
-   "Company has not defaulted in repayment of loans or borrowings",
-   "Company has not been declared wilful defaulter",
-   "Internal financial controls over financial reporting are adequate and operating effectively",
-   "Accounting software has audit trail (edit log) facility operating throughout the year",
-   "No transactions relating to previously unrecorded income surrendered during tax assessments",
-   "No statutory dues outstanding for more than six months as at March 31, 2026",
-   "No disputed statutory dues",
-   "No deposits accepted under Sections 73-76 of Companies Act, 2013",
-   "No loans, guarantees, securities granted under Sections 185 and 186",
-   "No investments made during the year",
-   "No intangible assets held during the year",
-   "No revaluation of Property, Plant and Equipment during the year",
-   "Title deeds of immovable properties held in company's name",
-   "Physical verification of PPE and inventories conducted with no material discrepancies",
-   "Working capital limits sanctioned by banks on security of current assets",
-   "Monthly returns filed with banks agree with books of account",
-   "Company is not a Nidhi Company",
-   "Company is not required to register under Section 45-IA of RBI Act, 1934"
+   "No whistle blower complaints received",
+   "Company not declared wilful defaulter",
+   "No default in loan repayment or interest payment",
+   "Term loans applied for intended purposes",
+   "No funds raised short-term used for long-term purposes",
+   "Related party transactions in compliance with Sections 177 and 188",
+   "Internal audit system commensurate with size and nature of business",
+   "The equity shares of the Company were listed on the SME Platform of BSE Limited with effect from October 8, 2025. The total size of the public issue was 52,02,000 equity shares, comprising NIL equity shares under Offer for Sale (OFS) and 52,02,000 equity shares through an Initial Public Offering (IPO). The IPO consisted of equity shares of face value Rs. 10 each, issued at a price of Rs. 54 per equity share.",
+   "During the year ended March 31, 2025, the amount of dividend recognised as distribution to equity shareholder is NIL (P.Y. NIL).",
+   "No foreign transaction was incurred during the financial year.",
+   "There are no prior period expenses debited to the Statement of Profit and Loss during the year.",
+   "The Company has not provided any loans or advances in the nature of loans to promoters, directors, key managerial personnel or related parties during the year.",
+   "Registered Office: Unit No. BH 1025, 10th Floor, Puri Business Hub 81, High Street, Sector-81, Faridabad-121004",
+   "Corporate Office: Unit No. 1109, 11th Tower-A, Advant IT Park, Plot No. 7, Sector 142, Noida",
+   "Website: valplastech.com"
   ],
   "capex_plans": [
    {
@@ -553,7 +584,7 @@
    },
    {
     "party": "Mr. Devendra Singh",
-    "nature": "Director Remuneration, Interest on Collateral Security Paid",
+    "nature": "Director Remuneration",
     "amount_cr": 0.1303
    },
    {
@@ -591,7 +622,6 @@
    "There was no significant and material order passed by the regulators, Tribunal or Courts.",
    "The Company has not received any notices/ Show cause notices under different laws from the concerned adjudicating authorities.",
    "The Company has disclosed the impact of pending litigations on its financial position in its standalone financial statements.",
-   "No proceedings have been initiated or are pending against the Company for holding any benami property under the Benami Transactions (Prohibition) Act, 1988.",
    "The Company has filed an application under Section 9 of the Insolvency and Bankruptcy Code, 2016 before the Hon'ble National Company Law Tribunal, Allahabad Bench, Prayagraj against Supercast Technologies Private Limited for recovery of outstanding dues amounting to Rs. 29 crore as an Operational Creditor on 15th June 2023.",
    "The Company has ongoing disputes with the Income Tax Authorities relating to the tax treatment of certain items, including disallowance of expenses, deductions claimed, and eligibility of certain tax incentives/allowances. A demand notice for Assessment Year 2020 amounting to Rs. 728.31 lakhs was raised, against which accrued interest of Rs. 484.28 lakhs has been recognised."
   ],

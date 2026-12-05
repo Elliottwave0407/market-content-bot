@@ -6,9 +6,10 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 367375,
  "chunks": 10,
- "chunks_ok": 9,
+ "chunks_ok": 10,
  "facts": {
   "business": {
+   "description": "Precision Electronics Limited is a listed company with plants at Noida and Ballabgarh. The company has related party transactions with Victora Stock-Invest Private Limited and Victura Technologies Private Limited.",
    "plants": [
     {
      "location": "D-10 & 11, Sector-3, Gautam Budh Nagar, Noida-201301, (U.P.)",
@@ -20,11 +21,11 @@
     },
     {
      "location": "Ballabhgarh, Faridabad, Haryana (leasehold)",
-     "capacity": "Mast production: 4,000 masts per annum (up from 1,200 at Noida); Machining: 100+ CNC/VMC machines capacity (44 installed); Electronic equipment: 1,200 Sq Mt with 50% expansion space"
+     "capacity": "Mast production: 4,000 masts per annum (from 1,200 at Noida); Machining: 100+ CNC/VMC machines (44 installed); Plot area ~8,000 sq mt, constructed space >8,000 sq mt"
     },
     {
      "location": "Noida, Uttar Pradesh (owned, being phased out)",
-     "capacity": "Mast production: 1,200 masts per annum"
+     "capacity": "Mast production: 1,200 masts per annum; Land & building ~4,732.23 sq mt (proposed for sale)"
     },
     {
      "location": "",
@@ -43,7 +44,6 @@
      "capacity": ""
     }
    ],
-   "description": "Precision Electronics Limited is a listed company with CIN L32104DL1979PLC009590, registered office at D-1081 New Friends Colony, New Delhi 110025. The company is seeking approval for material related party transactions for unsecured loans and business transactions.",
    "value_chain_position": "manufacturer",
    "products": [
     {
@@ -54,17 +54,17 @@
     {
      "name": "Pedestals",
      "share_of_revenue_pct": null,
-     "note": ""
+     "note": "Part of tactical infrastructure portfolio"
     },
     {
      "name": "Precision Machined Components",
      "share_of_revenue_pct": null,
-     "note": ""
+     "note": "Manufactured in-house; capacity of 100+ CNC/VMC machines at Ballabhgarh facility"
     },
     {
      "name": "Electronic Equipment",
      "share_of_revenue_pct": null,
-     "note": ""
+     "note": "Includes design & development; manufacturing for defence systems"
     },
     {
      "name": "ICT Solutions",
@@ -74,7 +74,7 @@
     {
      "name": "Engineering Services (SITIC, Warranty & AMC)",
      "share_of_revenue_pct": null,
-     "note": "Less than 10% of overall revenues"
+     "note": "Less than 10% of overall revenues; in-country support for foreign/local OEMs and system integrators"
     },
     {
      "name": "Man-portable light masts and Tripods",
@@ -120,9 +120,8 @@
    "customers": [
     "Defence System Integrators",
     "Domestic/Foreign Original Equipment Manufacturers",
-    "Domestic/Foreign Systems Integrators",
-    "Indian Defence Ministry/Procurement Agencies",
-    "Overseas defence customers",
+    "Indian Defence Forces (implied)",
+    "Overseas defence customer (approved Telescopic Mast Systems)",
     "armed forces",
     "homeland security agencies",
     "healthcare sector"
@@ -133,7 +132,7 @@
      "share_pct": null
     },
     {
-     "name": "International (export to 80+ countries)",
+     "name": "International (export to 80+ countries via defence exports)",
      "share_pct": null
     },
     {
@@ -157,32 +156,31 @@
      "share_pct": null
     },
     {
-     "name": "Domestic (including SEZ)",
+     "name": "Domestic (SEZ)",
      "share_pct": null
     }
    ],
    "raw_materials": [
     "Specialised materials",
     "Single-source components",
-    "Raw Material & Components (Imported and Indigenous)",
-    "Stores and Spares (Indigenous)"
+    "Imported raw material & components",
+    "Indigenous raw material & components",
+    "Indigenous stores and spares"
    ],
    "end_markets": [
     "Defence",
     "Security",
     "Telecommunications",
     "Critical Infrastructure",
-    "Aerospace",
-    "Counter-UAS Systems",
+    "Aerospace (export/supply chain)",
     "Homeland Security",
     "Healthcare",
     "Railway Signaling",
     "Hi-Tech equipment",
-    "telecom infrastructure",
-    "Telecom"
+    "telecom"
    ],
    "brands_or_certifications": [
-    "Approved by overseas defence customer after product evaluation",
+    "Approved by overseas defence customer for Telescopic Mast Systems",
     "Quality-controlled manufacturing infrastructure"
    ]
   },
@@ -199,17 +197,22 @@
    },
    {
     "party": "Victora Stock-Invest Private Limited (VSIPL)",
-    "nature": "Unsecured loan borrowing up to Rs 30 crore from NBFC related party; Mr. Hardeep Singh Banga (father of Non-Executive Director Mr. Amitbir Singh Banga) holds 48.55% in VSIPL and 24.88% in the Company",
+    "nature": "Unsecured loan obtained",
+    "amount_cr": 9.7
+   },
+   {
+    "party": "Victora Stock-Invest Private Limited (VSIPL)",
+    "nature": "Proposed unsecured loan up to aggregate value",
     "amount_cr": 30
    },
    {
     "party": "Victura Technologies Private Limited (VTPL) (formerly Victora Auto Private Limited)",
-    "nature": "Purchase/sale of goods, services, job work, fixed assets up to Rs 25 crore per annum; ongoing repetitive transactions in ordinary course of business",
+    "nature": "Purchase or sale of goods/materials, rendering/receiving services, job work, purchase/sale of fixed assets",
     "amount_cr": 25
    },
    {
     "party": "Victura Technologies Private Limited (VTPL)",
-    "nature": "Purchase of Goods and Services (Including Capital Goods), Sale of Goods and Services (Including Capital Goods), Purchase/sale of goods or materials, rendering or receiving services, job work arrangements, or any other contracts or arrangements",
+    "nature": "Purchase of Goods and Services (Including Capital Goods); Sale of Goods and Services (Including Capital Goods); Purchase of Fixed Assets; Sale of Fixed Assets; Any other transfer of resource, services or obligation; Job work arrangements",
     "amount_cr": 25
    },
    {
@@ -219,7 +222,7 @@
    },
    {
     "party": "Victura Technologies Private Limited (formerly known as Victora Auto Private Limited)",
-    "nature": "Material Related Party Transaction limits amendment",
+    "nature": "Material Related Party Transaction",
     "amount_cr": null
    },
    {
@@ -234,58 +237,26 @@
    },
    {
     "party": "Key Management Personnel",
-    "nature": "Remuneration, Interest, Salary, Unsecured loan taken, Directors Sitting Fees",
+    "nature": "Remuneration, Interest, Salary, Unsecured loan taken/repaid, Directors Sitting Fees",
     "amount_cr": 8.55
    }
   ],
   "auditor": {
    "name": "M/s Nemani Garg Agarwal & Co.",
-   "opinion": "unmodified opinion",
-   "qualifications_or_emphasis": [
-    "The auditor's report for the year under review does not contain any qualification, reservation, adverse remark, or disclaimer."
-   ],
+   "opinion": "unmodified",
    "key_audit_matters": [
     "Evaluation of uncertain Sales Tax positions and GST",
     "Borrowings"
+   ],
+   "qualifications_or_emphasis": [
+    "Audit trail (edit log) facility not enabled for payroll, sale invoice generation, property plant and equipment, and production records software"
    ]
   },
   "governance": {
-   "director_changes": [
-    "Re-appointment of Mr. Ashok Kumar Kanodia (DIN: 00002563), who retires by rotation",
-    "Mr. Ashok Kumar Kanodia re-appointment by rotation (Executive Chairman, DIN 00002563, age 75)",
-    "Ms. Preeti Grover (DIN: 00128513) re-appointed as Independent Director for second term of 5 years w.e.f. September 24, 2025, approved by shareholders on September 22, 2025.",
-    "Mr. Harbir Singh Banga (DIN: 05313332) resigned as Non-Executive Non-Independent Director w.e.f. close of business hours of November 11, 2025.",
-    "Mr. Amitbir Singh Banga (DIN: 07163599) appointed as Additional Director (Non-Executive and Non-Independent) w.e.f. November 11, 2025, approved by shareholders via Postal Ballot on February 8, 2026.",
-    "Mr. Dinesh Batra (DIN: 08773363) confirmed as Independent Director by Special Resolution per Regulation 25(2A) of Listing Regulations.",
-    "Mr. Ashok Kumar Kanodia (DIN: 00002563) retiring by rotation at ensuing AGM, eligible for re-appointment.",
-    "Mr. Harbir Singh Banga resigned as Non-Executive Director w.e.f. close of business hours of November 11, 2025",
-    "Ms. Preeti Grover re-appointed for second consecutive term of 5 years as Independent Director w.e.f. September 24, 2025",
-    "Mr. Amitbir Singh Banga appointed as Additional Director (Non-Executive and Non-Independent) w.e.f. November 11, 2025; approved by shareholders via Postal Ballot on February 8, 2026",
-    "Mr. Dinesh Kumar Batra elevated as Chairperson of Audit Committee w.e.f. November 3, 2025",
-    "Ms. Preeti Grover elevated as Chairperson of Nomination & Remuneration Committee w.e.f. November 3, 2025",
-    "Mr. Deepto Roy ceased as Chairperson and Member of Nomination & Remuneration Committee w.e.f. November 3, 2025",
-    "Mr. Harbir Singh Banga ceased as member of Nomination & Remuneration Committee w.e.f. November 11, 2025",
-    "Mr. Harbir Singh Banga ceased to be a Member of the Stakeholders Relationship Committee w.e.f. November 11, 2025",
-    "Mr. Amitbir Singh Banga appointed as a Member of the Stakeholders Relationship Committee w.e.f. November 11, 2025",
-    "Mr. Amitbir Singh Banga appointed as Director of the Company w.e.f. November 11, 2025",
-    "Mr. Dinesh Kumar Batra appointed as Independent Director w.e.f. August 7, 2024",
-    "Ms. Preeti Grover re-appointed as Independent Director for second term of 5 years",
-    "Mr. Nikhil Kanodia appointed as Managing Director w.e.f. August 12, 2024",
-    "Mr. Ashok Kumar Kanodia appointed as Whole-Time Director w.e.f. August 14, 2024",
-    "Mr. Manmohan Singh appointed as CFO w.e.f. 30.05.25",
-    "Ms. Veenita Khurana ceased as Company Secretary upto 30.06.25",
-    "Mr. Punit A. Bajaj appointed as Company Secretary w.e.f. 06.08.25",
-    "Mr. Amitbir Singh Banga appointed as Director w.e.f. 11.11.25",
-    "Mr. Harbir Singh Banga ceased as Director upto 11.11.25"
-   ],
    "top_shareholders": [
     {
      "name": "Mr. Hardeep Singh Banga",
      "pct": 24.88
-    },
-    {
-     "name": "Mr. Ashok Kumar Kanodia",
-     "pct": null
     },
     {
      "name": "Mr. Hans Jurgen Wagner",
@@ -308,7 +279,33 @@
      "pct": 24.88
     }
    ],
-   "promoter_holding_pct": 50.53
+   "director_changes": [
+    "Mr. Ashok Kumar Kanodia (Executive Chairman) re-appointment by rotation",
+    "Ms. Preeti Grover re-appointed as Independent Director for second term of 5 years w.e.f. September 24, 2025",
+    "Mr. Harbir Singh Banga resigned as Non-Executive Non-Independent Director w.e.f. close of business hours November 11, 2025",
+    "Mr. Amitbir Singh Banga appointed as Additional Director (Non-Executive, Non-Independent) w.e.f. November 11, 2025; approved by shareholders via Postal Ballot on February 8, 2026",
+    "Mr. Dinesh Batra confirmed as Independent Director by Special Resolution per Regulation 25(2A)",
+    "Mr. Ashok Kumar Kanodia retiring by rotation at ensuing AGM, eligible for re-appointment",
+    "Mr. Harbir Singh Banga resigned as Non-Executive Director w.e.f. close of business hours of November 11, 2025",
+    "Ms. Preeti Grover re-appointed for second consecutive term of 5 years as Independent Director w.e.f. September 24, 2025",
+    "Mr. Amitbir Singh Banga appointed as Additional Director (Non-Executive and Non-Independent) w.e.f. November 11, 2025; appointment approved by shareholders via Postal Ballot on February 8, 2026",
+    "Mr. Dinesh Kumar Batra elevated and appointed as Chairperson of Audit Committee w.e.f. November 3, 2025",
+    "Ms. Preeti Grover elevated and appointed as Chairperson of Nomination & Remuneration Committee w.e.f. November 3, 2025",
+    "Mr. Deepto Roy ceased to be Chairperson and Member of Nomination & Remuneration Committee w.e.f. November 3, 2025",
+    "Mr. Amitbir Singh Banga appointed as Member of Nomination & Remuneration Committee w.e.f. November 11, 2025",
+    "Mr. Harbir Singh Banga ceased as Member of Stakeholders Relationship Committee w.e.f. November 11, 2025",
+    "Mr. Amitbir Singh Banga appointed as Member of Stakeholders Relationship Committee w.e.f. November 11, 2025",
+    "Mr. Amitbir Singh Banga appointed as Director of the Company w.e.f. November 11, 2025",
+    "Mr. Dinesh Kumar Batra confirmed as Independent Director at 46th AGM",
+    "Ms. Preeti Grover re-appointed as Independent Director for second term of 5 years at 46th AGM",
+    "Mr. Manmohan Singh (C.F.O) w.e.f. 30.05.25",
+    "Ms. Veenita Khurana (Company secretary) upto 30.06.25",
+    "Mr. Punit A.Bajaj (Company secretary) w.e.f 06.08.25",
+    "Mr. Amitbir Singh Banga (Director) w.e.f 11.11.25",
+    "Mr. Harbir Singh Banga (Director) up to 11.11.25"
+   ],
+   "promoter_holding_pct": 50.53,
+   "auditor_change": "No resignation of statutory auditors during the year"
   },
   "people": {
    "key_management": [
@@ -347,6 +344,10 @@
     {
      "name": "Mr. Amitbir Singh Banga",
      "role": "Non-Executive Director"
+    },
+    {
+     "name": "Mr. Punit A. Bajaj",
+     "role": "Company Secretary / Contact Person"
     },
     {
      "name": "Punit A. Bajaj",
@@ -389,6 +390,10 @@
      "role": "VP \u2013 Operations and HR"
     },
     {
+     "name": "Narendra Malik",
+     "role": "GM Operation"
+    },
+    {
      "name": "Yogesh Singh",
      "role": "DGM Production"
     },
@@ -401,8 +406,8 @@
      "role": "Manager Purchase"
     },
     {
-     "name": "Narendra Malik",
-     "role": "GM Operation"
+     "name": "Ashok Kumar Kanodia",
+     "role": "Executive Chairman"
     },
     {
      "name": "Punit A. Bajaj",
@@ -410,10 +415,10 @@
     },
     {
      "name": "Mr. Manmohan Singh",
-     "role": "CFO"
+     "role": "C.F.O"
     },
     {
-     "name": "Mr. Punit A. Bajaj",
+     "name": "Mr. Punit A.Bajaj",
      "role": "Company Secretary"
     },
     {
@@ -423,86 +428,107 @@
     {
      "name": "Mrs. Preeti Grover",
      "role": "Independent Director"
-    },
-    {
-     "name": "Ashok Kumar Kanodia",
-     "role": "Executive Chairman"
     }
    ],
    "employees": 162
   },
   "other_notable": [
-   "Sale / disposal of Noida Land and Building situated at Plot No. 10 & 11, Block-D, Sector-3, Noida, Gautam Budh Nagar, Uttar Pradesh \u2013 201301, admeasuring approximately 4,732.23 square meters, to any prospective buyer excluding a related party, for consideration not less than the valuation arrived at by an independent registered valuer.",
-   "Proceeds from sale of Noida land and building to be utilized for working capital requirements, capex, to reduce part of the Company's debt and general corporate purpose.",
-   "AGM scheduled for Wednesday, September 16, 2026 at 11:00 a.m. (IST) through Video Conference / Other Audio-Visual Means.",
-   "Remote e-voting period: Saturday, September 12, 2026 (9:00 a.m. IST) to Tuesday, September 15, 2026 (5:00 p.m. IST).",
-   "Cut-off date for e-voting: Wednesday, September 9, 2026.",
-   "Register of Members and share transfer books closed from Thursday, September 10, 2026 to Wednesday, September 16, 2026 (both days inclusive).",
-   "Scrutinizer for e-voting: Mr. Yogesh Saluja, Proprietor of M/S. Yogesh Saluja & Associates, Practicing Company Secretaries (Peer Review Certificate No. 3301/2023).",
-   "Registrar & Transfer Agent: Skyline Financial Services Pvt. Ltd., D-153/A First Floor, Okhla Industrial Area, Phase - I, New Delhi - 110 020.",
-   "Banker: South Indian Bank, Noida Branch.",
-   "Listed on Bombay Stock Exchange (Scrip Code: 517258).",
-   "CIN: L32104DL1979PLC009590.",
-   "ISIN: INE143C01024.",
-   "Udyam Registration Number: UDYAM-UP-28-0002995.",
-   "Company email: cs@pel-india.in",
-   "Registrar: Skyline Financial Services Pvt. Ltd.",
-   "e-Voting agency: NSDL",
-   "Scrutinizer: Mr. Yogesh Saluja, Practising Company Secretary",
-   "Debt to Equity ratio before transaction: 1.73, after transaction: 3.75 (assuming entire loan as long-term debt)",
-   "Debt Service Coverage Ratio before transaction: 1.07, after transaction: 0.34",
+   "AGM scheduled for September 16, 2026 at 11:00 a.m. IST through VC/OAVM",
+   "Proposal to sell/dispose of Noida land and building (Plot No. 10 & 11, Block-D, Sector-3, Noida, admeasuring approximately 4,732.23 square meters) for consideration not less than independent valuer's valuation",
+   "Sale proceeds to be utilized for working capital requirements, capex, debt reduction and general corporate purposes",
+   "Remote e-voting period: September 12, 2026 (9:00 AM) to September 15, 2026 (5:00 PM)",
+   "Cut-off date for e-voting: September 9, 2026",
+   "Register of Members closed from September 10, 2026 to September 16, 2026",
+   "Mr. Yogesh Saluja appointed as Scrutinizer for e-voting",
+   "47th Annual General Meeting notice with e-voting instructions",
+   "Scrutinizer: Mr. Yogesh Saluja, Practising Company Secretary (FCS 14192, COP 22676)",
+   "Registrar and Transfer Agent: Skyline Financial Services Pvt. Ltd.",
+   "e-Voting Agency: National Securities Depository Limited (NSDL)",
+   "SEBI Master Circular HO/49/14/14(7)2025-CFD-POD2/I/3762/2026 dated January 30, 2026 referenced",
+   "Debt to Equity Ratio before proposed VSIPL loan: 1.73, after: 3.75 (assuming entire loan as long-term debt)",
+   "Debt Service Coverage Ratio before proposed VSIPL loan: 1.07, after: 0.34",
    "VSIPL financials FY 2025-26: Turnover Rs 9.79 crore, PAT Rs 1.16 crore, Net worth Rs 55.93 crore",
-   "Proposed loan represents 38% of Company's consolidated turnover FY 2025-26 and 306% of VSIPL's consolidated turnover FY 2025-26",
+   "Proposed VSIPL loan represents 38% of company's consolidated turnover FY 2025-26 and 306% of VSIPL's consolidated turnover FY 2025-26",
    "Company's operating segment revised from 'Telecom' to 'Defence' effective FY 2026-27 per Ind AS 108",
-   "Proposed sale/disposal of Noida Land and Building (Plot No. 10 & 11, Block-D, Sector-3, Noida, ~4,732.23 sq m) approved by Board Aug 12, 2026, subject to member approval via Special Resolution",
-   "Noida operations being phased out, shifting to Ballabhgarh leasehold facility",
-   "Telescopic Mast Systems approved by overseas defence customer after product evaluation",
-   "Indigenous defence production reached ~Rs 1.78 lakh crore in FY 2025-26 (15.6% growth); defence exports record Rs 38,424 crore (62.66% growth)",
-   "Union Budget FY 2026-27 allocated ~Rs 2.19 lakh crore capital head, ~Rs 1.39 lakh crore (75%) for domestic procurement",
-   "Global military expenditure ~$2.89 trillion in 2025 (2.9% real increase); Europe +14%",
+   "Proposed sale/disposal of Noida Land & Building (Plot No. 10 & 11, Block-D, Sector-3, Noida, ~4,732.23 sq mt) to monetise asset, unlock value, utilise proceeds for working capital, capex, debt repayment, general corporate purposes; requires Special Resolution with public shareholder majority per Regulation 37A",
+   "Related party transaction with VTPL approved for up to Rs 25 Cr per year for FY 2026-27 and FY 2027-28 (up to 48th AGM), covering repetitive transactions in ordinary course on arm's length basis; omnibus approval sought; VTPL financials: Turnover Rs 3,289.33 Cr, PAT Rs 364.37 Cr, Net worth Rs 1,502.92 Cr (FY 2025-26); proposed transaction value 31.65% of PEL consolidated turnover, 0.76% of VTPL consolidated turnover",
+   "Mr. Amitbir Singh Banga (Director) holds 0.03% in VTPL; his father Mr. Hardeep Singh Banga (24.88% in PEL) holds 92.59% in VTPL and is Director of VTPL",
    "No dividend recommended for FY 2025-26 (conservation of financial resources)",
-   "Authorised share capital: Rs 20 Cr; Paid-up: Rs 13.848762 Cr (1,38,48,512 equity shares of Rs 10 each)",
-   "Related party transaction with VTPL: Rs 25 Cr proposed for approval (omnibus, 15 months from 47th AGM to 48th AGM); FY 2025-26 actuals: Purchase Rs 1.27 Cr, Sale Rs 0.27 Cr; FY 2026-27 (upto June 2026): Purchase Rs 0.30 Cr, Sale Rs 1.02 Cr",
-   "VTPL financials FY 2025-26: Turnover Rs 3,289.33 Cr, PAT Rs 364.37 Cr, Net worth Rs 1,502.92 Cr",
-   "Mr. Amitbir Singh Banga (Director) holds 0.03% in VTPL; his father Mr. Hardeep Singh Banga holds 92.59% in VTPL and 24.88% in PEL",
-   "Internal Financial Controls adequate and operating effectively",
-   "No deposits accepted during year",
-   "Debt Service Coverage Ratio 1.07 (improved marginally); Return on Equity 0.04; Inventory Turnover 2.54; Receivables Turnover 4.68; Net Profit Margin 0.73%; ROCE 0.10; ROI 6.22%",
-   "All transactions with related parties were at arm's length basis and in the ordinary course of business.",
-   "No contracts, arrangements or transactions requiring disclosure in Form AOC-2 were entered into during the year.",
-   "Materially significant Related Party Transactions were approved by shareholders through postal ballot/general meetings held on July 14, 2025, September 22, 2025 and February 8, 2026.",
-   "No loan, guarantee or investment by the Company within the ambit of Section 186 of the Act during the year.",
-   "No agreement entered with Shareholders, Directors, or KMPs impacting management or control of the listed entity.",
-   "No developments, acquisitions, or assignments of material intellectual property rights during the period.",
-   "Board met 5 times during the period under review.",
-   "Secretarial Standards SS-1 and SS-2 have been duly followed.",
-   "Remuneration policy unchanged during the year and available at www.pel-india.in.",
-   "Median remuneration of employees: Rs. 4,83,696; percentage increase in median remuneration: 0.77%.",
-   "Average annual increase in salaries of employees other than managerial personnel: 17%; weighted average increase in managerial remuneration: 12.11%.",
-   "No employee received remuneration of Rs. 1.02 crore per annum or more (or Rs. 8.50 lakh per month for part-year) under Rule 5(2).",
-   "Top ten employees by remuneration listed in Annexure A.",
-   "Secretarial Audit conducted by M/s. Yogesh Saluja & Associates for FY 2025-26; two non-compliances noted: (a) Promoter Mr. Hans Jurgen Wagner's shareholding not in dematerialised form (Regulation 31); (b) Disclosures on May 30, 2025 and August 6, 2025 regarding order receipts and total order book lacked required details per Regulation 30 read with SEBI circular July 13, 2023.",
-   "Board's response to Secretarial Audit observations: (a) Mr. Hans Jurgen Wagner intimated to dematerialise shares but no response received; (b) Management viewed disclosures as general update, subsequently making regular disclosures where applicable.",
-   "Shareholder approvals obtained at AGM on September 22, 2025 for: borrowing limits increase (Section 180(1)(c)), creating charges on assets (Section 180(1)(a)), and other matters.",
-   "Postal Ballot on July 14, 2025 approved material RPT with Victora Stock Invest Private Limited.",
-   "Postal Ballot on February 8, 2026 approved material RPT with Victora Stock-Invest Private Limited and appointment of Mr. Amitbir Singh Banga.",
-   "CSR provisions not applicable to the Company.",
-   "Vigil mechanism/whistle blower policy established and accessible at www.pel-india.in.",
-   "Internal Complaints Committee constituted under Sexual Harassment of Women at Workplace Act, 2013; zero complaints received, disposed, or pending in FY 2025-26.",
-   "Site had no accidents during 2025-26; Workman Safety Committee under Section 41G of Factories Act 1948 meets regularly.",
-   "No one-time settlement of loans from banks or financial institutions.",
-   "Company complied with Maternity Benefit Act, 1961."
+   "Authorised share capital: Rs 20 Cr; Paid-up: Rs 13.848762 Cr (1,38,48,512 equity shares of Rs 10 each + Rs 2,500 forfeited shares)",
+   "Internal Financial Controls adequate and operating effectively per management evaluation",
+   "Key financial ratios FY 2025-26: Debt Service Coverage 1.07, ROE 0.04, Inventory Turnover 2.54, Receivables Turnover 4.68, Net Profit Margin 0.73%, ROCE 0.10, ROI 6.22%",
+   "All related party transactions at arm's length and in ordinary course; approved by Audit Committee and shareholders where required",
+   "No loans, guarantees, or investments under Section 186 during the year",
+   "No agreements with shareholders/promoters/directors/KMP impacting management or control",
+   "No material IP developments, acquisitions, or assignments",
+   "Board met 5 times during the year",
+   "Secretarial Standards SS-1 and SS-2 complied with",
+   "Remuneration policy unchanged; available at www.pel-india.in",
+   "Median employee remuneration: Rs. 4,83,696; 0.77% increase in FY 2025-26",
+   "No employee earning Rs. 1.02 crore per annum or more",
+   "Top 10 employees' remuneration disclosed in Annexure A",
+   "Secretarial Auditor: M/s. Yogesh Saluja & Associates; appointed for 5 years from FY 2025-26",
+   "Secretarial Audit qualifications: (1) Promoter Mr. Hans Jurgen Wagner's shares not dematerialized; (2) Inadequate disclosures on order receipts per Regulation 30 and SEBI circular July 13, 2023",
+   "Board's response: No response from Mr. Wagner on dematerialization; order book disclosures were general updates, now making regular disclosures",
+   "Annual Return (MGT-7) available at www.pel-india.in",
+   "Corporate Governance Report annexed as Annexure-E",
+   "Vigil mechanism/whistle blower policy established at www.pel-india.in",
+   "Sexual harassment complaints: Nil received, Nil disposed, NA pending >90 days",
+   "Safety: No accidents in 2025-26; Workman Safety Committee under Factories Act meets regularly",
+   "CSR provisions not applicable",
+   "Cost records maintenance not required",
+   "Maternity Benefit Act, 1961 complied with",
+   "No issuance of shares, warrants, debentures, bonds, convertible/non-convertible securities, differential voting rights, sweat equity, or changes in voting rights",
+   "Cautionary statement on forward-looking statements",
+   "No capital expenditure incurred on energy conservation equipment during FY 2025-26",
+   "R&D focus areas: Man-portable light masts and Tripods, Motorized electronically controlled Pedestals family, Power Distribution Units for healthcare sector",
+   "Benefits of R&D: Ownership of design leading to control on cost, quality and supply chain; ability to enhance product for global customer expectations; expanded product portfolio and increased export potential",
+   "No new technology imported during last 3 years",
+   "R&D Expenditure FY 2025-26: Recurring Rs 92.46 lakh, Total Rs 92.46 lakh (1.17% of total turnover); FY 2024-25: Recurring Rs 72.41 lakh, Total Rs 72.41 lakh (1.54% of total turnover)",
+   "Foreign Exchange Earnings FY 2025-26: Inflow Rs 1,730.92 lakh, Outflow Rs 152.38 lakh; FY 2024-25: Inflow Rs 811.83 lakh, Outflow Rs 225.64 lakh",
+   "Board composition as of March 31, 2026: 6 Directors (2 Executive, 1 Non-Executive Non-Independent, 3 Non-Executive Independent including 1 woman director)",
+   "Five Board Meetings held during FY 2025-26 on May 30, 2025, August 6, 2025, November 11, 2025, January 6, 2026 and February 7, 2026",
+   "Six Audit Committee meetings held during FY 2025-26 on May 2, 2025, May 30, 2025, August 6, 2025, November 11, 2025, January 6, 2026 and February 7, 2026",
+   "Three Nomination and Remuneration Committee meetings held during FY 2025-26 on May 6, 2025, August 6, 2025 and November 11, 2025",
+   "Inter-se relationship: Mr. Ashok Kanodia is father of Mr. Nikhil Kanodia",
+   "Mr. Hardeep Singh Banga (father of Mr. Amitbir Singh Banga) holds 34,45,777 equity shares (24.88% shareholding)",
+   "Director shareholdings as on March 31, 2026: Mr. Ashok Kumar Kanodia - 1,02,806 shares; Mr. Nikhil Kanodia - 34,15,901 shares"
   ],
   "borrowings": [
    {
     "lender_or_type": "Victora Stock-Invest Private Limited (VSIPL)",
+    "amount_cr": 9.7,
+    "note": "Unsecured loan taken during FY 2025-26"
+   },
+   {
+    "lender_or_type": "Victora Stock-Invest Private Limited (VSIPL)",
     "amount_cr": 30,
-    "note": "Unsecured loan at 10% per annum payable quarterly, tenure from 47th AGM to 48th AGM, for working capital, capex, general corporate purposes; existing loan of Rs 9.70 crore taken in FY 2025-26"
+    "note": "Proposed unsecured loan at 10% p.a. payable quarterly, from 47th AGM to 48th AGM"
+   },
+   {
+    "lender_or_type": "Borrowing limits increased under section 180(1)(c)",
+    "amount_cr": null,
+    "note": "Shareholder approval obtained at AGM on September 22, 2025"
    },
    {
     "lender_or_type": "Banks/Financial Institutions",
     "amount_cr": 58.2867,
-    "note": "Borrowing liability of Rs.5828.67 Lakhs representing 63.61% of total liabilities; Borrowings as a percentage of total assets is 54.76% as at March 31, 2026"
+    "note": "Borrowing liability of Rs.5828.67 Lakhs representing 63.61% of total liabilities; borrowings as percentage of total assets is 54.76% as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Non-current borrowings",
+    "amount_cr": 25.5455,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Current borrowings",
+    "amount_cr": 28.0149,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Lease liabilities (non-current)",
+    "amount_cr": 13.007,
+    "note": "As at March 31, 2026"
    },
    {
     "lender_or_type": "South Indian Bank - Working Capital",
@@ -515,94 +541,67 @@
     "note": "Against BG issued by South Indian Bank Ltd."
    },
    {
-    "lender_or_type": "Vehicle Loans (Secured)",
-    "amount_cr": 0.11,
+    "lender_or_type": "Vehicle Loans",
+    "amount_cr": 0.22,
     "note": "Hypothecation of Car"
    },
    {
-    "lender_or_type": "Machinery Loans (Secured)",
+    "lender_or_type": "Machinery Loans",
     "amount_cr": 15.43,
-    "note": "Hypothecation of machinery financed and lien of FDR; Balance Principal Monthly Installment of Rs. 2,69,444 for 13 Months"
+    "note": "Hypothecation of machinery financed and lien of FDR"
    },
    {
-    "lender_or_type": "Loans from Director (Unsecured)",
-    "amount_cr": 9.99,
-    "note": "Non-current portion"
+    "lender_or_type": "Loans from Director",
+    "amount_cr": 11.01,
+    "note": "Unsecured"
    },
    {
-    "lender_or_type": "MSME Loan (SIB) (Unsecured)",
-    "amount_cr": 0.03,
-    "note": "Non-current portion"
+    "lender_or_type": "MSME Loan (SIB)",
+    "amount_cr": 0.35,
+    "note": "Unsecured"
    },
    {
-    "lender_or_type": "Loans from Director (Unsecured)",
-    "amount_cr": 1.02,
-    "note": "Current portion"
-   },
-   {
-    "lender_or_type": "Inter Corporate Deposit (Unsecured)",
+    "lender_or_type": "Inter Corporate Deposit",
     "amount_cr": 14.11,
-    "note": "Current portion"
+    "note": "Unsecured"
    },
    {
-    "lender_or_type": "MSME Loan (SIB) (Unsecured)",
-    "amount_cr": 0.32,
-    "note": "Current portion"
-   },
-   {
-    "lender_or_type": "SIDBI Machine Loan (Current Maturities)",
+    "lender_or_type": "SIDBI Machine Loan",
     "amount_cr": 3.42,
-    "note": ""
+    "note": "Current maturity"
    },
    {
-    "lender_or_type": "SIB Machine Loan (Current Maturities)",
-    "amount_cr": 1.09,
-    "note": ""
-   },
-   {
-    "lender_or_type": "Yes Bank Machine Loan (Current Maturities)",
+    "lender_or_type": "Yes Bank Machine Loan",
     "amount_cr": 0.1,
-    "note": ""
+    "note": "Current maturity"
    },
    {
-    "lender_or_type": "South Indian Bank Vehicle Loan (Current Maturities)",
-    "amount_cr": 0.11,
-    "note": ""
-   },
-   {
-    "lender_or_type": "Total Borrowings",
+    "lender_or_type": "Total borrowings",
     "amount_cr": 58.29,
-    "note": "As at 31 March 2026; current Rs 32.74 cr, non-current Rs 25.55 cr"
+    "note": "As at 31 March 2026; includes non-current, current and current maturities of long-term borrowings"
    },
    {
-    "lender_or_type": "Total Borrowings",
-    "amount_cr": 48.88,
-    "note": "As at 31 March 2025; current Rs 21.16 cr, non-current Rs 27.72 cr"
+    "lender_or_type": "Borrowings due within 1 year",
+    "amount_cr": 32.74,
+    "note": "Contractual undiscounted cash flow as at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Borrowings due more than 1 year",
+    "amount_cr": 25.55,
+    "note": "Contractual undiscounted cash flow as at 31 March 2026"
    }
   ],
   "outlook": [
    {
-    "statement": "India's defence production scaling up driven by indigenisation, policy support, self-reliance; defence exports witnessing strong growth; rising capital allocation in national budget focused on upgrading capabilities. Company enters FY 2026-27 with robust order book (~Rs 72 Cr as of Aug 1, 2026), substantially enhanced manufacturing capacity, favourable industry dynamics. Increasing adoption of Anti-Drone Systems, expansion of defence communication infrastructure, growing export opportunities expected to sustain demand. Benefiting from long-term structural trends: India's defence indigenisation under Make for India vision and global increase in defence spending. Overall business outlook remains positive despite inflationary pressures, raw material costs, working capital requirements, supply chain challenges, geopolitical uncertainties.",
+    "statement": "India's defence production scaling up driven by indigenisation, policy support, self-reliance; defence exports growing strongly; rising capital allocation in national budget. Company enters FY 2026-27 with robust order book (~Rs 72 Cr as of Aug 1, 2026), enhanced manufacturing capacity, favourable industry dynamics. Increasing adoption of Anti-Drone Systems, expansion of defence communication infrastructure, growing export opportunities expected to sustain demand. Benefiting from long-term structural trends: India's defence indigenisation (Make for India) and global defence spending increase. Overall business outlook remains positive despite inflationary pressures, raw material costs, working capital requirements, supply chain challenges, geopolitical uncertainties.",
     "period": "FY 2026-27 and coming years"
-   },
-   {
-    "statement": "PEL will have ownership of the design which will lead to control on cost, quality and the supply chain",
-    "period": "ongoing"
-   },
-   {
-    "statement": "Ability to enhance the product, in line with global customer expectations which will result in higher revenues and better margin",
-    "period": "ongoing"
-   },
-   {
-    "statement": "Product portfolio will get expanded and export potential has increased",
-    "period": "ongoing"
    }
   ],
   "capex_plans": [
    {
     "item": "Ballabhgarh Facility expansion and capacity enhancement",
     "amount_cr": null,
-    "timeline": "Phased shifting from Noida to Ballabhgarh ongoing; mast capacity increase to 4,000 per annum; machining vertical with 100+ CNC/VMC capacity (44 installed); electronic equipment with 50% expansion space"
+    "timeline": "Phased shifting from Noida ongoing; mast capacity to increase to 4,000 per annum; machining vertical with 100+ CNC/VMC machines (44 installed); electronic equipment area with 50% expansion space"
    },
    {
     "item": "rooftop solar energy project",
@@ -612,7 +611,7 @@
    {
     "item": "energy conservation equipment",
     "amount_cr": 0,
-    "timeline": "FY 2025-26"
+    "timeline": "Financial Year 2025-26"
    },
    {
     "item": "Plant and Machinery under Installation",
@@ -620,43 +619,42 @@
     "timeline": "As at March 31, 2026"
    },
    {
-    "item": "Capital Goods imports",
+    "item": "Capital Goods imports (CIF basis)",
     "amount_cr": 5.64,
     "timeline": "FY2025-26"
    }
   ],
   "orders_or_contracts": [
    {
-    "statement": "Order book at close of FY 2025-26 (March 31, 2026) was about Rs 40 Crore; subsequent orders as on August 1, 2026 stood at about Rs 72 Crore, of which about Rs 69 Crore is for delivery within current financial year. Orders cover precision machined components, Telescopic Masts and electronic systems for Defence & Security sectors.",
+    "statement": "Order book at March 31, 2026: ~Rs 40 Cr; subsequent orders as on August 1, 2026: ~Rs 72 Cr, of which ~Rs 69 Cr for delivery within current financial year. Orders cover precision machined components, Telescopic Masts, electronic systems for Defence & Security sectors.",
     "value_cr": 72
    }
   ],
   "risks": [
    "Dependence on limited number of major customers and defence programmes (concentration risk)",
-   "Defence procurement cycles and customer qualification requirements may result in longer order conversion and execution timelines",
-   "Working-capital intensive operations may increase cash-flow challenges and borrowing requirements during rapid growth",
-   "Dependence on specialised materials and certain single-source components may create cost and supply-chain exposure",
-   "Availability and retention of skilled manpower may impact capacity utilisation, quality and timely execution",
-   "Expansion and rapid scale-up may create temporary productivity, quality and delivery challenges",
-   "Delays in defence procurement programmes, trials, customer approvals and order conversion may affect revenue visibility",
-   "Geopolitical developments and export-control requirements may delay or restrict international business opportunities",
-   "Foreign-exchange volatility may affect imported-input costs and export margins",
-   "Supply-chain disruptions, specialised material availability and single-source components may affect cost and delivery schedules",
-   "Warranty and field-performance obligations may result in additional costs and affect customer confidence and reputation",
-   "Cybersecurity threats and protection of sensitive defence information may create operational, reputational and compliance risks",
+   "Defence procurement cycles and customer qualification requirements leading to longer order conversion and execution timelines",
+   "Working-capital intensive operations increasing cash-flow challenges and borrowing requirements during rapid growth",
+   "Dependence on specialised materials and certain single-source components (cost and supply-chain exposure)",
+   "Availability and retention of skilled manpower impacting capacity utilisation, quality, timely execution",
+   "Expansion and rapid scale-up creating temporary productivity, quality, delivery challenges if not managed",
+   "Delays in defence procurement programmes, trials, customer approvals, order conversion affecting revenue visibility",
+   "Geopolitical developments and export-control restrictions delaying or restricting international business",
+   "Foreign-exchange volatility affecting imported-input costs and export margins",
+   "Supply-chain disruptions, specialised material availability, single-source components affecting cost and delivery",
+   "Warranty and field-performance obligations resulting in additional costs and affecting customer confidence/reputation",
+   "Cybersecurity threats and protection of sensitive defence information creating operational, reputational, compliance risks",
    "global and domestic demand and supply conditions",
    "input availability and prices",
    "changes in government regulations",
    "tax laws",
    "economic developments within the country",
    "Uncertain Sales Tax positions and GST including matters under dispute",
-   "Credit risk from trade receivables and loans",
-   "Liquidity risk from borrowings and payables",
-   "Market risk including foreign currency exposure",
-   "Dependence on related party transactions",
-   "Unhedged foreign currency exposure",
-   "Credit risk on advances to employees",
+   "Audit trail (edit log) facility not enabled for payroll, sale invoice generation, property plant and equipment, and production records software",
+   "Pending litigation on statutory dues including Central Sales Tax and GST matters",
+   "Credit risk",
    "Liquidity risk",
+   "Market risk",
+   "Credit risk on advances to employees",
    "Interest rate risk (mitigated: all borrowings at fixed rate)",
    "Price risk (stated as not exposed)"
   ],
@@ -669,16 +667,39 @@
    }
   ],
   "litigation": [
-   "No significant material order(s) have been passed by the regulators/ courts which would impact the going concern status of the Company and its future operations during the period under review.",
-   "There was no application made by the Company initiating insolvency proceedings against any other entity nor are any proceedings pending against the Company under the Insolvency and Bankruptcy Code, 2016 during the year under review.",
+   "No significant material orders passed by regulators/courts impacting going concern status",
+   "No insolvency proceedings initiated by or against the Company under IBC, 2016",
+   "No one-time settlement of loans from banks or financial institutions",
    "Uncertain Sales Tax positions and GST including matters under dispute",
-   "Disputed demands in respect of Central Sales Tax and Value Added Tax: Rs. 9.99 lakh (deposit made)",
-   "Disputed demands in respect of GST: Rs. 145.68 lakh (deposit of Rs. 11.86 lakh made)"
+   "Central Sales Tax dispute for 2012-13 (Rs. 9.99 lakh) pending with Additional Commissioner Sales Tax Appeals",
+   "GST disputes for FY 2017-18, 2019-20, 2020-21 pending at various forums including GST tribunal and appellate authorities",
+   "Disputed demands in respect of Central Sales Tax and Value Added Tax: Rs 9.99 lakh (deposit Rs 9.99 lakh)",
+   "Disputed demands in respect of GST: Rs 145.68 lakh (deposit Rs 11.86 lakh)"
   ],
   "contingent_liabilities": [
    {
-    "nature": "Uncertain Sales Tax positions and GST including matters under dispute",
-    "amount_cr": null
+    "nature": "Central Sales Tax dispute for 2012-13",
+    "amount_cr": 0.0999
+   },
+   {
+    "nature": "GST dispute including interest for FY 2017-18 (Appeal to be filed with GST tribunal)",
+    "amount_cr": 0.5917
+   },
+   {
+    "nature": "GST dispute including interest for FY 2020-21 (Appeal to be filed with GST tribunal)",
+    "amount_cr": 0.3695
+   },
+   {
+    "nature": "GST dispute including interest for FY 2017-18 (Additional Commissioner Central Appellate Authority)",
+    "amount_cr": 0.03
+   },
+   {
+    "nature": "GST dispute including interest for FY 2019-20 (Appeal to be filed with GST Commissioner)",
+    "amount_cr": 0.3106
+   },
+   {
+    "nature": "GST dispute including interest for FY 2020-21 (Appeal to be filed with GST Commissioner)",
+    "amount_cr": 0.155
    },
    {
     "nature": "Guarantees and LC (net of margin money)",
