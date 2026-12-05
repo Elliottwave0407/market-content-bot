@@ -6,7 +6,7 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 388234,
  "chunks": 10,
- "chunks_ok": 9,
+ "chunks_ok": 10,
  "facts": {
   "business": {
    "description": "International Combustion (India) Limited is a listed company incorporated in 1936 with registered office in Kolkata, West Bengal.",
@@ -28,17 +28,32 @@
      "note": "Building Material Division at Ajmer, Rajasthan"
     },
     {
+     "name": "Mineral & Material processing & Handling Equipment",
+     "share_of_revenue_pct": 59.0,
+     "note": "Heavy Engineering Division; revenue Rs 17,304 lakh in 2025-26"
+    },
+    {
+     "name": "Geared Motor and Gear Box",
+     "share_of_revenue_pct": 27.9,
+     "note": "Geared Motors & Industrial Gear Box Division; revenue Rs 8,183 lakh in 2025-26; includes IC TORQUE DRIVE brand"
+    },
+    {
+     "name": "Building Material",
+     "share_of_revenue_pct": 14.9,
+     "note": "Building Material Division; revenue Rs 4,368 lakh in 2025-26; advanced dry mortar and related products under CAPA, Spain licence"
+    },
+    {
      "name": "Mineral & Material Processing and Handling Equipment",
      "share_of_revenue_pct": null,
      "note": ""
     },
     {
-     "name": "Gear Division",
+     "name": "Building Material Equipment",
      "share_of_revenue_pct": null,
      "note": ""
     },
     {
-     "name": "Building Material Division",
+     "name": "Geared Motors & Gearboxes",
      "share_of_revenue_pct": null,
      "note": ""
     },
@@ -58,43 +73,70 @@
      "note": ""
     },
     {
-     "name": "Finished goods",
+     "name": "Raw materials",
      "share_of_revenue_pct": null,
-     "note": "Includes material, labour, and other appropriate overheads in cost"
+     "note": "Includes expenses incidental to procurement"
+    },
+    {
+     "name": "Stores and spares",
+     "share_of_revenue_pct": null,
+     "note": "Includes expenses incidental to procurement"
     },
     {
      "name": "Work-in-progress",
      "share_of_revenue_pct": null,
-     "note": "For Aurangabad unit, includes only material cost as most determinable and substantial element; overheads absorbed at later stage"
+     "note": "Represents material, labour, and other appropriate overheads; for Aurangabad unit includes only material cost as most determinable and substantial element"
     },
     {
-     "name": "Raw materials and stores and spares",
+     "name": "Finished goods",
      "share_of_revenue_pct": null,
-     "note": "Cost includes expenses incidental to procurement"
+     "note": "Represents material, labour, and other appropriate overheads"
     },
     {
-     "name": "Finished components",
+     "name": "Patterns, dies, fixtures and insurance spares",
      "share_of_revenue_pct": null,
-     "note": "Included in slow-moving inventory assessment"
+     "note": "Excluded from non-moving inventory classification"
     },
     {
      "name": "Sale of products",
      "share_of_revenue_pct": null,
-     "note": "Primary revenue source; Rs 29,007.26 lakh in 2025-26"
+     "note": "Revenue of Rs 29,007.26 lakh for year ended March 31, 2026"
     },
     {
      "name": "Sale of Services",
      "share_of_revenue_pct": null,
-     "note": "Rs 54.27 lakh in 2025-26"
+     "note": "Revenue of Rs 54.27 lakh for year ended March 31, 2026"
+    },
+    {
+     "name": "Scrap Sales",
+     "share_of_revenue_pct": null,
+     "note": "Other operating revenue of Rs 260.20 lakh for year ended March 31, 2026"
+    },
+    {
+     "name": "Export Incentive",
+     "share_of_revenue_pct": null,
+     "note": "Other operating revenue of Rs 12.05 lakh for year ended March 31, 2026"
     },
     {
      "name": "Gear Box and Geared Motor Drive System",
-     "share_of_revenue_pct": 26.9,
-     "note": "External revenue Rs 7900.73 lakh in 2025-26"
+     "share_of_revenue_pct": null,
+     "note": "Segment revenue 2025-26: Rs 7,900.73 lakh external; 2024-25: Rs 7,255.74 lakh"
+    },
+    {
+     "name": "Building Material Division",
+     "share_of_revenue_pct": null,
+     "note": "Segment revenue 2025-26: Rs 4,368.34 lakh external; 2024-25: Rs 2,515.74 lakh"
     }
    ],
    "customers": [
-    "steel, cement, fertiliser, chemical, mining, and infrastructure industries"
+    "steel, cement, fertiliser, chemical, mining, and infrastructure industries",
+    "OEMs",
+    "steel industry",
+    "mining industry",
+    "power industry",
+    "material handling industry",
+    "construction industry",
+    "infrastructure industry"
    ],
    "geographies": [
     {
@@ -102,12 +144,16 @@
      "share_pct": null
     },
     {
+     "name": "Overseas",
+     "share_pct": null
+    },
+    {
      "name": "Within India",
-     "share_pct": 97.1
+     "share_pct": null
     },
     {
      "name": "Outside India",
-     "share_pct": 2.9
+     "share_pct": null
     }
    ],
    "plants": [
@@ -144,11 +190,11 @@
      "capacity": ""
     },
     {
-     "location": "B-74/1, MIDC Waluj Industrial Area, P.O. Bajaj Nagar, Aurangabad-431136, Maharashtra",
+     "location": "B-74/1, MIDC Waluj Industrial Area, P.O. Bajaj Nagar, Aurangabad \u2013 431136, Maharashtra",
      "capacity": ""
     },
     {
-     "location": "Plot No. B-300, Ajaymeru Palra, RIICO Industrial Area, Ajmer-305025, Rajasthan",
+     "location": "Plot No. B-300, Ajaymeru Palra, RIICO Industrial Area, Ajmer \u2013 305025, Rajasthan",
      "capacity": ""
     }
    ],
@@ -159,7 +205,10 @@
     "chemical",
     "mining",
     "infrastructure",
-    "construction"
+    "construction",
+    "power",
+    "material handling",
+    "mineral beneficiation"
    ],
    "brands_or_certifications": [
     "Kuper GmbH & Co. KG, Germany (Screen Decks, Rubber & Polyurethane and Rubber-Ceramic Liners)",
@@ -168,27 +217,32 @@
     "FLEXIMAT Ges.m.b.H., Austria (Flip Flow Screens)",
     "ADEN Advanced Engineering Ltd, Brazil (Crushers)",
     "Cementos Capa, SL, Spain (Building Material products)",
-    "ISO 9001:2008 certified by Indian Register Quality Systems (IRQS), accredited by RvA, The Netherlands"
+    "ISO 9001:2008 certified by Indian Register Quality Systems (IRQS), accredited by RvA, The Netherlands",
+    "IC TORQUE DRIVE",
+    "Bauer (licence)",
+    "CAPA, Spain (licence)"
    ],
    "raw_materials": [
-    "steel"
+    "steel",
+    "Raw materials",
+    "Stores and spares"
    ]
   },
   "borrowings": [
    {
     "lender_or_type": "banks, financial institutions, bodies corporate or other person(s) or entity(ies)",
     "amount_cr": 200,
-    "note": "Maximum borrowing limit approved under Section 180(1)(c) of Companies Act, 2013, excluding temporary loans from bankers in ordinary course of business"
+    "note": "Borrowing limit approved under Section 180(1)(c) of Companies Act, 2013, excluding temporary loans from bankers in ordinary course of business"
    },
    {
-    "lender_or_type": "Banks, financial institutions, bodies corporate and other eligible lenders",
+    "lender_or_type": "Banks, financial institutions, bodies corporate and other eligible lenders (proposed borrowing limit)",
     "amount_cr": 200,
-    "note": "Proposed borrowing limit under Section 180(1)(c) of the Companies Act, 2013; total outstanding borrowings shall not exceed \u20b9 200 Crores at any point of time"
+    "note": "Approval sought under Section 180(1)(c) for total outstanding borrowings not exceeding \u20b9 200 Crores at any point of time"
    },
    {
-    "lender_or_type": "Consortium of bankers (UCO Bank, Axis Bank Ltd., HDFC Bank Ltd., ICICI Bank Ltd.)",
+    "lender_or_type": "Consortium of bankers (working capital facilities)",
     "amount_cr": null,
-    "note": "Fund-based and non-fund based working capital facilities; credit ratings reviewed and reaffirmed by CRISIL Ratings Limited during FY 2025-26"
+    "note": "CRISIL Ratings Limited reviewed and reaffirmed credit ratings for fund-based and non-fund based working capital facilities"
    },
    {
     "lender_or_type": "short term borrowings",
@@ -202,44 +256,84 @@
    },
    {
     "lender_or_type": "UCO Bank",
-    "amount_cr": 0.0,
-    "note": "Term Loan Rs 500 lakh secured by hypothecation of stock, trade receivables, movable assets and equitable mortgage of factories at Nagpur, Ajmer & Aurangabad. Interest rate 9.60%. Outstanding as on 31st March 2026 is Nil (31st March 2025: Rs 368.22 lakh)"
+    "amount_cr": 0,
+    "note": "Term Loan Rs 500 lakh secured by hypothecation of stock, trade receivables, movable assets and equitable mortgage of factories at Nagpur, Ajmer & Aurangabad. Interest rate 9.60%. Outstanding as on March 31, 2026 is Nil (March 31, 2025: Rs 368.22 lakh)"
    },
    {
-    "lender_or_type": "Working Capital facilities from banks (UCO Bank, HDFC Bank, ICICI Bank, Axis Bank)",
-    "amount_cr": 26.9,
-    "note": "Secured by hypothecation of stock, trade receivables, movable assets and equitable mortgage of factories at Nagpur, Ajmer & Aurangabad. Outstanding as on 31st March 2026: Rs 2,689.54 lakh (31st March 2025: Rs 2,889.26 lakh)"
+    "lender_or_type": "Working Capital facilities from UCO Bank, HDFC Bank, ICICI Bank and Axis Bank",
+    "amount_cr": 26.8954,
+    "note": "Secured by hypothecation of stock, trade receivables, movable assets and equitable mortgage of factories at Nagpur, Ajmer & Aurangabad. Outstanding as on March 31, 2026: Rs 2,689.54 lakh (March 31, 2025: Rs 2,889.26 lakh)"
    },
    {
     "lender_or_type": "Interest bearing borrowings (including current maturities)",
-    "amount_cr": 26.9,
-    "note": "As at March 31, 2026; all INR, floating rate"
+    "amount_cr": 26.8954,
+    "note": "As at 31 March 2026; Rs 32.5748 crore as at 31 March 2025"
    }
   ],
   "auditor": {
    "name": "M/s. Ray & Ray, Chartered Accountants",
-   "opinion": "The Report does not contain any qualification, reservation, adverse remark or disclaimer.",
+   "opinion": "The Audit Report does not contain any qualification, reservation, adverse remark or disclaimer.",
    "key_audit_matters": [
-    "Revenue recognition related to multiple element arrangements"
+    "Revenue recognition related to multiple element arrangements (as described in notes 3.14 of the Ind AS financial statements)."
    ],
    "qualifications_or_emphasis": [
-    "Year-end closing balance confirmation in respect of some Trade Receivable, Trade Payable and Advances could not be made available for verification",
-    "The Company has used accounting software for maintaining its books of account for the financial year ended March 31, 2026 which has a feature of recording audit trail (edit log) facility. The management has represented that the same has operated throughout the year for all relevant transactions recorded in the software. The management has also represented that there was no instance of the audit trail feature being tampered with and during the course of our audit, to the extent of our test checks, we did not come across any such instance of the audit trail feature being tampered with and the audit trail has been preserved as per statutory requirements for record retention in respect of the accounting software for which the audit trail feature was operating."
+    "Year-end closing balance confirmation in respect of some Trade Receivable, Trade Payable and Advances could not be made available to us for our verification.",
+    "The Company has used accounting software for maintaining its books of account for the financial year ended March 31, 2026 which has a feature of recording audit trail (edit log) facility. The management has represented that the same has operated throughout the year for all relevant transactions recorded in the software. The management has also represented that there was no instance of the audit trail feature being tampered with and during the course of our audit, to the extent of our test checks, we did not come across any such instance of the audit trail feature being tampered with and the audit trail has been preserved as per statutory requirements for record retention in respect of the accounting software for which the audit trail feature was operating.",
+    "The Company has generally maintained proper records showing full particulars, including quantitative details and situation of Property, Plant and Equipment (PPE).",
+    "The Company has generally maintained proper records showing full particulars of intangible assets.",
+    "The PPE of the Company have been physically verified by management during the year which in our opinion reasonable having regard to the size of the Company and nature of the assets and no material discrepancies as compared to book records was noticed in respect of the PPE physically verified during the year. Patterns and moulds lying with third parties have been confirmed by them and acknowledged by the management.",
+    "The title deeds of all the immovable properties (other than immovable properties where the Company is the lessee and the lease agreements are duly executed in favour of the lessee) disclosed in the Ind AS financial statements are held in the name of the Company.",
+    "The Company has not revalued its Property, Plant and Equipment (including Right of Use assets) and Intangible Assets during the year.",
+    "There are no proceedings initiated during the year or pending against the Company as on March 31, 2026 for holding any benami property under the Benami Transaction (Prohibition) Act, 1988 as amended and rules made thereunder.",
+    "The Inventories have been physically verified during the year and certified by the management at the year end. In our opinion, the frequency of verification is reasonable and the coverage and procedure of such verification by the management is appropriate and no discrepancies of 10% or more in the aggregate of any/ each class of inventory was noticed.",
+    "The Company has not been sanctioned working capital limits in excess of five crore rupees from a bank during the year on the basis of security of current assets and hence reporting under paragraph 3(ii)(b) of the Order is not applicable to the Company.",
+    "The Company has not made any investments in or provided any guarantees or securities or granted loans and advances in the nature of loans, secured or unsecured during the year to companies, firms or limited liability partnerships and other parties other than guarantees given in the normal course of business.",
+    "There are no loans, investment, guarantee and security as per the provisions of Sections 185 and 186 of the Companies Act, 2013.",
+    "The Company has not accepted any deposit, in terms of the directives issued by the Reserve Bank of India and the provisions of Sections 73 to 76 or any other relevant provisions of the Companies Act and the rules framed there under.",
+    "The maintenance of cost records has been specified by the Central Government under Section 148(1) of the Companies Act, 2013. We have been given to understand that cost records have been maintained by the Company.",
+    "The Company has generally been regular in depositing the undisputed statutory dues including Goods and Services Tax, provident fund, employees' state insurance, income tax, sales-tax, service tax, duty of customs, duty of excise, value added tax, cess and any other material statutory dues with the appropriate authorities. No undisputed amounts payable in respect of these dues were in arrears as at March 31, 2026 for a period of more than six months from the date they became payable.",
+    "There are no dues of Goods and Service Tax, provident fund, employees' state insurance, income tax, sales tax, service tax, duty of customs, duty of excise, value added tax, cess and any other material statutory dues which have not been deposited as at 31st March, 2026 on account of any dispute.",
+    "The Company has not surrendered or disclosed any transactions, previously unrecorded as income in the books of account, in the tax assessments under the Income Tax Act, 1961, as income during the year.",
+    "The Company has not defaulted in repayment of loans or other borrowings or in the payment of interest thereon to any lender.",
+    "The Company has not been declared a wilful defaulter by any bank or financial institution or other lender.",
+    "Term loan taken by the Company were applied for the purpose for which the loans were obtained.",
+    "No funds raised on short-term basis have been used for long-term purposes by the Company.",
+    "The Company has no subsidiaries, associates and joint ventures.",
+    "The Company has not raised moneys by way of initial public offer or further public offer (including debt instruments).",
+    "During the year the Company has not made any preferential allotment or private placement of shares or fully or partly convertible debentures.",
+    "No fraud by the Company or no material fraud on the Company has been noticed or reported during the year.",
+    "No report under sub-section (12) of Section 143 of the Act has been filed by us in Form ADT-4 as prescribed under Rule 13 of Companies (Audit and Auditors) Rules, 2014 with the Central Government.",
+    "No complaints against whistle blower policy has been received by the Company during the year.",
+    "The Company is not a Nidhi Company.",
+    "The transactions entered into with the related parties are in compliance with section 177 and 188 of the Act and the same has been disclosed in the Notes to the Ind AS financial statements as required by the applicable Accounting Standards (Ind AS).",
+    "The Company has an internal audit system commensurate with the size and nature of its business. We have been provided with and have considered the internal audit reports of the Company for the year 2025-26.",
+    "The Company has not entered into any non-cash transactions during the year with its Directors or persons connected to its Directors.",
+    "The Company is not required to be registered under section 45-IA of the Reserve Bank of India Act, 1934. The Company has not conducted any Non Banking Financial or Housing Finance activities. The Company is not a Core Investment Company (CIC) as defined in the regulations made by the Reserve Bank of India.",
+    "The Company has not incurred cash losses in the financial year and in the immediately preceding financial year.",
+    "There has been no resignation of the statutory auditors during the year.",
+    "Nothing has come to our attention, which causes us to believe that any material uncertainty exists as on the date of the audit report that the Company is not capable of meeting its liabilities existing at the date of balance sheet as and when they fall due within a period of one year from the balance sheet date.",
+    "There are no unspent amounts towards Corporate Social Responsibility (CSR) on other than ongoing projects, requiring a transfer of unspent amount to a fund specified in Schedule vii to the Companies Act, 2013 within a period of six months of the expiry of the financial year in compliance with the second proviso to sub section (5) of Section 135 of the Companies Act, 2013.",
+    "There are no ongoing projects under Corporate Social Responsibility (CSR) where amounts remaining unspent under sub section (5) of section 135 of the Companies Act, 2013, is required to be transferred to any special account in compliance with the provision of sub section (6) of section 135 of the said Act.",
+    "The Company has, in all material respects, an adequate internal financial controls system over financial reporting and such internal financial controls over financial reporting were operating effectively as at 31st March, 2026 based on the internal control over financial reporting criteria established by the Company considering the essential components of internal control stated in the Guidance Note on Audit of Internal Financial Controls Over Financial Reporting issued by the ICAI."
    ]
   },
   "governance": {
    "director_changes": [
     "Re-appointment of Mr. Indrajit Sen (DIN: 00216190) as Director liable to retire by rotation",
     "Re-appointment of Mr. Rana Pratap Singh (DIN: 10186266) as Executive Director (Whole-time Director) for three years effective 1st May 2026",
-    "Re-appointment of Mr. Rana Pratap Singh as Executive Director (Whole-time Director) for a further period of three years with effect from 1st May 2026, subject to approval of Members by way of a Special Resolution at the 90th AGM.",
-    "Mr. P. R. Sivasankar (ACS 17812), Company Secretary & Compliance Officer, resigned on 31st December 2025, effective close of business hours on 31st March 2026",
+    "Re-appointment of Mr. Rana Pratap Singh as Executive Director (Whole-time Director) for a further period of three years with effect from 1st May 2026",
+    "Re-appointment of Mr. Indrajit Sen (age 86) as Director liable to retire by rotation (Item No. 2 of Notice)",
+    "Mr. P. R. Sivasankar (ACS 17812), Company Secretary & Compliance Officer resigned on 31st December 2025, effective close of business hours on 31st March 2026",
     "Mr. Kundan Jaiswal (ACS 25867) appointed as Company Secretary & Compliance Officer effective 1st April 2026",
-    "Mr. Rana Pratap Singh (DIN: 10186266) re-appointed as Whole-time Director for 3 years from 1st May 2026 to 30th April 2029, subject to member approval",
-    "Mr. Indrajit Sen (DIN: 00216190), Executive Director, liable to retire by rotation at 90th AGM, eligible and offers himself for re-appointment",
+    "Mr. Rana Pratap Singh (DIN: 10186266) re-appointed as Whole-time Director for 3 years from 1st May 2026 to 30th April 2029, subject to shareholder approval",
+    "Mr. Indrajit Sen (DIN: 00216190), Executive Director liable to retire by rotation at 90th AGM, eligible for re-appointment",
+    "Shareholders approved revision in remuneration payable to Mr. Rana Pratap Singh for remaining period of his tenure from 1st May 2025 to 30th April 2026 at 89th AGM held on 10th September 2025",
     "Mr. P. R. Sivasankar resigned as Company Secretary and Compliance Officer effective 31st March 2026",
     "Mr. Kundan Jaiswal appointed as Company Secretary and Compliance Officer effective 1st April 2026",
-    "Mr. P.R. Sivasankar resigned as Company Secretary w.e.f. 1st April 2026",
-    "Mr. Kundan Jaiswal appointed as Company Secretary w.e.f. 1st April 2026"
+    "Mr. Kundan Jaiswal nominated as Nodal Officer for IEPF purposes effective 1st April 2026",
+    "Mr. Asoke Kamal Manna nominated as Deputy Nodal Officer for IEPF purposes",
+    "Mr. P.R. Sivasankar resigned as Company Secretary w.e.f 1st April 2026",
+    "Mr. Kundan Jaiswal appointed as Company Secretary w.e.f 1st April 2026"
    ],
    "promoter_holding_pct": 52.88,
    "top_shareholders": [
@@ -250,14 +344,6 @@
     {
      "name": "Resident Individuals",
      "pct": 39.83
-    },
-    {
-     "name": "Bodies Corporate (Non-promoters)",
-     "pct": 2.12
-    },
-    {
-     "name": "HUF",
-     "pct": 2.44
     },
     {
      "name": "Investor Education and Protection Fund Authority",
@@ -306,7 +392,23 @@
     },
     {
      "name": "Mr. Sanjay Bagaria",
-     "role": "Non-Executive Chairman"
+     "role": "Chairman"
+    },
+    {
+     "name": "Mr. Asoke Kamal Manna",
+     "role": "Director"
+    },
+    {
+     "name": "Mr. Sandipan Chakravortty",
+     "role": "Director"
+    },
+    {
+     "name": "Ms. Nayantara Palchoudhuri",
+     "role": "Director"
+    },
+    {
+     "name": "Mr. Srikumar Menon",
+     "role": "Director"
     },
     {
      "name": "Mr. Rana Pratap Singh",
@@ -319,6 +421,22 @@
     {
      "name": "Mr. Kundan Jaiswal",
      "role": "Company Secretary & Compliance Officer"
+    },
+    {
+     "name": "Mr. Sanjay Bagaria",
+     "role": "Chairman, Non-Executive Promoter Director"
+    },
+    {
+     "name": "Mr. Srikumar Menon",
+     "role": "Independent Non-Executive Director"
+    },
+    {
+     "name": "Mr. Sandipan Chakravortty",
+     "role": "Independent Non-Executive Director"
+    },
+    {
+     "name": "Ms. Nayantara Palchoudhuri",
+     "role": "Independent Non-Executive Director (Woman Director)"
     },
     {
      "name": "Mr. Indrajit Sen",
@@ -334,7 +452,7 @@
     },
     {
      "name": "Mr. Kundan Jaiswal",
-     "role": "Company Secretary and Compliance Officer (w.e.f. 1st April 2026) (Key Managerial Personnel)"
+     "role": "Company Secretary and Compliance Officer (Key Managerial Personnel) (w.e.f. 1st April 2026)"
     },
     {
      "name": "Mr. Samrat Chakraborty",
@@ -361,12 +479,12 @@
      "role": "Vice-President - Supply Chain"
     },
     {
-     "name": "Indrajit Sen",
-     "role": "Managing Director"
-    },
-    {
      "name": "Sanjay Bagaria",
      "role": "Chairman"
+    },
+    {
+     "name": "Indrajit Sen",
+     "role": "Managing Director"
     },
     {
      "name": "Sandipan Chakravortty",
@@ -418,60 +536,60 @@
    "Cost Auditor: M/s. DD & Associates, remuneration \u20b990,000 plus GST and out-of-pocket expenses for FY 2025-26",
    "Registrar and Share Transfer Agent: MUFG Intime India Private Limited (formerly C B Management Services Private Limited)",
    "Dividend for FY ended 31st March 2019 due for transfer to IEPF on 10th October 2026",
+   "Scrutinizer for e-voting: Mr. Arup Kumar Roy, Practising Company Secretary (ACS No. 6784; C.P. No. 9597)",
    "CIN: L36912WB1936PLC008588",
-   "Website: www.internationalcombustion.in",
-   "Registered Office: Infinity Benchmark, 11th Floor, Plot No. G-1, Block EP & GP, Sector V, Salt Lake Electronics Complex, Kolkata \u2013 700 091, West Bengal",
-   "The Board of Directors has decided not to recommend any dividend for the financial year 2025\u201326 in view of the loss incurred.",
-   "No amount was transferred to reserves during the year due to loss.",
-   "The Company does not have any subsidiary, associate or joint venture company.",
-   "Authorised share capital: \u20b9 5,00,00,000 (50,00,000 equity shares of \u20b9 10 each); Issued, subscribed and fully paid-up share capital: \u20b9 2,39,02,760 (23,90,276 equity shares of \u20b9 10 each).",
-   "Cost Auditor: M/s. DD & Associates, Cost Accountants (Regn. No. 000612) appointed for FY 2025-26 at remuneration of \u20b9 90,000 plus applicable taxes and reimbursement of out-of-pocket expenses.",
-   "Statutory Auditors: M/s. Ray & Ray, Chartered Accountants.",
-   "Internal Auditors: M/s. Swapan De & Associates, Chartered Accountants.",
-   "Secretarial Auditors: Mr. Arup Kumar Roy, Company Secretary in Practice.",
-   "Registrars & Share Transfer Agents: M/s. MUFG Intime India Private Limited (Formally M/s. C. B. Management Services Pvt. Ltd.).",
-   "Registered Office: Infinity Benchmark, 11th Floor, Plot no. G-1, Block EP & GP, Sector V, Salt Lake Electronic Complex, Kolkata - 700091, West Bengal.",
-   "90th Annual General Meeting scheduled for Wednesday, 19th August 2026.",
-   "Special Resolutions proposed for: (1) Re-appointment of Mr. Rana Pratap Singh as Executive Director; (2) Borrowing powers of the Board up to \u20b9 200 Crores under Section 180(1)(c); (3) Creation of charge on assets under Section 180(1)(a) for securing borrowings up to \u20b9 200 Crores; (4) Ratification of remuneration of Cost Auditor for FY 2025-26.",
-   "Company's equity shares (23,90,276 of Rs 10 each) listed on BSE Limited",
-   "98.56% shares held in electronic form, 1.44% in physical form as on 31st March 2026",
+   "BSE Scrip Code: 505737",
+   "AGM scheduled for Wednesday, 19th August 2026",
+   "Cost Auditor M/s. DD & Associates appointed for FY 2025-26 at remuneration of \u20b9 90,000 plus taxes and out-of-pocket expenses",
+   "Authorised share capital: \u20b9 5,00,00,000 (50,00,000 equity shares of \u20b9 10 each)",
+   "Issued, subscribed and paid-up share capital: \u20b9 2,39,02,760 (23,90,276 equity shares of \u20b9 10 each)",
+   "No dividend recommended for FY 2025-26 due to loss",
+   "No amount transferred to reserves due to loss",
+   "Company has no subsidiary, associate or joint venture company",
+   "Registered Office: Infinity Benchmark, 11th Floor, Plot no. G-1, Block EP & GP, Sector V, Salt Lake Electronic Complex, Kolkata - 700091, West Bengal",
    "CSR obligation for FY 2025-26: Rs 38.26 Lakhs, fully spent on CSR projects",
+   "Average net profit for CSR calculation: Rs 1912.89 Lakhs",
+   "Company listed on BSE Limited with 23,90,276 equity shares of Rs 10 each as on 31st March 2026",
+   "98.56% shares held in electronic form, 1.44% in physical form",
    "No material related party transactions during FY 2025-26",
    "No loans, guarantees or securities provided to bodies corporate under Section 186",
-   "No deposits accepted from public under Section 73",
-   "No significant/material orders by regulators/courts/tribunals impacting going concern",
-   "Zero complaints of sexual harassment received during FY 2025-26",
-   "Statutory Auditors M/s. Ray & Ray re-appointed for second term of 5 years (86th AGM to 91st AGM)",
-   "Secretarial Auditor Mr. Arup Kumar Roy appointed for 5 years (FY 2025-26 to FY 2029-30)",
-   "Cost Auditors M/s. DD & Associates (Firm Registration No. 000612) appointed for FY 2025-26",
-   "Internal Auditor M/s. Swarup De & Associates appointed for FY 2025-26",
-   "Vigil Mechanism/Whistle Blower Policy in place",
-   "Risk Management Plan approved by Board",
-   "Annual Return draft available on company website",
-   "Company follows Secretarial Standards SS-1 and SS-2",
-   "Company complies with Maternity Benef Act, 1961",
-   "Independent Directors meeting held at least once a year without Non-Independent Directors and management",
-   "Familiarisation programmes for Independent Directors conducted per Regulation 25 of SEBI Listing Regulations; details at https://internationalcombustion.in/wp-content/uploads/2026/04/Familiari^ation-Programme-for-Independent-Directors.pdf",
-   "Board Committees: Audit Committee, Nomination and Remuneration Committee, Share Transfer and Stakeholders' Relationship Committee, Corporate Social Responsibility Committee",
-   "Audit Committee: 4 meetings held during FY 2025-26 (26th May 2025, 31st July 2025, 4th November 2025, 6th February 2026); composition: Mr. Srikumar Menon (Chairperson, Independent), Mr. Indrajit Sen (Member, Managing Director), Mr. Sandipan Chakravortty (Member, Independent)",
-   "Nomination & Remuneration Committee: 2 meetings held (28th April 2025, 6th February 2026); composition: Ms. Nayantara Palchoudhuri (Chairperson, Independent), Mr. Srikumar Menon (Member, Independent), Mr. Sanjay Bagaria (Member, Non-Executive)",
-   "Share Transfer and Stakeholders' Relationship Committee: 3 meetings held (13th May 2025, 19th August 2025, 20th January 2026); composition: Mr. Sanjay Bagaria (Chairperson, Non-Executive), Mr. Indrajit Sen (Member, Managing Director), Ms. Nayantara Palchoudhuri (Member, Independent)",
-   "CSR Committee: 1 meeting held (26th May 2025); composition: Mr. Sanjay Bagaria (Chairperson, Non-Executive), Ms. Nayantara Palchoudhuri (Member, Independent), Mr. Indrajit Sen (Member, Managing Director)",
-   "Non-Executive Directors paid sitting fee of Rs 40,000 per meeting for Board/Committee meetings",
-   "Non-Executive Chairman entitled to commission @ 4% of net profits for 3 years from FY 2024-25",
-   "Managing Director entitled to commission @ 1% of net profits for 3 years from FY 2024-25",
-   "No stock options issued to any Director",
-   "Vigil Mechanism (Whistle-Blower Policy) adopted; no personnel denied access to Audit Committee",
-   "Compliance Certificate from Managing Director (CEO) and CFO received for FY 2025-26",
-   "Corporate Governance compliance certificate from Mr. Arup Kumar Roy, Practising Company Secretary",
-   "Company complied with all mandatory and certain non-mandatory requirements of SEBI Listing Regulations",
-   "Equity shares listed on BSE Limited (Code: 505737); listing fees paid up to FY 2026-27",
-   "Registrar & Share Transfer Agent: MUFG Intime India Private Limited (Formerly C B Management Services (P) Ltd.)",
+   "No public deposits accepted under Section 73",
+   "Secretarial Auditor: Mr. Arup Kumar Roy, Practising Company Secretary, appointed for 5 years from FY ending 31st March 2026 to FY ending 31st March 2030",
+   "Cost Auditors: M/s. DD & Associates (Firm Registration Number: 000612) appointed for FY 2025-26",
+   "Internal Auditor: M/s. Swarup De & Associates, Chartered Accountants for FY 2025-26",
+   "Vigil Mechanism/Whistle Blower Policy established under Section 177",
+   "Internal Complaints Committees reconstituted at all locations for Prevention of Sexual Harassment",
+   "No sexual harassment complaints received during FY 2025-26",
+   "Statutory Auditors M/s. Ray & Ray re-appointed for second term of 5 years from 86th AGM (21st September 2022) to 91st AGM (2027)",
+   "Board met 5 times during FY 2025-26",
+   "All Independent Directors submitted declarations of independence",
+   "Board composition: 1 Non-Executive Promoter Director (Chairman), 3 Non-Executive Independent Directors (including 1 Woman Director), 2 Executive Directors (MD and WTD)",
+   "CSR amount spent for FY 2025-26: Rs 38.26 lakh (2% of average net profit)",
+   "No unspent CSR amount; no capital assets created through CSR",
+   "Foreign exchange earnings: Rs 1,314.36 lakh (previous year Rs 1,308.29 lakh); outgo: Rs 835.80 lakh (previous year Rs 1,345.70 lakh)",
+   "Revenue from operations FY 2025-26: Rs 294.40 crore (Rs 29,340 lakh); previous year: Rs 292.98 crore (Rs 29,298 lakh)",
+   "Loss before tax FY 2025-26: Rs 3.20 crore (Rs 320 lakh); previous year profit before tax: Rs 13.54 crore (Rs 1,354 lakh)",
+   "Net loss after tax FY 2025-26: Rs 2.39 crore (Rs 239 lakh); previous year profit: Rs 14.95 crore (Rs 1,495 lakh)",
+   "Basic EPS FY 2025-26: Rs (10.01); previous year: Rs 62.54",
+   "Net cash flow from operations FY 2025-26: Rs 22.86 crore (Rs 2,286 lakh); previous year: Rs 12.35 crore (Rs 1,235 lakh)",
+   "Secretarial audit conducted by Mr. V. K. Tulsyan, Company Secretary in Practice (ACS-6784, CP No. 9597) for FY ended 31st March 2026",
+   "Board met 5 times during FY 2025-26: 28th April 2025, 26th May 2025, 31st July 2025, 4th November 2025, 6th February 2026",
+   "Registered office: Infinity Benchmark, 11th Floor, Plot No. G-1, Block EP & GP, Sector V, Salt Lake Electronics Complex, Kolkata \u2013 700091",
+   "Listed on BSE Limited",
+   "Equity shares listed on BSE Limited (BSE Code: 505737)",
+   "Listing fees paid up to FY 2026-27",
+   "Custodial fees paid for FY 2026-27 to CDSL and NSDL",
    "Demat ISIN: INE403C01014",
    "No securities suspended from trading",
-   "Financial results published in Business Standard (English) and Ei Samay (Bengali); posted on company website",
-   "Online Dispute Resolution Portal established per SEBI circulars at https://smartodr.in/login",
-   "90th AGM scheduled for 19th August 2026 at 2:00 PM IST via VC/OAVM; Record Date: 12th August 2026; Remote E-Voting: 16th-18th August 2026"
+   "Registrar & Share Transfer Agent: MUFG Intime India Private Limited (formerly C B Management Services (P) Ltd.)",
+   "Share transfers only in dematerialised form effective 1st April 2019",
+   "Suspense Escrow Demat Account (SEDA) opened with Depository",
+   "90th AGM scheduled for 19th August 2026 at 2:00 PM IST via VC/OAVM",
+   "Record Date: 12th August 2026",
+   "Remote E-Voting Period: 16th August 2026 to 18th August 2026",
+   "Financial year: 1st April to 31st March",
+   "Tentative schedule for FY 2026-27 results: Q1 by 14 Aug 2026, Q2 by 14 Nov 2026, Q3 by 14 Feb 2027, Annual by 30 May 2027",
+   "Quarterly results published in Business Standard (English) and Ei Samay (Bengali) within 48 hours"
   ],
   "outlook": [
    {
@@ -489,6 +607,22 @@
    {
     "statement": "The Building Material Division has witnessed positive market response for its advanced dry mortar and related products. The Company is focused on strengthening its marketing and distribution network and expects significant growth opportunities from the construction and infrastructure sectors.",
     "period": "future"
+   },
+   {
+    "statement": "The Company remains cautiously optimistic regarding future business prospects considering the expected recovery in infrastructure and industrial investments and increasing emphasis on domestic manufacturing initiatives.",
+    "period": "future"
+   },
+   {
+    "statement": "Heavy Engineering Division expects gradual improvement in business conditions driven by infrastructure development and revival in industrial investments.",
+    "period": "future"
+   },
+   {
+    "statement": "Geared Motor Division expects steady growth supported by increased industrial activity and demand for efficient drive solutions; Industrial Gear Box vertical expects to emerge as important contributor to future growth and profitability.",
+    "period": "future"
+   },
+   {
+    "statement": "Building Material Division plans to introduce high-end waterproofing systems and expects significant growth opportunities driven by increasing demand from construction and infrastructure industries.",
+    "period": "future"
    }
   ],
   "capex_plans": [
@@ -505,7 +639,17 @@
    {
     "item": "Planned further investment in the Industrial Geared Motors segment",
     "amount_cr": null,
-    "timeline": "future"
+    "timeline": "planned"
+   },
+   {
+    "item": "Energy conservation equipment",
+    "amount_cr": null,
+    "timeline": "financial year ending 31st March 2026"
+   },
+   {
+    "item": "Capital Advances",
+    "amount_cr": 0.5885,
+    "timeline": "As at March 31, 2026"
    }
   ],
   "risks": [
@@ -515,29 +659,42 @@
    "deferment of capital expenditure and delays in implementation of greenfield and expansion projects",
    "volatility in raw material prices",
    "logistical constraints and supply chain pressures",
-   "severe competition leading to high price pressure",
+   "high price pressure due to severe competition",
    "increase in input costs",
-   "ongoing Gulf war",
+   "ongoing Gulf war impacting input costs",
    "market conditions",
    "order execution risks",
    "input cost volatility",
    "competitive pricing pressures",
-   "foreign exchange rate fluctuations due to low level of import and export activities",
-   "commodity price changes/risks, particularly steel as major raw material",
-   "Impairment of trade receivables based on ageing, credit-worthiness, and historical write-off experience",
+   "Fluctuations in raw material prices (steel)",
+   "Competitive market conditions including low-cost imports",
+   "Working capital management",
+   "Liquidity constraints",
+   "Supply chain disruptions",
+   "Changes in regulatory policies",
+   "Managing receivables and timely collection of dues",
+   "Slowdown in economic activity",
+   "Reduction in capital expenditure by customers",
+   "Deferment of projects by customers",
+   "Volatility in foreign exchange rates",
+   "Inflationary trends",
+   "Company has established a Risk Management Plan covering risk assessment/minimisation procedures approved by the Board",
+   "Risk Management Committee formation not statutorily applicable to the Company at present",
+   "The Company has limited exposure to foreign exchange rate fluctuations due to its low level of import and export activities, absence of external commercial borrowings and/or any other foreign currency borrowings/ bonds.",
+   "The Company does not have any direct exposure to commodity price changes/ risks. The major commodity, whose price-changes might impact on the costs of the Company on any meaningful scale, is steel, being a major raw material for the Company.",
+   "Credit risk on financial instruments",
+   "Impairment of trade receivables based on ageing, credit-worthiness and historical write-off experience",
    "Uncertainty in income tax positions due to differing interpretations or retrospective amendments",
-   "Provisions and contingencies where management judgement is required for estimating possible outflow of resources",
-   "Insurance claims and liquidated damages accounted as per agreement terms",
-   "Defined benefit obligation (DBO) sensitive to assumptions like inflation, mortality, discount rate, future salary increases",
-   "Fair value measurement of financial instruments using valuation techniques with judgements on liquidity risks, credit risks, and volatility",
+   "Provisions and contingencies where outcome of pending matters cannot be predicted with accuracy",
+   "Variation in actuarial assumptions (inflation, mortality, discount rate, salary increases) impacting defined benefit obligations",
+   "Fair value measurement of financial instruments using valuation techniques with unobservable inputs involving judgement on liquidity risks, credit risks and volatility",
    "Presence in India of players with low cost products which has intensified the competition in the large domestic market consequently shrinking the margins for the Company's products",
-   "Foreign currency risk primarily against USD & EURO",
+   "Foreign currency risk primarily from USD and EURO denominated transactions",
    "Interest rate risk on short-term deposits with banks",
    "Credit risk from trade receivables",
-   "Liquidity risk",
+   "Collection of sale proceeds promptly from clients on sale of products",
    "Liquidity risk: the risk that the Company will not be able to settle or meet its obligations on time or at a reasonable price",
-   "Credit risk: receivables reviewed periodically; allowance for impairment represents estimate of incurred losses",
-   "Interest rate risk: borrowings at floating rate"
+   "Credit risk on trade and other receivables: allowance for impairment represents estimate of incurred losses; receivables reviewed periodically and provisions made where recovery considered remote"
   ],
   "related_party": [
    {
@@ -546,8 +703,8 @@
     "amount_cr": null
    },
    {
-    "party": "Key Managerial Personnel/ other Non-Executive Directors",
-    "nature": "remuneration/ sitting fees",
+    "party": "Key Managerial Personnel / Non-Executive Directors",
+    "nature": "Remuneration / sitting fees",
     "amount_cr": null
    },
    {
@@ -558,37 +715,37 @@
    {
     "party": "Mr. Rana Pratap Singh",
     "nature": "Executive Director - Remuneration",
-    "amount_cr": 1.47
+    "amount_cr": 1.4682
    },
    {
     "party": "Mr. Asish Kumar Neogi",
     "nature": "Chief Financial Officer - Remuneration",
-    "amount_cr": 0.79
+    "amount_cr": 0.7906
    },
    {
     "party": "Mr. P.R. Sivasankar",
-    "nature": "Company Secretary - Remuneration",
-    "amount_cr": 0.35
+    "nature": "Company Secretary (resigned w.e.f 1st April 2026) - Remuneration",
+    "amount_cr": 0.3457
    },
    {
     "party": "Mr. Sanjay Bagaria",
     "nature": "Chairman - Sitting Fees and Commission",
-    "amount_cr": 0.8
+    "amount_cr": 0.7562
    },
    {
     "party": "Mr. Srikumar Menon",
     "nature": "Director - Sitting Fees and Commission",
-    "amount_cr": 0.05
+    "amount_cr": 0.052
    },
    {
     "party": "Mr. Sandipan Chakravortty",
     "nature": "Director - Sitting Fees and Commission",
-    "amount_cr": 0.05
+    "amount_cr": 0.048
    },
    {
     "party": "Ms. Nayantara Palchoudhuri",
     "nature": "Director - Sitting Fees and Commission",
-    "amount_cr": 0.06
+    "amount_cr": 0.056
    },
    {
     "party": "Bagaria More Company Ltd.",
@@ -597,27 +754,28 @@
    },
    {
     "party": "Satyam Bagaria",
-    "nature": "Payment of Business Development",
+    "nature": "Payment of Business Development Expenses",
     "amount_cr": 0.06
    }
   ],
+  "litigation": [
+   "There are no significant or material orders passed by the Regulators or Courts or Tribunals which would impact the going concern status of the Company and its future operations.",
+   "No penalties or strictures imposed by Stock Exchange, SEBI or any statutory authority on capital market matters during last three years",
+   "The Company does not have any pending litigations which would impact its financial position.",
+   "There are no proceedings initiated during the year or pending against the Company as on March 31, 2026 for holding any benami property under the Benami Transaction (Prohibition) Act, 1988 as amended and rules made thereunder.",
+   "There are no dues of Goods and Service Tax, provident fund, employees' state insurance, income tax, sales tax, service tax, duty of customs, duty of excise, value added tax, cess and any other material statutory dues which have not been deposited as at 31st March, 2026 on account of any dispute."
+  ],
   "subsidiaries": [
    {
-    "name": "",
+    "name": "None",
     "holding_pct": null,
     "business": "The Company did not have any subsidiary, associate or joint venture during FY 2025-26"
    }
   ],
-  "litigation": [
-   "During the financial year 2025\u201326, the Company received five (5) investor complaints, all of which were resolved. No complaints remained pending at the end of the financial year 2025\u201326.",
-   "The Company does not have any pending litigations which would impact its financial position",
-   "There are no proceedings initiated during the year or pending against the Company as on March 31, 2026 for holding any benami property under the Benami Transaction (Prohibition) Act, 1988 as amended and rules made thereunder.",
-   "There are no dues of Goods and Service Tax, provident fund, employees' state insurance, income tax, sales tax, service tax, duty of customs, duty of excise, value added tax, cess and any other material statutory dues which have not been deposited as at 31st March, 2026 on account of any dispute."
-  ],
   "contingent_liabilities": [
    {
     "nature": "Outstanding Bank Guarantees (excluding Advance and Performance Bank Guarantees issued in normal course of business)",
-    "amount_cr": 1.54
+    "amount_cr": 1.5421
    }
   ],
   "dividend_per_share": 0

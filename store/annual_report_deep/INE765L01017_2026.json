@@ -6,10 +6,10 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 456156,
  "chunks": 12,
- "chunks_ok": 10,
+ "chunks_ok": 12,
  "facts": {
   "business": {
-   "description": "Betex India Limited is a company registered in Surat, Gujarat, India. The specific business activities are not detailed in the provided text.",
+   "description": "Betex India Limited is a company registered in Surat, Gujarat, with CIN L17119GJ1992PLC018073.",
    "value_chain_position": "other",
    "plants": [
     {
@@ -21,8 +21,12 @@
      "capacity": ""
     },
     {
-     "location": "Surat (implied by G.I.D.C., Pandesara reference)",
-     "capacity": "55,000 thousand meters fabric per day (295 million meters per annum)"
+     "location": "Sumeet Silk Mills (Unit-1)",
+     "capacity": "Part of total 55,000 thousand meters fabric per day (295 million meters per annum)"
+    },
+    {
+     "location": "Sumeet Silk Mills (Unit 2)",
+     "capacity": "Part of total 55,000 thousand meters fabric per day (295 million meters per annum)"
     },
     {
      "location": "436, GIDC, Pandesara, Surat \u2013 394221, Gujarat, India",
@@ -41,28 +45,23 @@
      "capacity": ""
     },
     {
-     "location": "436, GIDC Pandesara, Surat- 394221, Gujarat, India",
+     "location": "Sumcot Silk Mills - I & II",
+     "capacity": ""
+    },
+    {
+     "location": "Windmill",
+     "capacity": ""
+    },
+    {
+     "location": "436, GIDC Pandesara, Surat- 394221 Gujarat, India",
      "capacity": ""
     }
-   ],
-   "end_markets": [
-    "textile"
    ],
    "products": [
     {
      "name": "Job processing on grey fabrics (dyeing and printing)",
      "share_of_revenue_pct": null,
-     "note": "Recognised as a Dyeing and Printing mill providing job work on different types of Polyester Fabrics"
-    },
-    {
-     "name": "Job Work Income",
-     "share_of_revenue_pct": 97.9,
-     "note": "Sale of Service"
-    },
-    {
-     "name": "Sale of Power / Windmill Energy",
-     "share_of_revenue_pct": 1.1,
-     "note": "Other Operating Revenue"
+     "note": "Recognised as a Dyeing and Printing mills providing job work on different types of Polyester Fabrics"
     },
     {
      "name": "Job processing of grey fabrics (dyeing and printing)",
@@ -73,17 +72,49 @@
      "name": "Power generation (wind mill)",
      "share_of_revenue_pct": null,
      "note": "Revenue recognized upon supply of power in accordance with contractual arrangements; for captive consumption"
+    },
+    {
+     "name": "Job Work",
+     "share_of_revenue_pct": 97.9,
+     "note": "Sale of Service - Job Work Income"
+    },
+    {
+     "name": "Windmill Energy",
+     "share_of_revenue_pct": 1.1,
+     "note": "Sale of Power / Windmill Energy"
+    },
+    {
+     "name": "Power generation (Wind Mill Unit)",
+     "share_of_revenue_pct": null,
+     "note": "Revenue from power generation is recognized upon supply of power in accordance with contractual arrangements for captive consumption."
+    },
+    {
+     "name": "Job Work Services",
+     "share_of_revenue_pct": null,
+     "note": "Primary revenue source - Job Work Income of Rs 10,033.85 lakhs in FY2026"
+    }
+   ],
+   "geographies": [
+    {
+     "name": "India",
+     "share_pct": null
     }
    ],
    "raw_materials": [
+    "Colours & Chemicals",
+    "Coal & Fuel",
+    "Design Material",
+    "Consumable Stores",
     "Colour and Chemicals",
     "Stores, Spares & Oil",
     "Design Materials",
     "Fuel & Coal",
     "colours",
     "chemicals",
-    "coal",
-    "consumable stores"
+    "coal"
+   ],
+   "end_markets": [
+    "Textile processing"
    ]
   },
   "outlook": [
@@ -92,15 +123,15 @@
     "period": "coming years"
    },
    {
-    "statement": "The global economy remained resilient during FY 2025-26, notwithstanding a challenging operating environment characterised by geopolitical tensions, changes in trade policies, elevated policy uncertainty and divergent growth trends across major economies. Global economic activity continued to expand, supported by resilient domestic demand in several economies, improving financial conditions and continued investment in technology. However, the pace of growth remained moderate and uneven, with the global economy continuing to adjust to a changing trade and policy landscape.",
+    "statement": "The global economy remained resilient during FY 2025-26, notwithstanding a challenging operating environment characterised by geopolitical tensions, changes in trade policies, elevated policy uncertainty and divergent growth trends across major economies. Global economic activity continued to expand, supported by resilient domestic demand in several economies, improving financial conditions and continued investment in technology. However, the pace of growth remained moderate and uneven.",
     "period": "FY 2025-26"
    },
    {
-    "statement": "According to the International Monetary Fund (IMF), global growth is projected at 3.3% in 2026 and 3.2% in 2027, broadly in line with the estimated growth rate of 3.3% in 2025. The resilience of global growth has been supported by technology-related investment, fiscal and monetary policy support, relatively accommodative financial conditions and the adaptability of the private sector. At the same time, growth prospects remain subject to significant downside risks arising from geopolitical tensions, changes in trade policies and a possible reassessment of expectations surrounding technology investment.",
+    "statement": "According to the International Monetary Fund (IMF), global growth is projected at 3.3% in 2026 and 3.2% in 2027, broadly in line with the estimated growth rate of 3.3% in 2025.",
     "period": "2026-2027"
    },
    {
-    "statement": "The Indian economy demonstrated strong resilience during FY 2025-26 and continued to remain among the fastest-growing major economies globally, despite an uncertain and challenging external environment. According to the Second Advance Estimates released by the Ministry of Statistics and Programme Implementation (MoSPI) in February 2026, India's real GDP is estimated to grow by 7.6% in FY 2025-26, compared with 7.1% in FY 2024-25. The growth momentum remained broad-based, supported by resilient domestic demand and strengthening activity across key sectors.",
+    "statement": "The Indian economy demonstrated strong resilience during FY 2025-26 and continued to remain among the fastest-growing major economies globally, despite an uncertain and challenging external environment. According to the Second Advance Estimates released by the Ministry of Statistics and Programme Implementation (MoSPI) in February 2026, India's real GDP is estimated to grow by 7.6% in FY 2025-26, compared with 7.1% in FY 2024-25.",
     "period": "FY 2025-26"
    },
    {
@@ -110,27 +141,19 @@
   ],
   "auditor": {
    "name": "M/s H T K S & Co., Chartered Accountants, Surat (Appointed w.e.f. 14.08.2025); M/s. C. P. Jaria & Co., Chartered Accountants, Surat (Resigned w.e.f. 14.08.2025)",
-   "opinion": "Qualified",
+   "opinion": "qualified",
    "qualifications_or_emphasis": [
     "The Company had not obtained an actuarial valuation of its employee benefit obligations as required under Ind AS 19 \u2013 Employee Benefits. Consequently, the Company has not recognised a provision in respect of such employee benefit obligations in the accompanying Standalone Financial Statements. The impact of the same on the Standalone and Consolidated Financial Statements for the year ended 31 March 2026 could not be determined.",
-    "The Statutory Auditor qualified the audit report in respect of the financial statements of the Holding Company, Betex India Limited, on the ground that the Company had not obtained an actuarial valuation of its employee benefit obligations as required under Indian Accounting Standard (Ind AS) 19 \u2013 Employee Benefits. Consequently, the Company has not recognised a provision in respect of such employee benefit obligations in the accompanying Standalone Financial Statements. The impact of the same on the Standalone and Consolidated Financial Statements for the year ended 31 March 2026 could not be determined.",
+    "The Company had not obtained an actuarial valuation of its employee benefit obligations as required under Indian Accounting Standard (Ind AS) 19 \u2013 Employee Benefits. Consequently, the Company has not recognised a provision in respect of such employee benefit obligations in the accompanying Standalone Financial Statements. The impact of the same on the Standalone and Consolidated Financial Statements for the year ended 31 March 2026 could not be determined.",
     "The Company has not obtained an actuarial valuation in respect of its employee benefit obligations as required under Ind AS 19 \u2013 Employee Benefits. Consequently, the Company has not recognised a provision for such obligations in the accompanying standalone financial statements. The impact of the same on the standalone financial statements for the year ended 31st March 2026 could not be ascertained.",
-    "The Company has not obtained an actuarial valuation for employee benefit obligations as required under Ind AS 19 \u2013 Employee Benefits. Accordingly, the provision relating to such employee benefits has not been recognised in the financial results. In the absence of the actuarial valuation, the impact of the above matter on the financial results is not ascertainable.",
+    "The Company has not obtained an actuarial valuation for employee benefit obligations as required under Indian Accounting Standard (Ind AS) 19 \u2013 Employee Benefits. Accordingly, the provision relating to such employee benefits has not been recognised in the financial results. In the absence of the actuarial valuation, the impact of the above matter on the financial results is not ascertainable.",
     "Previous year financial statements (year ended 31st March, 2025) were audited by another auditor (M/s. C.P. Jaria & Co.) who expressed an unmodified opinion dated 30th May, 2025.",
     "Statutory auditors M/s. C.P. Jaria & Co. resigned with effect from 14th August, 2025. No issues, objections or concerns were raised by the outgoing auditors.",
     "Unable to independently comment upon the operation of the audit trail feature throughout the year and its preservation in all respects, as sufficient and appropriate audit evidence was not made available.",
     "The Holding Company has not obtained an actuarial valuation in respect of its employee benefit obligations as required under Ind AS 19. Consequently, the Company has not recognised a provision for such obligations. The impact on the Consolidated financial statements for the year ended 31st March 2026 could not be ascertained.",
     "The Consolidated financial statements of the Company for the year ended 31st March, 2025 was unaudited and were prepared by the management of the company.",
-    "Basis for Qualified Opinion: The Company has not obtained an actuarial valuation for employee benefit obligations as required under Indian Accounting Standard (Ind AS) 19 \u2013 Employee Benefits. Accordingly, the provision relating to such employee benefits has not been recognised in the financial results. In the absence of the actuarial valuation, the impact of the above matter on the financial results is not ascertainable.",
-    "Type of Audit Qualification: Qualified Opinion",
-    "Frequency of qualification: First Time",
-    "Annexure A: There are no qualifications or adverse remarks in the Companies (Auditor's Report) Order, 2020 report issued in respect of the Holding Company.",
-    "Annexure B: Unmodified opinion on the adequacy and operating effectiveness of the Holding Company's internal financial controls with reference to consolidated financial statements.",
-    "Audit trail: The Holding and Associate company used accounting software with audit trail feature operated throughout the year, but sufficient and appropriate audit evidence was not made available to independently comment upon the operation of the audit trail feature throughout the year and its preservation in all respects."
-   ],
-   "key_audit_matters": [
-    "The Company had not obtained an actuarial valuation of its employee benefit obligations as required under Indian Accounting Standard (Ind AS) 19 \u2013 Employee Benefits.",
-    "The Company has not obtained an actuarial valuation for employee benefit obligations as required under Ind AS 19. Accordingly, the provision relating to such employee benefits has not been recognised in the financial results. The impact of the above matter on the financial results is not ascertainable."
+    "Basis for Qualified Opinion: The Company has not obtained an actuarial valuation for employee benefit obligations as required under Ind AS 19. Accordingly, the provision relating to such employee benefits has not been recognised in the financial results. The impact is not ascertainable.",
+    "Emphasis of Matter: The auditor is unable to independently comment upon the operation of the audit trail feature throughout the year and its preservation in all respects as sufficient and appropriate audit evidence was not made available."
    ]
   },
   "governance": {
@@ -139,19 +162,16 @@
     "Ms. Swati Somani resigned as Company Secretary & Compliance Officer w.e.f. 31.12.2025",
     "M/s H T K S & Co. appointed as Statutory Auditor w.e.f. 14.08.2025",
     "M/s. C. P. Jaria & Co. resigned as Statutory Auditor w.e.f. 14.08.2025",
-    "Re-appointment of Mr. Hanumansingh Karansingh Shekhawat as Independent Director for second term (Feb 10, 2027 to Feb 09, 2032) proposed",
-    "Revision in remuneration of Mr. Ritesh Somani, Whole-Time Director, w.e.f. 1st April 2025 to \u20b91,00,00,000 per annum proposed",
-    "Ms. Swati Somani resigned from the post of Company Secretary & Compliance Officer w.e.f 31.12.2025",
+    "Ms. Swati Somani resigned as Company Secretary & Compliance Officer w.e.f 31.12.2025",
     "Ms. Prerna Sharma appointed as Company Secretary & Compliance Officer w.e.f 19.01.2026",
-    "Mr. Hanumansingh Karansingh Shekhawat proposed to be re-appointed as Non-Executive Independent Director for second term from 10th February, 2027 to 9th February, 2032",
+    "Mr. Hanumansingh Karansingh Shekhawat proposed for re-appointment as Non-Executive Independent Director for second term from 10th February 2027 to 9th February 2032",
     "Mr. Mahesh Kumar Somani retires by rotation at forthcoming AGM and offers himself for re-appointment",
     "During the year under review, no independent director has been resigned from their post in the company",
-    "Ms. Prerna Sharma appointed as Company Secretary & Compliance Officer of the company w.e.f 19.01.2026",
-    "Statutory auditors M/s. C.P. Jaria & Co. resigned with effect from 14th August, 2025.",
+    "Ms. Swati Somani resigned from the post of Company Secretary & Compliance Officer w.e.f 31.12.2025",
     "Re-appointment of Mr. Hanumansingh Karansingh Shekhawat (DIN: 09477751) as Independent Non-Executive Director proposed",
-    "Revision in remuneration of Mr. Ritesh Somani, Whole-Time Director proposed"
+    "Revision in Remuneration of Mr. Ritesh Somani, Whole-Time Director proposed"
    ],
-   "auditor_change": "M/s H T K S & Co. appointed w.e.f. 14.08.2025; M/s. C. P. Jaria & Co. resigned w.e.f. 14.08.2025",
+   "auditor_change": "M/s H T K S & Co. appointed in place of M/s. C. P. Jaria & Co. w.e.f. 14.08.2025",
    "top_shareholders": [
     {
      "name": "Mr. Mahesh Somani",
@@ -188,6 +208,10 @@
     {
      "name": "Ritesh Rajkumar Somani",
      "pct": 5.07
+    },
+    {
+     "name": "Shaktiveer Texfab Private Limited (Formerly Raghuvir Texturizer Pvt. Ltd.)",
+     "pct": 10.66
     },
     {
      "name": "Maheshkumar Sitaram Somani",
@@ -256,7 +280,7 @@
     },
     {
      "name": "Ms. Prerna Sharma",
-     "role": "Company Secretary & Compliance Officer (appointed w.e.f. 19.01.2026)"
+     "role": "Company Secretary & Compliance Officer"
     },
     {
      "name": "Mr. Manish Somani",
@@ -265,10 +289,6 @@
     {
      "name": "Mr. Ritesh Somani",
      "role": "Whole-Time Director"
-    },
-    {
-     "name": "Ms. Prerna Sharma",
-     "role": "Company Secretary & Compliance Officer"
     },
     {
      "name": "Mr. Maheshkumar Somani",
@@ -359,6 +379,34 @@
      "role": "Director"
     },
     {
+     "name": "Manish Kumar Somani",
+     "role": "Managing Director & CFO"
+    },
+    {
+     "name": "Ritesh Rajkumar Somani",
+     "role": "Whole Time Director"
+    },
+    {
+     "name": "Mahesh Kumar Somani",
+     "role": "Director"
+    },
+    {
+     "name": "Sakshi Saurabh Sodhani",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Hanumansingh Karansingh Shekhawat",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Maheshkumar Rameshwarlal Tiwari",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Manish Kumar Somani",
+     "role": "Managing Director & Chief Financial Officer"
+    },
+    {
      "name": "Maheshkumar Somani",
      "role": "Director (DIN: 00106449)"
     },
@@ -379,15 +427,16 @@
    "Remote e-voting period: 27th September 2026 (9:00 AM) to 29th September 2026 (5:00 PM)",
    "Cut-off date for e-voting: 23rd September 2026",
    "Scrutinizer: M/s. Dhirren R. Dave & Co., Practicing Company Secretaries",
-   "RTA: Bigshare Services Pvt. Ltd.",
+   "RTA: M/s Bigshare Services Pvt. Ltd.",
    "Bankers: Bank of Baroda, Axis Bank, ICICI Bank, HDFC Bank",
-   "Secretarial Auditor: M/s. Dhirren Dave & Co., Company Secretaries, Surat",
-   "Internal Auditor: M/s. ARVP & Co., Chartered Accountants, Surat",
+   "Special Resolution for re-appointment of Mr. Hanumansingh Karansingh Shekhawat as Independent Director for second term (10.02.2027 to 09.02.2032)",
+   "Ordinary Resolution for approval of related party transactions up to 40th AGM",
+   "Special Resolution for revision in remuneration of Mr. Ritesh Somani to \u20b91,00,00,000 per annum w.e.f. 1st April 2025",
    "Revenue from operations for FY 2025-26: \u20b910,033.85 lakhs (\u20b9100.34 crore)",
    "Profit after Tax for FY 2025-26: \u20b9569.02 lakhs (\u20b95.69 crore)",
    "Total Comprehensive Income for FY 2025-26: \u20b9675.73 lakhs (\u20b96.76 crore)",
    "No dividend recommended for FY 2025-26",
-   "Issued, Subscribed & Paid up Equity Share Capital: \u20b91.50 Crore (15.00 lakh shares of Rs. 10 each)",
+   "Issued, Subscribed & Paid up Equity Share Capital: \u20b91.50 Crore (15.00 lakh shares of \u20b910 each)",
    "Board meetings held during FY 2025-26: 5",
    "Audit Committee meetings: 4",
    "Stakeholders Relationship Committee meetings: 4",
@@ -399,106 +448,105 @@
    "Book closure: 24th September 2026 to 30th September 2026",
    "Registrar and Transfer Agent: BIGSHARE SERVICES PVT LTD",
    "Proposed revision in remuneration of Mr. Ritesh Somani (Whole-Time Director) up to \u20b91,00,00,000 per annum effective 1st April 2025",
-   "Three relatives of Managing Director/Whole-time Director receiving remuneration above prescribed limit: Amrita Somani (\u20b990 lakhs), Sumandevi Somani (\u20b990 lakhs), Aruna Somani (\u20b990 lakhs)",
+   "Three relatives of Managing Director/Whole-Time Director receiving remuneration above prescribed limit: Amrita Somani (\u20b990 lakhs), Sumandevi Somani (\u20b990 lakhs), Aruna Somani (\u20b990 lakhs)",
    "No fraud reported during the year under Section 143(12) of Companies Act, 2013.",
    "Internal Auditors: M/s. ARVP & Co. Chartered Accountants (F.R.N. 101482W) re-appointed for FY 2026-27.",
    "Secretarial Auditors: M/s. Dhirren R. Dave & Co., Practising Company Secretaries appointed for 5 years from FY 2025-26 to FY 2029-30. Secretarial Audit Report contains no qualification, reservation or adverse remarks.",
    "Company not required to spend on CSR as it did not fall under Section 135 criteria.",
    "No fixed deposits accepted/renewed during the year.",
-   "Whistle Blower Policy / Vigil Mechanism established.",
-   "Business Responsibility Report not mandatorily required for FY 2025-26.",
+   "Whistle Blower Policy / Vigil Mechanism in place.",
+   "Business Responsibility Report not mandatorily required.",
    "Cost records maintained under Section 148(1); cost audit not applicable.",
-   "All related party transactions were in ordinary course of business and at arm's length; no material related party transactions.",
+   "All related party transactions in ordinary course and at arm's length; no material transactions. Form AOC-2 annexed.",
    "Zero complaints under Sexual Harassment of Women at Workplace Act during FY 2025-26.",
    "All properties adequately insured.",
-   "Loans, guarantees, investments under Section 186 in compliance; details in notes to Standalone Financial Statements.",
+   "Loans, guarantees, investments under Section 186 in compliance; details in financial statement notes.",
    "No Employee Stock Option issued.",
    "Conservation of energy, technology absorption, foreign exchange earnings/outgo details in Annexure-G.",
-   "No significant/material orders passed by regulators/courts/tribunals impacting going concern.",
-   "Annual Return for FY 2025-26 to be placed on website: https://www.betexindia.com/pdf/Draft_MGT-7_2025-26.pdf",
+   "No significant/material orders by regulators/courts impacting going concern.",
+   "Annual Return copy to be placed on website: https://www.betexindia.com/pdf/Draft_MGT-7_2025-26.pdf",
    "Code of Conduct for Prevention of Insider Trading adopted.",
-   "No application/proceeding under Insolvency and Bankruptcy Code (IBC), 2016.",
+   "No application/proceeding under IBC, 2016.",
    "No one-time settlement valuation with bankers.",
-   "As on March 31, 2026, 78.11% of total paid-up capital (15,00,000 shares) in dematerialized form.",
-   "Compliance with Secretarial Standards issued by ICSI.",
-   "No change in nature of business during the year.",
-   "Financial Statements for FY 2025-26 prepared in accordance with IND AS.",
-   "Annual Report dispatched through electronic mode.",
-   "Company follows principles governing disclosures and obligations as enshrined in Regulation 4 of SEBI (LODR) Regulations, 2015",
-   "Board composition: 6 Directors as on 31st March 2026 - 3 Non-Executive Independent, 1 Promoter Non-Executive Non-Independent, 2 Promoter Executive Directors",
-   "Board has one woman director and more than fifty percent non-executive directors with fifty percent independent directors",
-   "5 Board Meetings held during FY 2025-26 on 30-05-2025, 13-08-2025, 14-11-2025, 19-01-2026, 13-02-2026",
-   "38th AGM held on 15th September 2025",
-   "All Directors attended all 5 Board Meetings and the AGM",
-   "Shareholding as on 31st March 2026: Mr. Mahesh Somani - 45,000 shares, Mr. Manish Somani - 20,150 shares, Mr. Ritesh Somani - 75,981 shares, Independent Directors - nil",
-   "Relationships: Mr. Mahesh Somani and Mr. Manish Somani are Father and Son; Mr. Ritesh Somani is brother's son of Mahesh Somani",
-   "Separate meeting of Independent Directors held on 23rd February 2026",
-   "Familiarization Program for Independent Directors conducted and details posted on website"
+   "As on March 31, 2026, 78.11% of paid-up capital (15,00,000 shares) in dematerialized form.",
+   "Compliance with Secretarial Standards confirmed.",
+   "No change in nature of business; main business is textile processing.",
+   "Financial statements prepared under IND AS for FY ended 31 March 2026.",
+   "Annual Report dispatched electronically; available on www.betexindia.com and www.bseindia.com.",
+   "Dividend Distribution Policy approved by Board on April 11, 2022; disclosed in Annual Report and website.",
+   "Median remuneration of employees (excl. wage settlement/part-year) in FY 2025-26: \u20b93.60 lakhs.",
+   "Average remuneration increase: employees ~10.01%; managerial personnel 0.00%.",
+   "Remuneration affirmed as per Remuneration Policy.",
+   "Company earned profit of \u20b9566.63 Lacs; EBIDTA \u20b9924.27 Lacs in FY 2025-26.",
+   "Secretarial Audit conducted by Dhirren R. Dave & Co.; compliance with applicable laws reported.",
+   "Board constituted with proper balance of Executive, Non-Executive, Independent Directors; changes compliant with Act.",
+   "Adequate systems and processes for compliance monitoring.",
+   "Company follows principles governing disclosures and obligations as enshrined in Regulation 4 of SEBI (LODR) Regulations, 2015"
   ],
   "related_party": [
    {
     "party": "SUMICOT LIMITED",
-    "nature": "Entity having common Directors - Sale, purchase or supply of any goods, services or materials; Transfer of Resources; Providing and/or receiving of loans/ guarantees/ securities/ making investments",
+    "nature": "Entity having common Directors; Sale, purchase or supply of any goods, services or materials; Transfer of Resources; Providing and/or receiving of loans/guarantees/securities/making investments",
     "amount_cr": 25
    },
    {
     "party": "AMBAJI SYNTEX PRIVATE LIMITED",
-    "nature": "Entity having common Directors - Sale, purchase or supply of any goods, services or materials; Transfer of Resources; Providing and/or receiving of loans/ guarantees/ securities/ making investments",
+    "nature": "Entity having common Directors; Sale, purchase or supply of any goods, services or materials; Transfer of Resources; Providing and/or receiving of loans/guarantees/securities/making investments",
     "amount_cr": 25
    },
    {
     "party": "BHOOMEKA PROCESSORS PRIVATE LIMITED",
-    "nature": "Entity having common Directors - Sale, purchase or supply of any goods, services or materials; Transfer of Resources; Providing and/or receiving of loans/ guarantees/ securities/ making investments",
+    "nature": "Entity having common Directors; Sale, purchase or supply of any goods, services or materials; Transfer of Resources; Providing and/or receiving of loans/guarantees/securities/making investments",
     "amount_cr": 25
    },
    {
     "party": "EKTA POLYFAB PRIVATE LIMITED",
-    "nature": "Entity having common Directors - Sale, purchase or supply of any goods, services or materials; Transfer of Resources; Providing and/or receiving of loans/ guarantees/ securities/ making investments",
+    "nature": "Entity having common Directors; Sale, purchase or supply of any goods, services or materials; Transfer of Resources; Providing and/or receiving of loans/guarantees/securities/making investments",
     "amount_cr": 25
    },
    {
     "party": "MEERA DYEING & PRINTING MILLS PRIVATE LIMITED",
-    "nature": "Entity having common Directors - Sale, purchase or supply of any goods, services or materials; Transfer of Resources; Providing and/or receiving of loans/ guarantees/ securities/ making investments",
+    "nature": "Entity having common Directors; Sale, purchase or supply of any goods, services or materials; Transfer of Resources; Providing and/or receiving of loans/guarantees/securities/making investments",
     "amount_cr": 25
    },
    {
     "party": "SURVIKA VINIMAY PRIVATE LIMITED",
-    "nature": "Entity having common Directors - Sale, purchase or supply of any goods, services or materials; Transfer of Resources; Providing and/or receiving of loans/ guarantees/ securities/ making investments",
+    "nature": "Entity having common Directors; Sale, purchase or supply of any goods, services or materials; Transfer of Resources; Providing and/or receiving of loans/guarantees/securities/making investments",
     "amount_cr": 25
    },
    {
     "party": "SUMEET SILK PROCESSORS PRIVATE LIMITED",
-    "nature": "Entity having common Directors - Sale, purchase or supply of any goods, services or materials; Transfer of Resources; Providing and/or receiving of loans/ guarantees/ securities/ making investments",
+    "nature": "Entity having common Directors; Sale, purchase or supply of any goods, services or materials; Transfer of Resources; Providing and/or receiving of loans/guarantees/securities/making investments",
     "amount_cr": 25
    },
    {
     "party": "RAKESH INDUSTRIES PRIVATE LIMITED",
-    "nature": "Entity having common Directors - Sale, purchase or supply of any goods, services or materials; Transfer of Resources; Providing and/or receiving of loans/ guarantees/ securities/ making investments",
+    "nature": "Entity having common Directors; Sale, purchase or supply of any goods, services or materials; Transfer of Resources; Providing and/or receiving of loans/guarantees/securities/making investments",
     "amount_cr": 25
    },
    {
     "party": "MINDSPRING LANDMARK PRIVATE LIMITED",
-    "nature": "Entity having common Directors - Sale, purchase or supply of any goods, services or materials; Transfer of Resources; Providing and/or receiving of loans/ guarantees/ securities/ making investments",
+    "nature": "Entity having common Directors; Sale, purchase or supply of any goods, services or materials; Transfer of Resources; Providing and/or receiving of loans/guarantees/securities/making investments",
     "amount_cr": 25
    },
    {
     "party": "AKASHGANGA PROCESSORS PRIVATE LIMITED",
-    "nature": "Entity having common Directors - Sale, purchase or supply of any goods, services or materials; Transfer of Resources; Providing and/or receiving of loans/ guarantees/ securities/ making investments",
+    "nature": "Entity having common Directors; Sale, purchase or supply of any goods, services or materials; Transfer of Resources; Providing and/or receiving of loans/guarantees/securities/making investments",
     "amount_cr": 25
    },
    {
     "party": "SUMICOT APPARELS PRIVATE LIMITED",
-    "nature": "Director's Brother is Director - Sale, purchase or supply of any goods, services or materials; Transfer of Resources; Providing and/or receiving of loans/ guarantees/ securities/ making investments",
+    "nature": "Director's Brother is Director; Sale, purchase or supply of any goods, services or materials; Transfer of Resources; Providing and/or receiving of loans/guarantees/securities/making investments",
     "amount_cr": 25
    },
    {
     "party": "RAKESH SOMANI",
-    "nature": "Director's Brother - Sale, purchase or supply of any goods, services or materials; Transfer of Resources; Providing and/or receiving of loans/ guarantees/ securities/ making investments",
+    "nature": "Director's Brother; Sale, purchase or supply of any goods, services or materials; Transfer of Resources; Providing and/or receiving of loans/guarantees/securities/making investments",
     "amount_cr": 25
    },
    {
     "party": "CHINTAN PROCESSORS PRIVATE LIMITED",
-    "nature": "Entity having common Directors - Sale, purchase or supply of any goods, services or materials; Transfer of Resources; Providing and/or receiving of loans/ guarantees/ securities/ making investments",
+    "nature": "Entity having common Directors; Sale, purchase or supply of any goods, services or materials; Transfer of Resources; Providing and/or receiving of loans/guarantees/securities/making investments",
     "amount_cr": 25
    },
    {
@@ -513,63 +561,133 @@
    },
    {
     "party": "Promoters",
-    "nature": "Loans and advances in nature of loans (repayable on demand)",
+    "nature": "Loans and advances in nature of loans repayable on demand",
     "amount_cr": 1.24
    },
    {
     "party": "Related Parties",
-    "nature": "Loans and advances in nature of loans (repayable on demand)",
+    "nature": "Loans and advances in nature of loans repayable on demand",
     "amount_cr": 1.6454
    },
    {
-    "party": "Meera Dyeing and Printing Mills Private Limited",
-    "nature": "Common Control of Key Managerial Personal",
-    "amount_cr": 10.55
+    "party": "Key Management Personnel (Directors: Ritesh Rajkumar Somani, Mahesh Kumar Somani, Manish Kumar Somani, Sakshi Saurabh Sodhani, Hanumansingh Karansingh Shekhawat, Maheshkumar Rameshwarlal Tiwari; Company Secretary: Prerna Sharma; CFO: Manish Kumar Somani)",
+    "nature": "Remuneration / Salary",
+    "amount_cr": 3.55
    },
    {
-    "party": "Mahesh Somani",
-    "nature": "Key Managerial Personal",
+    "party": "Key Management Personnel",
+    "nature": "Out of Pocket Expense",
+    "amount_cr": 0.1146
+   },
+   {
+    "party": "Key Management Personnel",
+    "nature": "Loan re-paid",
     "amount_cr": 0.15
+   },
+   {
+    "party": "Relatives of Key Management Personnel",
+    "nature": "Remuneration / Salary",
+    "amount_cr": 2.7
+   },
+   {
+    "party": "Relatives of Key Management Personnel",
+    "nature": "Out of Pocket Expense",
+    "amount_cr": 0.1131
+   },
+   {
+    "party": "Enterprises over which KMP or relatives exercise significant influence",
+    "nature": "Rent Expense",
+    "amount_cr": 0.0112
+   },
+   {
+    "party": "Enterprises over which KMP or relatives exercise significant influence",
+    "nature": "Purchase of goods & services",
+    "amount_cr": 1.0554
+   },
+   {
+    "party": "Enterprises over which KMP or relatives exercise significant influence",
+    "nature": "Sale of Goods or Services",
+    "amount_cr": 3.9093
+   },
+   {
+    "party": "Enterprises over which KMP or relatives exercise significant influence",
+    "nature": "Loan recovered",
+    "amount_cr": 4.2203
+   },
+   {
+    "party": "Enterprises over which KMP or relatives exercise significant influence",
+    "nature": "Loan Taken",
+    "amount_cr": 4.2
+   },
+   {
+    "party": "Enterprises over which KMP or relatives exercise significant influence",
+    "nature": "Loan re-paid",
+    "amount_cr": 3.376
+   },
+   {
+    "party": "Enterprises over which KMP or relatives exercise significant influence",
+    "nature": "Loan Given",
+    "amount_cr": 1.2504
+   },
+   {
+    "party": "Enterprises over which KMP or relatives exercise significant influence",
+    "nature": "Interest on Unsecured Loan",
+    "amount_cr": 0.1837
+   },
+   {
+    "party": "Enterprises over which KMP or relatives exercise significant influence",
+    "nature": "Jobwork Expense",
+    "amount_cr": 0.746
+   },
+   {
+    "party": "Enterprises over which KMP or relatives exercise significant influence",
+    "nature": "Interest Received",
+    "amount_cr": 0.0015
+   },
+   {
+    "party": "Meera Dyeing & Printing Mills Private Limited",
+    "nature": "Common Control of Key Managerial Personal",
+    "amount_cr": 3.05
    },
    {
     "party": "Ambaji Syntex Private Limited",
     "nature": "Common Control of Key Managerial Personal",
-    "amount_cr": 2.7
+    "amount_cr": 0.85
    },
    {
     "party": "Manish Somani",
     "nature": "Key Managerial Personal",
-    "amount_cr": 0.5
+    "amount_cr": 0.05
    },
    {
     "party": "Ekta Poly Fab Private Limited",
     "nature": "Common Control of Key Managerial Personal",
-    "amount_cr": 0.026
+    "amount_cr": 0.03
    },
    {
     "party": "Aruna Somani",
     "nature": "Director's Wife",
-    "amount_cr": 90
+    "amount_cr": 0.9
    },
    {
     "party": "Amrita Somani",
     "nature": "Director's Brother's Wife",
-    "amount_cr": 90
+    "amount_cr": 0.9
    },
    {
     "party": "Suman Somani",
     "nature": "Director's Wife",
-    "amount_cr": 90
+    "amount_cr": 0.9
    },
    {
     "party": "Mind Spring Landmark Pvt. Ltd.",
     "nature": "Common Control of Key Managerial Personal",
-    "amount_cr": 0.181
+    "amount_cr": 0.0
    },
    {
     "party": "Rakesh Industries Pvt. Ltd.",
     "nature": "Common Control of Key Managerial Personal",
-    "amount_cr": 1.425
+    "amount_cr": 0.01
    },
    {
     "party": "Sumeet Silk Processors Pvt. Ltd.",
@@ -579,47 +697,62 @@
    {
     "party": "Survika Vinimay Pvt. Ltd.",
     "nature": "Common Control of Key Managerial Personal",
-    "amount_cr": 1.044
+    "amount_cr": 0.01
    },
    {
     "party": "Sumicot Ltd.",
     "nature": "Common Control of Key Managerial Personal",
-    "amount_cr": 15
+    "amount_cr": 1.5
    },
    {
     "party": "Ritesh Somani",
     "nature": "Key Managerial Person",
-    "amount_cr": 80
+    "amount_cr": 0.8
    },
    {
     "party": "Akash Ganga Processor Pvt. Ltd.",
     "nature": "Common Control of Key Managerial Personal",
-    "amount_cr": 25.55
+    "amount_cr": 0.26
    },
    {
     "party": "Rakesh Somani HUF",
     "nature": "Director's Brother's HUF",
-    "amount_cr": 2.172
+    "amount_cr": 0.02
    },
    {
     "party": "Rajkumar Somani HUF",
     "nature": "Director's Father's HUF",
-    "amount_cr": 2.262
+    "amount_cr": 0.02
    },
    {
     "party": "Ritesh Somani HUF",
     "nature": "Director's HUF",
-    "amount_cr": 1.95
+    "amount_cr": 0.02
    },
    {
     "party": "Rajkumar Somani",
     "nature": "Director's Father",
-    "amount_cr": 4.93
+    "amount_cr": 0.05
    },
    {
     "party": "Bhoomeka Processors Private Limited",
     "nature": "Common Control of Key Managerial Personal",
-    "amount_cr": 49.05
+    "amount_cr": 0.49
+   },
+   {
+    "party": "Key Management Personnel",
+    "nature": "Remuneration/Salary",
+    "amount_cr": 3.55
+   },
+   {
+    "party": "Relatives of Key Management Personnel",
+    "nature": "Remuneration/Salary",
+    "amount_cr": 2.7
+   },
+   {
+    "party": "Enterprises over which KMP or relatives exercise significant influence",
+    "nature": "Out of Pocket Expense",
+    "amount_cr": 0.0237
    }
   ],
   "dividend_per_share": 0,
@@ -627,17 +760,17 @@
    {
     "name": "Sanjay Polytex Private Limited",
     "holding_pct": 46.39,
-    "business": "Associate company"
+    "business": ""
    },
    {
     "name": "",
     "holding_pct": null,
-    "business": "The Company has no subsidiary, so policy on material subsidiary is not applicable."
+    "business": "The company has no subsidiary, so policy on material subsidiary is not applicable."
    },
    {
     "name": "Sanjay Polytex Private Limited",
-    "holding_pct": null,
-    "business": "Associate Company"
+    "holding_pct": 46.39,
+    "business": "Associate company"
    }
   ],
   "risks": [
@@ -645,23 +778,30 @@
    "Changes in trade policies",
    "Elevated policy uncertainty",
    "Divergent growth trends across major economies",
-   "Possible reassessment of expectations surrounding technology investment",
    "Persistent services inflation",
    "Commodity-price movements",
    "Trade-related cost pressures",
    "Elevated public debt levels",
    "Fiscal constraints",
    "Potential for renewed volatility in financial and currency markets",
-   "Industry & Services Risk: Economic risks like demand and supply chain, profitability, gestation period; Services risk like infrastructure facilities; Market risk like consumer preferences and distribution channel; Business dynamics like inflation/deflation; Competition risks like cost effectiveness",
-   "Management and Operational Risk: Risks to Property; Clear and well-defined work process; Changes in technology/upgradation; R&D Risks; Agency network Risks; Personnel & labour turnover Risk; Environmental and Pollution Control Regulations; Locational benefits near metros",
-   "Market Risk: Raw Material rates; Quantities, quality, suppliers, lead time, interest rate risk and forex risk",
-   "Liquidity Risk: Financial solvency and liquidity; Borrowing limits, delays; Cash/Reserve management risks and Tax risks",
-   "Disaster Risk: Natural calamities like fires, floods, earthquakes; Manmade risk factors arising under the Factories Act, Mines Act; Risk of failure of effective disaster Management plans",
+   "Possible reassessment of technology-related expectations creating downside risks to investment and financial markets",
+   "Industry & Services Risk: Economic risks like demand and supply chain, profitability, gestation period; services risk like infrastructure facilities; market risk like consumer preferences and distribution channel; business dynamics like inflation/deflation; competition risks like cost effectiveness",
+   "Management and Operational Risk: Risks to property; clear and well-defined work process; changes in technology/upgradation; R&D risks; agency network risks; personnel & labour turnover risk; environmental and pollution control regulations; locational benefits near metros",
+   "Market Risk: Raw material rates; quantities, quality, suppliers, lead time, interest rate risk and forex risk",
+   "Liquidity Risk: Financial solvency and liquidity; borrowing limits, delays; cash/reserve management risks and tax risks",
+   "Disaster Risk: Natural calamities like fires, floods, earthquakes; manmade risk factors arising under the Factories Act, Mines Act; risk of failure of effective disaster management plans",
    "Government Policy: Exemptions, import licenses, income tax and sales tax holidays, subsidies, tax benefits",
-   "Competition Risk: Competition from existing players and potential entrants in the Indian textile industry; Domestic production dominated by few organized players with integrated facilities and large economies of scale",
+   "Competition Risk: Competition from existing players and potential entrants in the Indian textile industry; domestic production dominated by few organized players with integrated facilities and large economies of scale",
    "Technology Risk: Importance to technology and proactive investment in R&D, modern and sustainable technologies, machinery and equipment",
+   "No material Expected Credit Loss provision considered necessary by management considering historical collection pattern and credit profile of customers",
+   "Management believes impact of actuarial valuation for gratuity and leave encashment is not material to Standalone Financial Statements",
    "The Holding Company has not obtained an actuarial valuation in respect of its employee benefit obligations as required under Ind AS 19. Consequently, the Company has not recognised a provision for such obligations. The impact on the Consolidated financial statements for the year ended 31st March 2026 could not be ascertained.",
-   "The Company has not obtained an actuarial valuation for employee benefit obligations as required under Ind AS 19. Accordingly, the provision relating to such employee benefits has not been recognised in the financial results. The impact of the above matter on the financial results is not ascertainable."
+   "The Company has not obtained an actuarial valuation for employee benefit obligations as required under Ind AS 19. The impact on financial results is not ascertainable.",
+   "Sufficient and appropriate audit evidence regarding the operation of the audit trail feature throughout the year and its preservation was not made available to the auditors.",
+   "No material Expected Credit Loss provision considered necessary due to trade receivables substantially recoverable and generally outstanding for less than six months",
+   "Management believes impact of actuarial valuation for gratuity and leave encashment is not material to Consolidated Financial Statements",
+   "No material lease contracts requiring recognition under Ind AS 116",
+   "No material foreign currency transactions, assets or liabilities during the year"
   ],
   "litigation": [
    "No strictures were passed or penalties imposed on the Company by SEBI, Stock Exchanges or any statutory authority on any matter related to capital markets during the last three years.",
@@ -671,60 +811,143 @@
   "borrowings": [
    {
     "lender_or_type": "Non-current borrowings",
-    "amount_cr": 0.74,
+    "amount_cr": 0.7423,
     "note": "As at 31st March 2026"
    },
    {
     "lender_or_type": "Current borrowings",
-    "amount_cr": 10.93,
+    "amount_cr": 10.9345,
     "note": "As at 31st March 2026"
    },
    {
-    "lender_or_type": "Overdraft facilities secured against fixed deposits",
+    "lender_or_type": "Working capital limits (overdraft facilities secured against fixed deposits)",
     "amount_cr": null,
-    "note": "Working capital limits sanctioned exceeded Rs.5 crore in aggregate; quarterly returns/statements of current assets not required to be submitted to bank."
+    "note": "Exceeded Rs.5 crore in aggregate during the year; quarterly returns/statements of current assets not required to be submitted to bank"
    },
    {
-    "lender_or_type": "HDFC Bank Car loan-[0912]",
-    "amount_cr": 0.0107,
+    "lender_or_type": "Repayment of Borrowings",
+    "amount_cr": -1.3096,
+    "note": "Cash flow from financing activities for year ended 31.03.2026"
+   },
+   {
+    "lender_or_type": "Proceeds From Borrowings",
+    "amount_cr": 3.6829,
+    "note": "Cash flow from financing activities for year ended 31.03.2026"
+   },
+   {
+    "lender_or_type": "Unsecured loan from Enterprises over which KMP or relatives exercise significant influence",
+    "amount_cr": 3.8121,
+    "note": "Balance outstanding as at 31.03.2026"
+   },
+   {
+    "lender_or_type": "Unsecured loan from Key Management Personnel",
+    "amount_cr": 0,
+    "note": "Balance outstanding as at 31.03.2026"
+   },
+   {
+    "lender_or_type": "HDFC Bank Car Loan [7943]",
+    "amount_cr": 0.73,
     "note": "Secured against hypothecation of Motor Car"
    },
    {
-    "lender_or_type": "HDFC Bank Car loan-[7943]",
-    "amount_cr": 0.7315,
+    "lender_or_type": "HDFC Bank Car Loan [0912]",
+    "amount_cr": 0.01,
     "note": "Secured against hypothecation of Motor Car"
    },
    {
-    "lender_or_type": "HDFC Bank OD - [1931]",
-    "amount_cr": 3.8967,
+    "lender_or_type": "HDFC Bank OD [1931]",
+    "amount_cr": 3.9,
     "note": "Secured against lien marked on Fixed Deposits held with HDFC Bank Ltd"
    },
    {
-    "lender_or_type": "Inter Corporate deposits",
-    "amount_cr": 6.6429,
+    "lender_or_type": "Inter Corporate Deposits",
+    "amount_cr": 6.64,
     "note": "Unsecured - At amortised cost"
    },
    {
-    "lender_or_type": "ICICI Bank Overdraft",
-    "amount_cr": 3.6,
-    "note": "Secured against Fixed Deposit of Meera Dyeing and Printing Mills Private Limited held with ICICI bank"
+    "lender_or_type": "Directors / Promoters",
+    "amount_cr": 0.0,
+    "note": "Unsecured - At amortised cost"
    },
    {
     "lender_or_type": "Non-Current Borrowings",
     "amount_cr": 0.7423,
-    "note": "As at 31st March, 2026"
+    "note": "As at 31st March, 2026: Rs. 74.23 Lakhs"
    },
    {
     "lender_or_type": "Current Borrowings",
     "amount_cr": 10.9345,
-    "note": "As at 31st March, 2026"
+    "note": "As at 31st March, 2026: Rs. 1,093.45 Lakhs"
+   },
+   {
+    "lender_or_type": "HDFC Bank Car Loan [7943]",
+    "amount_cr": 0.7423,
+    "note": "Secured against hypothecation of Motor Car, tenure 84 months, last installment due Mar-31"
+   },
+   {
+    "lender_or_type": "HDFC Bank Car Loan [0912]",
+    "amount_cr": 0.1074,
+    "note": "Secured against hypothecation of Motor Car, tenure 60 months, last installment due Apr-27"
+   },
+   {
+    "lender_or_type": "HDFC Bank Car Loan [1075]",
+    "amount_cr": 0.0124,
+    "note": "Secured against hypothecation of Motor Car, tenure 48 months, last installment due Jan-27"
+   },
+   {
+    "lender_or_type": "HDFC Bank OD [1931]",
+    "amount_cr": 3.8967,
+    "note": "Overdraft facility of Rs 4.05 crore sanctioned against lien marked on Fixed Deposits held with HDFC Bank Ltd"
+   },
+   {
+    "lender_or_type": "Bank of Baroda OD [0194]",
+    "amount_cr": 0.9029,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Inter Corporate Deposits (Unsecured)",
+    "amount_cr": 6.6429,
+    "note": "At amortised cost"
+   },
+   {
+    "lender_or_type": "Directors/Promoters (Unsecured)",
+    "amount_cr": 0,
+    "note": "Outstanding as at 31/03/2026: Nil; as at 31/03/2025: Rs 15.00 lakhs"
    }
   ],
   "capex_plans": [
    {
     "item": "Solar Power Plant",
-    "amount_cr": 0.0630062,
+    "amount_cr": 0.063,
     "timeline": "As at 31st March, 2026, Capital Work-in-Progress comprises expenditure incurred towards Solar Power Plant amounting to Rs. 6,30,062/-"
+   },
+   {
+    "item": "Solar Power Plant",
+    "amount_cr": 0.063,
+    "timeline": "As at 31st March, 2026, Capital Work-in-Progress comprises expenditure incurred towards Solar Power Plant amounting to Rs. 6,30,062/-."
+   },
+   {
+    "item": "Solar Plant (Capital Work in Progress)",
+    "amount_cr": 0.063,
+    "timeline": "As at 31/03/2026"
+   }
+  ],
+  "contingent_liabilities": [
+   {
+    "nature": "Claims against the company/disputed liabilities not acknowledged as debts",
+    "amount_cr": 0
+   },
+   {
+    "nature": "Guarantees",
+    "amount_cr": 0
+   },
+   {
+    "nature": "Other Money for which the company is contingently liable",
+    "amount_cr": 0
+   },
+   {
+    "nature": "Estimated amount of contracts remaining to be executed on capital account and not provided for",
+    "amount_cr": 0
    }
   ]
  }

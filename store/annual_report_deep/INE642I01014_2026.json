@@ -6,7 +6,7 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 650157,
  "chunks": 17,
- "chunks_ok": 16,
+ "chunks_ok": 17,
  "facts": {
   "business": {
    "description": "Gokak Textiles Limited operates textile mills at Gokak Falls and a knitwear unit at Bagalkot Road, Village Marihal, both in Belagavi district, Karnataka, and a solar unit at Gokak Falls.",
@@ -25,27 +25,23 @@
     },
     {
      "location": "Gokak Falls \u2013 591308, Dist. Belgavi, Karnataka State",
-     "capacity": "Mills Division"
+     "capacity": ""
     },
     {
      "location": "Bagalkot Road, Marihal Village, Dist. Belgavi, Karnataka State 591167",
-     "capacity": "Knitwear Unit"
-    },
-    {
-     "location": "Gokak Falls \u2013 591308, Dist. Belgavi, Karnataka State",
-     "capacity": "Solar Unit"
+     "capacity": ""
     },
     {
      "location": "Gokak",
-     "capacity": ""
+     "capacity": "Textile plant with machineries identified for sale"
     },
     {
      "location": "Bagalkot Road, Village Marihal, District Belagavi, Karnataka",
-     "capacity": ""
+     "capacity": "Knitwear Manufacturing Plant (agreed for sale)"
     },
     {
      "location": "Solapur, Maharashtra",
-     "capacity": ""
+     "capacity": "Land identified for sale"
     },
     {
      "location": "Marihal Village, Taluka and District Belagavi",
@@ -69,7 +65,15 @@
     },
     {
      "location": "Marihal Village, Taluka and District Belagavi",
-     "capacity": "40MW Solar Plant"
+     "capacity": "40 MW Solar Plant"
+    },
+    {
+     "location": "Gokak Falls - 591 308 (District Belagavi - Karnataka)",
+     "capacity": "40MW solar power plant"
+    },
+    {
+     "location": "Dupdhal - 591306, Taluka: Gokak Dist. Belagavi, Karnataka",
+     "capacity": ""
     },
     {
      "location": "Old Hydro No.1",
@@ -100,17 +104,17 @@
     {
      "name": "Solar power",
      "share_of_revenue_pct": null,
-     "note": "40MW installed capacity, sold to customers in Karnataka"
+     "note": "40MW installed capacity, generated 66.3 MUs in FY26"
     },
     {
      "name": "Hydro-electric power",
      "share_of_revenue_pct": null,
-     "note": "Through subsidiary Gokak Power & Energy Limited, partly for captive consumption"
+     "note": "Through subsidiary Gokak Power & Energy Limited, 25.63 MUs generated in FY26"
     },
     {
-     "name": "Textile",
+     "name": "Textile products",
      "share_of_revenue_pct": null,
-     "note": "Reduced operations of textile division mentioned"
+     "note": "Mills Division and Knitwear Unit"
     },
     {
      "name": "cotton yarn",
@@ -148,14 +152,19 @@
      "note": ""
     },
     {
-     "name": "Textile products (Mills unit and Garment Division)",
+     "name": "Textiles (Mills unit and Garment Division)",
      "share_of_revenue_pct": null,
-     "note": "Revenue from contracts with customers for sale of goods"
+     "note": "Includes cotton and other fibers, finished goods, work-in-progress"
     },
     {
-     "name": "Solar power generation",
+     "name": "Power Generation, Transmission and Distribution",
      "share_of_revenue_pct": null,
-     "note": "Revenue from Generation, Transmission and Distribution of power; renewable energy certificates"
+     "note": "Revenue recognised per Power Purchase Agreement"
+    },
+    {
+     "name": "Renewable Energy Certificates",
+     "share_of_revenue_pct": null,
+     "note": "Revenue recognised on actual basis"
     },
     {
      "name": "Manufactured Goods",
@@ -180,12 +189,12 @@
     {
      "name": "Textiles",
      "share_of_revenue_pct": null,
-     "note": "Segment revenue Rs 3,780.18 lakhs for year ended March 31, 2026"
+     "note": "Consists of manufacturing cotton yarn, blended yarn, industrial fabrics, terry towels, t-shirts, polos, undergarments, etc."
     },
     {
      "name": "Power",
      "share_of_revenue_pct": null,
-     "note": "Segment revenue Rs 4,283.54 lakhs for year ended March 31, 2026"
+     "note": "Consists of generation and distribution of solar power"
     },
     {
      "name": "sweaters",
@@ -203,9 +212,9 @@
      "note": "Raw materials include cotton & other fibers; specific identification for Mills unit and FIFO for garment unit"
     },
     {
-     "name": "Power Generation (Solar)",
+     "name": "Power (Solar)",
      "share_of_revenue_pct": null,
-     "note": "Revenue from generation, transmission and distribution of power; renewable energy certificates; solar power division plant & machinery useful life 25 years per CERC Regulation 2017"
+     "note": "Revenue from generation, transmission and distribution of power; renewable energy certificates; plant & machinery useful life 25 years per CERC Regulation 2017"
     },
     {
      "name": "Sale of Renewable Energy Certificates",
@@ -213,9 +222,19 @@
      "note": "Revenue of Rs 89.50 lakhs in FY2026"
     },
     {
-     "name": "Hydro power generation",
+     "name": "cotton yarn, blended yarn, industrial fabrics, terry towels, t-shirts, polos, undergarments",
      "share_of_revenue_pct": null,
-     "note": "Revenue from Generation, Transmission and Distribution of power is recognised net of cash discounts, for each unit of electricity delivered at the contracted rate. Revenue from renewable energy certificates is recognised on accrual basis."
+     "note": "Textile segment products"
+    },
+    {
+     "name": "solar power generation",
+     "share_of_revenue_pct": null,
+     "note": "Power segment"
+    },
+    {
+     "name": "Power generation",
+     "share_of_revenue_pct": null,
+     "note": "Sale of power to holding company under captive user agreement"
     },
     {
      "name": "Income from sale of service",
@@ -229,14 +248,14 @@
     }
    ],
    "customers": [
-    "Clients in Karnataka for solar power (under various Discoms)",
+    "Clients drawing power under various Discoms across Karnataka",
     "E-commerce customers via gokaktrends.com",
     "Textile export clients (impacted by US tariffs and Middle East conflict)",
     "Large and unrelated customer base",
     "Out of the total revenue of textiles segment, three customers have contributed revenue more than 10% each during the year and in case of power segment, three customers have contributed revenue more than 10% each during the year.",
-    "Gokak Textiles Limited (Holding Company)",
-    "Holding Company",
-    "Karnataka State Government Power Company"
+    "Three customers contributed more than 10% each in textile segment",
+    "Three customers contributed more than 10% each in power segment",
+    "Gokak Textiles Limited (Holding Company)"
    ],
    "geographies": [
     {
@@ -248,7 +267,7 @@
      "share_pct": null
     },
     {
-     "name": "European Union (textile exports)",
+     "name": "European Union (FTA benefits expected)",
      "share_pct": null
     },
     {
@@ -261,19 +280,17 @@
     "Bamboo fibre",
     "Man-made fibres (for technical textiles)",
     "Cotton and Other Fibers",
-    "Others",
+    "Others (raw materials)",
     "Cotton & Other Fibers",
-    "Stores, Spares and Loose Tools"
+    "Others (weighted average)"
    ],
    "end_markets": [
     "Textile and apparel exports (US, EU)",
-    "Domestic textile market",
-    "Power distribution companies in Karnataka",
-    "E-commerce retail",
-    "textile",
-    "apparel",
-    "Textiles",
+    "Domestic power distribution (Karnataka Discoms)",
+    "E-commerce retail (knitwear)",
+    "Textile",
     "Power",
+    "Textiles",
     "Captive power consumption"
    ],
    "brands_or_certifications": [
@@ -289,22 +306,22 @@
    {
     "name": "Gokak Power & Energy Limited (GPEL)",
     "holding_pct": null,
-    "business": "Generation of hydro-electric power and other renewable and non-renewable energy; part of power used for captive consumption by Gokak Textiles Limited"
+    "business": "Generation of hydro-electric power and other renewable and non-renewable sources of energy. Part of power generated is utilized for captive consumption by Gokak Textiles Limited."
    },
    {
     "name": "Gokak Power & Energy Limited",
     "holding_pct": null,
-    "business": "power generation"
+    "business": "Power & Energy"
    },
    {
     "name": "Gokak Power & Energy Limited",
     "holding_pct": null,
-    "business": "Power generation for captive consumption of holding company"
+    "business": "Power generation for captive consumption"
    },
    {
     "name": "Gokak Power & Energy Limited (GPEL)",
     "holding_pct": 51,
-    "business": "Generation and distribution of hydro power; significant portion used by the Company for its textile factory"
+    "business": "generation and distribution of hydro power"
    },
    {
     "name": "",
@@ -319,83 +336,55 @@
    {
     "name": "Gokak Power & Energy Limited",
     "holding_pct": null,
-    "business": "Power generation"
+    "business": "Power generation (subsidiary)"
    },
    {
     "name": "Gokak Power & Energy Limited",
     "holding_pct": 51,
     "business": ""
+   },
+   {
+    "name": "Gokak Power & Energy Limited",
+    "holding_pct": 51,
+    "business": "generation and distribution of solar power"
    }
   ],
   "auditor": {
    "name": "Batliboi & Purohit, Chartered Accountants",
    "opinion": "The Auditors' Report does not contain any qualification.",
    "qualifications_or_emphasis": [
-    "Non-compliance with Regulation 17(1)(b) regarding board composition from April 01, 2025 to May 07, 2025",
-    "Material Uncertainty Related to Going Concern (Note 47): Company incurred net loss of Rs. 3,607.73 lakhs for year ended March 31, 2026; current liabilities exceeded current assets by Rs. 5,226.00 lakhs; accumulated losses of Rs. 26,477.74 lakhs; negative net worth; reduced operations of textile division and increased financial stress",
-    "Non-compliance with Regulation 17(1)(b) regarding Board composition (regular non-executive chairperson is a promoter; less than half of board consists of independent directors) - noted in Corporate Governance Compliance Certificate by KDSH & Associates LLP",
-    "Books of account maintenance matters under Rule 11(g) of Companies (Audit and Auditors) Rules, 2014",
-    "Material Uncertainty Related to Going Concern: material uncertainty exists that may cast significant doubt on Company's ability to meet liabilities within one year from balance sheet date",
+    "Non-compliance with Regulation 17(1)(b) of SEBI LODR regarding Board composition (requirement of at least half independent directors when non-executive chairperson is promoter) from April 01, 2025 to May 07, 2025. Compliance achieved after appointment of Independent Director on May 08, 2025.",
+    "Material Uncertainty Related to Going Concern - Company incurred net loss of Rs. 3,607.73 lakhs, current liabilities exceeded current assets by Rs. 5,226.00 lakhs, accumulated losses of Rs. 26,477.74 lakhs, negative net worth",
+    "Non-compliance with Regulation 17(1)(b) regarding board composition (regular non-executive chairperson is a promoter, but less than half of board consists of independent directors) - complied after appointment of independent director on May 08, 2025",
+    "Proper books of account kept except for matters stated in reporting under Rule 11(g) of Companies (Audit and Auditors) Rules, 2014",
+    "Material Uncertainty Related to Going Concern: a material uncertainty exists that may cast a significant doubt about the Company's ability of meeting its liabilities existing at the date of balance sheet as and when they fall due within a period of one year from the balance sheet date",
     "Audit trail feature not available throughout the year for one software used for maintaining closing stock quantities of inventory and one software used for maintaining payroll records",
-    "Title deeds of land (Rs. 4.91 lakhs) not in Company's name, held in name of erstwhile Gokak Patel Volkart Limited, transfer under litigation",
+    "Title deeds of land (Gross cost and carrying amount Rs. 4.91 lakhs) held in the name of erstwhile Gokak Patel Volkart Limited, not transferred to Company name due to litigation",
     "Default in repayment of principal and interest to IREDA (principal up to 90 days, interest up to 60 days overdue)",
-    "Cash losses of Rs. 1,753.87 lakhs in current year and Rs. 2,630.64 lakhs in preceding year",
-    "Material Uncertainty Related to Going Concern: The Group has incurred a net loss of Rs. 3,571.12 lakhs for year ended March 31, 2026 and its current liabilities exceeded its current assets by Rs. 5,249.50 lakhs as at that date. The Group has accumulated losses of Rs. 31,670.24 lakhs, and its net worth is negative. These conditions, along with reduced operations of textile division and increased financial stress, indicate the existence of a material uncertainty that may cast significant doubt on the Group's ability to continue as a going concern. However, the consolidated financial statements have been prepared on a going concern basis of accounting based on the reasons stated in the said Note. Our opinion is not modified in respect of this matter.",
-    "Material Uncertainty Related to Going Concern",
-    "Proper books of account not kept for matters stated in paragraph '1. j) vi.' on reporting under Rule 11(g) of the Companies (Audit and Auditors) Rules, 2014",
-    "Audit trail feature not available throughout the year for one software used by the Holding Company for maintaining closing stock quantities of inventory, and one software used by both the Holding Company and the subsidiary for maintaining payroll records",
-    "Accounting software for payroll records did not have audit trail feature throughout the year",
-    "The Company does not have any intangible assets.",
-    "The Company has not revalued any of its Property, Plant and Equipment (including Right of Use assets) or intangible assets during the year.",
-    "No proceedings have been initiated during the year or are pending against the Company for holding any benami property under the Benami Transactions (Prohibition) Act, 1988.",
-    "The Company did not have any sanctioned working capital limits in excess of five crore rupees, in aggregate, from any banks on the basis of security of its current assets.",
-    "The Company has not made any investments in, provided any guarantee or security or granted any loans or advances in the nature of loans, secured or unsecured, to companies, firms, Limited Liability Partnerships or any other parties.",
-    "The Company has not granted any loans, made investments or given guarantees in respect of which provisions of section 185 and 186 of the Companies Act 2013 are applicable.",
-    "The Company has not accepted any deposits from the public.",
-    "The Central Government has not prescribed the maintenance of cost records under section 148(1) of the Act, for the Company.",
-    "No undisputed statutory dues were in arrears as at March 31, 2026 for a period of more than six months from the date they became payable.",
-    "There are no dues of goods and service tax, provident fund, employees' state insurance, income tax, cess and other material statutory dues outstanding on account of any dispute.",
-    "No transactions have been surrendered or disclosed as income during the year in the tax assessments under the Income Tax Act, 1961 which was not recorded in the books of account.",
-    "The Company has not defaulted in repayment of principal and payment of interest to any lender during the year.",
-    "The Company has not been declared wilful defaulter by any bank or financial institution or government or any government authority.",
-    "No term loans were obtained during the year by the Company.",
-    "No funds have been raised on short term basis by the Company.",
-    "The Company does not have any subsidiaries, joint ventures or associate companies.",
-    "The Company did not raise any money by way of initial public offer or further public offer (including debt instruments) during the year.",
-    "The Company has not made any preferential allotment or private placement of shares or convertible debentures during the year.",
-    "No fraud by the Company or any fraud on the Company has been noticed or reported during the year.",
-    "No report under sub-section (12) of section 143 of the Companies Act in Form ADT-4 was filed with the Central Government during the year or upto the date of the report.",
-    "No whistle blower complaints were received by the Company during the year.",
-    "The Company is not a 'nidhi' company and it has not accepted any deposits.",
-    "The Company is in compliance with sections 177 and 188 of the Companies Act, 2013, where applicable, for all transactions with the related parties.",
-    "The Company has an internal audit system commensurate with the size and nature of its business.",
-    "The Company has not entered into non-cash transactions with directors or persons connected with him.",
-    "The Company is not required to be registered under section 45-IA of the Reserve Bank of India Act 1934.",
-    "The Company has not conducted any Non-Banking Financial or Housing Finance activities during the year.",
-    "The Company is not a Core Investment Company (CIC) as defined in the regulations made by the Reserve Bank of India.",
-    "The Group (as defined the Core Investment Companies (Reserve Bank) Direction 2016) has 8 Core Investment Companies (CICs) as part of the Group.",
-    "The Company has not incurred cash losses in the current financial year or in the immediately preceding financial year.",
-    "There has been no resignation of the statutory auditors during the year.",
-    "Nothing has come to the attention of the auditors which causes them to believe that any material uncertainty exists as on the date of the audit report that company is not capable of meeting its liabilities existing at the date of balance sheet as and when they fall due within a period of one year from the balance sheet date.",
-    "The Company was not required to spend any amount in terms of Section 135 of the Act during the year.",
-    "The Company did not have any ongoing project in terms of Section 135 of the Act during the year."
+    "Cash losses of Rs. 1,753.87 lakhs in current financial year and Rs. 2,630.64 lakhs in immediately preceding financial year",
+    "Material Uncertainty Related to Going Concern: The Group has incurred a net loss of Rs. 3,571.12 lakhs for year ended March 31, 2026 and its current liabilities exceeded its current assets by Rs. 5,249.50 lakhs as at that date. The Group has accumulated losses of Rs. 31,670.24 lakhs, and its net worth is negative. These conditions indicate the existence of a material uncertainty that may cast significant doubt on the Group's ability to continue as a going concern. However, the consolidated financial statements have been prepared on a going concern basis based on the reasons stated in the said Note. Our opinion is not modified in respect of this matter.",
+    "Material Uncertainty Related to Going Concern may have an adverse effect on the functioning of the Group",
+    "Proper books of account have been kept except for matters stated in paragraph '1. j) vi.' on reporting under Rule 11(g) of the Companies (Audit and Auditors) Rules, 2014",
+    "CARO report qualifications: Paragraph (ix) - delays in repayment of principal and interest to a lender; Paragraph (xvii) - cash losses in current and immediately preceding financial year; Paragraph (xix) - material uncertainty relating to capability of the Company for meeting liabilities",
+    "Accounting software for payroll records did not have audit trail feature throughout the year"
    ],
    "key_audit_matters": [
-    "Impairment testing of investment in equity shares of subsidiary (Gokak Power & Energy Limited) - Refer Note 6A",
-    "Going Concern Assessment - Refer Note 47",
-    "Impairment testing of Property, Plant and Equipment - Refer Note 3, Note 30(iii) and Note 51",
-    "Going Concern Assessment (Refer Note 46 of the consolidated financial statements)",
-    "Impairment testing of Property Plant and Equipment (Refer Note 4, Note 30 and Note 50 of the consolidated financial statements)",
+    "Impairment testing of investment in equity shares of subsidiary (Gokak Power & Energy Limited)",
+    "Going Concern Assessment",
+    "Impairment testing of Property, Plant and Equipment",
+    "Going Concern Assessment (Refer Note 46 of consolidated financial statements)",
+    "Impairment testing of Property Plant and Equipment (Refer Note 4, Note 30 and Note 50 of consolidated financial statements)",
     "Material Uncertainty Related to Going Concern"
    ]
   },
   "governance": {
    "director_changes": [
-    "Mr. Sanjiv Tipnis appointed as Additional Director (Non-Executive, Independent Director) w.e.f. May 08, 2025 for five years; approved by shareholders at AGM on August 07, 2025",
+    "Mr. Sanjiv Tipnis appointed as Additional Director (Non-Executive, Independent Director) w.e.f. May 08, 2025 for five years, approved by shareholders at AGM on August 07, 2025",
     "Mr. Vinod Bhandawat due to retire by rotation at ensuing AGM, seeks re-appointment",
-    "Independent Director appointed on May 08, 2025 to comply with board composition requirements",
+    "Independent Director appointed on May 08, 2025 to comply with Board composition requirements under Regulation 17(1)(b) of SEBI LODR",
     "Mr. Sanjiv Tipnis appointed as Independent Director w.e.f. May 08, 2025",
-    "Independent Director appointed on May 08, 2025 to comply with Board composition requirements (Regulation 17(1)(b))",
+    "Mr. Ganesan Rajamani re-appointed as Independent Director via postal ballot (results declared April 19, 2025)",
+    "Independent Director appointed on May 08, 2025 to comply with board composition requirements",
     "Mr. Pradip N. Kapadia (upto December 28, 2024)",
     "Mr. D. G. Prasad (upto December 28, 2024)",
     "Mr. Ganesan Rajamani (with effect from January 24, 2025)",
@@ -404,11 +393,13 @@
     "Ms. Sunita Khanna (with effect from August 13, 2024)",
     "Mr. Pradip N. Kapadia (upto December 29, 2024)",
     "Mr. D. G. Prasad (upto December 29, 2024)",
+    "The tenure of Mr. Pradip Kapadia as Independent Director of the Company ended on close of business hours of December 27, 2025.",
+    "Based on the recommendation of Nomination and Remuneration Committee and subject to approval of the Shareholders of the Company, the Board appointed Mr. Sanjiv Tipnis as Additional Director (Non-Executive, Independent Director) of the Company w.e.f December 28, 2025 respectively for a period of five years.",
     "There were no changes in the composition of the Board of Directors during the period under review.",
     "Mr. Pradip Kapadia, Director (upto December 27, 2025)",
     "Mr. Sanjiv Tipnis, Director (with effect from December 28, 2025)"
    ],
-   "auditor_change": "Batliboi & Purohit re-appointed as Statutory Auditors at 16th AGM (Sept 29, 2022) until conclusion of 21st AGM (2027)",
+   "auditor_change": "Batliboi & Purohit re-appointed at 16th AGM (September 29, 2022) until conclusion of 21st AGM (2027)",
    "promoter_holding_pct": 73.56,
    "top_shareholders": [
     {
@@ -426,6 +417,10 @@
     {
      "name": "Shapoorji Pallonji and Company Private Limited",
      "pct": 73.56
+    },
+    {
+     "name": "Shapoorji Pallonji And Company Private Limited",
+     "pct": null
     },
     {
      "name": "Gokak Textile Limited - Holding Company",
@@ -512,28 +507,24 @@
      "role": "Manager - Engineering"
     },
     {
-     "name": "Gautam V. Kumtakar",
-     "role": "Managing Director & Chief Executive Officer (DIN: 09791999)"
-    },
-    {
      "name": "Nikhil Jaysinh Bhatia",
-     "role": "Director (DIN: 00414281, appointed 22/05/2019)"
+     "role": "Director"
     },
     {
      "name": "Vinod Bhandawat",
-     "role": "Director (DIN: 02873571, appointed 15/01/2021)"
+     "role": "Director"
     },
     {
      "name": "Sunita Khanna",
-     "role": "Director (DIN: 01713143, appointed 13/08/2024)"
+     "role": "Director"
     },
     {
      "name": "Ganesan Rajamani Rajamani",
-     "role": "Director (DIN: 07615445, appointed 24/01/2025)"
+     "role": "Director"
     },
     {
      "name": "Sanjiv Suresh Tipnis",
-     "role": "Director (DIN: 05337340, appointed 08/05/2025)"
+     "role": "Director"
     },
     {
      "name": "Vinod Bhandawat",
@@ -558,6 +549,30 @@
     {
      "name": "Vinod Bhandawat",
      "role": "Chairman"
+    },
+    {
+     "name": "Pradeep Kapadia",
+     "role": "Director"
+    },
+    {
+     "name": "D G Prasad",
+     "role": "Director"
+    },
+    {
+     "name": "Nikhil Bhatia",
+     "role": "Director"
+    },
+    {
+     "name": "Ganesan Rajamani",
+     "role": "Director"
+    },
+    {
+     "name": "Gautam V. Kumtakar",
+     "role": "MD & CEO / Whole-time Director"
+    },
+    {
+     "name": "Vinod Bhandawat",
+     "role": "Chairman / Non-Executive Director"
     },
     {
      "name": "Gautam V. Kumtakar",
@@ -595,83 +610,91 @@
    "Bankers: Standard Chartered Bank, Yes Bank Limited, State Bank of India, Union Bank of India, Indian Renewable Energy Development Agency Limited, Dr. Prabhakar Kore Co-Operative Credit Society Limited",
    "CIN: L17116KA2006PLC038839",
    "GSTIN: 29AACCG8244P1ZX",
-   "Solar unit generated 66.3 MUs in FY 2025-26 with CUF of 19.3%; suffered power transformer failures reducing capacity to 50%, fully operational since November 2025 with 100% availability",
-   "GPEL generated 25.63 Million Units in FY 2025-26 (previous year 30.50 MUs); gross income Rs 969.10 lakhs (prev Rs 1,178.09 lakhs); net loss Rs 215.15 lakhs (prev profit Rs 70.27 lakhs)",
-   "Standalone revenue Rs 7,841.57 lakhs (prev Rs 9,781.90 lakhs); Consolidated revenue Rs 8,277.48 lakhs (prev Rs 10,337.90 lakhs)",
-   "Standalone PAT loss Rs 3,688.37 lakhs (prev loss Rs 4,580.12 lakhs); Consolidated PAT loss Rs 3,651.07 lakhs (prev loss Rs 4,273.00 lakhs)",
+   "EVEN for e-voting: 141137",
    "No dividend declared due to losses; no amount transferred to reserves",
-   "Cost auditor Mr. Mukesh R. Dekhtawala appointed for FY 2026-27 at remuneration Rs 1.65 lakhs plus out of pocket expenses and taxes",
-   "Secretarial auditor: KDSH & Associates LLP, Company Secretaries",
-   "Company has Whistle Blower Policy/Vigil Mechanism, Internal Complaints Committee for sexual harassment prevention",
-   "Annual Return as on March 31, 2026 available on www.gokaktextiles.com",
-   "Registered office: #1, 2nd Floor, 12th Cross, Ideal Homes, Near Jayanna Circle, Rajarajeshwari Nagar, Bengaluru 560 098",
-   "No complaints of sexual harassment received during the year",
+   "No material changes and commitments affecting financial position between end of FY and date of report",
+   "CSR provisions not applicable for FY 2025-26, but CSR Committee voluntarily constituted",
+   "Whistle Blower Policy/Vigil Mechanism in place",
+   "Annual Return as on March 31, 2026 available on company website",
+   "All related party transactions on arm's length basis and in ordinary course of business",
+   "No significant and material orders passed by Regulators/Courts impacting going concern status",
+   "Internal Complaints Committee (ICC) set up under Sexual Harassment of Women at Workplace Act, 2013",
+   "Cost Auditor Mr. Mukesh R. Dekhtawala appointed for FY 2026-27 at remuneration of Rs 1.65 lakhs plus out of pocket expenses and taxes",
+   "Secretarial Audit by KDSH & Associates LLP; observations self-explanatory. GPEL Secretarial Audit has no qualification/reservation/adverse remark/disclaimer",
+   "4 Board meetings held in FY 2025-26; maximum gap within prescribed limit",
+   "Board evaluation carried out per Companies Act, 2013 and SEBI LODR",
+   "Nomination & Remuneration Policy and Annexures II, III, IV, V attached to report",
+   "No complaints of sexual harassment received during the year under review",
    "Company confirms compliance with Maternity Benefits Act, 1961",
    "No change in nature of business",
-   "No dividend declared, so no unclaimed dividend transferred to IEPF",
+   "No unclaimed dividend to transfer to IEPF as no dividend declared",
    "No applications or proceedings under Insolvency and Bankruptcy Code, 2016",
    "No valuation done for one-time settlement or loan from banks/financial institutions",
-   "Gender composition as on March 31, 2026: Male 1199, Female 59, Transgender 0 (includes permanent and badli workers)",
+   "Gender composition as on March 31, 2026: Male Employees: 1199, Female Employees: 59, Transgender Employees: 0 (includes permanent and badli workers)",
    "Permanent employees on payroll: 657 as on March 31, 2026 (716 in previous year)",
    "Median remuneration increase: 11.20%",
-   "Non-managerial personnel remuneration increase: 11.66%, Managerial personnel: 11.35%",
-   "MD/CEO remuneration increase: 12%, CFO: 10%, CS: 10%",
-   "Ratio of MD/CEO remuneration to median: 20.24:1",
-   "Non-executive directors paid only sitting fees",
-   "Registered office: #1, 2nd Floor, 12th Cross, Ideal Homes, Near Jayanna Circle, Rajarajeshwari Nagar, Bengaluru-560098",
-   "Security Deposit of Rupees One Lakh for power purchase agreement",
+   "Average percentile increase: Non-Managerial 11.66%, Managerial 11.35%",
+   "Remuneration ratio to median: MD & CEO 20.24:1, Non-Executive Directors ranging 0.31:1 to 1.39:1",
+   "KMP remuneration increase: MD & CEO 12%, CFO 10%, CS 10%",
+   "Registered Office: #1, 2nd Floor, 12th Cross, Ideal Homes, Near Jayanna Circle, Rajarajeshwari Nagar, Bengaluru-560098",
+   "Energy saving of Rs 22.68 Lakhs per annum from boiler replacement (2,52,000 Kwh/Annum)",
+   "Hydro power units consumed: 52,59,075 Kwh; Solar: 0 Kwh; Open Access: 0 Kwh",
+   "Foreign exchange earnings: Nil; Outgo: Nil",
+   "Technology absorption efforts: Nil; R&D expenditure: Nil",
    "Board composition: 6 Directors (1 Executive, 5 Non-Executive including 3 Independent)",
    "4 Board meetings held during FY 2025-26",
-   "Audit Committee: 4 meetings held, all members attended all meetings",
-   "Nomination and Remuneration Committee: 1 meeting held on August 13, 2025",
-   "Stakeholders Relationship Committee: 1 meeting held on March 20, 2026",
-   "2 shareholder complaints received and resolved during the year",
-   "CSR provisions not applicable due to net loss",
-   "Statutory audit fees: Rs 25.25 lakhs, Reimbursement: Rs 0.79 lakhs",
-   "Fines imposed by BSE: Rs 77,880 for quarter ending March 31, 2025 and Rs 2,18,300 for quarter ending June 30, 2025 for non-compliance with Board composition",
-   "Postal ballot conducted for re-appointment of Mr. Ganesan Rajamani as Independent Director",
-   "Special resolutions passed at AGMs: Loan to subsidiary under Section 185 & 186 (July 14, 2023), Appointment of Mr. Sanjiv Tipnis (August 7, 2025)",
+   "Audit Committee: 4 meetings, all members attended",
+   "Nomination & Remuneration Committee: 1 meeting",
+   "Stakeholders Relationship Committee: 1 meeting, 2 complaints received and resolved",
+   "CSR provisions not applicable; no CSR spending due to net loss",
+   "Statutory audit fees (consolidated): Rs 25.25 lakhs + Rs 0.79 lakhs reimbursement = Rs 26.04 lakhs",
+   "Penalties from BSE: Rs 77,880 (quarter ending March 31, 2025) and Rs 2,18,300 (quarter ending June 30, 2025) for Board composition non-compliance",
+   "Vigil Mechanism/Whistle Blower Policy in place",
+   "Separate posts of Chairman and CEO maintained",
    "No dividend recommended by Board for FY 2025-26",
-   "Listed on BSE Limited only (Stock Code: 532957, ISIN: INE642I01014); annual listing fees paid before due date",
+   "Listed on BSE Limited only (Stock Code: 532957, ISIN: INE642I01014)",
    "Registrar & Share Transfer Agent: MUFG Intime India Private Limited (formerly Link Intime India Private Limited)",
-   "Shares traded compulsorily in dematerialized form; 96.72% dematerialised as on March 31, 2026",
-   "No GDRs/ADRs/Warrants/FCCBs/Employee Stock Options issued; no funds raised through preferential allotment or QIP",
-   "No commodity hedging activities undertaken; foreign exchange risk mitigated by regular review of exposure",
-   "Credit rating not obtained in FY 2025-26",
-   "Internal auditor may report directly to the audit committee",
-   "Independent Directors held one meeting on February 12, 2026 without non-independent directors; all independent directors present",
-   "Quarterly/half-yearly/annual results published in Business Standard (English) and Hosa Digantha/Vijaya Vishwavani (Kannada); also available on www.gokaktextiles.com",
-   "No practice of making presentations to institutional investors/analysts",
-   "Next AGM scheduled on September 24, 2026 at 2:30 PM through VC/OAVM",
-   "Demat suspense account: 1 shareholder with 33 shares outstanding at end of year; voting rights frozen till claimed",
-   "Corporate Governance Compliance Certificate by KDSH & Associates LLP (dated May 25, 2026) notes non-compliance with Regulation 17(1)(b) but states compliance achieved after Independent Director appointment on May 08, 2025",
-   "Certificate of Non-Disqualification of Directors by KDSH & Associates LLP (dated May 25, 2026) confirms no director debarred/disqualified",
-   "Corporate Governance Report adopted by Board on May 28, 2026"
+   "96.72% shares dematerialized as on March 31, 2026",
+   "No GDRs/ADRs/Warrants/FCCBs/Employee Stock Options issued",
+   "No funds raised through preferential allotment or qualified institutional placement",
+   "No commodity hedging activities undertaken",
+   "No credit rating obtained in FY 2025-26",
+   "Internal auditor may report directly to audit committee",
+   "Independent Directors held one meeting on February 12, 2026 without non-independent directors",
+   "Quarterly/half-yearly/annual results published in Business Standard (English) and Hosa Digantha/Vijaya Vishwavani (Kannada)"
   ],
   "outlook": [
    {
-    "statement": "The IMF predicts Indian economy to grow 6.5% in 2026 and 2027; reduction in US tariffs on Indian goods from 50% to 10% and FTA with EU expected to boost textile exports. CAI estimates cotton pressing at 324 lakh bales for 2025-26 season. Government push in Union Budget 2026-27 to amplify sector's GDP contribution.",
+    "statement": "IMF projects global growth at 3.1% in 2026 and 3.2% in 2027; Indian economy to grow 6.5% in 2026 and 2027. Reduction in US tariffs on Indian goods from 50% to 10% and FTA with EU expected to boost textile exports. CAI estimates cotton pressing at 324 lakh bales for 2025-26 season. Government push in Union Budget 2026-27 to amplify textile sector's GDP contribution.",
     "period": "2026-27"
    },
    {
-    "statement": "Company developing products in yarn, fabric (woven and knit), garments of fibres other than cotton (sustainable), and technical textile products; progress steady but macro conditions remain uncertain.",
+    "statement": "Company developing products in yarn, fabric (woven and knit), garments from fibres other than cotton (sustainable). Efforts ongoing for technical textile products (yarn) with encouraging results, but progress steady due to macroeconomic conditions. Knitwear unit promoting products via e-commerce and social media. Solar unit fully operational since November 2025 after transformer repairs.",
     "period": "2026-27"
-   },
-   {
-    "statement": "Completion of the sale which was expected by February 06, 2026 has been postponed by six months on account of process delays.",
-    "period": "FY2026"
-   },
-   {
-    "statement": "The Management believes that the financial situation of its textile division will improve in the coming period. Further, the Scheme of merger of Suryoday One Energy Private Limited (engaged in the business of solar power generation) and restructuring of the reserves of the Company was approved and effected as at March 31, 2024 which is expected to improve Company's financial position in the future.",
-    "period": "future"
    },
    {
     "statement": "Completion of the sale of Knitwear Manufacturing Plant at Marihal, which was expected by February 06, 2026, has been postponed by six months on account of process delays.",
     "period": "FY2026-27"
    },
    {
-    "statement": "The Company is in the process of completing the sale transaction of assets held for sale which is expected to be concluded within twelve months from the date of these consolidated financial statements.",
+    "statement": "The Company is in the process of completing the sale transaction of assets held for sale which is expected to be concluded within twelve months from the date of these standalone financial statements.",
     "period": "FY2026-27"
+   },
+   {
+    "statement": "The Management believes that the financial situation of its textile division will improve in the coming period. Further, the Scheme of merger of Suryoday One Energy Private Limited (engaged in the business of solar power generation) and restructuring of the reserves of the Company was approved and effected as at March 31, 2024 which is expected to improve Company's financial position in the future.",
+    "period": "future"
+   },
+   {
+    "statement": "Sale of Knitwear Manufacturing Plant at Marihal expected to be concluded within twelve months from the date of consolidated financial statements, postponed by six months from February 06, 2026 due to process delays",
+    "period": "FY2026-27"
+   },
+   {
+    "statement": "Company is in the process of completing sale transaction for certain machineries at Gokak and land at Solapur, expected to be concluded within twelve months",
+    "period": "FY2026-27"
+   },
+   {
+    "statement": "As per forecast by India Meteorological Department, it is expected that the 2026 southwest monsoon seasonal (June to September) rainfall over the country, as a whole, is most likely to be below normal at (95-90% of Long Period Average (LPA)) on account of El Nino conditions. Quantitatively, the seasonal rainfall over the country as a whole is likely to be 92% of LPA with a model error of \u00b1 5%. The LPA of the seasonal rainfall over the country as a whole based on the period of 1971-2020 is 87 cm. The irrigation department could undertake water management on account of the expected rainfall. However, the company shall put all efforts to maximize the power generation through efficient management and adequate maintenance of the plant.",
+    "period": "2026 southwest monsoon season"
    }
   ],
   "orders_or_contracts": [
@@ -692,15 +715,15 @@
     "value_cr": 64.273
    },
    {
-    "statement": "On September 9, 2025, the Company entered into an agreement for the sale of its Knitwear Manufacturing Plant located at Bagalkot Road, Village Marihal, District Belagavi, Karnataka, for a total consideration of ` 1,950 lakhs, covering land, buildings and machinery. An advance of ` 950 lakhs has been received from the buyer.",
+    "statement": "On September 9, 2025, the Company entered into an agreement for the sale of its Knitwear Manufacturing Plant located at Bagalkot Road, Village Marihal, District Belagavi, Karnataka, for a total consideration of Rs 1,950 lakhs, covering land, buildings and machinery. An advance of Rs 950 lakhs has been received from the buyer.",
     "value_cr": 19.5
    },
    {
-    "statement": "Agreement for sale of Knitwear Manufacturing Plant at Bagalkot Road, Village Marihal, District Belagavi, Karnataka for a total consideration of Rs 1,950 lakhs covering land, buildings and machinery. An advance of Rs 950 lakhs has been received from the buyer.",
+    "statement": "Agreement for sale of Knitwear Manufacturing Plant at Marihal for total consideration of Rs 1,950 lakhs covering land, buildings and machinery; advance of Rs 950 lakhs received",
     "value_cr": 19.5
    },
    {
-    "statement": "Power Purchase Agreement for sale of power at contracted rate; revenue recognised net of cash discounts for each unit of electricity delivered.",
+    "statement": "Power Purchase Agreement for sale of power at contracted rate",
     "value_cr": null
    },
    {
@@ -718,54 +741,53 @@
    "Sales channel disruption",
    "Retaining existing talent pool and attracting new talent",
    "Regulatory risks: changes in taxation regime, government policies on textiles, pollution control, industrial relations, regulatory compliances",
-   "Cyber-attack threat: unauthorized access, misuse of sensitive information, disruption to operations",
-   "Middle East conflict impacting raw material prices and textile value chain",
-   "US reciprocal tariffs (16% to 50%) impacting textile exports",
-   "Reduced capacity utilisation leading to higher costs",
+   "Legal and regulatory complexity due to frequent changes and multiple authorities",
+   "Cyber-attack threats: unauthorized access, misuse of sensitive information, disruption to operations",
+   "Market risks, regulatory risks, human resource risks, commodity price risks",
    "economic conditions affecting demand/supply and price conditions in domestic and overseas markets",
    "changes in government regulations, tax laws and other statutes",
    "litigation and industrial relations",
    "Non-compliance with Board composition requirements under Regulation 17(1) of SEBI LODR",
    "Delay in filling vacancy of Independent Director",
+   "Exposed to risk fluctuations of cotton prices",
+   "Exposed to foreign exchange risk on account of import and export transactions",
    "Material uncertainty related to going concern due to net loss, negative net worth, current liabilities exceeding current assets, reduced operations of textile division and increased financial stress",
-   "Exposure to cotton price fluctuations",
-   "Foreign exchange risk on import and export transactions",
-   "Solar plant fire and breakdown incidents impacting generation capacity (15% to 50% during incidents)",
-   "Impairment risk for investment in subsidiary Gokak Power & Energy Limited (accumulated losses of Rs. 3,489.48 lakhs)",
-   "Impairment risk for Property, Plant and Equipment (carrying amount Rs. 19,802.38 lakhs)",
+   "Solar plant suffered fire and breakdown incidents impacting generation capacity between 15% to 50% during incidents",
    "material uncertainty exists that may cast a significant doubt about the Company's ability of meeting its liabilities existing at the date of balance sheet as and when they fall due within a period of one year from the balance sheet date",
-   "Title deeds of freehold land (4.91 lakhs) not in company name since 1992, under litigation due to disputed legal matters",
+   "Title deeds of freehold land (Rs 4.91 lakhs) not in company name since 1992, under litigation due to disputed legal matters",
    "Assets held for sale subject to shareholder approval under Section 180(1)(a) of Companies Act, 2013",
    "Concentration of credit risk limited due to large and unrelated customer base",
    "Estimation uncertainties in deferred tax assets, defined benefit obligations, useful life of PPE, and financial instruments",
-   "Solar power plant experienced five fire incidents (two major and three minor) in Q4 FY2025 affecting up to 20 MW of 40 MW capacity",
+   "Solar power plant experienced five fire incidents in Q4 FY2025 affecting up to 20 MW of 40 MW capacity",
    "Delay in creation and maintenance of required balance in Debt Service Reserve Account (DSRA) and delay in creation of Mortgage security per IREDA loan terms",
    "Negative net working capital, shareholders equity and average capital employed",
    "Unabsorbed depreciation and brought forward business losses of Rs 35,597.86 lakhs as on March 31, 2026",
    "Company has restricted recognition of deferred tax assets due to absence of virtual certainty of taxable income",
-   "The Company has incurred a net loss (including other comprehensive income) of Rs 3,607.73 lakhs for the year ended March 31, 2026 and its current liabilities exceed its current assets by Rs 5,226.00 lakhs as at March 31, 2026. The Company has also accumulated losses of Rs 26,477.74 lakhs and its net worth has been fully eroded as at March 31, 2026.",
-   "The textile division of the Company has been facing slowdown in business and financial difficulties in managing its working capital requirements and payment to certain creditors.",
-   "The continuity of the operations of the Company's textile segment is dependent upon the continued operational and financial support of Shapoorji Pallonji And Company Private Limited ('SPCPL').",
-   "During the year, the Company has received additional financial support from SPCPL Group companies in the form of perpetual loan aggregating to Rs 1600.00 lakhs.",
-   "The Company does not have any banking credit facilities as at March 31, 2026.",
-   "Due to decline in operations and heavy fixed costs, the Company is facing liquidity issues since past few years.",
-   "The Company is dependent upon the Parent and group entities for financial support.",
-   "The Company, during the last quarter of the year, suffered few fire incidents in the said solar power plant which has impacted the solar power revenue for the year ended March 31, 2026 as compared with expected revenue for the year from this segment.",
-   "On May 13, 2025, a severe lightning strike had coincided with a failure of the 110 kV grid supply, causing 25 MVA transformer, PTR-2, at the Company's solar power plant to fail.",
-   "On August 22, 2025, another power transformer of 25 MVA PTR-1 at the Company's solar power plant failed mainly because of the similar reasons as stated above.",
-   "Material uncertainty related to going concern",
+   "Material uncertainty related to going concern due to net loss, negative net worth, current liabilities exceeding current assets, accumulated losses, reduced operations of textile division and increased financial stress.",
+   "Liquidity issues since past few years; dependent upon Parent and group entities for financial support; no banking credit facilities as at March 31, 2026.",
+   "Fire and breakdown incidents at solar power plant impacting generation capacity (15% to 50% of actual capacity) during incidents before restoration.",
+   "Impairment indicators for Property, Plant and Equipment due to reduced turnover and financial condition.",
+   "Exposure to interest rate risk from borrowings at fixed and floating rates from Parent group entities and other lenders.",
+   "Currency risk is insignificant.",
+   "Material uncertainty related to going concern may have an adverse effect on the functioning of the Group",
    "Delays in repayment of principal and interest to a lender",
    "Cash losses in the current and immediately preceding financial year",
    "Material uncertainty relating to the capability of the Company for meeting liabilities existing at the date of balance sheet as and when they fall due within a period of one year from the balance sheet date",
-   "Audit trail feature not available throughout the year for one software used by the Holding Company for maintaining closing stock quantities of inventory, and one software used by both the Holding Company and the subsidiary for maintaining payroll records",
-   "Title deeds of freehold land (Rs 4.91 lakhs) not in company name since 1992; under litigation due to disputed legal matters",
-   "Assets held for sale subject to completion of sale transactions within 12 months",
-   "Shareholder approval required under Section 180(1)(a) for sale of Knitwear Manufacturing Plant",
-   "Process delays in completion of asset sale transactions",
-   "Credit risk on trade receivables (allowance for doubtful debts Rs 414.07 lakhs as at March 31, 2026)",
-   "Dependence on estimates for deferred tax assets, defined benefit obligations, useful life of PPE, and financial instruments",
-   "Delay in creation and maintenance of required balance in Debt Service Reserve Account (DSRA) and delay in creation of Mortgage security as per IREDA loan agreement terms",
-   "Unabsorbed depreciation and brought forward business losses of Rs 42,370.02 lakhs as on March 31, 2026 (previous year: Rs 37,002.21 lakhs) on which deferred tax assets have not been recognised due to absence of virtual certainty of taxable income",
+   "Accounting software for maintaining closing stock quantities of inventory did not have audit trail feature throughout the year",
+   "Accounting software for maintaining payroll records did not have audit trail feature throughout the year",
+   "Trade receivables include disputed credit impaired receivables of Rs 414.07 lakhs (March 31, 2026) and Rs 414.65 lakhs (March 31, 2025)",
+   "Assets held for sale may not be sold within expected timeline",
+   "Shareholder approval required for sale of Marihal plant under Section 180(1)(a) of Companies Act, 2013",
+   "Delay in creation and maintenance of required balance in Debt Service Reserve Account (DSRA) and delay in creation of Mortgage security as per IREDA loan terms",
+   "Unabsorbed depreciation and brought forward business losses of Rs 42,370.02 lakhs as on March 31, 2026",
+   "Company has not recognised deferred tax assets due to absence of virtual certainty of taxable income",
+   "The Group is exposed to market risk, credit risk and liquidity risk.",
+   "Due to decline in operations and heavy fixed costs, the Company is facing liquidity issues since past few years.",
+   "The Company is dependent upon the Parent and group entities for financial support.",
+   "The Company does not have any banking credit facilities as at March 31, 2026.",
+   "The textile division of the Group has been facing slowdown in business and financial difficulties in managing its working capital requirements and payment to certain creditors are overdue.",
+   "The continuity of the operations of the Group's textile segment is dependent upon the continued operational and financial support of Shapoorji Pallonji And Company Private Limited ('SPCPL') and its creditors.",
+   "During the last quarter of the previous year and during the first half of the current financial year, the Holding Company suffered few fire and lightning incidents and certain equipment failures in the said solar power plant which has impacted the solar power revenue as compared with expected revenue from this segment.",
    "Regulations",
    "Competition",
    "Business risk",
@@ -799,17 +821,17 @@
    },
    {
     "party": "Shapoorji Pallonji & Company Private Limited",
-    "nature": "Perpetual Loan (Instrument entirely equity in nature) obtained by way of novation from parent to meet obligations of subsidiary",
+    "nature": "Perpetual Loan (Instrument entirely equity in nature) obtained by way of novation from parent to meet obligations of subsidiary, subsequently converted into perpetual loan classified as instrument entirely equity in nature",
     "amount_cr": 52.9452
    },
    {
-    "party": "Shapoorji Pallonji and Company Private Limited (Holding Company)",
-    "nature": "ICD liabilities assumed via novation agreement; equity shareholder (73.56%)",
-    "amount_cr": null
+    "party": "Shapoorji Pallonji and Company Private Limited",
+    "nature": "Holding company; ICD liabilities assumed via novation agreement; ICDs receivable from subsidiary GPEL",
+    "amount_cr": 64.273
    },
    {
-    "party": "Gokak Power & Energy Limited (Subsidiary)",
-    "nature": "Unsecured loan at 11.50% per annum, repayable on demand; ICD receivable from novation agreement",
+    "party": "Gokak Power & Energy Limited",
+    "nature": "Subsidiary; Unsecured loan at 11.50% per annum, repayable on demand",
     "amount_cr": 52.9452
    },
    {
@@ -854,62 +876,77 @@
    },
    {
     "party": "Shapoorji Pallonji And Company Private Limited",
-    "nature": "Holding Company",
-    "amount_cr": 122.273
-   },
-   {
-    "party": "Shapoorji Pallonji Infrastructure Capital Company Private Limited",
-    "nature": "Fellow Subsidiary",
-    "amount_cr": 220.0
-   },
-   {
-    "party": "Evangelos Ventures Private Limited",
-    "nature": "Fellow Subsidiary",
-    "amount_cr": 27.2527
-   },
-   {
-    "party": "Sharus Steel Products Private Limited",
-    "nature": "Fellow Subsidiary",
-    "amount_cr": 10.5
-   },
-   {
-    "party": "Gokak Power & Energy Limited",
-    "nature": "Subsidiary",
-    "amount_cr": 52.9452
-   },
-   {
-    "party": "Shapoorji Pallonji Development Managers Private Limited",
-    "nature": "Fellow Subsidiary",
-    "amount_cr": 5.9592
-   },
-   {
-    "party": "The Gokak Falls Educational and Medical Trust",
-    "nature": "Trust",
-    "amount_cr": 0.1226
-   },
-   {
-    "party": "The Gokak Mills Charitable Trust",
-    "nature": "Trust",
-    "amount_cr": 0.2106
-   },
-   {
-    "party": "Shapoorji Pallonji and Company Private Limited",
-    "nature": "Holding company (73.56% equity holding)",
+    "nature": "Holding Company / Ultimate Holding Company",
     "amount_cr": null
    },
    {
     "party": "Shapoorji Pallonji Infrastructure Capital Company Private Limited",
-    "nature": "Issued 4,25,56,838 Redeemable Non-convertible Cumulative Preference Shares (Rs 4,255.68 lakhs)",
+    "nature": "Fellow Subsidiary / Group Company",
+    "amount_cr": null
+   },
+   {
+    "party": "Shapoorji Pallonji Development Managers Private Limited",
+    "nature": "Fellow Subsidiary / Group Company",
+    "amount_cr": null
+   },
+   {
+    "party": "Evangelos Ventures Private Limited",
+    "nature": "Group Company",
+    "amount_cr": null
+   },
+   {
+    "party": "Sharus Steel Products Private Limited",
+    "nature": "Group Company",
+    "amount_cr": null
+   },
+   {
+    "party": "Gokak Power & Energy Limited",
+    "nature": "Subsidiary",
+    "amount_cr": null
+   },
+   {
+    "party": "Forvol International Services Limited",
+    "nature": "Group Company",
+    "amount_cr": null
+   },
+   {
+    "party": "The Gokak Falls Educational and Medical Trust",
+    "nature": "Trust",
+    "amount_cr": null
+   },
+   {
+    "party": "The Gokak Mills Charitable Trust",
+    "nature": "Trust",
+    "amount_cr": null
+   },
+   {
+    "party": "Sterling & Wilsons Private Limited",
+    "nature": "Group Company",
+    "amount_cr": null
+   },
+   {
+    "party": "Forbes & Company Limited",
+    "nature": "Group Company",
+    "amount_cr": null
+   },
+   {
+    "party": "Shapoorji Pallonji and Company Private Limited",
+    "nature": "Holding company; holds 47,80,845 equity shares (73.56%)",
+    "amount_cr": null
+   },
+   {
+    "party": "Shapoorji Pallonji Infrastructure Capital Company Private Limited",
+    "nature": "Issued 4,25,56,838 Redeemable Non-convertible Cumulative Preference Shares",
     "amount_cr": 42.5568
    },
    {
     "party": "Shapoorji Pallonji and Company Private Limited (Holding Company)",
-    "nature": "Perpetual Loans, ICD taken, Services received, Guarantee commission, Corporate Guarantee",
+    "nature": "Perpetual Loans, ICD taken, Services received, Guarantee commission, Interest expense, Corporate Guarantee",
     "amount_cr": 132.177
    },
    {
     "party": "Shapoorji Pallonji Infrastructure Capital Company Private Limited (Fellow Subsidiary)",
-    "nature": "ICD, Other services received, Guarantee commission on Corporate Guarantee, Corporate Guarantee for IREDA loan",
+    "nature": "ICD, Services received, Guarantee commission, Corporate Guarantee for IREDA loan",
     "amount_cr": 75.2219
    },
    {
@@ -933,24 +970,74 @@
     "amount_cr": 10.5
    },
    {
-    "party": "Forvol International Services Limited (Fellow Subsidiary)",
-    "nature": "Services received",
-    "amount_cr": 0
-   },
-   {
-    "party": "Sterling & Wilsons Private Limited (Fellow Subsidiary)",
-    "nature": "No transactions reported",
-    "amount_cr": 0
-   },
-   {
-    "party": "Gokak Falls Education and medical Trust / The Gokak Mills Charitable Trust / Gokak Falls Education & Medical Trust (Trusts)",
-    "nature": "Sale of Goods & Services, Rent income, Amount recovered on behalf, Deposits payable",
+    "party": "Gokak Falls Education and medical Trust / The Gokak Mills Charitable Trust / Gokak Falls Education & Medical Trust",
+    "nature": "Rent income, Sale of Goods & Services, Deposits payable",
     "amount_cr": 0.8673
    },
    {
-    "party": "Key Management Personnel (Mr. Gautam Kumtakar, Mr. Vipan Kumar Sharma, Mr. Rakesh M. Nanwani, Directors)",
+    "party": "Key Management Personnel (Mr. Gautam Kumtakar, Mr. Vipan Kumar Sharma, Mr. Rakesh M. Nanwani)",
     "nature": "KMP Remuneration, Director's sitting fees",
     "amount_cr": 1.1801
+   },
+   {
+    "party": "Shapoorji Pallonji Infrastructure Capital Company Private Limited",
+    "nature": "Service Income / Interest Expense On ICD / Perpetual Loans / Unsecured Loans Payable / Preference shares issued / Corporate Guarantee / Amounts Recovered on Behalf / Receivables / Payables",
+    "amount_cr": null
+   },
+   {
+    "party": "Shapoorji Pallonji Energy (Gujarat) Private Limited",
+    "nature": "Interest Expense On ICD / Unsecured Loans Payable",
+    "amount_cr": null
+   },
+   {
+    "party": "Shapoorji Pallonji Development Managers Pvt Ltd",
+    "nature": "Interest Expense On ICD / Unsecured Loans Payable / Payables",
+    "amount_cr": null
+   },
+   {
+    "party": "Evangelos Ventures Private Limited",
+    "nature": "Perpetual Loan taken / Perpetual Loans",
+    "amount_cr": null
+   },
+   {
+    "party": "Shapoorji Pallonji and Company Pvt. Ltd.",
+    "nature": "Perpetual Loan taken / Perpetual Debentures / Payables",
+    "amount_cr": null
+   },
+   {
+    "party": "Sharus Steel Products Private Limited",
+    "nature": "Perpetual Loan taken / Perpetual Loans",
+    "amount_cr": null
+   },
+   {
+    "party": "The Gokak Falls Educational And Medical Trust",
+    "nature": "Service Income / Reimbursement of Expenditure / Security Deposits taken / Payables / Amounts Recovered on Behalf",
+    "amount_cr": null
+   },
+   {
+    "party": "The Gokak Mills Charitable Trust",
+    "nature": "Service Income / Security Deposits taken",
+    "amount_cr": null
+   },
+   {
+    "party": "Gokak Power & Energy Limited",
+    "nature": "Power purchase",
+    "amount_cr": null
+   },
+   {
+    "party": "Sterling & Wilsons Private Limited",
+    "nature": "Receivables",
+    "amount_cr": null
+   },
+   {
+    "party": "Forvol International Services Limited",
+    "nature": "Payables",
+    "amount_cr": null
+   },
+   {
+    "party": "Forbes & Company Limited",
+    "nature": "Payables",
+    "amount_cr": null
    },
    {
     "party": "Gokak Textiles Limited (Holding Company)",
@@ -959,7 +1046,7 @@
    },
    {
     "party": "Gokak Textiles Limited (Holding Company)",
-    "nature": "Novation agreement for unsecured loan",
+    "nature": "Novation agreement for unsecured loan of Rs. 6427.30 lakhs (principal Rs. 4069.00 lakhs) @ 11.50% P.A.",
     "amount_cr": 64.273
    },
    {
@@ -1064,7 +1151,7 @@
    },
    {
     "party": "Holding Company and its group companies",
-    "nature": "Inter corporate deposits (borrowings)",
+    "nature": "Inter corporate deposits (Borrowings)",
     "amount_cr": 62.51
    }
   ],
@@ -1072,117 +1159,142 @@
    {
     "lender_or_type": "Indian Renewable Energy Development Agency Limited (IREDA)",
     "amount_cr": 220,
-    "note": "Sanctioned loan up to Rs 220 Crores for solar unit refinancing during FY ended March 31, 2025; total disbursed Rs 175.66 Crores till date"
+    "note": "Solar unit refinanced with sanction of loan up to Rs 220 Crores during FY ended March 31, 2025. Total disbursed amount till date: Rs 175.66 Crores."
    },
    {
-    "lender_or_type": "Secured Loan Funds (Standalone)",
+    "lender_or_type": "Secured Loan Funds (standalone)",
     "amount_cr": 161.43,
     "note": "Decreased from Rs 177.68 Crores previous year due to term loan repayments"
    },
    {
-    "lender_or_type": "Unsecured Loan Funds (Standalone)",
+    "lender_or_type": "Unsecured Loan Funds (standalone)",
     "amount_cr": 65.65,
-    "note": "Increased from Rs 62.05 Crores previous year due to accrued interest payable"
+    "note": "Increased from Rs 62.05 Crores previous year mainly due to accrued interest payable"
    },
    {
-    "lender_or_type": "Perpetual Loan Funds (Standalone)",
+    "lender_or_type": "Perpetual Loan Funds (standalone)",
     "amount_cr": 160.03,
-    "note": "Increased from Rs 144.03 Crores previous year due to further perpetual loan taken during the year"
+    "note": "Increased from Rs 144.03 Crores previous year on account of further perpetual loan taken during the year"
    },
    {
-    "lender_or_type": "Shapoorji Pallonji And Company Private Limited",
+    "lender_or_type": "Shapoorji Pallonji and Company Private Limited",
     "amount_cr": 64.273,
-    "note": "Perpetual debt (instrument entirely equity in nature) @ 11.50% P.A."
+    "note": "Unsecured loan novated to Gokak Textiles Limited, converted to perpetual debt @ 11.50% P.A."
    },
    {
     "lender_or_type": "Indian Renewable Energy Development Agency Limited (IREDA)",
     "amount_cr": null,
-    "note": "Principal overdue Rs. 375.00 lakhs (up to 90 days), Interest overdue Rs. 256.43 lakhs (up to 60 days) as at reporting date; lender levying penal charges for security creation delays and non-maintenance of DSRA balance unpaid from May 2025"
+    "note": "Principal overdue Rs. 375.00 lakhs (up to 90 days), Interest overdue Rs. 256.43 lakhs (up to 60 days) as at reporting date; lender levying monthly penal charges for security creation delays and non-maintenance of DSRA balance unpaid from May 2025"
    },
    {
     "lender_or_type": "Shapoorji Pallonji & Company Private Limited",
     "amount_cr": 52.9452,
-    "note": "Perpetual Loan (Instrument entirely equity in nature) obtained by way of novation in prior years, converted from loan to subsidiary"
-   },
-   {
-    "lender_or_type": "Total Borrowings (Non-current + Current)",
-    "amount_cr": 278.3128,
-    "note": "As at March 31, 2026 (Non-current: Rs. 25,417.50 lakhs; Current: Rs. 2,413.78 lakhs)"
+    "note": "Perpetual Loan (Instrument entirely equity in nature) by way of novation"
    },
    {
     "lender_or_type": "Shapoorji Pallonji and Company Private Limited",
-    "amount_cr": null,
-    "note": "ICD liabilities assumed via novation agreement effective April 01, 2023; same terms as ICD between Company and GPEL"
+    "amount_cr": 64.273,
+    "note": "ICD liabilities assumed via novation agreement dated August 29, 2023 effective April 1, 2023; same terms as ICD between Company and GPEL"
+   },
+   {
+    "lender_or_type": "Gokak Power & Energy Limited",
+    "amount_cr": 52.9452,
+    "note": "Unsecured loan at 11.50% per annum, repayable on demand"
    },
    {
     "lender_or_type": "11% Redeemable Non-convertible Cumulative Preference Shares",
     "amount_cr": 51.2268,
-    "note": "Classified as financial liability per Ind AS 32/109; compulsorily redeemable at end of 10 years from allotment; issued to Shapoorji Pallonji Infrastructure Capital Company Private Limited as consideration for amalgamation of Suryoday One Energy Private Limited"
+    "note": "Non-current portion as at March 31, 2026; classified as financial liability per Ind AS 32/109"
    },
    {
     "lender_or_type": "Inter corporate deposit from Shapoorji Pallonji Development Managers Pvt. Ltd.",
     "amount_cr": 5.9592,
-    "note": "Unsecured, tenure 11 months, interest 26% per annum, repayable at end of tenure with principal; current portion"
+    "note": "Current portion; tenure 11 months, interest 26% p.a., repayable at end of tenure"
    },
    {
     "lender_or_type": "Inter corporate deposit from Shapoorji Pallonji Infrastructure Capital Company Pvt. Ltd.",
     "amount_cr": 59.6941,
-    "note": "Unsecured, tenure five years, interest 10.50% per annum, repayable at end of tenure with principal; non-current portion"
+    "note": "Non-current portion; tenure 5 years, interest 10.50% p.a., repayable at end of tenure"
    },
    {
     "lender_or_type": "Term Loan from Dr. Prabhakar Kore Co-Operative Society Limited",
     "amount_cr": 7.1429,
-    "note": "Secured against hypothecation charge over movable asset (14 acre 20 gunta at Marihal Village, Belagavi); tenure 7 years, interest 14% per annum; non-current Rs 5.7143 cr, current Rs 1.4286 cr"
+    "note": "Non-current 5.7143 Cr + Current 1.4286 Cr; tenure 7 years, interest 14% p.a., secured by hypothecation of movable asset at Marihal Village"
    },
    {
     "lender_or_type": "Term Loan from Indian Renewable Energy Development Agency Limited (IREDA)",
     "amount_cr": 154.2898,
-    "note": "Secured by first charge mortgage of 40MW Solar Plant and first charge hypothecation of all immovable/movable assets, current assets, bank accounts, project rights; corporate guarantee by Shapoorji Pallonji Infrastructure Capital Company Private Limited; tenure 14.5 years, interest 9.85% per annum with annual reset; sanctioned amount Rs 22,000 lakhs; non-current Rs 137.5398 cr, current Rs 16.75 cr"
+    "note": "Non-current 137.5398 Cr + Current 16.75 Cr; tenure 14.5 years, interest 9.85% p.a. with annual reset, secured by first charge mortgage of 40MW Solar Plant and corporate guarantee by Shapoorji Pallonji Infrastructure Capital Company Private Limited; sanctioned amount Rs 22,000 lakhs"
    },
    {
     "lender_or_type": "Perpetual Loan from Evangelous Ventures Private Limited",
     "amount_cr": 27.2527,
-    "note": "Classified as instrument entirely equity in nature; no maturity, repayment at sole discretion of company; interest non-cumulative up to 8% per annum at company's discretion; subordinate to all other debt"
+    "note": "Classified as instrument entirely equity in nature; no maturity, repayment at sole discretion, interest non-cumulative up to 8% p.a."
    },
    {
     "lender_or_type": "Perpetual Loan from Shapoorji Pallonji and Company Private Limited",
     "amount_cr": 58.0,
-    "note": "Classified as instrument entirely equity in nature; no maturity, repayment at sole discretion; interest non-cumulative up to 11.50% per annum at company's discretion; subordinate to all other debt; additional Rs 800 lakhs received during year"
+    "note": "Classified as instrument entirely equity in nature; no maturity, repayment at sole discretion, interest non-cumulative up to 11.50% p.a.; additional Rs 800 lakhs received during year"
    },
    {
     "lender_or_type": "Perpetual Loan from Shapoorji Pallonji and Company Private Limited (Novation)",
     "amount_cr": 64.273,
-    "note": "Classified as instrument entirely equity in nature; no maturity, repayment at sole discretion; interest non-cumulative up to 11.50% per annum at company's discretion; subordinate to all other debt; originated from ICDs transferred from subsidiary under novation agreement"
+    "note": "Classified as instrument entirely equity in nature; no maturity, repayment at sole discretion, interest non-cumulative up to 11.50% p.a."
    },
    {
     "lender_or_type": "Perpetual Loan from Sharus Steel Products Private Limited",
     "amount_cr": 10.5,
-    "note": "Classified as instrument entirely equity in nature; no maturity, repayment at sole discretion; interest non-cumulative up to 8% per annum at company's discretion; subordinate to all other debt; additional Rs 800 lakhs received during year"
+    "note": "Classified as instrument entirely equity in nature; no maturity, repayment at sole discretion, interest non-cumulative up to 8% p.a.; additional Rs 800 lakhs received during year"
    },
    {
     "lender_or_type": "7% Perpetual Cumulative Debentures",
     "amount_cr": 9.904,
-    "note": "23,58,10,000 fully paid-up debentures of face value Rs 10 each; perpetual tenor, coupon and redemption at sole discretion of company; classified as instrument entirely equity in nature; allotted as consideration for capital reduction under composite scheme of arrangement approved by NCLT"
+    "note": "23,58,10,000 debentures of face value Rs 10 each; perpetual tenor, coupon and redemption at sole discretion; classified as equity"
    },
    {
-    "lender_or_type": "Perpetual Loans (Instruments entirely equity in nature)",
-    "amount_cr": 169.9298,
-    "note": "Includes Shapoorji Pallonji And Company Private Limited Rs 122.273 cr, Evangelos Ventures Private Limited Rs 27.2527 cr, Sharus Steel Products Private Limited Rs 10.50 cr"
+    "lender_or_type": "Perpetual Loans (Instruments entirely equity in nature) - Shapoorji Pallonji And Company Private Limited",
+    "amount_cr": 122.273,
+    "note": "Outstanding as at March 31, 2026"
    },
    {
-    "lender_or_type": "11% Redeemable Non-convertible Cumulative Preference Shares",
+    "lender_or_type": "Perpetual Loans (Instruments entirely equity in nature) - Evangelos Ventures Private Limited",
+    "amount_cr": 27.2527,
+    "note": "Outstanding as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Perpetual Loans (Instruments entirely equity in nature) - Sharus Steel Products Private Limited",
+    "amount_cr": 10.5,
+    "note": "Outstanding as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Unsecured Loans - Shapoorji Pallonji Infrastructure Capital Company Private Limited",
+    "amount_cr": 59.6941,
+    "note": "Outstanding as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Unsecured Loans - Shapoorji Pallonji Development Managers Private Limited",
+    "amount_cr": 5.9592,
+    "note": "Outstanding as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "11% Redeemable Non-convertible Cumulative Preference Shares - Shapoorji Pallonji Infrastructure Capital Company Private Limited",
     "amount_cr": 51.2268,
-    "note": "Shapoorji Pallonji Infrastructure Capital Company Private Limited"
+    "note": "Outstanding as at March 31, 2026"
    },
    {
-    "lender_or_type": "Unsecured Loans (ICD Payable)",
+    "lender_or_type": "Corporate Guarantee by Shapoorji Pallonji Infrastructure Capital Company Private Limited for loan taken by the Company",
+    "amount_cr": 220,
+    "note": "Outstanding as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "ICD Payable to Fellow Subsidiaries",
     "amount_cr": 65.6534,
-    "note": "Shapoorji Pallonji Infrastructure Capital Company Private Limited Rs 59.6941 cr, Shapoorji Pallonji Development Managers Private Limited Rs 5.9592 cr"
+    "note": "Outstanding as at March 31, 2026"
    },
    {
-    "lender_or_type": "Corporate Guarantee",
-    "amount_cr": 220.0,
-    "note": "Shapoorji Pallonji Infrastructure Capital Company Private Limited (Guarantor)"
+    "lender_or_type": "Borrowings from IREDA (external borrowing with interest reset frequency of one year)",
+    "amount_cr": null,
+    "note": "All external borrowings carried fixed rate except borrowing from IREDA which has interest reset frequency of one year"
    },
    {
     "lender_or_type": "Long Term Borrowings (including current maturity)",
@@ -1197,37 +1309,72 @@
    {
     "lender_or_type": "11% Redeemable Non-convertible Cumulative Preference Shares",
     "amount_cr": 51.2268,
-    "note": "Classified as financial liability per Ind AS 32/109; consideration for amalgamation of Suryoday One Energy Private Limited approved by NCLT order dated April 24, 2024; cumulative dividends at 11% per annum; compulsorily redeemable at end of 10 years from allotment"
+    "note": "Classified as financial liability per Ind AS 32/109; issued as consideration for amalgamation of Suryoday One Energy Private Limited approved by NCLT order dated April 24, 2024; compulsorily redeemable at end of 10 years from allotment"
    },
    {
     "lender_or_type": "Shapoorji Pallonji Infrastructure Capital Company Pvt. Ltd. (ICD)",
     "amount_cr": 68.5643,
-    "note": "Tenure of five years, interest rate 10.50% to 11.50% per annum, repayable at end of tenure along with principal"
+    "note": "Tenure 5 years, interest 10.50%-11.50% p.a., repayable at end of tenure with principal"
    },
    {
     "lender_or_type": "Shapoorji Pallonji Energy (Gujarat) Pvt. Ltd. (ICD)",
     "amount_cr": 0.6983,
-    "note": "Tenure of five years, interest rate 10.50% to 11.50% per annum, repayable at end of tenure along with principal"
+    "note": "Tenure 5 years, interest 10.50%-11.50% p.a., repayable at end of tenure with principal"
    },
    {
     "lender_or_type": "Shapoorji Pallonji Development Managers Pvt. Ltd. (ICD)",
     "amount_cr": 5.9592,
-    "note": "Tenure of 11 months, interest rate 26% per annum, repayable at end of tenure along with principal"
+    "note": "Tenure 11 months, interest 26% p.a., repayable at end of tenure with principal"
    },
    {
     "lender_or_type": "Dr. Prabhakar Kore Co-Operative Society Limited (Term Loan)",
     "amount_cr": 7.1429,
-    "note": "Tenure of 7 years, interest rate 14% per annum, interest payable monthly, principal repayable in equal quarterly instalments; secured against hypothecation charge over movable asset having total area 14 acre 20 gunta at Marihal Village, Taluka and District Belagavi"
+    "note": "Tenure 7 years, interest 14% p.a., secured by hypothecation charge over movable asset at Marihal Village, Belagavi (14 acre 20 gunta)"
    },
    {
-    "lender_or_type": "Indian Renewable Energy Development Agency Limited (Term Loan)",
+    "lender_or_type": "Indian Renewable Energy Development Agency Limited (IREDA) (Term Loan)",
     "amount_cr": 154.2898,
-    "note": "Tenure of 14.5 years, interest rate 9.85% per annum with annual reset, interest payable monthly, principal repayable in equal quarterly instalments; secured by first charge mortgage of 40MW Solar Plant, first charge hypothecation of all immovable properties present and future, tangible/intangible movable assets, current assets, bank accounts, all rights/title/interest/benefits/claims of project agreement, and corporate guarantee by Shapoorji Pallonji Infrastructure Capital Company Private Limited for entire term; sanctioned for total amount of Rs 22,000 lakhs"
+    "note": "Tenure 14.5 years, interest 9.85% p.a. with annual reset, secured by first charge mortgage of 40MW Solar Plant and corporate guarantee by Shapoorji Pallonji Infrastructure Capital Company Private Limited; sanctioned amount Rs 22,000 lakhs"
    },
    {
-    "lender_or_type": "India Infradebt Limited (Term Loan)",
-    "amount_cr": 0,
-    "note": "Fully prepaid during year ended March 31, 2025 through term loan from other lender"
+    "lender_or_type": "Shapoorji Pallonji Infrastructure Capital Company Private Limited",
+    "amount_cr": 68.5644,
+    "note": "Unsecured Loans Payable"
+   },
+   {
+    "lender_or_type": "Shapoorji Pallonji Development Managers Pvt Ltd",
+    "amount_cr": 5.9592,
+    "note": "Unsecured Loans Payable"
+   },
+   {
+    "lender_or_type": "Shapoorji Pallonji Energy (Gujarat) P Ltd",
+    "amount_cr": 0.6983,
+    "note": "ICD"
+   },
+   {
+    "lender_or_type": "Shapoorji Pallonji Infrastructure Capital Company Private Limited",
+    "amount_cr": 51.2268,
+    "note": "Preference shares issued"
+   },
+   {
+    "lender_or_type": "Shapoorji Pallonji & Company Private Limited",
+    "amount_cr": 122.273,
+    "note": "Perpetual Loans (Reclassified to Instruments entirely equity in nature)"
+   },
+   {
+    "lender_or_type": "Evangelos Ventures Private Limited",
+    "amount_cr": 28.0527,
+    "note": "Perpetual Loans (Reclassified to Instruments entirely equity in nature)"
+   },
+   {
+    "lender_or_type": "Sharus Steel Products Private Limited",
+    "amount_cr": 10.5,
+    "note": "Perpetual Loans (Reclassified to Instruments entirely equity in nature)"
+   },
+   {
+    "lender_or_type": "Total Borrowings",
+    "amount_cr": 287.8813,
+    "note": "As at March 31, 2026"
    },
    {
     "lender_or_type": "Gokak Textiles Limited (Holding Company) - Novated unsecured loan",
@@ -1271,22 +1418,29 @@
    }
   ],
   "litigation": [
-   "Forbes Technosys Limited (where Mr. Vinod Bhandawat holds directorship) is under CIRP (Corporate Insolvency Resolution Process)",
-   "Pending litigations disclosed in Note 44 of standalone financial statements (impact on financial position disclosed)",
-   "Entry Tax dispute pending at High Court of Karnataka, Bangalore for period October 2004 to March 2007 (Rs. 114.58 lakhs)",
-   "Property Tax dispute pending at High Court of Karnataka, Bangalore for FY 2022-23 and FY 2023-24 (Rs. 131.94 lakhs)",
-   "Title deeds of land held in name of erstwhile Gokak Patel Volkart Limited, transfer under litigation due to disputed legal matters",
-   "Title deeds of freehold land (4.91 lakhs) held in name of erstwhile Gokak Patel Volkart Limited, under litigation due to disputed legal matters",
-   "Excise duty Demand - disputed",
-   "Entry-tax - Rs 114.58 lakhs disputed",
-   "Service Tax and Penalty - disputed",
-   "Labour matters in dispute - Rs 85.36 lakhs",
-   "Employee State Insurance - Rs 4.37 lakhs",
-   "Demand for increased lease rent - Rs 9,858.98 lakhs (disputed in High court of Karnataka)",
-   "Property tax demand of Rs 131.94 lakhs from Kunnur Town Municipal Office contested in High Court of Karnataka, stay granted on April 24, 2024",
-   "The Consolidated financial statements disclose the impact of pending litigations on the consolidated financial position of the group (Refer Note 44 of the consolidated financial statements.)",
-   "Title deeds of freehold land (Rs 4.91 lakhs) held in name of erstwhile Gokak Patel Volkart Limited; under litigation due to disputed legal matters since 1992",
+   "Forbes Technosys Limited (where director Mr. Vinod Bhandawat holds directorship) is under CIRP (Corporate Insolvency Resolution Process)",
+   "Pending litigations disclosed in Note 44 of standalone financial statements",
+   "Title deeds of land (Gross cost and carrying amount Rs. 4.91 lakhs) held in the name of erstwhile Gokak Patel Volkart Limited, not transferred to Company name due to litigation",
+   "The Karnataka Special Tax on Entry of Certain Goods Act, 2004 - Entry Tax dispute pending at High Court of Karnataka, Bangalore for period October 2004 to March 2007 (Rs. 114.58 lakhs)",
+   "The Karnataka Stamps Act, 1957 - Property Tax dispute pending at High Court of Karnataka, Bangalore for period F.Y. 2022-2023 and F.Y. 2023-2024 (Rs. 131.94 lakhs)",
+   "Title deeds of freehold land (Rs 4.91 lakhs) held in name of erstwhile Gokak Patel Volkart Limited, under litigation due to disputed legal matters since 1992",
+   "Excise duty Demand (previous year Rs. 110.38 lakhs) - no demand as at March 31, 2026",
+   "Entry-tax demand of Rs. 114.58 lakhs (disputed)",
+   "Service Tax and Penalty (previous year Rs. 63.72 lakhs) - no demand as at March 31, 2026",
+   "Labour matters in dispute of Rs. 85.36 lakhs",
+   "Employee State Insurance of Rs. 4.37 lakhs",
+   "Demand for increased lease rent of Rs. 9,858.98 lakhs (disputed in High Court of Karnataka on grounds of inappropriate calculation and retrospective effect)",
+   "Property tax demand of Rs. 131.94 lakhs from Kunnur Town Municipal Office for FY 2022-23 and 2023-24 (contested in High Court of Karnataka, stay granted on April 24, 2024; provision carried in books for full amount)",
+   "Consolidated financial statements disclose the impact of pending litigations on the consolidated financial position of the group (Refer Note 44 of the consolidated financial statements.)",
+   "Claims against the Company not acknowledged as debt: Taxes in dispute (Excise duty Demand, Entry-tax, Service Tax and Penalty), Labour matters (Labour matters in dispute, Employee State Insurance), Other (Demand for increased lease rent).",
+   "On December 12, 2023, the Company received a property tax demand, including interest, amounting to Rs 131.94 lakhs from the Kunnur Town Municipal Office. This demand pertained to the financial years 2022\u201323 and 2023\u201324. The Group contested the applicability of the tax in the High Court of Karnataka, which, vide its order dated April 24, 2024, stayed the enforcement of the demand and granted time to the Municipal Office to file its objections.",
+   "The Group is subject to legal proceedings and claims which arise in the ordinary course of business.",
    "The Company did not have any pending litigations which could impact its financial position as at March 31, 2026.",
+   "no proceedings have been initiated during the year or are pending against the Company for holding any benami property under the Benami Transactions (Prohibition) Act, 1988",
+   "no fraud by the Company or any fraud on the Company has been noticed or reported during the year",
+   "no report under sub-section (12) of section 143 of the Companies Act in Form ADT-4 was filed with the Central Government during the year or upto the date of our report",
+   "no whistle blower complaints were received by the Company during the year",
+   "the Company has not entered into non-cash transactions with directors or persons connected with him",
    "No proceeding has been initiated or pending against the Company for holding any Benami property."
   ],
   "capex_plans": [
@@ -1299,20 +1453,37 @@
     "item": "Projects in Progress (Capital Work-in-Progress)",
     "amount_cr": 0.6988,
     "timeline": "Less than 1 year as at March 31, 2026"
+   },
+   {
+    "item": "Total capital expenditure",
+    "amount_cr": 1.0438,
+    "timeline": "Year ended March 31, 2026"
    }
   ],
   "contingent_liabilities": [
    {
-    "nature": "Entry Tax dispute under The Karnataka Special Tax on Entry of Certain Goods Act, 2004",
+    "nature": "The Karnataka Special Tax on Entry of Certain Goods Act, 2004 - Entry Tax dispute pending at High Court of Karnataka, Bangalore for period October 2004 to March 2007",
     "amount_cr": 1.1458
    },
    {
-    "nature": "Property Tax dispute under The Karnataka Stamps Act, 1957",
+    "nature": "The Karnataka Stamps Act, 1957 - Property Tax dispute pending at High Court of Karnataka, Bangalore for period F.Y. 2022-2023 and F.Y. 2023-2024",
     "amount_cr": 1.3194
    },
    {
-    "nature": "Title deeds of land (Gross cost and carrying amount Rs. 4.91 lakhs) held in name of erstwhile Gokak Patel Volkart Limited, transfer under litigation",
-    "amount_cr": 0.0491
+    "nature": "Taxes in dispute: Entry-tax",
+    "amount_cr": 1.1458
+   },
+   {
+    "nature": "Labour matters in dispute",
+    "amount_cr": 0.8536
+   },
+   {
+    "nature": "Employee State Insurance",
+    "amount_cr": 0.0437
+   },
+   {
+    "nature": "Demand for increased lease rent (disputed in High Court of Karnataka)",
+    "amount_cr": 98.5898
    },
    {
     "nature": "Excise duty Demand",
@@ -1325,14 +1496,6 @@
    {
     "nature": "Service Tax and Penalty",
     "amount_cr": 0
-   },
-   {
-    "nature": "Labour matters in dispute",
-    "amount_cr": 0.8536
-   },
-   {
-    "nature": "Employee State Insurance",
-    "amount_cr": 0.0437
    },
    {
     "nature": "Demand for increased lease rent",

@@ -6,31 +6,29 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 381991,
  "chunks": 10,
- "chunks_ok": 9,
+ "chunks_ok": 10,
  "facts": {
   "business": {
    "description": "Dhampure Speciality Sugars Limited is incorporated under the Companies Act, 1956 having registered office at Village-Pallawala, Tehsil-Dhampur, Bijnor, Uttar Pradesh-246761. The Company is listed on BSE Limited (BSE).",
    "value_chain_position": "manufacturer",
    "end_markets": [
     "Sugar Industry",
+    "Branded food",
     "FMCG",
+    "Ethanol blending programme",
     "Sugar & Jaggery industry"
    ],
-   "plants": [
-    {
-     "location": "Village Pallawala, Tehsil Dhampur, Bijnor, Uttar Pradesh-246761",
-     "capacity": ""
-    },
-    {
-     "location": "Village Pallawala, Uttar Pradesh, India",
-     "capacity": ""
-    },
-    {
-     "location": "Village Pallawala, Tehsil Dhampur, Bijnor, Uttar Pradesh- 246761",
-     "capacity": ""
-    }
-   ],
    "products": [
+    {
+     "name": "Sugar and allied products (raw sugar, refined sugar, gur/jaggery, khandsari)",
+     "share_of_revenue_pct": null,
+     "note": "Principal reportable activity contributing majority of standalone turnover"
+    },
+    {
+     "name": "FMCG products (organic groceries, snacks, syrups, mocktail and drink mixes, dessert/mithai products)",
+     "share_of_revenue_pct": null,
+     "note": "Housed under subsidiaries, smaller but faster-growing contributor to consolidated revenue"
+    },
     {
      "name": "Jaggery and other by-products produced from processing of sugar cane",
      "share_of_revenue_pct": null,
@@ -70,19 +68,22 @@
      "name": "Jaggery and other by-products",
      "share_of_revenue_pct": null,
      "note": "produced from processing of sugar cane"
+    },
+    {
+     "name": "Jaggery & Sugar and allied products",
+     "share_of_revenue_pct": null,
+     "note": "Operates in one reportable business segment: Manufacturing and trading of Jaggery & Sugar and allied activities"
     }
    ],
-   "raw_materials": [
-    "Raw material",
-    "process chemicals",
-    "stores and packing material",
-    "Cane",
-    "sugar cane",
-    "Raw material, process chemicals, stores and packing material",
-    "Sugarcane (implied by sugar & jaggery industry)",
-    "Stores and spares (consumption reported as zero)"
-   ],
    "geographies": [
+    {
+     "name": "India (domestic)",
+     "share_pct": null
+    },
+    {
+     "name": "Export markets (EU and US quota volumes mentioned)",
+     "share_pct": null
+    },
     {
      "name": "Domestic",
      "share_pct": null
@@ -94,9 +95,46 @@
     {
      "name": "India",
      "share_pct": null
+    },
+    {
+     "name": "Foreign markets (exports)",
+     "share_pct": null
     }
    ],
+   "plants": [
+    {
+     "location": "Village Pallawala, Tehsil Dhampur, Bijnor, Uttar Pradesh",
+     "capacity": ""
+    },
+    {
+     "location": "Village Pallawala, Tehsil Dhampur, Bijnor, Uttar Pradesh-246761",
+     "capacity": ""
+    },
+    {
+     "location": "Village Pallawala, Uttar Pradesh, India",
+     "capacity": ""
+    }
+   ],
+   "raw_materials": [
+    "Sugarcane",
+    "Cane derivatives",
+    "B-heavy molasses",
+    "Surplus and damaged foodgrains",
+    "Maize",
+    "Sugar cane",
+    "Raw material",
+    "Process chemicals",
+    "Stores and packing material",
+    "Cane",
+    "Raw material, process chemicals, stores and packing material",
+    "Cane (implied by cane price risk mention)"
+   ],
+   "brands_or_certifications": [
+    "Dhampur Green",
+    "Sugarindia"
+   ],
    "customers": [
+    "External customers",
     "External customers (trade receivables derived from external customers)",
     "Jaggery sales mostly on cash basis"
    ]
@@ -111,12 +149,12 @@
     "period": "ongoing"
    },
    {
-    "statement": "Sugar & Jaggery industry being cyclical in nature, realizations get adversely affected during downturn. Higher cane price or higher production than demand ultimately affect profitability. The Company has mitigated this risk by well integrated business model by diversifying into various FMCG Products.",
-    "period": "Ongoing"
+    "statement": "Management expects the growth momentum seen in FY2025-26 to continue, supported by the Company's speciality and branded product strategy, an increasingly efficient working-capital cycle, and the planned capital infusion through the promoter warrant issue. The Board will continue to evaluate opportunities to expand capacity, deepen distribution for the FMCG portfolio, and diversify the product mix toward higher-margin, value-added offerings, while remaining watchful of Agri-commodity price cycles and regulatory developments affecting the sugar industry.",
+    "period": "FY2026-27 and beyond"
    },
    {
-    "statement": "The Group will assess the impact of the Code on Social Security, 2020 when it comes into effect and will record any related impact in the period the Code becomes effective.",
-    "period": "Future"
+    "statement": "Actual results could differ materially from those expressed or implied, depending on cane and commodity price movements, changes in government policy and regulation, competitive conditions, and other economic, business and market factors.",
+    "period": "forward-looking"
    }
   ],
   "subsidiaries": [
@@ -134,6 +172,21 @@
     "name": "Nostalgic Foods Retail Private Limited",
     "holding_pct": 100,
     "business": ""
+   },
+   {
+    "name": "Dhampur Green Private Limited",
+    "holding_pct": 100,
+    "business": "FMCG - mocktails and drink mixes, snacks, syrups and toppings, organic groceries, gur mithai and desserts, baking products and mouth fresheners"
+   },
+   {
+    "name": "Sun Burst Services Private Limited",
+    "holding_pct": 100,
+    "business": "FMCG - mocktails and drink mixes, snacks, syrups and toppings, organic groceries, gur mithai and desserts, baking products and mouth fresheners"
+   },
+   {
+    "name": "Nostalgic Foods Retail Private Limited",
+    "holding_pct": 100,
+    "business": "FMCG - mocktails and drink mixes, snacks, syrups and toppings, organic groceries, gur mithai and desserts, baking products and mouth fresheners"
    },
    {
     "name": "Nostalgic Foods Retail Private Limited",
@@ -187,8 +240,8 @@
    },
    {
     "name": "Nostalgic Foods Retail Private Limited",
-    "holding_pct": null,
-    "business": "Subsidiary Company"
+    "holding_pct": 100,
+    "business": "Wholly owned Subsidiary"
    }
   ],
   "related_party": [
@@ -198,83 +251,78 @@
     "amount_cr": null
    },
    {
+    "party": "Related Parties",
+    "nature": "transactions entered into with Related Parties as defined Regulation 23 of SEBI (Listing Obligation and Disclosure Requirements) Regulation, 2015 during the financial year were in the ordinary course of business and on an arm's length pricing basis",
+    "amount_cr": null
+   },
+   {
     "party": "Dhampur Green Private Limited",
     "nature": "Advances Given",
     "amount_cr": 0.0075
    },
    {
     "party": "Sun Burst Service Private Limited",
-    "nature": "Advances Given Repaid / Advances Taken",
-    "amount_cr": 1.3755
+    "nature": "Advances Given Repaid: Rs 65.00 lakh (2025), Advances Taken: Rs 13.69 lakh (2026) and Rs 137.55 lakh (2025), Advances Payable: Rs 151.24 lakh (2026) and Rs 137.55 lakh (2025)",
+    "amount_cr": null
    },
    {
-    "party": "Nostalgic Foods Retails Pvt Ltd",
-    "nature": "Advances Taken",
-    "amount_cr": 0.2
-   },
-   {
-    "party": "Mr. Shrey Gupta",
-    "nature": "Remuneration to Directors, KMP and their Relatives",
-    "amount_cr": 0.3771
-   },
-   {
-    "party": "Mr. Aneesh Jain",
-    "nature": "Remuneration to Directors, KMP and their Relatives",
-    "amount_cr": 0.027
-   },
-   {
-    "party": "Mr. Ghanshyam Tiwari",
-    "nature": "Remuneration to Directors, KMP and their Relatives",
-    "amount_cr": 0.1494
-   },
-   {
-    "party": "Mr. Shyam Sharma",
-    "nature": "Remuneration to Directors, KMP and their Relatives",
-    "amount_cr": 0.0129
+    "party": "Nostalgic Foods Retails Pvt Ltd / Nostalgic Foods Retail Private Limited",
+    "nature": "Advances Taken: Rs 20.00 lakh (2026) and Rs 5.00 lakh (2025), Advances Payable: Rs 25.00 lakh (2026) and Rs 5.00 lakh (2025), Advances from Customers: Rs 6.47 lakh (2026) and Rs 7.13 lakh (2025)",
+    "amount_cr": null
    },
    {
     "party": "Dhampur Green Private Limited",
-    "nature": "Advance Receivables",
-    "amount_cr": 0.0239
-   },
-   {
-    "party": "Sun Burst Service Private Limited",
-    "nature": "Advances Payable",
-    "amount_cr": 1.5124
-   },
-   {
-    "party": "Nostalgic Foods Retail Private Limited",
-    "nature": "Advances Payable / Advances from Customers",
-    "amount_cr": 0.3147
+    "nature": "Advance Receivables: Rs 2.39 lakh (2026) and Rs 1.64 lakh (2025)",
+    "amount_cr": null
    },
    {
     "party": "Mr. Shrey Gupta",
-    "nature": "Remuneration to Relatives of Key Management Personnel",
+    "nature": "Remuneration to Directors, KMP and their Relatives: Rs 37.71 lakh (2026) and Rs 24.00 lakh (2025)",
+    "amount_cr": null
+   },
+   {
+    "party": "Mr. Aneesh Jain",
+    "nature": "Remuneration to Directors, KMP and their Relatives: Rs 2.70 lakh (2026) and Rs 5.32 lakh (2025)",
+    "amount_cr": null
+   },
+   {
+    "party": "Mr. Ghanshyam Tiwari",
+    "nature": "Remuneration to Directors, KMP and their Relatives: Rs 14.94 lakh (2026) and Rs 13.47 lakh (2025)",
+    "amount_cr": null
+   },
+   {
+    "party": "Mr. Shyam Sharma",
+    "nature": "Remuneration to Directors, KMP and their Relatives: Rs 1.29 lakh (2026) and nil (2025)",
+    "amount_cr": null
+   },
+   {
+    "party": "Mr. Shrey Gupta",
+    "nature": "Relative of KMP",
     "amount_cr": 0.3771
    },
    {
     "party": "Mr. Aneesh Jain",
-    "nature": "Remuneration to Key Management Personnel (Company Secretary)",
+    "nature": "Company Secretary (KMP)",
     "amount_cr": 0.027
    },
    {
     "party": "Mr. Ghanshyam Tiwari",
-    "nature": "Remuneration to Key Management Personnel (Chief Financial Officer)",
+    "nature": "Chief Financial Officer (KMP)",
     "amount_cr": 0.1494
    },
    {
     "party": "Mr. Shyam Sharma",
-    "nature": "Remuneration to Key Management Personnel (Company Secretary)",
+    "nature": "Company Secretary (KMP)",
     "amount_cr": 0.0129
    }
   ],
   "auditor": {
    "name": "M/s JLN US & Co. LLP, Chartered Accountant (Regd No. 101543W)",
-   "opinion": "There has been no qualification, reservation, adverse remark or disclaimer given by the Auditors in their Report. During the year under review, the Auditors had not reported any matter under Section 143(12) of the Act.",
+   "opinion": "There has been no qualification, reservation, adverse remark or disclaimer given by the Auditors in their Report.",
    "qualifications_or_emphasis": [
+    "There was no qualification or modified opinion in the Independent Auditors' Report on Audited Financial Statements (Standalone & Consolidated) for the year ended March 31, 2026.",
     "Audit trail feature is not enabled at database level and also for certain changes that can be made using certain privileged/administrative access rights.",
     "Search proceedings under the provisions of the Income-tax Act, 1961 were conducted by the DDIT(Inv.) 4(4), Income-tax Department, New Delhi (D.O.S. 29 October 2025). The proceeding in this regard is under process and as at the date of approval of these financial statements, no demand, adjustment, or financial implication has arisen against the Company pursuant to the aforesaid proceedings.",
-    "Audit trail feature not enabled at database level and for certain changes using privileged/administrative access rights in accounting software",
     "Our aforesaid report under Section 143(3)(i) of the Act on the adequacy and operating effectiveness of the internal financial controls with reference to consolidated financial statements in so far as it relates to 3 subsidiary companies, which are companies incorporated in India, is based solely on the corresponding reports of the auditors of such companies incorporated in India."
    ]
   },
@@ -282,12 +330,18 @@
    "director_changes": [
     "Mr. Mohd. Arshad Suhail Siddiqui, Independent Non-Executive Director (DIN: 06675362) and Mr. Ajay Goyal (Independent Non-Executive Director) (DIN: 02323366) were independent Directors of the Company during the financial year 2025\u201326.",
     "Mrs. Praveen Singh is liable to retire by rotation and, being eligible, offers herself for re-appointment.",
+    "Aneesh Jain \u2013 Company Secretary & Compliance Officer (up to 13 January 2026)",
+    "Shyam Sharma \u2013 Company Secretary & Compliance Officer (from 14 January 2026 to 31 March 2026)",
     "Re-appointment of Mr. Ajay Goyal (DIN: 02323366) as Non-Executive Independent Director (AGM 2024-25)",
-    "Re-appointment of Mr. Mohd Arshad Suhail Siddiqui (DIN: 06675362) as Non-Executive Independent Director (AGM 2023-24)",
-    "Re-appointment of Mr. Sorabh Gupta (DIN: 00227776) as Managing Director (AGM 2022-23)"
+    "Re-appointment of Mr. Mohd Arshad Suhail Siddiqui (DIN: 06675362) as Non-executive Independent Director (AGM 2023-24)",
+    "Reappointment of Mr. Sorabh Gupta (DIN: 00227776) as Managing Director (AGM 2022-23)",
+    "Addition of Object Clause of Memorandum of Association (AGM 2022-23)",
+    "Adoption of Memorandum of Association as per Companies Act, 2013 (AGM 2022-23)",
+    "Adoption of Articles of Association as per Companies Act, 2013 (AGM 2022-23)",
+    "Issue of 8,80,000 Convertible Warrants on preferential basis to Promoter and Promoter Group (EGM 2025-26)"
    ],
    "auditor_change": "M/s JLN US & Co. LLP, Chartered Accountant (Regd No. 101543W) was re-appointed as Statutory Auditors of the Company at the 30th Annual General Meeting and shall continue to be Statutory Auditors of the Company till the conclusion of 35th Annual General Meeting to be held for the FY 2026-27.",
-   "promoter_holding_pct": 60.27,
+   "promoter_holding_pct": 60.3,
    "top_shareholders": [
     {
      "name": "Promoters & Promoter Group",
@@ -338,10 +392,9 @@
    "Income tax demand for Assessment year 2008-09, 2012-13 and 2024-25 of Rs. 5,09,160, Rs.24,65,468 and Rs.17,64/- respectively are yet to be deposit or to adjust with Income Tax Refund receivable from the income tax department",
    "Demand of Central Excise Duty of Rs. 52.40 Lakh (including interest of Rs. 15.22 Lakh) for the period from F.Y. 2007-08 to 2014-15. The Matter is pending with the Customs, Excise & Service Tax Appellate Tribunal, New Delhi.",
    "Search proceedings under the provisions of the Income-tax Act, 1961 were conducted by the DDIT(Inv.) 4(4), Income-tax Department, New Delhi (D.O.S. 29 October 2025). The proceeding in this regard is under process and as at the date of approval of these financial statements, no demand, adjustment, or financial implication has arisen against the Company pursuant to the aforesaid proceedings.",
-   "Sales tax assessment to earlier years in progress",
-   "Search proceedings under Income-tax Act, 1961 conducted by DDIT(Inv.) 4(4), New Delhi (D.O.S. 29 October 2025) - proceeding under process",
    "Sales tax assessment to earlier years are in progress",
-   "Search proceedings under Income-tax Act, 1961 conducted by DDIT(Inv.) 4(4), Income-tax Department, New Delhi (D.O.S. 29 October 2025); proceeding under process"
+   "Search proceedings under Income-tax Act, 1961 conducted by DDIT(Inv.) 4(4), Income-tax Department, New Delhi (D.O.S. 29 October 2025) - proceeding under process",
+   "Income tax search proceedings conducted by DDIT(Inv.) 4(4), New Delhi (D.O.S. 29 October 2025) - proceeding under process"
   ],
   "people": {
    "key_management": [
@@ -358,16 +411,24 @@
      "role": "Company Secretary"
     },
     {
-     "name": "Mr. Sorabh Gupta",
-     "role": "Managing Director & Chairman"
-    },
-    {
      "name": "Sorabh Gupta",
      "role": "Managing Director"
     },
     {
+     "name": "Ghanshyam Tiwari",
+     "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Shyam Sharma",
+     "role": "Company Secretary & Compliance Officer"
+    },
+    {
      "name": "Praveen Singh",
      "role": "Director"
+    },
+    {
+     "name": "Mr. Sorabh Gupta",
+     "role": "Managing Director & Chairman"
     },
     {
      "name": "Mohd Arshad Suhail Siddiqui",
@@ -400,12 +461,9 @@
     {
      "name": "Shyam Sharma",
      "role": "Company Secretary (M. No: 78521)"
-    },
-    {
-     "name": "Ghanshyam Tiwari",
-     "role": "Chief Financial Officer"
     }
-   ]
+   ],
+   "employees": 62
   },
   "dividend_per_share": 0,
   "other_notable": [
@@ -413,31 +471,52 @@
    "Section 148(1) of the Companies Act, 2013 with respect to maintenance of Cost records is not applicable to your Company.",
    "The Company is not falling under the Section 135 of the Companies Act. So, the applicability of Corporate Social Responsibility is not applicable on the Company.",
    "During the year under review, the Company had not received any complaint on sexual harassment and no complaint was pending as on 31st March, 2026.",
+   "As on 31st March 2026, 97.97% of the total shareholding of the Company, representing 85,54,100 equity shares, was held in dematerialized form.",
    "Neither was the Company required to, nor has the Company transferred any amount to the Investor Education & Protection Fund (IEPF) and no amount is lying in Unpaid Dividend A/c of the Company.",
    "During the year under review, none of the Auditors of the Company have reported any fraud as specified under Section 143(12) of the Act.",
    "During the period under review, Company has duly complied with the applicable provisions of Maternity Benefit Act, 1961 pertaining to the requirements regarding maternity leave, benefits and other relate entitlements for eligible women employees.",
-   "As on 31st March 2026, 97.97% of the total shareholding of the Company, representing 85,54,100 equity shares, was held in dematerialized form.",
-   "During the financial year 2025\u201326, there was a change in the share capital of the Company pursuant to the conversion of 4,00,000 warrants into equity shares, resulting in an increase in the paid-up equity share capital. Accordingly, the paid-up equity share capital of the Company increased from \u20b98,33,12,000 (83,31,200 equity shares of \u20b910/- each) to \u20b98,73,12,000 (87,31,200 equity shares of \u20b910/- each). Further, during the year, the Company issued 8,80,000 (Eight Lakh Eighty Thousand) Convertible Warrants on a preferential basis to the Promoter and Promoter Group pursuant to the Special Resolution passed by the Members at the Extra-Ordinary General Meeting held on 18 March 2026.",
-   "During the year under review, the total export sales of the Company was Rs. 16.99 Lakhs as against Rs. 150.90 Lakhs in the previous year.",
-   "Mr. Shyam Sharma was appointed as the Company Secretary of the Company with effect from 10 February 2026. Further, Mr. Aneesh Jain resigned from his position with effect from 13 January 2026.",
-   "The Secretarial Auditor observed: 'All material events and information were disclosed in a timely manner, except for the publication of financial results in newspapers, which are required to be published within 48 hours from the conclusion of the Board Meeting.'",
-   "The Secretarial Auditor observed: 'Based on the documents presented by the company before us, it is found that the company has not received the Internal Audit Report till the date of this report for the Financial Year ended under the Review.'",
+   "All material events and information were disclosed in a timely manner, except for the publication of financial results in newspapers, which are required to be published within 48 hours from the conclusion of the Board Meeting.",
+   "Based on the documents presented by the company before us, it is found that the company has not received the Internal Audit Report till the date of this report for the Financial Year ended under the Review.",
+   "Secretarial Audit conducted by Uma Verma & Associates for FY2025-26",
+   "Non-compliance with Section 179(3)(g) of Companies Act, 2013 - Form MGT-14 not filed for approval of financial statements and Board's Report",
+   "Foreign Exchange Earnings: \u20b916.99 lakhs in FY2025-26 (\u20b9150.90 lakhs in FY2024-25, \u20b956.80 lakhs in FY2023-24)",
+   "Foreign Exchange Outgo: NIL in FY2025-26",
+   "Technology absorption efforts: NIL",
+   "R&D expenditure: NIL",
+   "Solar panels installed at Corporate Office in New Delhi for green energy",
+   "Promoter warrant issue approved at EGM on 18th March 2026",
+   "India achieved 20% ethanol blending (E20) target for ESY 2025-26",
+   "Government indicated ambition of E27 blending by 2030",
+   "Export restriction: DGFT moved sugar from \"restricted\" to \"prohibited\" export category effective 13th May 2026 until 30th September 2026",
+   "ISO estimated global sugar production for 2025/26 at record 182 million tonnes with 2.2 million tonnes surplus",
+   "ISO flagged potential modest global deficit of 0.25-0.5 million tonnes for 2026/27",
    "Internal Auditor: M/s Ankit Bahuguna & Co., Cost Accountant",
    "Registrar & Share Transfer Agent: M/s Mas Services Limited",
    "Compliance Officer: Mr. Shyam Sharma, Company Secretary",
    "Investor grievance email: cs@dhampurgreen.com",
-   "Website: https://www.dhampurgreen.com/pages/investor-relations/",
-   "No dividend recommended for FY2025-26",
-   "8,80,000 Convertible Warrants issued on preferential basis to Promoter and Promoter Group via EGM on 18 March 2026",
-   "Vigil Mechanism/Whistle Blower Policy in place; no complaints received in FY2025-26",
-   "No complaints under Sexual Harassment of Women at Workplace Act in FY2025-26",
-   "All Board and Committee meetings held with full attendance",
-   "Company listed on BSE (Stock Code: 531923); Annual Listing Fee paid for 2025-26",
-   "97.97% shares held in dematerialised form as on March 31, 2026",
+   "No investor complaints received, resolved, or pending during FY 2025-26",
+   "No complaints under Sexual Harassment of Women at Workplace Act during FY 2025-26",
+   "No funds raised through preferential allotment or qualified institutional placement during FY 2025-26",
+   "Company has Vigil Mechanism/Whistle Blower Policy",
+   "Company has policy for determining material subsidiaries",
    "Risk management policy approved by Board and uploaded on website",
    "Certificate from practicing Company Secretary confirming no director debarred/disqualified",
-   "No funds raised through preferential allotment or QIP in FY2025-26",
-   "No non-compliance/penalties by Stock Exchange/SEBI/statutory authority in last three years",
+   "Annual Listing Fee for 2025-26 paid to BSE, no arrears",
+   "97.97% of equity shares held in dematerialised form as on March 31, 2026",
+   "Total equity shares: 87,31,200",
+   "Convertible Warrants issued: 8,80,000 to Promoter and Promoter Group (EGM 18 March 2026)",
+   "Registered Office: Village Pallawala, Tehsil Dhampur, Bijnor, Uttar Pradesh \u2013 246761",
+   "Corporate Office: 24, School Lane, Near World Trade Center, Barakhamba Road, New Delhi \u2013 110001",
+   "AGM scheduled: Tuesday, September 15, 2026, 3:00 P.M. at Registered Office",
+   "No dividend recommended for FY 2025-26",
+   "Book Closure: Not applicable",
+   "Financial year: 1st April to 31st March",
+   "Listed on BSE (Stock Code: 531923)",
+   "No non-compliance with Stock Exchange, SEBI, Companies Act during the year",
+   "Company not required to obtain credit rating",
+   "No amount transferred to Investor Education and Protection Fund during the year",
+   "Equity shares in Suspense Account: N.A.",
+   "Details of Non-Compliance by listed entity, penalties, strictures: N.A.",
    "The Company has fully complied with all mandatory requirements under SEBI (LODR) Regulations, 2015 for the financial year ended 31st March, 2026.",
    "The Company did not engage in any commodity hedging activities during the financial year ended 31st March, 2026.",
    "Related party transactions disclosed in Notes to Accounts under Note 27 and Note 30.",
@@ -447,80 +526,54 @@
    "The Internal Auditor reports directly to the Audit Committee.",
    "Half-yearly and quarterly financial statements are published in newspapers and uploaded on the Company's website www.dhampurgreen.com.",
    "Certificate of compliance with Corporate Governance conditions obtained from Statutory Auditors.",
-   "Certificate of Non-Disqualification of Directors obtained from Uma Verma & Associates confirming none of the directors are debarred or disqualified.",
-   "Auditor's report on Internal Financial Controls expresses an unmodified opinion on adequacy and operating effectiveness as at 31-March-2026.",
-   "The company did not have any long term contracts including derivative contracts for which there were any material foreseeable losses as at March 31, 2026.",
-   "No funds have been advanced or loaned or invested by the company to or in any other person(s) or entity(ies) including foreign entities (Intermediaries) with the understanding that the Intermediary shall lend or invest in Ultimate Beneficiaries.",
-   "No funds have been received by the company from any person(s) or entity(ies) including foreign entities (Funding Parties) with the understanding that the company shall lend or invest in Ultimate Beneficiaries.",
-   "The company has not declared or paid any dividend during the year.",
-   "Accounting software used for maintaining books of account has a feature of recording audit trail (edit log) facility which operated throughout the year for all relevant transactions except that audit trail feature is not enabled at database level and for certain changes using privileged/administrative access rights.",
-   "No instance of audit trail feature being tampered with was found during the course of audit.",
-   "The Company has not accepted deposits during the year and does not have any unclaimed deposits as at March 31, 2026",
-   "The maintenance of cost records has not been prescribed by the Central Government under section 148(1) of the Companies Act, 2013 for the products of the Company",
-   "The Company has not defaulted in the repayment of loans or borrowings or in the payment of interest thereon to any lender during the year",
-   "The Company has not been declared willful defaulter by any bank or financial institution or government or any government authority",
-   "The Company has not taken any term loan during the year and there are no unutilized term loans at the beginning of the year",
-   "The Company has not raised any loans during the year on the pledge of securities held in its subsidiaries or associate companies",
-   "The Company has not raised moneys by way of initial public offer or further public offer (including debt instruments) or term loans",
-   "During the year the Company has made preferential allotment of 4,00,000 Equity Shares @69 each (Rs.10/- face value and Rs.59/- per share as Securities Premium) towards the promoters of the company",
-   "The Company is not a Nidhi Company",
-   "The Company is not required to be registered under section 45-IA of the Reserve Bank of India Act, 1934",
-   "The company has not conducted any Non-Banking Financial or Housing Finance activities during the year",
-   "The company is not a Core Investment Company (CIC) as defined in the regulations made by the Reserve Bank of India",
-   "The company has not incurred cash loss in current financial year as well in immediately preceding financial year",
-   "There has been no resignation of the previous statutory auditors during the year"
+   "Certificate of Non-Disqualification of Directors obtained from Uma Verma & Associates confirming none of the Directors have been debarred or disqualified."
+  ],
+  "capex_plans": [
+   {
+    "item": "Energy conservation equipment",
+    "amount_cr": 0,
+    "timeline": "FY2025-26"
+   }
   ],
   "risks": [
+   "Agricultural/commodity risk (sugarcane price and availability)",
+   "Regulatory risk (changes in minimum support price, export policy and ethanol-blending norms)",
+   "Competition risk from larger integrated players",
+   "Execution risk associated with scaling the newer FMCG subsidiaries",
+   "Currency and export-market risk",
+   "Seasonal and Agri-linked business volatility",
+   "Intensifying competition from larger integrated sugar producers and branded FMCG players",
+   "Profitability sensitivity to commodity price movements",
+   "Relatively small scale of operations constraining economies of scale and bargaining power",
+   "High cane prices in India compared to global sugar-producing regions",
+   "Uneven technology adoption across sugar industry requiring modernization investments",
+   "Financial and operational pressures from sugar price fluctuations, cane costs, production levels, working-capital requirements and regulatory changes",
    "cane and commodity price movements",
    "changes in government policy and regulation",
    "competitive conditions",
    "other economic, business and market factors",
    "Income tax demand for Assessment year 2008-09, 2012-13 and 2024-25 of Rs. 5,09,160, Rs.24,65,468 and Rs.17,64/- respectively are yet to be deposit or to adjust with Income Tax Refund receivable from the income tax department",
-   "Demand of Central Excise Duty of Rs. 52.40 Lakh (including interest of Rs. 15.22 Lakh) for the period from F.Y. 2007-08 to 2014-15 pending with the Customs, Excise & Service Tax Appellate Tribunal, New Delhi",
+   "Demand of Central Excise Duty of Rs. 52.40 Lakh (including interest of Rs. 15.22 Lakh) for the period from F.Y. 2007-08 to 2014-15 pending with Customs, Excise & Service Tax Appellate Tribunal, New Delhi",
    "Search proceedings under the provisions of the Income-tax Act, 1961 were conducted by the DDIT(Inv.) 4(4), Income-tax Department, New Delhi (D.O.S. 29 October 2025). The proceeding in this regard is under process and as at the date of approval of these financial statements, no demand, adjustment, or financial implication has arisen against the Company pursuant to the aforesaid proceedings.",
    "Credit risk from trade receivables (unsecured, derived from external customers)",
    "Liquidity risk - risk of not being able to settle obligations on time or at reasonable price",
    "Market risk including foreign currency risk, regulatory risk, commodity price risk, and interest rate risk",
    "Regulatory risk - Sugar & Jaggery industry regulated by Central and State Governments",
-   "Commodity price risk - Industry cyclical in nature, affected by cane price and production vs demand",
-   "Foreign currency risk - Exposure to exchange rate fluctuations",
-   "Interest rate risk - Though company has no borrowings in FY 2024-25 and FY 2023-24",
-   "Credit risk: Major exposure from trade receivables which are unsecured and derived from external customers",
-   "Liquidity risk: Risk that company will not be able to settle or meet obligations on time or at reasonable price",
-   "Market risk: Includes interest rate risk, currency risk, regulatory risk, and commodity price risk",
-   "Foreign currency risk: Exposure to effects of fluctuation in prevailing foreign currency exchange rates",
-   "Regulatory risk: Sugar & Jaggery industry regulated by Central and State Governments; policies affect operations and profitability",
-   "Commodity price risk: Cyclical industry; higher cane price or production than demand affects profitability",
-   "Interest rate risk: Company does not hold any borrowings in FY 2024-25 and FY 2022-23",
-   "Cyclical nature of sugar & jaggery industry affecting realizations during downturn"
-  ],
-  "contingent_liabilities": [
-   {
-    "nature": "Income tax demand for Assessment year 2008-09, 2012-13 and 2024-25",
-    "amount_cr": 0.31
-   },
-   {
-    "nature": "Central Excise Duty demand for period F.Y. 2007-08 to 2014-15",
-    "amount_cr": 0.524
-   },
-   {
-    "nature": "Sales tax assessment for earlier years in progress",
-    "amount_cr": null
-   },
-   {
-    "nature": "Search proceedings under Income-tax Act, 1961 conducted by DDIT(Inv.) 4(4), New Delhi (D.O.S. 29 October 2025) - proceeding under process, no demand/adjustment/financial implication arisen as at date of approval of financial statements",
-    "amount_cr": null
-   },
-   {
-    "nature": "Sales tax assessment for earlier years in progress; demand, if any, shall be accounted for on completion of assessments",
-    "amount_cr": null
-   },
-   {
-    "nature": "Search proceedings under Income-tax Act, 1961 conducted by DDIT(Inv.) 4(4), Income-tax Department, New Delhi (D.O.S. 29 October 2025); proceeding under process; no notice, demand, adjustment, or financial implication arisen as at date of approval of financial statements",
-    "amount_cr": null
-   }
+   "Commodity price risk - Industry cyclical in nature, realizations affected during downturn, higher cane price or production affects profitability",
+   "Interest rate risk - though company does not hold any borrowings in FY 2024-25 and FY 2023-24",
+   "Credit risk - trade receivables unsecured from external customers",
+   "Liquidity risk - risk of not meeting obligations on time or at reasonable price",
+   "Market risk - interest rate risk, currency risk, regulatory risk, commodity price risk",
+   "Commodity price risk - cyclical industry, higher cane price or production affects profitability",
+   "Foreign currency risk - exchange rate fluctuations on financial position and cash flows",
+   "Interest rate risk - though company holds no borrowings in FY 2024-25 and FY 2022-23"
   ],
   "borrowings": [
+   {
+    "lender_or_type": "None",
+    "amount_cr": 0,
+    "note": "Company remains almost debt-free"
+   },
    {
     "lender_or_type": "Short term basis",
     "amount_cr": null,
@@ -529,7 +582,7 @@
    {
     "lender_or_type": "No borrowings",
     "amount_cr": 0,
-    "note": "Company has no debt in FY 2024-25 and FY 2023-24"
+    "note": "Company does not hold any borrowings in FY 2024-25 and FY 2023-24"
    },
    {
     "lender_or_type": "Bank Overdraft",
@@ -539,7 +592,33 @@
    {
     "lender_or_type": "No borrowings",
     "amount_cr": 0,
-    "note": "Company does not hold any borrowings in FY 2024-25 and FY 2022-23; Debt-Equity Ratio and Debt Service Coverage Ratio not applicable"
+    "note": "Company has no debt in FY 2024-25 and FY 2022-23 per Debt-Equity Ratio and Interest rate risk disclosure"
+   }
+  ],
+  "contingent_liabilities": [
+   {
+    "nature": "Income tax demand for Assessment year 2008-09, 2012-13 and 2024-25",
+    "amount_cr": 0.0306
+   },
+   {
+    "nature": "Central Excise Duty demand for period F.Y. 2007-08 to 2014-15",
+    "amount_cr": 0.524
+   },
+   {
+    "nature": "Sales tax assessment for earlier years in progress, demand if any to be accounted on completion",
+    "amount_cr": null
+   },
+   {
+    "nature": "Search proceedings under Income-tax Act, 1961 conducted by DDIT(Inv.) 4(4), Income-tax Department, New Delhi on the Company (D.O.S. 29 October 2025). Proceeding under process, no demand, adjustment, or financial implication arisen as at date of approval of financial statements.",
+    "amount_cr": null
+   },
+   {
+    "nature": "Sales tax assessment for earlier years in progress",
+    "amount_cr": null
+   },
+   {
+    "nature": "Income tax search proceedings under process (D.O.S. 29 October 2025)",
+    "amount_cr": null
    }
   ]
  }
