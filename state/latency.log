@@ -1755,3 +1755,6 @@
 05 08:05:19 pdf rule reader SM Auto Stamping Ltd: rule: header has no quarter columns | ocr: rule: no results table page
 05 08:07:06 pdf pdf is a HALF-YEARLY filing (column dates ['30-09-2026', '31-03-2026', '30-09-2025']): not read as quarters, queued for the half-yearly route SM Auto Stamping Ltd
 05 08:14:53 seen 514428 Hindustan Adhesives Ltd cat=Result early=False bse_time=13:44:18 dissem=13:44:18
+05 08:16:12 wait 514428 Hindustan Adhesives Ltd: incomplete metrics ['ebitda', 'eps']; retrying the PDF read
+05 08:16:21 pdf pdf history mismatch Hindustan Adhesives Ltd consolidated cols=['30.09.2026', '30.06.2026', '30.09.2025'] :: q-1: pdf rev 798.4000000000001 pat 106.4 | bse rev 798.4 pat 106.4 (Rs mn); q-4: pdf rev 658.7 pat 65.2 | bse rev 646.5 p
+05 08:16:21 pdf pdf has consolidated but it failed checks: not falling back to standalone Hindustan Adhesives Ltd
