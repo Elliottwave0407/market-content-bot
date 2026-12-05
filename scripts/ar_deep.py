@@ -55,10 +55,12 @@ def merge(acc, new):
         if v in (None, "", [], {}): continue
         if isinstance(v, list):
             L = acc.setdefault(k, [])
+            if not isinstance(L, list): continue      # 5 Dec: a chunk answered with a different type for the same key (crashed one report): keep the first
             for x in v:
                 if x not in L and x not in ("", None): L.append(x)
         elif isinstance(v, dict):
-            merge(acc.setdefault(k, {}), v)
+            D = acc.setdefault(k, {})
+            if isinstance(D, dict): merge(D, v)
         else:
             if k not in acc or acc[k] in (None, ""): acc[k] = v
     return acc
@@ -77,7 +79,7 @@ def _partial(x):      # 4 Dec: a report saved with failed chunks is incomplete: 
     try:
         d = json.load(open(fn)); return (not d.get("skip")) and d.get("chunks_ok") is not None and int(d["chunks_ok"]) < int(d["chunks"]) and int(d.get("reread") or 0) < 2
     except Exception: return False
-todo = [x for x in want if recs.get(x) and _partial(x)] + [x for x in want if recs.get(x) and not os.path.exists(OUT + "%s_%d.json" % (x, FY))]
+todo = [x for x in want if recs.get(x) and not os.path.exists(OUT + "%s_%d.json" % (x, FY))] + [x for x in want if recs.get(x) and _partial(x)]      # 5 Dec: new reports first, partial re-reads after (re-reads of 24-chunk reports were eating whole runs)
 def one(isin):
     global n
     with _lk:
