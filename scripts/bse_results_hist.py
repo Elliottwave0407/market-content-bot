@@ -1,4 +1,4 @@
-"""Quarterly results history for BSE (step 1): for every BSE scrip in the mcap list that is NOT already covered by NSE results (ISIN not in the NSE numbers), fetch standalone and consolidated figures for quarters Mar-24 .. Sep-26 through the same BSE endpoints the live results engine uses (results_fetcher.fetch). Resumable per code. Env: DRY, MAXN, BUDGET_MIN, WORKERS(5), ALL=1 (also dual-listed codes), QFROM(121), QTO(131)."""
+"""Quarterly results history for BSE (step 1): for every BSE scrip in the mcap list that is NOT already covered by NSE results (ISIN not in the NSE numbers), fetch standalone and consolidated figures for quarters Mar-24 .. Sep-26 through the same BSE endpoints the live results engine uses (results_fetcher.fetch). Resumable per code. Env: DRY, MAXN, BUDGET_MIN, WORKERS(5), ALL=1 (also dual-listed codes), QFROM(121), QTO(131). REFRESH=1 (5 Dec 2026): re-fetch only the last QBACK(2) quarters up to QTO (default = newest quarter that can have filed), ignore the done list, replace rows by (code, qcode, basis), never shrink the file; this is how new quarters get appended."""
 import os, sys, json, time, tempfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from concurrent.futures import ThreadPoolExecutor
@@ -7,7 +7,13 @@ import store
 import results_fetcher as rf
 from bse import BSE
 DRY = (os.environ.get("DRY") or "1") == "1"; MAXN = int(os.environ.get("MAXN") or "0"); BUDGET = float(os.environ.get("BUDGET_MIN") or "150"); W = int(os.environ.get("WORKERS") or "5"); ALL = os.environ.get("ALL") == "1"
-QF = int(os.environ.get("QFROM") or "121"); QT = int(os.environ.get("QTO") or "131"); T0 = time.time()
+REFRESH = os.environ.get("REFRESH") == "1"
+def _qt_now():
+    import datetime as _d
+    t = _d.date.today(); n = (t.year - 2026) * 12 + t.month - 3          # months since Mar-26 (qcode 129)
+    return 129 + max(0, n // 3)                                           # newest quarter that has ended
+QT = int(os.environ.get("QTO") or (_qt_now() if REFRESH else "131"))
+QF = int(os.environ.get("QFROM") or (QT - int(os.environ.get("QBACK") or "2") + 1 if REFRESH else "121")); T0 = time.time()
 OUT = os.path.join(store.ROOT, "results_bse_dry" if DRY else "results_bse"); os.makedirs(OUT, exist_ok=True)
 DATA = os.path.join(OUT, "numbers.jsonl"); STATE = os.path.join(OUT, "_done.json")
 mc = json.load(open(os.path.join(store.ROOT, "mcap", "mcap.json")))
@@ -22,7 +28,7 @@ codes = [(v["s"], v.get("n") or "", isin) for isin, v in mc.items() if v.get("s"
 only = [c for c in codes if c[2] not in nse_isin]
 p("BSE scrips in mcap", len(codes), "| ISIN in NSE results", len(codes) - len(only), "| BSE-only", len(only))
 todo_all = codes if ALL else only
-try: done = set(json.load(open(STATE)))
+try: done = set() if REFRESH else set(json.load(open(STATE)))
 except Exception: done = set()
 todo = [c for c in todo_all if c[0] not in done]
 if MAXN: todo = todo[:MAXN]
@@ -40,14 +46,34 @@ def one(c):
     except Exception as e:
         return code, [], type(e).__name__
 n = nrows = errs = 0
-with ThreadPoolExecutor(W) as ex, open(DATA, "a", encoding="utf-8") as fh:
+def merge_refresh(newrows):
+    """replace rows by (code, qcode, basis); never shrink the file; atomic write"""
+    cur = []
+    try:
+        for l in open(DATA, encoding="utf-8"): cur.append(json.loads(l))
+    except Exception: pass
+    before = len(cur); idx = {(r["code"], r["qcode"], r["basis"]): i for i, r in enumerate(cur)}
+    for r in newrows:
+        k = (r["code"], r["qcode"], r["basis"])
+        if k in idx: cur[idx[k]] = r
+        else: idx[k] = len(cur); cur.append(r)
+    if len(cur) < before: p("REFUSED: refresh would shrink", before, "->", len(cur)); return
+    tmp = DATA + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as fh:
+        for r in cur: fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+    os.replace(tmp, DATA)
+with ThreadPoolExecutor(W) as ex:
     for i in range(0, len(todo), 40):
         if (time.time() - T0) / 60 > BUDGET: break
+        batch = []
         for code, out, err in ex.map(one, todo[i:i + 40]):
             if err: errs += 1; continue
-            for r in out: fh.write(json.dumps(r, ensure_ascii=False) + "\n")
-            done.add(code); n += 1; nrows += len(out)
-        fh.flush(); json.dump(sorted(done), open(STATE, "w"))
+            batch += out; done.add(code); n += 1; nrows += len(out)
+        if REFRESH: merge_refresh(batch)
+        else:
+            with open(DATA, "a", encoding="utf-8") as fh:
+                for r in batch: fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+        json.dump(sorted(done), open(STATE, "w"))
         p("progress", n, "codes", nrows, "rows", errs, "errors", f"{(time.time()-T0)/60:.0f} min")
 json.dump(sorted(done), open(STATE, "w"))
 p("end: codes", n, "rows", nrows, "errors", errs, "| done total", len(done), "of", len(todo_all))

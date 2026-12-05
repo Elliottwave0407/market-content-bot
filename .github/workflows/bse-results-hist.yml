@@ -12,6 +12,9 @@ on:
         default: "150"
       all:
         default: "0"
+      refresh:
+        description: "1 = refresh the newest quarters (append new quarters, replace revised rows)"
+        default: "0"
       events:
         description: "1 = run the result-event filing-date pull (BSE announcements, category Result) instead of the numbers history"
         default: "0"
@@ -39,6 +42,7 @@ jobs:
           WORKERS: ${{ github.event.inputs.workers }}
           BUDGET_MIN: ${{ github.event.inputs.budget_min }}
           ALL: ${{ github.event.inputs.all }}
+          REFRESH: ${{ github.event.inputs.refresh }}
           START: ${{ github.event.inputs.start }}
           MAX_DAYS: ${{ github.event.inputs.maxn }}
         run: |
