@@ -6,7 +6,7 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 921549,
  "chunks": 24,
- "chunks_ok": 22,
+ "chunks_ok": 23,
  "facts": {
   "business": {
    "description": "Ebix Limited (formerly Eraaya Lifespaces Limited) operates in Technology, Payment Solutions, Travel, HealthCare, and InsurTech following the acquisition of Ebix Inc. and its global subsidiaries.",
@@ -17,17 +17,16 @@
     "Travel",
     "HealthCare",
     "InsurTech",
-    "Hospitality",
-    "Digital Marketing",
+    "hospitality",
+    "digital marketing",
     "Insurance",
     "Financial services",
     "Food services",
+    "Digital advertising",
     "E-learning",
-    "Leisure",
-    "Tourist",
-    "Travel services",
-    "Trading",
+    "Enterprise software",
     "Financial technology",
+    "e-governance",
     "Financial technologies",
     "financial"
    ],
@@ -35,17 +34,17 @@
     {
      "name": "Hospitality Services",
      "share_of_revenue_pct": 98.11,
-     "note": "Hospitality and Business Facilitation Services, NIC Code 79900"
-    },
-    {
-     "name": "Digital Marketing Services",
-     "share_of_revenue_pct": null,
-     "note": "Customer base includes startups, SMEs, and large enterprises across hospitality, law, healthcare, retail, and construction"
+     "note": "NIC Code 79900; Hospitality and Business Facilitation Services"
     },
     {
      "name": "Hospitality & Hotels",
      "share_of_revenue_pct": null,
      "note": "Hotels, resorts, restaurants, cruise-related services and event spaces"
+    },
+    {
+     "name": "Digital Marketing Services",
+     "share_of_revenue_pct": null,
+     "note": "Digital strategy, search engine optimisation, social media marketing, influencer marketing, performance marketing and data-driven customer engagement"
     },
     {
      "name": "Quick Service Restaurants (QSR)",
@@ -58,44 +57,29 @@
      "note": "InsurTech, FinTech, digital payments, healthcare technology, travel technology, e-learning, CRM, exchanges and compliance solutions"
     },
     {
-     "name": "Marketing services and support services",
-     "share_of_revenue_pct": null,
-     "note": ""
-    },
-    {
-     "name": "Trading in securities and shares",
-     "share_of_revenue_pct": null,
-     "note": ""
-    },
-    {
-     "name": "Hospitality business",
-     "share_of_revenue_pct": null,
-     "note": ""
-    },
-    {
      "name": "Financial technology and IT Services",
      "share_of_revenue_pct": null,
-     "note": "Contracts include promises to transfer multiple products and services; revenue recognized based on distinct performance obligations"
+     "note": "Includes fixed-price maintenance and other fixed-price contracts"
     },
     {
      "name": "Prepaid payment instruments",
      "share_of_revenue_pct": null,
-     "note": "Co-branded prepaid instruments; commission recognized when services completed"
+     "note": "Co-branded prepaid instruments, processing fees, service fee from merchants"
     },
     {
-     "name": "Inward Money Transfer (IMT)",
+     "name": "Inward money transfer (IMT)",
      "share_of_revenue_pct": null,
-     "note": "Consumer money transfer commission fees based on principal amount from Western Union Financial Services, Ria Financial Services, Transfast Inc."
+     "note": "Consumer money transfer commission fees based on principal amount"
     },
     {
      "name": "Foreign exchange business",
      "share_of_revenue_pct": null,
-     "note": "Income from buying/selling foreign currencies on net margins, commissions on foreign currency prepaid cards, agency commissions on currency remittances"
+     "note": "Buying and selling of foreign currencies, prepaid cards, agency commissions on remittances"
     },
     {
      "name": "Travel services",
      "share_of_revenue_pct": null,
-     "note": "Acts as agent for airline tickets and hotel packages; tour packages recognized on gross basis; rail and bus tickets as agent on net commission basis"
+     "note": "Air passage (agent), tour packages (gross/agent), rail and bus tickets (agent), travel insurance facilitation"
     },
     {
      "name": "Financial technologies and IT services",
@@ -119,20 +103,28 @@
     }
    ],
    "customers": [
-    "Travelers (tourists and business travelers)",
-    "Locals (dining out or attending events)",
-    "Event planners",
-    "Corporations (for business travel and meetings)",
-    "Locals in need of accommodation (students or temporary workers)",
-    "Startups",
-    "Small and medium-sized businesses",
-    "Large enterprises across various industries like hospitality, law, healthcare, retail, and construction",
+    "travelers (tourists and business travelers)",
+    "locals (dining out or attending events)",
+    "event planners",
+    "corporations (for business travel and meetings)",
+    "locals in need of accommodation (students or temporary workers)",
+    "startups",
+    "small and medium-sized businesses",
+    "large enterprises across various industries like hospitality, law, healthcare, retail, and construction",
     "Insurers",
     "Financial institutions",
     "Healthcare organisations",
     "Enterprises",
     "Consumers (hospitality, QSR)",
-    "Businesses (digital marketing)"
+    "Digital marketing clients",
+    "Bharat Sanchar Nigam Limited (BSNL)",
+    "Vayam Technologies Limited",
+    "Mastercard",
+    "Visa",
+    "IATA",
+    "airport operators",
+    "telecom",
+    "transport and city development corporations"
    ],
    "geographies": [
     {
@@ -144,8 +136,12 @@
      "share_pct": null
     },
     {
-     "name": "International (multiple geographies through Ebix Inc.)",
+     "name": "International (multiple geographies via Ebix Inc.)",
      "share_pct": null
+    },
+    {
+     "name": "India",
+     "share_pct": 100
     },
     {
      "name": "Australia",
@@ -180,14 +176,25 @@
      "share_pct": null
     }
    ],
+   "plants": [
+    {
+     "location": "National",
+     "capacity": "1 plant, 1 office"
+    }
+   ],
    "brands_or_certifications": [
-    "Ebix",
-    "Eraaya Life (www.eraayalife.com)"
+    "www.eraayalife.com",
+    "NASDAQ listed (ticker: EBIXQ)"
+   ],
+   "competitors_named": [
+    "Western Union Financial Services",
+    "Ria Financial Services",
+    "Transfast Inc."
    ]
   },
   "outlook": [
    {
-    "statement": "Going forward, the Company will continue to focus on operational efficiency, cost optimisation, prudent resource utilisation, strengthening of internal processes and controls, effective integration of business operations and improvement in financial performance. The management remains focused on leveraging the business capabilities, technology platforms, customer relationships and geographical presence available to the Company, while maintaining appropriate emphasis on operational discipline, efficiency and sustainable growth.",
+    "statement": "Going forward, the Company will continue to focus on operational efficiency, cost optimisation, prudent resource utilisation, strengthening of internal processes and controls, effective integration of business operations and improvement in financial performance. The management remains focused on leveraging the business capabilities, technology platforms, customer relationships and geographical presence available to the Company, while maintaining appropriate emphasis on operational discipline, efficiency and sustainable growth. The Company is committed to building upon the foundation established following the acquisition and to progressively improving the efficiency and performance of its operations.",
     "period": "FY 2026-27 onwards"
    },
    {
@@ -201,57 +208,95 @@
    {
     "statement": "The outlook for the hospitality sector remains positive, with ICRA projecting 7-9% revenue growth in FY 2026-27. Premium hotel occupancy is expected to remain around 72-74%, while average room rates are projected to increase to approximately \u20b98,600-\u20b98,800.",
     "period": "FY 2026-27"
+   },
+   {
+    "statement": "The management has evaluated the future business plans, expected operational cash flows, ongoing fund-raising initiatives and available financial resources of the Company and is of the view that the Company will be able to continue its operations and discharge its liabilities in the normal course of business in the foreseeable future.",
+    "period": "foreseeable future"
    }
   ],
   "auditor": {
    "name": "M/s. KSMC & Associates, Chartered Accountants (Firm Registration No.: 003565N)",
-   "opinion": "Qualified Opinion on Standalone and Consolidated Financial Statements for FY ended March 31, 2026",
+   "opinion": "Qualified Opinion on Standalone and Consolidated Financial Statements for financial year ended March 31, 2026",
    "qualifications_or_emphasis": [
-    "Qualified Opinion issued on Standalone and Consolidated Financial Statements for FY 2025-26",
-    "Standalone Qualification 1: Delays in deposit of statutory dues; investments in CCPS based on valuation reports with significant growth assumptions; insufficient audit evidence for business rationale of investments and ICDs",
+    "Qualified Opinion issued; qualifications and Board comments set out in Annexure-I",
+    "Standalone Qualification 1: Delays in statutory dues deposit, investments in CCPS based on valuation reports with significant growth assumptions, insufficient audit evidence for business rationale of investments and ICDs",
     "Standalone Qualification 2: Material related party transactions with subsidiaries/associates without prior shareholder approval under Regulation 23 SEBI LODR and Section 188 Companies Act",
-    "Consolidated Qualification 1: Qualified opinion of DWML auditor on ICD transactions; Group related party transactions with Holding Company (ELL) and within group despite substantial outstanding statutory dues; CCPS investments based on projected financials with significant growth assumptions; insufficient audit evidence for business rationale; aggregate related party transactions with Holding Company exceed materiality threshold without shareholder approval; Ultimate parent (ELL) transactions outside group including CCPS acquisitions with similar issues",
-    "Emphasis of Matters: Statutory dues, FEMA compliance, FCCBs, corporate and capital structure matters, acquisition of Ebix Inc., subsidiary/step-down subsidiary matters, litigation by bondholders, going concern assumption, non-compliance with Section 186 Companies Act, transfer of shares to Vikas Lifecare Limited",
-    "Emphasis of Matter: Acquisition of Ebix Inc. and global subsidiaries via Chapter 11 proceedings; Vikas Lifecare Limited contributed INR 2,977.27 million (US$ 34.83 million); 51% equity shares of EIHL transferred to VLL upon non-repayment; regulatory approvals in process.",
-    "Emphasis of Matter: Acquisition consideration US $27.327 million payable; FCCB USD 40 million receivable with legal proceedings pending; pledge of Ebix Inc. shares for FCCBs pending.",
-    "Qualification: Delays in statutory dues deposit; investments/CCPS/inter-corporate deposits without sufficient business rationale evidence; CCPS realizability uncertain.",
-    "Qualification: Material related party transactions without prior shareholder approval up to financial statements approval date; impact unascertainable.",
-    "Deferred recognition of liabilities arising from FCCBs; acknowledged contingent liabilities of Rs 163.55 crore towards unrecognised interest accrued up to March 31, 2026; deferred application of Ind AS 32 relating to accounting of compound financial instruments in respect of FCCBs.",
-    "Ongoing legal proceeding by Bull Value Incorporated VCC Sub-Fund (bondholder) before Hon'ble Commercial Court, Dwarka, New Delhi challenging corporate actions including Right Issue by DWML, transfer of management control of ETPL to DWML, and capital restructuring; interim order to maintain status quo; outcome not ascertainable.",
-    "Litigations pending against Company in relation to issuance of securities including preferential allotments, warrants and FCCBs; outcome not ascertainable.",
-    "Going concern assumption: Company incurred losses during current and previous years; financial statements prepared on going concern basis considering positive net worth, future business plans, expected operational cash flows, ongoing fund-raising initiatives, available financial resources and financial support committed by promoters and certain material subsidiaries.",
-    "Loans and investments made in non-compliance with Section 186(8) of Companies Act, 2013 due to existing defaults in repayment of interest in respect of certain borrowings; matter under consideration and being pursued on legal grounds.",
-    "Non-compliance with certain provisions of FEMA, 1999 and rules/regulations thereunder in respect of Overseas Direct Investment relating to acquisition of Ebix Inc., including pending filing of Form ODI Part II and Annual Performance Report; certain compliances/filings relating to FCCBs including partial conversion into equity shares during previous year yet to be completed; management in process of regularisation.",
-    "Company not regular in depositing undisputed statutory dues; arrears of outstanding statutory dues as at March 31, 2026 for period more than six months total Rs 3,34,01,062.",
-    "Received demand/recall notices from M/s Shrestha Finvest Limited for inter-corporate borrowings aggregating Rs 40.00 million plus interest Rs 8.78 million; company disputed demand; matter under legal consideration; no adjustment in financial statements.",
-    "FCCBs to be secured by pledge of 100% equity shares of EBIX Inc.; pledge not yet created as on reporting date; legal case filed for recovery of pending FCCB proceeds.",
-    "Related party transactions not in compliance with Sections 177 and 188 of Companies Act, 2013; requisite approvals for certain material transactions not obtained as at date of approval of financial statements.",
-    "Audit trail for financial period 1st April 2023 to 30th March 2024 not preserved as per statutory requirements.",
-    "Cash losses of Rs 465.83 million during current financial year and Rs 142.33 million in immediately preceding financial year.",
-    "Emphasis of matter on Note 67: Securitization of assets of Ebix Latin America not completed; discussions to renegotiate terms; no material adverse impact per management",
-    "Emphasis of matter on Note 80: Shareholding arrangement of Ebix E-Learning Ventures Pte Ltd; share transfer of 11.5% for INR 153.98 million not completed",
-    "Emphasis of matter on Note 81: Litigation by bondholder Bull Value Incorporated VCC Sub-Fund challenging shareholding transfer and management control of Eraaya Lifespaces Limited; interim status quo order; matter sub-judice; outcome not ascertainable",
-    "Emphasis of matter on Note 47B: ED adjudication orders imposing penalty of INR 329.07 million on DWML and INR 35.20 million on Principal Officer for FEMA non-compliance; covered under indemnities; appeals filed; management believes no financial impact",
-    "Emphasis of matter on Note 82: Loan of INR 61.68 million by SESPL to Vitasta Software India Pvt. Ltd. (under CIRP); full provision made for impairment",
-    "Unable to comment on whether remuneration paid to directors of Holding Company is in accordance with Section 197 read with Schedule V due to absence of sufficient appropriate audit evidence",
-    "Unable to obtain sufficient appropriate audit evidence to determine whether directors of Holding Company are disqualified under Section 164(2) due to absence of written representations",
-    "Audit trail exceptions: 5 step-down subsidiaries - audit trail at application level for payroll software does not capture user ID and timestamp; 7 step-down subsidiaries - audit trail not enabled at database level for accounting/payroll software; 2 step-down subsidiaries - accounting software operated by third party, unable to comment on database-level audit trail; 1 step-down subsidiary - third-party hosted software lacks audit trail/edit log facility; Holding Company - audit trail for period April 1, 2023 to March 30, 2024 not preserved; 1 step-down subsidiary - software used from April 1, 2025 to August 21, 2025 lacked audit trail facility",
-    "We did not audit the internal financial controls with reference to financial statements in so far as it relates to 16 step down subsidiary companies and 1 step down associate company, which are covered under the Act, included in the consolidated financial statements. The internal financial controls with reference to financial statements, in so far as relates to said subsidiary companies and associate company, have been audited by other auditors whose reports have been furnished to us by the Management and our opinion on the internal financial controls with reference to financial statements, in so far as it relates to the internal financial controls with reference to financial statements in respect of such subsidiary and associate companies, is based solely on the corresponding report of the auditors' of such companies incorporated in India. Our opinion is not modified in respect of the above matters with respect to our reliance on the work done by and on the reports of the other auditors."
+    "Consolidated Qualification 1: Qualified opinion on DWML for ICD transactions; Group related party transactions with Holding Company ELL (ICDs, CCPS investments) despite substantial outstanding statutory dues; valuation of CCPS based on projected financials with significant growth assumptions; insufficient audit evidence for business rationale; aggregate related party transactions with Holding Company exceed materiality threshold without prior shareholder approval; ultimate parent ELL transactions outside group with parties other than Ebix Inc. despite outstanding statutory dues; CCPS acquisitions based on valuation reports with significant growth assumptions; insufficient audit evidence for business rationale",
+    "Emphasis of Matters: Statutory dues, FEMA compliance, FCCBs, corporate and capital structure matters, acquisition of Ebix Inc., subsidiaries/step-down subsidiaries matters, litigation by bondholders, going concern assumption, non-compliance with Section 186 Companies Act, transfer of shares to Vikas Lifecare Limited",
+    "Emphasis of Matter: Acquisition of Ebix Inc. and global subsidiaries via Chapter 11 proceedings; Vikas Lifecare Limited contributed INR 2,977.27 million (US$ 34.83 million); 51% equity shares of EIHL transferred to VLL pursuant to settlement deed; regulatory approvals in process.",
+    "Emphasis of Matter: US$ 27.327 million acquisition consideration payable disclosed as non-current financial liabilities; FCCB USD 120 million issued, USD 40 million yet to be received with legal proceedings pending; pledge of Ebix Inc. shares for FCCB security pending.",
+    "Modified opinion in audit report for FY 2025-26.",
+    "Emphasis of Matter: FCCBs - deferred recognition of liabilities and contingent liabilities of \u20b9163.55 crore towards unrecognised interest accrued up to March 31, 2026; deferred application of Ind AS 32",
+    "Emphasis of Matter: Litigation by bond holders of the Holding Company (ELL) - ongoing legal proceeding by Bull Value Incorporated VCC Sub-Fund challenging corporate actions; interim order to maintain status quo; outcome not ascertainable",
+    "Emphasis of Matter: Legal Proceedings Relating to Corporate and Capital Structure Matters - litigations pending regarding issuance of securities including preferential allotments, warrants and FCCBs; outcome not ascertainable",
+    "Emphasis of Matter: Going Concern Assumption - Company incurred losses during current and previous years; positive net worth as at 31 March 2026; management prepared financial statements on going concern basis considering business plans, expected cash flows, fund-raising initiatives, financial resources and promoter support",
+    "Emphasis of Matter: Loans and Investments made in non compliance of provisions of section 186 of the Companies Act - investments and loans not in compliance with Section 186(8) due to existing defaults in repayment of interest; matter under consideration and pursued on legal grounds",
+    "Emphasis of Matter: Compliance under Foreign Exchange Management Act, 1999 - non-compliance with certain provisions of FEMA and rules/regulations in respect of Overseas Direct Investment relating to acquisition of Ebix Inc., including pending filing of Form ODI Part II and Annual Performance Report; certain compliances/filings relating to FCCBs yet to be completed; management undertaking steps for regularisation",
+    "Qualification: In the absence of written representations from the directors of the Company as at March 31, 2026, we are unable to obtain sufficient appropriate audit evidence to determine whether any of the directors of the Company is disqualified as at March 31, 2026 from being appointed as a director in terms of Section 164(2) of the Act",
+    "Qualification: Except for the matters stated below in paragraph 3(h)(vi) on reporting under Rule 11(g) of the Companies (Audit and Auditors) Rules, 2014 (as amended), in our opinion, proper books of account as required by law have been kept by the Company so far as appears from our examination of those books",
+    "Qualification: Based on examination which included test checks, except for instances mentioned below, the company in respect of financial year commencing on April 01, 2025, have used accounting software for maintaining its books of account which have a feature of recording audit trail (edit log) facility and the same have been operated throughout the year for all relevant transactions recorded in the software. Instances of non-preservation of Audit Trails: Audit trail pertaining to financial period 01st April 2023 to 30th March 2024 has not been preserved for the accounting software as per statutory requirements for record retention",
+    "Qualification: As required by Section 197(16) of the Act, based on our audit, we report that the Company has paid remuneration to its directors during the year. The Company has incurred losses during the year and, accordingly, the provisions relating to managerial remuneration in case of no or inadequate profits under Section 197 read with Schedule V to the Act are applicable. However, in the absence of sufficient appropriate audit evidence in respect of the basis of payment of such remuneration, requisite approvals and compliance with the applicable conditions and limits prescribed under Schedule V, we are unable to comment on whether the remuneration paid is in accordance with the provisions of Section 197 read with Schedule V to the Act",
+    "Qualification: In our opinion and according to the information and explanations given to us and based on the records examined by us, the transactions entered into by the Company with related parties during the year are not in compliance with the provisions of Sections 177 and 188 of the Companies Act, 2013, where applicable, as the requisite approvals, wherever applicable, in respect of certain material related party transactions had not been obtained as at the date of approval of these financial statements",
+    "Qualification: In our opinion, the company is not regular in depositing undisputed statutory dues, including Goods and Services tax, Provident Fund, Employees' State Insurance, Income Tax, Sales Tax, Service Tax, duty of Custom, duty of Excise, Value Added Tax, Cess and other material statutory dues applicable to it with the appropriate authorities. The arrears of outstanding statutory dues as at the last day of the financial year concerned for a period of more than six months from the date they became payable are as under: CGST and SGST under RCM \u20b924,03,300.00; IGST under RCM \u20b935,70,069.00; TDS-Contractor \u20b918,51,838.00; TDS-Foreign Payments \u20b91,39,08,346.00; TDS-Professional Fees \u20b963,72,580.00; TDS-Rent \u20b92,25,874.00; TDS-Salary \u20b950,69,055.00; Total \u20b93,34,01,062.00",
+    "Qualification: During the year, the Company received demand/recall notices from M/s Shrestha Finvest Limited in respect of inter-corporate borrowings aggregating to Rs. 40.00 Millions, together with interest of Rs. 8.78 Million. The Company has disputed the aforesaid demand and has challenged the validity of the recall notices with reference to the terms and conditions of the ICD Agreement dated 3 August 2024. The matter is presently under legal consideration. Accordingly, the Company has not acknowledged the aforesaid amount as being due and payable pursuant to the recall notices, and no adjustment has been made in the financial statements in respect thereof, pending the outcome of the matter",
+    "Qualification: The company has not taken any funds from any entity or person on account of or to meet the obligations of its subsidiaries, associates or joint ventures. However, the Company has raised money by way of issue of Foreign Currency Convertible Bonds (FCCBs), which are to be secured by pledge of 100% equity shares of EBIX Inc. (a subsidiary company). However, as on the reporting date, the pledge of such shares has not yet been created. As explained to us, the Company has not defaulted in repayment of such borrowings. Further, the Company has filed a legal case for recovery of pending FCCB proceeds which is pending as on the reporting date",
+    "Qualified opinion due to inability to determine impact of related party transactions, ICD transactions, valuation of CCPS investments, and non-compliance with SEBI LODR shareholder approval requirements",
+    "Emphasis on restatement of prior period financial statements",
+    "Emphasis on Ebix Inc. acquisition, FCCB issuance, pending USD 40 million receipt, pending share pledge, NCLT status quo order, deferred FCCB liabilities and Ind AS 32 application",
+    "Emphasis on Section 186 non-compliance",
+    "Emphasis on FEMA non-compliance",
+    "Emphasis on non-operational subsidiaries excluded from consolidation",
+    "Emphasis on pending legal proceedings",
+    "Emphasis on share transfer to Vikas Lifecare and pending regulatory approvals",
+    "Emphasis on restricted bank balances of INR 481.50 million (partially lifted post reporting date)",
+    "Emphasis on bank balances of INR 12.99 million and INR 17.79 million under KYC restrictions",
+    "Emphasis on MAT credit write-off of INR 2,770.94 million",
+    "Emphasis of Matter on Note 67: Securitization of assets of Ebix Latin America Tecnologia E Consultoria Ltda not completed as per Secured Promissory Note dated July 26, 2024; discussions ongoing with payees to renegotiate terms; management assesses no material adverse impact.",
+    "Emphasis of Matter on Note 80: Shareholding arrangement of Ebix E-Learning Ventures Pte Ltd; settlement agreement for transfer of 4,486 shares (11.5%) from Global Edutech Holdings Pte. Ltd. to Ebix Singapore for INR 153.98 million (US$ 1.64 million) not completed as at reporting date.",
+    "Emphasis of Matter on Note 81: Litigation by bondholder Bull Value Incorporated VCC Sub-Fund before Hon'ble Commercial Court, Dwarka, New Delhi challenging transfer of shareholding and management control of Eraaya Lifespaces Limited; interim order for status quo; matter sub-judice; outcome not ascertainable.",
+    "Emphasis of Matter on Note 47B: Adjudication orders by Directorate of Enforcement (ED) imposing penalty of INR 329.07 million on Delphi World Money Limited (DWML) and INR 35.20 million on its Principal Officer for FEMA non-compliance; matters pertain to period prior to acquisition by EbixCash World Money Limited (Dec 31, 2018) and covered under indemnities; DWML filed appeals and made 15% pre-deposit; management believes no financial impact.",
+    "Emphasis of Matter on Note 82: Loan of INR 61.68 million (principal and interest) by Smartclass Educational Services Private Limited (SESPL) to Vitasta Software India Pvt. Ltd. (borrower under CIRP); full provision made for impairment in year ended March 31, 2026.",
+    "Other Matter: Consolidated financial statements include audited special purpose consolidated financial statements of Ebix Inc and 54 step-down subsidiaries and 1 step-down associate with total assets of \u20b950,947.15 million, total revenue of \u20b924,376.20 million, net loss after tax of \u20b9(1,789.38) million, other comprehensive income \u20b938.64 million, net cash outflow of \u20b965.27 million for year ended March 31, 2026; audited by another auditor.",
+    "Other Matter: Financial statements of 7 step-down subsidiaries (total assets \u20b95,493.13 million, revenue \u20b91,360.36 million, net cash inflow \u20b9111.62 million) and 1 step-down associate (share of net profit \u20b96.56 million) audited by other auditors; 13 step-down subsidiaries (total assets \u20b94,062.60 million, revenue \u20b9505.78 million, net cash inflow \u20b98.09 million) unaudited, furnished by management, considered not material.",
+    "Other Matter: 20 step-down subsidiaries and 1 step-down associate are Indian companies; 16 subsidiaries and 1 associate audited by respective auditors under the Act.",
+    "Section 197(16): Unable to comment on whether remuneration paid to directors of Holding Company is in accordance with provisions due to absence of sufficient audit evidence; remuneration in step-down Indian subsidiaries/associates reported as compliant; provisions not applicable to 11 step-down subsidiaries and 1 step-down associate.",
+    "CARO 2020: Qualifications/adverse remarks in Order reports of companies covered under the Act referred to Annexure B.",
+    "Section 143(3): Proper books of account kept except for matters in Rule 11(g) reporting; consolidated financial statements agree with books; comply with Ind AS; directors of step-down Indian companies not disqualified; unable to determine disqualification of Holding Company directors due to absence of written representations; internal financial controls - unmodified opinion (Annexure C); pending litigations disclosed in Note 47; no long-term contracts with material foreseeable losses; no amounts to transfer to IEPF; representations on fund advances/receipts received; no dividend declared or paid; audit trail exceptions noted in multiple step-down subsidiaries and Holding Company (non-preservation for period April 2023-March 2024).",
+    "We did not audit the internal financial controls with reference to financial statements in so far as it relates to 16 step down subsidiary companies and 1 step down associate company, which are covered under the Act, included in the consolidated financial statements. The internal financial controls with reference to financial statements, in so far as relates to said subsidiary companies and associate company, have been audited by other auditors whose reports have been furnished to us by the Management and our opinion on the internal financial controls with reference to financial statements, in so far as it relates to the internal financial controls with reference to financial statements in respect of such subsidiary and associate companies, is based solely on the corresponding report of the auditors' of such companies incorporated in India.",
+    "Our opinion is not modified in respect of the above matters with respect to our reliance on the work done by and on the reports of the other auditors."
    ],
    "key_audit_matters": [
     "Delays in deposit of statutory dues",
-    "Investments in shares including CCPS and granting of inter-corporate deposits without sufficient audit evidence for business rationale",
+    "Investments in shares including CCPS and granting of ICDs without sufficient audit evidence for business rationale",
     "Valuation of CCPS based on projected financial information with significant growth assumptions",
     "Material related party transactions without prior shareholder approval under Regulation 23 SEBI LODR and Section 188 Companies Act",
-    "Aggregate value of related party transactions with Holding Company exceeding materiality threshold",
-    "Ultimate parent company (ELL) related party transactions outside the group despite substantial outstanding statutory dues",
-    "Delays in deposit of statutory dues; investments in shares, CCPS and inter-corporate deposits without sufficient audit evidence on business rationale; CCPS valuations based on projected financials with significant growth assumptions.",
-    "Material related party transactions (inter-corporate deposits, acquisition of investments) without prior shareholder approval up to date of financial statements approval.",
-    "Securitization of assets of Ebix Latin America Tecnologia E Consultoria Ltda pursuant to Secured Promissory Note dated July 26, 2024 not completed; discussions ongoing to renegotiate terms; management assessed no material adverse impact",
-    "Shareholding arrangement of Ebix E-Learning Ventures Pte Ltd: settlement agreement for transfer of 4,486 shares (11.5%) from Global Edutech Holdings Pte. Ltd. to Ebix Singapore for INR 153.98 million (US$ 1.64 million); share transfer not completed as at reporting date",
-    "Litigation by bondholder Bull Value Incorporated VCC Sub-Fund challenging transfer of shareholding and management control of Eraaya Lifespaces Limited; interim order for status quo; matter sub-judice; outcome not ascertainable",
-    "Adjudication orders by Directorate of Enforcement (ED) imposing penalty of INR 329.07 million on Delphi World Money Limited (DWML) and INR 35.20 million on its Principal Officer for FEMA non-compliance; matters pertain to period prior to acquisition by EbixCash World Money Limited; covered under indemnities; appeals filed with 15% pre-deposit; management believes no financial impact",
-    "Loan of INR 61.68 million (principal and interest) by Smartclass Educational Services Private Limited to Vitasta Software India Pvt. Ltd. (under CIRP); full provision made for impairment in year ended March 31, 2026"
+    "Aggregate value of related party transactions with Holding Company exceeds materiality threshold",
+    "Qualified opinion on Delphi World Money Limited regarding ICD transactions",
+    "Non-compliance with Section 186 of Companies Act, 2013",
+    "Going concern assumption",
+    "Compliance under FEMA, FCCBs, corporate and capital structure matters",
+    "Acquisition of Ebix Inc.",
+    "Matters relating to subsidiaries/step-down subsidiaries",
+    "Litigation by bondholders",
+    "Transfer of shares to Vikas Lifecare Limited",
+    "Delays in deposit of statutory dues; investments in shares and CCPS and inter-corporate deposits without sufficient audit evidence on business rationale; CCPS valuations based on projected financials with significant growth assumptions, realizability not ascertainable.",
+    "Material related party transactions (inter-corporate deposits, acquisition of investments) without prior shareholder approval up to date of approval of financial statements; impact on financial statements not determinable.",
+    "FCCBs - deferred recognition of liabilities and contingent liabilities of \u20b9163.55 crore towards unrecognised interest accrued up to March 31, 2026; deferred application of Ind AS 32",
+    "Litigation by bond holders of the Holding Company (ELL) - ongoing legal proceeding by Bull Value Incorporated VCC Sub-Fund challenging corporate actions; interim order to maintain status quo; outcome not ascertainable",
+    "Legal Proceedings Relating to Corporate and Capital Structure Matters - litigations pending regarding issuance of securities including preferential allotments, warrants and FCCBs; outcome not ascertainable",
+    "Going Concern Assumption - Company incurred losses during current and previous years; positive net worth as at 31 March 2026; management prepared financial statements on going concern basis considering business plans, expected cash flows, fund-raising initiatives, financial resources and promoter support",
+    "Loans and Investments made in non compliance of provisions of section 186 of the Companies Act - investments and loans not in compliance with Section 186(8) due to existing defaults in repayment of interest; matter under consideration and pursued on legal grounds",
+    "Compliance under Foreign Exchange Management Act, 1999 - non-compliance with certain provisions of FEMA and rules/regulations in respect of Overseas Direct Investment relating to acquisition of Ebix Inc., including pending filing of Form ODI Part II and Annual Performance Report; certain compliances/filings relating to FCCBs yet to be completed; management undertaking steps for regularisation",
+    "Qualified opinion on Ebix Inc. consolidated financial statements regarding ICD transactions and related party transactions",
+    "Restatement of consolidated financial statements for March 31, 2025",
+    "Acquisition of Ebix Inc., FCCB issuance and related legal proceedings",
+    "Loans and investments non-compliance with Section 186",
+    "FEMA non-compliance for ODI and FCCB filings",
+    "Incorporation of subsidiaries not commenced operations",
+    "Legal proceedings on corporate and capital structure matters",
+    "Restricted bank balances pursuant to arbitral award",
+    "Bank balances restricted due to pending KYC compliance",
+    "MAT credit written off of INR 2,770.94 million"
    ]
   },
   "governance": {
@@ -260,36 +305,34 @@
     "Mr. Deepak Singhal, Independent Director, resigned effective July 1, 2025; formal relieving kept in abeyance due to NCLT status quo order; formally relieved effective May 11, 2026",
     "Mr. Sushil Gupta appointed as Chief Executive Officer (CEO) w.e.f. March 28, 2026",
     "Mr. Ashish Sharma appointed as Chief Financial Officer (CFO) w.e.f. March 28, 2026",
-    "Mr. Chaganti Samba Murty ceased as Chief Financial Officer (CFO) w.e.f. March 28, 2026",
-    "Ms. Vasudha Aggarwal ceased as Company Secretary and Compliance Officer w.e.f. January 17, 2026",
+    "Mr. Chaganti Samba Murty resigned as Chief Financial Officer (CFO) w.e.f. March 28, 2026",
+    "Ms. Vasudha Aggarwal resigned as Company Secretary and Compliance Officer w.e.f. January 17, 2026",
     "Mr. Robin Raina removed from all executive positions including Chairman by Board on October 23, 2024; subsequently removed as Director by shareholders at EGM on November 19, 2024; ROC filing approved August 29, 2025",
-    "Mr. Deepak Singhal, Independent Director, resigned with effect from July 1, 2025; Board took note on July 21, 2025; discrepancy noted between cessation date intimated to stock exchanges and formal relieving date of May 11, 2026",
+    "Mr. Deepak Singhal, Independent Director, resigned with effect from July 1, 2025; intimated to stock exchanges same date; Board noted on July 21, 2025; Form DIR-12 filed; discrepancy noted between cessation date intimated (July 1, 2025) and formal relieving date (May 11, 2026); NCLT status quo order dated February 13, 2025 on Board composition",
     "Ms. Vasudha Aggarwal, Company Secretary and Compliance Officer (KMP), resigned effective January 17, 2026",
     "Ms. Urvashi Upadhyay appointed Compliance Officer effective April 16, 2026; appointed Company Secretary and KMP effective April 18, 2026",
-    "Mr. Sushil Gupta appointed CEO and Mr. Ashish Sharma appointed CFO (both KMP) effective March 28, 2026",
-    "Mr. C. S. Murthy stepped down as CFO consequent to new appointment",
-    "Mr. Deepak Singhal, Independent Director, tendered resignation effective July 1, 2025; formal relieving kept in abeyance due to NCLT status quo order dated February 13, 2025; formally relieved effective May 11, 2026",
+    "Mr. Sushil Gupta appointed CEO and Mr. Ashish Sharma appointed CFO (both KMP) effective March 28, 2026; Mr. C.S. Murthy stepped down as CFO",
+    "Mr. Deepak Singhal, Independent Director, tendered resignation effective July 1, 2025; formal relieving kept in abeyance due to NCLT status quo order; formally relieved effective May 11, 2026",
     "Mr. Karan Bagga resigned as Member of Audit Committee on March 28, 2026; Mr. Ashish Jaitly appointed as Member on March 28, 2026",
     "Mr. Ashish Jaitly resigned as Member of Risk Management Committee on March 28, 2026; Mr. Karan Bagga appointed as Member on March 28, 2026",
     "Mr. Deepak Singhal resigned as Independent Director w.e.f. July 1, 2025; Board took note on July 21, 2025 with Form DIR-12 filed. Discrepancies in cessation/relieving dates per NCLT Order dated February 13, 2025; Company to reconcile records and ensure compliance.",
-    "Ms. Sukriti Garg: Appointed 24.08.2023, ceased 29.06.2024 (Managing Director)",
-    "Ms. Vasudha Aggarwal: Appointed 17.06.2023, ceased 17.01.2026 (Company Secretary)",
-    "Ms. Bhawana Gupta: Appointed 08.04.2023, ceased 29.06.2024 (Whole time Director); Appointed 24.08.2023, ceased 29.06.2024 (CEO)",
-    "Ms. Shweta Singh: Appointed 18.06.2024, ceased 04.09.2024 (COO)",
-    "Mr. Robin Raina: Appointed 29.06.2024, suspended 27.09.2024 (Executive Director cum Chairman)",
-    "Mr. Vikas Garg: Appointed 29.06.2024 (Executive Director cum Vice Chairman)",
-    "Ms. Bhawna Sharma: Appointed 29.06.2024 (Whole time Director)",
-    "Ms. Meenakshi Sharma: Appointed 24.08.2023, ceased as Director 29.06.2024, ceased as CFO 04.09.2024 (CFO cum Whole time Director)",
-    "Karan Bagga: Appointed 27.09.2024 (Director)",
-    "Arun Batra: Appointed 19.10.2024 (Director)",
-    "Ashish Jaitly: Appointed 12.02.2025 (Director)",
-    "Changanti Samba Murthy: Appointed 04.09.2024, ceased 28.03.2026 (Chief Financial Officer)",
-    "Ashish Sharma: Appointed 28.03.2026 (Director cum CFO)",
-    "Sushil Gupta: Appointed 28.03.2026 (Director cum CEO)",
-    "Absence of written representations from directors of Holding Company as at March 31, 2026",
+    "Ms. Sukriti Garg ceased as Managing Director w.e.f 29.06.2024",
+    "Ms. Vasudha Aggarwal ceased as Company Secretary w.e.f 17.01.2026",
+    "Ms. Bhawana Gupta ceased as Whole time Director and CEO w.e.f 29.06.2024",
+    "Ms. Shweta Singh ceased as COO w.e.f 04.09.2024",
+    "Mr. Robin Raina appointed 29.06.2024, suspended w.e.f 27.09.2024 as Executive Director cum Chairman",
+    "Mr. Vikas Garg appointed 29.06.2024 as Executive Director cum Vice Chairman",
+    "Ms. Bhawna Sharma appointed 29.06.2024 as Whole time Director",
+    "Ms. Meenakshi Sharma ceased as Director w.e.f 29.06.2024 and as CFO w.e.f 04.09.2024",
+    "Karan Bagga appointed 27.09.2024 as Director",
+    "Arun Batra appointed 19.10.2024 as Director",
+    "Ashish Jaitly appointed 12.02.2025 as Director",
+    "Changanti Samba Murthy appointed 04.09.2024, ceased 28.03.2026 as CFO",
+    "Ashish Sharma appointed 28.03.2026 as Director cum CFO",
+    "Sushil Gupta appointed 28.03.2026 as Director cum CEO",
     "Board of Directors at its meeting held on May 30, 2026, has approved the consolidated financial Statement for the year ended March 31, 2026"
    ],
-   "auditor_change": "M/s. KSMC & Associates appointed as Statutory Auditors for 5 years from conclusion of 56th AGM (2022) till conclusion of 61st AGM (2027); M/s. Shubhangi Agarwal & Associates appointed as Secretarial Auditors for 5 consecutive FYs from 2025-26 to 2029-30; M/s. Garg Agarwal & Co. appointed as Internal Auditor for FY 2025-26",
+   "auditor_change": "M/s. KSMC & Associates appointed as Statutory Auditors for five years from conclusion of 56th AGM (2022) till conclusion of 61st AGM (2027); M/s. Shubhangi Agarwal & Associates appointed as Secretarial Auditors for five consecutive financial years from 2025-26 to 2029-30; M/s. Garg Agarwal & Co. appointed as Internal Auditor for FY 2025-26",
    "promoter_holding_pct": 40.6,
    "top_shareholders": [
     {
@@ -307,34 +350,6 @@
     {
      "name": "Body Corporate",
      "pct": 9.5
-    },
-    {
-     "name": "Financial Institutions",
-     "pct": 0.93
-    },
-    {
-     "name": "Central Government / President of India",
-     "pct": 0.69
-    },
-    {
-     "name": "Foreign Companies",
-     "pct": 2.13
-    },
-    {
-     "name": "NRI",
-     "pct": 0.35
-    },
-    {
-     "name": "HUF",
-     "pct": 0.88
-    },
-    {
-     "name": "Trust",
-     "pct": 0.01
-    },
-    {
-     "name": "Firms",
-     "pct": 0.82
     },
     {
      "name": "Sukriti Garg",
@@ -364,55 +379,60 @@
   },
   "litigation": [
    "Order dated February 13, 2025, passed by the Hon'ble National Company Law Tribunal (NCLT), New Delhi Bench, directing that the status quo with respect to the Board of Directors be maintained until further orders.",
-   "FCCB Proceedings: USD 40 million held in escrow, matter sub judice before High Court of Justice, England and Wales",
-   "NCLT Proceedings: Certain proceedings pending with interim status quo arrangement",
-   "Directorate of Enforcement: Provisional Attachment Order dated June 5, 2026 under PMLA covering equity investment in Ebix Inc.; Mr. Vikas Garg, Promoter and Director, taken into custody by ED on July 14, 2026",
-   "Regulatory Proceedings: Various proceedings, inquiries and investigations before competent authorities concerning Company and group entities",
-   "Mr. Robin Raina initiated various legal and regulatory proceedings against the Company and its office bearers",
-   "Mr. Raina's SLP before Hon'ble Supreme Court concerning ownership claims of Eraaya Lifespaces Limited and global subsidiaries dismissed vide Order dated August 25, 2025",
-   "Proceedings including applications for interim reliefs before Hon'ble High Court of Delhi dismissed",
-   "Visit of Enforcement Directorate (ED) officials to residence of Promoters and Company's Registered Office on April 16, 2025, in connection with ongoing investigation pertaining to a third party and certain transactions",
-   "Delays in disclosures to Stock Exchanges in respect of certain litigations/proceedings involving Company/Promoter/Director",
-   "Litigation by bondholders (mentioned in Emphasis of Matters)",
-   "Hon'ble NCLT Order dated February 13, 2025 directed status quo in relation to composition of the Board",
+   "FCCB Proceedings: USD 40 million held in escrow pending dispute resolution before High Court of Justice, England and Wales",
+   "NCLT Proceedings: Interim status quo arrangement operating; Company continues to contest proceedings",
+   "Directorate of Enforcement: Provisional Attachment Order under PMLA covering equity investment in Ebix Inc.; attachment provisional and subject to adjudication",
+   "Regulatory Proceedings: Various proceedings, inquiries and investigations initiated or continuing before competent judicial, regulatory and statutory authorities",
+   "Mr. Robin Raina initiated various legal and regulatory proceedings against the Company and its office bearers; SLP before Supreme Court concerning ownership claims dismissed August 25, 2025; proceedings including interim relief applications before Delhi High Court dismissed",
+   "Visit of Enforcement Directorate officials to residence of Promoters and Company's Registered Office on April 16, 2025, in connection with ongoing investigation pertaining to a third party and certain transactions",
+   "Delays in disclosures to Stock Exchanges regarding certain litigations/proceedings involving Company/Promoter/Director",
+   "Litigation by bondholders (mentioned in auditors' emphasis of matters)",
+   "Shareholder complaints received before Stock Exchange regarding SEBI LODR compliance; addressed and closed by Stock Exchange during September 2025",
    "Visit of officials of the Enforcement Directorate (ED) to the residence of the Promoters and the Company's Registered Office on April 16, 2025, in connection with an ongoing investigation pertaining to a third party and certain transactions related thereto",
    "Delays in making requisite disclosures to Stock Exchanges in respect of certain litigations/proceedings involving the Company/Promoter/Director",
    "Details of corrective actions taken or underway, based on any adverse order in intellectual property related disputes wherein usage of traditional knowledge is involved: Nil",
    "Status quo directions issued by the Hon'ble National Company Law Tribunal vide its Order dated February 13, 2025 with respect to the composition of the Board of Directors of the Company",
-   "Legal proceedings for recovery of USD 40 million FCCB amount pending before High Court of Justice, King's Bench Division.",
-   "Arbitration invoked by Vikas Lifecare Limited regarding 51% equity shares of EIHL; settled during quarter ended June 30, 2025 through settlement deed; 51% shares transferred to VLL; regulatory approvals in process.",
+   "Legal proceedings for recovery of USD 40 million (FCCB) pending before High Court of Justice, King's Bench Division.",
+   "Arbitration invoked by Vikas Lifecare Limited; matter settled during quarter ended June 30, 2025 through settlement deed; 51% equity shares of EIHL transferred to VLL.",
    "NCLT Order dated February 13, 2025 regarding discrepancies in cessation/relieving dates of resigned director.",
-   "Ongoing legal proceeding by Bull Value Incorporated VCC Sub-Fund (bondholder) before Hon'ble Commercial Court, Dwarka, New Delhi challenging corporate actions including Right Issue by Delphi World Money Limited, transfer of management control of Ebix Travels Private Limited to DWML, and capital restructuring; interim order to maintain status quo; matter sub-judice; outcome not ascertainable.",
-   "Litigations pending against Company in relation to issuance of securities including preferential allotments, warrants and FCCBs; management believes Company's position appropriately supported under applicable legal framework; outcome not ascertainable.",
-   "Legal case filed by Company for recovery of pending FCCB proceeds pending as on reporting date.",
-   "Demand/recall notices from M/s Shrestha Finvest Limited for inter-corporate borrowings aggregating Rs 40.00 million plus interest Rs 8.78 million; company disputed demand and challenged validity; matter under legal consideration.",
-   "Legal proceedings for recovery of USD 40 million (second tranche FCCBs) pending before High Court of Justice, King's Bench Division, England and Wales",
-   "Dispute over unsecured loans from others: demand/recall notices received, validity challenged based on ICD Agreement dated 03.08.2024, matter under legal consideration (Note 49)",
-   "Proceedings initiated by Vedas Opportunities Fund Tripro Administrators Limited alleging non-disclosure of proposed fundraising through FCCBs and consequential dilution. Interim injunction vacated, appeal dismissed in favour of Company on January 9, 2026.",
-   "Petition filed by Mr. Sunil Kumar Aggarwal under Sections 241 and 244 of Companies Act, 2013 before NCLT New Delhi regarding FCCB Offering Circular dated August 23, 2024. NCLT directed status quo on February 13, 2025, upheld March 6, 2025. Connected proceedings by Mr. Deepak Khullar and Ms. Monika.",
-   "Legal proceedings initiated for recovery of USD 40 million FCCB proceeds pending before High Court of Justice, King's Bench Division.",
-   "Disputes between Eraaya Lifespaces Limited and bondholders regarding 100% pledge of equity shares of Ebix Inc as per Offering Circular terms, pledge remains pending.",
-   "Arbitration proceedings with Vikas Lifecare Limited concluded through settlement deed, 51% equity shares of Ebix International Holdings Limited transferred to VLL.",
-   "Bull Value Incorporated VCC Sub-Fund (bondholder of Eraaya Lifespaces Limited) initiated legal proceeding before Hon'ble Commercial Court, Dwarka, New Delhi challenging transfer of shareholding and management control; interim order for status quo; matter sub-judice",
-   "Delphi World Money Limited filed appeals before Hon'ble Appellate Tribunal under SAFEMA against ED adjudication orders imposing penalty of INR 329.07 million on company and INR 35.20 million on Principal Officer for FEMA non-compliance",
-   "Smartclass Educational Services Private Limited's borrower Vitasta Software India Pvt. Ltd. entered Corporate Insolvency Resolution Process (CIRP); loan of INR 61.68 million fully provided for",
-   "Corporate Insolvency Resolution Process (CIRP) on Vayam Technologies Limited (VTL) by NCLT order dated March 25, 2022",
-   "Legal proceedings for recovery of USD 40 million (second tranche of FCCBs) pending before High Court of Justice, King's Bench Division, England and Wales",
-   "Service Tax demand order appeal with statutory deposit of \u20b979.97 million",
-   "Arbitration with erstwhile shareholders - Partial Award 01.06.2023, Final Award 01.09.2023, settled via Consent Terms 06.04.2026, Bombay High Court order 17.04.2026",
-   "Educomp Solutions Limited CIRP - NCLT approved resolution plan 09.10.2023, NCLAT rejected appeal 23.02.2024, Supreme Court SLP pending, contempt petition for performance security pending (next hearing 06.08.2025)",
-   "Zillious Solutions dispute - Arbitration and NCLT petitions, arbitrator awarded \u20b9250 million + \u20b92.92 million + \u20b93.87 million costs, Delhi High Court prohibited recovery of \u20b9385 million corporate deposits (order 22.03.2024), appeal filed (next hearing 18.08.2025)",
-   "Labor dispute - Additional Industrial Tribunal order 22.12.2015 for reinstatement with back wages from Feb 2013, writ petition filed 19.06.2016 pending, \u20b91.59 million deposited in court",
-   "FCCB second tranche - Legal recovery proceedings pending before High Court of Justice, King's Bench Division, England and Wales for USD 40 million proceeds",
-   "Unsecured loans - Demand/recall notices received, disputed by company based on ICD Agreement 03.08.2024, matter under legal consideration",
-   "Arbitration with Vikas Lifecare Limited settled via settlement deed; 51% EIHL shares transferred",
+   "Ongoing legal proceeding initiated by Bull Value Incorporated VCC Sub-Fund, a bondholder of the Company (ELL), before the Hon'ble Commercial Court, Dwarka, New Delhi, challenging the corporate actions including the Right Issue by Delphi World Money Limited (DWML) (a step-down subsidiary), transfer of management control of Ebix Travels Private Limited (ETPL) (a step down subsidiary) to DWML, and capital restructuring. The Hon'ble Court has passed an interim order directing the parties to maintain status quo in respect of the subject matter of the suit, and the matter is presently sub-judice.",
+   "Certain litigations are pending against the Company in relation to the issuance of securities, including preferential allotments, warrants and FCCBs. Management, supported by legal advice, is actively pursuing these matters and believes that the Company's position is appropriately supported under the applicable legal framework.",
+   "During the year, the Company received demand/recall notices from M/s Shrestha Finvest Limited in respect of inter-corporate borrowings aggregating to Rs. 40.00 Millions, together with interest of Rs. 8.78 Million. The Company has disputed the aforesaid demand and has challenged the validity of the recall notices with reference to the terms and conditions of the ICD Agreement dated 3 August 2024. The matter is presently under legal consideration.",
+   "The Company has filed a legal case for recovery of pending FCCB proceeds which is pending as on the reporting date.",
+   "Legal proceedings for recovery of USD 40 million FCCB second tranche pending before High Court of Justice, King's Bench Division, England and Wales",
+   "Dispute over unsecured loans from others (\u20b940 million): demand/recall notices received, claims challenged based on ICD Agreement dated 03.08.2024, matter under legal consideration",
+   "Proceedings initiated by Vedas Opportunities Fund Tripro Administrators Limited alleging non-disclosure of proposed fundraising through FCCBs and consequential dilution",
+   "Petition filed by Mr. Sunil Kumar Aggarwal under Sections 241 and 244 of Companies Act, 2013 before NCLT New Delhi regarding FCCB Offering Circular dated August 23, 2024",
+   "Connected proceedings initiated by Mr. Deepak Khullar and Ms. Monika alleging non-compliance with status quo directions",
    "Legal proceedings for recovery of USD 40 million FCCB proceeds pending before High Court of Justice, King's Bench Division",
-   "NCLT interim order dated February 13, 2025 directing status quo on Offering Circular transactions",
-   "Commercial suit by Bull Value Incorporated VCC Sub-Fund challenging shareholding change in Ebix Travels and Rights Issue; interim status quo order dated November 27, 2025",
-   "Execution of arbitral award in Ashok Kumar Goel & Ors. vs. Ebix Technologies Limited & Ors.; bank accounts attached; settlement filed; restrictions lifted for ETL and ECWML, EPSPL still restricted",
-   "Vitasta Software India Private Limited admitted to CIRP; loan impairment provision made",
-   "MCA inquiry under Section 210(1)(c), SEBI investigation under Section 11C(3), Income Tax summons under Section 246(2)",
-   "Disputed inter-corporate borrowing recall notices from Shrestha Finvest Limited"
+   "Arbitration proceedings with Vikas Lifecare Limited concluded through settlement deed with transfer of 51% equity shares of EIHL",
+   "Commercial suit by Bull Value Incorporated VCC Sub-Fund before District Judge (Commercial Court), Dwarka, Delhi against Delphi World Money Limited, Eraaya Lifespaces Limited and others challenging change in shareholding of Ebix Travels Private Limited and Rights Issue (interim status quo order dated November 27, 2025)",
+   "Legal proceedings for recovery of USD 40 million FCCB subscription amount pending before High Court of Justice, King's Bench Division",
+   "NCLT interim order directing status quo on transactions from FCCB Offering Circular",
+   "Arbitration invoked by Vikas Lifecare Limited, settled through settlement deed with 51% equity shares of EIHL transferred",
+   "MCA inquiry under Section 210(1)(c)",
+   "SEBI investigation under Section 11C(3)",
+   "Income Tax Department summons under Section 246(2)",
+   "Litigations pending against issuance of securities, preferential allotments, warrants and FCCBs",
+   "Litigation by Bull Value Incorporated VCC Sub-Fund (bondholder of Eraaya Lifespaces Limited) before Hon'ble Commercial Court, Dwarka, New Delhi challenging transfer of shareholding and management control; interim order for status quo; matter sub-judice",
+   "Adjudication orders by Directorate of Enforcement (ED) on Delphi World Money Limited (DWML) and its Principal Officer for FEMA non-compliance; appeals filed before Hon'ble Appellate Tribunal under SAFEMA",
+   "Corporate Insolvency Resolution Process (CIRP) of Vitasta Software India Pvt. Ltd., borrower of Smartclass Educational Services Private Limited (SESPL)",
+   "Corporate Insolvency Resolution Process (CIRP) on Vayam Technologies Limited (VTL) since March 25, 2022",
+   "Legal proceedings for recovery of USD 40 million (second tranche of FCCBs) pending before High Court of Justice, King's Bench Division, England and Wales",
+   "Appeal filed against Service Tax demand order - \u20b979.97 million deposited",
+   "Shareholders' Agreement dispute settled via Consent Terms dated 06.04.2026 before Bombay High Court, bank guarantee of INR 1,450 million, fixed deposits attached aggregating ~INR 364.20 million",
+   "Educomp Solutions Limited CIRP - resolution plan approved by NCLT, appeal rejected by NCLAT, SLP filed in Supreme Court, contempt petition pending for performance security",
+   "Zillious Solutions dispute - arbitrator awarded \u20b9250 million + \u20b92.92 million free cash + \u20b93.87 million legal costs, Delhi High Court prohibited recovery of \u20b9385 million corporate deposits, appeal filed",
+   "Labor dispute - Additional Industrial Tribunal ordered reinstatement with back wages from Feb 2013, writ petition pending in High Court, \u20b91.59 million deposited in court",
+   "NCLT interim order dated February 13, 2025 directing status quo on transactions from FCCB Offering Circular",
+   "Arbitration with Vikas Lifecare Limited concluded through settlement deed for transfer of 51% EIHL shares",
+   "Commercial suit by Bull Value Incorporated VCC Sub-Fund challenging shareholding change in Ebix Travels Private Limited and Rights Issue",
+   "Interim order dated November 27, 2025 directing status quo in Bull Value suit",
+   "Vitasta Software India Private Limited admitted to Corporate Insolvency Resolution Process (CIRP)",
+   "Ongoing dispute with FCCB bondholders delaying pledge of Ebix Inc. shares",
+   "Preliminary inquiry by Ministry of Corporate Affairs",
+   "Preliminary investigation by SEBI",
+   "Income Tax Department summons in connection with investigations relating to third parties"
   ],
   "people": {
    "key_management": [
@@ -427,10 +447,6 @@
     {
      "name": "Mr. Ashish Sharma",
      "role": "Chief Financial Officer (CFO)"
-    },
-    {
-     "name": "Mr. Vikas Garg",
-     "role": "Promoter and Director"
     },
     {
      "name": "Ashish Jaitly",
@@ -451,6 +467,14 @@
     {
      "name": "Urvashi Upadhyay",
      "role": "Company Secretary, Compliance Officer and KMP (effective April 18, 2026)"
+    },
+    {
+     "name": "C. S. Murthy",
+     "role": "Former Chief Financial Officer (stepped down March 28, 2026)"
+    },
+    {
+     "name": "Vasudha Aggarwal",
+     "role": "Former Company Secretary, Compliance Officer and KMP (resigned January 17, 2026)"
     },
     {
      "name": "Ms. Urvashi Upadhyay",
@@ -505,6 +529,10 @@
      "role": "Chief Financial Officer"
     },
     {
+     "name": "CA SACHIN SINGHAL",
+     "role": "Partner, KSMC & Associates (Auditor)"
+    },
+    {
      "name": "Ashish Jaitly",
      "role": "Director"
     },
@@ -515,10 +543,6 @@
     {
      "name": "Ashish Sharma",
      "role": "CFO Cum Director"
-    },
-    {
-     "name": "Vice President (Finance) and Chief Financial Officer",
-     "role": "Chief Operating Decision Maker"
     },
     {
      "name": "Mr. Vikas Garg",
@@ -538,89 +562,89 @@
     },
     {
      "name": "Seema Garg",
-     "role": "KMP / Relative of KMP"
+     "role": "KMP / Relative"
     },
     {
      "name": "Usha Garg",
-     "role": "KMP / Relative of KMP"
+     "role": "KMP / Relative"
     },
     {
      "name": "Vikas Garg",
-     "role": "KMP / Relative of KMP"
-    },
-    {
-     "name": "CA SACHIN SINGHAL",
-     "role": "Partner, KSMC & Associates (Auditor)"
+     "role": "KMP"
     },
     {
      "name": "Ashish Sharma",
      "role": "Chief financial officer"
+    },
+    {
+     "name": "Vikas Garg",
+     "role": "Promoter"
     }
    ],
    "employees": 19
   },
   "dividend_per_share": 0,
   "other_notable": [
-   "Company name changed from Eraaya Lifespaces Limited to Ebix Limited (approved by Board on February 12, 2025, but not completed due to non-receipt of Member approval; reconsidered after financial year closure).",
-   "Registered office shifted to 54, Janpath, New Delhi \u2013 110001, effective May 30, 2025.",
-   "Acquisition of Ebix Inc. and its global subsidiaries completed during financial year ended March 31, 2025; FY 2025-26 is first full year of operations post-acquisition.",
-   "60th AGM scheduled for September 30, 2026, at 04:30 P.M. (IST) through VC/OAVM.",
+   "Company name changed from Eraaya Lifespaces Limited to Ebix Limited (approved by Board on February 12, 2025, but not completed due to non-receipt of Member approval during FY 2025-26).",
+   "Registered office shifted to 54, Janpath, New Delhi \u2013 110001 with effect from May 30, 2025.",
+   "Acquisition of Ebix Inc. and its global subsidiaries completed during FY 2024-25; FY 2025-26 is first full year of operations post-acquisition.",
+   "60th AGM scheduled for September 30, 2026 at 04:30 P.M. (IST) through VC/OAVM.",
    "Remote e-voting period: September 27, 2026 (9:00 A.M.) to September 29, 2026 (5:00 P.M.).",
    "Cut-off date for voting: September 23, 2026.",
    "Scrutinizer: Ms. Shubhangi Agarwal, Practicing Company Secretary.",
-   "Registrar and Share Transfer Agent: Skyline Financial Services Private Limited.",
-   "SEBI mandated dematerialization of securities for investor service requests; Letter of Confirmation requirement dispensed with effective April 2, 2026.",
-   "Online Dispute Resolution (ODR) portal introduced by SEBI at https://smartodr.in/login.",
+   "RTA: Skyline Financial Services Private Limited.",
+   "No dividend recommended for FY 2025-26.",
+   "No transfer to General Reserves.",
+   "No change in nature of business during FY 2025-26.",
    "Company name changed from 'Eraaya Lifespaces Limited' to 'Ebix Limited' effective June 18, 2026, following acquisition of Ebix Inc. and global subsidiaries",
-   "Authorized Share Capital: Rs. 75,00,00,000 (75 crore equity shares of Re.1 each) as on March 31, 2026",
-   "Paid-up Share Capital: Rs. 20,66,94,160 (20,66,94,160 equity shares of Re.1 each) as on March 31, 2026",
-   "Preferential issue of 2,70,00,000 convertible warrants to Promoter Group at Rs.81 per warrant (Rs.80 premium) approved in AGM September 28, 2024; warrants converted to equity shares in FY 2025-26 on various dates",
-   "No public deposits accepted during FY 2025-26",
-   "Cost audit not applicable for FY 2025-26",
-   "CSR provisions not applicable as Company did not meet threshold limits in immediately preceding financial year",
+   "Authorized Share Capital: Rs. 75,00,00,000 (75,00,00,000 equity shares of Re.1 each) as on March 31, 2026",
+   "Paid-up Share Capital: Rs. 20,66,94,160 (20,66,94,160 fully paid-up equity shares of Re.1 each) as on March 31, 2026",
+   "Preferential issue of 2,70,00,000 convertible warrants to Promoter Group at Rs.81 per warrant (including Rs.80 premium) approved January 18, 2025; warrants converted to equity shares during FY 2025-26 on various dates",
+   "No public deposits accepted during the year",
+   "Cost audit not applicable for the year",
+   "CSR provisions not applicable as Company did not meet threshold limits in preceding financial year",
    "Board comprised 10 Directors as on March 31, 2026: 4 Executive, 1 Non-executive Non-Independent, 5 Independent",
-   "8 Board Meetings held during FY 2025-26",
-   "Risk Management Committee constituted upon being ranked among top 1,000 listed entities as on December 31, 2024; continues to apply under Regulation 3(1A) despite not being in top 1,000 as on December 31, 2025",
-   "BRSR applicable under Regulation 3(1A) despite not being in top 1,000 by market cap as on December 31, 2025",
-   "No sexual harassment complaints received during FY 2025-26",
-   "Company confirms compliance with Maternity Benefit Act, 1961",
+   "Eight Board meetings held during the year",
+   "Risk Management Committee constituted upon being ranked among top 1,000 listed entities as on December 31, 2024; continues to apply under Regulation 3(1A) of SEBI LODR",
    "Vigil Mechanism/Whistleblower Policy established for Directors, employees and stakeholders",
    "Settlement Agreement dated May 14, 2025 with Vikas Lifecare Limited (VLL): 51% equity shareholding in Ebix International Holdings Limited (EIHL) transferred to VLL in full settlement; Company retains specified rights in management, operations and key decision-making of EIHL and subsidiaries",
-   "Company formerly known as Eraaya Lifespaces Limited, name changed to Ebix Limited effective June 18, 2026 after receiving fresh Certificate of Incorporation from ROC",
-   "Preferential issue of warrants at \u20b981 per warrant; 25% upfront received; balance 75% received subsequently; warrants converted to equity shares on various dates in Dec 2025 - Jan 2026 (total 1,60,00,000 warrants converted)",
-   "Registered office shifted to 54, Janpath, New Delhi - 110001 effective May 30, 2025",
-   "Listed on BSE (Scrip Code: 531035); Annual Listing Fee for FY 2025-26 paid",
-   "Financial statements prepared in accordance with IndAS under Section 133 Companies Act, 2013",
-   "No application or proceeding pending under Insolvency and Bankruptcy Code, 2016 during FY 2025-26",
-   "No difference between valuation at time of one-time settlement and valuation while taking loans from banks/FIs",
-   "Secretarial Standards SS-1 and SS-2 complied with",
+   "Related party transactions approved/ratified by shareholders at EGM held June 8, 2026 after initial resolutions failed to secure requisite majority",
+   "No sexual harassment complaints reported during the year",
+   "Company confirms compliance with Maternity Benefit Act, 1961",
+   "Board's view: no significant risk factors threatening existence of Company; adequate risk management infrastructure in place",
+   "Code of Conduct for Prevention of Insider Trading in place",
+   "Company listed on BSE (Scrip Code: 531035); paid Annual Listing Fee for FY 2025-26",
+   "Compliance with Secretarial Standards SS-1 and SS-2 issued by ICSI",
    "Code of Conduct applicable to Board, KMP, Senior Management and all employees; placed on website www.eraayalife.com; all Board Members and Senior Management confirmed compliance",
-   "Executive Director/CFO Certificate obtained as per Regulation 17(8) SEBI LODR",
-   "Director's Responsibility Statement confirms compliance with accounting standards, going concern basis, adequate accounting records, fraud prevention systems, and legal compliance systems",
-   "Shareholder approvals for statutory matters (Sections 180(1)(a), 180(1)(c), 185, 186, 188) not achieved initially; subsequently obtained in next financial year",
-   "Certain transactions exceeded limits under Sections 186 and 188 requiring shareholder approval",
-   "Shareholder complaints received and addressed; all closed by Stock Exchange during September 2025",
-   "Sexual Harassment of Women at Workplace Act applicable but requisite documents/records not made available for verification",
-   "Adequate systems and processes for compliance monitoring; forms/returns filed with ROC/MCA within prescribed time or with additional fee for delays",
-   "Insufficient disclosure under SEBI Circular No. SEBI/HO/CFD/PoD2/CIR/P/0155 in relation to media release dated July 22, 2025, inadvertently omitted at time of initial filing; submitted on July 24, 2025 upon BSE instructions",
-   "Incorrect document uploaded in place of Annual Report under Regulation 34 of SEBI (LODR) Regulations, 2015; error identified and rectified by filing correct Annual Report on September 13, 2025",
-   "Delay in disclosure made on April 19, 2025 regarding ED visit on April 16, 2025; delay was inadvertent and unintentional due to oversight in internal process",
+   "Insider Trading Code compliance confirmed by Directors and designated employees",
+   "Financial statements prepared under IndAS per Section 133 Companies Act, 2013",
+   "No application or proceeding under Insolvency and Bankruptcy Code, 2016 during FY 2025-26",
+   "No difference between one-time settlement valuation and loan valuation from banks/FIs",
+   "Preferential issue of Warrants at \u20b981 per Warrant; 25% upfront, balance 75% received; Warrants converted to equity shares on: Dec 26, 2025 (42,00,000), Dec 29, 2025 (44,40,000), Jan 1, 2026 (15,00,000), Jan 2, 2026 (26,60,000), Jan 5, 2026 (32,00,000)",
+   "Registered office shifted to 54, Janpath, New Delhi 110001 effective May 30, 2025",
+   "Name changed from Eraaya Lifespaces Limited to Ebix Limited; fresh Certificate of Incorporation received June 18, 2026",
+   "Shareholders' approval obtained in subsequent financial year for matters including Sections 180(1)(a), 180(1)(c), 185, 186, 188 where requisite threshold not achieved earlier",
+   "Secretarial Audit conducted by Shubhangi Agarwal & Associates (M. No. F12624, C.P. No. 19144); report dated September 7, 2026",
+   "Statutory Auditors' observations and Board's comments detailed in Annexure-I",
+   "Secretarial Auditors' observations and Board's comments detailed in Annexure-III",
+   "Cautionary note on forward-looking statements in Board's Report",
+   "Insufficient disclosure under SEBI Circular No. SEBI/HO/CFD/PoD2/CIR/P/0155 in relation to media release dated July 22, 2025; disclosures submitted on July 24, 2025 after BSE instructions",
+   "Incorrect document uploaded in place of Annual Report under Regulation 34 of SEBI (LODR) Regulations, 2015; rectified by filing correct Annual Report on September 13, 2025",
+   "Delay in disclosure made on April 19, 2025 regarding ED visit on April 16, 2025; attributed to oversight in internal process",
    "BSE imposed fines of Rs. 8,82,050 for delay in filing financial results, prior intimation of Board meeting, and RMC constitution",
+   "No formal Anti-Corruption or Anti-Bribery Policy adopted; ethical conduct embedded in operations",
+   "No formal Equal Opportunity Policy under Rights of Persons with Disabilities Act, 2016",
+   "No formal employee benefit schemes (health insurance, accident insurance, maternity/paternity benefits, daycare) implemented due to limited workforce size",
+   "No retirement benefits (PF, Gratuity, ESI, Superannuation, Post-Retirement Medi-Claim) applicable as no eligible employees under statutory thresholds",
    "CSR not applicable as per Section 135 of Companies Act, 2013",
    "Turnover for FY 2025-26: Rs. 716 Lakhs",
    "Net worth as at March 31, 2026: Rs. 2,9187.2 Lakhs",
-   "No formal Anti-Corruption or Anti-Bribery Policy adopted",
-   "No formal Equal Opportunity Policy as per Rights of Persons with Disabilities Act, 2016",
-   "No specific commitments, goals and targets set with defined timelines for ESG principles",
-   "No independent external assessment/evaluation of policies conducted",
-   "ESG Committee constituted by Board of Directors for sustainability related issues",
-   "Company operates on standalone basis for Ebix Lifespaces Limited",
-   "Reporting boundary: Standalone basis for Ebix Lifespaces Limited",
-   "Company has various step-down subsidiaries/associates engaged in various businesses across multiple international markets as disclosed in Consolidated Financial Statements",
-   "Company has a Whistleblower policy and Vigil Mechanism Policy for grievance redressal",
-   "No formal occupational health and safety management system implemented",
-   "No formal performance and career development reviews conducted for employees or workers in FY2025-26 and FY2024-25",
-   "No training programs on health and safety or skill upgradation conducted as business model does not explicitly require employee/worker training"
+   "ESG Committee constituted by Board of Directors for sustainability oversight",
+   "Policies covering NGRBC principles approved by Board; available on company website",
+   "No independent external assessment of policies conducted; internal scrutiny only",
+   "No specific national/international codes/certifications adopted for BRSR principles",
+   "No specific ESG commitments/goals with defined timelines",
+   "Accounts payable days: 0 for both FY2025-26 and FY2024-25"
   ],
   "risks": [
    "Regulatory proceedings and investigations initiated or continuing before competent authorities",
@@ -632,21 +656,21 @@
    "Investments in CCPS based on valuation reports with significant growth assumptions, realizability not ascertainable",
    "Insufficient audit evidence for business rationale of investments and inter-corporate deposits",
    "Material related party transactions without prior shareholder approval",
-   "Non-compliance with SEBI LODR Regulations (Risk Management Committee constitution, financial results submission, Board meeting intimation, media release disclosures, Annual Report filing, disclosure of ED visit and litigations)",
-   "Non-compliance with Sexual Harassment of Women at Workplace Act provisions (records not made available for verification)",
+   "Non-compliance with SEBI LODR Regulations (Risk Management Committee constitution, financial results submission, prior intimation of Board meetings, media release disclosures, Annual Report filing, disclosure of ED visit and litigations)",
+   "Ongoing investigation by Enforcement Directorate at Promoters' residence and Company's Registered Office",
    "Legal proceedings involving former Chairman Mr. Robin Raina",
-   "Going concern assumption highlighted by statutory auditors",
-   "Non-compliance with Section 186 of Companies Act, 2013",
-   "FEMA compliance matters",
-   "FCCB related matters",
+   "Non-compliance with Sections 186 and 188 of Companies Act, 2013",
+   "Going concern assumption highlighted by auditors",
+   "Compliance issues under FEMA, FCCBs, corporate and capital structure matters",
    "Litigation by bondholders",
    "Transfer of shares to Vikas Lifecare Limited",
-   "Inadequate water supply or fluctuations in availability impacting customer footfall at hotels and resort locations",
+   "Non-availability of records for Sexual Harassment Act compliance verification",
+   "Inadequate water supply or fluctuations in availability impacting customer footfall at hotels and resorts",
    "Non-adherence to health and safety measures at workplace and surrounding communities posing risk to reputation and employee welfare",
    "Delay in rapid adoption of new technology and cultivation of innovative culture may leave company behind top digital marketing companies",
    "Penalties and fines for failure to comply with water pollution regulations under Water (Prevention and Control of Pollution) Act, 1974",
-   "Adverse effects on Company's reputation and distrust among investors due to health & safety non-compliance",
-   "Unable to maintain customer niche while operating with obsolete technology",
+   "Adverse effects on company's reputation and distrust among investors due to health & safety non-compliance",
+   "Company unable to maintain customer niche while operating with obsolete technology",
    "Regulatory and Geopolitical Risks: Changes in regulatory requirements, taxation, trade policies and geopolitical conditions across countries may affect operations, costs and business performance.",
    "Intense Competition: The Company's businesses operate in highly competitive markets, with established global players as well as agile digital-first Companies continuously introducing new products, technologies and business models.",
    "Cybersecurity and Data Privacy Risks: The Company's technology-driven operations expose it to cybersecurity threats, data breaches, system disruptions and evolving data privacy requirements, which could affect customer trust and business continuity.",
@@ -656,59 +680,65 @@
    "The Company did not engage in any foreign exchange or commodity hedging transactions during the year.",
    "Delays in deposit of statutory dues while continuing business and investment activities.",
    "Investments in CCPS based on valuation reports with significant growth assumptions; realizability and returns not ascertainable.",
-   "Material related party transactions entered without prior shareholder approval up to date of financial statements approval.",
-   "Acquisition consideration of US $27.327 million remains payable; FCCB USD 40 million yet to be received with legal proceedings pending; pledge of equity shares of Ebix Inc. for FCCBs remains pending.",
-   "Delay in constitution of Risk Management Committee; delay/non-submission of prior intimation for certain Board Meetings; prior approval of shareholders not obtained for certain related party transactions up to date of financials.",
-   "Ongoing litigation by bondholders (Bull Value Incorporated VCC Sub-Fund) challenging corporate actions including Right Issue by Delphi World Money Limited, transfer of management control of Ebix Travels Private Limited, and capital restructuring; interim order to maintain status quo; outcome not ascertainable.",
-   "Legal proceedings pending in relation to issuance of securities including preferential allotments, warrants and FCCBs; outcome not ascertainable.",
-   "Going concern assumption: Company incurred losses during current and previous years; financial statements prepared on going concern basis considering positive net worth, future business plans, expected operational cash flows, ongoing fund-raising initiatives, available financial resources and financial support committed by promoters and certain material subsidiaries.",
-   "Loans and investments made in non-compliance with Section 186(8) of Companies Act, 2013 due to existing defaults in repayment of interest in respect of certain borrowings; matter under consideration and being pursued on legal grounds.",
-   "Non-compliance with certain provisions of Foreign Exchange Management Act, 1999 and rules/regulations thereunder in respect of Overseas Direct Investment relating to acquisition of Ebix Inc., including pending filing of Form ODI Part II and Annual Performance Report with Authorised Dealer Bank / Reserve Bank of India; certain compliances/filings relating to Foreign Currency Convertible Bonds (FCCBs), including compliances pertaining to partial conversion of FCCBs into equity shares during previous year, are yet to be completed with applicable regulatory authorities; management in process of undertaking necessary steps for regularisation including delayed filings, payment of applicable fees and/or compounding of contraventions.",
-   "Company not regular in depositing undisputed statutory dues including GST, Provident Fund, Employees' State Insurance, Income Tax, Sales Tax, Service Tax, duty of Custom, duty of Excise, Value Added Tax, Cess and other material statutory dues; arrears of outstanding statutory dues as at March 31, 2026 for period more than six months: CGST and SGST under RCM Rs 24,03,300, IGST under RCM Rs 35,70,069, TDS-Contractor Rs 18,51,838, TDS-Foreign Payments Rs 1,39,08,346, TDS-Professional Fees Rs 63,72,580, TDS-Rent Rs 2,25,874, TDS-Salary Rs 50,69,055, Total Rs 3,34,01,062.",
-   "Received demand/recall notices from M/s Shrestha Finvest Limited in respect of inter-corporate borrowings aggregating to Rs 40.00 million together with interest of Rs 8.78 million; company disputed the demand and challenged validity of recall notices; matter under legal consideration; amount not acknowledged as due and payable; no adjustment made in financial statements.",
-   "FCCBs raised by company to be secured by pledge of 100% equity shares of EBIX Inc. (subsidiary); as on reporting date, pledge of such shares has not yet been created; company filed legal case for recovery of pending FCCB proceeds pending as on reporting date.",
-   "Transactions with related parties during the year not in compliance with provisions of Sections 177 and 188 of Companies Act, 2013, as requisite approvals for certain material related party transactions had not been obtained as at date of approval of financial statements.",
-   "Audit trail pertaining to financial period 1st April 2023 to 30th March 2024 has not been preserved for the accounting software as per statutory requirements for record retention.",
-   "Deferred recognition of liabilities arising from FCCBs; acknowledged contingent liabilities of Rs 163.55 crore towards unrecognised interest accrued up to March 31, 2026; deferred application of Ind AS 32 relating to accounting of compound financial instruments in respect of FCCBs.",
-   "Inherent limitations of Internal Financial Controls Over Financial Reporting, including the possibility of collusion or improper management override of controls, material misstatements due to error or fraud may occur and not be detected.",
-   "Projections of any evaluation of the Internal Financial Controls Over Financial Reporting to future periods are subject to the risk that the internal financial controls over financial reporting may become inadequate because of changes in conditions, or that the degree of compliance with the policies or procedures may deteriorate.",
+   "Material related party transactions without prior shareholder approval up to date of financial statements approval.",
+   "US$ 27.327 million acquisition consideration payable for Ebix Inc. acquisition.",
+   "US$ 40 million of FCCB issuance yet to be received; legal proceedings pending in High Court of Justice, King's Bench Division.",
+   "Pledge of equity shares of Ebix Inc. for FCCB security remains pending as at reporting date.",
+   "Delay in constitution of Risk Management Committee; fines paid.",
+   "Delay/non-submission of prior intimation of certain Board Meetings to Stock Exchange; fines paid.",
+   "Prior approval of shareholders not obtained for certain related party transactions up to date of financials.",
    "USD 40 million pertaining to second tranche of FCCBs yet to be received; legal proceedings pending before High Court of Justice, King's Bench Division, England and Wales",
-   "Unsecured loans from others: company received demand/recall notices, disputed claims, matter under legal consideration (Note 49)",
+   "Unsecured loans from others of \u20b940 million: company received demand/recall notices, disputed claims, matter under legal consideration",
    "Pledge on shares of Ebix Inc for FCCBs yet to be created as on reporting date",
-   "Trade receivables subject to confirmation/reconciliation; consequential adjustments if any",
+   "Trade receivables subject to confirmation/reconciliation",
    "Credit risk from customers or counterparties failing to discharge contractual obligations",
    "Liquidity risk in meeting obligations associated with financial liabilities",
    "Interest rate risk on borrowings with fixed interest rates",
-   "Currency risk on borrowings, receivables and payables in foreign currency",
+   "Currency risk on borrowings, receivables and other payables in foreign currency",
    "Competition and price risk from competitors",
    "Equity price risk from investments classified as FVTOCI and FVTPL",
-   "internal financial controls over financial reporting may become inadequate because of changes in conditions, or that the degree of compliance with the policies or procedures may deteriorate",
-   "Legal disputes with erstwhile shareholders of Zillious Solutions Private Limited",
-   "Contempt petition regarding performance security in Educomp Solutions Limited CIRP",
-   "Dispute over valuation and purchase of 20% shareholding in arbitration with Ebix Group",
-   "Legal proceedings for recovery of corporate deposits of \u20b9385 million from Zillious",
-   "Writ petition against labor court order for reinstatement of ex-employee with back wages",
-   "Demand/recall notices for unsecured loans of \u20b940 million disputed by company",
-   "Legal recovery proceedings for FCCB second tranche proceeds of USD 40 million pending in High Court of Justice, England and Wales",
-   "Salary Increases- Actual salary increases will increase the Plan's liability. Increase in salary increase rate assumption in future valuations will also increase the liability.",
-   "Investment Risk \u2013 If Plan is funded then assets liabilities mismatch & actual investment return on assets lower than the discount rate assumed at the last valuation date can impact the liability.",
-   "Discount Rate : Reduction in discount rate in subsequent valuations can increase the plan's liability.",
-   "Mortality & disability \u2013 Actual deaths & disability cases proving lower or higher than assumed in the valuation can impact the liabilities.",
-   "Withdrawals \u2013 Actual withdrawals proving higher or lower than assumed withdrawals and change of withdrawal rates at subsequent valuations can impact Plan's liability.",
-   "Credit risk is the risk of financial loss to the group if a customer or counterparty to the financial instrument fails to meet its financial obligations, and arises principally from the Group receivables from customers.",
-   "Liquidity risk is the risk that the Group will encounter difficulty in meeting the obligations associated with its financial liabilities that are to be settled by delivering cash or another financial asset.",
-   "Market risk is the risk of loss of future earnings, fair values or future cash flows that may result from adverse changes in market rates and prices (such as interest rates and foreign currency exchange rates) or in the price of market risk-sensitive instruments as a result of such adverse changes in market rates and prices.",
-   "Currency risk: The fluctuation in foreign currency exchange rates may have potential impact on the statement of profit or loss and other comprehensive income and equity.",
-   "Interest rate risk: The group exposure to the risk of changes in market interest rates related primarily to the group's term deposits with banks with floating interest rates.",
-   "Ongoing disputes with FCCB bondholders delaying pledge of equity shares",
-   "NCLT interim order directing status quo on transactions from Offering Circular",
-   "Pending regulatory compliances under FEMA for ODI and FCCB issuances",
-   "Bank account restrictions due to legal attachments and KYC issues",
-   "Uncertain recoverability of loans to entities under CIRP",
-   "Non-compliance with Section 186 of Companies Act for loans and investments",
-   "Preliminary inquiries by MCA, SEBI, and Income Tax Department",
+   "Ongoing legal proceedings relating to issuance of securities, preferential allotments, warrants and FCCBs",
+   "Non-compliance with FEMA regulations for Overseas Direct Investment and FCCB filings",
+   "Loans and investments made in non-compliance with Section 186 of Companies Act",
    "Pending shareholder approvals for material related party transactions",
-   "Unsecured securitization of step-down subsidiary assets per promissory note terms"
+   "Restricted bank balances due to arbitral awards and pending KYC compliance",
+   "Contingent liabilities of \u20b9163.55 crore towards unrecognised interest on FCCBs",
+   "Investigations by Ministry of Corporate Affairs, SEBI, and Income Tax Department",
+   "Commercial suit challenging change in shareholding and management control of Ebix Travels Private Limited and Rights Issue",
+   "Non-compliance with labour codes implementation",
+   "Going concern dependent on promoter support and fund-raising",
+   "internal financial controls over financial reporting may become inadequate because of changes in conditions, or that the degree of compliance with the policies or procedures may deteriorate",
+   "Goodwill impairment assessment involves significant judgment and key assumptions",
+   "MAT credit of \u20b92,770.94 million written off due to exercise of section 115BAA option",
+   "Trade receivables from VTL subject to CIRP proceedings and settlement agreement",
+   "Legal proceedings pending for recovery of USD 40 million (second tranche of FCCBs) before High Court of Justice, King's Bench Division, England and Wales",
+   "Capital advance of \u20b925.25 million for property purchase - sale deed not executed due to seller obligations",
+   "Advance of \u20b925 million for proposed acquisition cancelled subsequent to reporting date",
+   "Legal recovery proceedings pending before the High Court of Justice, King's Bench Division, England and Wales for FCCB proceeds",
+   "Demand or recall notices received for unsecured loans, disputed by company",
+   "Contempt petition pending before NCLT for non-compliance regarding performance security in Educomp Solutions case",
+   "Arbitration award against group for Zillious Solutions dispute",
+   "Writ petition pending in High Court against labor court order for employee reinstatement",
+   "Salary Increases - Actual salary increases will increase the Plan's liability. Increase in salary increase rate assumption in future valuations will also increase the liability.",
+   "Investment Risk - If Plan is funded then assets liabilities mismatch & actual investment return on assets lower than the discount rate assumed at the last valuation date can impact the liability.",
+   "Discount Rate: Reduction in discount rate in subsequent valuations can increase the plan's liability.",
+   "Mortality & disability - Actual deaths & disability cases proving lower or higher than assumed in the valuation can impact the liabilities.",
+   "Withdrawals - Actual withdrawals proving higher or lower than assumed withdrawals and change of withdrawal rates at subsequent valuations can impact Plan's liability.",
+   "Credit risk - risk of financial loss if a customer or counterparty fails to meet financial obligations, arising principally from trade receivables.",
+   "Liquidity risk - risk that the Group will encounter difficulty in meeting obligations associated with financial liabilities settled by delivering cash or another financial asset.",
+   "Market risk - risk of loss of future earnings, fair values or future cash flows from adverse changes in market rates and prices (interest rates, foreign currency exchange rates).",
+   "Currency risk - fluctuation in foreign currency exchange rates may impact profit or loss and equity; receivables and payables in foreign currency are not hedged but monitored regularly.",
+   "Interest rate risk - risk that fair value or future cash flows of a financial instrument will fluctuate because of changes in market interest rates, primarily related to term deposits with banks with floating interest rates.",
+   "Ongoing disputes with FCCB bondholders delaying pledge of 100% equity shares of Ebix Inc.",
+   "Non-compliance with FEMA regulations and ODI filings for acquisition of Ebix Inc.",
+   "Non-compliance with Section 186 of Companies Act for loans and investments due to existing borrowings defaults",
+   "Pending regulatory approvals for transfer of 51% shares of Ebix International Holdings Limited to Vikas Lifecare Limited",
+   "Bank account restrictions due to attachment orders and KYC issues in subsidiaries",
+   "Legal proceedings challenging change in shareholding, management control, and Rights Issue",
+   "Uncertain recoverability of loan to Vitasta Software India Private Limited admitted into CIRP",
+   "Pending securitization of assets of Ebix Latin America Tecnologia E Consultoria Ltda in favor of lenders",
+   "Preliminary inquiries by Ministry of Corporate Affairs, SEBI, and Income Tax Department",
+   "Deferred accounting treatment for FCCBs as compound financial instruments under Ind AS 32"
   ],
   "subsidiaries": [
    {
@@ -724,37 +754,42 @@
    {
     "name": "EBIX Entertainment Private Limited",
     "holding_pct": 100,
-    "business": "Wholly owned subsidiary incorporated in India during FY 2025-26"
+    "business": "Wholly owned subsidiary incorporated in India to support long-term strategic objectives"
    },
    {
     "name": "EBIX Infraedge Private Limited",
     "holding_pct": 100,
-    "business": "Wholly owned subsidiary incorporated in India during FY 2025-26"
+    "business": "Wholly owned subsidiary incorporated in India to support long-term strategic objectives"
    },
    {
     "name": "EBIX Sports Ventures Private Limited",
     "holding_pct": 100,
-    "business": "Wholly owned subsidiary incorporated in India during FY 2025-26"
+    "business": "Wholly owned subsidiary incorporated in India to support long-term strategic objectives"
+   },
+   {
+    "name": "EBIX Entertainment Pvt. Ltd.",
+    "holding_pct": 100,
+    "business": "Incorporated during FY 2025-26, presently in initial stage of operations, no significant business operations undertaken during the year"
+   },
+   {
+    "name": "EBIX Infraedge Private Limited",
+    "holding_pct": 100,
+    "business": "Incorporated during FY 2025-26, presently in initial stage of operations, no significant business operations undertaken during the year"
+   },
+   {
+    "name": "EBIX Sports Ventures Private Limited",
+    "holding_pct": 100,
+    "business": "Incorporated during FY 2025-26, presently in initial stage of operations, no significant business operations undertaken during the year"
    },
    {
     "name": "Delphi World Money Limited (DWML)",
     "holding_pct": null,
-    "business": "Not specified in this part"
+    "business": "Step-down subsidiary; qualified audit opinion on ICD transactions during year ended March 31, 2026"
    },
    {
-    "name": "EBIX Entertainment Pvt. Ltd.",
+    "name": "Ebix Inc. and its group",
     "holding_pct": null,
-    "business": "Presently in initial stage of operations, no significant business operations undertaken during the year"
-   },
-   {
-    "name": "EBIX Infraedge Private Limited",
-    "holding_pct": null,
-    "business": "Presently in initial stage of operations, no significant business operations undertaken during the year"
-   },
-   {
-    "name": "EBIX Sports Ventures Private Limited",
-    "holding_pct": null,
-    "business": "Presently in initial stage of operations, no significant business operations undertaken during the year"
+    "business": "Comprising more than 55 entities operating across multiple jurisdictions and geographies; complex consolidation process caused delays in financial results submission"
    },
    {
     "name": "Ebix INC.",
@@ -780,6 +815,11 @@
     "name": "EBIX Sports Ventures Private Limited",
     "holding_pct": 100,
     "business": ""
+   },
+   {
+    "name": "Various step down subsidiaries/associates",
+    "holding_pct": null,
+    "business": "engaged in various businesses across multiple international markets"
    },
    {
     "name": "Ebix Inc.",
@@ -814,27 +854,12 @@
    {
     "name": "Ebix Inc.",
     "holding_pct": null,
-    "business": "Global subsidiaries acquired pursuant to Chapter 11 proceedings"
+    "business": "Global subsidiaries acquired pursuant to Chapter 11 proceedings under supervision of Dallas Court, U.S."
    },
    {
     "name": "Ebix International Holdings Limited (EIHL)",
     "holding_pct": null,
-    "business": "Subsidiary of Ebix Inc.; 51% equity shares transferred to Vikas Lifecare Limited"
-   },
-   {
-    "name": "Delphi World Money Limited (DWML)",
-    "holding_pct": null,
-    "business": "step-down subsidiary"
-   },
-   {
-    "name": "Ebix Travels Private Limited (ETPL)",
-    "holding_pct": null,
-    "business": "step-down subsidiary"
-   },
-   {
-    "name": "EBIX Inc.",
-    "holding_pct": null,
-    "business": "subsidiary company"
+    "business": "Subsidiary of Ebix Inc.; 51% equity shares transferred to Vikas Lifecare Limited pursuant to settlement deed."
    },
    {
     "name": "EBIX INC",
@@ -892,34 +917,99 @@
     "business": "Step Down Subsidiary Company"
    },
    {
+    "name": "Ebix Inc.",
+    "holding_pct": null,
+    "business": "Global subsidiaries in Technology, Payment Solutions, Travel, HealthCare, InsurTech"
+   },
+   {
+    "name": "Ebix International Holding Limited (Ebix UK)",
+    "holding_pct": null,
+    "business": "Subsidiary of the group"
+   },
+   {
+    "name": "Delphi World Money Limited",
+    "holding_pct": null,
+    "business": "Step down subsidiary"
+   },
+   {
+    "name": "Ebix Travels Private Limited",
+    "holding_pct": null,
+    "business": "Step down subsidiary"
+   },
+   {
+    "name": "Ebix Technologies Limited",
+    "holding_pct": null,
+    "business": "Step-down subsidiary"
+   },
+   {
+    "name": "EbixCash World Money Limited",
+    "holding_pct": null,
+    "business": "Step-down subsidiary"
+   },
+   {
+    "name": "Ebix Payment Services Private Limited",
+    "holding_pct": null,
+    "business": "Step-down subsidiary"
+   },
+   {
+    "name": "Zillious Solutions Private Limited",
+    "holding_pct": null,
+    "business": "Step-down subsidiary"
+   },
+   {
+    "name": "Ebix Financial Technologies FZ LCC (formerly Miles Software Solutions FZ-LLC)",
+    "holding_pct": null,
+    "business": "Step-down subsidiary"
+   },
+   {
+    "name": "Eraaya Lifestyle Vacation Homes LLC, Dubai",
+    "holding_pct": 100,
+    "business": "Not commenced business operations"
+   },
+   {
+    "name": "Ebix Infraedge Private Limited",
+    "holding_pct": 100,
+    "business": "Not commenced business operations"
+   },
+   {
+    "name": "Ebix Sports Ventures Private Limited",
+    "holding_pct": 100,
+    "business": "Not commenced business operations"
+   },
+   {
+    "name": "Ebix Entertainment Private Limited",
+    "holding_pct": 100,
+    "business": "Not commenced business operations"
+   },
+   {
     "name": "Ebix Inc",
     "holding_pct": null,
-    "business": "Special purpose consolidated financial statements include 54 step-down subsidiaries and 1 step-down associate; total assets \u20b950,947.15 million, total revenue \u20b924,376.20 million, net loss after tax \u20b9(1,789.38) million, other comprehensive income \u20b938.64 million, net cash outflow \u20b965.27 million for year ended March 31, 2026"
+    "business": "Special purpose consolidated financial statements include 54 step-down subsidiaries and 1 step-down associate"
    },
    {
     "name": "Ebix Latin America Tecnologia E Consultoria Ltda",
     "holding_pct": null,
-    "business": "Step-down subsidiary of Ebix Inc; assets subject to securitization pursuant to Secured Promissory Note dated July 26, 2024"
+    "business": "Step-down subsidiary of Ebix Inc; assets subject to securitization per Secured Promissory Note dated July 26, 2024"
    },
    {
     "name": "Ebix E-Learning Ventures Pte Ltd",
     "holding_pct": null,
-    "business": "Step-down subsidiary of Ebix Inc; shareholding arrangement involving transfer of 11.5% shares from Global Edutech Holdings Pte. Ltd. to Ebix Singapore for INR 153.98 million"
+    "business": "Step-down subsidiary of Ebix Inc; shareholding arrangement with Global Edutech Holdings Pte. Ltd. and Ebix Singapore Pte. Ltd."
    },
    {
     "name": "Ebix Singapore Pte. Ltd.",
     "holding_pct": null,
-    "business": "Step-down subsidiary of Ebix Inc; party to settlement agreement for acquisition of 11.5% shares in Ebix E-Learning Ventures Pte Ltd"
+    "business": "Step-down subsidiary of Ebix Inc"
    },
    {
     "name": "Delphi World Money Limited (DWML)",
     "holding_pct": null,
-    "business": "Step-down subsidiary; subject to ED adjudication orders imposing penalty of INR 329.07 million for FEMA non-compliance pertaining to period prior to acquisition by EbixCash World Money Limited under SPA dated December 31, 2018"
+    "business": "Step-down subsidiary; acquired by EbixCash World Money Limited under Share Purchase Agreement dated December 31, 2018; subject to ED adjudication orders for FEMA non-compliance"
    },
    {
     "name": "Smartclass Educational Services Private Limited (SESPL)",
     "holding_pct": null,
-    "business": "Step-down subsidiary (formerly Ebix Smartclass Educational Services Private Limited); made full provision of INR 61.68 million for loan to Vitasta Software India Pvt. Ltd. under CIRP"
+    "business": "Step-down subsidiary; formerly Ebix Smartclass Educational Services Private Limited; made full provision for loan of INR 61.68 million to Vitasta Software India Pvt. Ltd. under CIRP"
    },
    {
     "name": "Eraaya Lifespaces Limited",
@@ -1209,52 +1299,52 @@
    {
     "name": "Ebix Technologies Limited (formerly EbixCash Limited)",
     "holding_pct": null,
-    "business": "provides export services to Ebix Asia Pacific FZ LLC through units located in special economic zones (SEZs)"
+    "business": "Provides export services to Ebix Asia Pacific FZ LLC through SEZ units; eligible for tax holiday benefits under SEZ Act, 2005"
    },
    {
     "name": "Ebix Asia Pacific FZ LLC",
     "holding_pct": null,
-    "business": "step down subsidiary"
+    "business": "Step-down subsidiary receiving export services from Ebix Technologies Limited"
    },
    {
     "name": "Vayam Technologies Limited (VTL)",
     "holding_pct": null,
-    "business": "step down subsidiary; awarded execution of e-governance projects by BSNL, subcontracted to the Company"
+    "business": "Step-down subsidiary; awarded BSNL e-governance projects; sub-contracted to Company; under CIRP since March 25, 2022"
    },
    {
     "name": "Ebix Mobility Software India Limited",
     "holding_pct": null,
-    "business": "holds a flat at Kirol classified as investment property"
-   },
-   {
-    "name": "Brij Gopal Construction Private Limited",
-    "holding_pct": null,
-    "business": "associate company; investment in compulsory convertible preference shares"
+    "business": "Holds flat at Kirol classified as investment property; management intends to utilize for business purposes or subsidiary benefit"
    },
    {
     "name": "BSE EBIX Insurance Broking Private Limited",
     "holding_pct": null,
-    "business": "associate company"
+    "business": "Associate company; 20,04,000 equity shares of \u20b910 each"
    },
    {
     "name": "TEAMO Productions HQ Limited",
     "holding_pct": null,
-    "business": "associate company"
+    "business": "Associate company; 3,70,02,000 Equity Shares of F.V. 1 each"
+   },
+   {
+    "name": "Brij Gopal Construction Private Limited",
+    "holding_pct": null,
+    "business": "Investee company; acquired CCPS amounting to \u20b9926.93 million; transfer under process for ISIN and dematerialisation"
    },
    {
     "name": "EbixCash Mobility Software India Limited",
     "holding_pct": 100,
-    "business": "Mobility software"
+    "business": "Acquired pursuant to NCLT resolution plan"
    },
    {
     "name": "Ebix Payment Services Private Limited (EPSPL)",
     "holding_pct": null,
-    "business": "Payment services"
+    "business": "Subsidiary with corporate guarantee of \u20b9550 million"
    },
    {
     "name": "Interactive Financial Trading and Services Private Limited (IFTSPL)",
     "holding_pct": null,
-    "business": "Financial trading and services"
+    "business": "Entity on whose behalf corporate guarantee was provided"
    },
    {
     "name": "Ebix Singapore Pte. Ltd.",
@@ -1267,19 +1357,9 @@
     "business": "Received stake transfer of Zillious Solutions"
    },
    {
-    "name": "Zillious Solutions Private Limited",
-    "holding_pct": 80,
-    "business": "Technology solutions"
-   },
-   {
     "name": "Ebix Inc.",
     "holding_pct": 100,
-    "business": "Shares pledged for FCCB security"
-   },
-   {
-    "name": "Ebix Technologies Limited",
-    "holding_pct": null,
-    "business": "Holding company providing corporate guarantee"
+    "business": "Shares pledged as security for FCCBs"
    },
    {
     "name": "Ebix Payment Services Private Limited",
@@ -1302,79 +1382,74 @@
     "business": ""
    },
    {
-    "name": "Ebix Inc.",
+    "name": "Ebix, Inc.",
     "holding_pct": 97.58,
     "business": "On-Demand software and e-commerce solutions for insurance, financial, and healthcare industries"
    },
    {
     "name": "Ebix International Holdings Limited (EIHL)",
-    "holding_pct": null,
-    "business": "Step-down subsidiary; 51% equity shares transferred to Vikas Lifecare Limited"
-   },
-   {
-    "name": "Ebix Latin America Tecnologia E Consultoria Ltda",
-    "holding_pct": null,
-    "business": "Step-down subsidiary; assets to be securitized per Secured Promissory Note"
-   },
-   {
-    "name": "Zillious Solutions Private Limited",
-    "holding_pct": null,
-    "business": "Step-down subsidiary; bank accounts under operational restriction"
-   },
-   {
-    "name": "Ebix Financial Technologies FZ-LLC (formerly Miles Software Solutions FZ-LLC)",
-    "holding_pct": null,
-    "business": "Step-down subsidiary; bank accounts under operational restriction due to UAE war-related disruptions"
+    "holding_pct": 49,
+    "business": "Step-down subsidiary of Ebix Inc."
    },
    {
     "name": "Ebix Technologies Limited (ETL)",
     "holding_pct": null,
-    "business": "Step-down subsidiary; bank accounts attached in arbitral award execution"
+    "business": "Step-down subsidiary"
    },
    {
     "name": "EbixCash World Money Limited (ECWML)",
     "holding_pct": null,
-    "business": "Step-down subsidiary; bank accounts attached in arbitral award execution"
+    "business": "Step-down subsidiary"
    },
    {
     "name": "Ebix Payment Services Private Limited (EPSPL)",
     "holding_pct": null,
-    "business": "Step-down subsidiary; bank accounts attached in arbitral award execution"
+    "business": "Step-down subsidiary"
+   },
+   {
+    "name": "Ebix Financial Technologies FZ-LLC (formerly Miles Software Solutions FZ-LLC)",
+    "holding_pct": null,
+    "business": "Step-down subsidiary"
    },
    {
     "name": "Ebix Corporate Services Private Limited",
     "holding_pct": null,
-    "business": "Entered Joint Development Agreement with Riverwoods Projects LLP"
+    "business": "Step-down subsidiary"
    },
    {
     "name": "Ebix Smartclass Educational Services Private Limited",
     "holding_pct": null,
-    "business": "Extended loan to Vitasta Software India Private Limited"
-   },
-   {
-    "name": "Eraaya Lifestyle Vacation Homes LLC",
-    "holding_pct": 100,
-    "business": "Incorporated in Dubai; no capital infused, no operations commenced, not consolidated"
+    "business": "Step-down subsidiary"
    },
    {
     "name": "Ebix Singapore Pte. Ltd.",
     "holding_pct": null,
-    "business": "Step-down subsidiary; party to settlement agreement with Global Edutech Holdings Pte. Ltd."
+    "business": "Step-down subsidiary"
    },
    {
     "name": "Ebix E-Learning Ventures Pte. Ltd.",
     "holding_pct": null,
-    "business": "Step-down subsidiary; subject to share transfer from Global Edutech Holdings"
+    "business": "Step-down subsidiary"
+   },
+   {
+    "name": "Global Edutech Holdings Pte. Ltd.",
+    "holding_pct": null,
+    "business": "Step-down subsidiary"
+   },
+   {
+    "name": "Ebix Latin America Tecnologia E Consultoria Ltda",
+    "holding_pct": null,
+    "business": "Step-down subsidiary"
    },
    {
     "name": "Delphi World Money Limited",
     "holding_pct": null,
-    "business": "Step-down subsidiary; party to commercial suit challenging shareholding change"
+    "business": "Step-down subsidiary"
    },
    {
-    "name": "Ebix Travels Private Limited",
-    "holding_pct": null,
-    "business": "Step-down subsidiary; subject to commercial suit challenging shareholding change"
+    "name": "Eraaya Lifestyle Vacation Homes LLC",
+    "holding_pct": 100,
+    "business": "Wholly owned subsidiary in Dubai, not yet capitalized or operational"
    },
    {
     "name": "Ebix Infraedge Private Limited",
@@ -1392,120 +1467,30 @@
     "business": "No business operations had commenced"
    }
   ],
-  "contingent_liabilities": [
-   {
-    "nature": "FCCB Proceedings: USD 40 million held in escrow with security agent/intermediary pending resolution of disputes concerning release of proceeds, matter sub judice before High Court of Justice, England and Wales",
-    "amount_cr": null
-   },
-   {
-    "nature": "NCLT Proceedings: Certain proceedings pending before Hon'ble National Company Law Tribunal with interim status quo arrangement",
-    "amount_cr": null
-   },
-   {
-    "nature": "Directorate of Enforcement: Provisional Attachment Order under PMLA covering equity investment in Ebix Inc., provisional and subject to adjudication",
-    "amount_cr": null
-   },
-   {
-    "nature": "Regulatory Proceedings: Various proceedings, inquiries and investigations before competent judicial, regulatory and statutory authorities",
-    "amount_cr": null
-   },
-   {
-    "nature": "Unrecognised interest accrued on FCCBs up to March 31, 2026",
-    "amount_cr": 163.55
-   },
-   {
-    "nature": "Interest on FCCB",
-    "amount_cr": 163.55
-   },
-   {
-    "nature": "Interest Others",
-    "amount_cr": 111.26
-   },
-   {
-    "nature": "Direct Tax Laws (TDS)",
-    "amount_cr": 0.691
-   },
-   {
-    "nature": "Proceedings initiated by Vedas Opportunities Fund Tripro Administrators Limited",
-    "amount_cr": null
-   },
-   {
-    "nature": "Proceedings initiated by shareholders in relation to FCCB Offering Circular",
-    "amount_cr": null
-   },
-   {
-    "nature": "ED adjudication orders: penalty of INR 329.07 million on DWML and INR 35.20 million on Principal Officer for FEMA non-compliance; appeals filed with 15% pre-deposit; covered under indemnities",
-    "amount_cr": 36.427
-   },
-   {
-    "nature": "Litigation by Bull Value Incorporated VCC Sub-Fund challenging transfer of shareholding and management control of Eraaya Lifespaces Limited; interim status quo order; matter sub-judice; outcome not ascertainable",
-    "amount_cr": null
-   },
-   {
-    "nature": "Arbitration dispute with erstwhile shareholders - maximum liability per management",
-    "amount_cr": 176.05
-   },
-   {
-    "nature": "Contractual obligation for Educomp Solutions Limited acquisition",
-    "amount_cr": 33.112
-   },
-   {
-    "nature": "Zillious Solutions dispute - arbitrator directed payment",
-    "amount_cr": 25.679
-   },
-   {
-    "nature": "Labor court order for ex-employee reinstatement with back wages",
-    "amount_cr": null
-   },
-   {
-    "nature": "Unrecognised interest on FCCBs accrued up to March 31, 2026",
-    "amount_cr": 163.55
-   },
-   {
-    "nature": "Charge w.r.t pledge of shares of Ebix Inc. held by Eraaya Lifespaces Limited in connection with FCCB borrowings not registered with ROC",
-    "amount_cr": null
-   },
-   {
-    "nature": "Securitization of Ebix Latin America assets per Secured Promissory Note not completed",
-    "amount_cr": null
-   },
-   {
-    "nature": "Legal proceedings on FCCB issuance and corporate actions pending before NCLT and High Court",
-    "amount_cr": null
-   },
-   {
-    "nature": "Commercial suit by Bull Value Incorporated challenging shareholding change and Rights Issue",
-    "amount_cr": null
-   },
-   {
-    "nature": "MCA inquiry under Section 210(1)(c), SEBI investigation under Section 11C(3), Income Tax summons under Section 246(2)",
-    "amount_cr": null
-   },
-   {
-    "nature": "Inter-corporate borrowing recall notices from Shrestha Finvest Limited disputed",
-    "amount_cr": 0.4
-   }
-  ],
   "borrowings": [
    {
     "lender_or_type": "Foreign Currency Convertible Bonds (FCCBs)",
     "amount_cr": null,
-    "note": "USD 40 million remains held in escrow with security agent/intermediary pending resolution of disputes concerning release of proceeds"
-   },
-   {
-    "lender_or_type": "9.50% Senior Secured Foreign Currency Convertible Bonds (FCCB)",
-    "amount_cr": null,
-    "note": "Aggregating USD 120 million, out of which USD 40 million is yet to be received. Legal proceedings for recovery pending before High Court of Justice, King's Bench Division. Pledge of equity shares of Ebix Inc. for security remains pending."
-   },
-   {
-    "lender_or_type": "M/s Shrestha Finvest Limited",
-    "amount_cr": 4.878,
-    "note": "Inter-corporate borrowings: Principal Rs 40.00 million and Interest Rs 8.78 million; demand/recall notices received; company disputed demand and challenged validity; matter under legal consideration; amount not acknowledged as due and payable; no adjustment in financial statements"
+    "note": "USD 40 million remains held in escrow with security agent/intermediary pending resolution of disputes concerning release of proceeds; matter sub judice before High Court of Justice, England and Wales"
    },
    {
     "lender_or_type": "Foreign Currency Convertible Bonds (FCCBs)",
     "amount_cr": null,
-    "note": "To be secured by pledge of 100% equity shares of EBIX Inc. (subsidiary); as on reporting date, pledge not yet created; company filed legal case for recovery of pending FCCB proceeds pending as on reporting date"
+    "note": "Mentioned in auditors' emphasis of matters"
+   },
+   {
+    "lender_or_type": "9.50% Senior Secured Foreign Currency Convertible Bonds (FCCB)",
+    "amount_cr": null,
+    "note": "Aggregating USD 120 million, out of which USD 40 million is yet to be received. Legal proceedings for recovery pending before High Court of Justice, King's Bench Division. Obligations required to be secured by pledge of equity shares of Ebix Inc.; such pledge remains pending as at reporting date."
+   },
+   {
+    "lender_or_type": "Foreign Currency Convertible Bonds (FCCBs)",
+    "note": "To be secured by pledge of 100% equity shares of EBIX Inc. (a subsidiary company); as on reporting date, pledge of such shares has not yet been created; Company has filed legal case for recovery of pending FCCB proceeds pending as on reporting date"
+   },
+   {
+    "lender_or_type": "M/s Shrestha Finvest Limited",
+    "amount_cr": 4.878,
+    "note": "Inter-corporate borrowings aggregating to Rs. 40.00 Millions principal, together with interest of Rs. 8.78 Million; demand/recall notices received; Company disputed demand and challenged validity of recall notices; matter under legal consideration; not acknowledged as due and payable; no adjustment made in financial statements"
    },
    {
     "lender_or_type": "Non-current Borrowings",
@@ -1520,17 +1505,17 @@
    {
     "lender_or_type": "US$ 120 million 9.50% Senior Secured Foreign Currency Convertible Bonds (FCCBs) due 2031",
     "amount_cr": 1072.757,
-    "note": "Two tranches; interest 9.50% p.a. semi-annually; convertible at initial price \u20b9801/share (floor \u20b9800.25); secured by pledge of 100% equity shares of EBIX Inc (pledge yet to be created); includes USD 40 million second tranche proceeds not yet received (shown as receivable); legal recovery proceedings pending in UK High Court; redeemable at par on 25 August 2031 unless earlier converted/redeemed/repurchased"
+    "note": "Secured by pledge of 100% equity shares of EBIX Inc (pledge yet to be created); includes USD 40 million second tranche not yet received (shown as receivable); legal recovery proceedings pending"
    },
    {
     "lender_or_type": "Unsecured loans from Related Parties",
     "amount_cr": 58.032,
-    "note": "Bearing interest at 9% per annum, repayable on demand; classified as current borrowings; not secured; no significant risk of default per management"
+    "note": "Bearing interest at 9% per annum, repayable on demand"
    },
    {
     "lender_or_type": "Unsecured loans from others",
     "amount_cr": 4.0,
-    "note": "Bearing interest at 12% per annum, repayable over 3 years; classified as non-current; not secured; company disputed demand/recall notices based on ICD Agreement dated 03.08.2024; matter under legal consideration (Note 49)"
+    "note": "Bearing interest at 12% per annum, repayable over 3 years; demand/recall notices received, claims disputed, matter under legal consideration"
    },
    {
     "lender_or_type": "Fixed rate borrowing",
@@ -1545,12 +1530,17 @@
    {
     "lender_or_type": "9.50% Senior Secured Foreign Currency Convertible Bonds due 2031 (FCCBs)",
     "amount_cr": null,
-    "note": "Issued in two tranches of USD 60 million each by Eraaya Lifespaces Limited (Holding Company) to fund acquisition of Ebix Inc. USD 40 million yet to be received. Maturity August 25, 2031."
+    "note": "Two tranches of USD 60 million each; USD 40 million yet to be received; maturity August 25, 2031"
    },
    {
-    "lender_or_type": "Secured Promissory Note payees",
-    "amount_cr": null,
-    "note": "Ebix Inc required to securitize assets of step-down subsidiary Ebix Latin America Tecnologia E Consultoria Ltda in favor of payees per Secured Promissory Note dated July 26, 2024; securitization not completed; discussions ongoing to renegotiate terms"
+    "lender_or_type": "Foreign Currency Convertible Bonds (FCCB)",
+    "amount_cr": 999.72,
+    "note": "USD 120 million issued, USD 40 million yet to be received; 9.50% Senior Secured; pledge of Ebix Inc. shares pending; Ind AS 32 deferred"
+   },
+   {
+    "lender_or_type": "Shrestha Finvest Limited",
+    "amount_cr": 0.04,
+    "note": "Inter corporate borrowings - demand/recall notices received, disputed by company"
    },
    {
     "lender_or_type": "Long term borrowings",
@@ -1563,69 +1553,69 @@
     "note": "Current borrowings as at March 31, 2026"
    },
    {
+    "lender_or_type": "Overdraft facility",
+    "amount_cr": null,
+    "note": "Secured by bank deposits pledged: \u20b9825.26 million (non-current) and \u20b91,214.78 million (current) as at March 31, 2026"
+   },
+   {
     "lender_or_type": "Vehicle Loan - HDFC Bank",
     "amount_cr": 1.9,
-    "note": "Repayable in equal instalments of \u20b90.35 million over 60 months from Jan 2023 to Dec 2027 at 12.02% interest, secured on vehicle"
+    "note": "Repayable in equal instalments of \u20b90.35 million in 60 months from Jan 2023 to Dec 2027, interest 12.02%, secured on vehicle"
    },
    {
     "lender_or_type": "Vehicle Loan - Punjab and Sind Bank",
-    "amount_cr": null,
-    "note": "Repayable in equal instalments of \u20b90.29 million over 84 months from March 2026 to February 2033 at 8.00% interest, secured on vehicle"
+    "amount_cr": 1.9,
+    "note": "Repayable in equal instalments of \u20b90.29 million in 84 months from March 2026 to Feb 2033, interest 8.00%, secured on vehicle"
    },
    {
     "lender_or_type": "US$ 120 million 9.50% Senior Secured FCCBs due 2031",
     "amount_cr": 1072.757,
-    "note": "Convertible at \u20b9801/share (floor \u20b9800.25), secured by pledge of 100% Ebix Inc. shares (pledge not yet created), includes USD 40 million second tranche proceeds not yet received, legal proceedings pending in UK High Court"
+    "note": "Convertible at \u20b9801/share (floor \u20b9800.25), secured by pledge of 100% Ebix Inc. shares (pledge not yet created), includes US$40 million second tranche proceeds not yet received, legal proceedings pending in UK High Court"
    },
    {
     "lender_or_type": "Unsecured loans from others",
     "amount_cr": 4.0,
-    "note": "Bearing 12% p.a., repayable over 3 years, demand/recall notices received and disputed by company"
+    "note": "Interest 12% p.a., repayable over 3 years, demand/recall notices received and disputed"
    },
    {
     "lender_or_type": "HDFC Bank - Secured overdraft (lien on FD \u20b9217 million)",
     "amount_cr": 21.374,
-    "note": "7.50% interest"
+    "note": "Interest 7.50%"
    },
    {
-    "lender_or_type": "HDFC Bank - Secured overdraft (pari-passu charge on FD)",
+    "lender_or_type": "HDFC Bank - Secured overdraft (pari-passu on FD)",
     "amount_cr": 6.181,
-    "note": "8.25% to 9.35% interest"
+    "note": "Interest 8.25% to 9.35%"
    },
    {
-    "lender_or_type": "Federal Bank - Secured overdraft (pari-passu charge on FD)",
+    "lender_or_type": "Federal Bank - Secured overdraft (pari-passu on FD)",
     "amount_cr": 7.902,
-    "note": "9.20% interest"
+    "note": "Interest 9.20%"
    },
    {
     "lender_or_type": "State Bank of India - Secured overdraft (lien on FD \u20b917 million)",
     "amount_cr": 1.539,
-    "note": "7.60% interest"
+    "note": "Interest 7.60%"
    },
    {
     "lender_or_type": "DBS Bank - Secured overdraft (lien on FD \u20b910 million)",
     "amount_cr": 0.874,
-    "note": "7.96% interest"
+    "note": "Interest 7.96%"
    },
    {
-    "lender_or_type": "Union Bank of India - Secured overdraft (pari-passu charge on FD)",
+    "lender_or_type": "Union Bank of India - Secured overdraft (pari-passu on FD)",
     "amount_cr": 0.426,
-    "note": "9.51% interest"
+    "note": "Interest 9.51%"
    },
    {
-    "lender_or_type": "Kotak Mahindra Bank - Secured overdraft (pari-passu charge on FD)",
+    "lender_or_type": "Kotak Mahindra Bank - Secured overdraft (pari-passu on FD)",
     "amount_cr": 1.886,
-    "note": "3M REPO + 3.50% interest"
+    "note": "Interest 3M REPO + 3.50%"
    },
    {
     "lender_or_type": "Loan from others (unsecured, repayable on demand)",
     "amount_cr": 20.895,
-    "note": "Interest rate 9% to 12% p.a."
-   },
-   {
-    "lender_or_type": "Loan from Minority Shareholders",
-    "amount_cr": 23.473,
-    "note": "Repayable on demand"
+    "note": "Interest 9% to 12% p.a."
    },
    {
     "lender_or_type": "Non Current borrowings - Secured",
@@ -1650,38 +1640,38 @@
    {
     "lender_or_type": "9.50% Senior Secured Foreign Currency Convertible Bonds (FCCBs) due 2031",
     "amount_cr": 1025.76,
-    "note": "Issued by Eraaya Lifespaces Limited; USD 40 million (\u20b9332.56 crore approx) receivable pending; pledge of 100% Ebix Inc. shares pending; NCLT status quo order"
+    "note": "Two tranches of USD 60 million each; USD 40 million yet to be received; secured by 100% pledge of Ebix Inc. equity shares (pending); maturity August 25, 2031"
+   },
+   {
+    "lender_or_type": "Secured Promissory Note - Melanie Lane Partners Series One and Watch Hill Capital LLC",
+    "amount_cr": null,
+    "note": "Securitization of assets of Ebix Latin America Tecnologia E Consultoria Ltda pending; terms being renegotiated"
    },
    {
     "lender_or_type": "Inter-corporate borrowings from Shrestha Finvest Limited",
-    "amount_cr": 0.4,
-    "note": "Demand/recall notices received; disputed by ELL based on ICD Agreement dated 03.08.2024"
+    "amount_cr": 4.0,
+    "note": "Recall notices disputed; matter under legal consideration"
    },
    {
-    "lender_or_type": "Melanie Lane Partners Series One and Watch Hill Capital LLC",
+    "lender_or_type": "FCCB borrowings - pledge of shares of Ebix Inc.",
     "amount_cr": null,
-    "note": "Secured Promissory Note dated July 26, 2024 requiring securitization of Ebix Latin America assets; not completed; renegotiation ongoing"
+    "note": "Charge yet to be registered with ROC"
    }
   ],
   "related_party": [
    {
-    "party": "Subsidiaries including step-down subsidiaries and/or associates",
+    "party": "Subsidiaries including step-down subsidiaries and/or associates and other parties",
     "nature": "Inter-corporate deposits, acquisition of investments and other transactions",
     "amount_cr": null
    },
    {
     "party": "Holding Company - Eraaya Lifespaces Limited (ELL)",
-    "nature": "ICDs given and investment in Compulsorily Convertible Preference Shares (CCPS)",
-    "amount_cr": null
-   },
-   {
-    "party": "Other parties within the group",
-    "nature": "Related party transactions including ICDs and investments in CCPS",
+    "nature": "ICDs given and investment in CCPS, other transactions",
     "amount_cr": null
    },
    {
     "party": "Parties other than Ebix Inc. and/or its subsidiaries/associates",
-    "nature": "Inter-corporate deposits, acquisition of shares including CCPS",
+    "nature": "Inter-corporate deposits, acquisition of shares (including CCPS) and other transactions by ultimate parent ELL",
     "amount_cr": null
    },
    {
@@ -1905,8 +1895,18 @@
     "amount_cr": null
    },
    {
+    "party": "Companies-Step down associates",
+    "nature": "Loans granted",
+    "amount_cr": 6.023
+   },
+   {
+    "party": "Companies-others",
+    "nature": "Loans granted",
+    "amount_cr": 56.188
+   },
+   {
     "party": "Related Parties",
-    "nature": "Loans Receivables considered good-Unsecured",
+    "nature": "Unsecured loans granted",
     "amount_cr": 56.188
    },
    {
@@ -1965,6 +1965,11 @@
     "amount_cr": null
    },
    {
+    "party": "Ebix Inc",
+    "nature": "Investment in Subsidiary",
+    "amount_cr": null
+   },
+   {
     "party": "Advik Capital Limited",
     "nature": "Loans & Liability Taken / Loan & Advances Given",
     "amount_cr": null
@@ -2005,12 +2010,7 @@
     "amount_cr": null
    },
    {
-    "party": "Ebix Inc",
-    "nature": "Investment in Subsidiary / Investment amount payable under deferred payment agreement",
-    "amount_cr": null
-   },
-   {
-    "party": "M/S. Just Right Life Ltd.",
+    "party": "Just Right Life Limited",
     "nature": "Unsecured Loan accepted / Unsecured Loan Given / Received towards subscription of Pref. allotment of shares / Interest Paid / Reimbursement of Expenses / Interest Income / Unsecured Loan Repaid / Unsecured Loan Received / Purchase of Investments",
     "amount_cr": null
    },
@@ -2020,42 +2020,77 @@
     "amount_cr": null
    },
    {
-    "party": "Global Edutech Holdings Pte. Ltd.",
-    "nature": "Settlement agreement to transfer 4,486 shares (11.5%) in Ebix E-Learning Ventures Pte Ltd to Ebix Singapore for INR 153.98 million (US$ 1.64 million); share transfer not completed",
-    "amount_cr": 15.398
+    "party": "Ebix Smartclass Educational Services Private Ltd",
+    "nature": "Inter-corporate deposit",
+    "amount_cr": 0.06
    },
    {
-    "party": "Erstwhile promoters of Delphi World Money Limited",
-    "nature": "Indemnities provided under Share Purchase Agreement dated December 31, 2018 covering ED penalties for period prior to acquisition",
-    "amount_cr": null
+    "party": "Ebix Corporate Services Private Limited",
+    "nature": "Inter-corporate deposit",
+    "amount_cr": 0.04
+   },
+   {
+    "party": "Ebix Technologies Limited",
+    "nature": "Inter-corporate deposit",
+    "amount_cr": 0.5023
+   },
+   {
+    "party": "Advik Capital Limited",
+    "nature": "Inter-corporate deposit",
+    "amount_cr": 53.703
+   },
+   {
+    "party": "Advikca Finvest Limited",
+    "nature": "Inter-corporate deposit",
+    "amount_cr": 2.485
+   },
+   {
+    "party": "Ebix Cash Limited",
+    "nature": "Inter-corporate deposit",
+    "amount_cr": 6.113
+   },
+   {
+    "party": "Ebix Cash World Money Limited",
+    "nature": "Inter-corporate deposit",
+    "amount_cr": 7.5
+   },
+   {
+    "party": "Ebix Payment Services Private Limited",
+    "nature": "Inter-corporate deposit",
+    "amount_cr": 0.3
+   },
+   {
+    "party": "Ebix Travels Private Limited",
+    "nature": "Inter-corporate deposit",
+    "amount_cr": 1.859
+   },
+   {
+    "party": "Vikas Lifecare Limited",
+    "nature": "Settlement arrangement - finance cost recognised",
+    "amount_cr": 130.3
    },
    {
     "party": "Vayam Technologies Limited (VTL)",
-    "nature": "trade receivables and settlement agreement",
+    "nature": "Step-down subsidiary; BSNL projects sub-contracted; trade receivables \u20b954.59 million net of provision \u20b9220.63 million; settlement agreement for \u20b9360.51 million repayment",
     "amount_cr": 5.459
    },
    {
     "party": "Related parties (deposits)",
-    "nature": "inter corporate deposits, unsecured loans, interest 10% per annum, repayable on demand",
+    "nature": "Inter corporate deposits unsecured, repayable on demand, interest 10% p.a.",
     "amount_cr": 30.5
    },
    {
     "party": "Related parties (non-current loans)",
-    "nature": "unsecured loans, interest 9% to 10% per annum, repayable over 18 to 60 months",
+    "nature": "Unsecured loans carrying interest 9%-10% p.a., repayable over 18-60 months",
     "amount_cr": 56.188
    },
    {
     "party": "Related parties (advances)",
-    "nature": "advance to related parties",
+    "nature": "Advance to related parties",
     "amount_cr": 18.778
    },
    {
-    "party": "Vikas Lifecare Limited",
-    "nature": "Settlement arrangement",
-    "amount_cr": 130.302
-   },
-   {
-    "party": "Related parties (inter corporate deposits)",
+    "party": "Inter corporate deposits to related parties",
     "nature": "Interest income",
     "amount_cr": 4.643
    },
@@ -2076,17 +2111,133 @@
    },
    {
     "party": "Vikas Lifecare Limited (VLL)",
-    "nature": "Consortium partner in Ebix Inc. acquisition; contributed \u20b92,977.27 million; arbitration settled with transfer of 51% EIHL shares",
+    "nature": "Consortium partner contributed \u20b92,977.27 million towards acquisition of Ebix Inc.; addendum agreement for 51% shares of EIHL in case of non-repayment; arbitration concluded with settlement deed transferring 51% EIHL shares to VLL",
     "amount_cr": 297.727
    },
    {
     "party": "Eraaya Lifespaces Limited (ELL)",
-    "nature": "Holding company; acquired Ebix Inc. via Chapter 11; issued FCCBs; related party transactions with subsidiaries",
+    "nature": "Holding company; acquired Ebix Inc. through Chapter 11 proceedings; issued FCCBs; related party transactions with subsidiaries including inter-corporate deposits, acquisition of investments",
     "amount_cr": null
    },
    {
-    "party": "Subsidiaries including step-down subsidiaries and/or associates",
-    "nature": "Inter-corporate deposits, acquisition of investments, other transactions; material related party transactions per SEBI LODR; shareholder approval pending",
+    "party": "Shrestha Finvest Limited",
+    "nature": "Inter-corporate borrowings of \u20b94.00 crores with interest; recall notices disputed by ELL",
+    "amount_cr": 4.0
+   },
+   {
+    "party": "Riverwoods Projects LLP",
+    "nature": "Joint Development Agreement for real estate project; \u20b9190 million advanced against \u20b9250 million commitment",
+    "amount_cr": 19.0
+   },
+   {
+    "party": "Vitasta Software India Private Limited",
+    "nature": "Loan of \u20b9194.05 million plus accrued interest \u20b913.23 million from Ebix Smartclass Educational Services; partial repayment of \u20b9149.48 million; borrower admitted to CIRP; provision for impairment of \u20b957.80 million",
+    "amount_cr": 5.78
+   }
+  ],
+  "contingent_liabilities": [
+   {
+    "nature": "Unrecognised interest accrued on FCCBs up to March 31, 2026",
+    "amount_cr": 163.55
+   },
+   {
+    "nature": "Interest on FCCB",
+    "amount_cr": 163.55
+   },
+   {
+    "nature": "Interest Others",
+    "amount_cr": 111.26
+   },
+   {
+    "nature": "Direct Tax Laws (TDS)",
+    "amount_cr": 0.691
+   },
+   {
+    "nature": "Proceedings initiated by Vedas Opportunities Fund Tripro Administrators Limited",
+    "amount_cr": null
+   },
+   {
+    "nature": "Proceedings initiated by shareholders in relation to FCCB Offering Circular",
+    "amount_cr": null
+   },
+   {
+    "nature": "Commercial suit by Bull Value Incorporated VCC Sub-Fund challenging change in shareholding and Rights Issue",
+    "amount_cr": null
+   },
+   {
+    "nature": "Legal proceedings relating to issuance of securities, preferential allotments, warrants and FCCBs",
+    "amount_cr": null
+   },
+   {
+    "nature": "Inter-corporate borrowing demand notices from Shrestha Finvest Limited",
+    "amount_cr": 0.04
+   },
+   {
+    "nature": "MCA inquiry under Section 210(1)(c)",
+    "amount_cr": null
+   },
+   {
+    "nature": "SEBI investigation under Section 11C(3)",
+    "amount_cr": null
+   },
+   {
+    "nature": "Income Tax Department summons under Section 246(2)",
+    "amount_cr": null
+   },
+   {
+    "nature": "ED adjudication orders on Delphi World Money Limited (DWML) for FEMA non-compliance - penalty of INR 329.07 million on DWML and INR 35.20 million on Principal Officer; appeals filed, 15% pre-deposit made; management believes no financial impact due to indemnities",
+    "amount_cr": 36.427
+   },
+   {
+    "nature": "Litigation by bondholder Bull Value Incorporated VCC Sub-Fund challenging transfer of shareholding and management control of Eraaya Lifespaces Limited; matter sub-judice, outcome not ascertainable",
+    "amount_cr": null
+   },
+   {
+    "nature": "Service Tax demand order - appeal filed",
+    "amount_cr": 7.997
+   },
+   {
+    "nature": "Legal proceedings for recovery of USD 40 million (second tranche of FCCBs) pending before High Court of Justice, King's Bench Division, England and Wales",
+    "amount_cr": null
+   },
+   {
+    "nature": "Shareholders' Agreement dispute - maximum liability per management",
+    "amount_cr": 176.05
+   },
+   {
+    "nature": "Educomp Solutions Limited CIRP - contractual obligation recognized",
+    "amount_cr": 33.112
+   },
+   {
+    "nature": "Zillious Solutions dispute - arbitrator award",
+    "amount_cr": 25.679
+   },
+   {
+    "nature": "Labor court order for employee reinstatement - back wages",
+    "amount_cr": null
+   },
+   {
+    "nature": "Unrecognised interest on FCCBs accrued up to March 31, 2026",
+    "amount_cr": 163.55
+   },
+   {
+    "nature": "Charge w.r.t pledge of shares of Ebix Inc. held by Eraaya Lifespaces Limited in connection with FCCB borrowings yet to be registered with ROC",
+    "amount_cr": null
+   },
+   {
+    "nature": "Commercial suit by Bull Value Incorporated VCC Sub-Fund challenging change in shareholding and management control of Ebix Travels Private Limited and Rights Issue",
+    "amount_cr": null
+   },
+   {
+    "nature": "Preliminary inquiry by Ministry of Corporate Affairs under Section 210(1)(c) of Companies Act, 2013",
+    "amount_cr": null
+   },
+   {
+    "nature": "Preliminary investigation by SEBI under Section 11C(3) of SEBI Act, 1992",
+    "amount_cr": null
+   },
+   {
+    "nature": "Summons from Income Tax Department under Section 246(2) of Income-tax Act, 2025",
     "amount_cr": null
    }
   ],
@@ -2097,9 +2248,24 @@
     "timeline": "Agreement dated 25 August 2023; sale deed not executed as at reporting date"
    },
    {
+    "item": "Purchase of Plot No. 7, Village Mahagaon",
+    "amount_cr": 2.525,
+    "timeline": "Agreement dated 25 August 2023, sale deed not yet executed as at reporting date"
+   },
+   {
     "item": "Joint Development Agreement with Riverwoods Projects LLP for development, marketing and sale of usable spaces",
     "amount_cr": 25.0,
     "timeline": "18 months for project commencement or HRERA registration"
+   }
+  ],
+  "orders_or_contracts": [
+   {
+    "statement": "BSNL awarded \"execution of complete end-to-end implementation of various e-governance projects\" to Vayam Technologies Limited (VTL), which were sub-contracted to the Company",
+    "value_cr": null
+   },
+   {
+    "statement": "Settlement agreement with VTL to repay \u20b9360.51 million representing pre-CIRP dues, adjusted against proceeds from BSNL for post-CIRP invoices in 65:35 sharing ratio",
+    "value_cr": 36.051
    }
   ]
  }
