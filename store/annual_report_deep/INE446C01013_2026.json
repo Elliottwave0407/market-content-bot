@@ -6,7 +6,8 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 410559,
  "chunks": 11,
- "chunks_ok": 10,
+ "chunks_ok": 11,
+ "reread": 1,
  "facts": {
   "business": {
    "description": "The Company owns and operates Offshore Support Vessels (OSV) which are chartered to Oil Exploration and Production (E&P) Companies. The Company presently owns and operates 3 OSVs - 1 Platform Supply Vessel and 2 Anchor Handling Tug Cum Supply Vessels (AHTSV).",
@@ -22,6 +23,16 @@
      "note": "2 vessels owned and operated"
     },
     {
+     "name": "Ship Repair Services",
+     "share_of_revenue_pct": null,
+     "note": "Mentioned in related party transaction with Garware Marine Industries Ltd."
+    },
+    {
+     "name": "Offshore Vessel Operations",
+     "share_of_revenue_pct": null,
+     "note": "Referenced through vessel-wise details provided to directors and vessels MV Kamet, MT Kailash"
+    },
+    {
      "name": "Charter hire services",
      "share_of_revenue_pct": null,
      "note": "Principal source of revenue from vessel deployment under charter hire arrangements"
@@ -29,7 +40,7 @@
     {
      "name": "Time charter of offshore support vessels",
      "share_of_revenue_pct": null,
-     "note": "Revenue recognised on straight-line basis over charter period per Ind AS 115"
+     "note": "Revenue from time charter of vessels is recognised in accordance with Ind AS 115 Revenue from Contracts with Customers."
     },
     {
      "name": "Fleet Chartering Services",
@@ -37,9 +48,14 @@
      "note": "Revenue from fleet chartering earnings (net of GST) constitutes 100% of revenue from operations"
     },
     {
+     "name": "Charter of offshore support vessels",
+     "share_of_revenue_pct": null,
+     "note": "Principal source of revenue is charter hire income from vessel deployment under charter hire arrangements"
+    },
+    {
      "name": "Time charter of vessels",
      "share_of_revenue_pct": null,
-     "note": "Revenue recognised on straight-line basis over charter period per Ind AS 115"
+     "note": "Revenue from time charter of vessels is recognised on a straight-line basis over the charter period."
     },
     {
      "name": "Fleet Chartering Earnings and related services",
@@ -52,11 +68,27 @@
     "exploration and production companies",
     "other offshore projects",
     "charterers",
-    "one customer who contribute more than 10% of the revenue in the current year and two customers in the previous year"
+    "One customer contributed more than 10% of revenue in current year; two customers in previous year"
    ],
    "geographies": [
     {
-     "name": "India (East Coast, KG Basin, Bay of Bengal, Arabian Sea, Andaman Basin)",
+     "name": "India (East Coast of India, KG Basin, Bay of Bengal, Arabian Sea, Andaman Basin)",
+     "share_pct": null
+    },
+    {
+     "name": "East Coast of India",
+     "share_pct": null
+    },
+    {
+     "name": "West Coast of India",
+     "share_pct": null
+    },
+    {
+     "name": "India",
+     "share_pct": null
+    },
+    {
+     "name": "International (England & Wales jurisdiction)",
      "share_pct": null
     }
    ],
@@ -64,19 +96,25 @@
    "end_markets": [
     "Offshore oil and gas exploration",
     "Offshore wind energy",
-    "offshore",
+    "Oil & Gas",
+    "Offshore Wind",
+    "Offshore Oil & Gas",
+    "Shipping",
     "offshore oil and gas exploration and production",
     "offshore projects",
     "offshore support",
+    "Offshore support services",
     "oil and gas exploration",
-    "offshore support vessels"
+    "offshore support vessels charter"
+   ],
+   "brands_or_certifications": [
+    "Indian Register of Shipping"
    ],
    "raw_materials": [
     "fuel and lubes",
     "stores and spares",
     "Stores, Spares & Consumables",
-    "Fuel",
-    "Victualling"
+    "fuel"
    ]
   },
   "outlook": [
@@ -85,12 +123,24 @@
     "period": "2026"
    },
    {
-    "statement": "Constrained supply and increased activity in 2026 will create a bullish outlook for OSV demand.",
+    "statement": "Market Challenges & Forecast: Macro Pressures: Despite market tightness, global oil price volatility and high exploration costs present headwinds to rapid expansion. Utilization: Marketed utilization rates remain strong and are expected to strengthen further in 2026 as fleet availability tightens.",
     "period": "2026"
    },
    {
-    "statement": "Marketed utilization rates remain strong and are expected to strengthen further in 2026 as fleet availability tightens.",
-    "period": "2026"
+    "statement": "The offshore industry is undergoing a structural pivot. Oil and gas will see continued capital expansion and rising demand, hitting $545.2 billion by 2034. Concurrently, the offshore wind sector is accelerating, with global capacity projected to triple by 2030, driven significantly by the adoption of deepwater floating turbines. Once the Company streamlines the contractual commitments and its operations of its 3 vessels, it will look at expansion opportunities.",
+    "period": "2030-2034"
+   },
+   {
+    "statement": "The Company will continue to monitor the situation and defend itself against any action by the Guarantee Holders",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "The Company will give effect to the impact of the New Labour Codes, including on gratuity and other employee benefit obligations, from financial year 2026-27.",
+    "period": "FY 2026-27"
+   },
+   {
+    "statement": "The Company will adopt Ind AS 118 and other future amendments upon their effective dates and is currently assessing their impact on future financial presentation.",
+    "period": "effective for periods beginning on or after April 1, 2027"
    }
   ],
   "capex_plans": [
@@ -102,7 +152,12 @@
    {
     "item": "Payments for property, plant and equipment and capital work-in-progress",
     "amount_cr": 74.28,
-    "timeline": "Year ended 31st March 2026"
+    "timeline": "Year ended 31st March, 2026"
+   },
+   {
+    "item": "Acquisition of vessel Mahanadi",
+    "amount_cr": null,
+    "timeline": "Current year"
    }
   ],
   "orders_or_contracts": [
@@ -111,178 +166,261 @@
     "value_cr": null
    },
    {
-    "statement": "M.V. Kamet secured and concluded a 75 day contract w.e.f. May 2026",
-    "value_cr": null
-   },
-   {
-    "statement": "M.V. Kamet awarded a 4 + 1 year contract w.e.f. August 2026 to work along the East Coast of India",
+    "statement": "M.V. Kamet secured and concluded a 75 day contract w.e.f. May 2026 and was awarded a 4 + 1 year contract w.e.f. August 2026 to work along the East Coast of India",
     "value_cr": null
    },
    {
     "statement": "M.V. Mahananda continued to work on the East Coast of India and will do so till December 2027, at least",
+    "value_cr": null
+   },
+   {
+    "statement": "The vessel M.V. Mahananda continued to work on the East Coast of India and will do so till December 2027, at least.",
+    "value_cr": null
+   },
+   {
+    "statement": "The vessel M.V. Mahanadi was chartered on West Coast of India w.e.f. September 2025 till May 2026.",
+    "value_cr": null
+   },
+   {
+    "statement": "The vessel M.V. Kamet secured and concluded a 75 days contract w.e.f. May 2026 and was also awarded a 4 + 1 year contract w.e.f. August 2026 to work along the East coast of India.",
     "value_cr": null
    }
   ],
   "risks": [
    "Fluctuating oil prices remain the biggest risks to the industry",
    "Ageing fleet would automatically translate into a replacement programme progressively, which could mean a large capital outlay in the future",
-   "Global crude oil prices drop leads to energy companies cutting spending on Exploration and Production (E&P), instantly lowering demand and daily charter rates for OSVs",
+   "Global crude oil prices drop leads to energy companies cutting their spending on Exploration and Production (E&P), instantly lowering demand and daily charter rates for OSVs",
    "High Building Costs: Constructing a new, modern OSV requires massive capital expenditure. If oil prices crash, owners may not earn this money back",
    "Strict Emission Laws: Governments are passing tough new rules to lower carbon footprints. Older vessels that cannot meet these rules will face expensive repairs or forced retirement",
    "Labor Shortages: The maritime industry faces a large shortage of trained officers and crew. This drives up wage costs and can delay vessel operations",
-   "Impairment of financial assets based on expected credit loss estimates",
-   "Contingencies requiring judgement on obligation existence and outflow estimates",
-   "Defined benefit plan obligations sensitive to actuarial assumptions (discount rates, salary increases, mortality)",
-   "Impairment of investment in subsidiaries based on recoverable amount estimates",
-   "Impairment of non-financial assets based on recoverable amount estimates",
-   "Interest rate risk on gratuity plan",
-   "Salary risk on gratuity plan",
-   "Investment risk on gratuity plan assets",
-   "Asset Liability Matching risk on gratuity plan",
-   "Concentration risk on gratuity plan assets (all invested with insurance company)",
-   "Negative net worth and future uncertainty in operations of subsidiary Garware Offshore International Services Pte Ltd",
+   "Legal case filed by Ocean Clap Shipping Limited (OCSL) and MT Kailash Sarl against Global Offshore Services BV and the Company in the High Court of Justice, Business and Property Courts of England and Wales, Commercial Court for USD 6.00 million and USD 7.50 million respectively along with interest @8% till date of payment",
+   "Company lost subsequent appeal in the Court of Appeal, Civil Divisions",
+   "No proceedings for enforcement or execution of the Decree filed by Guarantee decree Holders against the Company in India as on date of Report",
+   "Company is yet to make provision for the amount of the Decree",
+   "Impairment of financial assets based on estimates of risk of default and expected loss rates",
+   "Contingencies involving significant judgement in assessing obligations and estimating outflow of resources",
+   "Measurement of defined benefit plan obligations sensitive to changes in actuarial assumptions",
+   "Impairment of investment in subsidiaries based on internal and external factors",
+   "Impairment of non-financial assets based on internal and external factors",
+   "Interest rate risk: A fall in the discount rate which is linked to the G. Sec. Rate will increase the present value of the liability requiring higher provision",
+   "Salary Risk: The present value of the defined benefit plan liability is calculated by reference to the future salaries of members. As such, an increase in the salary of the members more than assumed level will increase the plan's liability",
+   "Investment Risk: The present value of the defined benefit plan liability is calculated using a discount rate which is determined by reference to market yields at the end of the reporting period on government bonds. If the return on plan asset is below this rate, it will create a plan deficit",
+   "Asset Liability Matching Risk: The plan faces the ALM risk as to the matching cash flow",
+   "Concentration Risk: Plan is having a concentration risk as all the assets are invested with the insurance Company and a default will wipe out all the assets",
+   "Negative net worth and future uncertainty in terms of operations of subsidiary Garware Offshore International Services Pte Ltd",
    "Continuous losses and negative net worth of associate Global Offshore Services B.V.",
-   "Credit risk from receivables from customers, loans to related parties and cash and cash equivalents",
-   "Liquidity risk in meeting obligations associated with financial liabilities",
-   "Market risk from changes in foreign exchange rates and interest rates",
-   "Currency risk from foreign currency loan availed during the current year",
+   "Credit risk from receivables, loans to related parties, and cash equivalents",
+   "Liquidity risk in meeting financial obligations",
+   "Market risk including foreign exchange rate risk and interest rate risk",
+   "Foreign currency fluctuation risk from foreign currency loan availed during current year",
    "Interest rate risk from long-term borrowings with variable rates",
-   "Interest rate risk: A fall in the discount rate which is linked to the G. Sec. Rate will increase the present value of the liability requiring higher provision.",
-   "Salary Risk: The present value of the defined benefit plan liability is calculated by reference to the future salaries of members. As such, an increase in the salary of the members more than assumed level will increase the plan's liability.",
-   "Investment Risk: The present value of the defined benefit plan liability is calculated using a discount rate which is determined by reference to market yields at the end of the reporting period on government bonds. If the return on plan asset is below this rate, it will create a plan deficit.",
-   "Asset Liability Matching Risk: The plan faces the ALM risk as to the matching cash flow.",
-   "Mortality risk: Since the benefits under the plan is not payable for life time and payable till retirement age only, plan does not have any longevity risk",
-   "Concentration Risk: Plan is having a concentration risk as all the assets are invested with the insurance Company and a default will wipe out all the assets.",
-   "Credit risk is the risk of financial loss to the Company if a customer or counterparty to a financial instrument fails to meet its contractual obligations",
-   "Liquidity risk is the risk that the Company will encounter difficulty in meeting the obligations associated with its financial liabilities that are settled by delivering cash or another financial asset",
-   "Market risk",
+   "Currency risk from foreign currency transactions",
+   "Liquidity risk in meeting financial liabilities obligations",
+   "Market risk (refer note 32)",
+   "Interest rate risk on defined benefit plan",
+   "Salary risk on defined benefit plan",
+   "Investment risk on defined benefit plan",
+   "Asset Liability Matching risk on defined benefit plan",
+   "Concentration risk as all gratuity plan assets invested with insurance company",
+   "Foreign exchange loss on foreign currency loan",
+   "Impact of New Labour Codes effective November 21, 2025, to be given effect from FY 2026-27",
    "Expired Corporate Guarantees issued on behalf of erstwhile subsidiary Global Offshore Services B.V. (GOSBV) to Mt Kailash S.A.R.L. for USD 6 million (Rs 5,631.76 lakhs) and Ocean Clap Shipping Ltd for USD 7.50 million (Rs 7,039.70 lakhs) - High Court awarded verdict against company as guarantor with interest @8%, appeal dismissed, no provision recognised in books"
   ],
   "borrowings": [
    {
     "lender_or_type": "Additional loan for acquisition of vessel M.V. Mahanadi",
     "amount_cr": null,
-    "note": "Interest Coverage Ratio reduced by 32.50% from 3.90 to 2.63 due to increase in interest cost from this loan"
+    "note": "Interest Coverage Ratio reduced by 32.50% from 3.90 to 2.63 due to increase in interest cost as a result of additional loan availed for acquisition of vessel M.V. Mahanadi. Debt Equity Ratio increased by 318% from 0.01 to 0.39 due to increase in long term debt on account of acquisition of M.V. Mahanadi."
+   },
+   {
+    "lender_or_type": "Kotak Mahindra Bank Limited",
+    "amount_cr": null,
+    "note": "Loan availed for the acquisition of the Vessel M.V. Mahanadi; interest on this loan led to increased finance charges."
+   },
+   {
+    "lender_or_type": "Aditya A. Garware (Secured Loan)",
+    "amount_cr": 825,
+    "note": "Charge on vessel M.V. Kamet; Interest rate payable by the Company; Repayment terms based on fund availability and mutual agreement"
+   },
+   {
+    "lender_or_type": "Universal Investment Services Pvt. Ltd. (Inter Corporate Deposit)",
+    "amount_cr": 5,
+    "note": "Rate of interest at prevailing market rate not exceeding 10% pa; Duration 12 months extendable mutually; First ranking pari passu charge on vessel MV Kamet"
+   },
+   {
+    "lender_or_type": "Mauve Trading and Investment Co. Pvt. Ltd. (Inter Corporate Deposit)",
+    "amount_cr": 5,
+    "note": "Same terms as Universal Investment Services"
+   },
+   {
+    "lender_or_type": "Adsu Trading and Investment Co. Pvt. Ltd. (Inter Corporate Deposit)",
+    "amount_cr": 0.5,
+    "note": "Same terms as Universal Investment Services"
+   },
+   {
+    "lender_or_type": "Garware Children Trust (Deposit on call)",
+    "amount_cr": 1.615,
+    "note": "Rate of interest: NIL; Duration 12 months extendable mutually; First ranking pari passu charge on vessel MV Kamet"
+   },
+   {
+    "lender_or_type": "Kotak Mahindra Bank Limited",
+    "amount_cr": null,
+    "note": "Acknowledged for continued support and co-operation"
+   },
+   {
+    "lender_or_type": "State Bank of India",
+    "amount_cr": null,
+    "note": "Acknowledged for continued support and co-operation"
    },
    {
     "lender_or_type": "Term loan",
     "amount_cr": null,
-    "note": "Taken during the year and utilized for the purpose it was obtained"
+    "note": "Taken during the year and utilized for the purpose obtained"
    },
    {
     "lender_or_type": "Non-current borrowings",
     "amount_cr": 48.6,
-    "note": "As at 31st March 2026 (Rs. 4,859.88 lakhs)"
+    "note": "As at 31st March 2026 (Rs 4,859.88 lakhs)"
    },
    {
     "lender_or_type": "Current borrowings",
     "amount_cr": 10.57,
-    "note": "As at 31st March 2026 (Rs. 1,056.83 lakhs)"
+    "note": "As at 31st March 2026 (Rs 1,056.83 lakhs)"
    },
    {
     "lender_or_type": "Short term borrowings",
     "amount_cr": -13.76,
-    "note": "Net of receipts for year ended 31st March 2026"
+    "note": "Net of receipts for year ended 31st March, 2026"
    },
    {
     "lender_or_type": "Long term borrowing",
     "amount_cr": 55.4,
-    "note": "Net of receipts for year ended 31st March 2026"
+    "note": "Net of receipts for year ended 31st March, 2026"
    },
    {
     "lender_or_type": "Kotak Mahindra Bank",
     "amount_cr": 39.7944,
-    "note": "Secured loan in foreign currency; first and exclusive charge on two vessels and current assets; personal guarantee of Mr. Aditya Garware (Rs. 1,500 lakhs), corporate guarantee of Garware Marine Industries Ltd (Rs. 1,000 lakhs) and Universal Investment Services Pvt Ltd (Rs. 1,000 lakhs); interest rate 13%"
+    "note": "Secured Loans in Foreign Currency, Non-Current Borrowings"
    },
    {
-    "lender_or_type": "Director (Mr. Aditya Garware)",
-    "amount_cr": 11.55,
-    "note": "Pari passu charge on one Platform Supply Vessel (PSV); interest rate 10%; repayment by mutual consent"
-   },
-   {
-    "lender_or_type": "Other parties",
-    "amount_cr": 24.785,
-    "note": "Pari passu charge on one Platform Supply Vessel (PSV); interest rate 10%-14%; repayment by mutual consent"
+    "lender_or_type": "Others - Secured Loans in Rupees",
+    "amount_cr": 18.1675,
+    "note": "Non-Current Borrowings"
    },
    {
     "lender_or_type": "Intercorporate Deposits",
     "amount_cr": 0,
-    "note": "Nil as at 31 March 2026 (Rs. 629 lakhs as at 31 March 2025)"
+    "note": "Current Borrowings, nil as at 31 March 2026"
    },
    {
     "lender_or_type": "Overdraft Facility from Bank",
     "amount_cr": 0.0991,
-    "note": "Secured by hypothecation of existing and future current assets (inventory, fixed deposits, book debts including receivables)"
+    "note": "Current Borrowings, secured by hypothecation of existing and future current assets"
    },
    {
     "lender_or_type": "Unsecured loan from Others",
     "amount_cr": 1.1061,
-    "note": "Repayable on demand, interest rate 12% per annum, not secured by any charge on assets"
+    "note": "Current Borrowings, repayable on demand, interest at 12% per annum"
+   },
+   {
+    "lender_or_type": "Current maturities of long term debts",
+    "amount_cr": 9.3631,
+    "note": "Current Borrowings"
+   },
+   {
+    "lender_or_type": "Secured term loan for acquisition of new vessel",
+    "amount_cr": null,
+    "note": "Company raised secured term loan resulting in significant increase in long-term debt"
    },
    {
     "lender_or_type": "Variable rate borrowings",
     "amount_cr": 59.1671,
-    "note": "Includes Non-current borrowings, current borrowings and current maturities of non-current borrowings"
+    "note": "As at March 31, 2026"
    },
    {
-    "lender_or_type": "Secured borrowings against fleet mortgage",
-    "amount_cr": 107.51,
-    "note": "Fleet with carrying amount of Rs. 10,750.57 lakhs mortgaged to secure borrowings as at March 31, 2026"
-   },
-   {
-    "lender_or_type": "Kotak Mahindra Bank",
+    "lender_or_type": "Foreign currency loans (USD)",
     "amount_cr": 39.7944,
-    "note": "Secured Loans in Foreign Currency; First and Exclusive charge on the two vessels owned by the Company; First and Exclusive charge on current assets of two vessels including book debt; Personal Guarantee of Mr. Aditya Garware to the tune of Rs. 1,500 lakhs; Corporate Guarantee of Garware Marine Industries Limited to the tune of Rs. 1,000 lakhs; Corporate Guarantee of Universal Investment Services Pvt Ltd to the tune of Rs. 1,000 lakhs; Rate of Interest 13%"
+    "note": "As at March 31, 2026"
    },
    {
-    "lender_or_type": "Loan from Director",
+    "lender_or_type": "Non-current borrowings",
+    "amount_cr": 48.5088,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Current borrowings",
+    "amount_cr": 10.5683,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Kotak Mahindra Bank (Secured Foreign Currency Term Loan)",
+    "amount_cr": 39.7944,
+    "note": "First and exclusive charge on two vessels and current assets; personal guarantee of Mr. Aditya Garware (Rs. 1,500 lakhs); corporate guarantees of Garware Marine Industries Ltd (Rs. 1,000 lakhs) and Universal Investment Services Pvt Ltd (Rs. 1,000 lakhs); interest 13%"
+   },
+   {
+    "lender_or_type": "Secured Loans in Rupees from Others",
     "amount_cr": 18.1675,
-    "note": "Secured Loans in Rupees; Pari Passu charge on one Platform Supply Vessel (PSV) owned by the Company; Rate of Interest 10%"
+    "note": "Refer Note 32"
    },
    {
-    "lender_or_type": "Loan from other parties",
-    "amount_cr": 18.1675,
-    "note": "Secured Loans in Rupees; Pari Passu charge on one Platform Supply Vessel (PSV) owned by the Company; Rate of Interest 10% - 14%"
+    "lender_or_type": "Unsecured Loan from Others (Non-current)",
+    "amount_cr": 0,
+    "note": "Previous year: Rs. 12.2868 crore"
    },
    {
-    "lender_or_type": "Unsecured loan from others",
+    "lender_or_type": "Loan from Director (Pari Passu charge on one PSV)",
+    "amount_cr": null,
+    "note": "Interest 10%"
+   },
+   {
+    "lender_or_type": "Loan from other parties (Pari Passu charge on one PSV)",
+    "amount_cr": null,
+    "note": "Interest 10%-14%"
+   },
+   {
+    "lender_or_type": "Unsecured loan from others (Current)",
     "amount_cr": 4.7323,
-    "note": "Repayable on demand, carry interest at the rate at 12% per annum and are not secured by any charge on the assets of the Company"
+    "note": "Repayable on demand, interest 12% p.a., not secured"
+   },
+   {
+    "lender_or_type": "Current maturities of long term debts",
+    "amount_cr": 9.3631,
+    "note": ""
    },
    {
     "lender_or_type": "Overdraft Facility from Bank",
     "amount_cr": 0.0991,
-    "note": "Secured by a fixed deposit of the equivalent amount"
+    "note": "Secured by fixed deposit of equivalent amount"
    },
    {
     "lender_or_type": "Intercorporate Deposits",
     "amount_cr": 0,
-    "note": "Previous year: Rs. 629.00 lakhs"
+    "note": "Previous year: Rs. 6.29 crore"
    },
    {
     "lender_or_type": "Aditya A. Garware - Secured Loan Outstanding",
-    "amount_cr": 5.775,
+    "amount_cr": 5.78,
     "note": "Outstanding as at 31st March 2026"
    },
    {
     "lender_or_type": "Mauve Trading Company Pvt Ltd - Secured Loan Outstanding",
-    "amount_cr": 2.375,
+    "amount_cr": 2.38,
     "note": "Outstanding as at 31st March 2026"
    },
    {
     "lender_or_type": "Adsu Trading & Investment Co Pvt Ltd - Secured Loan Outstanding",
-    "amount_cr": 0.495,
+    "amount_cr": 0.5,
     "note": "Outstanding as at 31st March 2026"
    },
    {
     "lender_or_type": "Garware Children Trust - Secured Loan Outstanding",
-    "amount_cr": 2.095,
+    "amount_cr": 2.1,
     "note": "Outstanding as at 31st March 2026"
    }
   ],
   "auditor": {
    "name": "MESSRS. D. KOTHARY & CO., Chartered Accountants",
-   "opinion": "The company has complied with the statutory provisions and has proper Board-Processes and compliance mechanism in place.",
+   "opinion": "No qualifications in the Auditors' Report for both Standalone and Consolidated Accounts.",
    "key_audit_matters": [
     "Carrying value, Useful life of the Fleet (Vessel) & Fleet Equipments, Amortization of Dry Dock Cost and Cost of Modification",
     "Revenue Recognition from Charter Hire Contracts"
@@ -294,8 +432,13 @@
   },
   "governance": {
    "director_changes": [
-    "Mukund M. Honkan appointed as Whole Time Director (w.e.f. 22-6-2026)",
-    "A.C. Chandarana appointed as Company Secretary & President - Legal & Admin (w.e.f. 22-6-2026)",
+    "A.C. Chandarana appointed as Company Secretary & President - Legal & Admin w.e.f. 22-6-2026",
+    "Mr. M. M. Honkan appointed as Whole-Time Director for 3 years w.e.f. 14.02.2025 via Postal Ballot Resolution dated 27.06.2025.",
+    "Application filed to Central Government for appointment of Mr. Aditya Ashok Garware as Chairman and Managing Director pursuant to Postal Ballot Resolution dated 17.12.2025; outcome awaited.",
+    "Mr. Aditya Ashok Garware retires by rotation and offers himself for re-appointment.",
+    "Mr. Aditya Garware was appointed as Chairman and Managing Director w.e.f. 1st November 2025",
+    "Mr. Manmohan Shetty was appointed as Head Technical in July 2025",
+    "Mr. Kamal Agarwal - Techno Commercial (Consultant) expired in October 2025",
     "Mr. Mukund Madhav Honkan (DIN: 08392886) was re-appointed as Whole-time Director for a period of 3 years from 01 April, 2025",
     "Mr. Aditya Ashok Garware (DIN: 00019816) was appointed as Chairman and Managing Director for a period of 3 years with effect from 01 November, 2025",
     "Mr. Rajkumar R. Tiwari was appointed as Secretarial Auditor for a term of five consecutive years from the conclusion of 47th AGM till the conclusion of 52nd AGM to be held in 2030"
@@ -315,8 +458,8 @@
      "pct": 13.03
     },
     {
-     "name": "Sushma Garware",
-     "pct": 7.9
+     "name": "Sushma Ashok Garware",
+     "pct": 7.93
     },
     {
      "name": "Garware Marine Ind Ltd",
@@ -333,25 +476,9 @@
     {
      "name": "Aditya Garware",
      "pct": 3.75
-    },
-    {
-     "name": "Sushma Ashok Garware",
-     "pct": 7.93
-    },
-    {
-     "name": "Garware Marine Ind.Ltd.",
-     "pct": 4.72
-    },
-    {
-     "name": "Universal Investment Services Pvt. Ltd.",
-     "pct": 4.68
-    },
-    {
-     "name": "Rondor Overseas Ltd.",
-     "pct": 3.87
     }
    ],
-   "auditor_change": "No resignation of statutory auditors during the year"
+   "auditor_change": "Mr. Rajkumar R. Tiwari appointed as Secretarial Auditor for five years from FY 2025-26 to FY 2029-30"
   },
   "people": {
    "key_management": [
@@ -377,7 +504,7 @@
     },
     {
      "name": "Mukund M. Honkan",
-     "role": "Whole Time Director (w.e.f. 22-6-2026)"
+     "role": "Whole Time Director"
     },
     {
      "name": "A.C. Chandarana",
@@ -400,12 +527,44 @@
      "role": "Head - Technical"
     },
     {
-     "name": "Mr. Aditya A. Garware",
-     "role": "Chairman and Managing Director"
+     "name": "Mr. Aditya A Garware",
+     "role": "Chairman and Managing Director (proposed), Director"
     },
     {
      "name": "Mr. M. M. Honkan",
      "role": "Whole-Time Director"
+    },
+    {
+     "name": "A.C. Chandarana",
+     "role": "Company Secretary & President \u2014 Legal & Admin"
+    },
+    {
+     "name": "Aditya A. Garware",
+     "role": "Chairman and Managing Director"
+    },
+    {
+     "name": "Manmohan Shetty",
+     "role": "Head Technical"
+    },
+    {
+     "name": "M.M. Honkan",
+     "role": "Whole-Time Director"
+    },
+    {
+     "name": "J. Guhathakurta",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Smita D Gaur",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Maneesh Shah",
+     "role": "Director"
+    },
+    {
+     "name": "Mr. Aditya A. Garware",
+     "role": "Chairman and Managing Director"
     },
     {
      "name": "Mr. P. S. Shah",
@@ -414,6 +573,14 @@
     {
      "name": "Mr. A. C. Chandarana",
      "role": "Company Secretary, President \u2014 Legal & Admin"
+    },
+    {
+     "name": "Mr. S. Kanwar",
+     "role": "President \u2014 Operations & HSSE"
+    },
+    {
+     "name": "Mr. K. S. Dave",
+     "role": "President (Commercial)"
     },
     {
      "name": "J. M. Guhathakurta",
@@ -437,11 +604,7 @@
     },
     {
      "name": "Mr. Aditya Garware",
-     "role": "Director (implied from personal guarantee and promoter holding)"
-    },
-    {
-     "name": "Aditya A. Garware",
-     "role": "Chairman and Managing Director"
+     "role": "Director"
     },
     {
      "name": "A. C. Chandarana",
@@ -449,14 +612,6 @@
     },
     {
      "name": "Maneesha Shah",
-     "role": "Independent Director"
-    },
-    {
-     "name": "J. Guhathakurta",
-     "role": "Independent Director"
-    },
-    {
-     "name": "Smita D Gaur",
      "role": "Independent Director"
     },
     {
@@ -475,68 +630,88 @@
    "employees": 16
   },
   "other_notable": [
+   "Company name changed from Global Offshore Services Limited to Garware Offshore Services Limited",
+   "48th Annual General Meeting scheduled on Thursday, 24th September 2026 at 11:30 a.m. IST through Video Conferencing (VC)/Other Audio Visual Means (OAVM)",
    "Average age of Company's vessels stood at 18.5 years",
-   "Company formerly known as Global Offshore Services Limited",
-   "Registered Office: A-304 Naman Midtown, Senapati Bapat Marg, Prabhadevi (West), Mumbai - 400 013",
-   "CIN: L61100MH1976PLC019229",
-   "48th Annual General Meeting scheduled on Thursday, 24th September 2026 at 11.30 a.m. IST through VC/OAVM",
-   "Financial Ratios: Interest Coverage Ratio reduced by 32.50% from 3.90 to 2.63; Current Ratio decreased by 41.00% from 1.81 to 1.06; Debt Equity Ratio increased by 318% from 0.01 to 0.39; Net Profit Margin Ratio decreased by 38% from (-)24% to (-)33%; Return on Networth is 8.31%, decreased by 33.69% from (-)6.22 to (-)8.31",
    "M.V. Kamet remained idle for most of the year",
-   "India's OSV market reached USD 1.55 Billion in 2025 and projected to reach USD 2.06 Billion by 2034, growing at CAGR of 3.07%",
-   "Global OSV market valued at approximately $21.2 billion projected to reach over $38 billion by 2034",
-   "OSV newbuild activity saw 213 orders placed in 2025",
-   "Government bidding out $10 billion to explore 250,000 square kilometers of unexplored areas in Andaman Basin",
-   "Company changed its name from Global Offshore Services Limited to Garware Offshore Services Limited by passing Special Resolution via Postal Ballot dated 06 February, 2026",
-   "Issued 70,000 Equity Shares of Rs. 10 each on Preferential basis upon conversion of Warrants on 06 May, 2025",
-   "Issued 35,000 Equity Shares of Rs. 10 each on Preferential basis upon conversion of Warrants on 08 July, 2025",
+   "Financial ratios: Interest Coverage Ratio reduced by 32.50% from 3.90 to 2.63; Current Ratio decreased by 41.00% from 1.81 to 1.06; Debt Equity Ratio increased by 318% from 0.01 to 0.39; Net Profit Margin Ratio decreased by 38% from (-)24% to (-)33%; Return on Networth is 8.31%, decreased by 33.69% from (-)6.22 to (-)8.31",
+   "Global OSV market valued at approximately $21.2 billion projected to reach over $38 billion by 2034; Market size in 2025: USD 23.96 billion; 2026: estimated USD 30.4 billion; 2032: USD 37.23 billion; CAGR (2026-32): 6.5%",
+   "India's OSV market reached USD 1.55 Billion in 2025 projected to reach USD 2.06 Billion by 2034, growing at CAGR of 3.07%",
+   "Impact of US-Iran war and Middle East supply shocks on offshore industry detailed",
+   "India launched massive push to expand domestic offshore exploration, particularly in Andaman Basin; Government bidding out $10 billion to explore 250,000 sq km of unexplored areas",
+   "Change of name from Global Offshore Services Limited to Garware Offshore Services Limited effective 18 February 2026.",
+   "Registered office shifted to A-304, Naman Midtown, Senapati Bapat Marg, Prabhadevi (West), Mumbai - 400013 w.e.f. 22.06.2026.",
+   "1,05,000 Share Warrants converted into Equity Shares during the year; post year-end, remaining 27,000 Share Warrants converted, resulting in no outstanding warrants.",
+   "Paid-up share capital as on 31 March 2026: Rs. 30.74 crores (3,07,43,443 equity shares of Rs. 10 each); as on report date: Rs. 30.77 crores (3,07,70,443 equity shares).",
+   "Application for re-listing of equity shares on NSE deferred till September 2026 due to eligibility requirements.",
+   "All vessels insured for Hull & Machinery and Protection & Indemnity (P&I) claims.",
+   "Five Board Meetings held during the year: 23 May 2025, 12 August 2025, 28 October 2025, 18 December 2025, 12 February 2026.",
+   "Independent Directors: Ms. Smita D. Gaur, Mrs. Faisy Viju, Mr. Jisupriya Guhathakurta have given declarations of independence.",
+   "Annual Return uploaded on company website: www.globaloffshore.in",
+   "100% of promoter shares in electronic form as per SEBI requirement.",
+   "No CSR activity undertaken during the year due to losses incurred",
+   "Average net loss of the Company as per section 135(5): Rs. (4,687.17) Lakhs",
+   "Two percent of average net loss: Rs. (93.74) Lakhs",
+   "No application made against the Company under the Insolvency and Bankruptcy Code",
+   "Vigil Mechanism Policy posted at www.globaloffshore.in",
+   "Familiarisation programme details available at www.garwareoffshore.in",
+   "Secretarial Audit conducted by Mr. Rajkumar R. Tiwari pursuant to Section 204(1) of Companies Act, 2013",
+   "Anti-Sexual Harassment Policy in place with Internal Complaints Committee (ICC); no complaints received during the year",
+   "Internal Financial Control considered adequate by Board of Directors",
+   "Risk Management Policy identifies, evaluates, monitors and minimizes identifiable risks",
+   "Company changed its name from Global Offshore Services Limited to Garware Offshore Services Limited by passing Special Resolution via Postal Ballot dated 06 February 2026",
+   "Issued 70,000 Equity Shares of Rs. 10 each on Preferential basis upon conversion of Warrants on 06 May 2025",
+   "Issued 35,000 Equity Shares of Rs. 10 each on Preferential basis upon conversion of Warrants on 08 July 2025",
    "Foreign exchange earned: Rs. 28.54 Lakhs; Foreign exchange outgo: Rs. 5,987.59 Lakhs",
-   "Utilization of 2nd Preferential Allotment proceeds: Acquisition of Vessel (Mahanadi) Rs. 24.35 Cr, Up-gradation of existing Vessels Rs. 4.41 Cr, Re-payment of Debt & Interest Rs. 2.20 Cr, General Corporate purpose and Working Capital Rs. 0.07 Cr, Bank charges Rs. 0.0003 Cr; Total Rs. 31.03 Cr",
-   "Penalties imposed by BSE Ltd in FY 2024-25: Rs. 44,840 for delayed submission of XBRL version of Secretarial Compliance Report; Rs. 2,59,600 for delay in filing listing application of Equity Shares. No penalties in FY 2025-26.",
-   "Audit fees paid to Statutory Auditors: Statutory Fees Rs. 5.00 Lakhs, Certification charges Rs. 0.20 Lakhs, Total Rs. 5.20 Lakhs",
-   "As on 30 June 2026, 97.91% of total paid-up Equity Capital dematerialized; 100% of Promoter shares in demat mode",
-   "No material subsidiary of the Company",
-   "No complaints filed under Sexual Harassment of Women at Workplace Act, 2013",
-   "Company has not declared or paid dividend during the year",
+   "Conservation of energy: Not applicable as a shipping company; Technology absorption: NIL; R&D expenditure: NIL",
+   "Penalties imposed by BSE Ltd in FY 2024-25: Rs. 38,000 (delayed XBRL submission) and Rs. 2,20,000 (delay in listing application); No penalties in FY 2025-26",
+   "Preferential allotment proceeds utilization (2nd Preferential Allotment): Acquisition of Vessel (Mahanadi) Rs. 24,34,96,152.60; Up-gradation of existing Vessels Rs. 4,40,75,726.25; Re-payment of Debt & Interest Rs. 2,19,99,226.00; General Corporate purpose and Working Capital Rs. 7,29,500.00; Bank charges Rs. 2,740.00; Total Rs. 31,03,03,344.85",
+   "Post year-end, additional Rs. 18,67,101.00 utilized for Re-payment of Debt & Interest",
+   "Statutory audit fees: Rs. 5.00 Lakhs; Certification charges: Rs. 0.20 Lakhs; Total: Rs. 5.20 Lakhs",
+   "No material subsidiary; No loans/advances to firms where directors are interested; No complaints under Sexual Harassment Act; Vigil mechanism/whistle blower policy in place",
+   "48th AGM scheduled on 24 September 2026 at 11:30 a.m. via Video Conferencing/OAVM",
+   "Shares listed on BSE only; ISIN: INE446C01013; Registrar: Bigshare Services Pvt. Ltd.",
+   "97.91% of total paid-up equity capital dematerialized as on 30 June 2026; 100% promoter holding in demat mode",
+   "Company did not declare or pay dividend during the year",
    "No material fraud noticed or reported during the year",
-   "No whistle blower complaints received",
+   "No whistle blower complaints received during the year",
+   "Company has not incurred cash losses in the financial year covered by audit and in the immediately preceding financial year",
+   "Preferential allotment of equity shares and equity warrants made during the year, complying with sections 42 and 62 of Companies Act, 2013",
    "Company uses Tally Prime (Edit Log Version) as accounting software with audit trail feature operating throughout the year",
-   "No funds advanced/loaned/invested to intermediaries or received from funding parties for ultimate beneficiaries",
-   "Company has not incurred cash losses in current and immediately preceding financial year",
-   "No material uncertainty exists regarding company's ability to meet liabilities within one year from balance sheet date",
-   "Provisions of section 135 (CSR) not applicable to the Company",
+   "No funds advanced/loaned/invested to intermediaries or received from funding parties as per management representations",
+   "No long-term contracts including derivative contracts with material foreseeable losses",
+   "No delay in transferring amounts to Investor Education and Protection Fund",
    "Company does not own any immovable property as at March 31, 2026",
-   "Company has not revalued its Property, Plant and Equipment during the year",
-   "No proceedings for benami property under Benami Transactions (Prohibition) Act, 1988",
-   "Company has not defaulted in repayment of loans or borrowings or interest payment",
-   "Company has not been declared wilful defaulter by any bank/financial institution/government",
-   "No funds raised through IPO/FPO during the year",
-   "Preferential allotment of equity shares and equity warrants made during year with compliance of sections 42 and 62",
-   "Internal audit system commensurate with size and nature of business",
-   "No non-cash transactions with directors or connected persons",
-   "Company not required to register under RBI Act section 45-IA",
+   "Right-of-Use asset represents leased premises",
+   "Maintenance of cost records not specified by Central Government under section 148(1)",
+   "Provisions of section 135 (CSR) not applicable to the Company",
+   "Company is not required to be registered under section 45-IA of RBI Act 1934",
    "Group does not have any Core Investment Company",
-   "Company name changed from Global Offshore Services Limited to Garware Offshore Services Limited w.e.f. 18th February 2026",
-   "Income from shipping/charter activities assessed under Tonnage Tax Scheme (Chapter XII-G of Income-tax Act, 1961)",
-   "Economic useful life of vessels estimated at 27 years; depreciation at 95% of cost over balance useful life",
-   "Dry dock expenses capitalised and depreciated over 2.5 to 5 years or remaining useful life of vessel",
-   "No deferred tax asset recognised due to absence of reasonable certainty of future profits",
-   "Functional currency: Indian Rupees; financials rounded to nearest lakh",
-   "Cash and cash equivalents exclude margin money deposits pledged as security or subject to withdrawal restrictions",
-   "Company changed name from Global Offshore Services Limited to Garware Offshore Services Limited",
-   "Tonnage Tax Reserve utilised for acquisition of new ship: Rs. 610 lakhs transferred from Tonnage Tax Reserve to Tonnage Tax Reserve (Utilised)",
-   "New Labour Codes effective from November 21, 2025; impact to be given from FY 2026-27",
-   "Investment in Garware Marine Industries Limited (quoted) at fair value through OCI: Rs. 30.41 lakhs (31 March 2026)",
-   "Provision for diminution in value of investment in Garware Offshore International Services Pte Ltd: Rs. 2,273.58 lakhs",
-   "Provision for diminution in value of investment in Global Offshore Services B.V.: Rs. 11,517.63 lakhs",
-   "Loan to Garware Offshore International Services Pte Ltd (Rs. 336.54 lakhs) fully provided and written off in earlier years; Rs. 322.50 lakhs recovered during FY 2025-26",
-   "No immovable properties held as at balance sheet date",
-   "No revaluation of Property, Plant and Equipment during the year",
-   "Fleet with carrying amount Rs. 10,759.57 lakhs mortgaged to secure borrowings (as at 31 March 2026)",
-   "Company regular in repayment of secured loans to banks",
-   "Company not declared wilful defaulter by any bank or financial institution",
-   "Term loans utilised for purposes for which they were raised"
+   "No proceedings initiated or pending for holding benami property",
+   "No transactions previously unrecorded as income surrendered or disclosed in tax assessments",
+   "Company has not defaulted in repayment of loans or borrowings or interest payment"
   ],
   "subsidiaries": [
+   {
+    "name": "Garware Offshore International Services Pte. Ltd.",
+    "holding_pct": 100,
+    "business": "Overseas subsidiary based in Singapore; had no operating income during the year; seeking opportunities of revenue generation and settling debts with various private lenders."
+   },
+   {
+    "name": "Mahanadi Offshore Services Private Limited",
+    "holding_pct": 100,
+    "business": "Indian wholly owned subsidiary incorporated on 17.01.2026; authorised, issued and paid-up share capital of Rs. 1,00,000 consisting of 10,000 shares of Rs. 10 each."
+   },
+   {
+    "name": "Kamet Offshore Services Private Limited",
+    "holding_pct": 100,
+    "business": "Indian wholly owned subsidiary incorporated on 17.02.2026; authorised, issued and paid-up share capital of Rs. 1,00,000 consisting of 10,000 shares of Rs. 10 each."
+   },
+   {
+    "name": "Two Wholly Owned Subsidiaries incorporated in India during the year",
+    "holding_pct": 100,
+    "business": "Not specified"
+   },
    {
     "name": "Investments in subsidiaries",
     "holding_pct": null,
@@ -545,27 +720,27 @@
    {
     "name": "Garware Offshore International Services Pte Limited",
     "holding_pct": 100,
-    "business": "Offshore support services (implied)"
+    "business": "offshore support services"
    },
    {
     "name": "Mahanadi Offshore Services Private Limited",
     "holding_pct": 100,
-    "business": "Not commenced operations"
+    "business": "offshore support services (incorporated 17th January 2026, not commenced operations)"
    },
    {
     "name": "Kamet Offshore Services Private Limited",
     "holding_pct": 100,
-    "business": "Not commenced operations"
+    "business": "offshore support services (incorporated 17th February 2026, not commenced operations)"
    },
    {
     "name": "Garware Offshore International Services Pte. Ltd.",
     "holding_pct": 100,
-    "business": "Subsidiary"
+    "business": "Subsidiary, Singapore"
    },
    {
     "name": "Global Offshore Services B.V.",
     "holding_pct": 28,
-    "business": "Associate"
+    "business": "Associate, Netherlands"
    },
    {
     "name": "Garware Offshore International Services Pte Ltd",
@@ -588,22 +763,434 @@
     "business": "Foreign Subsidiary"
    }
   ],
+  "related_party": [
+   {
+    "party": "Garware Marine Industries Ltd.",
+    "nature": "Availing of Ship Repair Services",
+    "amount_cr": 300
+   },
+   {
+    "party": "Aditya A. Garware",
+    "nature": "Receipt of Secured Loan by the Company",
+    "amount_cr": 825
+   },
+   {
+    "party": "Garware Marine Industries Ltd.",
+    "nature": "Receipt of Rent for Office premises",
+    "amount_cr": 0.024
+   },
+   {
+    "party": "Universal Investment Services Pvt. Ltd.",
+    "nature": "Availing of Inter Corporate Deposit",
+    "amount_cr": 5
+   },
+   {
+    "party": "Mauve Trading and Investment Co. Pvt. Ltd.",
+    "nature": "Availing of Inter Corporate Deposit",
+    "amount_cr": 5
+   },
+   {
+    "party": "Adsu Trading and Investment Co. Pvt. Ltd.",
+    "nature": "Availing of Inter Corporate Deposit",
+    "amount_cr": 0.5
+   },
+   {
+    "party": "Faisy Vi Consultancy Services",
+    "nature": "HR matters consultancy",
+    "amount_cr": 0.003
+   },
+   {
+    "party": "Garware Children Trust",
+    "nature": "Deposit on call",
+    "amount_cr": 1.615
+   },
+   {
+    "party": "Arena Ship Management Pte. Ltd.",
+    "nature": "Availing of professional service",
+    "amount_cr": 2.52
+   },
+   {
+    "party": "Aditya A. Garware",
+    "nature": "Sitting Fees",
+    "amount_cr": 0.0087
+   },
+   {
+    "party": "Maneesh Shah",
+    "nature": "Sitting Fees",
+    "amount_cr": 0.0155
+   },
+   {
+    "party": "Faisy Viju",
+    "nature": "Sitting Fees",
+    "amount_cr": 0.0161
+   },
+   {
+    "party": "J. Guhathakurta",
+    "nature": "Sitting Fees",
+    "amount_cr": 0.021
+   },
+   {
+    "party": "Smita D Gaur",
+    "nature": "Sitting Fees",
+    "amount_cr": 0.0204
+   },
+   {
+    "party": "Aditya A. Garware",
+    "nature": "Loan availed",
+    "amount_cr": 1.7
+   },
+   {
+    "party": "Adsu Trading & Investment Co. Pvt. Ltd",
+    "nature": "Loan availed",
+    "amount_cr": 0.62
+   },
+   {
+    "party": "Garware Children Trust",
+    "nature": "Loan availed",
+    "amount_cr": 0.81
+   },
+   {
+    "party": "Aditya A. Garware",
+    "nature": "Loan Repaid",
+    "amount_cr": 0.55
+   },
+   {
+    "party": "Adsu Trading & Investment Co. Pvt. Ltd",
+    "nature": "Loan Repaid",
+    "amount_cr": 0.45
+   },
+   {
+    "party": "Garware Children Trust",
+    "nature": "Loan Repaid",
+    "amount_cr": 0.4
+   },
+   {
+    "party": "Aditya A Garware",
+    "nature": "Consultancy Fees",
+    "amount_cr": 0.805
+   },
+   {
+    "party": "Aditya A. Garware",
+    "nature": "Interest Provided",
+    "amount_cr": 0.5311
+   },
+   {
+    "party": "Universal Investment Services Pvt Ltd",
+    "nature": "Interest Provided",
+    "amount_cr": 2.42
+   },
+   {
+    "party": "Mauve Trading Company Pvt. Ltd",
+    "nature": "Interest Provided",
+    "amount_cr": 0.2709
+   },
+   {
+    "party": "Adsu Trading & Investment Co. Pvt. Ltd",
+    "nature": "Interest Provided",
+    "amount_cr": 3.95
+   },
+   {
+    "party": "Aditya A. Garware",
+    "nature": "Interest Paid",
+    "amount_cr": 0.3774
+   },
+   {
+    "party": "Universal Investment Services Pvt Ltd",
+    "nature": "Interest Paid",
+    "amount_cr": 12.77
+   },
+   {
+    "party": "Mauve Trading Company Pvt. Ltd",
+    "nature": "Interest Paid",
+    "amount_cr": 10.31
+   },
+   {
+    "party": "Adsu Trading & Investment Co. Pvt. Ltd",
+    "nature": "Interest Paid",
+    "amount_cr": 1.53
+   },
+   {
+    "party": "Aditya A. Garware",
+    "nature": "Guarantee provided by Related Parties on behalf of the Company",
+    "amount_cr": 15
+   },
+   {
+    "party": "Universal Investment Services Pvt Ltd",
+    "nature": "Guarantee provided by Related Parties on behalf of the Company",
+    "amount_cr": 10
+   },
+   {
+    "party": "Garware Marine Industries Ltd.",
+    "nature": "Guarantee provided by Related Parties on behalf of the Company",
+    "amount_cr": 10
+   },
+   {
+    "party": "Aditya A. Garware",
+    "nature": "Guarantee Commission Provided",
+    "amount_cr": 0.0625
+   },
+   {
+    "party": "Universal Investment Services Pvt Ltd",
+    "nature": "Guarantee Commission Provided",
+    "amount_cr": 0.0416
+   },
+   {
+    "party": "Garware Marine Industries Ltd.",
+    "nature": "Guarantee Commission Provided",
+    "amount_cr": 0.0416
+   },
+   {
+    "party": "Garware Marine Industries Limited",
+    "nature": "Corporate Guarantee for Kotak Mahindra Bank loan",
+    "amount_cr": 10
+   },
+   {
+    "party": "Universal Investment Services Pvt Ltd",
+    "nature": "Corporate Guarantee for Kotak Mahindra Bank loan",
+    "amount_cr": 10
+   },
+   {
+    "party": "Mr. Aditya Garware",
+    "nature": "Personal Guarantee for Kotak Mahindra Bank loan",
+    "amount_cr": 15
+   },
+   {
+    "party": "Director",
+    "nature": "Loan from Director",
+    "amount_cr": 1.155
+   },
+   {
+    "party": "Aditya A. Garware",
+    "nature": "Chairman and Managing Director - Key Management Personnel",
+    "amount_cr": null
+   },
+   {
+    "party": "Maneesha Shah",
+    "nature": "Independent Director",
+    "amount_cr": null
+   },
+   {
+    "party": "Faisy Viju",
+    "nature": "Independent Director",
+    "amount_cr": null
+   },
+   {
+    "party": "J. Guhathakurta",
+    "nature": "Independent Director",
+    "amount_cr": null
+   },
+   {
+    "party": "Smita D Gaur",
+    "nature": "Independent Director",
+    "amount_cr": null
+   },
+   {
+    "party": "M. M. Honkan",
+    "nature": "Wholetime Director",
+    "amount_cr": null
+   },
+   {
+    "party": "P.S. Shah",
+    "nature": "Chief Financial Officer",
+    "amount_cr": null
+   },
+   {
+    "party": "A. C. Chandarana",
+    "nature": "Company Secretary and President Legal and Administration",
+    "amount_cr": null
+   },
+   {
+    "party": "Universal Investment Services Pvt Ltd",
+    "nature": "Entity Controlled or significantly Influenced by KMP",
+    "amount_cr": null
+   },
+   {
+    "party": "Mauve Trading Company Pvt Ltd",
+    "nature": "Entity Controlled or significantly Influenced by KMP",
+    "amount_cr": null
+   },
+   {
+    "party": "Adsu Trading & Investment Co Pvt Ltd",
+    "nature": "Entity Controlled or significantly Influenced by KMP",
+    "amount_cr": null
+   },
+   {
+    "party": "Garware Children Trust",
+    "nature": "Trust Controlled or significantly Influenced by KMP",
+    "amount_cr": null
+   },
+   {
+    "party": "Garware Marine Industries Ltd",
+    "nature": "Entity Controlled or significantly Influenced by KMP",
+    "amount_cr": null
+   },
+   {
+    "party": "Arena Ship Management Pte Ltd.",
+    "nature": "Entity Controlled or significantly Influenced by KMP",
+    "amount_cr": null
+   },
+   {
+    "party": "Mr. Aditya Garware",
+    "nature": "Personal Guarantee for Kotak Mahindra Bank loan up to Rs. 1,500 lakhs",
+    "amount_cr": null
+   },
+   {
+    "party": "Garware Marine Industries Limited",
+    "nature": "Corporate Guarantee for Kotak Mahindra Bank loan up to Rs. 1,000 lakhs",
+    "amount_cr": null
+   },
+   {
+    "party": "Universal Investment Services Pvt Ltd",
+    "nature": "Corporate Guarantee for Kotak Mahindra Bank loan up to Rs. 1,000 lakhs",
+    "amount_cr": null
+   },
+   {
+    "party": "Aditya A. Garware",
+    "nature": "Chairman and Managing Director - Key Management Personnel",
+    "amount_cr": 7.21
+   },
+   {
+    "party": "Maneesha Shah",
+    "nature": "Independent Director",
+    "amount_cr": 0.02
+   },
+   {
+    "party": "Faisy Viju",
+    "nature": "Independent Director",
+    "amount_cr": 0.02
+   },
+   {
+    "party": "J. Guhathakurta",
+    "nature": "Independent Director",
+    "amount_cr": 0.02
+   },
+   {
+    "party": "Smita D Gaur",
+    "nature": "Independent Director",
+    "amount_cr": 0.02
+   },
+   {
+    "party": "Aditya A. Garware",
+    "nature": "Consultancy Fees (Part of the year)",
+    "amount_cr": 0.81
+   },
+   {
+    "party": "Aditya A. Garware",
+    "nature": "Secured Loan Received",
+    "amount_cr": 1.7
+   },
+   {
+    "party": "Adsu Trading & Investment Co Pvt Ltd",
+    "nature": "Secured Loan Received",
+    "amount_cr": 0.62
+   },
+   {
+    "party": "Garware Children Trust",
+    "nature": "Secured Loan Received",
+    "amount_cr": 0.81
+   },
+   {
+    "party": "Aditya A. Garware",
+    "nature": "Repayment of Secured loan",
+    "amount_cr": 0.55
+   },
+   {
+    "party": "Adsu Trading & Investment Co Pvt Ltd",
+    "nature": "Repayment of Secured loan",
+    "amount_cr": 0.45
+   },
+   {
+    "party": "Garware Children Trust",
+    "nature": "Repayment of Secured loan",
+    "amount_cr": 0.4
+   },
+   {
+    "party": "Aditya A. Garware",
+    "nature": "Interest Provided",
+    "amount_cr": 0.53
+   },
+   {
+    "party": "Universal Investment Services Pvt Ltd",
+    "nature": "Interest Provided",
+    "amount_cr": 0.02
+   },
+   {
+    "party": "Mauve Trading Company Pvt Ltd",
+    "nature": "Interest Provided",
+    "amount_cr": 0.27
+   },
+   {
+    "party": "Adsu Trading & Investment Co Pvt Ltd",
+    "nature": "Interest Provided",
+    "amount_cr": 0.04
+   },
+   {
+    "party": "Aditya A. Garware",
+    "nature": "Interest Paid",
+    "amount_cr": 0.38
+   },
+   {
+    "party": "Universal Investment Services Pvt Ltd",
+    "nature": "Interest Paid",
+    "amount_cr": 0.13
+   },
+   {
+    "party": "Mauve Trading Company Pvt Ltd",
+    "nature": "Interest Paid",
+    "amount_cr": 0.1
+   },
+   {
+    "party": "Adsu Trading & Investment Co Pvt Ltd",
+    "nature": "Interest Paid",
+    "amount_cr": 0.02
+   },
+   {
+    "party": "Aditya A. Garware",
+    "nature": "Guarantee Commission Provided",
+    "amount_cr": 0.06
+   },
+   {
+    "party": "Universal Investment Services Pvt Ltd",
+    "nature": "Guarantee Commission Provided",
+    "amount_cr": 0.04
+   },
+   {
+    "party": "Garware Marine Industries Ltd",
+    "nature": "Guarantee Commission Provided",
+    "amount_cr": 0.04
+   },
+   {
+    "party": "Garware Marine Industries Ltd",
+    "nature": "Repair Services",
+    "amount_cr": 1.08
+   },
+   {
+    "party": "Arena Ship Management Pte Ltd",
+    "nature": "Professional Fees Provided",
+    "amount_cr": 0.52
+   },
+   {
+    "party": "Garware Marine Industries Ltd",
+    "nature": "Rent Received",
+    "amount_cr": 0.03
+   }
+  ],
   "contingent_liabilities": [
+   {
+    "nature": "Legal case by Ocean Clap Shipping Limited (OCSL) for USD 6.00 million plus interest @8% till date of payment",
+    "amount_cr": 50.4
+   },
+   {
+    "nature": "Legal case by MT Kailash Sarl for USD 7.50 million plus interest @8% till date of payment",
+    "amount_cr": 63
+   },
    {
     "nature": "Pending litigations impacting financial position",
     "amount_cr": null
    },
    {
-    "nature": "Guarantees given by Banks",
-    "amount_cr": 3.5805
-   },
-   {
-    "nature": "Expired Corporate Guarantees issued on behalf of erstwhile subsidiary Global Offshore Services B.V. to Mt. Kailash S.AR.L. for USD 6 million (Rs 5,631.76 lakhs) and Ocean Clap Shipping Ltd for USD 7.50 million (Rs 7,039.70 lakhs), with High Court verdict against the Company as Guarantor for guarantee amount and interest @8%",
-    "amount_cr": 126.7146
-   },
-   {
     "nature": "Guarantees given by Banks - Punjab National Bank",
-    "amount_cr": 0
+    "amount_cr": 0.7284
    },
    {
     "nature": "Guarantees given by Banks - Kotak Mahindra Bank",
@@ -614,223 +1201,33 @@
     "amount_cr": 2.06
    },
    {
-    "nature": "Expired Corporate Guarantees on behalf of erstwhile subsidiary Global Offshore Services B.V. to Mt Kailash S.A.R.L. for USD 6 million (Rs 5,631.76 lakhs) and Ocean Clap Shipping Ltd for USD 7.50 million (Rs 7,039.70 lakhs) - High Court verdict against company as guarantor with interest @8%, appeal dismissed, no provision recognised",
+    "nature": "Expired Corporate Guarantees issued on behalf of erstwhile subsidiary Global Offshore Services B.V. to Mt. Kailash S.AR.L. for USD 6 million (Rs 5,631.76 lakhs) and Ocean Clap Shipping Ltd for USD 7.50 million (Rs 7,039.70 lakhs), with High Court verdict against company as guarantor",
     "amount_cr": 126.7146
+   },
+   {
+    "nature": "Guarantees given by Banks - Punjab National Bank",
+    "amount_cr": 0.0
+   },
+   {
+    "nature": "Guarantees given by Banks - Kotak Mahindra Bank",
+    "amount_cr": 1.52
+   },
+   {
+    "nature": "Expired Corporate Guarantees issued on behalf of erstwhile subsidiary Global Offshore Services B.V. (GOSBV) to Mt Kailash S.A.R.L. for USD 6 million (Rs 5,631.76 lakhs) and Ocean Clap Shipping Ltd for USD 7.50 million (Rs 7,039.70 lakhs) - High Court awarded verdict against company as guarantor with interest @8%, appeal dismissed, no provision recognised in books",
+    "amount_cr": 126.71
    }
   ],
   "litigation": [
-   "Pending litigations disclosed in Note 35 to the standalone financial statements",
-   "Deposits with Customs, Port Trust and Court of law (Rs. 8.50 lakhs)",
-   "High Court of Justice Business and Property Courts of England and Wales Commercial Court awarded verdict against Garware Offshore Services Limited as Guarantor for expired corporate guarantees issued on behalf of erstwhile subsidiary Global Offshore Services B.V. to Mt. Kailash S.AR.L. for USD 6 million and Ocean Clap Shipping Ltd for USD 7.50 million, with interest @8%. Appeal dismissed by Appellate Court. Guarantee holders have not taken enforcement steps till date of approval of Annual Report.",
+   "Legal case filed by Ocean Clap Shipping Limited (OCSL) and MT Kailash Sarl against Global Offshore Services BV and the Company in the High Court of Justice, Business and Property Courts of England and Wales, Commercial Court for USD 6.00 million and USD 7.50 million respectively along with interest @8% till date of payment",
+   "Subsequent appeal filed by the Company in the Court of Appeal, Civil Divisions - which the Company lost",
+   "No proceedings for enforcement or execution of the Decree filed by Guarantee decree Holders against the Company in India as on date of Report",
+   "Company has filed required Complaints at appropriate fora to protect itself and its interests",
+   "Pending litigations disclosed in Note 35 to standalone financial statements",
+   "Deposits with Customs, Port Trust and Court of law",
+   "High Court of Justice Business and Property Courts of England and Wales Commercial Court awarded verdict against Garware Offshore Services Limited as guarantor for expired corporate guarantees issued on behalf of erstwhile subsidiary Global Offshore Services B.V. to Mt. Kailash S.AR.L. for USD 6 million and Ocean Clap Shipping Ltd for USD 7.50 million with interest @8%. Appeal dismissed by Appellate Court. Guarantee holders have not taken enforcement steps till date of annual report approval.",
    "The consolidated financial statements disclose the impact of pending litigations on the consolidated financial position of the Group. Refer Note 3 to the consolidated financial statements.",
-   "High Court of Justice Business and Property Courts of England and Wales Commercial Court awarded verdict against Garware Offshore Services Limited as Guarantor for expired Corporate Guarantees issued on behalf of erstwhile subsidiary Global Offshore Services B.V. to Mt Kailash S.A.R.L. for USD 6 million and Ocean Clap Shipping Ltd for USD 7.50 million with interest @8%. Appeal dismissed. Company has filed complaints in appropriate fora. Guarantee holders have not taken enforcement steps. No provision recognised in books."
-  ],
-  "related_party": [
-   {
-    "party": "Garware Marine Industries Limited",
-    "nature": "Corporate guarantee for bank loan",
-    "amount_cr": 10
-   },
-   {
-    "party": "Universal Investment Services Pvt Ltd",
-    "nature": "Corporate guarantee for bank loan",
-    "amount_cr": 10
-   },
-   {
-    "party": "Mr. Aditya Garware",
-    "nature": "Personal guarantee for bank loan",
-    "amount_cr": 15
-   },
-   {
-    "party": "Garware Offshore International Services Pte. Limited",
-    "nature": "Loan recovery",
-    "amount_cr": 3.225
-   },
-   {
-    "party": "Aditya A. Garware",
-    "nature": "Chairman and Managing Director - Key Management Personnel",
-    "amount_cr": 5.775
-   },
-   {
-    "party": "Mauve Trading Company Pvt Ltd",
-    "nature": "Entity Controlled or significantly Influenced by KMP",
-    "amount_cr": 2.375
-   },
-   {
-    "party": "Adsu Trading & Investment Co Pvt Ltd",
-    "nature": "Entity Controlled or significantly Influenced by KMP",
-    "amount_cr": 0.495
-   },
-   {
-    "party": "Garware Children Trust",
-    "nature": "Trust Controlled or significantly Influenced by KMP",
-    "amount_cr": 2.095
-   },
-   {
-    "party": "Universal Investment Services Pvt Ltd",
-    "nature": "Entity Controlled or significantly Influenced by KMP",
-    "amount_cr": 0.3684
-   },
-   {
-    "party": "Garware Marine Industries Ltd",
-    "nature": "Entity Controlled or significantly Influenced by KMP",
-    "amount_cr": 1.5368
-   },
-   {
-    "party": "Arena Ship Management Pte Ltd.",
-    "nature": "Entity Controlled or significantly Influenced by KMP",
-    "amount_cr": 0
-   },
-   {
-    "party": "Mr. Aditya Garware",
-    "nature": "Personal Guarantee of Mr. Aditya Garware to the tune of Rs. 1,500 lakhs",
-    "amount_cr": 15
-   },
-   {
-    "party": "Garware Marine Industries Limited",
-    "nature": "Corporate Guarantee of Garware Marine Industries Limited to the tune of Rs. 1,000 lakhs",
-    "amount_cr": 10
-   },
-   {
-    "party": "Universal Investment Services Pvt Ltd",
-    "nature": "Corporate Guarantee of Universal Investment Services Pvt Ltd to the tune of Rs. 1,000 lakhs",
-    "amount_cr": 10
-   },
-   {
-    "party": "Director",
-    "nature": "Loan from Director",
-    "amount_cr": null
-   },
-   {
-    "party": "Aditya A. Garware",
-    "nature": "Chairman and Managing Director - Key Management Personnel",
-    "amount_cr": 0.805
-   },
-   {
-    "party": "Aditya A. Garware",
-    "nature": "Secured Loan Received",
-    "amount_cr": 1.7
-   },
-   {
-    "party": "Aditya A. Garware",
-    "nature": "Repayment of Secured loan",
-    "amount_cr": 0.55
-   },
-   {
-    "party": "Aditya A. Garware",
-    "nature": "Interest Provided",
-    "amount_cr": 0.5311
-   },
-   {
-    "party": "Aditya A. Garware",
-    "nature": "Interest Paid",
-    "amount_cr": 0.3774
-   },
-   {
-    "party": "Aditya A. Garware",
-    "nature": "Guarantee Commission Provided",
-    "amount_cr": 0.0625
-   },
-   {
-    "party": "Aditya A. Garware",
-    "nature": "Sitting Fees",
-    "amount_cr": 0.0087
-   },
-   {
-    "party": "Maneesha Shah",
-    "nature": "Independent Director - Sitting Fees",
-    "amount_cr": 0.0155
-   },
-   {
-    "party": "Faisy Viju",
-    "nature": "Independent Director - Sitting Fees",
-    "amount_cr": 0.0161
-   },
-   {
-    "party": "J. Guhathakurta",
-    "nature": "Independent Director - Sitting Fees",
-    "amount_cr": 0.021
-   },
-   {
-    "party": "Smita D Gaur",
-    "nature": "Independent Director - Sitting Fees",
-    "amount_cr": 0.0204
-   },
-   {
-    "party": "Adsu Trading & Investment Co Pvt Ltd",
-    "nature": "Entity Controlled or significantly Influenced by KMP - Secured Loan Received",
-    "amount_cr": 0.62
-   },
-   {
-    "party": "Adsu Trading & Investment Co Pvt Ltd",
-    "nature": "Repayment of Secured loan",
-    "amount_cr": 0.45
-   },
-   {
-    "party": "Adsu Trading & Investment Co Pvt Ltd",
-    "nature": "Interest Provided",
-    "amount_cr": 0.0396
-   },
-   {
-    "party": "Adsu Trading & Investment Co Pvt Ltd",
-    "nature": "Interest Paid",
-    "amount_cr": 0.0153
-   },
-   {
-    "party": "Garware Children Trust",
-    "nature": "Trust Controlled or significantly Influenced by KMP - Secured Loan Received",
-    "amount_cr": 0.81
-   },
-   {
-    "party": "Garware Children Trust",
-    "nature": "Repayment of Secured loan",
-    "amount_cr": 0.4
-   },
-   {
-    "party": "Universal Investment Services Pvt Ltd",
-    "nature": "Entity Controlled or significantly Influenced by KMP - Interest Provided",
-    "amount_cr": 0.0242
-   },
-   {
-    "party": "Universal Investment Services Pvt Ltd",
-    "nature": "Interest Paid",
-    "amount_cr": 0.1277
-   },
-   {
-    "party": "Universal Investment Services Pvt Ltd",
-    "nature": "Guarantee Commission Provided",
-    "amount_cr": 0.0416
-   },
-   {
-    "party": "Mauve Trading Company Pvt Ltd",
-    "nature": "Entity Controlled or significantly Influenced by KMP - Interest Provided",
-    "amount_cr": 0.2709
-   },
-   {
-    "party": "Mauve Trading Company Pvt Ltd",
-    "nature": "Interest Paid",
-    "amount_cr": 0.1031
-   },
-   {
-    "party": "Garware Marine Industries Ltd",
-    "nature": "Entity Controlled or significantly Influenced by KMP - Guarantee Commission Provided",
-    "amount_cr": 0.0416
-   },
-   {
-    "party": "Garware Marine Industries Ltd",
-    "nature": "Repair Services",
-    "amount_cr": 1.0836
-   },
-   {
-    "party": "Garware Marine Industries Ltd",
-    "nature": "Rent Received",
-    "amount_cr": 0.0268
-   },
-   {
-    "party": "Arena Ship Management Pte Ltd",
-    "nature": "Entity Controlled or significantly Influenced by KMP - Professional Fees Provided",
-    "amount_cr": 0.5182
-   }
+   "ICMS Tax (Import Tax) refund receivable from Brazilian State for MV Everest written off as not received by Dec 2024",
+   "Expired Corporate Guarantees issued on behalf of erstwhile subsidiary Global Offshore Services B.V. (GOSBV) to Mt Kailash S.A.R.L. for USD 6 million (Rs 5,631.76 lakhs) and Ocean Clap Shipping Ltd for USD 7.50 million (Rs 7,039.70 lakhs) - High Court of Justice Business and Property Courts of England and Wales Commercial Court awarded verdict against Garware Offshore Services Limited as Guarantor for the amount of Guarantees and interest thereon @8%. Appeal dismissed by Appellate Court. Company has filed complaints in appropriate fora. Till date no provision recognised in books."
   ]
  }
 }

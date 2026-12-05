@@ -6,38 +6,57 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 264357,
  "chunks": 7,
- "chunks_ok": 6,
+ "chunks_ok": 7,
+ "reread": 1,
  "facts": {
   "business": {
-   "description": "The company is engaged in construction and distilleries, breweries, and ethanol plant operations. Manufacturing operations were suspended throughout the year.",
-   "value_chain_position": "manufacturer",
-   "plants": [
-    {
-     "location": "Survey No. 990(1), Berdwadi, Bhadgaon, Taluka Gadhinglaj, Kolhapur - 416502",
-     "capacity": ""
-    },
-    {
-     "location": "Survey No.990(1), Berdwadi, Bhadgaon, Taluka Gadhinglaj, Kolhapur -416502",
-     "capacity": ""
-    },
-    {
-     "location": "Beradwadi, Taluka Gadhinglaj, Kolhapur district, Western Maharashtra",
-     "capacity": "45 KLPD grain-based distillery; 45 KL/day rectified spirit, 40 KL/day ENA, 6,000 cases/day country liquor, 3,000 cases/day IMFL, 2,000 cases/day Maharashtra Made Liquor, 30 MT/day DDGS, 85 MT/day DWGS"
-    },
-    {
-     "location": "Corlim (Factory Building)",
-     "capacity": ""
-    },
-    {
-     "location": "Gadhinglaj Plant",
-     "capacity": ""
-    },
-    {
-     "location": "Shendri Property",
-     "capacity": ""
-    }
-   ],
+   "description": "Tahmar Enterprises Limited operates a 45 KLPD grain-based distillery at Beradwadi, Taluka Gadhinglaj, in the Kolhapur district of Western Maharashtra. The unit converts maize, jowar, broken rice and other grain into rectified spirit and Extra Neutral Alcohol, recovers distillers' grain as a high-protein animal feed, and is licensed to bottle both country liquor and Indian Made Foreign Liquor on site.",
    "products": [
+    {
+     "name": "Rectified Spirit and Grain Extra Neutral Alcohol",
+     "share_of_revenue_pct": null,
+     "note": "Food-grade neutral alcohol of over 95 per cent strength. The primary input for potable alcoholic beverages, and an input to cosmetics, personal care, printing inks, coatings and pharmaceutical preparations."
+    },
+    {
+     "name": "Fuel ethanol",
+     "share_of_revenue_pct": null,
+     "note": "Anhydrous ethanol for blending with petrol under the Ethanol Blended Petrol Programme, supplied to oil marketing companies under long-term offtake arrangements."
+    },
+    {
+     "name": "Indian Made Foreign Liquor",
+     "share_of_revenue_pct": null,
+     "note": "Finished branded spirits made from grain-based spirit, to be bottled at the unit under the potable liquor licence sanctioned in August 2026."
+    },
+    {
+     "name": "Country liquor and Maharashtra Made Liquor",
+     "share_of_revenue_pct": null,
+     "note": "Grain-based country liquor and, under the sub-category introduced by the State in 2025, Maharashtra Made Liquor \u2014 both permitted under the Company's Consent to Operate."
+    },
+    {
+     "name": "Dried Distillers Grain Solids",
+     "share_of_revenue_pct": null,
+     "note": "Protein-rich residue of distillation, at approximately fifty per cent protein, sold into the poultry and cattle feed market."
+    },
+    {
+     "name": "Distillers Wet Grains Soluble",
+     "share_of_revenue_pct": null,
+     "note": "Wet cake used in aquaculture, poultry and cattle feed."
+    },
+    {
+     "name": "Fusel oil",
+     "share_of_revenue_pct": null,
+     "note": "A minor distillation by-product sold to industrial users."
+    },
+    {
+     "name": "Denatured spirit",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Potable liquor",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
     {
      "name": "ENA (ethyl alcohol)",
      "share_of_revenue_pct": 28.77,
@@ -46,27 +65,27 @@
     {
      "name": "Rectified Spirit",
      "share_of_revenue_pct": null,
-     "note": "Permitted capacity 45 KL per day under Consent to Operate"
+     "note": "Permitted capacity 45 KL per day"
     },
     {
      "name": "Extra Neutral Alcohol (ENA)",
      "share_of_revenue_pct": null,
-     "note": "Permitted capacity 40 KL per day under Consent to Operate"
+     "note": "Permitted capacity 40 KL per day"
     },
     {
      "name": "Country Liquor",
      "share_of_revenue_pct": null,
-     "note": "Permitted capacity 6,000 cases per day under Consent to Operate"
+     "note": "Permitted capacity 6,000 cases per day"
     },
     {
      "name": "Indian Made Foreign Liquor (IMFL)",
      "share_of_revenue_pct": null,
-     "note": "Permitted capacity 3,000 cases per day under Consent to Operate"
+     "note": "Permitted capacity 3,000 cases per day"
     },
     {
      "name": "Maharashtra Made Liquor",
      "share_of_revenue_pct": null,
-     "note": "Permitted capacity 2,000 cases per day under Consent to Operate"
+     "note": "Permitted capacity 2,000 cases per day"
     },
     {
      "name": "Dried Distillers Grain Solids (DDGS)",
@@ -81,10 +100,14 @@
     {
      "name": "Traded goods",
      "share_of_revenue_pct": null,
-     "note": "Purchases of traded goods reported; local sales revenue Rs 229.59 lakh in FY2026"
+     "note": "Local sales of Rs 229.59 lakh in FY26; purchases of traded goods Rs 372.03 lakh"
     }
    ],
    "customers": [
+    "oil marketing companies",
+    "poultry and cattle feed market",
+    "aquaculture, poultry and cattle feed",
+    "industrial users",
     "Oil Marketing Companies (for ethanol)",
     "State Excise Department (for potable liquor)",
     "Animal feed market (for DDGS/DWGS)",
@@ -92,32 +115,99 @@
    ],
    "geographies": [
     {
+     "name": "Maharashtra",
+     "share_pct": null
+    },
+    {
+     "name": "India",
+     "share_pct": null
+    },
+    {
      "name": "Maharashtra, India",
      "share_pct": null
     },
     {
      "name": "Western Maharashtra (Kolhapur, Belgaum, Goa markets)",
      "share_pct": null
+    }
+   ],
+   "plants": [
+    {
+     "location": "Survey No. 990(1), Beradwadi, Bhadgaon, Taluka Gadhinglaj, District Kolhapur 416 502, Maharashtra",
+     "capacity": "45 KLPD grain-based distillery"
     },
     {
-     "name": "India",
-     "share_pct": null
+     "location": "Survey No.990(1), Berdwadi, Bhadgaon, Taluka Gadhinglaj, Kolhapur 416502",
+     "capacity": ""
+    },
+    {
+     "location": "Survey No. 990(1), Berdwadi, Bhadgaon, Taluka Gadhinglaj, Kolhapur - 416502",
+     "capacity": ""
+    },
+    {
+     "location": "Survey No.990(1), Berdwadi, Bhadgaon, Taluka Gadhinglaj, Kolhapur -416502",
+     "capacity": ""
+    },
+    {
+     "location": "Beradwadi, Taluka Gadhinglaj, Kolhapur district, Western Maharashtra",
+     "capacity": "45 KLPD grain-based distillery; 40 KLPD ENA; 6,000 cases/day country liquor; 3,000 cases/day IMFL; 2,000 cases/day Maharashtra Made Liquor; 30 MT/day DDGS; 85 MT/day DWGS"
+    },
+    {
+     "location": "Gadhinglaj Plant, Survey No.990(1), Berdwadi, Bhadgaon, Taluka Gadhinglaj, Kolhapur, Maharashtra, 416502",
+     "capacity": ""
+    },
+    {
+     "location": "Factory Building - CORLIM",
+     "capacity": ""
+    },
+    {
+     "location": "Shendri Property",
+     "capacity": ""
     }
    ],
    "raw_materials": [
-    "Maize",
-    "Jowar",
-    "Broken rice",
+    "maize",
+    "jowar",
+    "broken rice",
+    "other grain",
     "Surplus rice (FCI)",
     "Damaged foodgrain"
    ],
+   "value_chain_position": "manufacturer",
    "end_markets": [
+    "potable alcoholic beverages",
+    "cosmetics",
+    "personal care",
+    "printing inks",
+    "coatings",
+    "pharmaceutical preparations",
+    "ethanol blended petrol programme",
+    "poultry and cattle feed",
+    "aquaculture feed",
+    "industrial users",
     "Fuel ethanol (Ethanol Blended Petrol Programme)",
     "Potable alcohol (IMFL, Country Liquor, Maharashtra Made Liquor)",
     "Animal feed (DDGS/DWGS)",
-    "Distributed solar generation (commercial/industrial consumers in Maharashtra)"
+    "Distributed solar generation (Tahmar Solar)"
    ],
    "brands_or_certifications": [
+    "Consent to Operate (Red category, valid to 2029)",
+    "Form-I (grain-based distillation) licence",
+    "Form DS-I (denatured spirit) licence",
+    "Potable Liquor Licence (sanctioned August 2026)",
+    "CL-1 (country liquor) prior sanction",
+    "Bottling Approval (August 2026)",
+    "Legal Metrology certification (valid to 2031)",
+    "Fire NOC (March 2025)",
+    "MSME registration (Udyam portal, micro enterprise)",
+    "FSSAI registration (implied by food safety registration mention)",
+    "Distillation licence",
+    "Denatured spirit licence",
+    "Potable liquor licence",
+    "Bottling approval",
+    "Consent to Operate (valid to 2029)",
+    "Zero liquid discharge system",
+    "Air pollution control system",
     "Consent to Operate (valid until 2029)",
     "Distillation and denatured spirit licences (renewed for 2025-26 and 2026-27)",
     "Potable liquor licence sanction (August 2026)",
@@ -127,6 +217,22 @@
   },
   "outlook": [
    {
+    "statement": "The Company enters FY 2026-27 with the fullest licence position it has held since acquiring the unit, a bottling line ready to commission, and a plant that has been rebuilt to run. The task is to bring the plant back into production, convert the licence position into revenue, and restore the Company to a sound financial footing.",
+    "period": "FY 2026-27"
+   },
+   {
+    "statement": "India crossed the twenty per cent ethanol blending mark during the year, five years ahead of the original target, and maize became the country's single largest ethanol feedstock. Grain-based distillation moved from the margin of that programme to its centre.",
+    "period": "FY 2025-26 and ongoing"
+   },
+   {
+    "statement": "The Board is evaluating options to deleverage the Company and to fund the restart of operations, and will make disclosure to the stock exchange as matters are concluded.",
+    "period": "FY 2026-27"
+   },
+   {
+    "statement": "The Company has been developing a second line of business in distributed solar generation under the name Tahmar Solar, at a developmental stage. An alteration to the objects clause will be placed before shareholders at a separate general meeting.",
+    "period": "FY 2026-27"
+   },
+   {
     "statement": "The management continues to work towards getting efficiency in this area by using better alternated resources/means.",
     "period": "FY 2025-26"
    },
@@ -135,14 +241,76 @@
     "period": ""
    },
    {
-    "statement": "The Company's immediate objective is to resume manufacturing at Beradwadi. With the Consent to Operate in force, the distillation and denatured spirit licences renewed, Government approval for their transfer received and the potable liquor licence sanctioned, the regulatory conditions for a restart are in place. What remains is the arrangement of working capital, the commissioning of the bottling line and the resolution of the Company's borrowings. The Board is evaluating options for strengthening the capital structure and for funding the restart, and will make disclosure to the stock exchange in accordance with its obligations as matters are concluded.",
-    "period": "FY 2026-27 and near term"
+    "statement": "The Company's immediate objective is to resume manufacturing at Beradwadi. With the Consent to Operate in force, the distillation and denatured spirit licences renewed, Government approval for their transfer received and the potable liquor licence sanctioned, the regulatory conditions for a restart are in place. What remains is the arrangement of working capital, the commissioning of the bottling line and the resolution of the Company's borrowings.",
+    "period": "FY 2026-27"
+   }
+  ],
+  "capex_plans": [
+   {
+    "item": "Effluent treatment, zero liquid discharge and air pollution control systems upgrade",
+    "amount_cr": null,
+    "timeline": "FY 2025-26 (completed)"
+   },
+   {
+    "item": "Continuous emission and effluent monitoring systems installation",
+    "amount_cr": null,
+    "timeline": "As required by Consent to Operate"
+   },
+   {
+    "item": "Bottling line commissioning",
+    "amount_cr": null,
+    "timeline": "Ready for commissioning (approval received August 2026)"
+   },
+   {
+    "item": "Tahmar Solar first installation at Village Shendri, Taluka Gadhinglaj, District Kolhapur",
+    "amount_cr": null,
+    "timeline": "Applications for connectivity and open access expected during current financial year (FY 2026-27), energisation targeted for 2027 open access cycle"
+   },
+   {
+    "item": "Pollution control systems upgrade (effluent treatment, zero liquid discharge, air pollution control)",
+    "amount_cr": null,
+    "timeline": "Completed during FY 2025-26"
+   },
+   {
+    "item": "Bottling line commissioning",
+    "amount_cr": null,
+    "timeline": "Pending, part of restart plan"
+   },
+   {
+    "item": "Capital Work in Progress - Factory Building CORLIM",
+    "amount_cr": 2.13,
+    "timeline": "As at 31.03.2026"
+   },
+   {
+    "item": "Capital Work in Progress - Gadhinglaj Plant",
+    "amount_cr": 80.28,
+    "timeline": "As at 31.03.2026"
+   },
+   {
+    "item": "Capital Work in Progress - Shendri Property",
+    "amount_cr": 5.1,
+    "timeline": "As at 31.03.2026"
+   }
+  ],
+  "orders_or_contracts": [
+   {
+    "statement": "Fuel ethanol supplied to oil marketing companies under long-term offtake arrangements",
+    "value_cr": null
    }
   ],
   "risks": [
-   "Suspension of manufacturing operations throughout the year",
+   "Manufacturing suspended for entire FY 2025-26 due to pollution control board directions",
    "Cash credit facility classified as non-performing asset by The Kolhapur District Central Co-operative Bank Limited with effect from 31 March 2026",
-   "Received demand notice under Section 13(2) of the SARFAESI Act, 2002 in July 2026",
+   "Bank's demand notice under Section 13(2) of the SARFAESI Act received in July 2026",
+   "Liquidity tightened: cash and cash equivalents at \u20b913.37 Lakhs against \u20b954.24 Lakhs a year earlier",
+   "Total expenses rose to \u20b91,357.16 Lakhs despite no production",
+   "86,00,000 unconverted warrants lapsed and amount paid on them forfeited",
+   "Dependence on regulatory approvals for operations",
+   "Village objections regarding discharge water and noise",
+   "Demand notice received from the Bank under Section 13(2) of the SARFAESI Act in July 2026",
+   "Unit not yet restarted as of financial year end (31 March 2026)",
+   "Suspension of manufacturing operations throughout the year",
+   "Received demand notice under Section 13(2) of SARFAESI Act in July 2026",
    "Continued bearing establishment costs, statutory supervision charges, finance costs and depreciation without corresponding production",
    "regulatory risk",
    "competition",
@@ -155,85 +323,48 @@
    "expansion of facilities",
    "product price risk",
    "Inadequate Internal Financial Controls over Statutory Dues, Payments to Govt. and Sundry Debtors",
-   "Restart risk - depends on working capital for grain procurement, timing not entirely within Company's control",
-   "Liquidity and borrowings - cash credit facility with The Kolhapur District Central Co-operative Bank Limited classified as NPA from 31 March 2026, demand notice under SARFAESI Act received July 2026, access to bank finance constrained",
-   "Community and environmental compliance - suspension followed village objections in July 2025, continued community acceptance required for uninterrupted operation",
-   "Pending regulatory items - State Excise Department demands for supervision charges subject of representations remain undisposed",
-   "Regulatory concentration - business depends on periodic, discretionary licences; excise policy, duty rates and retail pricing set by State with limited pricing power",
-   "Taxation structure - alcoholic beverages outside GST while inputs bear it, input tax not recoverable, excise and levies >50% of retail price",
-   "Input price volatility - grain, packaging material and energy prices volatile, cannot readily pass through administered selling prices",
-   "Policy direction on blending - 20% target attained, no higher target announced for standard petrol, fuel ethanol demand growth tracks petrol consumption",
-   " Competition - substantial grain-based distillation capacity added nationwide, competition for ethanol offtake and potable alcohol volumes intensified",
-   "Creditors, Debtor, Loans and advances are subject to confirmations from the respective parties.",
-   "The Company has not disclosed the impact of pending litigations on its financial position in its financial statements."
-  ],
-  "related_party": [
-   {
-    "party": "Mr. Rajshekhar Cadakketh Rajasekhar Nair, Ms. Sarita Sequeira or their relatives and group company",
-    "nature": "Material Related Party Transaction approval sought",
-    "amount_cr": 100
-   },
-   {
-    "party": "",
-    "nature": "All related party transactions entered during the financial year were on an arm's length basis and in the ordinary course of business. None of the Directors has any pecuniary relationships or transactions vis-\u00e0-vis the Company.",
-    "amount_cr": null
-   },
-   {
-    "party": "Sarita Sequeira",
-    "nature": "Loan Taken",
-    "amount_cr": 6.9779268
-   },
-   {
-    "party": "Rajshekhar Cadakketh Rajasekhar Nair",
-    "nature": "Loan Taken",
-    "amount_cr": 1.304499
-   },
-   {
-    "party": "Seebhal Distillery Private Limited",
-    "nature": "Loan Taken",
-    "amount_cr": 1.7545
-   },
-   {
-    "party": "Alkesh Patidar",
-    "nature": "Remuneration",
-    "amount_cr": 0.048
-   },
-   {
-    "party": "Not specified in this part",
-    "nature": "All material transactions entered into with related parties as defined under the Act and Regulation 23(1) of the SEBI (LODR) Regulations 2015; during the financial year 2025-2026 were in the ordinary course of business. No materially significant related party transactions have been entered into during financial year 2025-2026 having potential conflict with the interest of the Company at large.",
-    "amount_cr": null
-   },
-   {
-    "party": "Rajshekhar Cadakketh Rajasekhar Nair",
-    "nature": "Director/CFO - Unsecured loan",
-    "amount_cr": 1.3045
-   },
-   {
-    "party": "Sarita Sequeira",
-    "nature": "Managing Director - Unsecured loan",
-    "amount_cr": 6.9779
-   },
-   {
-    "party": "Seebhal Distillery Private Limited",
-    "nature": "Promoter holds directorship - Unsecured loan",
-    "amount_cr": 1.7545
-   },
-   {
-    "party": "SBM Breweries Private Limited",
-    "nature": "Promoter holds directorship - Loans and advances",
-    "amount_cr": 0.013
-   }
+   "Restart risk - depends on working capital arrangement for grain procurement",
+   "Liquidity and borrowings - cash credit facility classified as NPA by Kolhapur District Central Co-operative Bank Ltd from 31 March 2026, demand notice under SARFAESI Act received July 2026",
+   "Community and environmental compliance - operations suspended in July 2025 due to village objections on discharge water and noise",
+   "Pending regulatory items - State Excise Department supervision charges demands under representation",
+   "Regulatory concentration - business depends on periodic, discretionary licences; excise policy and pricing set by State",
+   "Taxation structure - alcoholic beverages outside GST, input tax not recoverable, excise levies >50% of retail price",
+   "Input price volatility - grain, packaging, energy prices volatile with limited pass-through",
+   "Policy direction on blending - 20% target attained, no higher target announced, fuel ethanol demand growth to track petrol consumption",
+   "Competition - substantial grain-based distillation capacity added nationwide, intensified competition for ethanol offtake and potable alcohol volumes",
+   "Creditors, Debtor, Loans and advances are subject to confirmations from the respective parties",
+   "The Company has not disclosed the impact of pending litigations on its financial position in its financial statements"
   ],
   "borrowings": [
    {
-    "lender_or_type": "The Kolhapur District Central Co-operative Bank Limited - Cash Credit Facility",
+    "lender_or_type": "The Kolhapur District Central Co-operative Bank Limited",
     "amount_cr": null,
-    "note": "Classified as non-performing asset with effect from 31 March 2026; demand notice received under SARFAESI Act in July 2026"
+    "note": "Cash credit facility classified as non-performing asset with effect from 31 March 2026; demand notice under Section 13(2) of SARFAESI Act received in July 2026"
+   },
+   {
+    "lender_or_type": "Axis Bank",
+    "amount_cr": null,
+    "note": "Listed as banker"
+   },
+   {
+    "lender_or_type": "Union Bank of India",
+    "amount_cr": null,
+    "note": "Listed as banker"
    },
    {
     "lender_or_type": "The Kolhapur District Central Co-operative Bank Limited",
     "amount_cr": null,
-    "note": "Cash credit facility; demand notice received July 2026 under SARFAESI Act."
+    "note": "Cash credit facility classified as non-performing asset with effect from 31 March 2026; demand notice received under Section 13(2) of SARFAESI Act in July 2026"
+   },
+   {
+    "lender_or_type": "The Kolhapur District Central Co-operative Bank Limited - Cash credit facility",
+    "amount_cr": null,
+    "note": "Classified as non-performing asset with effect from 31 March 2026; demand notice under SARFAESI Act received in July 2026"
+   },
+   {
+    "lender_or_type": "The Kolhapur District Central Co-operative Bank Limited",
+    "amount_cr": null,
+    "note": "Cash credit facility; demand notice received July 2026 under SARFAESI Act"
    },
    {
     "lender_or_type": "Secured Loans",
@@ -248,41 +379,46 @@
    {
     "lender_or_type": "The Kolhapur District Central Co-operative Bank Limited",
     "amount_cr": null,
-    "note": "Cash credit facility classified as non-performing asset with effect from 31 March 2026. Demand notice under Section 13(2) of SARFAESI Act received in July 2026. Company has made representations, sought certified statement of outstanding dues, reserved position on MSME revival framework, pursuing asset monetisation to discharge dues."
+    "note": "Cash credit facility classified as non-performing asset with effect from 31 March 2026; demand notice under Section 13(2) of SARFAESI Act received July 2026"
    },
    {
     "lender_or_type": "Borrowings (Current)",
     "amount_cr": 39.9948,
-    "note": "As per Balance Sheet as at 31st March 2026 (\u20b9 In Lakhs)"
+    "note": "As per Balance Sheet as at 31st March 2026"
    },
    {
     "lender_or_type": "Bank OD (Secured)",
-    "amount_cr": 24.4007,
+    "amount_cr": 24.4,
     "note": "Current borrowing as at 31.03.2026"
    },
    {
     "lender_or_type": "From Directors (Unsecured)",
-    "amount_cr": 8.2824,
+    "amount_cr": 8.28,
     "note": "Current borrowing as at 31.03.2026"
    },
    {
     "lender_or_type": "From Others (Unsecured)",
-    "amount_cr": 7.3117,
+    "amount_cr": 7.31,
     "note": "Current borrowing as at 31.03.2026"
    }
   ],
   "auditor": {
-   "name": "SSRV & Associates, Chartered Accountants (Firm Registration No. 135901W)",
+   "name": "SSRV & Associates, Chartered Accountants",
    "qualifications_or_emphasis": [
-    "Secretarial Auditor (M/s. Brajesh Gupta & Co.) noted delayed filing of Form MGT-15 (Report on AGM) with ROC due to technical issues on MCA website; filed with additional fees.",
-    "Secretarial Audit Report does not contain any qualification, reservation, adverse remark, or disclaimer.",
-    "Emphasis of Matter: Audit performed on basis of data provided by management.",
-    "Emphasis of Matter: Creditors, Debtor, Loans and advances are subject to confirmations from respective parties.",
-    "Emphasis of Matter (CARO): Company has not disclosed impact of pending litigations on financial position."
+    "Secretarial Auditor (M/s. Brajesh Gupta & Co.) noted delayed filing of Form MGT-15 (Report on AGM) with ROC due to technical issues on MCA website.",
+    "Inadequate Internal Financial Controls over Statutory Dues, Payments to Govt. and Sundry Debtors",
+    "Emphasis of Matter: Audit performed on basis of data provided by management; Creditors, Debtor, Loans and advances subject to confirmations from respective parties. Opinion not qualified in respect of above.",
+    "CARO Annexure: Company has not disclosed impact of pending litigations on financial position in financial statements."
    ],
-   "opinion": "Unqualified opinion on Financial Statements (true and fair view); Unqualified opinion on Corporate Governance compliance; Unqualified opinion on Internal Financial Controls over financial reporting."
+   "opinion": "Unqualified opinion on Financial Statements (true and fair view); Unqualified opinion on Corporate Governance compliance; Unqualified opinion on Internal Financial Controls over financial reporting"
   },
   "governance": {
+   "director_changes": [
+    "Mr. Rajshekhar Cadakketh Rajasekhar Nair (DIN: 01278041) retiring by rotation and eligible for re-appointment at 35th AGM on 29 September 2026",
+    "Mr. Rajshekhar Cadakketh Rajasekhar Nair retires by rotation and is eligible for re-appointment at the ensuing AGM",
+    "Reclassification of four outgoing promoter shareholders (Kamini Kamal Johari, Kartik Kamal Johari, Ladage Manish Dharanendra, Nallepilly Ramaswami Parameswaran) to Public Shareholder category approved by BSE on June 05, 2025.",
+    "No Independent Director has resigned from the Company before the expiry of his/her tenure in the financial year 2025-26."
+   ],
    "top_shareholders": [
     {
      "name": "Rajshekhar Cadakketh Rajasekhar Nair",
@@ -313,25 +449,55 @@
      "pct": 23.63
     }
    ],
-   "director_changes": [
-    "Mr. Rajshekhar Cadakketh Rajasekhar Nair retires by rotation and is eligible for re-appointment",
-    "Reclassification of four erstwhile promoters (Kamini Kamal Johari, Kartik Kamal Johari, Ladage Manish Dharanendra, Nallepilly Ramaswami Parameswaran) from Promoter/Promoter Group to Public category approved by BSE on June 05, 2025."
-   ],
    "promoter_holding_pct": 65.86,
-   "auditor_change": "SSRV & Associates appointed as Statutory Auditors for five years from conclusion of 32nd AGM (29/09/2023) until conclusion of 37th AGM. M/s. Brajesh Gupta & Co. appointed as Secretarial Auditors at 34th AGM (30/09/2025) for period 1st April 2025 to 31st March 2030. M/s Heneel Shah & Associates appointed as Internal Auditor for FY 2025-26.",
+   "auditor_change": "SSRV & Associates appointed as Statutory Auditors for five years from 32nd AGM (29/09/2023) until 37th AGM. M/s. Brajesh Gupta & Co. appointed as Secretarial Auditors at 34th AGM (30/09/2025) for period 1st April 2025 to 31st March 2030.",
    "promoter_pledge_pct": 0
   },
   "litigation": [
-   "Demand notice received under Section 13(2) of the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002 in July 2026",
-   "Maharashtra Pollution Control Board directions restraining production pending upgrading of effluent treatment, zero liquid discharge and air pollution control systems; manufacturing operations suspended throughout FY 2025-26; fresh Consent to Operate granted January 2026.",
+   "Bank's demand notice under Section 13(2) of the SARFAESI Act received in July 2026 regarding cash credit facility classified as NPA",
+   "Demand notice received from The Kolhapur District Central Co-operative Bank Limited under Section 13(2) of the SARFAESI Act in July 2026",
+   "Demand notice under Section 13(2) of the Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002 received in July 2026 from The Kolhapur District Central Co-operative Bank Limited",
+   "Maharashtra Pollution Control Board directions restraining production pending upgrades to effluent treatment, zero liquid discharge, and air pollution control systems; manufacturing operations suspended throughout the year. Fresh Consent to Operate granted January 2026.",
    "Demand notice from The Kolhapur District Central Co-operative Bank Limited under Section 13(2) of SARFAESI Act, 2002 in July 2026 regarding cash credit facility.",
-   "Maharashtra Made Liquor policy subject of proceedings before Hon'ble Bombay High Court, Company's interests represented",
-   "State Excise Department demands for supervision charges - representations remain undisposed",
-   "SARFAESI Act demand notice from The Kolhapur District Central Co-operative Bank Limited received July 2026",
-   "The Company has not disclosed the impact of pending litigations on its financial position in its financial statements (per Auditor's Report Rule 11(i))."
+   "Maharashtra Made Liquor policy subject to proceedings before Hon'ble Bombay High Court, Company's interests represented",
+   "State Excise Department supervision charges demands under representation",
+   "SARFAESI Act proceedings by Kolhapur District Central Co-operative Bank Ltd (demand notice July 2026)",
+   "The Company has not disclosed the impact of pending litigations on its financial position in its financial statements"
   ],
   "people": {
    "key_management": [
+    {
+     "name": "Ms. Sarita Sequeira",
+     "role": "Managing Director"
+    },
+    {
+     "name": "Mr. Rajshekhar Cadakketh Rajasekhar Nair",
+     "role": "Executive Director and Chief Financial Officer"
+    },
+    {
+     "name": "Mr. Sandeep Kumar Sahu",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Ms. Meena Menghani",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Ms. Kanika Kabra",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Mr. Alkesh Patidar",
+     "role": "Company Secretary and Compliance Officer"
+    },
+    {
+     "name": "Mr. Rajshekhar Cadakketh Rajasekhar Nair",
+     "role": "Director (DIN: 01278041)"
+    },
+    {
+     "name": "Alkesh Patidar",
+     "role": "Company Secretary"
+    },
     {
      "name": "Sarita Sequeira",
      "role": "Managing Director"
@@ -385,24 +551,16 @@
      "role": "Independent Non-Executive Director"
     },
     {
-     "name": "Sarita Sequeira",
-     "role": "Managing Director (DIN: 01203100, appointed 04/08/2022)"
-    },
-    {
-     "name": "Rajshekhar Cadakketh Rajasekhar Nair",
-     "role": "Director (DIN: 01278041, appointed 04/08/2022)"
-    },
-    {
      "name": "Sandeep Kumar Sahu",
-     "role": "Director (DIN: 06396817, appointed 12/10/2022)"
+     "role": "Director"
     },
     {
      "name": "Meena Menghani",
-     "role": "Director (DIN: 09772262, appointed 04/11/2022)"
+     "role": "Director"
     },
     {
      "name": "Kanika Kabra",
-     "role": "Director (DIN: 10291001, appointed 05/09/2023)"
+     "role": "Director"
     },
     {
      "name": "Sarita Sequeira",
@@ -413,87 +571,187 @@
      "role": "Director and CFO (DIN: 01278041)"
     },
     {
-     "name": "Rajshekhar Cadakketh Rajasekhar Nair",
+     "name": "SARITA SEQUEIRA",
+     "role": "Managing Director"
+    },
+    {
+     "name": "RAJSHEKHAR CADAKKETH RAJASEKHAR NAIR",
      "role": "Director & CFO"
     },
     {
-     "name": "Sandeep Kumar Sahu",
+     "name": "ALKESH PATIDAR",
+     "role": "Company Secretary & Compliance Officer"
+    },
+    {
+     "name": "SANDEEP KUMAR SAHU",
      "role": "Director"
     },
     {
-     "name": "Meena Menghani",
+     "name": "MEENA MENGHANI",
      "role": "Director"
     },
     {
-     "name": "Kanika Kabra",
+     "name": "KANIKA KABRA",
      "role": "Director"
     }
    ],
    "employees": 11
   },
-  "dividend_per_share": 0,
   "other_notable": [
-   "AGM to be held through VC/OAVM facility",
-   "Annual Report circulated only in electronic form",
-   "Cut-off date for e-voting: 22nd September 2026",
-   "Authorized Share Capital: Rs. 34 Crore Equity + Rs. 15 Crore Preference",
-   "Paid-up Share Capital as on 31/03/2026: Rs. 24.5789 Crore (Equity: Rs. 15.5789 Crore, Preference: Rs. 9 Crore)",
-   "6,10,00,000 equity shares allotted upon conversion of warrants during the year",
-   "Cash and cash equivalents: Rs. 13.37 Lakhs (vs Rs. 54.24 Lakhs previous year)",
+   "Company formerly known as Sarda Papers Limited, name changed to Tahmar Enterprises Limited in December 2022",
+   "Distillery undertaking acquired through business transfer agreement in March 2023 and deed of conveyance registered in April 2024",
+   "Asset originally sold in liquidation of Gadhinglaj Agro Alcochem Limited",
+   "6,10,00,000 warrants converted into equity shares during FY 2025-26, paid-up equity capital increased to \u20b915,57,89,000",
+   "86,00,000 unconverted warrants lapsed and amount paid on them forfeited",
+   "Paid-up capital: Equity \u20b915.58 Cr + Preference \u20b99.00 Cr = \u20b924.58 Cr",
+   "Total revenue FY 2025-26: \u20b9797.92 Lakhs (Revenue from operations: \u20b9229.59 Lakhs, Other income: \u20b9568.33 Lakhs)",
+   "Loss after tax FY 2025-26: \u20b9559.65 Lakhs (FY 2024-25: \u20b9260.90 Lakhs)",
+   "Loss per share (basic and diluted): \u20b90.359 (FY 2024-25: \u20b90.275)",
+   "Cash and cash equivalents: \u20b913.37 Lakhs (FY 2024-25: \u20b954.24 Lakhs)",
+   "35th AGM scheduled for 29 September 2026 at 04:00 PM through video conferencing",
+   "CIN: L15100PN1991PLC231042, BSE Scrip Code: 516032, ISIN: INE385D01029",
+   "Registered office: Survey No. 990(1), Beradwadi, Bhadgaon, Taluka Gadhinglaj, District Kolhapur 416 502, Maharashtra",
+   "Corporate office: Unit No. 501-B, 5th Floor, Dempo Trade Centre, Patto, Panaji, Taluka Tiswadi, North Goa 403 001",
+   "Statutory Auditors: SSRV & Associates, Chartered Accountants",
+   "Secretarial Auditor: M/s Brajesh Gupta & Co., Practising Company Secretaries (term 1 April 2025 to 31 March 2030)",
+   "Internal Auditors: M/s Heneel Shah & Associates, Chartered Accountants",
+   "Registrar and Transfer Agent: MUFG Intime India Private Limited (formerly Link Intime India Private Limited)",
+   "35th Annual General Meeting scheduled for 29 September 2026 at 04:00 PM through VC/OAVM",
+   "Upgrading of effluent treatment, zero liquid discharge and air pollution control systems completed",
+   "Fresh Consent to Operate granted in Company's name, valid to 2029, covering full product slate",
+   "Distillation and denatured spirit licences renewed for 2025-26 and 2026-27",
+   "All 21 tanks re-gauged and certified by Inspector of Legal Metrology, valid to 2031",
+   "Government approval received for transfer of distillation licences into Company's name (July 2026)",
+   "Home Department sanction accorded for potable liquor licence (August 2026)",
+   "Bottling approval received (August 2026)",
+   "Special resolution proposed for material related party transactions up to Rs. 1000 crores (Rs. 500 crores per related party) for period 1 October 2026 to 30 September 2027",
+   "Lending to related parties up to Rs. 500 crores proposed",
+   "Register of Members and Share Transfer Books closed from 23 September 2026 to 29 September 2026",
+   "Remote e-voting period: 26 September 2026 (09:00 AM) to 28 September 2026 (05:00 PM)",
+   "Cut-off date for voting rights: 22 September 2026",
+   "Scrutinizer: M/s. Brajesh Gupta & Co., Practicing Company Secretary",
+   "Registrar and Transfer Agents: MUFG Intime India Private Limited (Formerly Link Intime India Private Limited)",
+   "Revenue from Operations: Rs. 229.59 Lakhs (FY 2025-26) vs Rs. 386.96 Lakhs (FY 2024-25)",
+   "Total Revenue: Rs. 797.92 Lakhs (FY 2025-26) vs Rs. 1009.81 Lakhs (FY 2024-25)",
+   "Loss before tax: Rs. 559.25 Lakhs (FY 2025-26) vs Rs. 260.11 Lakhs (FY 2024-25)",
+   "Loss after tax: Rs. 559.65 Lakhs (FY 2025-26) vs Rs. 260.90 Lakhs (FY 2024-25)",
+   "EPS (Basic & Diluted): Rs. (0.359) (FY 2025-26) vs Rs. (0.275) (FY 2024-25)",
+   "Authorized Share Capital: Rs. 34 Cr Equity + Rs. 15 Cr Preference = Rs. 49 Cr",
+   "Paid-up Share Capital as on 31/03/2026: Rs. 15.5789 Cr Equity + Rs. 9 Cr Preference = Rs. 24.5789 Cr",
+   "6,10,00,000 equity shares allotted upon conversion of warrants during FY 2025-26",
+   "Cash and cash equivalents: Rs. 13.37 Lakhs (31/03/2026) vs Rs. 54.24 Lakhs (31/03/2025)",
+   "No dividend proposed for FY 2025-26",
    "No public deposits accepted or outstanding",
-   "Board met 6 times during the year",
-   "All independent directors registered with IICA databank",
-   "Company not falling under CSR criteria per Section 135(1) of Companies Act, 2013.",
-   "No remuneration paid to directors during the year due to no positive revenue and profits; Rs. 4,80,000 paid to Company Secretary.",
-   "Warrant conversions: 4,00,00,000 warrants (April 9, 2025) and 2,10,00,000 warrants converted into equity shares of Re. 1 each upon receipt/adjustment of balance 75% subscription money (Rs. 0.75 per warrant); promoter category conversions via outstanding unsecured loans.",
-   "Forfeiture of 86,00,000 unsubscribed convertible warrants allotted to Promoter Mr. Rajshekhar Nair due to non-receipt of balance 75% exercise money within 18 months.",
+   "Board met 6 times during FY 2025-26",
+   "AGM to be held through VC/OAVM on 29th September 2026 (cut-off date 22nd September 2026)",
+   "Company email: info.spl1991@gmail.com, Website: www.tahmar.in",
+   "Registered Office: Survey No.990(1), Berdwadi, Bhadgaon, Taluka Gadhinglaj, Kolhapur 416502",
    "Registered office shifted within Gadhinglaj, Kolhapur effective 14th August 2025.",
-   "Zero foreign exchange earnings and outgo during FY 2025-26.",
+   "Two tranches of warrant conversions totalling 6,10,00,000 Equity Convertible Warrants into Equity Shares of Re. 1/- each upon receipt/adjustment of balance 75% subscription money (Rs. 0.75 per warrant). Promoter category conversions executed by converting outstanding unsecured loans into Equity Shares.",
+   "86,00,000 unsubscribed Convertible Warrants allotted to Promoter Mr. Rajshekhar Nair forfeited due to non-receipt of balance 75% exercise money within 18-month period.",
+   "No remuneration paid to directors during the year due to no positive revenue and profits. Company Secretary paid Rs. 4,80,000.",
+   "No foreign exchange earnings or outgo during the year.",
    "No conservation of energy, technology absorption, or R&D expenditure during the year.",
-   "No complaints received under Sexual Harassment of Women at Workplace Act; gender composition as on March 31, 2026: Male 9, Female 2, Transgender 0.",
+   "Zero complaints received under Sexual Harassment of Women at Workplace Act, 2013.",
+   "Gender composition as on March 31, 2026: Male 9, Female 2, Transgender 0.",
    "No fraud instances reported during the year.",
    "No sweat equity, bonus shares, or ESOP issued.",
    "No unclaimed dividend to transfer to IEPF.",
-   "No funds received from allottees during the year; utilisation of proceeds statement not applicable.",
-   "Company listed on BSE Limited.",
-   "Ind AS applicable from 1 April 2017; financial statements prepared in accordance with Ind AS.",
-   "Cost Auditor appointment not applicable.",
-   "Vigil Mechanism/Whistle Blower Policy in place; no person denied access to Audit Committee Chairman.",
-   "Code of Conduct for Board, employees, and Independent Directors posted on website www.tahmar.in.",
-   "Archival Policy and Insider Trading Code adopted per SEBI regulations.",
-   "Board meetings: minimum four per year, gap not exceeding 120 days; Audit Committee met 6 times; Nomination & Remuneration Committee met 2 times; Stakeholders Relationship Committee met 1 time (no investor complaints received).",
-   "Company formerly known as Sarda Papers Limited",
-   "CIN: L15100PN1991PLC231042",
-   "Registrar & Transfer Agent: MUFG Intime India Private Limited",
-   "Listed on stock exchange",
-   "6 Board meetings held during FY 2025-26",
-   "No penalties/punishments/compounding of offences during the year",
-   "No postal ballot held during FY 2025-26",
-   "Median remuneration of employees: \u20b91,68,000 (19.80% increase from \u20b91,40,233)",
-   "Remuneration to employees excluding managerial personnel: \u20b936,60,000 (FY 2025-26) vs \u20b91,48,18,683 (FY 2024-25), -75.30% change",
-   "Independent Directors meeting held on 12th Feb 2026",
-   "Familiarization programme for Independent Directors published on www.tahmar.in",
-   "Code of Conduct published on www.tahmar.in",
-   "35th AGM scheduled for 29th September 2026 at 04:00 PM via VC/OAVM",
-   "No dividend paid during FY 2025-26",
-   "6,10,00,000 warrants converted to equity shares during FY 2025-26 on receipt of balance consideration",
-   "86,00,000 warrants lapsed unconverted with forfeiture of amount paid",
-   "Paid-up equity share capital at year end: \u20b915,57,89,000 (15,57,89,000 shares of \u20b91 each)",
-   "Paid-up preference share capital: \u20b99,00,00,000",
-   "Share Capital Audit carried out quarterly by Practicing Company Secretary, report submitted to BSE",
-   "No outstanding GDRs/ADRs/warrants/convertible instruments",
-   "Company below CSR thresholds under Section 135 of Companies Act, 2013",
-   "Registered Office: Survey No.990(1), Berdwadi, Bhadgaon, Taluka Gadhinglaj, Kolhapur - 416502",
-   "Books of account also maintained at Unit No. 1003 & 1004, Centrum, Plot No. C/3, Wagle Industrial Area, Thane (West) - 400604",
-   "RTA: MUFG Intime India Private Limited (Formerly Link Intime India Private Limited)",
-   "Stock Code: BSE Scrip Code 516032, ISIN INE385D01029",
-   "Listing fees duly paid to BSE as per SEBI (LODR) Regulations, 2015",
-   "Book Closure: 23rd September 2026 to 29th September 2026 (both days inclusive)",
-   "AGM for year ending March 31, 2027 on or before September 30, 2027",
-   "Quarterly result declaration timelines provided for FY 2026-27",
-   "Alteration to objects clause of MOA to be placed before members at separate general meeting for Tahmar Solar activities",
-   "Company has SDD Software maintained by Compliance Officer per SEBI (PIT) Regulations 2015"
+   "No funds received from allottees during the year; utilisation of proceeds statement not applicable."
   ],
+  "related_party": [
+   {
+    "party": "M/s SBM Breweries Pvt Ltd",
+    "nature": "Sale, Purchase or Supply of any Goods or Materials, Selling or otherwise disposing of, or buying, leasing of property of any kind, availing or rendering of any services, appointment of agent for purchase or sale of goods, materials, services or property or otherwise disposing of any goods, materials or property or availing or rendering of any services or appointment of such related party to any office or place of profit in the Company or its subsidiary or associate Company or reimbursement of any transaction or any other transaction of whatever nature; Lending to Related Party",
+    "amount_cr": 500
+   },
+   {
+    "party": "M/s SBM Distillery Pvt Ltd",
+    "nature": "Sale, Purchase or Supply of any Goods or Materials, Selling or otherwise disposing of, or buying, leasing of property of any kind, availing or rendering of any services, appointment of agent for purchase or sale of goods, materials, services or property or otherwise disposing of any goods, materials or property or availing or rendering of any services or appointment of such related party to any office or place of profit in the Company or its subsidiary or associate Company or reimbursement of any transaction or any other transaction of whatever nature; Lending to Related Party",
+    "amount_cr": 500
+   },
+   {
+    "party": "M/s. Seebhal Distillery Pvt Ltd",
+    "nature": "Sale, Purchase or Supply of any Goods or Materials, Selling or otherwise disposing of, or buying, leasing of property of any kind, availing or rendering of any services, appointment of agent for purchase or sale of goods, materials, services or property or otherwise disposing of any goods, materials or property or availing or rendering of any services or appointment of such related party to any office or place of profit in the Company or its subsidiary or associate Company or reimbursement of any transaction or any other transaction of whatever nature; Lending to Related Party",
+    "amount_cr": 500
+   },
+   {
+    "party": "M/s. Seebhal Mikeline Breweries Pvt Ltd",
+    "nature": "Sale, Purchase or Supply of any Goods or Materials, Selling or otherwise disposing of, or buying, leasing of property of any kind, availing or rendering of any services, appointment of agent for purchase or sale of goods, materials, services or property or otherwise disposing of any goods, materials or property or availing or rendering of any services or appointment of such related party to any office or place of profit in the Company or its subsidiary or associate Company or reimbursement of any transaction or any other transaction of whatever nature; Lending to Related Party",
+    "amount_cr": 500
+   },
+   {
+    "party": "Mr. Rajshekhar Cadakketh Rajasekhar Nair",
+    "nature": "Sale, Purchase or Supply of any Goods or Materials, Selling or otherwise disposing of, or buying, leasing of property of any kind, availing or rendering of any services, appointment of agent for purchase or sale of goods, materials, services or property or otherwise disposing of any goods, materials or property or availing or rendering of any services or appointment of such related party to any office or place of profit in the Company or its subsidiary or associate Company or reimbursement of any transaction or any other transaction of whatever nature; Lending to Related Party",
+    "amount_cr": 500
+   },
+   {
+    "party": "Ms. Sarita Sequeira",
+    "nature": "Sale, Purchase or Supply of any Goods or Materials, Selling or otherwise disposing of, or buying, leasing of property of any kind, availing or rendering of any services, appointment of agent for purchase or sale of goods, materials, services or property or otherwise disposing of any goods, materials or property or availing or rendering of any services or appointment of such related party to any office or place of profit in the Company or its subsidiary or associate Company or reimbursement of any transaction or any other transaction of whatever nature; Lending to Related Party",
+    "amount_cr": 500
+   },
+   {
+    "party": "Mr. Shon Sequeira",
+    "nature": "Sale, Purchase or Supply of any Goods or Materials, Selling or otherwise disposing of, or buying, leasing of property of any kind, availing or rendering of any services, appointment of agent for purchase or sale of goods, materials, services or property or otherwise disposing of any goods, materials or property or availing or rendering of any services or appointment of such related party to any office or place of profit in the Company or its subsidiary or associate Company or reimbursement of any transaction or any other transaction of whatever nature; Lending to Related Party",
+    "amount_cr": 500
+   },
+   {
+    "party": "Mr. Rajshekhar Cadakketh Rajasekhar Nair, Ms. Sarita Sequeira or their relatives and group company",
+    "nature": "Material Related Party Transaction approval sought",
+    "amount_cr": 100
+   },
+   {
+    "party": "",
+    "nature": "All related party transactions that were entered into during the financial year were on an arm's length basis and were in the ordinary course of business.",
+    "amount_cr": null
+   },
+   {
+    "party": "Sarita Sequeira",
+    "nature": "Loan Taken",
+    "amount_cr": 6.9779268
+   },
+   {
+    "party": "Rajshekhar Cadakketh Rajasekhar Nair",
+    "nature": "Loan Taken",
+    "amount_cr": 1.304499
+   },
+   {
+    "party": "Seebhal Distillery Private Limited",
+    "nature": "Loan Taken",
+    "amount_cr": 1.7545
+   },
+   {
+    "party": "Alkesh Patidar",
+    "nature": "Remuneration",
+    "amount_cr": 0.048
+   },
+   {
+    "party": "As per Accounting Standard 18",
+    "nature": "Transactions in ordinary course of business, no materially significant related party transactions having potential conflict with interest of Company",
+    "amount_cr": null
+   },
+   {
+    "party": "RAJSHEKHAR CADAKKETH RAJASEKHAR NAIR",
+    "nature": "Unsecured Loan",
+    "amount_cr": 1.3
+   },
+   {
+    "party": "SARITA SEQUEIRA",
+    "nature": "Unsecured Loan",
+    "amount_cr": 6.98
+   },
+   {
+    "party": "SEEBHAL DISTILLERY PRIVATE LIMITED",
+    "nature": "Unsecured Loan",
+    "amount_cr": 1.75
+   },
+   {
+    "party": "SBM BREWERIES PRIVATE LIMITED",
+    "nature": "Loans and Advances",
+    "amount_cr": 0.01
+   }
+  ],
+  "dividend_per_share": 0,
   "subsidiaries": [
    {
     "name": "",
@@ -503,39 +761,17 @@
    {
     "name": "None",
     "holding_pct": null,
-    "business": "The Company does not have any Subsidiary & Associate Companies as on 31st March, 2026."
+    "business": "The Company does not have any Subsidiary & Associate Companies as on 31st March, 2026"
    }
   ],
   "contingent_liabilities": [
    {
-    "nature": "Demand notice from The Kolhapur District Central Co-operative Bank Limited under Section 13(2) of the SARFAESI Act, 2002 in respect of cash credit facility (received July 2026).",
+    "nature": "Demand notice under Section 13(2) of the SARFAESI Act, 2002 from The Kolhapur District Central Co-operative Bank Limited in respect of cash credit facility (July 2026)",
     "amount_cr": null
    },
    {
     "nature": "None reported",
     "amount_cr": 0
-   }
-  ],
-  "capex_plans": [
-   {
-    "item": "Tahmar Solar first installation at Village Shendri, Taluka Gadhinglaj, District Kolhapur",
-    "amount_cr": null,
-    "timeline": "Applications for connectivity and open access expected during current financial year (FY 2026-27), energisation targeted for 2027 open access cycle"
-   },
-   {
-    "item": "Pollution control systems upgrade (effluent treatment, zero liquid discharge, air pollution control)",
-    "amount_cr": null,
-    "timeline": "Completed during FY 2025-26"
-   },
-   {
-    "item": "Bottling line commissioning",
-    "amount_cr": null,
-    "timeline": "Pending, part of restart plan"
-   },
-   {
-    "item": "Capital Work-in-Progress additions",
-    "amount_cr": 6.3249,
-    "timeline": "FY2026"
    }
   ]
  }

@@ -6,7 +6,8 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 530357,
  "chunks": 14,
- "chunks_ok": 13,
+ "chunks_ok": 14,
+ "reread": 1,
  "facts": {
   "business": {
    "description": "GKB Ophthalmics Ltd. is engaged in the ophthalmic lens business with expertise in prescription lab industry.",
@@ -32,7 +33,11 @@
      "capacity": ""
     },
     {
-     "location": "Units ITI -16-C & 16-D, Tivim Industrial Estate, Mapusa, Goa - 403 526",
+     "location": "Units III - 16-C & 16-D, Tivim Industrial Estate, Mapusa, Goa - 403 526",
+     "capacity": ""
+    },
+    {
+     "location": "Factory premises (location not specified in this part)",
      "capacity": ""
     },
     {
@@ -41,6 +46,10 @@
     },
     {
      "location": "Factory premises (leasehold land and building)",
+     "capacity": "Not specified"
+    },
+    {
+     "location": "SEEPZ SEZ (Unit II)",
      "capacity": ""
     }
    ],
@@ -59,7 +68,7 @@
     {
      "name": "Ophthalmic lenses",
      "share_of_revenue_pct": null,
-     "note": "Manufactured 34,88,865 pieces in FY 2025-26"
+     "note": "Manufactured 34,88,865 pieces in FY 2025-26; normal capacity 25,000 pieces/day, installed capacity 35,000 pieces/day"
     },
     {
      "name": "unfinished ophthalmic lenses",
@@ -69,15 +78,25 @@
     {
      "name": "Ophthalmics lenses",
      "share_of_revenue_pct": null,
-     "note": "Primary operating segment"
+     "note": ""
     },
     {
      "name": "Ophthalmic products",
      "share_of_revenue_pct": null,
-     "note": "Sale of products INR 2,564.41 lakhs (FY2026), INR 3,267.66 lakhs (FY2025)"
+     "note": "Sale of products revenue was INR 2,564.41 lakhs in FY2026 and INR 3,267.66 lakhs in FY2025"
     },
     {
      "name": "unfinished ophthalmics lenses made up of plastic",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Stock-in-trade (traded lenses)",
+     "share_of_revenue_pct": null,
+     "note": "Purchase of stock-in-trade was INR 8,973.21 lakhs in FY2026"
+    },
+    {
+     "name": "unfinished ophthalmic lenses made up of Plastic",
      "share_of_revenue_pct": null,
      "note": ""
     },
@@ -96,9 +115,10 @@
     "Ophthalmic lenses",
     "Spectacle lenses",
     "Vision correction",
-    "Ophthalmics lenses",
-    "Ophthalmic lenses market",
-    "U.S. market for hard-coated lenses"
+    "Ophthalmic lens industry",
+    "Ophthalmics",
+    "Ophthalmic products market",
+    "Hard-coated lenses for U.S. market"
    ],
    "brands_or_certifications": [
     "ISO 9001:2015 by TUV SUD",
@@ -106,16 +126,17 @@
     "Consent to Operate from Goa State Pollution Control Board under Green Category (valid till 07/04/2037)"
    ],
    "customers": [
-    "Labs (for custom prescriptions)",
+    "Labs that create custom prescriptions by cutting and polishing the unfinished side",
     "Retail outlets",
-    "End consumers (indirect)",
-    "GKB Ophthalmics Products FZE (Subsidiary)",
-    "Lensco-The Lens Company (Step down subsidiary)",
-    "GKB Vision Private Limited (Entity under common control)",
-    "GKB Hi-Tech Private Ltd. (Entity controlled by relative of KMP)",
+    "End consumers with vision issues",
+    "Lensco-The Lens Company (Subsidiary, New Jersey, USA)",
+    "Related parties (GKB Ophthalmics Products FZE, Lensco-The Lens Company, GKB Vision Private Limited, GKB Hi-Tech Private Ltd.)",
+    "Other customers",
     "Customer 1",
     "Customer 2",
-    "Customer 3"
+    "Customer 3",
+    "Related parties",
+    "Other customers (undisclosed)"
    ],
    "geographies": [
     {
@@ -124,6 +145,10 @@
     },
     {
      "name": "Global market",
+     "share_pct": null
+    },
+    {
+     "name": "Exports to USA",
      "share_pct": null
     },
     {
@@ -147,6 +172,30 @@
      "share_pct": null
     },
     {
+     "name": "India",
+     "share_pct": 15
+    },
+    {
+     "name": "Outside India",
+     "share_pct": 85
+    },
+    {
+     "name": "South Africa (ZAR)",
+     "share_pct": null
+    },
+    {
+     "name": "UAE (AED)",
+     "share_pct": null
+    },
+    {
+     "name": "USA (USD)",
+     "share_pct": null
+    },
+    {
+     "name": "Europe (Euro)",
+     "share_pct": null
+    },
+    {
      "name": "United Arab Emirates",
      "share_pct": null
     },
@@ -162,10 +211,11 @@
    "raw_materials": [
     "Monomers",
     "Initiators",
-    "Lens materials (65% imported internationally)",
-    "Raw materials for lens manufacturing",
+    "Lens materials (65% sourced internationally)",
+    "Raw materials",
     "Packing material",
-    "Stores and spares parts"
+    "Stores and spares",
+    "Raw materials for lens manufacturing"
    ]
   },
   "subsidiaries": [
@@ -200,9 +250,9 @@
     "business": "Material Subsidiary Company, inoperative since inception, under process of voluntary liquidation pursuant to Insolvency and Bankruptcy Code, 2016. Petition for dissolution filed with NCLT, Mumbai Bench on February 15, 2026."
    },
    {
-    "name": "GKB Vision Pvt. Ltd",
+    "name": "GKB Vision Private Limited",
     "holding_pct": null,
-    "business": "Mr. K.G. Gupta is a Director"
+    "business": "Common Directorship of Mr. K.G. Gupta & Mr. Vikram Gupta"
    },
    {
     "name": "GSV Ophthalmics Private Limited",
@@ -217,7 +267,7 @@
    {
     "name": "Lensco-The Lens Company",
     "holding_pct": null,
-    "business": "Subsidiary based in New Jersey, USA"
+    "business": "Based in New Jersey, USA; receives exports from the Company"
    },
    {
     "name": "GSV Ophthalmics Private Limited",
@@ -226,53 +276,48 @@
    },
    {
     "name": "GKB Ophthalmics Products FZE",
-    "holding_pct": null,
-    "business": "Ophthalmic products subsidiary in Sharjah, UAE"
+    "business": "Ophthalmics Products",
+    "holding_pct": null
    },
    {
     "name": "Lensco \u2014 The Lens Company",
-    "holding_pct": null,
-    "business": "Subsidiary in New Jersey, USA"
+    "business": "Lens Company",
+    "holding_pct": null
    },
    {
     "name": "GSV Ophthalmics Private Limited",
-    "holding_pct": null,
-    "business": "Subsidiary in Mapusa, Goa, under voluntary liquidation"
+    "business": "Ophthalmics",
+    "holding_pct": null
    },
    {
     "name": "GKB Ophthalmic Products FZE, Sharjah",
     "holding_pct": null,
-    "business": "Subsidiary"
-   },
-   {
-    "name": "GSV Ophthalmics Private Limited",
-    "holding_pct": null,
-    "business": "Former subsidiary, incorporated on October 5, 2018, to manufacture Hi-Index Lenses in collaboration with a joint venture partner from South Korea. Board resolved to initiate voluntary winding up during FY 2025-26 as it had not commenced any business activities since incorporation."
+    "business": ""
    },
    {
     "name": "GKB Ophthalmics Products FZE",
     "holding_pct": null,
-    "business": "Subsidiary company; dividend income INR 267.36 lakhs (FY2026), INR 176.88 lakhs (FY2025); trade receivable INR 435.12 lakhs (FY2026), INR 544.00 lakhs (FY2025)"
+    "business": "Subsidiary company"
    },
    {
     "name": "GSV Ophthalmics Private Limited",
     "holding_pct": null,
-    "business": "Ceased to be subsidiary w.e.f. November 22, 2025; voluntary winding up; loan of INR 500 lakhs repaid fully by March 31, 2026"
+    "business": "Ceased to be a subsidiary w.e.f November 22, 2025; proposed voluntary winding up"
    },
    {
     "name": "Lensco-The Lens Company",
     "holding_pct": null,
-    "business": "Step-down subsidiary; sales INR 348.36 lakhs (FY2026), INR 337.23 lakhs (FY2025)"
+    "business": "Step down subsidiary"
    },
    {
     "name": "Prescription Optical Products LLC",
     "holding_pct": null,
-    "business": "Step-down subsidiary"
+    "business": "Step down subsidiary"
    },
    {
     "name": "Prime Ophthalmics Products Pty Limited, SA",
     "holding_pct": null,
-    "business": "Step-down subsidiary"
+    "business": "Step down subsidiary"
    },
    {
     "name": "GKB Ophthalmics Products FZE",
@@ -327,12 +372,32 @@
    {
     "name": "GSV Ophthalmics Private Limited",
     "holding_pct": null,
-    "business": "Manufacture of Hi-Index Lenses (under voluntary winding up)"
+    "business": "Incorporated to manufacture Hi-Index Lenses in collaboration with a joint venture partner from South Korea; unable to commence commercial operations; voluntary winding up initiated in FY2026"
    },
    {
-    "name": "GKB Vision FZC, Sharjah",
+    "name": "GKB Vision FZC",
     "holding_pct": null,
-    "business": "Associate company"
+    "business": "Associate"
+   },
+   {
+    "name": "GSV Ophthalmics Pvt. Ltd.",
+    "holding_pct": 0,
+    "business": "Not yet commenced business operations"
+   },
+   {
+    "name": "Lensco The Lens Company",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "PRIME OPHTHALMIC PRODUCTS (PTY) LTD",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Prescription Optical Products LLC",
+    "holding_pct": null,
+    "business": ""
    },
    {
     "name": "GKB Ophthalmics Products FZE",
@@ -388,7 +453,7 @@
    },
    {
     "party": "Mr. Gaurav Gupta",
-    "nature": "Relative of Managing Director and Non Executive Director; CEO of Lensco",
+    "nature": "Relative of Managing Director and Non Executive Director, CEO of Lensco",
     "amount_cr": null
    },
    {
@@ -407,8 +472,13 @@
     "amount_cr": 5.0
    },
    {
+    "party": "Lensco-The Lens Company",
+    "nature": "Exports to subsidiary",
+    "amount_cr": null
+   },
+   {
     "party": "GSV Ophthalmics Private Limited",
-    "nature": "Unsecured loan of Rs. 5.00 Crores provided to holding company GKB Ophthalmics Limited; Mr. K.G. Gupta was interested and held position of Director in both companies. Loan repaid during the year.",
+    "nature": "Unsecured Loan provided by subsidiary to holding company; Mr. K.G. Gupta interested as Director in both companies",
     "amount_cr": 5.0
    },
    {
@@ -417,44 +487,89 @@
     "amount_cr": null
    },
    {
-    "party": "GKB Ophthalmics Products FZE (Subsidiary)",
-    "nature": "Purchases of goods/services, Sales of goods/services, Reimbursement of expenses, Dividend income, Trade receivable, Dividend receivable",
-    "amount_cr": 5.12
+    "party": "GKB Ophthalmics Products FZE",
+    "nature": "Subsidiary - Purchases of goods and services",
+    "amount_cr": 0.1759
    },
    {
-    "party": "GSV Ophthalmics Private Limited (Subsidiary)",
-    "nature": "Loan taken, Repayment of loan, Interest paid, Reimbursement of expenses",
-    "amount_cr": 8.89
+    "party": "GKB Ophthalmics Products FZE",
+    "nature": "Subsidiary - Sales of goods and services",
+    "amount_cr": 1.4866
    },
    {
-    "party": "Lensco-The Lens Company (Step-down subsidiary)",
-    "nature": "Sales of goods/services, Reimbursement of expenses",
-    "amount_cr": 3.66
+    "party": "GKB Ophthalmics Products FZE",
+    "nature": "Subsidiary - Reimbursement of expenses",
+    "amount_cr": 0.0532
    },
    {
-    "party": "GKB Vision Private Limited (Entity under common control)",
-    "nature": "Purchases of goods/services, Purchases of capital goods, Sales of goods/services, Accounts payable",
-    "amount_cr": 14.76
+    "party": "GKB Ophthalmics Products FZE",
+    "nature": "Subsidiary - Dividend income",
+    "amount_cr": 2.6736
    },
    {
-    "party": "GKB Hi-Tech Private Ltd. (Entity controlled by relative of KMP)",
-    "nature": "Purchases of goods/services, Sales of goods/services",
-    "amount_cr": 0.55
+    "party": "Lensco-The Lens Company",
+    "nature": "Step down subsidiary - Sales of goods and services",
+    "amount_cr": 3.4836
    },
    {
-    "party": "Mr. K G Gupta (Chairman & Managing Director)",
-    "nature": "Remuneration, Loan taken, Repayment of loan, Interest paid, Rent paid (via relative)",
-    "amount_cr": 11.22
+    "party": "Lensco-The Lens Company",
+    "nature": "Step down subsidiary - Reimbursement of expenses",
+    "amount_cr": 0.1727
    },
    {
-    "party": "Mrs. Veena Gupta (Relative of KMP)",
-    "nature": "Rent paid",
+    "party": "GKB Vision Private Limited",
+    "nature": "Entity under common control - Purchases of goods and services",
+    "amount_cr": 0.0607
+   },
+   {
+    "party": "GKB Vision Private Limited",
+    "nature": "Entity under common control - Purchases of capital goods",
+    "amount_cr": 0.6162
+   },
+   {
+    "party": "GKB Vision Private Limited",
+    "nature": "Entity under common control - Sales of goods and services",
+    "amount_cr": 13.6406
+   },
+   {
+    "party": "GKB Hi-Tech Private Ltd.",
+    "nature": "Entity controlled by relative of KMP - Purchases of goods and services",
+    "amount_cr": 0.036
+   },
+   {
+    "party": "GKB Hi-Tech Private Ltd.",
+    "nature": "Entity controlled by relative of KMP - Sales of goods and services",
+    "amount_cr": 0.5105
+   },
+   {
+    "party": "GSV Ophthalmics Pvt Ltd",
+    "nature": "Subsidiary - Loan taken",
+    "amount_cr": 0
+   },
+   {
+    "party": "GSV Ophthalmics Pvt Ltd",
+    "nature": "Subsidiary - Interest paid on loan",
+    "amount_cr": 0.3871
+   },
+   {
+    "party": "Mr. K.G. Gupta",
+    "nature": "KMP - Loan taken",
+    "amount_cr": 5
+   },
+   {
+    "party": "Mr. K.G. Gupta",
+    "nature": "KMP - Repayment of loan",
+    "amount_cr": 5.9413
+   },
+   {
+    "party": "Mr. K.G. Gupta",
+    "nature": "KMP - Interest paid on loan",
+    "amount_cr": 0.2815
+   },
+   {
+    "party": "Mrs. Veena Gupta",
+    "nature": "Relative of KMP - Rent paid",
     "amount_cr": 0.06
-   },
-   {
-    "party": "Key Management Personnel (other than MD)",
-    "nature": "Remuneration, Director sitting fees",
-    "amount_cr": 0.74
    },
    {
     "party": "GKB Hi-Tech Private Ltd.",
@@ -469,7 +584,7 @@
    {
     "party": "GSV Ophthalmics Pvt Ltd",
     "nature": "Loan from Subsidiary Company",
-    "amount_cr": 0.0
+    "amount_cr": 0
    },
    {
     "party": "Mrs. Veena Gupta",
@@ -492,7 +607,7 @@
     "amount_cr": 3.1822
    },
    {
-    "party": "Related parties",
+    "party": "Related parties (trade receivables)",
     "nature": "Trade receivables",
     "amount_cr": 3.9921
    },
@@ -505,55 +620,191 @@
     "party": "Shefali Chawla",
     "nature": "Unsecured loan",
     "amount_cr": 2.1186
+   },
+   {
+    "party": "GKB Vision FZC",
+    "nature": "Associate - Purchase of goods and services",
+    "amount_cr": 2.0159
+   },
+   {
+    "party": "GKB Vision FZC",
+    "nature": "Associate - Sales of goods and services",
+    "amount_cr": 2.3729
+   },
+   {
+    "party": "GKB Vision FZC",
+    "nature": "Associate - Re-imbursement of expenses",
+    "amount_cr": 0.0812
+   },
+   {
+    "party": "GKB Vision FZC",
+    "nature": "Associate - Rent paid",
+    "amount_cr": 0.176
+   },
+   {
+    "party": "GKB Vision Private Limited",
+    "nature": "Entities under common control - Purchase of goods and services",
+    "amount_cr": 18.5261
+   },
+   {
+    "party": "GKB Vision Private Limited",
+    "nature": "Entities under common control - Purchases of capital goods",
+    "amount_cr": 0.6162
+   },
+   {
+    "party": "GKB Vision Private Limited",
+    "nature": "Entities under common control - Sales of goods and services",
+    "amount_cr": 15.7421
+   },
+   {
+    "party": "Gkb Hi-Tech Middle East FZE",
+    "nature": "Entity Controlled by a Relative of Key Managerial Personnel - Purchase of goods and services",
+    "amount_cr": 0.2424
+   },
+   {
+    "party": "Gkb Hi-Tech Middle East FZE",
+    "nature": "Entity Controlled by a Relative of Key Managerial Personnel - Sales of goods and services",
+    "amount_cr": 1.8687
+   },
+   {
+    "party": "GKB Hi-Tech Private Ltd.",
+    "nature": "Entity Controlled by a Relative of Key Managerial Personnel - Purchase of goods and services",
+    "amount_cr": 0.036
+   },
+   {
+    "party": "GKB Hi-Tech Private Ltd.",
+    "nature": "Entity Controlled by a Relative of Key Managerial Personnel - Sales of goods and services",
+    "amount_cr": 1.0345
+   },
+   {
+    "party": "Mr. K G Gupta",
+    "nature": "Key Management Personnel - Short term employee benefits",
+    "amount_cr": 0.3958
+   },
+   {
+    "party": "Mr. K G Gupta",
+    "nature": "Key Management Personnel - Post employee benefits",
+    "amount_cr": 0.0389
+   },
+   {
+    "party": "Mr. K G Gupta",
+    "nature": "Key Management Personnel - Loans taken",
+    "amount_cr": 5.0
+   },
+   {
+    "party": "Mr. K G Gupta",
+    "nature": "Key Management Personnel - Repayment of loan (Principal + Interest)",
+    "amount_cr": 5.9413
+   },
+   {
+    "party": "Mr. K G Gupta",
+    "nature": "Key Management Personnel - Interest paid on Loan",
+    "amount_cr": 0.2815
+   },
+   {
+    "party": "Mr. Cedric Lobo",
+    "nature": "Key Management Personnel - Short term employee benefits",
+    "amount_cr": 0.0958
+   },
+   {
+    "party": "Mr. Cedric Lobo",
+    "nature": "Key Management Personnel - Post employee benefits",
+    "amount_cr": 0.0089
+   },
+   {
+    "party": "Ms. Pooja Dessai",
+    "nature": "Key Management Personnel - Short term employee benefits",
+    "amount_cr": 0.089
+   },
+   {
+    "party": "Ms. Pooja Dessai",
+    "nature": "Key Management Personnel - Post employee benefits",
+    "amount_cr": 0.0066
+   },
+   {
+    "party": "Mr. Gurudas Sawant",
+    "nature": "Key Management Personnel - Short term employee benefits",
+    "amount_cr": 0.118
+   },
+   {
+    "party": "Mr. Gurudas Sawant",
+    "nature": "Key Management Personnel - Post employee benefits",
+    "amount_cr": 0.0093
+   },
+   {
+    "party": "Mr. Gaurav Gupta",
+    "nature": "Relative of Key Management Personnel - Remuneration",
+    "amount_cr": 0.7404
+   },
+   {
+    "party": "Mrs. Veena Gupta",
+    "nature": "Relative of Key Management Personnel - Rent paid",
+    "amount_cr": 0.063
+   },
+   {
+    "party": "Shefali Chawla",
+    "nature": "Relative of Key Management Personnel - Loans taken",
+    "amount_cr": 0.3302
+   },
+   {
+    "party": "Shefali Chawla",
+    "nature": "Relative of Key Management Personnel - Interest paid on Loan",
+    "amount_cr": 0.1977
+   },
+   {
+    "party": "Mr. Vikram Gupta",
+    "nature": "Director's sitting fees",
+    "amount_cr": 0.001
+   },
+   {
+    "party": "Mrs. Sandhya Kamat",
+    "nature": "Director's sitting fees",
+    "amount_cr": 0.015
+   },
+   {
+    "party": "Mr. Purushottam Mantri",
+    "nature": "Director's sitting fees",
+    "amount_cr": 0.013
+   },
+   {
+    "party": "Mrs. Shashi Katreddi",
+    "nature": "Director's sitting fees",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Mr. Ninad Kamat",
+    "nature": "Director's sitting fees",
+    "amount_cr": 0.015
    }
   ],
   "auditor": {
-   "name": "M/s. MSKA & Associates, LLP",
+   "name": "M/s. MSKA & Associates, LLP, Chartered Accountants, Panaji - Goa",
    "opinion": "unmodified",
    "qualifications_or_emphasis": [
-    "Observation in Paragraph 2(b): electronic back up of books and accounts not being maintained on a daily basis for records maintained by the inventory management software",
-    "Internal Financial Controls report attached with Independent Auditor's Report as per Section 143(3)(i) of Companies Act, 2013",
-    "Proper books of account kept except: (1) matters stated in paragraph 2(vi) on reporting under Rule 11(g), (2) electronic backup of books and accounts not maintained on daily basis for inventory management software.",
+    "electronic back up of books and accounts not being maintained on a daily basis for records maintained by the inventory management software",
+    "Internal Financial Controls report attached with Independent Auditor's Report",
+    "Proper books of account kept except: (1) matters stated in paragraph 2(vi) on reporting under Rule 11(g), (2) records maintained through inventory management software - electronic backup of books and accounts not maintained on daily basis",
+    "Accounting software for inventory records did not have audit trail (edit log) facility",
+    "Payroll accounting software: no audit trail feature enabled at database level to log direct data changes",
     "undisputed statutory dues including goods and services tax, provident fund, employees' state insurance, income-tax, duty of customs, cess and other statutory dues have not generally been regularly deposited by the Company with the appropriate authorities during the year and there have been serious delays in large number of cases",
-    "statutory dues which have not been deposited as on March 31, 2026, on account of any dispute",
-    "Company has incurred cash losses in the current financial year and in the immediately preceding financial year",
+    "Company has incurred cash losses in the current financial year (Rs. 95.74 lakhs) and in the immediately preceding financial year (Rs. 339.32 lakhs)",
     "Did not audit the financial information of one subsidiary (considered as Subsidiary till November 21, 2025), whose interim financial statements reflect total revenue of Rs. Nil, net loss after tax and total comprehensive loss of Rs. 61.93 lakhs and net cash inflow of Rs. 1,036.97 lakhs for the period from April 1, 2025 to November 21, 2025. This financial information has been audited by other auditor whose report has been furnished to us by the Management.",
     "Did not audit the financial information of two step-down subsidiaries, whose financial information reflect total assets of Rs. 116.09 lakhs as at March 31, 2026, total revenues of Rs. 490.56 lakhs, net loss after tax (including other comprehensive loss) of Rs. 25.88 lakhs and net cash outflow amounting to Rs. 4.38 lakhs for the year ended on that date. The consolidated financial statements also include the Group's share of net loss (including other comprehensive loss) of Rs. 5.88 lakhs for the year ended March 31, 2026, as considered in the consolidated financial statements, in respect of one associate, whose financial information has not been audited by us. These financial information are unaudited and have been furnished to us by the Management.",
-    "for the records maintained through the inventory management software by the Holding Company, wherein the electronic back up of books and accounts has not been maintained on a daily basis.",
-    "the Holding Company has used another accounting software for maintaining its books of account for processing of inventory records during the year ended March 31, 2026. Based on our examination, the accounting software did not have a feature of recording audit trail (edit log) facility.",
-    "the Holding Company has used an accounting software for maintaining its books of account for processing of payroll transactions, which has a feature of recording audit trail (edit log) facility, except that no audit trail feature was enabled at the database level to log any direct data changes."
+    "records maintained through the inventory management software by the Holding Company, wherein the electronic back up of books and accounts has not been maintained on a daily basis",
+    "no audit trail feature was enabled at the database level to log any direct data changes for payroll accounting software",
+    "inventory records accounting software did not have a feature of recording audit trail (edit log) facility"
    ],
    "key_audit_matters": [
-    "Contingent Liabilities & Provisions - Disputed claims from government and tax authorities involving high degree of judgement, material to financial position and cash flows.",
-    "Contingent Liabilities & Provisions - The Group has received certain claims from the government authorities, which are disputed, with respect to demands and penalty for Excise duty, Sales Tax, Entry Tax and Income tax. These involve a high degree of judgement to determine probable, possible or a reliable estimate and outcome relating to the timing and the amount of outflow of resources embodying economic benefits which are also subject to estimation uncertainty since they are currently under dispute. Also, the amount of the claims disputed above are material to the financial position and cash flows of the Group.",
-    "The consolidated financial statements disclose the impact of pending litigations on the consolidated financial position of the Group and its associate\u2014 Refer Note 41 to the consolidated financial statements."
+    "Contingent Liabilities & Provisions (Refer Note 40) - Disputed claims from government and tax authorities involving high degree of judgement, material to financial position and cash flows",
+    "Contingent Liabilities & Provisions - The Group has received certain claims from the government authorities, which are disputed, with respect to demands and penalty for Excise duty, Sales Tax, Entry Tax and Income tax. These involve a high degree of judgement to determine probable, possible or a reliable estimate and outcome relating to the timing and the amount of outflow of resources embodying economic benefits which are also subject to estimation uncertainty since they are currently under dispute. Also, the amount of the claims disputed above are material to the financial position and cash flows of the Group."
    ]
   },
   "governance": {
-   "director_changes": [
-    "Re-appointment of Mr. Vikram Gupta (DIN:00052019) who retires by rotation",
-    "Re-appointment of Mr. Cedric Lobo (DIN:09124746) as Executive, Non Independent, Whole Time Director for 2 years from June 01, 2026 to May 31, 2028",
-    "Re-appointment of Mr. K.G. Gupta (DIN:00051863) as Chairman and Managing Director for 3 years from April 01, 2027 to March 31, 2030",
-    "Re-appointment of Mr. Cedric Lobo as Executive Director for 2 years w.e.f. June 01, 2026",
-    "Re-appointment of Mr. K.G. Gupta as Chairman and Managing Director for 3 years w.e.f. April 01, 2027",
-    "Mr. Vikram Gupta retiring by rotation at forthcoming AGM, offers himself for re-appointment",
-    "Mrs. Shashi K. Katreddi ceased to be a member of the Audit Committee and Nomination and Remuneration Committee at the close of business hours on March 31, 2025 due to completion of her tenure as Independent Director",
-    "Mr. Vikram Gupta ceased to be a member of the Nomination and Remuneration Committee w.e.f. April 01, 2025",
-    "Mr. Ninad G. Kamat appointed as Chairman of Stakeholders' Relationship Committee w.e.f. April 01, 2025",
-    "Mr. Cedric Lobo appointed as Member of Stakeholders' Relationship Committee w.e.f. April 01, 2025",
-    "Mr. Purushottam S. Mantri appointed as Chairman of Audit Committee w.e.f. April 01, 2025",
-    "Mr. Purushottam Sitaram Mantri appointed 20-06-2023",
-    "Mrs. Sandhya Ajit Kamat appointed 22-05-2024",
-    "Mr. Ninad Gurudas Kamat appointed 01-06-2024",
-    "Mr. Cedric Lobo appointed 01-06-2024",
-    "Mrs. Shashi Katreddi retired as Independent Director w.e.f. March 31, 2025",
-    "Krishna Murari Gupta expired on February 16, 2025",
-    "Re-appointment of Mr. Vikram Gupta (DIN:00052019), who retires by rotation and being eligible, offers himself for re-appointment.",
-    "Re-appointment of Mr. Cedric Lobo (DIN:09124746) as Executive, Non Independent, Whole Time Director of the Company.",
-    "Re-appointment of Mr. K.G. Gupta as Chairman and Managing Director of the Company."
-   ],
-   "promoter_holding_pct": 51.13,
    "top_shareholders": [
+    {
+     "name": "Mr. Vikram Gupta",
+     "pct": null
+    },
     {
      "name": "Mr. K. G. Gupta",
      "pct": null
@@ -579,32 +830,12 @@
      "pct": 1.79
     },
     {
-     "name": "Other body corporates",
-     "pct": 1.85
-    },
-    {
      "name": "Hindu Undivided Family (HUF)",
      "pct": 2.02
     },
     {
-     "name": "Clearing Members",
-     "pct": 0.56
-    },
-    {
-     "name": "Key Managerial Personnel",
-     "pct": 0.05
-    },
-    {
-     "name": "Non Resident Indians",
-     "pct": 0.07
-    },
-    {
-     "name": "Non Resident (Non Repatriable)",
-     "pct": 0.05
-    },
-    {
-     "name": "Body Corporate - Limited Liability Partnership",
-     "pct": 0.0
+     "name": "Other body corporates",
+     "pct": 1.85
     },
     {
      "name": "Krishna Gopal Gupta",
@@ -631,7 +862,29 @@
      "pct": 5.54
     }
    ],
-   "auditor_change": "M/s. MSKA & Associates re-appointed as Statutory Auditors for second consecutive term of five years till conclusion of 46th AGM in 2028"
+   "director_changes": [
+    "Re-appointment of Mr. Vikram Gupta (DIN:00052019) who retires by rotation",
+    "Re-appointment of Mr. Cedric Lobo (DIN:09124746) as Executive, Non Independent, Whole Time Director for 2 years from June 01, 2026 to May 31, 2028",
+    "Re-appointment of Mr. K.G. Gupta (DIN:00051863) as Chairman and Managing Director for 3 years from April 01, 2027 to March 31, 2030",
+    "Re-appointment of Mr. Cedric Lobo as Executive Director for 2 years w.e.f. June 01, 2026",
+    "Re-appointment of Mr. K.G. Gupta as Chairman and Managing Director for 3 years w.e.f. April 01, 2027",
+    "Mr. Vikram Gupta retiring by rotation at forthcoming AGM, offers himself for re-appointment",
+    "Mrs. Shashi K. Katreddi ceased to be a member of the Audit Committee and Nomination and Remuneration Committee at the close of business hours on March 31, 2025 due to completion of her tenure as Independent Director",
+    "Mr. Purushottam S. Mantri appointed as Chairman of Audit Committee w.e.f. April 01, 2025",
+    "Mr. Ninad G. Kamat appointed as Chairman of Stakeholders' Relationship Committee w.e.f. April 01, 2025",
+    "Mr. Cedric Lobo appointed as Member of Stakeholders' Relationship Committee w.e.f. April 01, 2025",
+    "Mr. Vikram Gupta ceased to be a member of Nomination and Remuneration Committee w.e.f. April 01, 2025",
+    "MR. PURUSHOTTAM SITARAM MANTRI appointed 20-06-2023",
+    "MRS. SANDHYA AJIT KAMAT appointed 22-05-2024",
+    "MR. NINAD GURUDAS KAMAT appointed 01-06-2024",
+    "MR. CEDRIC LOBO appointed 01-06-2024",
+    "Mrs. Shashi Katreddi retired as Independent Director w.e.f March 31, 2025",
+    "Re-appointment of Mr. Vikram Gupta (DIN:00052019), who retires by rotation and being eligible, offers himself for re-appointment.",
+    "Re-appointment of Mr. Cedric Lobo (DIN:09124746) as Executive, Non Independent, Whole Time Director of the Company.",
+    "Re-appointment of Mr. K.G. Gupta as Chairman and Managing Director of the Company."
+   ],
+   "promoter_holding_pct": 51.13,
+   "auditor_change": "MSKA & Associates LLP (Formerly known as MSKA & Associates)"
   },
   "people": {
    "key_management": [
@@ -677,7 +930,7 @@
     },
     {
      "name": "Mr. Cedric Lobo",
-     "role": "Executive Director (Whole Time Director)"
+     "role": "Executive Director"
     },
     {
      "name": "Mr. Vikram Gupta",
@@ -686,10 +939,6 @@
     {
      "name": "Mr. Gaurav Gupta",
      "role": "CEO of Lensco - The Lens Company"
-    },
-    {
-     "name": "Mr. Cedric Lobo",
-     "role": "Executive Director"
     },
     {
      "name": "Mr. Gaurav Gupta",
@@ -721,19 +970,19 @@
     },
     {
      "name": "Mr. Purushottam Mantri",
-     "role": "Non-Executive/Independent Director"
+     "role": "Non-Executive/ Independent Director"
     },
     {
      "name": "Mrs. Sandhya Kamat",
-     "role": "Non-Executive/Independent Director"
+     "role": "Non-Executive/ Independent Director"
     },
     {
      "name": "Mr. Ninad Kamat",
-     "role": "Non-Executive/Independent Director"
+     "role": "Non-Executive/ Independent Director"
     },
     {
      "name": "Mr. Cedric Lobo",
-     "role": "Executive/Non-Independent Director"
+     "role": "Executive/ Non-Independent Director"
     },
     {
      "name": "Cedric Lobo",
@@ -741,84 +990,88 @@
     },
     {
      "name": "Krishna Gopal Gupta",
-     "role": "Managing Director"
+     "role": "Promoter / Shareholder"
     },
     {
      "name": "Vikram Gupta",
-     "role": "Promoter/Director"
+     "role": "Promoter / Shareholder"
     },
     {
      "name": "Gaurav Gupta",
-     "role": "Promoter/Director"
+     "role": "Promoter / Shareholder"
     },
     {
-     "name": "Shefali Chawla",
-     "role": "Promoter/Director"
+     "name": "Managing Director",
+     "role": "Managing Director (unnamed in text)"
+    },
+    {
+     "name": "Mrs. Shashi Katreddi",
+     "role": "Non-Executive/ Independent Director (Retired w.e.f March 31, 2025)"
     }
    ],
    "employees": 156
   },
   "other_notable": [
-   "The Company has not declared any dividend since 2010-11",
-   "AGM scheduled for August 25, 2026 at 11:00 A.M. IST at Registered Office",
+   "The Company has not declared any dividend since 2010-11.",
+   "AGM Date: August 25, 2026 at 11.00 A.M. IST at Registered Office",
    "Register of Members and Share Transfer Books closed from August 19, 2026 to August 25, 2026",
    "Cut-off date for voting: August 18, 2026",
-   "E-voting period: August 22, 2026 (9:00 A.M.) to August 24, 2026 (5:00 P.M.)",
-   "Approval sought for Material Related Party Transactions with GKB Vision Private Limited and Lensco- The Lens Company for FY 2026-27",
-   "Approval sought for remuneration of Mr. Gaurav Gupta (USD 7400/month) in Lensco- The Lens Company for period September 01, 2026 to August 31, 2027",
+   "E-voting period: August 22, 2026 (9.00 A.M.) to August 24, 2026 (5.00 P.M.)",
+   "Scrutinizer: Mr. Shivaram Bhat, Practicing Company Secretary",
+   "RTA: MUFG Intime India Private Limited",
+   "Bankers: State Bank of India, The Saraswat Co-op. Bank Ltd.",
+   "Secretarial Auditor: CS. Girija Nagvekar",
+   "Internal Auditor: RRK & Co., Chartered Accountants",
    "Paid-up equity share capital as on March 31, 2026 is Rs. 504.05 lakhs",
-   "Annual standalone turnover for FY 2025-26: Rs. 25.64 crores; Net worth: Rs. 12.89 crores",
+   "Annual standalone turnover for FY 2025-26 was Rs. 25.64 crores and net worth was Rs. 12.89 crores",
    "Company filed appeal against anti-dumping duty on semi-finished lenses from China PR",
    "GSV Ophthalmics Private Limited distributed equity share capital investment of Rs. 11,70,00,000 and Dividend of Rs. 62,74,796 during the year",
-   "Corporate governance provisions under Listing Regulations not applicable from FY 2026-27 as paid-up equity share capital below Rs. 10 crores and net worth below Rs. 25 crores for three consecutive financial years",
-   "No dividend declared since 2010-11",
-   "Independent Directors meeting held on March 18, 2026; familiarization programme conducted same day",
-   "Six Board Meetings held during FY 2025-26; maximum gap not more than 120 days",
-   "CSR provisions not applicable to the Company",
-   "No public deposits accepted during the year",
-   "CRISIL Ratings migrated from 'Crisil D Issuer Not Cooperating' to 'Crisil D' for long term and short term bank facilities (letter dated May 26, 2026)",
-   "Vigil Mechanism/Whistle Blower Policy in place and posted on website",
-   "No fraud reported by auditors during the year",
-   "Compliance with Maternity Benefit Act, 1961 and POSH Act, 2013; zero complaints received in FY 2025-26",
-   "Occupational Health, Safety and Environment (OHSE) Policy established; Safety Week organized with Inspectorate of Factories & Boilers, Government of Goa",
-   "Industrial Hygiene Survey and ambient air quality monitoring conducted; internal electrical safety audit undertaken",
+   "Regulation 23 of SEBI Listing Regulations no longer applicable for FY 2026-27 as paid up equity share capital is below Rs. 10 crores and net worth below Rs. 25 crores for three consecutive financial years",
+   "Mr. K.G. Gupta holds 9,02,812 equity shares and Krishna Gopal Gupta & Sons (HUF) holds 3,00,053 equity shares as on March 31, 2026",
+   "Mr. Cedric Lobo holds 400 equity shares in the Company",
+   "Foreign exchange earned in FY 2025-26: Rs. 875.56 lakhs, Foreign exchange used: Rs. 733.10 lakhs, Net earnings: Rs. 142.45 lakhs",
+   "CSR provisions not applicable",
+   "No public deposits accepted",
+   "Credit rating: CRISIL migrated from 'Crisil D Issuer Not Cooperating' to 'Crisil D' for long term and short term bank facilities (letter dated May 26, 2026)",
+   "Vigil Mechanism/Whistle Blower Policy in place",
+   "No fraud reported by auditors under Section 143(12)",
+   "Compliance with Maternity Benefit Act, 1961 and POSH Act, 2013; zero complaints in FY 2025-26",
+   "OHSE Policy established; Safety Week organized with Inspectorate of Factories & Boilers, Government of Goa",
+   "Industrial Hygiene Survey and ambient air quality monitoring conducted",
+   "Internal electrical safety audit undertaken",
    "Consent to Operate from Goa State Pollution Control Board under Green Category valid till 07/04/2037",
-   "Waste management through authorized recyclers; Go Green philosophy",
-   "No application under IBC by or against the Company; no one-time settlement with banks/FIs",
-   "Special Resolution passed at AGM on August 21, 2025 for borrowing limit of Rs. 50.00 crores under Section 180(1)(c) and creation of mortgages/charges under Section 180(1)(a)",
-   "Special Resolution passed via Postal Ballot on November 1, 2025 for voluntary winding up of GSV Ophthalmics Private Limited",
-   "Foreign exchange earned: Rs. 875.56 lakhs; Foreign exchange used: Rs. 733.10 lakhs; Net earnings: Rs. 142.45 lakhs (FY 2025-26)",
-   "No separate R&D expenditure incurred during the year",
+   "Waste management through authorized recyclers",
    "No significant capital investment on energy conservation equipment during the year",
-   "Discussions in place for installation of Solar Panels",
-   "Annual return available on company website www.gkb.net",
-   "Secretarial Audit by Ms. Girija Nagvekar (FCS:10358 / COP: 10335) for FY ended March 31, 2026; observation on FEMA reporting delay for 2,00,000 equity shares",
-   "Turnover from operations was Rs. 2564.41 lakhs in FY 2025-26 compared to Rs. 3274.94 lakhs in previous year",
-   "Net loss of Rs. 356.79 lakhs in FY 2025-26 compared to net loss of Rs. 610.79 lakhs in previous year",
-   "Return on Networth ratio improved from (0.35) to (0.25)",
+   "No separate R&D expenditure incurred",
+   "Foreign exchange earned: Rs. 875.56 lakhs; used: Rs. 733.10 lakhs; net earnings: Rs. 142.45 lakhs",
+   "No IBC application or proceedings",
+   "No one-time settlement with banks/FIs",
+   "Special Resolution at AGM on August 21, 2025 for borrowing limit of Rs. 50 crores under Section 180(1)(c) and creation of mortgages/charges under Section 180(1)(a)",
+   "Special Resolution via Postal Ballot on November 1, 2025 for voluntary winding up of GSV Ophthalmics Private Limited",
+   "Secretarial Audit by CS Girija G. Nagvekar (FCS:10358, COP:10335) - observation on FEMA reporting delay",
+   "Annual Return available on www.gkb.net",
+   "Cost records maintenance not applicable",
+   "Consolidated financial statements presented in addition to standalone",
    "No dividend proposed for FY 2025-26",
-   "CRISIL Ratings Limited migrated ratings from 'Crisil D Issuer Not Cooperating' to 'Crisil D' for Long Term and Short Term bank-based facilities vide letter dated May 26, 2026",
-   "Postal Ballot conducted during the year: (1) Prior approval of Related Party Transaction - Ordinary Resolution passed; (2) Approval of voluntary winding up of Material Subsidiary GSV Ophthalmics Private Limited - Special Resolution passed",
-   "98.99% of equity shares held in dematerialised form",
-   "Listed on BSE Ltd. (Stock Code: 533212, ISIN: INE265D01015)",
+   "Turnover from operations: Rs. 2564.41 lakhs in FY 2025-26 vs Rs. 3274.94 lakhs in FY 2024-25",
+   "Net loss: Rs. 356.79 lakhs in FY 2025-26 vs Rs. 610.79 lakhs in FY 2024-25",
+   "Return on Networth ratio: (0.25) in FY 2025-26 vs (0.35) in FY 2024-25",
+   "CRISIL Ratings migrated from 'Crisil D Issuer Not Cooperating' to 'Crisil D' for Long Term and Short Term bank-based facilities (letter dated May 26, 2026)",
+   "Postal Ballot conducted during FY 2025-26: (1) Prior approval of Related Party Transaction (Ordinary Resolution), (2) Approval of voluntary winding up of Material Subsidiary GSV Ophthalmics Private Limited (Special Resolution) - both passed with requisite majority",
    "No penalties or strictures imposed by Stock Exchange, SEBI or any statutory authority on capital markets matters during last three years",
    "Vigil Mechanism in place for employees to report unethical behavior, fraud or violation of code of conduct",
-   "No funds raised through preferential allotment or qualified institutions placement during the year.",
-   "No complaints received under Sexual Harassment of Women at Workplace Act, 2013.",
-   "Regulation 21 (Risk Management) not applicable to the Company.",
-   "No amounts transferred to Investor Education and Protection Fund during the year.",
-   "Certificate of non-disqualification of directors obtained from Practicing Company Secretary.",
-   "Compliance certificate on corporate governance obtained from Practicing Company Secretary.",
-   "CEO/CFO certification provided for financial year ended March 31, 2026.",
-   "Internal auditors: RRK & Co. Chartered Accountants re-appointed.",
-   "Audit trail feature not enabled at database level for payroll accounting software; inventory accounting software did not have audit trail feature.",
-   "Company has not defaulted in repayment of loans or borrowings or in payment of interest thereon to any lender",
-   "Company has not been declared wilful defaulter by any bank or financial institution or government or any government authority",
-   "no funds raised on short-term basis have been utilised for long-term purposes by the Company",
-   "Company has not taken any funds from any entity or person on account of or to meet the obligations of its subsidiaries or associates",
-   "Company has not raised loans during the year on the pledge of securities held in its subsidiaries or associate companies",
-   "Company did not raise any money by way of initial public offer or further public offer (including debt instruments) during the year",
-   "Company has not made any preferential allotment or private placement of shares or convertible debentures during the year"
+   "Company manages commodity and foreign exchange risk per documented Forex Policy; currency forecast received from various banks regularly",
+   "98.99% of equity shares held in dematerialised form",
+   "Listed on BSE Ltd. (Stock Code: 533212, ISIN: INE265D01015)",
+   "Annual Listing fees paid to BSE for year 2026-27",
+   "Registrar & Transfer Agent: MUFG Intime India Private Limited (formerly Link Intime India Private Limited)",
+   "Whistle Blower Policy posted on company website",
+   "Policy for determining material subsidiaries disclosed on website: https://gkb.net/en/wp-content/uploads/Policy-for-Determining-Material-Subsidiary.pdf",
+   "Policy on dealing with related party transactions available on website: https://gkb.net/en/wp-content/uploads/Related-Party-Transactions-Policy-1.pdf",
+   "No funds raised through preferential allotment or qualified institutions placement during the year",
+   "Certificate from PCS Ms. Girija Nagvekar under sub-para 10(i) of Part C of Schedule V of Listing Regulations received",
+   "Board confirmed acceptance of all recommendations from mandatory committees",
+   "Total fees paid to Statutory Auditors M/s MSKA & Associates for FY ended 31st March 2026: Rs. 23.49 lakhs (Statutory Audit: 12.00, Tax Audit: 2.35, Other Services: 8.40, Reimbursement: 0.74)"
   ],
   "outlook": [
    {
@@ -831,77 +1084,99 @@
    },
    {
     "statement": "The India Optical Lens Market continues to exhibit a steady growth trajectory. This trend is primarily driven by rising consumer demand as increased digital screen time contributes to vision issues across all age groups.",
-    "period": "Ongoing"
+    "period": "FY 2025-26 onwards"
    },
    {
     "statement": "Expecting to increase lens manufacturing by 40% in the current financial year considering demand; management has chalked out plans to achieve targeted sale of Rs. 36.00 Crores during the current financial year.",
-    "period": "current financial year"
+    "period": "Current financial year (FY 2026-27)"
    },
    {
-    "statement": "In view of the recent relaxation in U.S. trade tariffs and the resulting increase in demand for hard-coated ophthalmic lenses in the U.S. market, the Company is evaluating the feasibility of repurposing the building (in CWIP) by installing a hard coating machine for the manufacture of hard-coated lenses. Alternatively, the Company is also considering leasing the premises to a third party in order to optimize the utilization of the asset and derive economic value.",
+    "statement": "the Company is evaluating the feasibility of repurposing the building (in CWIP) by installing a hard coating machine for the manufacture of hard-coated lenses. Alternatively, the Company is also considering leasing the premises to a third party in order to optimize the utilization of the asset and derive economic value.",
     "period": "2025-26"
    },
    {
-    "statement": "The Company is evaluating the feasibility of repurposing the building (in CWIP) by installing a hard coating machine for the manufacture of hard-coated lenses, or leasing the premises to a third party.",
-    "period": "Future"
+    "statement": "The Company is evaluating the feasibility of repurposing the building (in CWIP) by installing a hard coating machine for the manufacture of hard-coated lenses. Alternatively, the Company is also considering leasing the premises to a third party in order to optimize the utilization of the asset and derive economic value.",
+    "period": "Post FY2026"
+   },
+   {
+    "statement": "The Holding company is committed to achieve the balance NFE of INR 55.74 Lakhs during the financial year 2026-27.",
+    "period": "FY 2026-27"
    }
   ],
   "risks": [
    "Increased tariffs and trade restrictions imposed by the US government affected export competitiveness and demand in international markets",
    "Aggressive pricing by Chinese manufacturers, including dumping of ophthalmic lenses in the Indian market at prices below cost, creating significant pressure on domestic pricing and margins",
    "Reduced market share, lower sales realization, and overall decline in business performance",
-   "Stiff competition from China dumping lenses at lower prices",
+   "Stiff competition from China dumping lenses at very lower prices",
    "Heavy reliance on imported raw materials (65% sourced internationally)",
    "Customs clearance delays and internal transportation challenges",
    "Dominance of international plastic lens manufacturers",
    "Intense competition from low-cost imported lenses",
+   "Anti-dumping duty notification considered insufficient remedy",
    "Industrial dispute award and recovery order of Rs. 8.82 crore",
-   "Pending CESTAT appeal for customs duty of Rs. 2.67 crore",
-   "FEMA reporting compliance delay for 2,00,000 equity shares allotted",
+   "Customs duty appeal pending at CESTAT for Rs. 2.67 crore",
+   "FEMA reporting compliance delay for equity share allotment",
    "Foreign exchange fluctuations",
    "Economic situation in exporting countries affecting performance",
    "High tariffs imposed by US Government significantly impacted exports to subsidiary Lensco-The Lens Company, New Jersey, USA",
-   "Contingent liabilities and provisions involving claims from government and tax authorities, which are disputed and material to financial position and cash flows (Key Audit Matter).",
+   "Contingent liabilities from disputed government and tax claims involving high judgement and estimation uncertainty",
    "undisputed statutory dues including goods and services tax, provident fund, employees' state insurance, income-tax, duty of customs, cess and other statutory dues have not generally been regularly deposited by the Company with the appropriate authorities during the year and there have been serious delays in large number of cases",
    "Company has incurred cash losses in the current financial year and in the immediately preceding financial year",
-   "Significant management judgment is required to determine the amount of deferred tax assets that can be recognized, based upon the likely timing and the level of future taxable profits together with future tax planning strategies.",
-   "Useful lives of property, plant and equipment and intangible assets are reviewed at the end of each reporting period and reassessments may result in change in the depreciation/amortisation expense in future periods.",
-   "Actuarial valuation for defined benefit obligations depends upon assumptions determined after taking into account discount rate, salary growth rate, expected rate of return, mortality and attrition rate.",
-   "Labour Commissioner order for recovery of INR 882.00 lakhs; company challenging before High Court",
-   "Ongoing tax litigations (Sales Tax, Entry Tax, Excise/Service Tax, Income Tax, GST)",
-   "Unabsorbed depreciation and business losses with deferred tax assets not recognized due to uncertainty of future taxable profits",
-   "High employee benefit obligations (gratuity, leave encashment) with actuarial risks",
+   "prolonged delay led to substantial cost escalation, rendering the proposed project financially unviable",
+   "Interest rate risk on gratuity plan",
+   "Salary risk on gratuity plan",
+   "Investment risk on gratuity plan",
+   "Asset Liability Matching risk on gratuity plan",
+   "Concentration risk on gratuity plan (all assets invested with insurance company)",
+   "Labour Commissioner order for recovery of INR 882.00 lakhs being challenged in High Court",
    "Market risk (interest rate risk, currency risk, other price risk)",
    "Credit risk",
    "Liquidity risk",
-   "Unabsorbed depreciation and business losses with no reasonable certainty of future taxable profits",
-   "Dependence on unsecured loans from promoters",
-   "High trade receivables and allowance for doubtful debts",
-   "MSME payment delays and interest liability",
-   "COVID-19 impact on joint venture project viability"
+   "Contingent Liabilities & Provisions (disputed claims from government authorities for Excise duty, Sales Tax, Entry Tax and Income tax)",
+   "Unabsorbed depreciation and business losses with deferred tax assets not recognized due to absence of reasonable certainty of future taxable profits",
+   "Interest accrued and remaining unpaid to MSME creditors (INR 48.44 lakhs as at March 31, 2026)",
+   "Dependence on related party transactions (trade receivables from related parties INR 399.21 lakhs as at March 31, 2026)",
+   "Voluntary winding up of subsidiary GSV Ophthalmics Private Limited",
+   "Compliance with new Labour Codes leading to incremental employee benefit expenses",
+   "Interest rate risk: A fall in the discount rate which is linked to the G.Sec. Rate will increase the present value of the liability requiring higher provision.",
+   "Salary Risk: The present value of the defined benefit plan liability is calculated by reference to the future salaries of members. As such, an increase in the salary of the members more than assumed level will increase the plan's liability.",
+   "Investment Risk: The present value of the defined benefit plan liability is calculated using a discount rate which is determined by reference to market yields at the end of the reporting period on government bonds. If the return on plan asset is below this rate, it will create a plan deficit.",
+   "Asset Liability Matching Risk: The plan faces the ALM risk as to the matching cash flow.",
+   "Mortality risk: Since the benefits under the plan is not payable for life time and payable till retirement age only, plan does not have any longevity risk.",
+   "Concentration Risk: Plan is having a concentration risk as all the assets are invested with the insurance company and a default will wipe out all the assets.",
+   "Foreign currency risk: The holding Company's exposure to the risk of changes in foreign exchange rates relates primarily to the holding Company's operating activities (when revenue or expense is denominated in a different currency from the holding Company's functional currency).",
+   "Foreign currency risk due to exposure in ZAR, AED, USD, and Euro affecting profit before tax",
+   "Credit risk from trade receivables, deposits with landlords, statutory deposits, and cash held with banks",
+   "Liquidity risk in meeting financial obligations as they become due"
   ],
   "litigation": [
    "Case no. 32/09 filed for adjudication of Charter of Demands in the year 2009, by the Workmen of the Company",
-   "Appeal filed concerning anti-dumping duty on 'semi-finished lenses' from China PR, originally imposed via Notification No. 32/2022-Customs (ADD) on December 27, 2022, challenging the duty on items under chapter heading 9001 of the Customs Tariff Act, 1975",
-   "Industrial Tribunal Award dated 25/05/2021 challenged via writ petition WP/358/2021 in High Court of Bombay at Goa; recovery order of Rs. 8,82,00,856 from Labour Commissioner dated September 12, 2025 being challenged",
-   "CESTAT appeal filed against Commissioner of Customs order dated July 31, 2025 imposing differential duty of Rs. 2,66,66,750 (original order April 12, 2016)",
+   "Appeal filed concerning the anti-dumping duty on 'semi-finished lenses' from China PR, originally imposed via Notification No. 32/2022-Customs (ADD) on December 27, 2022, challenging the duty on items categorized under chapter heading 9001 of the Customs Tariff Act, 1975",
+   "Industrial Tribunal Award dated 25/05/2021 challenged via Writ Petition WP/358/2021 in High Court of Bombay at Goa; Labour Commissioner Recovery Order dated September 12, 2025 for Rs. 8,82,00,856 being challenged",
+   "Customs duty matter: Appeal filed before CESTAT, Mumbai against Order dated July 31, 2025 imposing differential duty of Rs. 2,66,66,750 (original order April 12, 2016 for Rs. 5.78 crore duty + penalty)",
    "Anti-dumping duty appeal against Ministry of Finance Notification No. 32/2022-Customs (ADD) dated December 27, 2022",
    "FEMA reporting compliance delay for 2,00,000 equity shares allotted pursuant to exercise of option attached to equity convertible warrants",
-   "Disputed claims from government and tax authorities (contingent liabilities).",
-   "Income Tax Act, 1961 - Income tax, Interest and penalty - Period 2013-14 - Forum: Commissioner of Income Tax (appeals)",
-   "The Central Excise Act, 1944 - Concessional Duty on DTA Sales not allowed - Period May-2009 to Sept-2015 - Forum: Custom excise and Service Tax Appellate Tribunal(CESTAT)",
-   "The Central Sales Tax Act, 1956 - Sales Tax, Interest and Penalty - Period 2008-09 - Forum: Additional commissioner of Commercial Tax, Panaji",
-   "Goa tax on entry of Goods Act, 2000 - Entry tax and interest - Period 2013-14 - Forum: Additional commissioner of Commercial Tax, Panaji",
-   "Securities and exchange board of India Act,1992 - Liability for violation of clause 31 (1) of SEBI LODR 2015 - Period 2021-22 - Forum: Securities and Exchange Board of India",
-   "Sales Tax demand INR 111.71 lakhs (FY2026), INR 126.18 lakhs (FY2025)",
-   "Entry Tax demand INR 28.62 lakhs (both years)",
-   "Excise duty / Service tax demand INR 566.95 lakhs (FY2026), INR 1,190.48 lakhs (FY2025)",
-   "Income Tax demand INR 17.19 lakhs (FY2026), INR 80.62 lakhs (FY2025)",
-   "GST demand INR 0 (FY2026), INR 8.09 lakhs (FY2025)",
-   "Labour Commissioner order for recovery of INR 882.00 lakhs; company challenging before High Court",
-   "SEBI LODR clause 31(1) violation liability INR 10.00 lakhs (both years)",
-   "Claims from government authorities disputed with respect to demands and penalty for Excise duty, Sales Tax, Entry Tax and Income tax",
+   "Disputed claims from government and tax authorities (Refer Note 40)",
+   "Income Tax Act, 1961 - Income tax, Interest and penalty - Amount demanded Rs. 17.19 lakhs - Period 2013-14 - Forum: Commissioner of Income Tax (appeals)",
+   "The Central Excise Act, 1944 - Concessional Duty on DTA Sales not allowed - Amount demanded Rs. 566.95 lakhs, Amount paid Rs. 20.00 lakhs - Period May-2009 to Sept-2015 - Forum: Custom excise and Service Tax Appellate Tribunal(CESTAT)",
+   "The Central Sales Tax Act, 1956 - Sales Tax, Interest and Penalty - Amount demanded Rs. 111.71 lakhs - Period 2008-09 - Forum: Additional commissioner of Commercial Tax, Panaji",
+   "Goa tax on entry of Goods Act, 2000 - Entry tax and interest - Amount demanded Rs. 28.62 lakhs, Amount paid Rs. 5.33 lakhs - Period 2013-14 - Forum: Additional commissioner of Commercial Tax, Panaji",
+   "Securities and exchange board of India Act,1992 - Liability for violation of clause 31 (1) of SEBI LODR 2015 - Amount demanded Rs. 10.00 lakhs - Period 2021-22 - Forum: Securities and Exchange Board of India",
+   "Sales Tax litigation: INR 111.71 lakhs",
+   "Entry Tax litigation: INR 28.62 lakhs",
+   "Excise duty / service tax litigation: INR 566.95 lakhs",
+   "Income Tax litigation: INR 17.19 lakhs",
+   "Labour Commissioner order for recovery of INR 882.00 lakhs (being challenged in High Court)",
+   "Disputed claims from government authorities for Excise duty, Sales Tax, Entry Tax and Income tax",
    "The consolidated financial statements disclose the impact of pending litigations on the consolidated financial position of the Group and its associate\u2014 Refer Note 41 to the consolidated financial statements.",
+   "Tax litigations: Sales Tax, Entry Tax, Excise duty / service tax, Goods and Service Tax, Income Tax",
+   "Labour Commissioner order dated 04.09.2025 for recovery of INR 882.00 lakhs, being challenged before Hon'ble High Court",
+   "The holding Company does not have any Benami property, where any proceeding has been initiated or pending against the company for holding any Benami property.",
+   "The holding Company does not have any undisclosed income which is not recorded in the books of account that has been surrendered or disclosed as income during the year in the tax assessments under the Income Tax Act, 1961.",
+   "The holding Company has not traded or invested in Crypto currency or Virtual Currency during the financial year.",
+   "The holding company has not been declared a wilful defaulter by any bank or financial Institution or other lender.",
+   "The holding Company does not have any transactions with companies struck off under section 248 of the Companies Act, 2013 or section 560 of Companies Act, 1956.",
+   "The holding Company does not have any charges or satisfaction which is yet to be registered with ROC beyond the statutory period.",
    "GSV Ophthalmics Private Limited, subsidiary of the Company, has commenced its voluntary liquidation process with effect from November 21, 2025, pursuant to section 59 of the Insolvency and Bankruptcy Code, 2016. Consequently, the Company has received from GSV the total equity share capital investment of Rs. 11,70,00,000/- and Dividend of Rs. 62,74,796/-. Following the distribution of the share capital and dividend to the respective shareholders of GSV, the Liquidator has filed a petition for the dissolution of the Company with the National Company Law Tribunal (NCLT), Mumbai Bench, on February 15, 2026. The Company is currently awaiting the Dissolution Order from NCLT."
   ],
   "capex_plans": [
@@ -911,9 +1186,9 @@
     "timeline": "Discussions in place"
    },
    {
-    "item": "Repurposing building for hard coating machine for manufacture of hard-coated lenses",
-    "amount_cr": null,
-    "timeline": "Evaluating feasibility"
+    "item": "Capital advance for contracts on capital account remaining to be executed",
+    "amount_cr": 1.4971,
+    "timeline": "As at March 31, 2026"
    },
    {
     "item": "Estimated Amount of contracts remaining to be executed on capital account [Net of Advances of INR 20.88 lakhs (previous year is NIL)]",
@@ -921,22 +1196,27 @@
     "timeline": "As at March 31, 2026"
    },
    {
-    "item": "Repurposing CWIP building for hard coating machine",
+    "item": "Installation of hard coating machine for manufacture of hard-coated lenses (evaluation stage)",
     "amount_cr": null,
-    "timeline": "Under evaluation"
+    "timeline": "Not specified"
+   },
+   {
+    "item": "Estimated Amount of contracts remaining to be executed on capital account (Net of Advances of INR 20.88 lakhs)",
+    "amount_cr": 1.4971,
+    "timeline": "As at March 31, 2026"
    }
   ],
   "contingent_liabilities": [
    {
-    "nature": "Industrial Tribunal Award challenged via writ petition WP/358/2021 in High Court of Bombay at Goa; recovery order of Rs. 8,82,00,856 from Labour Commissioner dated September 12, 2025 being challenged",
-    "amount_cr": 8.8200856
+    "nature": "Industrial Tribunal Award challenged in High Court; Recovery Order from Labour Commissioner for Rs. 8,82,00,856 (Rs. 8.82 crore) being challenged",
+    "amount_cr": 8.82
    },
    {
-    "nature": "CESTAT appeal against customs duty order dated July 31, 2025 imposing differential duty of Rs. 2,66,66,750 (original order April 12, 2016 imposed duty of Rs. 5,78,43,145 plus equal penalty)",
-    "amount_cr": 2.666675
+    "nature": "Customs duty appeal at CESTAT, Mumbai contesting remaining duty of Rs. 2,66,66,750 (Rs. 2.67 crore) after Commissioner order dropped balance duty of Rs. 3.12 crore",
+    "amount_cr": 2.67
    },
    {
-    "nature": "Disputed claims from government and tax authorities, material to financial position and cash flows (Key Audit Matter).",
+    "nature": "Claims from government and tax authorities, disputed",
     "amount_cr": null
    },
    {
@@ -961,31 +1241,31 @@
    },
    {
     "nature": "Sales Tax",
-    "amount_cr": 1.12
+    "amount_cr": 1.1171
    },
    {
     "nature": "Entry Tax",
-    "amount_cr": 0.29
+    "amount_cr": 0.2862
    },
    {
-    "nature": "Excise duty / Service tax",
-    "amount_cr": 5.67
+    "nature": "Excise duty / service tax",
+    "amount_cr": 5.6695
    },
    {
     "nature": "Income Tax",
-    "amount_cr": 0.17
+    "amount_cr": 0.1719
    },
    {
     "nature": "Goods and Service Tax",
-    "amount_cr": 0.0
+    "amount_cr": 0
    },
    {
     "nature": "Letters of credit outstanding",
-    "amount_cr": 1.2
+    "amount_cr": 1.2046
    },
    {
     "nature": "Bank guarantees",
-    "amount_cr": 0.42
+    "amount_cr": 0.4215
    },
    {
     "nature": "Liability for violation of clause 31(1) of SEBI LODR 2015",
@@ -996,40 +1276,44 @@
     "amount_cr": 8.82
    },
    {
-    "nature": "Claims from government authorities disputed with respect to demands and penalty for Excise duty, Sales Tax, Entry Tax and Income tax",
+    "nature": "Disputed claims from government authorities for Excise duty, Sales Tax, Entry Tax and Income tax",
     "amount_cr": null
+   },
+   {
+    "nature": "Labour Commissioner order for recovery of INR 882.00 lakhs (being challenged)",
+    "amount_cr": 8.82
    }
   ],
   "borrowings": [
    {
-    "lender_or_type": "Banks (Fund based exposure)",
+    "lender_or_type": "Banks - Fund based exposure",
     "amount_cr": 5.7,
-    "note": "Total fund based exposure with banks Rs. 570.00 lakhs"
+    "note": "Total fund based exposure with banks Rs. 570 lakhs"
    },
    {
-    "lender_or_type": "Banks (Non-Fund based exposure)",
+    "lender_or_type": "Banks - Non-Fund based exposure",
     "amount_cr": 4.2,
-    "note": "Total non-fund based exposure with banks Rs. 420.00 lakhs (Rs. 100.00 lakhs interchangeability between fund based and non-fund based)"
+    "note": "Total non-fund based exposure with banks Rs. 420 lakhs (Rs. 100 lakhs interchangeability between fund and non-fund based)"
    },
    {
-    "lender_or_type": "The Saraswat Co-operative Bank Limited (Covid Term Loan under ECLGS)",
+    "lender_or_type": "The Saraswat Co-operative Bank Limited - Covid Term Loan (ECLGS)",
     "amount_cr": 0.3269,
-    "note": "Availed Rs. 100.00 lakhs; Rs. 32.69 lakhs outstanding as on March 31, 2026 (Rs. 64.28 lakhs as on March 31, 2025)"
+    "note": "Availed Rs. 100 lakhs; Rs. 32.69 lakhs outstanding as on March 31, 2026 (Rs. 64.28 lakhs as on March 31, 2025)"
    },
    {
-    "lender_or_type": "Mr. K.G. Gupta, Managing Director (Unsecured loan)",
+    "lender_or_type": "Mr. K.G. Gupta (Managing Director) - Unsecured loan",
     "amount_cr": 2.0234,
-    "note": "Availed Rs. 300.00 lakhs in previous year for general business purpose and capital expansion; Rs. 202.34 lakhs outstanding as on March 31, 2026 (Rs. 296.47 lakhs as on March 31, 2025)"
+    "note": "Availed Rs. 300 lakhs in previous year for general business purpose and capital expansion; Rs. 202.34 lakhs outstanding as on March 31, 2026 (Rs. 296.47 lakhs as on March 31, 2025)"
    },
    {
-    "lender_or_type": "Mr. K.G. Gupta, Managing Director (Short-term loan for GSV repayment)",
+    "lender_or_type": "Mr. K.G. Gupta (Managing Director) - Short-term loan",
     "amount_cr": 0,
-    "note": "Short-term loan of Rs. 500.00 lakhs at 9.25% p.a. to repay GSV loan; settled immediately upon receipt of GSV liquidation proceeds"
+    "note": "Rs. 500 lakhs at 9.25% p.a. for GSV loan repayment; settled immediately upon receipt of GSV liquidation proceeds"
    },
    {
     "lender_or_type": "Banks",
-    "amount_cr": null,
-    "note": "Working capital limits in excess of Rs. 5 crores sanctioned on basis of security of current assets; quarterly returns filed with banks not in agreement with books of accounts."
+    "note": "Working capital limits in excess of Rs. 5 crores sanctioned on basis of security of current assets; quarterly returns/statements filed with banks not in agreement with books of accounts",
+    "amount_cr": null
    },
    {
     "lender_or_type": "short term borrowings",
@@ -1047,24 +1331,24 @@
     "note": "money raised by way of term loans during the year have been applied for the purpose for which they were raised. Refer Note 20 to the standalone financial statements."
    },
    {
-    "lender_or_type": "Bank - Term loan (Secured, GECL)",
-    "amount_cr": 0.33,
-    "note": "INR 100 lakhs term loan under Guaranteed Emergency Credit Line; repayable in 36 equal monthly installments after 24 months moratorium; secured by first charge over factory land & building, inventories, trade receivables and second charge on plant & machinery and other fixed assets"
+    "lender_or_type": "Bank - Term loan (GECL)",
+    "amount_cr": 0.3268,
+    "note": "Secured by first charge over Factory land & building, Inventories and Trade receivables and second charge on all Plant & machinery and other fixed assets. Repayable in 36 equal monthly installments after 24 months moratorium."
    },
    {
     "lender_or_type": "Managing Director - Unsecured loan",
-    "amount_cr": 2.02,
-    "note": "INR 300 lakhs at 11% p.a. with 6 months moratorium, then equal monthly installments over 3 years; additional INR 500 lakhs at 9.25% p.a. repayable immediately upon receipt of proceeds from voluntary liquidation of GSV Ophthalmics (fully repaid)"
+    "amount_cr": 2.0234,
+    "note": "INR 300 lakhs at 11% p.a. with 6 months moratorium, then equal monthly installments over 3 years. Additional INR 500 lakhs at 9.25% p.a. repaid upon GSV liquidation proceeds."
    },
    {
-    "lender_or_type": "GSV Ophthalmics Private Limited (Subsidiary) - Unsecured loan",
-    "amount_cr": 0.0,
-    "note": "INR 500 lakhs at 10.65% p.a. with 1 year moratorium, then equal monthly installments over 5 years; fully repaid before tenure end due to voluntary winding up of GSV"
+    "lender_or_type": "GSV Ophthalmics Private Limited - Unsecured loan",
+    "amount_cr": 0,
+    "note": "INR 500 lakhs at 10.65% p.a. with 1 year moratorium, repaid fully before tenure end due to GSV voluntary winding up."
    },
    {
-    "lender_or_type": "Bank - Cash credit facility (Secured)",
-    "amount_cr": 7.19,
-    "note": "Secured by hypothecation of entire present and future stocks of raw materials, finished goods, work in progress, consumable stores & spares, moulds, book debts, other current assets, mortgage of leasehold land, factory building, plant & machinery, all other fixed assets and personal guarantee of Directors"
+    "lender_or_type": "Bank - Cash credit facility",
+    "amount_cr": 7.1864,
+    "note": "Secured by hypothecation of stocks, book debts, current assets, mortgage of leasehold land, factory building, plant & machinery, all fixed assets and personal guarantee of Directors."
    },
    {
     "lender_or_type": "Short term Borrowings",
@@ -1082,29 +1366,40 @@
     "note": "Banks for quarterly returns/statements of current assets"
    },
    {
-    "lender_or_type": "Bank - Term loan (GECL)",
+    "lender_or_type": "Bank (Secured - GECL Term Loan)",
     "amount_cr": 0.3268,
-    "note": "Secured by first charge over factory land & building, inventories, trade receivables and second charge on plant & machinery"
+    "note": "INR 100.00 Lakhs term loan under Guaranteed Emergency Credit Line (GECL) repayable in 36 equal monthly installments after 24-month moratorium; secured by first charge over factory land & building, inventories, trade receivables and second charge on plant & machinery"
    },
    {
-    "lender_or_type": "Managing Director",
+    "lender_or_type": "Managing Director (Unsecured)",
     "amount_cr": 2.0233,
-    "note": "Unsecured loan at 11% p.a. and 9.25% p.a. (repaid)"
+    "note": "INR 300.00 Lakhs at 11% p.a. with 6-month moratorium, then equal monthly installments over 3 years"
    },
    {
-    "lender_or_type": "Shefali Chawla",
+    "lender_or_type": "Shefali Chawla (Unsecured)",
     "amount_cr": 2.1186,
-    "note": "Unsecured loan with moratorium extended to June 2026"
+    "note": "INR 33.02 lakhs availed in FY2026 with 6-month moratorium, then bi-monthly installments over 12 months; moratorium extended to June 2026"
    },
    {
-    "lender_or_type": "Bank - Cash credit facility",
+    "lender_or_type": "Bank (Cash Credit Facility)",
     "amount_cr": 7.1864,
-    "note": "Secured by hypothecation of stocks, book debts, mortgage of leasehold land, factory building, plant & machinery, and personal guarantee of directors"
+    "note": "Secured by hypothecation of stocks, book debts, current assets, mortgage of leasehold land, factory building, plant & machinery, and personal guarantee of directors"
+   },
+   {
+    "lender_or_type": "Key Management Personnel - K. G. Gupta",
+    "amount_cr": 2.0233,
+    "note": "Loan outstanding as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "State Bank of India / Saraswat Co-operative Bank Ltd.",
+    "amount_cr": 11.6551,
+    "note": "Borrowings as at March 31, 2026: On demand 718.64 lakhs, Less than 3 months 33.40 lakhs, 3 to 12 months 255.98 lakhs, 1 to 5 years 157.49 lakhs"
    }
   ],
+  "dividend_per_share": 0,
   "orders_or_contracts": [
    {
-    "statement": "Value of contracts on capital account remaining to be executed as at March 31, 2026 is INR 149.71 lakhs",
+    "statement": "Value of contracts on capital account remaining to be executed as at March 31, 2026 is INR 149.71 lakhs (March 31, 2025: INR 53.70 lakhs)",
     "value_cr": 1.4971
    }
   ]

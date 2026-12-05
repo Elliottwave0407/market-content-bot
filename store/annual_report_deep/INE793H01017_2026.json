@@ -6,42 +6,47 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 405982,
  "chunks": 11,
- "chunks_ok": 10,
+ "chunks_ok": 11,
+ "reread": 1,
  "facts": {
   "business": {
-   "description": "Nagarjuna Agri-Tech Limited is in the Quick Service Restaurant/Bakery Chain Industry.",
+   "description": "Nagarjuna Agri-Tech Limited is in the Quick Service Restaurant/Bakery Chain industry and is acquiring businesses in the same sector.",
    "value_chain_position": "manufacturer",
    "end_markets": [
     "Quick Service Restaurant",
     "Bakery Chain",
     "Food retail",
-    "Quick Service Restaurant (QSR)",
     "FMCG",
-    "Urban consumer food",
-    "Floriculture",
+    "FMCG consumers",
+    "Floriculture export/domestic markets",
     "Snacks & Confectionaries",
     "Frozen & Fruits goods"
    ],
    "products": [
     {
-     "name": "Bakery products (bread, cakes, pastries, chocolates, Swiss rolls, desserts)",
+     "name": "Bakery products",
      "share_of_revenue_pct": null,
-     "note": "Products of Kathleen Confectioners and Kathleen Food Private Limited"
+     "note": "Includes breads, desserts, cakes, pastries, chocolates, butterscotch Swiss roll"
+    },
+    {
+     "name": "Quick Service Restaurant (QSR) operations",
+     "share_of_revenue_pct": null,
+     "note": "94 stores (20 company-owned, 74 franchises) for Kathleen Confectionery"
     },
     {
      "name": "Artisanal bread, decadent pastries, custom cakes",
      "share_of_revenue_pct": null,
-     "note": "Products of Aarini Gourmet LLP"
+     "note": "Aarini Gourmet LLP product range"
     },
     {
      "name": "Roses (Floriculture)",
      "share_of_revenue_pct": null,
-     "note": "Previous core business"
+     "note": "Previous core business; company is transitioning away from this segment"
     },
     {
-     "name": "Namkeens, premium extruded snacks, bakery items, instant noodles",
+     "name": "Namkeens, premium extruded snacks, bakery items, instant noodles (FMCG)",
      "share_of_revenue_pct": null,
-     "note": "Planned FMCG product lines"
+     "note": "Planned new product lines for FMCG segment"
     },
     {
      "name": "Snacks & Confectionaries (Manufactured)",
@@ -52,20 +57,37 @@
      "name": "Frozen & Fruits goods (Traded)",
      "share_of_revenue_pct": null,
      "note": "Sale of Traded Goods: Rs 4,404.81 lakhs in FY2026"
+    },
+    {
+     "name": "Manufactured Goods (Snacks & Confectionaries)",
+     "share_of_revenue_pct": null,
+     "note": "Sale of Manufactured Goods: Rs 1,116.54 lakhs in FY2026"
+    },
+    {
+     "name": "Traded Goods (Frozen & Fruits)",
+     "share_of_revenue_pct": null,
+     "note": "Sale of Traded Goods: Rs 4,500.13 lakhs in FY2026"
     }
    ],
    "customers": [
     "Urban consumers",
-    "Retail customers across 94 stores (20 company-owned, 74 franchises) for Kathleen",
-    "Food delivery and quick commerce platform customers"
+    "Food delivery app customers"
    ],
    "geographies": [
     {
-     "name": "India (Kolkata-based for Kathleen; presence in India for Aarini Gourmet LLP)",
+     "name": "India",
      "share_pct": null
     },
     {
-     "name": "Domestic, Europe, Middle East",
+     "name": "Kolkata",
+     "share_pct": null
+    },
+    {
+     "name": "Domestic (India)",
+     "share_pct": null
+    },
+    {
+     "name": "International (Europe and Middle East)",
      "share_pct": null
     },
     {
@@ -82,14 +104,13 @@
     }
    ],
    "brands_or_certifications": [
-    "Kathleen Confectionery (40-year legacy brand)",
-    "Kathleen Food Private Limited",
-    "Aarini Gourmet LLP"
+    "Kathleen Confectionery",
+    "Aarini Gourmet"
    ],
    "plants": [
     {
-     "location": "Greenhouse facilities",
-     "capacity": ""
+     "location": "Not specified",
+     "capacity": "Greenhouse facilities for rose cultivation"
     }
    ],
    "raw_materials": [
@@ -110,7 +131,7 @@
     "value_cr": 10.11
    },
    {
-    "statement": "Acquisition of 60% stake in Aarini Gourmet LLP for a total consideration of Rs. 3,75,00,000/- (Rupees Three Crore Seventy Five Lakhs Only).",
+    "statement": "Acquisition of 60% stake in the business and control of Aarini Gourmet LLP for a total consideration of Rs. 3,75,00,000/- (Rupees Three Crore Seventy Five Lakhs Only).",
     "value_cr": 3.75
    }
   ],
@@ -123,22 +144,22 @@
    {
     "name": "Allenby Food & Beverages Private Limited",
     "holding_pct": 100,
-    "business": "Food and beverages (became wholly owned subsidiary w.e.f. 20.03.2026)"
+    "business": "Food & Beverages"
    },
    {
     "name": "ALLENBY FOOD & BEVERAGES PRIVATE LIMITED",
     "holding_pct": 100,
-    "business": "FMCG (implied from context)"
+    "business": "FMCG (implied from context of acquisition for FMCG expansion)"
    },
    {
     "name": "Kathleen Food Private Limited",
     "holding_pct": 100,
-    "business": ""
+    "business": "Not specified in this part"
    },
    {
     "name": "Allenby Food & Beverages Private Limited",
     "holding_pct": 100,
-    "business": ""
+    "business": "Not specified in this part"
    },
    {
     "name": "Allenby Food & Beverages Private Limited",
@@ -148,69 +169,65 @@
    {
     "name": "Allenby Food & Beverages Private Limited",
     "holding_pct": 100,
-    "business": "Food & Beverages"
+    "business": ""
+   },
+   {
+    "name": "Jinnur Investment Private Limited",
+    "holding_pct": 0,
+    "business": ""
    },
    {
     "name": "Allenby",
     "holding_pct": null,
-    "business": "Not specified in the provided text"
+    "business": ""
    }
   ],
   "auditor": {
-   "name": "Agarwal Khetan & Co, Chartered Accountants (Firm Regn No: 330054E)",
-   "opinion": "No qualifications, reservations or adverse remarks made by Statutory Auditors in the Auditor's report",
+   "name": "Ms. Agarwal Khetan & Co, Chartered Accountants (Firm Regn No: 330054E)",
+   "opinion": "No qualifications, reservations or adverse remarks",
    "qualifications_or_emphasis": [
     "Non-compliance with related party transaction provisions due to lack of information from the company.",
+    "The Auditors in their Report on the Annual Financial Statements of the Company have not made any qualifications and reservations.",
     "Audit trail not enabled at database level for accounting software"
    ],
    "key_audit_matters": [
     "Revenue Recognition",
     "Acquisition of Allenby Food & Beverages Private Limited through Share Swap",
-    "Business combination - acquisition of Allenby Food & Beverages Private Limited",
-    "Revenue recognition"
+    "Business combination - acquisition of Allenby Food & Beverages Private Limited: The Group acquired 100% of Allenby on 20 March 2026 through a share-swap and issued 2,12,86,020 equity shares at Rs 68 per share, with consideration of 14,474.49 lakh. The initial acquisition accounting and purchase price allocation are provisional, with provisional goodwill of 9,629.84 lakh.",
+    "Revenue recognition: Revenue recognition was considered significant because of the volume of sales transactions and the risk of inappropriate recognition or cut-off."
    ]
   },
   "governance": {
    "director_changes": [
     "Mr. Sumit Sengupta, Whole Time Director, cessation wef 31.07.2026",
-    "Mr. Rajesh Shaw appointed as Additional Director w.e.f. 03.06.2025",
-    "Ms. Kiran Pandey resigned as Additional Director w.e.f. 19.06.2025",
-    "Ms. Rachna Suman Shaw resigned as Managing Director w.e.f. 19.06.2025",
-    "Mr. Sumit Sengupta resigned as CFO w.e.f. 19.06.2025",
-    "Mr. Chandan Ghosh appointed as Additional Independent Director w.e.f. 27.06.2025",
-    "Mrs. Deepika Bhutra appointed as Company Secretary w.e.f. 27.06.2025",
-    "Mr. Rahul Gupta appointed as CFO w.e.f. 27.06.2025",
-    "Mr. Rajesh Shaw changed designation to Whole-time Director w.e.f. 28.07.2025",
-    "Mr. Sumit Sengupta changed designation to Managing Director w.e.f. 28.07.2025",
-    "Mr. Altab Uddin Kazi changed designation w.e.f. 28.07.2025",
-    "Mr. Chandan Ghosh changed designation to Independent Director w.e.f. 28.07.2025",
-    "Ms. Rachna Suman Shaw appointed as Additional Director w.e.f. 05.11.2025",
-    "Mr. Sumit Sengupta changed designation to Whole-time Director w.e.f. 22.12.2025",
-    "Ms. Rachna Suman Shaw changed designation to Managing Director w.e.f. 22.12.2025",
-    "Mr. Somenath Chatterjee appointed as Additional Independent Director w.e.f. 05.11.2025",
-    "Mr. Somenath Chatterjee changed designation to Independent Director w.e.f. 22.12.2025",
-    "Mr. Altab Uddin Kazi resigned as Independent Director w.e.f. 05.11.2025",
-    "Mr. Sumit Sengupta resigned as Whole-time Director w.e.f. 31.07.2026 (after financial year end)",
     "Mr. Rajesh Shaw appointed as Additional Director w.e.f 03.06.2025",
     "Ms. Kiran Pandey resigned as Additional Director w.e.f 19.06.2025",
     "Ms. Rachna Suman Shaw resigned as Managing Director w.e.f 19.06.2025",
     "Mr. Sumit Sengupta resigned as CFO w.e.f 19.06.2025",
     "Mr. Chandan Ghosh appointed as Additional Independent Director w.e.f 27.06.2025",
-    "Ms. Deepika Bhutra appointed as Company Secretary w.e.f 27.06.2025",
+    "Mrs. Deepika Bhutra appointed as Company Secretary w.e.f 27.06.2025",
     "Mr. Rahul Gupta appointed as CFO w.e.f 27.06.2025",
-    "Mr. Rajesh Shaw changed designation to Whole Time Director w.e.f 28.07.2025",
+    "Mr. Rajesh Shaw changed designation to Whole-time Director w.e.f 28.07.2025",
     "Mr. Sumit Sengupta changed designation to Managing Director w.e.f 28.07.2025",
     "Mr. Altab Uddin Kazi changed designation to Independent Director w.e.f 28.07.2025",
     "Mr. Chandan Ghosh changed designation to Independent Director w.e.f 28.07.2025",
     "Ms. Rachna Suman Shaw appointed as Additional Director w.e.f 05.11.2025",
-    "Mr. Sumit Sengupta changed designation to Whole Time Director w.e.f 22.12.2025",
+    "Mr. Sumit Sengupta changed designation to Whole-time Director w.e.f 22.12.2025",
     "Ms. Rachna Suman Shaw changed designation to Managing Director w.e.f 22.12.2025",
+    "Mr. Somenath Chatterjee appointed as Additional Independent Director w.e.f 05.11.2025",
+    "Mr. Somenath Chatterjee changed designation to Independent Director w.e.f 22.12.2025",
+    "Mr. Altab Uddin Kazi resigned as Independent Director w.e.f 05.11.2025",
+    "Mr. Sumit Sengupta resigned as Whole-time Director w.e.f 31.07.2026 (after financial year)",
+    "Ms. Deepika Bhutra appointed as Company Secretary w.e.f 27.06.2025",
+    "Mr. Rajesh Shaw changed designation to Whole Time Director w.e.f 28.07.2025",
+    "Mr. Sumit Sengupta changed designation to Whole Time Director w.e.f 22.12.2025",
     "Mr. Somenath Chattejee appointed as Additional Independent Director w.e.f 05.11.2025",
     "Mr. Somenath Chattejee changed designation to Independent Director w.e.f 22.12.2025",
-    "Mr. Altab Uddin Kazi resigned as Independent Director w.e.f 05.11.2025",
     "Mr. Sumit Sengupta resigned from the post of Whole Time Director w.e.f 31.07.2026",
-    "Mr. Rajesh Shaw and Mr. Chandan Ghosh appointed as additional Directors w.e.f. 27.06.2025, regularized as Whole Time Director and Director w.e.f. 28.07.2025",
-    "Ms. Rachna Suman Shaw and Mr. Somenath Chatterjee appointed as additional Directors w.e.f. 05.11.2025, regularized as Managing Director and Director w.e.f. 22.12.2025",
+    "Mr. Rajesh Shaw appointed as Additional Director w.e.f. 27.06.2025, regularized as Whole Time Director w.e.f. 28.07.2025",
+    "Mr. Chandan Ghosh appointed as Additional Director w.e.f. 27.06.2025, regularized as Director w.e.f. 28.07.2025",
+    "Ms. Rachna Suman Shaw appointed as Additional Director w.e.f. 05.11.2025, regularized as Managing Director w.e.f. 22.12.2025",
+    "Mr. Somenath Chatterjee appointed as Additional Director w.e.f. 05.11.2025, regularized as Director w.e.f. 22.12.2025",
     "Mr. Sumit Sengupta ceased to be Director w.e.f. 31.07.2026",
     "Mrs. Kiran Pandey resigned w.e.f. 19.06.2025",
     "Mr. Altab Uddin Kazi resigned w.e.f. 05.11.2025",
@@ -221,9 +238,20 @@
     "Mrs Rama Devi Numburi resigned as Director w.e.f. 16.01.2025",
     "Mr. Narasimha Raju Kosuri resigned as CFO w.e.f. 16.01.2025",
     "Mrs Chandni Vardani resigned as Company Secretary & Compliance Officer w.e.f. 16.01.2025",
-    "Ms. Sunita Goyal appointed w.e.f. 26.01.2025 and resigned w.e.f. 16.01.2025"
+    "Ms. Sunita Goyal appointed w.e.f. 26.01.2025 and resigned w.e.f. 16.01.2025",
+    "KVLN Raju - Managing Director (Resigned)",
+    "Mr. Mahender Reddy Nelavola - Director (Re-appointment as Independent Director w.e.f. 13.02.2024 and Resigned W.e.f. 16.01.2025)",
+    "Mr. Viswanadha Raju Namburi - Director & Managing Director (Resigned W.e.f. 16.01.2025)",
+    "Mr. Soma Raju Kallepalli - Director (Resigned W.e.f. 16.01.2025)",
+    "Mrs. Rama Devi Numburi - Director (Resigned W.e.f. 16.01.2025)",
+    "Mr. Narasimha Raju Kosuri - CFO (Resigned W.e.f. 16.01.2025)",
+    "Mrs. Chandni Vardani - Company Secretary & Compliance Officer (Resigned W.e.f. 16.01.2025)",
+    "Ms. Sunita Goyal - Company Secretary & Compliance Officer (Appointment W.e.f. 28.01.2025 & Resigned W.e.f. 16.01.2025)",
+    "Mr. Abhay Goenka - Director",
+    "Mr. Nimal Kumar Bhakat - Director",
+    "Mr. Sumit Sengupta - Director (w.e.f. 03-12-2024)"
    ],
-   "auditor_change": "M/s. Agarwal Khetan & Co. appointed as Statutory Auditors at AGM held on 27.09.2025 for five years till conclusion of 41st AGM in 2030",
+   "auditor_change": "M/s. Agarwal Khetan & Co. appointed as Statutory Auditors at AGM held on 27.09.2025 for 5 years till 2030",
    "promoter_holding_pct": 35.9,
    "top_shareholders": [
     {
@@ -284,7 +312,7 @@
     },
     {
      "name": "Mr. Sumit Sengupta",
-     "role": "Whole-time Director (resigned w.e.f. 31.07.2026)"
+     "role": "Whole-time Director"
     },
     {
      "name": "Mrs. Chanchal Kedia",
@@ -339,8 +367,20 @@
      "role": "Managing Director"
     },
     {
+     "name": "Mr. Chandan Ghosh",
+     "role": "Director"
+    },
+    {
+     "name": "Mr. Somenath Chatterjee",
+     "role": "Director"
+    },
+    {
      "name": "Ms. Deepika Bhutra",
      "role": "Company Secretary"
+    },
+    {
+     "name": "Mr. Sumit Sengupta",
+     "role": "Whole Time Director (ceased w.e.f. 31.07.2026)"
     },
     {
      "name": "Rajesh Shaw",
@@ -393,66 +433,66 @@
    ]
   },
   "other_notable": [
-   "AGM scheduled for 29th September 2026 at 04:00 PM through VC/OAVM.",
-   "Previous shareholder approval for acquisition of Kathleen Confectioners and Kathleen Food Private Limited obtained in AGM held on September 27, 2025; extensions granted via Board meetings up to ensuing AGM.",
-   "Board meeting on 11th August 2026 proposed further extension of time frame for completion of acquisitions till next AGM in 2027.",
-   "Registrar & Share Transfer Agent: XL Softech Private Limited.",
-   "Bankers: ICICI Bank, Axis Bank.",
-   "Secretarial Auditor: M/s. Mohit Vanawat & Associates, Practicing Company Secretary.",
-   "Scrutinizer for e-voting: S Mohit Vanawat, Proprietor of M/s Mohit Vanawat & Associates.",
-   "Authorised Share Capital increased from Rs. 10 Crores to Rs. 35 Crores during the year",
-   "Paid-up Share Capital increased from Rs. 9.37 Crores to Rs. 30.66 Crores due to share swap for acquisition of Allenby Food & Beverages Private Limited",
-   "Consolidation of accounts w.e.f. 20.03.2026 after Allenby became subsidiary",
+   "AGM scheduled for 29th September 2026 at 04:00 PM through VC/OAVM",
+   "Register of Members and Share Transfer Books closed from 23rd September 2026 to 29th September 2026",
+   "E-voting period: 26th September 2026 (9:00 AM) to 28th September 2026 (5:00 PM)",
+   "Cut-off date for e-voting: 22nd September 2026",
+   "Scrutinizer: S Mohit Vanawat, Proprietor of M/s Mohit Vanawat & Associates",
+   "Results of e-voting to be declared by 1st October 2026 by 05:00 PM",
+   "Previous shareholder approval for acquisition of Kathleen Confectioners and Kathleen Food Private Limited obtained in AGM held on September 27, 2025",
+   "Board meetings for extension of acquisition timeline held on September 30, 2025; December 30, 2025; January 31, 2026; March 31, 2026; May 29, 2026",
+   "Board meeting on 11th August 2026 proposed further extension till next AGM in 2027",
+   "Authorised Share Capital increased from Rs. 10 Crores to Rs. 35 Crores",
+   "Paid-up Share Capital increased from Rs. 9.37 Crores to Rs. 30.66 Crores through share swap for Allenby acquisition",
+   "Consolidation of accounts w.e.f 20.03.2026 after Allenby became subsidiary",
    "Board met 13 times during FY 2025-26",
-   "No CSR activities required as Company does not meet threshold criteria",
+   "No CSR activities required as company does not meet threshold criteria",
    "No deposits accepted during the year",
-   "Internal Auditor: Mr. O P Banka",
-   "Secretarial Auditor: CS Mohit Vanawat (M/s Mohit Vanawat & Associates)",
-   "Website: www.nagarjunaagritech.com",
+   "No loans, guarantees or investments under Section 186 during the year",
+   "No frauds reported by auditors",
+   "No proceedings under Insolvency and Bankruptcy Code 2016",
+   "No one-time settlement with banks/financial institutions",
+   "No credit rating obtained",
    "Listed on BSE Ltd.",
-   "Valuation for Aarini Gourmet LLP by Mr. Anurag Singal, IBBI Registered Valuer (Reg. No. IBBI/RV/06/2022/14679) dated November 21, 2025",
-   "Kathleen Confectioners turnover: FY24 Rs. 12.10 Cr, FY23 Rs. 13.17 Cr, FY22 Rs. 9.88 Cr",
-   "Kathleen Food Private Limited turnover: FY24 Rs. 47.32 Lacs, FY23 Rs. 46.56 Lacs, FY22 Rs. 44.67 Lacs",
-   "Aarini Gourmet LLP turnover: FY25 Rs. 331.38 Lacs, FY24 Rs. 283.63 Lacs, FY23 Rs. 10.77 Lacs; Net Profit FY25: Rs. 7.14 Lacs",
-   "Shareholders approved acquisition of M/s. Kathleen Confectioners (partnership firm) and 100% investment in M/s. Kathleen Food Private Limited at AGM on 27.09.2025; acquisition/investment yet to be completed.",
+   "Website: www.nagarjunaagritech.com",
+   "Shareholders approved acquisition of M/s. Kathleen Confectioners (partnership firm) and 100% investment in M/s. Kathleen Food Private Limited (to become WOS) at AGM on 27.09.2025; acquisition/investment yet to be completed.",
    "Shareholders approved acquisition of M/s. Rafflesia Confectionary (sole proprietorship) and 60% stake in Aarinii Gourmet LLP; acquisitions yet to be completed.",
    "Allenby Food & Beverages Private Limited became a wholly owned subsidiary via preferential share swap; reporting period for subsidiary starts 27.05.2026.",
    "Secretarial Audit conducted by Mohit Vanawat & Associates for FY 2025-26.",
-   "Secretarial Compliance Report issued under Regulation 24A of SEBI LODR for FY ended 31.03.2026.",
+   "Secretarial Compliance Report under Regulation 24A for FY ended 31.03.2026.",
    "Certificate of Non-Disqualification of Directors issued for FY ended 31.03.2026.",
-   "Audit Committee met 7 times, Nomination and Remuneration Committee met 5 times, Stakeholders Relationship Committee met 1 time",
+   "Company CIN: L10790TG1987PLC007981, BSE Scrip Code: 531832.",
+   "Registered Office: 15-113 WeWork Raheja Mindspace, 13 Flr, Building No. 9, TSIIC, Software Units Layout, Madhapur, Hyderabad, Shaikpet, Telangana, India, 500081.",
+   "Audit Committee met 7 times during FY 2025-26",
+   "Nomination and Remuneration Committee met 5 times during FY 2025-26",
+   "Stakeholders Relationship Committee met 1 time during FY 2025-26",
    "Independent Directors meeting held on 20.03.2026",
-   "Total audit fee paid to statutory auditor on consolidated basis: Rs. 12.08 Lakh",
-   "No material related party transactions during FY 2025-26",
+   "Total Audit Fee paid to statutory auditor (consolidated basis): Rs. 12.08 Lakh",
+   "No materially significant related party transactions during FY 2025-26",
    "Company complied with all mandatory requirements of SEBI LODR Regulations",
-   "96.03% shares dematerialized as on 31.03.2026",
+   "No complaints under Sexual Harassment of Women at Workplace Act during FY 2025-26",
+   "96.03% of total listed shares dematerialized as on 31.03.2026",
    "Preferential allotment through swap of shares with Allenby Food & Beverages Private Limited in March 2026",
-   "No complaints under Sexual Harassment of Women at Workplace Act",
-   "Certificate from Practicing Company Secretary confirming no director debarred/disqualified",
+   "Certificate from Practicing Company Secretary confirming no director is debarred/disqualified",
    "Board accepted all recommendations of Audit and Nomination & Remuneration Committees",
-   "Internal Auditor reports directly to Audit Committee",
-   "Financial statements prepared under IND AS with no deviations",
-   "Green initiative: documents sent electronically to shareholders with registered email",
-   "Preferential allotment of 2,12,86,020 equity shares at Rs 68 per share for consideration other than cash towards acquisition of Allenby Food & Beverages Private Limited",
-   "Aggregate consideration amounted to approximately Rs 144.74 crore",
-   "Company has not incurred cash losses during the financial year and immediately preceding financial year",
-   "No fraud noticed or reported during the year",
-   "No whistle-blower complaints received",
-   "CSR provisions not applicable",
-   "Internal audit system commensurate with size and nature of business",
-   "Acquisition of Allenby Food & Beverages Private Limited on 20 March 2026 through share-swap arrangement",
-   "Equity shares issued as consideration for acquisition of subsidiary",
-   "Standalone Financial Statements authorised for issue by Board of Directors on 29 May 2026",
-   "Company CIN: L10790TG1987PLC007981",
-   "Operating cycle determined as twelve months",
-   "Financial statements presented in Indian Rupees rounded off to nearest lakh",
-   "Equity shares increased from 93,69,100 to 3,06,55,120 due to preferential allotment of 2,12,86,020 shares at Rs 68/share (face value Rs 10) for acquisition of Allenby Food & Beverages Pvt Ltd via share swap",
-   "Securities premium increased by Rs 12,345.89 lakhs due to preferential issue",
-   "Investment in Allenby Food & Beverages Pvt Ltd: 2,12,86,020 equity shares at cost of Rs 14,474.49 lakhs",
-   "Capital contribution of Rs 2,000.00 lakhs in Aarini Gourmet LLP",
-   "No CSR spending required in FY2026",
-   "Current Ratio declined from 12.90x to 2.03x (-84.22%) due to higher current liabilities, particularly trade payables",
-   "Debt-Equity Ratio increased from 0.03x to 0.10x (189.39%) due to additional borrowings"
+   "Company adopted discretionary requirement of Internal Auditor reporting to Audit Committee",
+   "Financial statements prepared as per IND AS",
+   "AGM held on 27.09.2025 through VC/OAVM",
+   "Next AGM scheduled for 29.09.2026 through VC/OAVM",
+   "Book closure: 23.09.2026 to 29.09.2026",
+   "Listed on BSE Limited (Stock Code: NAGTECH / 531832)",
+   "CIN: L10790TG1987PLC007981",
+   "ISIN: INE793H01017",
+   "Registrar & Share Transfer Agent: XL Softech Systems Ltd",
+   "Registered Office: Room No. 15-113, WeWork Raheja Mindspace, 13th Floor, Building No. 9, TSIIC, Software Units Layout, Madhapur, Telangana - 500081",
+   "Communication Address: Room A-7, 13th Floor, Chatterjee International Center, 33A Chowringhee Road, Kolkata, West Bengal - 700071",
+   "Website: https://nagarjunaagritech.com/",
+   "No debt instruments, GDRs, ADRs, warrants or convertible instruments",
+   "No commodity price risk or foreign exchange risk hedging activities",
+   "Whistle Blower Policy / Vigil Mechanism in place",
+   "Code of Conduct for Board and Senior Management affirmed",
+   "Preferential allotment of 2,12,86,020 equity shares at Rs 68 per share (face value Rs 10) for consideration other than cash towards acquisition of Allenby Food & Beverages Private Limited; aggregate consideration approx Rs 144.74 crore",
+   "Revenue from operations for the year amounted to Rs 5,160.99 lakhs (Previous Year: Rs 0.61 lakh); Company commenced substantial commercial operations under new management"
   ],
   "outlook": [
    {
@@ -460,28 +500,32 @@
     "period": "FY 2026-27"
    },
    {
-    "statement": "Acquisition of Kathleen Confectionery presents a strategic opportunity to diversify consumer offerings and expand into high-growth urban FMCG segment; modernizing operations, enhancing product innovation, and leveraging digital sales and food delivery partnerships to drive long-term profitability.",
-    "period": "On or before 30 September 2027"
+    "statement": "By modernizing Kathleen's operations, enhancing product innovation, and leveraging digital sales and food delivery partnerships with quick commerce and food delivery apps, this acquisition will provide Nagarjuna with a scalable business model, strengthen its foothold in the food retail industry, and drive long-term profitability.",
+    "period": "Long-term"
    },
    {
-    "statement": "Acquisition of Aarini Gourmet LLP will help widen variety range in FMCG industry, strengthen foothold in food retail industry, and drive long-term profitability by creating a niche in the market.",
-    "period": "On or before 30 September 2027"
+    "statement": "The object of company is to acquire Aarini Gourmet LLP whose business is involved in bakery and confectionery business and is also known for their artisanal bread, decadent pastries, and custom cakes which will help the Company to widen the variety range in FMCG industry which will help the company to strengthen its foothold in the food retail industry, and drive long-term profitability.",
+    "period": "Long-term"
    },
    {
     "statement": "India's FMCG sector is expected to record a slight revenue increase of 100 to 200 basis points, bringing growth to 6 to 8% in FY26, supported by stable rural demand and a revival in urban markets.",
     "period": "FY26"
+   },
+   {
+    "statement": "Household FMCG spending in India rose 8% to Rs. 17,792 crore (US$ 2.07 billion) by April 2025 and is expected to increase further to around Rs. 20,000 crore (US$ 2.27 billion) by the end of 2025.",
+    "period": "2025"
    }
   ],
   "capex_plans": [
    {
-    "item": "Investment in Kathleen Confectioners and Kathleen Food Private Limited acquisition",
+    "item": "Acquisition of Kathleen Confectioners and Kathleen Food Private Limited",
     "amount_cr": 15,
-    "timeline": "On or before 30 September 2027, in one or more tranches"
+    "timeline": "On or before 30 September 2027"
    },
    {
-    "item": "Investment in Aarini Gourmet LLP acquisition (60% stake)",
+    "item": "Acquisition of Aarini Gourmet LLP (60% stake)",
     "amount_cr": 3.75,
-    "timeline": "On or before 30 September 2027, in one or more tranches"
+    "timeline": "On or before 30 September 2027"
    }
   ],
   "risks": [
@@ -495,15 +539,16 @@
    "Stiff Rivalry: Intense competition from local upstarts and private labels forces heavy ad spending.",
    "Tighter Laws: Strict rules on plastic waste, labeling, and food safety raise compliance costs.",
    "Inflation Slumps: Economic dips cause shoppers to cut back on non-essential packaged goods.",
-   "Trade Receivables turnover ratio continues to require monitoring as average credit period remains relatively high",
-   "Working capital attributable to commencement and expansion of business"
+   "Climatic and economic conditions affecting demand and supply, price conditions in domestic and overseas markets, changes in Government regulations, tax laws, any epidemic or pandemic and natural calamities.",
+   "Trade Receivables turnover ratio: average credit period remains relatively high, receivable collection cycle continues to require monitoring",
+   "Working capital: net capital turnover ratio declined significantly as previous year's ratio was not comparable due to negligible operating revenue"
+  ],
+  "litigation": [
+   "No order, whether significant and/or material has been passed by any regulators, courts, tribunals impacting the going concern status and Company's operations in future",
+   "No pending litigations which would impact financial position",
+   "The Group has disclosed the impact of pending litigations on its financial position in its Consolidated Financial Statements, as applicable."
   ],
   "related_party": [
-   {
-    "party": "Not specified in detail",
-    "nature": "All related party transactions were on Arm's length basis and in the ordinary course of business; details mentioned in Form AOC-2 annexed as Annexure IV",
-    "amount_cr": null
-   },
    {
     "party": "Andri Agro Foods Private Limited",
     "nature": "Sale of Traded Goods",
@@ -516,7 +561,7 @@
    },
    {
     "party": "Allenby Food & Beverages Private Limited",
-    "nature": "Premises and Building for factory operations; usage of Machineries and tools; Short Term Loan",
+    "nature": "Premises and Building for factory operations; Usage of Machineries and tools; Short Term Loan",
     "amount_cr": 1.6209
    },
    {
@@ -541,7 +586,7 @@
    },
    {
     "party": "Related Parties",
-    "nature": "Loans repayable on demand outstanding",
+    "nature": "Loans granted (repayable on demand, interest-free)",
     "amount_cr": 3.3749
    },
    {
@@ -586,8 +631,198 @@
    },
    {
     "party": "Related Parties",
-    "nature": "Loans or advances (repayable on demand or without specifying any terms or period of repayment)",
+    "nature": "Loans or advances (repayable on demand or without specifying any terms or period of repayment) to specified persons",
     "amount_cr": 3.3749
+   },
+   {
+    "party": "Darsh Advisory Private Limited",
+    "nature": "Loan to related party",
+    "amount_cr": 5.04
+   },
+   {
+    "party": "Ayushmati Logitech Pvt Ltd",
+    "nature": "Loan to related party",
+    "amount_cr": 12.5
+   },
+   {
+    "party": "Yaduka Agrotech Pvt Ltd",
+    "nature": "Loan to related party",
+    "amount_cr": 0.98
+   },
+   {
+    "party": "Darsh Creative Private Limited",
+    "nature": "Loan to related party",
+    "amount_cr": 9.58
+   },
+   {
+    "party": "Andri Agro Foods Private Limited",
+    "nature": "Sale of Traded Goods",
+    "amount_cr": 8.1841
+   },
+   {
+    "party": "Darsh Advisory Private Limited",
+    "nature": "Loan Given",
+    "amount_cr": 20.3665
+   },
+   {
+    "party": "Darsh Advisory Private Limited",
+    "nature": "Loan Taken",
+    "amount_cr": 17.8702
+   },
+   {
+    "party": "Darsh Creative Private Limited",
+    "nature": "Loan Given",
+    "amount_cr": 10.8624
+   },
+   {
+    "party": "Darsh Creative Private Limited",
+    "nature": "Loan Repaid",
+    "amount_cr": 1.2803
+   },
+   {
+    "party": "Darsh Creative Private Limited",
+    "nature": "Re-imbursement of Expenses",
+    "amount_cr": 0.168
+   },
+   {
+    "party": "Darsh Creative Private Limited",
+    "nature": "Rent Exp",
+    "amount_cr": 0.05
+   },
+   {
+    "party": "Darsh Creative Private Limited",
+    "nature": "Parking Exp",
+    "amount_cr": 0.034
+   },
+   {
+    "party": "Darsh Creative Private Limited",
+    "nature": "Computer Purchase",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Annapurna Swadisht Limited",
+    "nature": "Loan Taken",
+    "amount_cr": 0.15
+   },
+   {
+    "party": "Annapurna Swadisht Limited",
+    "nature": "Loan Given",
+    "amount_cr": 0.15
+   },
+   {
+    "party": "Annapurna Swadisht Limited",
+    "nature": "Purchase (Excl. GST)",
+    "amount_cr": 0.1528
+   },
+   {
+    "party": "Annapurna Swadisht Limited",
+    "nature": "Sale (Excl. GST)",
+    "amount_cr": 0.0065
+   },
+   {
+    "party": "Ayushmati Logitech Pvt Ltd",
+    "nature": "Sale of Goods",
+    "amount_cr": 0
+   },
+   {
+    "party": "Ayushmati Logitech Pvt Ltd",
+    "nature": "Advance From Customer",
+    "amount_cr": 0.5
+   },
+   {
+    "party": "Ayushmati Logitech Pvt Ltd",
+    "nature": "Loans and Advances Given Repaid",
+    "amount_cr": 1.97
+   },
+   {
+    "party": "Ayushmati Logitech Pvt Ltd",
+    "nature": "Loans and Advances Given",
+    "amount_cr": 74.873
+   },
+   {
+    "party": "Nirmit Concrete Infra Pvt Ltd",
+    "nature": "Advance given against Capital Goods",
+    "amount_cr": 0
+   },
+   {
+    "party": "Nirmit Concrete Infra Pvt Ltd",
+    "nature": "Rent Exp",
+    "amount_cr": 0.2198
+   },
+   {
+    "party": "Yaduka Agrotech Ltd",
+    "nature": "Short Term Borrowing Received",
+    "amount_cr": 3.22
+   },
+   {
+    "party": "Yaduka Agrotech Ltd",
+    "nature": "Short Term Borrowing Repaid",
+    "amount_cr": 6.2069
+   },
+   {
+    "party": "Managing Director",
+    "nature": "Reimbursement of Exp.",
+    "amount_cr": 0
+   },
+   {
+    "party": "Rachna Suman Shaw",
+    "nature": "Director Remuneration",
+    "amount_cr": 0.0239
+   },
+   {
+    "party": "Rajesh Shaw",
+    "nature": "Director Remuneration",
+    "amount_cr": 0.34
+   },
+   {
+    "party": "Sumit Sengupta",
+    "nature": "Director Remuneration",
+    "amount_cr": 0.02
+   },
+   {
+    "party": "Somenath Chatterjee",
+    "nature": "Director Remuneration",
+    "amount_cr": 0.0075
+   },
+   {
+    "party": "Chandan Ghosh",
+    "nature": "Director Remuneration",
+    "amount_cr": 0.0225
+   },
+   {
+    "party": "Chanchal Kedia",
+    "nature": "Director Remuneration",
+    "amount_cr": 0.0285
+   },
+   {
+    "party": "Kiran Pandey",
+    "nature": "Director Remuneration",
+    "amount_cr": 0.006
+   },
+   {
+    "party": "Altab Uddin Kazi",
+    "nature": "Director Remuneration",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Sumit Sengupta",
+    "nature": "Re-imbursement of Expenses",
+    "amount_cr": 0.1354
+   },
+   {
+    "party": "Sumit Sengupta",
+    "nature": "Salary Adv",
+    "amount_cr": 0.1
+   },
+   {
+    "party": "Abhay Goenka",
+    "nature": "Loan & Advances Given",
+    "amount_cr": 0
+   },
+   {
+    "party": "Abhay Goenka",
+    "nature": "Loan & Advances Repayment Received",
+    "amount_cr": 0.04
    },
    {
     "party": "Related Parties",
@@ -595,17 +830,16 @@
     "amount_cr": 337.49
    }
   ],
-  "litigation": [
-   "No order, whether significant and/or material has been passed by any regulators, courts, tribunals impacting the going concern status and Company's operations in future",
-   "No pending litigations which would impact financial position",
-   "The Group has disclosed the impact of pending litigations on its financial position in its Consolidated Financial Statements, as applicable",
-   "The Group has not been declared wilful defaulter by any bank or financial institution or any government or any government authority during the current year and previous financial year."
-  ],
   "borrowings": [
    {
-    "lender_or_type": "Banks/financial institutions",
+    "lender_or_type": "Banks/Financial Institutions (working capital limits secured by current assets)",
     "amount_cr": null,
-    "note": "Working capital limit loans in excess of five crore rupees sanctioned on basis of security of current assets"
+    "note": "Monthly stock statements filed with banks are in agreement with books of account"
+   },
+   {
+    "lender_or_type": "Term loans",
+    "amount_cr": null,
+    "note": "Applied for the purposes for which they were obtained; no default in repayment of principal or interest"
    },
    {
     "lender_or_type": "Non-current borrowings",
@@ -613,24 +847,119 @@
     "note": "As per Balance Sheet as at 31 March 2026"
    },
    {
+    "lender_or_type": "short term borrowings",
+    "amount_cr": 5.0,
+    "note": "Current borrowings as at 31 March 2026: Rs 499.99 lakhs"
+   },
+   {
+    "lender_or_type": "long term borrowings",
+    "amount_cr": 9.88,
+    "note": "Proceeds from long term borrowings during FY2026: Rs 988.16 lakhs"
+   },
+   {
     "lender_or_type": "RDB Infrastructure and Power Limited",
     "amount_cr": 9.8816,
-    "note": "Loan of Rs 988.00 lakhs at 10% interest, secured against personal immovable property of promoter at 51/1, Manik Bandopadhyay Sarani, Kolkata 700040, repayable on demand after 12 months"
+    "note": "Secured loan at 10% interest, repayable on demand after 12 months, secured against personal immovable property of promoter at 51/1, Manik Bandopadhyay Sarani, Kolkata 700040"
    },
    {
     "lender_or_type": "Axis Bank Ltd - Cash Credit",
     "amount_cr": 4.9999,
-    "note": "Primary Security: Hypothecation of entire current assets; Collateral: Residential flats owned by Biswanath Bhattacharya, Personal Guarantees from Rachna Suman Shaw, Rajesh Shaw, Sumit Sengupta & Biswanath Bhattacharya, Corporate Guarantee from Allenby Food & Beverages Pvt Ltd"
+    "note": "Secured by hypothecation of entire current assets (exclusive charge), collateral security of residential flats owned by Biswanath Bhattacharya, personal guarantees from Rachna Suman Shaw, Rajesh Shaw, Sumit Sengupta & Biswanath Bhattacharya, corporate guarantee from Allenby Food & Beverages Pvt Ltd"
+   },
+   {
+    "lender_or_type": "Unsecured - From Others",
+    "amount_cr": 0.2424,
+    "note": "Previous year balance"
    },
    {
     "lender_or_type": "Long term borrowings",
     "amount_cr": 38.2814,
-    "note": "Proceeds from long term borrowings"
+    "note": "Proceeds from long term borrowings during the year"
    },
    {
     "lender_or_type": "Short term borrowings",
-    "amount_cr": 50.5361,
-    "note": "Proceeds from short term borrowings"
+    "amount_cr": 50.2937,
+    "note": "Proceeds from short term borrowings during the year"
+   },
+   {
+    "lender_or_type": "ICICI Bank Ltd - Term Loan (Auto)",
+    "amount_cr": 0.24,
+    "note": "Secured, Non-current"
+   },
+   {
+    "lender_or_type": "ICICI Bank Ltd - Term Loan (Loan against Property)",
+    "amount_cr": 1.75,
+    "note": "Secured, Non-current"
+   },
+   {
+    "lender_or_type": "Axis Bank Ltd - Term Loan (Loan against Property)",
+    "amount_cr": 9.48,
+    "note": "Secured, Non-current"
+   },
+   {
+    "lender_or_type": "Axis Bank Ltd - Term Loan (Lease Rental Discounting)",
+    "amount_cr": 11.71,
+    "note": "Secured, Non-current"
+   },
+   {
+    "lender_or_type": "From Body Corporates (Secured)",
+    "amount_cr": 9.88,
+    "note": "Non-current"
+   },
+   {
+    "lender_or_type": "ICICI Bank Ltd (Unsecured)",
+    "amount_cr": 0.48,
+    "note": "Non-current"
+   },
+   {
+    "lender_or_type": "Aditya Birla Capital Ltd",
+    "amount_cr": 0.39,
+    "note": "Unsecured, from NBFC, Non-current"
+   },
+   {
+    "lender_or_type": "Clix Capital Services Pvt Ltd",
+    "amount_cr": 0.25,
+    "note": "Unsecured, from NBFC, Non-current"
+   },
+   {
+    "lender_or_type": "Tata Capital Ltd",
+    "amount_cr": 0.39,
+    "note": "Unsecured, from NBFC, Non-current"
+   },
+   {
+    "lender_or_type": "Andri Agro Foods Pvt Ltd",
+    "amount_cr": 3.0,
+    "note": "Unsecured, from Body Corporates, Non-current"
+   },
+   {
+    "lender_or_type": "Madhur Confectioners Pvt Ltd",
+    "amount_cr": 2.0,
+    "note": "Unsecured, from Body Corporates, Non-current"
+   },
+   {
+    "lender_or_type": "Millenium Exim Pvt Ltd",
+    "amount_cr": 0.15,
+    "note": "Unsecured, from Body Corporates, Non-current"
+   },
+   {
+    "lender_or_type": "Cash Credit From Axis Bank Ltd",
+    "amount_cr": 5.0,
+    "note": "Secured, Current"
+   },
+   {
+    "lender_or_type": "Overdraft Facility From HDFC Bank Ltd",
+    "amount_cr": 33.54,
+    "note": "Secured, Current"
+   },
+   {
+    "lender_or_type": "Cash Credit From ICICI Bank Ltd",
+    "amount_cr": 12.0,
+    "note": "Secured, Current"
+   },
+   {
+    "lender_or_type": "Unsecured-From Others",
+    "amount_cr": 0.24,
+    "note": "Current"
    }
   ],
   "contingent_liabilities": [

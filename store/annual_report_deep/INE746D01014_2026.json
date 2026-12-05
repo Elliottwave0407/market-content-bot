@@ -6,10 +6,12 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 401955,
  "chunks": 11,
- "chunks_ok": 10,
+ "chunks_ok": 11,
+ "reread": 1,
  "facts": {
   "business": {
-   "description": "Pioneer Investcorp Limited is a listed company. The provided text does not state its business activities, products, customers, geographies, plants, raw materials, competitors, value chain position, end markets, or brands/certifications.",
+   "description": "Pioneer Investcorp Limited is a listed company engaged in investment activities. The company is registered as a Non-Banking Financial Company (NBFC) with CIN L65990MH1984PLC031909.",
+   "value_chain_position": "other",
    "products": [
     {
      "name": "Investment Banking (Debt and Equity)",
@@ -47,14 +49,14 @@
      "note": "Recognized point in time"
     },
     {
+     "name": "Interest Income",
+     "share_of_revenue_pct": null,
+     "note": "Recognized using Effective Interest Rate (EIR) method"
+    },
+    {
      "name": "Trading in Securities",
      "share_of_revenue_pct": null,
      "note": "Reported as separate line item in revenue"
-    },
-    {
-     "name": "Interest Income",
-     "share_of_revenue_pct": null,
-     "note": "Recognized using Effective Interest Rate method"
     },
     {
      "name": "Rental Income",
@@ -67,50 +69,78 @@
      "note": "Gross amount Rs 7,374.38 lakh as at 31.03.2026"
     },
     {
-     "name": "Investments in Subsidiaries & Associates",
+     "name": "Trade Receivables",
      "share_of_revenue_pct": null,
-     "note": "Carried at cost; total Rs 5,838.60 lakh as at 31.03.2026"
+     "note": "Considered good unsecured Rs 5,660.25 lakh as at 31.03.2026"
     },
     {
-     "name": "Shares / Securities / Bonds (Inventories)",
+     "name": "Investments in Subsidiaries & Associates",
      "share_of_revenue_pct": null,
-     "note": "Valued at Rs 300.15 lakh as at 31.03.2026"
+     "note": "Equity and preference shares at cost/amortised cost totalling Rs 5,838.60 lakh as at 31.03.2026"
+    },
+    {
+     "name": "Inventories - Shares/Securities/Bonds",
+     "share_of_revenue_pct": null,
+     "note": "Rs 300.15 lakh as at 31.03.2026"
+    },
+    {
+     "name": "Investment Banking and Advisory Fees",
+     "share_of_revenue_pct": null,
+     "note": "Revenue of Rs 3,014.26 lakhs in FY2026"
+    },
+    {
+     "name": "Trading in Securities (Arbitrage)",
+     "share_of_revenue_pct": null,
+     "note": "Income of Rs 419.17 lakhs in FY2026"
+    },
+    {
+     "name": "Fee Income",
+     "share_of_revenue_pct": null,
+     "note": "Revenue from operations includes Fee Income of Rs 3,431.17 lakhs for FY2026"
+    },
+    {
+     "name": "Income from Trading in Securities",
+     "share_of_revenue_pct": null,
+     "note": "Revenue from operations includes Income from Trading in Securities of Rs 1,258.09 lakhs for FY2026"
     },
     {
      "name": "Net gain on fair value changes",
      "share_of_revenue_pct": null,
-     "note": "Unrealised gain/loss on FVTPL financial assets; realised gain/loss on sale of FVTPL and FVTOCI instruments"
+     "note": "Revenue from operations includes Net gain on fair value changes of Rs (17.45) lakhs for FY2026"
     },
     {
      "name": "Dividend Income",
      "share_of_revenue_pct": null,
-     "note": "Recognised when right to receive payment is established, probable economic benefits flow, and amount can be measured reliably"
-    },
-    {
-     "name": "Investment Banking and Advisory Fees",
-     "share_of_revenue_pct": 93.8,
-     "note": "Revenue of Rs 3,217.67 lakhs in FY2026"
+     "note": "Recognised when right to receive payment is established, probable economic benefits flow, and amount measurable reliably"
     },
     {
      "name": "Brokerage Income",
-     "share_of_revenue_pct": 6.1,
+     "share_of_revenue_pct": null,
      "note": "Revenue of Rs 209.91 lakhs in FY2026"
     },
     {
      "name": "Depository Services",
-     "share_of_revenue_pct": 0.1,
+     "share_of_revenue_pct": null,
      "note": "Revenue of Rs 3.59 lakhs in FY2026"
     }
    ],
-   "value_chain_position": "service",
    "brands_or_certifications": [
-    "SEBI Registered Merchant Banker",
-    "SEBI Registered Stock Broker",
+    "Registered Merchant Banker",
     "SEBI Registered Category I Merchant Banker"
+   ],
+   "customers": [
+    "Subsidiaries",
+    "Inter-corporate borrowers",
+    "Trade receivable counterparties",
+    "Non related party"
    ],
    "geographies": [
     {
      "name": "India",
+     "share_pct": null
+    },
+    {
+     "name": "Outside India",
      "share_pct": null
     },
     {
@@ -119,27 +149,23 @@
     }
    ],
    "end_markets": [
-    "financial services",
-    "investment management",
-    "wealth management",
-    "insurance broking"
-   ],
-   "customers": [
-    "Non related party"
+    "Financial services",
+    "Investment management",
+    "Securities trading"
    ]
   },
   "auditor": {
    "name": "M/s. Jayesh Dadia & Associates LLP",
    "opinion": "The Auditors' Report for financial year 2025-26 does not contain any qualification, reservation, or adverse remark. The Secretarial Audit Report does not contain any qualification, reservation, adverse remark, or disclaimer.",
    "key_audit_matters": [
-    "Adoption of IND-AS 116, 'Leases' - Company has taken various premises on leases with different contract terms; involves significant judgement & estimates including determination of discount rates.",
-    "Adoption of IND-AS 116, \"Leases\" - The Group has adopted IND AS 116 Leases. The application of this accounting standard is an area of focus since the company has taken various premises on leases with different contract terms. Ind-AS 116 introduces a new lease accounting model, wherein a lessee is required to recognize a right-of-use (RoU) asset and a lease liability arising from a lease on the balance sheet. Adoption involves significant judgement & estimates including determination of the discount rates."
+    "Adoption of IND-AS 116, 'Leases' - The Company has adopted IND AS 116 Leases. The application of this accounting standard is an area of focus since the company has taken various premises on leases with different contract terms. Adoption involves significant judgement & estimates including determination of discount rates.",
+    "Adoption of IND-AS 116, \"Leases\" - significant judgement & estimates including determination of discount rates"
    ],
    "qualifications_or_emphasis": [
     "Internal financial controls need to be formally documented in view of the size of the company and nature of its business and regulatory requirements",
-    "Unaudited standalone financial statements of one associate reflecting Group's share of profit after tax of Rs. 467.69 Lakhs for year ended March 31, 2026, furnished by Management; opinion not modified in respect of this matter.",
-    "Internal financial controls over financial reporting need to be formally documented in view of the size of the Holding company and nature of its business and regulatory requirements.",
-    "Unfavourable remarks under CARO 2020 for Holding Company (Clauses iii(a), iii(f), vii(a), vii(b)) and subsidiaries (PINC Finserve - Clause xvii; Pioneer Fundinvest - Clause xx(a); Pioneer Investment Advisory - Clauses iii(a), xvi(a), xvii; Pioneer Money Management - Clauses iii(a), iii(f); Pioneer Wealth Management - Clause xvii; E Ally Securities - Clauses iii(a), iii(f), xvii; Infinity.Com Financial Securities - Clause vii(a))."
+    "Unaudited standalone financial statements of one associate included in consolidation, reflecting Group's share of profit after tax of Rs. 467.69 Lakhs for year ended March 31, 2026",
+    "Internal financial controls need to be formally documented in view of size of Holding company and nature of its business and regulatory requirements",
+    "Unfavourable remarks in CARO reports for Holding Company (Clauses iii(a), iii(f), vii(a), vii(b)) and all subsidiaries"
    ]
   },
   "governance": {
@@ -147,16 +173,17 @@
     "Mr. A. T. Krishnakumar appointed as Non-Executive Independent Director w.e.f. 20.06.2025",
     "Ms. Saraswathy Sadasivan appointed as Non-Executive Director w.e.f. 20.06.2025",
     "Mrs. K. C. Maniar ceased as Non-Executive Independent Director upto 20.06.2025",
-    "Mr. Shailesh Dalal ceased as Non-Executive Independent Director upto 20.06.2025",
-    "Ms. Saraswathy Sadasivan (DIN 03056502) appointed as Non-Executive Non-Independent Director w.e.f. 20th June 2025",
-    "Mr. Raj Singh appointed as Non-Executive Independent Director w.e.f. 20th June 2025",
-    "Mrs. K.C. Maniar ceased to be Director w.e.f. 21st June 2025",
+    "Ms. Saraswathy Sadasivan (DIN 03056502), Director of the company retires by rotation at the forthcoming Annual General Meeting and being eligible, offer herself for the re-appointment.",
+    "Mr. Raj Singh appointed as Non-Executive Independent director w.e.f. 20th June 2025",
+    "Mrs. K.C. Maniar ceased to be director w.e.f. 21st June 2025",
+    "Ms. Saraswathy Sadasivan appointed as Non-Executive Non-Independent Director w.e.f. 20th June 2025",
     "Raj Singh appointed as Non-Executive Independent director w.e.f. 20th June 2025",
     "K C Maniar ceased to be director w.e.f. 21st June 2025",
     "Saraswathy Sadasivan appointed as Non-Executive Non-Independent director w.e.f. 20th June 2025",
-    "Change in composition of Board of Directors during audit period (Pioneer Investcorp Limited).",
-    "No changes in composition of Board of Directors during period under review (Infinity.Com Financial Securities Limited).",
-    "Kamlini Chaitan Maniar (upto 20.06.2025)"
+    "There was a change in the composition of the Board of Directors during the audit period (Pioneer Investcorp Limited).",
+    "No changes in the composition of the Board of Directors have taken place during the period under review (Infinity.Com Financial Securities Limited).",
+    "Kamlini Chaitan Maniar (upto 20.06.025) Independent Director",
+    "Kamlini Chaitan Maniar (upto 20.06.2025) Independent Director"
    ],
    "top_shareholders": [
     {
@@ -194,6 +221,22 @@
     {
      "name": "Gaurang M. Gandhi",
      "pct": 64.6
+    },
+    {
+     "name": "Gaurang Gandhi",
+     "pct": 64.6
+    },
+    {
+     "name": "Hemang Gandhi",
+     "pct": 0.3
+    },
+    {
+     "name": "Ketan Gandhi",
+     "pct": 0.56
+    },
+    {
+     "name": "Ami Ketan Gandhi",
+     "pct": 0.0
     }
    ],
    "promoter_holding_pct": 65.46,
@@ -238,6 +281,10 @@
      "role": "Chief Financial Officer"
     },
     {
+     "name": "Gaurang M. Gandhi",
+     "role": "Managing Director / Promoter"
+    },
+    {
      "name": "Gaurang Manhar Gandhi",
      "role": "Managing Director"
     },
@@ -264,55 +311,57 @@
     {
      "name": "Tushya Deepak Jatia",
      "role": "Non-Independent Director"
+    },
+    {
+     "name": "Saraswathy Sadasivan",
+     "role": "Non- Independent Director"
     }
    ],
    "employees": 34
   },
   "other_notable": [
-   "41st AGM scheduled for 30th September 2026 at 12:00 Noon through VC/OAVM",
+   "41st Annual General Meeting scheduled for Wednesday, 30th September 2026 at 12:00 Noon through VC/OAVM",
    "Special Resolution proposed for issuance of Secured or Unsecured Redeemable Non-Convertible Debentures aggregating up to Rs. 300 Crores on private placement basis",
-   "Ms. Saraswathy Sadasivan (DIN 03056502) retires by rotation and offers herself for reappointment",
-   "Register of Members and Share Transfer books closed from 24th September 2026 to 30th September 2026",
-   "Remote e-voting period: 26th September 2026 (9:00 AM) to 29th September 2026 (5:00 PM)",
-   "Cut-off date for e-voting: 23rd September 2026",
-   "Scrutinizer appointed: Mr. Aspi Bhesania (Membership No. ACS 6119 & C.P. No. 7079)",
-   "Registrar and Transfer Agent: Satellite Corporate Services Private Ltd.",
-   "Bankers: Federal Bank Limited",
+   "Register of Members and Share Transfer Books closed from Thursday, 24th September 2026 to Wednesday, 30th September 2026 (both days inclusive)",
+   "Remote e-voting period: Saturday, 26th September 2026 (9:00 A.M. IST) to Tuesday, 29th September 2026 (5:00 P.M. IST)",
+   "Cut-off date for voting: Wednesday, 23rd September 2026",
+   "Ms. Saraswathy Sadasivan (DIN: 03056502) retires by rotation and offers herself for reappointment",
+   "Statutory Auditor: M/s. Jayesh Dadia & Associates LLP",
    "Secretarial Auditor: M/s. Vineeta Patel & Co.",
+   "Bankers: Federal Bank Limited",
+   "Registrar and Transfer Agent: Satellite Corporate Services Private Ltd.",
+   "Registered Office: 1218, Maker Chambers V, 12th Floor, Nariman Point, Mumbai 400 021",
    "CIN: L65990MH1984PLC031909",
-   "Registered Office: 1218, Maker Chambers V, Nariman Point, Mumbai 400 021",
+   "Website: www.pinc.co.in",
+   "Email: investor.relations@pinc.co.in",
    "The Company has not transferred any amount to the Reserves for the FY ended 31st March 2026.",
-   "The Board of Directors decided not to recommend a dividend for the FY 2025-26 to strengthen the Company's working capital requirements for growth.",
+   "The Board of Directors of the Company has decided not to recommend a dividend for the FY 2025-26.",
    "During the year end under review, 1,96,750 stock options were lapsed and forfeited and as on 31st March 2026, 1,90,250 Stock Options were in force.",
    "The Company's foreign exchange earnings and expenditures during the year under review were nil.",
    "The Company has neither accepted nor renewed any deposits during the year within the meaning of Section 73(1) of the Companies Act, 2013.",
-   "No material changes and commitments affecting the financial position of the Company occurred between the end of the financial year i.e. 31st March 2026 and the date of this report.",
-   "The Company complies with all applicable mandatory secretarial standards issued by the Institute of Company Secretaries of India.",
-   "The Company has transferred to IEPF Account the entire unclaimed Dividends lying with the Company.",
-   "Shares in respect of which dividend have not been claimed or paid for seven consecutive years or more were transferred to demat account created by the IEPF Authority.",
    "The provisions of Regulation 21 (Risk Management Committee) of the SEBI Listing Regulations do not apply to the Company.",
    "The Company is not required to keep cost records or appoint cost auditors.",
-   "The Company has not received any investor complaints during the year under review.",
-   "The Company does not deal in commodities, hence commodity price risk disclosure is not applicable.",
-   "The Company has constituted an Internal Complaints Committee under the Sexual Harassment of Women at Workplace Act, 2013; no complaints were received during FY 2025-26.",
+   "The Company has transferred to IEPF Account the entire unclaimed Dividends lying with the Company.",
+   "Shares in respect of which dividend have not been claimed or paid to the shareholders for seven consecutive years or more, were also transferred as per the requirements of IEPF rules.",
+   "The Company has not received any investor complaints during FY 2025-26.",
+   "No special resolution was passed through postal ballot during the year under review.",
+   "The Company does not deal in commodities; hence commodity price risk disclosure is not applicable.",
+   "No complaints were received by the Internal Complaints Committee under the Sexual Harassment of Women at Workplace Act during FY 2025-26.",
    "The Company has not raised any funds through preferential allotment or qualified institutions placement during the year under review.",
    "As on 31st March 2026, the Company does not have any outstanding GDRs/ADRs/Warrants or any convertible instruments.",
-   "The Company has seven wholly owned subsidiaries and one associate company (Pioneer Insurance & Reinsurance Brokers Private Limited) with 25.97% holding on a consolidated basis.",
-   "Infinity.com Financial Securities Limited is identified as a material subsidiary.",
-   "Statutory Auditor fees on consolidated basis for FY 2026: Rs. 4.72 lakhs (including statutory audit Rs. 3.84 lakhs and tax audit Rs. 0.89 lakhs).",
-   "The Company is in full compliance with all mandatory Corporate Governance requirements under SEBI Listing Regulations.",
+   "The Company has no shares in the Demat Suspense Account or Unclaimed Suspense Account.",
+   "Statutory Auditor fees on consolidated basis for FY 2026: Rs. 4.72 lakhs (Services as statutory auditors including quarterly audits: Rs. 3.84 lakhs; Tax audit: Rs. 0.89 lakhs).",
+   "The Company has one material subsidiary: Infinity.com Financial Securities Limited.",
+   "Associate company: Pioneer Insurance & Reinsurance Brokers Private Limited (25.97% holding on consolidated basis as at 31st March 2026).",
    "Certificate on Corporate Governance obtained from M/s. Vineeta Patel & Co, Practicing Company Secretary.",
-   "Certificate of Non-Disqualification of Directors obtained from M/s. Vineeta Patel & Co, Practicing Company Secretary.",
-   "Secretarial Audit Report for FY 2025-26 issued by M/s. Vineeta Patel & Co, Practicing Company Secretary.",
-   "CSR obligation for FY 2025-26: Rs 7,16,265 (2% of average net profit Rs 3,58,13,241); amount spent: Nil; excess amount available for set-off in succeeding years: Rs 19,84,253.",
-   "Secretarial Audit conducted by Vineeta Patel & Co. (Practicing Company Secretary) for both Pioneer Investcorp Limited and material subsidiary Infinity.Com Financial Securities Limited.",
-   "Company uses accounting software with audit trail (edit log) facility operated throughout the year; no tampering observed.",
-   "No funds advanced/loaned/invested or received from intermediaries/funding parties with understanding to benefit ultimate beneficiaries (Rule 11(e) compliance).",
-   "No dividend declared or paid during the year.",
-   "No long-term contracts including derivative contracts with material foreseeable losses.",
-   "No amounts transferred to Investor Education and Protection Fund.",
-   "No benami property proceedings initiated or pending.",
-   "Inventory of securities held in dematerialized form for trade purposes.",
+   "Certificate of Non-Disqualification of Directors obtained from M/s. Vineeta Patel & Co.",
+   "CSR obligation for FY 2025-26 was Rs. 7,16,265 (Rs. 0.0716 crore); amount spent was Nil. Excess amount available for set-off in succeeding financial years is Rs. 19,84,253.",
+   "The Company has used an accounting software for maintaining its books of account which has a feature of recording audit trail (edit log) facility and the same has operated throughout the year for all relevant transactions recorded in the software. Audit trail has been preserved as per statutory requirements.",
+   "No funds have been advanced or loaned or invested by the Company to or in any other person(s) or entity(ies) including foreign entities (Intermediaries) with the understanding that the Intermediary shall lend or invest in other persons or entities identified by or on behalf of the Company (Ultimate Beneficiaries).",
+   "No funds have been received by the Company from any person(s) or entity(ies) including foreign entities (Funding Parties) with the understanding that the Company shall lend or invest in other persons or entities identified by or on behalf of the Funding Party (Ultimate Beneficiaries).",
+   "The Company has not revalued any of its Property, Plant & Equipment and intangible assets or right to use assets during the year.",
+   "No proceedings have been initiated during the year or are pending against the Company as at March 31, 2026 for holding any benami property under the Prohibition of Benami Property Transactions Act, 1988 (as amended in 2016) and the rules made thereunder.",
+   "The Company holds inventory of securities which are held for the purpose of trade. The same are held in dematerialized form and accordingly are not subject to physically verification by the management during the year.",
    "Company has not incurred cash losses during the financial year covered by audit or immediately preceding financial year",
    "Company has not defaulted in repayment of loans or payment of interest to banks/financial institutions",
    "Company has not been declared willful defaulter by any bank/financial institution/government authority",
@@ -328,7 +377,9 @@
    "No report filed under section 143(12) of Companies Act, 2013 in Form ADT-4",
    "Company has complied with provisions of sections 185 and 186 of Companies Act, 2013",
    "Company is in compliance with sections 177 and 188 of Companies Act, 2013 regarding related party transactions",
-   "Company has adequate internal audit system commensurate with size and nature of business"
+   "Company has adequate internal audit system commensurate with size and nature of business",
+   "Cost records maintenance not specified by Central Government under section 148(1)",
+   "Company has not accepted deposits from public under RBI directives/Companies Act 2013 sections 73-76"
   ],
   "outlook": [
    {
@@ -342,24 +393,37 @@
    {
     "statement": "India remained the world's fastest-growing major economy in FY26, with growth accelerating to 7.7%, supported by resilient rural consumption and robust domestic demand. Growth is projected to moderate to 6.6% in FY27 as higher energy costs weigh on demand, before recovering to 7.2% in FY28.",
     "period": "FY26-FY28"
+   },
+   {
+    "statement": "No adjusting or significant non-adjusting events have occurred between the reporting date and date of authorization.",
+    "period": "after balance sheet date"
    }
   ],
   "risks": [
    "Supply chain and energy disruptions remain the primary risk to the positive outlook.",
    "Escalation of the conflict in the Middle East, trade tensions, financial stress, and rising sovereign debt levels are downside risks for global growth.",
    "A prolonged or severe disruption to energy supply alongside substantial financial strain could push global growth further downwards.",
-   "Ongoing conflict-related disruption in the Persian Gulf (specifically the Strait of Hormuz) and the Red Sea continues to pose supply-chain and energy-price risks.",
+   "At the macro level, geopolitical developments and trade restrictions could affect growth and inflation outcomes.",
+   "The ongoing conflict-related disruption in the Persian Gulf (specifically the Strait of Hormuz) and the Red Sea, continues to pose supply-chain and energy-price risks.",
    "Further technology expansions amongst the financial market intermediaries is a concern and can thus impact the performance of the company.",
    "The company is primarily exposed to interest rate risk, liquidity risk and operational risks.",
    "Internal financial controls need to be formally documented in view of the size of the company and nature of its business and regulatory requirements",
-   "Trade receivables and inventories pledged against working capital facilities",
-   "Borrowings secured by personal guarantee of MD, mortgage of properties, hypothecation of vehicles, and pledge of securities/receivables",
-   "Impairment assessment required for investments in subsidiaries",
-   "Expected credit loss model applied to trade receivables and financial assets",
+   "Credit risk on trade receivables and loans measured via ECL model",
+   "Market risk on fair value changes of financial instruments and inventories",
+   "Liquidity risk on borrowings and lease liabilities",
+   "Tax interpretation risk on positions taken in tax returns",
    "Credit risk",
    "Liquidity risk",
-   "Market risk (interest rate risk, currency risk, equity price risk, commodity risk)",
-   "Changes in Labour Codes impacting employee benefits"
+   "Market risk",
+   "Market risk: interest rate risk, currency risk, equity price risk, commodity risk",
+   "Liquidity risk: managed via cash flow monitoring, adequate financing sources, maturity profile of liabilities",
+   "Interest rate risk exposure mainly from changes in rate of interest on borrowing",
+   "Breaches in financial covenants would permit the bank to immediately call borrowings",
+   "Adoption of Ind AS 116 Leases involves significant judgement & estimates including determination of discount rates",
+   "The internal financial controls need to be formally documented in view of the size of the Holding company and nature of its business and regulatory requirements",
+   "Unaudited standalone financial statements of one associate used for consolidation",
+   "Unfavourable remarks in CARO reports for Holding Company and all subsidiaries",
+   "Market risk (interest rate risk, currency risk, equity price risk, commodity risk)"
   ],
   "subsidiaries": [
    {
@@ -413,12 +477,12 @@
     "business": "Finserve"
    },
    {
-    "name": "Pioneer Investment Management Advisory Limited",
+    "name": "Pioneer Investment Management Advisory Services Limited",
     "holding_pct": 100,
-    "business": "Investment management advisory"
+    "business": "Investment management advisory services"
    },
    {
-    "name": "Pioneer Wealth Management Services Limited",
+    "name": "Pioneer Wealth Management Services Private Limited",
     "holding_pct": 100,
     "business": "Wealth management services"
    },
@@ -473,17 +537,12 @@
     "business": "Securities services"
    },
    {
-    "name": "PINC Finserve Private Limited",
+    "name": "Infinity.com Financial Securities Limited",
     "holding_pct": null,
     "business": ""
    },
    {
-    "name": "Pioneer Fundinvest Private Limited",
-    "holding_pct": null,
-    "business": ""
-   },
-   {
-    "name": "Pioneer Investment Advisory Services Limited",
+    "name": "Pinc Finserve Private Limited",
     "holding_pct": null,
     "business": ""
    },
@@ -493,7 +552,27 @@
     "business": ""
    },
    {
+    "name": "Pioneer Investment Advisory Services Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
     "name": "Pioneer Wealth Management Services Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Pioneer Fundinvest Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "E-ally Securities (India) Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "PINC Finserve Private Limited",
     "holding_pct": null,
     "business": ""
    },
@@ -513,11 +592,6 @@
     "business": ""
    },
    {
-    "name": "Infinity.com Financial Securities Limited",
-    "holding_pct": null,
-    "business": ""
-   },
-   {
     "name": "Pioneer Fundinvest Pvt. Ltd.",
     "holding_pct": null,
     "business": ""
@@ -526,43 +600,268 @@
     "name": "E-Ally Securties (India) Private Limited",
     "holding_pct": null,
     "business": ""
-   },
-   {
-    "name": "Pioneer Insurance & Reinsurance Brokers Pvt Ltd",
-    "holding_pct": null,
-    "business": "Insurance & Reinsurance Brokers"
    }
   ],
   "related_party": [
    {
     "party": "Wholly Owned Subsidiaries",
-    "nature": "Related party transactions mostly with Wholly Owned Subsidiaries",
+    "nature": "Related party transactions are mostly with its Wholly Owned Subsidiaries. All contracts/arrangements/transactions entered by the Company during the FY with related parties were in its ordinary course of business and on an arm's length basis.",
     "amount_cr": null
    },
    {
     "party": "Subsidiaries",
-    "nature": "Loans/advances granted during year",
+    "nature": "Loans/advances granted during the year",
     "amount_cr": 224.01
    },
    {
     "party": "Subsidiaries",
-    "nature": "Balance outstanding at balance sheet date",
+    "nature": "Balance outstanding as at balance sheet date",
     "amount_cr": 6.33
    },
    {
     "party": "Others",
-    "nature": "Loans/advances granted during year",
+    "nature": "Loans/advances granted during the year",
     "amount_cr": 57.54
    },
    {
     "party": "Others",
-    "nature": "Balance outstanding at balance sheet date",
+    "nature": "Balance outstanding as at balance sheet date",
     "amount_cr": 66.21
+   },
+   {
+    "party": "Related Parties",
+    "nature": "Aggregate amount of loans granted during the year",
+    "amount_cr": 224.01
    },
    {
     "party": "Related Parties (Loans)",
     "nature": "Loans to related parties",
     "amount_cr": 6.8369
+   },
+   {
+    "party": "Gaurang M. Gandhi",
+    "nature": "Promoter shareholding 64.60% (79,43,667 shares)",
+    "amount_cr": null
+   },
+   {
+    "party": "Pioneer Wealth Management Services Limited",
+    "nature": "Interest Income",
+    "amount_cr": 0.2004
+   },
+   {
+    "party": "Pioneer Fundinvest Private Limited",
+    "nature": "Interest Income",
+    "amount_cr": 0.1776
+   },
+   {
+    "party": "Pioneer Wealth Management Services Limited",
+    "nature": "Interest Expenses",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Trident Tradevest Private Limited",
+    "nature": "Interest Expenses",
+    "amount_cr": 0.0279
+   },
+   {
+    "party": "Mr. Gaurang Gandhi",
+    "nature": "Remuneration",
+    "amount_cr": 0.36
+   },
+   {
+    "party": "Mr. Hemang Gandhi",
+    "nature": "Remuneration",
+    "amount_cr": 0.36
+   },
+   {
+    "party": "Mr. Ketan Gandhi",
+    "nature": "Remuneration",
+    "amount_cr": 2.16
+   },
+   {
+    "party": "Mr. Sanjay Kabra",
+    "nature": "Remuneration",
+    "amount_cr": 1.111
+   },
+   {
+    "party": "Mrs. Riddhi Sidhpura",
+    "nature": "Remuneration",
+    "amount_cr": 0.1822
+   },
+   {
+    "party": "Pioneer Fundinvest Private Limited",
+    "nature": "Purchase of Securities",
+    "amount_cr": 2.0068
+   },
+   {
+    "party": "E-ally Securities (India) Private Limited",
+    "nature": "Purchase of Securities",
+    "amount_cr": 8.2373
+   },
+   {
+    "party": "Infinity.com Financial Securities Limited",
+    "nature": "Purchase of Securities",
+    "amount_cr": 0.354
+   },
+   {
+    "party": "Pioneer Fundinvest Private Limited",
+    "nature": "Sale of Securities",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Athreya Tyagarajan Krishnakumar",
+    "nature": "Director Sitting Fees",
+    "amount_cr": 0.012
+   },
+   {
+    "party": "Kamlini Chaitan Maniar",
+    "nature": "Director Sitting Fees",
+    "amount_cr": 0.005
+   },
+   {
+    "party": "Raj Singh",
+    "nature": "Director Sitting Fees",
+    "amount_cr": 0.007
+   },
+   {
+    "party": "Saraswathy Sadasivan",
+    "nature": "Director Sitting Fees",
+    "amount_cr": 0.003
+   },
+   {
+    "party": "Pioneer Insurance & Reinsurance Brokers Private Limited",
+    "nature": "Rent Received",
+    "amount_cr": 0.012
+   },
+   {
+    "party": "Associated Instrument & Services",
+    "nature": "Rent Paid",
+    "amount_cr": 0.012
+   },
+   {
+    "party": "Symbyosys Integrated Solutions Private Limited",
+    "nature": "Rent Paid",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Infinity.com Financial Securities Ltd",
+    "nature": "Reimbursement of Expenses",
+    "amount_cr": 0.0039
+   },
+   {
+    "party": "E-ally Securities (India) Pvt Ltd",
+    "nature": "Reimbursement of Expenses",
+    "amount_cr": 0.1456
+   },
+   {
+    "party": "Infinity.com Financial Securities Limited",
+    "nature": "Loans & Advances - Given / Repaid",
+    "amount_cr": 24.5556
+   },
+   {
+    "party": "Pioneer Investment Advisory Services Limited",
+    "nature": "Loans & Advances - Given / Repaid",
+    "amount_cr": 0.0135
+   },
+   {
+    "party": "Pioneer Wealth Management Services Limited",
+    "nature": "Loans & Advances - Given / Repaid",
+    "amount_cr": 1.7357
+   },
+   {
+    "party": "Pioneer Money Management Limited",
+    "nature": "Loans & Advances - Given / Repaid",
+    "amount_cr": 0.0024
+   },
+   {
+    "party": "Pioneer Fundinvest Private Limited",
+    "nature": "Loans & Advances - Given / Repaid",
+    "amount_cr": 179.844
+   },
+   {
+    "party": "PINC Finserve Private Limited",
+    "nature": "Loans & Advances - Given / Repaid",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Pioneer Insurance & Reinsurance Brokers Private Limited",
+    "nature": "Loans & Advances - Given / Repaid",
+    "amount_cr": 52.9716
+   },
+   {
+    "party": "E-ally Securities (India) Private Limited",
+    "nature": "Loans & Advances - Given / Repaid",
+    "amount_cr": 17.8575
+   },
+   {
+    "party": "Trident Tradevest Private Limited",
+    "nature": "Loans & Advances - Given / Repaid",
+    "amount_cr": 0.15
+   },
+   {
+    "party": "Siddhi Portfolio Services Private Limited",
+    "nature": "Loans & Advances - Given / Repaid",
+    "amount_cr": 0.25
+   },
+   {
+    "party": "Infinity.com Financial Securities Limited",
+    "nature": "Loans & Advances - Repayment Received / Taken",
+    "amount_cr": 24.5556
+   },
+   {
+    "party": "Pioneer Investment Advisory Services Limited",
+    "nature": "Loans & Advances - Repayment Received / Taken",
+    "amount_cr": 0.0135
+   },
+   {
+    "party": "Pioneer Wealth Management Services Limited",
+    "nature": "Loans & Advances - Repayment Received / Taken",
+    "amount_cr": 1.233
+   },
+   {
+    "party": "Pioneer Money Management Limited",
+    "nature": "Loans & Advances - Repayment Received / Taken",
+    "amount_cr": 0.0024
+   },
+   {
+    "party": "Pioneer Fundinvest Private Limited",
+    "nature": "Loans & Advances - Repayment Received / Taken",
+    "amount_cr": 176.2869
+   },
+   {
+    "party": "PINC Finserve Private Limited",
+    "nature": "Loans & Advances - Repayment Received / Taken",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Pioneer Insurance & Reinsurance Brokers Private Limited",
+    "nature": "Loans & Advances - Repayment Received / Taken",
+    "amount_cr": 52.9716
+   },
+   {
+    "party": "E-ally Securities (India) Private Limited",
+    "nature": "Loans & Advances - Repayment Received / Taken",
+    "amount_cr": 17.8575
+   },
+   {
+    "party": "Siddhi Portfolio Services Private Limited",
+    "nature": "Loans & Advances - Repayment Received / Taken",
+    "amount_cr": 0.25
+   },
+   {
+    "party": "Infinity.com Financial Securities Limited",
+    "nature": "Corporate Guarantees Given for",
+    "amount_cr": 4.0
+   },
+   {
+    "party": "Mr. Gaurang Gandhi",
+    "nature": "Personal Guarantees given by",
+    "amount_cr": 120.0
+   },
+   {
+    "party": "Pioneer Fundinvest Private Limited",
+    "nature": "Invested in Share Capital",
+    "amount_cr": 0.0
    },
    {
     "party": "Gaurang Gandhi",
@@ -625,11 +924,6 @@
     "amount_cr": 0
    },
    {
-    "party": "Associated Instrument & Services",
-    "nature": "Rent Paid",
-    "amount_cr": 0.012
-   },
-   {
     "party": "Gaurang Gandhi",
     "nature": "Brokerage Earned",
     "amount_cr": 0.0004
@@ -690,9 +984,24 @@
     "amount_cr": 0.0002
    },
    {
-    "party": "Trident Tradevest Private Limited",
-    "nature": "Interest Expenses",
-    "amount_cr": 0.0279
+    "party": "Jai Gandhi",
+    "nature": "Advisory Fees Received",
+    "amount_cr": 0
+   },
+   {
+    "party": "Shabhnam Gandhi",
+    "nature": "Advisory Fees Received",
+    "amount_cr": 0
+   },
+   {
+    "party": "Gaurang Gandhi",
+    "nature": "Advisory Fees Received",
+    "amount_cr": 0
+   },
+   {
+    "party": "Parul Gandhi",
+    "nature": "Advisory Fees Received",
+    "amount_cr": 0
    },
    {
     "party": "Pioneer Insurance & Reinsurance Brokers Private Limited",
@@ -750,14 +1059,15 @@
    "No fraud has been reported by the Auditors to the Audit Committee or to the Board.",
    "There is no proceeding pending under the Insolvency and Bankruptcy Code, 2016.",
    "There was no instance of one-time settlement with any Bank or Financial Institution.",
-   "No cases filed pursuant to the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013.",
-   "Impact of pending litigations disclosed in standalone financial statements (Refer note no. 28).",
+   "During the year under review, there was no cases filed pursuant to the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013.",
+   "The Company has disclosed the impact of pending litigations on its financial position in its standalone financial statements. Refer note no. 28 to the standalone financial statements.",
    "Disputed Income Tax dues of Rs 76.55 lakhs for FY 2010-11 pending before CIT(A)",
+   "Company has not been declared wilful defaulter by any bank or financial institution or other lender during the year",
    "The consolidated financial statements disclose the impact of pending litigations as at March 31, 2026 on the consolidated financial position of the Group. Refer Note No. 28 to the consolidated financial statements."
   ],
   "orders_or_contracts": [
    {
-    "statement": "Approval of members sought in 40th AGM for issuance and allotment of Secured or Unsecured Redeemable Non-Convertible Debentures (NCD) aggregating up to Rs. 300 Crores on a private placement basis.",
+    "statement": "Approval of members was sought in the 40th AGM for issuance and allotment of Secured or unsecured redeemable Non-Convertible Debentures (NCD) aggregating up to Rs. 300 Crores on a private placement basis.",
     "value_cr": 300
    }
   ],
@@ -765,6 +1075,50 @@
    {
     "nature": "Disputed Income Tax dues for FY 2010-11",
     "amount_cr": 0.77
+   },
+   {
+    "nature": "Corporate guarantee given to a bank in respect of working capital facility, cash credit and term loan facility taken by a subsidiary company",
+    "amount_cr": 4.0
+   },
+   {
+    "nature": "In respect of Income Tax Demands",
+    "amount_cr": 0.7655
+   },
+   {
+    "nature": "No proceedings initiated or pending for holding benami property under Benami Transactions (Prohibition) Act, 1988",
+    "amount_cr": null
+   },
+   {
+    "nature": "No transactions or balances with companies struck off under Section 248 of Companies Act, 2013 or Section 560 of Companies Act, 1956",
+    "amount_cr": null
+   },
+   {
+    "nature": "No registration, modification or satisfaction of charges pending with ROC beyond statutory period",
+    "amount_cr": null
+   },
+   {
+    "nature": "No funds advanced/loaned/invested or received from intermediaries/funding parties (Rule 11(e))",
+    "amount_cr": null
+   },
+   {
+    "nature": "No material deviation in quarterly returns filed with banks vs books of accounts",
+    "amount_cr": null
+   },
+   {
+    "nature": "No undisclosed income surrendered in tax assessments under Income Tax Act, 1961",
+    "amount_cr": null
+   },
+   {
+    "nature": "No trading/investment in crypto currency or virtual currency",
+    "amount_cr": null
+   },
+   {
+    "nature": "No fraud by or on the Company during the year and previous year",
+    "amount_cr": null
+   },
+   {
+    "nature": "No scheme of arrangement approved under sections 230-237 of Companies Act, 2013",
+    "amount_cr": null
    },
    {
     "nature": "Corporate guarantee given to a bank in respect of working capital facility, cash credit and term loan facility taken by a subsidiary company",
@@ -792,7 +1146,7 @@
     "note": "As at March 31, 2026 per standalone balance sheet"
    },
    {
-    "lender_or_type": "Term Loans from Bank",
+    "lender_or_type": "Term Loans from Banks",
     "amount_cr": 8.6166,
     "note": "Secured by personal guarantee of MD, mortgage of properties owned by Company & third parties"
    },
@@ -802,7 +1156,7 @@
     "note": "Secured by personal guarantee of MD, mortgage of properties owned by Company & third parties"
    },
    {
-    "lender_or_type": "Demand Loans from Bank",
+    "lender_or_type": "Demand Loans from Banks",
     "amount_cr": 20.3725,
     "note": "Secured by pledge of securities/bonds & receivables"
    },
@@ -815,6 +1169,46 @@
     "lender_or_type": "Vehicle Loans",
     "amount_cr": null,
     "note": "Secured by hypothecation of vehicles"
+   },
+   {
+    "lender_or_type": "Borrowings (Other than Debt Securities)",
+    "amount_cr": 50.9579,
+    "note": "As at 31.03.2026"
+   },
+   {
+    "lender_or_type": "Deposits",
+    "amount_cr": 2.0,
+    "note": "As at 31.03.2026"
+   },
+   {
+    "lender_or_type": "Term loans",
+    "amount_cr": 25.4,
+    "note": "Floating interest rate; as at 31-03-2026"
+   },
+   {
+    "lender_or_type": "Repayable on demand",
+    "amount_cr": 25.56,
+    "note": "Floating interest rate; as at 31-03-2026"
+   },
+   {
+    "lender_or_type": "Vehicle loans",
+    "amount_cr": 0.0,
+    "note": "Fixed interest rate; as at 31-03-2026"
+   },
+   {
+    "lender_or_type": "Deposits",
+    "amount_cr": 2.0,
+    "note": "As at 31-03-2026"
+   },
+   {
+    "lender_or_type": "Borrowings (Other than Debt Securities)",
+    "amount_cr": 105.39,
+    "note": "As at March 31, 2026 per consolidated balance sheet"
+   },
+   {
+    "lender_or_type": "Deposits",
+    "amount_cr": 4.0,
+    "note": "As at March 31, 2026 per consolidated balance sheet"
    },
    {
     "lender_or_type": "Term Loans - From Bank",
@@ -837,6 +1231,6 @@
     "note": "Unsecured"
    }
   ],
-  "dividend_per_share": 0
+  "dividend_per_share": 0.0
  }
 }
