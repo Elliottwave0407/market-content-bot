@@ -75,7 +75,7 @@ _lk = threading.Lock(); OUTER = int(os.environ.get("OUTER", "3"))      # 4 Dec: 
 def _partial(x):      # 4 Dec: a report saved with failed chunks is incomplete: read it again (kept only if the new read is at least as complete)
     fn = OUT + "%s_%d.json" % (x, FY)
     try:
-        d = json.load(open(fn)); return (not d.get("skip")) and d.get("chunks_ok") is not None and int(d["chunks_ok"]) < int(d["chunks"])
+        d = json.load(open(fn)); return (not d.get("skip")) and d.get("chunks_ok") is not None and int(d["chunks_ok"]) < int(d["chunks"]) and int(d.get("reread") or 0) < 2
     except Exception: return False
 todo = [x for x in want if recs.get(x) and _partial(x)] + [x for x in want if recs.get(x) and not os.path.exists(OUT + "%s_%d.json" % (x, FY))]
 def one(isin):
@@ -92,6 +92,11 @@ def one(isin):
             res = list(ex.map(ask, cs))
         for k_i, f in enumerate(res):          # one more try for any chunk that failed (14% of reports had a failed chunk)
             if not f: res[k_i] = ask(cs[k_i])
+            if not res[k_i]:                   # 5 Dec: the same chunks failed again on every re-read (answer likely cut off at max_tokens -> broken JSON): ask for each half separately
+                tx = cs[k_i]; mid = tx.rfind("\n", 0, len(tx) // 2) or len(tx) // 2
+                h1, h2 = ask(tx[:mid]), ask(tx[mid:])
+                if h1 and h2:
+                    mg = {}; merge(mg, h1); merge(mg, h2); res[k_i] = mg
         for f in res:
             if f: merge(acc, f); ok += 1
         for f_ in (acc.get("business") or {},):      # tidy: case-insensitive duplicate names, cap noisy lists
@@ -102,12 +107,15 @@ def one(isin):
                     if key and key not in seen: seen.add(key); L.append(x)
                 if k_ in f_: f_[k_] = L
         if "other_notable" in acc: acc["other_notable"] = acc["other_notable"][:60]
+        _old_re = 0
         if os.path.exists(fn):
             try:
-                old = json.load(open(fn))
-                if int(old.get("chunks_ok") or 0) >= ok and not old.get("skip") and ok < len(cs): print(isin, "re-read no better (%d/%d), kept old" % (ok, len(cs))); return
+                old = json.load(open(fn)); _old_re = int(old.get("reread") or 0)
+                if int(old.get("chunks_ok") or 0) >= ok and not old.get("skip") and ok < len(cs):
+                    old["reread"] = _old_re + 1; json.dump(old, open(fn, "w"), indent=1)      # remember the attempt so the same reports are not retried forever
+                    print(isin, "re-read no better (%d/%d), kept old" % (ok, len(cs))); return
             except Exception: pass
-        json.dump({"isin": isin, "name": r["name"], "fy": FY, "src": r["url"], "model": MODEL, "chars": total, "chunks": len(cs), "chunks_ok": ok, "facts": acc}, open(fn, "w"), indent=1)
+        json.dump({"isin": isin, "name": r["name"], "fy": FY, "src": r["url"], "model": MODEL, "chars": total, "chunks": len(cs), "chunks_ok": ok, "reread": (int(_old_re) + 1 if os.path.exists(fn) else 0), "facts": acc}, open(fn, "w"), indent=1)
         print(isin, r["name"][:26], "chars", total, "chunks %d/%d" % (ok, len(cs)), "%ds" % (time.time() - t0), flush=True)
     except Exception as e: print(isin, "error", str(e)[:80])
 with ThreadPoolExecutor(OUTER) as pool:
