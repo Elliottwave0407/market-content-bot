@@ -10,7 +10,7 @@ DRY = (os.environ.get("DRY") or "1") == "1"; MAXN = int(os.environ.get("MAXN") o
 REFRESH = os.environ.get("REFRESH") == "1"
 def _qt_now():
     import datetime as _d
-    t = _d.date.today(); n = (t.year - 2026) * 12 + t.month - 3          # months since Mar-26 (qcode 129)
+    t = _d.date.today(); n = (t.year - 2026) * 12 + t.month - 1 - 3      # whole months completed since Mar-26 (qcode 129)
     return 129 + max(0, n // 3)                                           # newest quarter that has ended
 QT = int(os.environ.get("QTO") or (_qt_now() if REFRESH else "131"))
 QF = int(os.environ.get("QFROM") or (QT - int(os.environ.get("QBACK") or "2") + 1 if REFRESH else "121")); T0 = time.time()
