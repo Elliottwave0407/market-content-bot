@@ -26,7 +26,7 @@ button.back{background:none;border:0;color:var(--mut);font-size:13px;padding:0;m
 <div class="tabs" id="tabs"></div>
 <div id="tmh"><button class="back" id="back" hidden>← all sectors</button><div id="tm"></div></div>
 <div id="mv" hidden><h2 id="mvh"></h2><p class="mut">Stocks above ₹100 cr market cap, for the period selected above.</p><div class="two"><div class="box"><h3>Top 10 gainers</h3><div id="mup"></div></div><div class="box"><h3>Top 10 losers</h3><div id="mdn"></div></div></div></div>
-<p class="mut">Box size = market cap. Colour = market-cap-weighted price change. Tap a sector to open its sub-sectors.</p>
+<p class="mut">Box size = market cap. Colour = market-cap-weighted price change. Tap a sector to open its sub-sectors and top movers; then tap a sub-sector to chart it.</p>
 <h2>All sectors at a glance</h2><p class="mut">Last year of each sector index with its 200-day average (orange). Green: trading above the 200 DMA. Red: below. Tap one to open its full chart below.</p><div id="mini" class="mg"></div>
 <h2 id="chh">Sector and sub-sector chart</h2><p class="mut">Our own market-cap-weighted index. Pinch or drag to zoom and move. Candle high and low are the weighted highs and lows of the member stocks, so they mark an outer range.</p>
 <select id="sel"></select>
@@ -53,7 +53,7 @@ let items=open?D.subs.filter(s=>s.name.startsWith(open+'|')).map(s=>({...s,label
 const root=d3.hierarchy({children:items}).sum(d=>d.mcap||0);d3.treemap().size([w,h]).paddingInner(1).round(true)(root);
 root.leaves().forEach(n=>{const d=n.data,c=document.createElement('div');c.className='c';const x=n.x1-n.x0,y=n.y1-n.y0;Object.assign(c.style,{left:n.x0+'px',top:n.y0+'px',width:x+'px',height:y+'px',background:col(d[W])});
 if(x>46&&y>30){c.innerHTML='<b></b><span></span>';c.firstChild.textContent=d.label;c.lastChild.textContent=d[W]==null?'':f(d[W])}
-if(!open)c.onclick=()=>{open=d.name;if(I.sectors[d.name]){sel.value='S|'+d.name;chart()}draw()};el.appendChild(c)})}
+c.onclick=()=>{if(!open){open=d.name;if(G['S|'+d.name]){sel.value='S|'+d.name;chart()}draw();document.getElementById('tmh').scrollIntoView({behavior:'smooth'})}else{const k='U|'+d.name;if(G[k]){sel.value=k;chart();document.getElementById('chh').scrollIntoView({behavior:'smooth'})}}};el.appendChild(c)})}
 function bars(){const a=[...D.sectors].filter(s=>s[W]!=null).sort((x,y)=>y[W]-x[W]);const mx=Math.max(...a.map(s=>Math.abs(s[W])));
 document.getElementById('bars').innerHTML=a.map(s=>{const p=Math.abs(s[W])/mx*50;const st=s[W]>=0?`left:50%;width:${p}%;background:var(--up)`:`left:${50-p}%;width:${p}%;background:var(--dn)`;return`<div class="bar"><div class="n">${s.name}</div><div class="t"><div class="z"></div><div class="f" style="${st}"></div></div><div class="v ${s[W]>=0?'up':'dn'}">${f(s[W])}</div></div>`}).join('')}
 function lists(){const a=[...D.subs].filter(s=>s[W]!=null&&s.n>=8).sort((x,y)=>y[W]-x[W]);const r=s=>`<div class="row"><span>${s.name.split('|')[1]} <span class="mut">(${s.name.split('|')[0]})</span></span><b class="${s[W]>=0?'up':'dn'}">${f(s[W])}</b></div>`;
