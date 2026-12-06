@@ -1,0 +1,45 @@
+name: index-store
+on:
+  workflow_dispatch:
+    inputs:
+      from_date:
+        description: "start date YYYY-MM-DD"
+        default: "2015-01-01"
+  schedule:
+    - cron: "55 13 * * 1-5"     # weekday 19:25 IST: add the day's NSE index closing file (posts nothing)
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: index-store
+  cancel-in-progress: false
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - env:
+          FROM_DATE: ${{ github.event.inputs.from_date || '2026-10-01' }}
+          BUDGET_MIN: "40"
+        run: python scripts/index_store.py
+      - name: Save indices
+        if: always()
+        run: |
+          git config user.name market-content-bot && git config user.email bot@users.noreply.github.com
+          git add -A store/indices 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Index store update"
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep 4; done
+      - name: Continue the backfill if days remain
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(cat store/indices/_more.flag 2>/dev/null)" = "1" ]; then
+            gh api -X POST repos/${{ github.repository }}/actions/workflows/index-store.yml/dispatches -f ref=main -f "inputs[from_date]=${{ github.event.inputs.from_date || '2015-01-01' }}"
+          fi
