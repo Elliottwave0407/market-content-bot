@@ -55,7 +55,7 @@ try:
         e = {"name": nm or bn, "isin": isin, "symbol": sym}
         if isin in nse: e["nse_sector"] = nse[isin][0]; e["nse_symbol"] = nse[isin][1]; e["src"] = "nse"
         out[c] = e
-        if "nse_sector" not in e: need.append(c)
+        need.append(c)   # NSE-listed companies also get Yahoo's industry, used as their sub-sector (NSE lists only the macro sector)
     p("covered by NSE lists:", len(codes) - len(need), "| need Yahoo:", len(need))
     subprocess.run([sys.executable, "-m", "pip", "install", "-q", "yfinance"], check=True)
     import yfinance as yf
@@ -76,7 +76,7 @@ try:
             cache[c] = v; fetched += 1
             if fetched % 40 == 0: json.dump(cache, open(f"{ROOT}/yahoo_cache.json", "w"))
             time.sleep(0.4)
-        if v.get("sector") or v.get("industry"): e["yf_sector"] = v.get("sector"); e["yf_industry"] = v.get("industry"); e["src"] = "yahoo"
+        if v.get("sector") or v.get("industry"): e["yf_sector"] = v.get("sector"); e["yf_industry"] = v.get("industry"); e["src"] = e.get("src") or "yahoo"
     json.dump(cache, open(f"{ROOT}/yahoo_cache.json", "w"))
     for c, e in out.items(): e.setdefault("src", "none")
     try: before = len(json.load(open(f"{ROOT}/sector_map.json")))
