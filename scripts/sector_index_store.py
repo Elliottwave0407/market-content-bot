@@ -38,10 +38,12 @@ def agg(rows):
             for k in range(4): a[1 + k] += w * x[k]
             a[5] += 1
     return [[k, round(a[0], 2), round(a[1], 4), round(a[2], 4), round(a[3], 4), round(a[4], 4), a[5]] for k, a in A.items()]
+DIAG = []
 MON = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"]
 def old_day(d):
     url = f"https://nsearchives.nseindia.com/content/historical/EQUITIES/{d.year}/{MON[d.month-1]}/cm{d.day:02d}{MON[d.month-1]}{d.year}bhav.csv.zip"
     r = requests.get(url, headers=UA, timeout=60)
+    if len(DIAG) < 6: DIAG.append(f"{d:%Y-%m-%d} {r.status_code} {len(r.content)}B {r.content[:60]!r}"); p("diag", DIAG[-1], url)
     if r.status_code != 200 or r.content[:2] != b"PK": return None
     z = zipfile.ZipFile(io.BytesIO(r.content)); rows = []
     for x in csv.DictReader(io.StringIO(z.read(z.namelist()[0]).decode("utf-8", "ignore"))):
@@ -91,7 +93,7 @@ try:
         d -= timedelta(days=1)
     todo = [d for d in days if f"{d:%Y-%m-%d}" not in have and f"{d:%Y-%m-%d}" not in nodata]
     p("old days to fetch:", len(todo), "| stored days:", len(have))
-    got = 0; errs = 0
+    got = 0; errs = 0; empties = 0
     for i, d in enumerate(todo):
         if time.time() - T0 > BUDGET: break
         key = f"{d:%Y-%m-%d}"
@@ -100,7 +102,10 @@ try:
             errs += 1; p("error", key, type(e).__name__, repr(e)[:60])
             if errs > 15 and got == 0: break
             continue
-        if not rows: nodata.add(key)
+        if not rows:
+            empties += 1
+            if got == 0 and empties >= 30: p("first 30 old days all empty: the old-format URL is not serving; stopping without remembering them"); break
+            if got > 0: nodata.add(key)
         else:
             res = agg(rows)
             if res: put(key, res); got += 1
