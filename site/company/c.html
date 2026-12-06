@@ -8,7 +8,7 @@ a{color:var(--mut)}h1{font-size:20px;margin:6px 0 2px;overflow-wrap:anywhere}h2{
 .tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:12px}th,td{text-align:right;padding:6px 4px;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}th{color:var(--mut);font-weight:500;font-size:12px}
 .up{color:var(--up)}.dn{color:var(--dn)}svg{display:block;width:100%;height:auto}
 .st{padding:8px 0;border-bottom:1px solid var(--line)}.st:last-child{border:0}.st small{display:block;color:var(--mut);font-size:11px;margin-bottom:2px}
-.seg{display:flex;gap:8px;align-items:center;font-size:13px;margin:4px 0}.seg .n{flex:0 0 42%;min-width:0;overflow-wrap:anywhere}.seg .t{flex:1;background:#222a33;height:8px;border-radius:4px}.seg .f{height:8px;border-radius:4px;background:var(--bar)}.seg .v{flex:0 0 44px;text-align:right;color:var(--mut)}
+details.sx>summary{font-size:15px;font-weight:600;margin:18px 0 6px;cursor:pointer}details.sx{margin:0}.kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}.kv div{background:#10151c;border:1px solid var(--line);border-radius:8px;padding:8px}.kv small{display:block;color:var(--mut);font-size:11px}.kv b{font-size:15px}ul.l{margin:6px 0;padding-left:18px}ul.l li{margin:4px 0}.ct{display:inline-block;font-size:10px;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);border:1px solid var(--line);border-radius:6px;padding:0 5px;margin-right:6px}.warn{border-color:#5a4b1f;background:#1d1a10}.seg{display:flex;gap:8px;align-items:center;font-size:13px;margin:4px 0}.seg .n{flex:0 0 42%;min-width:0;overflow-wrap:anywhere}.seg .t{flex:1;background:#222a33;height:8px;border-radius:4px}.seg .f{height:8px;border-radius:4px;background:var(--bar)}.seg .v{flex:0 0 44px;text-align:right;color:var(--mut)}
 </style></head><body>
 <a href="index.html">← Companies</a><div id="app"><p class="mut">Loading…</p></div>
 <script>
@@ -29,6 +29,7 @@ let h=`<h1>${esc(D.name)}</h1><div class="mut">${esc(D.sym||'')}${D.scrip?' · B
 const C=D.cov,done=!C.missing.length&&(C.cc_read||0)>0&&C.ar_fy;
 h+=`<div class="chips"><span class="chip ${done?'ok':'pt'}">${done?'Complete data':'Partial data'}</span><span class="chip">Results ${C.held.length} of ${C.expected.length} quarters</span><span class="chip">Concalls read ${C.cc_read||0} of ${C.cc_found||0}</span><span class="chip">Annual report ${C.ar_fy?'FY'+C.ar_fy:'not read yet'}</span></div>`;
 if(C.missing.length)h+=`<div class="box mut">Not available yet: ${C.missing.map(m=>esc(m.q||m)).join(', ')}. ${esc((C.missing[0]||{}).reason||'')}</div>`;
+h+='<!--RF-->';
 // results table
 const col=[['Latest ('+cur.q+')',cur],['Previous qtr',pv],['Year ago',yg]];
 const row=(lab,f,fmt)=>{const a=f(cur),b=pv?f(pv):null,c=yg?f(yg):null;return `<tr><td>${lab}</td><td>${fmt(a)}</td><td>${fmt(b)}</td><td>${fmt(c)}</td><td>${fmt===mp?dp(a,b):pc(g(a,b))}</td><td>${fmt===mp?dp(a,c):pc(g(a,c))}</td></tr>`};
@@ -42,13 +43,67 @@ s+=`<rect x="${X+bw*0.12}" y="${H-rh}" width="${bw*0.36}" height="${rh}" fill="v
 s+=`<text x="${X+bw/2}" y="${H+13}" text-anchor="middle" fill="#8b949e" font-size="10">${esc(x.q)}</text><text x="${X+bw/2}" y="${H+27}" text-anchor="middle" fill="#8b949e" font-size="10">${opm(x)==null?'':opm(x).toFixed(1)+'%'}</text>`});
 s+=`<text x="0" y="10" fill="#8b949e" font-size="10">▮ revenue  ▮ net profit  · below: EBITDA margin</text></svg>`;
 h+=`<h2>Last ${L.length} quarters</h2><div class="box">${s}</div>`;
-// statements
-const K=D.claims;
-if(K&&K.total){h+=`<h2>What management has said</h2><div class="mut">${K.total} statements tracked from concalls (${Object.entries(K.by).map(([k,v])=>v+' '+k.replace('_',' ')).join(', ')}). Extracted automatically from transcripts; check the source before relying on any line. Latest guidance:</div><div class="box">${(K.latest||[]).slice().reverse().map(c=>`<div class="st"><small>${esc(c.day)} · ${esc(c.period||'')}</small>${esc(c.statement)}</div>`).join('')||'<span class="mut">None recorded yet.</span>'}</div>`}
-// annual report
-const A=D.ar;
-if(A){h+=`<h2>Business (annual report FY${A.fy})</h2><div class="box">${esc(A.business||'')}${(A.segments||[]).length?'<div style="margin-top:8px">'+A.segments.map(sg=>`<div class="seg"><div class="n">${esc(sg.name)}</div><div class="t"><div class="f" style="width:${Math.min(100,sg.share_of_revenue_pct||0)}%"></div></div><div class="v">${sg.share_of_revenue_pct==null?'–':sg.share_of_revenue_pct+'%'}</div></div>`).join('')+'</div>':''}</div>`}
+
+const A=D.ar||{},P=D.price,K=D.claims;
+const li=a=>a&&a.length?'<ul class="l">'+a.map(x=>'<li>'+x+'</li>').join('')+'</ul>':'';
+const cr=v=>v==null?'':' · ₹'+(+v).toLocaleString('en-IN',{maximumFractionDigits:2})+' cr';
+const lnk=(u,t)=>u?` <a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`:'';
+const sec=(t,body,note,open)=>body?`<details class="sx"${open?' open':''}><summary>${t}</summary>${note?'<div class="mut">'+note+'</div>':''}<div class="box">${body}</div></details>`:'';
+const AR_NOTE='Read by software from the annual report'+(A.fy?' (FY'+A.fy+')':'')+'; check the source for anything you rely on.'+lnk(A.src,'Source');
+// read this first
+let rf=[];const au=A.auditor||{};
+if(au.name||au.opinion)rf.push('<b>Auditor:</b> '+esc(au.name||'')+(au.opinion?' · '+esc(au.opinion):''));
+const QE=au.qualifications_or_emphasis||[];QE.slice(0,4).forEach(x=>rf.push('<b>Auditor’s emphasis or qualification:</b> '+esc(x)));if(QE.length>4)rf.push('<span class="mut">…and '+(QE.length-4)+' more in the report.</span>');
+const LT=(A.litigation||[]).filter(x=>!/^\s*(no|nil|zero|none|not applicable|there (is|are|were) no)\b/i.test(x));LT.slice(0,4).forEach(x=>rf.push('<b>Litigation:</b> '+esc(x)));
+const CLb=(A.contingent_liabilities||[]).filter(x=>x&&x.amount_cr!=null).sort((a,b)=>b.amount_cr-a.amount_cr);CLb.slice(0,4).forEach(x=>rf.push('<b>Contingent liability:</b> '+esc(x.nature||'')+cr(x.amount_cr)));if(CLb.length>4)rf.push('<span class="mut">…and '+(CLb.length-4)+' smaller items; total of all listed ₹'+CLb.reduce((a,b)=>a+b.amount_cr,0).toLocaleString('en-IN',{maximumFractionDigits:1})+' cr.</span>');
+if(D.esm)rf.unshift('<b>Exchange surveillance:</b> on the BSE enhanced surveillance (ESM) list, stage '+esc(D.esm)+'.');
+let RFH='';if(rf.length)RFH=`<h2>Read this first</h2><div class="mut">Items that deserve attention before the numbers. ${AR_NOTE}</div><div class="box warn">${li(rf)}</div>`;
+
+// stock
+if(P){const f1=v=>v==null?'–':(v>0?'+':'')+v.toFixed(1)+'%',cc=v=>v==null?'':v>0?'up':'dn';
+const fromHi=(P.last/P.hi-1)*100,st50=P.sma50?(P.last>=P.sma50?'above':'below'):null,st200=P.sma200?(P.last>=P.sma200?'above':'below'):null;
+const W=P.w,Wd=520,Hh=180,pd=8;const ys=W.map(x=>x[1]);const sma=ys.map((_,i)=>i>=39?ys.slice(i-39,i+1).reduce((a,b)=>a+b,0)/40:null);
+const mn=Math.min(...ys),mxp=Math.max(...ys),X=i=>pd+i/(W.length-1)*(Wd-2*pd),Y=v=>pd+(1-(v-mn)/(mxp-mn||1))*(Hh-2*pd);
+const path=arr=>arr.map((v,i)=>v==null?'':(arr.slice(0,i).some(z=>z!=null)?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1)).join(' ');
+const svg=`<svg viewBox="0 0 ${Wd} ${Hh+16}" role="img" aria-label="Weekly closing price"><path d="${path(ys)}" fill="none" stroke="#e6edf3" stroke-width="1.6"/><path d="${path(sma)}" fill="none" stroke="#d29922" stroke-width="1.2"/><text x="${pd}" y="${Hh+12}" fill="#8b949e" font-size="10">${esc(W[0][0])}</text><text x="${Wd-pd}" y="${Hh+12}" text-anchor="end" fill="#8b949e" font-size="10">${esc(W[W.length-1][0])}</text><text x="${Wd/2}" y="${Hh+12}" text-anchor="middle" fill="#8b949e" font-size="10">white: weekly close · orange: 40-week average</text></svg>`;
+h+=`<h2>The stock</h2><div class="mut">${esc(P.ex)} closing prices to ${esc(P.date)}, adjusted for splits and bonuses. Not investment advice.</div><div class="box"><div class="kv"><div><small>Last close</small><b>₹${P.last.toLocaleString('en-IN')}</b></div><div><small>1 month</small><b class="${cc(P.r1m)}">${f1(P.r1m)}</b></div><div><small>3 months</small><b class="${cc(P.r3m)}">${f1(P.r3m)}</b></div><div><small>6 months</small><b class="${cc(P.r6m)}">${f1(P.r6m)}</b></div><div><small>1 year</small><b class="${cc(P.r1y)}">${f1(P.r1y)}</b></div><div><small>All stocks, 1 year</small><b>${f1(P.mkt1y)}</b></div><div><small>52-week high / low</small><b>₹${P.hi.toLocaleString('en-IN')} / ₹${P.lo.toLocaleString('en-IN')}</b></div><div><small>From 52-week high</small><b class="${cc(fromHi)}">${f1(fromHi)}</b></div><div><small>50 / 200-day average</small><b>${st50||'–'} / ${st200||'–'}</b></div></div><div style="margin-top:10px">${svg}</div></div>`}
+// business
+(function(){const B=A.business;if(!B)return;let body='';
+if(typeof B==='string')body=esc(B);else{body=esc(B.description||'');const L=[];
+const names=(B.products||[]).slice(0,6).map(x=>'<b>'+esc(x.name||'')+'</b>'+(x.share_of_revenue_pct!=null?' ('+x.share_of_revenue_pct+'% of revenue)':'')+(x.note?' · '+esc(x.note):''));
+if(names.length)L.push('<b>What it sells</b>'+li(names));
+const cu=(B.customers||[]).slice(0,6).map(esc);if(cu.length)L.push('<b>Who buys</b>'+li(cu));
+const em=(B.end_markets||[]).slice(0,6).map(esc);if(em.length)L.push('<b>End markets</b>'+li(em));
+const ge=(B.geographies||[]).slice(0,5).map(x=>esc(x.name||x)+(x.share_pct!=null?' · '+x.share_pct+'%':''));if(ge.length)L.push('<b>Where</b>'+li(ge));
+const pl=(B.plants||[]).slice(0,3).map(x=>esc(x.location||x)+(x.capacity?' · '+esc(x.capacity):''));if(pl.length)L.push('<b>Sites</b>'+li(pl));
+const co=(B.competitors_named||[]).map(esc);if(co.length)L.push('<b>Competitors the company names</b>'+li(co));
+const bc=(B.brands_or_certifications||[]).slice(0,6).map(esc);if(bc.length)L.push('<b>Brands, licences and certifications</b>'+li(bc));
+body+=L.join('')}
+h+=`<h2>Business${A.fy?' (annual report FY'+A.fy+')':''}</h2><div class="mut">${AR_NOTE}</div><div class="box">${body}${(D.seg||[]).length?'<div style="margin-top:8px"><b>Revenue by segment</b></div>'+D.seg.map(sg=>`<div class="seg"><div class="n">${esc(sg.name)}</div><div class="t"><div class="f" style="width:${Math.min(100,sg.share_of_revenue_pct||0)}%"></div></div><div class="v">${sg.share_of_revenue_pct==null?'–':sg.share_of_revenue_pct+'%'}</div></div>`).join(''):''}</div>`})();
+// outlook, capex, orders
+const out=[];
+(A.outlook||[]).forEach(x=>out.push('<b>Outlook:</b> '+esc(x.statement||x)));
+(A.capex_plans||[]).forEach(x=>out.push('<b>Capex:</b> '+esc(x.item||'')+cr(x.amount_cr)+(x.timeline?' · '+esc(x.timeline):'')));
+(A.orders_or_contracts||[]).forEach(x=>out.push('<b>Orders:</b> '+esc(x.statement||x)));
+h+=sec('Outlook, capex and orders',li(out),AR_NOTE,true);
+// said on each call
+if((D.calls||[]).length){const CT={guidance:'guidance',capex:'capex',order_book:'orders',margin:'margin',demand:'demand',capacity:'capacity'};
+h+=`<details class="sx" open><summary>What management said, call by call</summary><div class="mut">${K&&K.total?K.total+' statements tracked in all. ':''}Extracted automatically from concall transcripts; the latest ${D.calls.length} calls are shown with the transcript link.</div>`+D.calls.map(c=>`<div class="box"><div class="mut"><b>${esc(c.day)}</b>${lnk(c.src,'Transcript')}</div>${li(c.items.map(x=>`<span class="ct">${esc(CT[x.cat]||x.cat||'note')}</span>${esc(x.st)}${x.per?' <span class="mut">('+esc(x.per)+')</span>':''}`))}</div>`).join('')+'</details>'}
+// presentations
+if((D.ppt||[]).length)h+=`<details class="sx"><summary>From the company’s own presentations</summary><div class="mut">Read by software from investor presentations.</div>`+D.ppt.map(c=>`<div class="box"><div class="mut"><b>${esc(c.day)}</b>${lnk(c.url,'Presentation')}</div>${li(c.items.map(x=>`${esc(x.st)}${x.per?' <span class="mut">('+esc(x.per)+')</span>':''}${x.slide?' <span class="mut">· slide '+x.slide+'</span>':''}`))}</div>`).join('')+'</details>';
+// risks
+h+=sec('Risks the company lists',li((A.risks||[]).map(esc)),AR_NOTE);
+// borrowings, related parties, subsidiaries, people, governance
+const fin=[];
+(A.borrowings||[]).forEach(x=>fin.push('<b>Borrowing:</b> '+esc(x.lender_or_type||'')+cr(x.amount_cr)+(x.note?' · '+esc(x.note):'')));
+(A.related_party||[]).forEach(x=>fin.push('<b>Related party:</b> '+esc(x.party||'')+(x.nature?' · '+esc(x.nature):'')+cr(x.amount_cr)));
+(A.subsidiaries||[]).forEach(x=>fin.push('<b>Subsidiary:</b> '+esc(x.name||'')+(x.holding_pct!=null?' · '+x.holding_pct+'%':'')+(x.business?' · '+esc(x.business):'')));
+if(A.dividend_per_share!=null)fin.push('<b>Dividend per share:</b> ₹'+esc(A.dividend_per_share));
+h+=sec('Borrowings, related parties and subsidiaries',li(fin),AR_NOTE);
+const gv=((A.governance||{}).director_changes||[]).map(x=>'<b>Board:</b> '+esc(x));
+const km=[];const seen=new Set();((A.people||{}).key_management||[]).forEach(x=>{const k=(x.name||'').replace(/^(Mr|Ms|Mrs|Dr)\.?\s+/i,'').toLowerCase();if(k&&!seen.has(k)){seen.add(k);km.push('<b>'+esc(x.name)+'</b> · '+esc(x.role||''))}});
+h+=sec('People and board',li(km.concat(gv)),AR_NOTE);
 h+=`<p class="mut" style="margin-top:22px">Data built ${esc(D.asof)} from stored exchange filings, concall transcripts and annual reports. Facts only: no ratings, scores or recommendations. Test version.</p>`;
-document.getElementById('app').innerHTML=h;
+h=h.replace('<!--RF-->',RFH);document.getElementById('app').innerHTML=h;
 }).catch(()=>{document.getElementById('app').innerHTML='<p>Company not found in the pilot set.</p>'});
 </script></body></html>
