@@ -5,6 +5,9 @@ on:
       create:
         description: "create the Pages project if missing (1) or only check (0)"
         default: "0"
+      name:
+        description: "Pages project name"
+        default: "fingod"
 permissions:
   contents: read
 jobs:
@@ -17,6 +20,7 @@ jobs:
           T: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           A: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CREATE: ${{ github.event.inputs.create }}
+          PNAME: ${{ github.event.inputs.name }}
         run: |
           echo "token length: ${#T}  account id length: ${#A}"
           code=$(curl -s -o /tmp/v.json -w '%{http_code}' -H "Authorization: Bearer $T" https://api.cloudflare.com/client/v4/user/tokens/verify)
@@ -24,6 +28,6 @@ jobs:
           code=$(curl -s -o /tmp/p.json -w '%{http_code}' -H "Authorization: Bearer $T" "https://api.cloudflare.com/client/v4/accounts/$A/pages/projects")
           echo "::notice title=pages-list::http $code $(python3 -c "import json;d=json.load(open('/tmp/p.json'));print(d.get('success'),'projects',len(d.get('result') or []),[x['name'] for x in (d.get('result') or [])],[e.get('message') for e in d.get('errors',[])])")"
           if [ "$CREATE" = "1" ]; then
-            code=$(curl -s -o /tmp/c.json -w '%{http_code}' -X POST -H "Authorization: Bearer $T" -H "Content-Type: application/json" "https://api.cloudflare.com/client/v4/accounts/$A/pages/projects" -d '{"name":"fingod-sector","production_branch":"main"}')
+            code=$(curl -s -o /tmp/c.json -w '%{http_code}' -X POST -H "Authorization: Bearer $T" -H "Content-Type: application/json" "https://api.cloudflare.com/client/v4/accounts/$A/pages/projects" -d "{\"name\":\"$PNAME\",\"production_branch\":\"main\"}")
             echo "::notice title=pages-create::http $code $(python3 -c "import json;d=json.load(open('/tmp/c.json'));print(d.get('success'),(d.get('result') or {}).get('subdomain'),[e.get('message') for e in d.get('errors',[])])")"
           fi

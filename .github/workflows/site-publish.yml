@@ -1,4 +1,4 @@
-name: sector-site
+name: site-publish
 on:
   workflow_dispatch:
     inputs:
@@ -24,8 +24,8 @@ jobs:
       - name: Build the data files from the stored prices
         run: |
           python3 scripts/sector_unify.py > /dev/null
-          python3 scripts/sector_heat_data.py site/heat.json
-          python3 scripts/sector_candles.py site/cand
+          python3 scripts/sector_heat_data.py site/sectors/heat.json
+          python3 scripts/sector_candles.py site/sectors/cand
           du -sh site; ls site | head
       - uses: actions/setup-node@v4
         with:
@@ -43,6 +43,6 @@ jobs:
         run: |
           for n in SITE_PASSWORD GOOGLE_CLIENT_ID GOOGLE_CLIENT_SECRET SESSION_SECRET ALLOWED_EMAILS; do
             v="${!n}"
-            if [ -n "$v" ]; then printf '%s' "$v" | npx --yes wrangler@3 pages secret put "$n" --project-name fingod-sector > /dev/null && echo "set $n"; else echo "no $n"; fi
+            if [ -n "$v" ]; then printf '%s' "$v" | npx --yes wrangler@3 pages secret put "$n" --project-name fingod > /dev/null && echo "set $n"; else echo "no $n"; fi
           done
-          npx --yes wrangler@3 pages deploy site --project-name fingod-sector --branch main --commit-dirty=true
+          npx --yes wrangler@3 pages deploy site --project-name fingod --branch main --commit-dirty=true
