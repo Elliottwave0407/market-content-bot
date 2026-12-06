@@ -1,0 +1,26 @@
+name: cronjob-sync
+on:
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: "1 = print the plan only, 0 = create/update the cron-job.org jobs"
+        default: "1"
+permissions:
+  contents: read
+concurrency:
+  group: cronjob-sync
+  cancel-in-progress: false
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - env:
+          CRONJOB_API_KEY: ${{ secrets.CRONJOB_API_KEY }}
+          DRY: ${{ github.event.inputs.dry || '1' }}
+        run: python scripts/cronjob_sync.py
