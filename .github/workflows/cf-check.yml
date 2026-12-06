@@ -1,0 +1,29 @@
+name: cf-check
+on:
+  workflow_dispatch:
+    inputs:
+      create:
+        description: "create the Pages project if missing (1) or only check (0)"
+        default: "0"
+permissions:
+  contents: read
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check the Cloudflare token and account (prints no secrets)
+        env:
+          T: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          A: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CREATE: ${{ github.event.inputs.create }}
+        run: |
+          echo "token length: ${#T}  account id length: ${#A}"
+          code=$(curl -s -o /tmp/v.json -w '%{http_code}' -H "Authorization: Bearer $T" https://api.cloudflare.com/client/v4/user/tokens/verify)
+          echo "::notice title=token-verify::http $code $(python3 -c "import json;d=json.load(open('/tmp/v.json'));print(d.get('success'),d.get('result',{}).get('status'),[e.get('message') for e in d.get('errors',[])])")"
+          code=$(curl -s -o /tmp/p.json -w '%{http_code}' -H "Authorization: Bearer $T" "https://api.cloudflare.com/client/v4/accounts/$A/pages/projects")
+          echo "::notice title=pages-list::http $code $(python3 -c "import json;d=json.load(open('/tmp/p.json'));print(d.get('success'),'projects',len(d.get('result') or []),[x['name'] for x in (d.get('result') or [])],[e.get('message') for e in d.get('errors',[])])")"
+          if [ "$CREATE" = "1" ]; then
+            code=$(curl -s -o /tmp/c.json -w '%{http_code}' -X POST -H "Authorization: Bearer $T" -H "Content-Type: application/json" "https://api.cloudflare.com/client/v4/accounts/$A/pages/projects" -d '{"name":"fingod-sector","production_branch":"main"}')
+            echo "::notice title=pages-create::http $code $(python3 -c "import json;d=json.load(open('/tmp/c.json'));print(d.get('success'),(d.get('result') or {}).get('subdomain'),[e.get('message') for e in d.get('errors',[])])")"
+          fi
