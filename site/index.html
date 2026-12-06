@@ -1,0 +1,105 @@
+<title>Sector Pulse</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+:root{color-scheme:dark;--bg:#0d1117;--card:#161b22;--fg:#e6edf3;--mut:#8b949e;--line:#262d36;--up:#2ea36b;--dn:#d1495b}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--fg);font:14px/1.4 system-ui,sans-serif;margin:0;padding-block:16px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));max-width:760px;margin-inline:auto}
+h1{font-size:20px;margin:0}h2{font-size:15px;margin:22px 0 4px}.mut{color:var(--mut);font-size:12px;margin:0 0 10px}
+.tabs{display:flex;gap:6px;margin:12px 0}.tabs button{flex:1;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:9px;font-size:14px}.tabs button.on{border-color:var(--fg);font-weight:600}
+#tm{position:relative;width:100%;height:440px;border-radius:8px;overflow:hidden}
+.c{position:absolute;overflow:hidden;padding:4px 5px;border:1px solid var(--bg);color:#fff;line-height:1.15;cursor:pointer}
+.c b{display:block;font-size:11px;font-weight:600}.c span{font-size:11px;opacity:.95}
+.bar{display:grid;grid-template-columns:minmax(90px,36%) 1fr 52px;gap:8px;align-items:center;margin:5px 0;font-size:12px}
+.bar .t{height:14px;position:relative;background:var(--card);border-radius:3px}.bar .f{position:absolute;top:0;bottom:0}.bar .z{position:absolute;left:50%;top:-2px;bottom:-2px;width:1px;background:var(--mut)}
+.bar .n{overflow-wrap:anywhere}.bar .v{text-align:right}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:520px){.two{grid-template-columns:1fr}}
+.box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px;min-width:0}.box h3{margin:0 0 6px;font-size:13px}
+.row{display:flex;justify-content:space-between;gap:8px;font-size:12px;padding:3px 0;border-bottom:1px solid var(--line)}.row:last-child{border:0}.row small{display:block;color:var(--mut);font-size:11px}.row>span{min-width:0;overflow-wrap:anywhere}
+.up{color:#3fb97c}.dn{color:#e5707f}
+.br{display:flex;height:12px;border-radius:3px;overflow:hidden;background:var(--line)}
+select{width:100%;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:10px;font-size:16px}.k{display:inline-block;width:14px;height:3px;vertical-align:middle;margin:0 4px 0 10px}
+.ctl{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.ctl button{background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:6px 10px;font-size:13px}.ctl button.on{border-color:var(--fg);font-weight:600}#ch{width:100%;height:340px}
+.mg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}@media(min-width:560px){.mg{grid-template-columns:repeat(3,minmax(0,1fr))}}.m{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 8px;cursor:pointer;min-width:0}.m b{display:block;font-size:11px;overflow-wrap:anywhere}.m span{font-size:11px}
+button.back{background:none;border:0;color:var(--mut);font-size:13px;padding:0;margin:6px 0}
+</style>
+<h1>Sector Pulse</h1><p class="mut" id="as"></p>
+<div class="tabs" id="tabs"></div>
+<div id="tmh"><button class="back" id="back" hidden>← all sectors</button><div id="tm"></div></div>
+<div id="mv" hidden><h2 id="mvh"></h2><p class="mut">Stocks above ₹100 cr market cap, for the period selected above.</p><div class="two"><div class="box"><h3>Top 10 gainers</h3><div id="mup"></div></div><div class="box"><h3>Top 10 losers</h3><div id="mdn"></div></div></div></div>
+<p class="mut">Box size = market cap. Colour = market-cap-weighted price change. Tap a sector to open its sub-sectors.</p>
+<h2>All sectors at a glance</h2><p class="mut">Last year of each sector index with its 200-day average (orange). Green: trading above the 200 DMA. Red: below. Tap one to open its full chart below.</p><div id="mini" class="mg"></div>
+<h2 id="chh">Sector and sub-sector chart</h2><p class="mut">Our own market-cap-weighted index. Pinch or drag to zoom and move. Candle high and low are the weighted highs and lows of the member stocks, so they mark an outer range.</p>
+<select id="sel"></select>
+<div class="ctl" id="rng"></div><div class="ctl" id="tfs"></div>
+<div id="st" class="mut" style="margin:8px 0"></div><div id="ch"></div>
+<div class="mut" id="lg"></div>
+<h2>Who is leading and lagging</h2><div id="bars"></div>
+<h2>Tailwinds and headwinds (sub-sectors)</h2><div class="two"><div class="box"><h3>Strongest</h3><div id="top"></div></div><div class="box"><h3>Weakest</h3><div id="bot"></div></div></div>
+<h2>Where the money is moving</h2><p class="mut">Today's traded value against the 20-day average. Above 100% means more money than usual is changing hands.</p><div id="tv"></div>
+<h2>Breadth</h2><p class="mut">Share of stocks up (green) and down (red) today.</p><div id="br"></div>
+<p class="mut" style="margin-top:20px">Built from stored exchange closing prices (adjusted for splits and bonuses). Companies below the sector level are weighted by market cap. Test version.</p>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lightweight-charts@4.1.3/dist/lightweight-charts.standalone.production.js"></script>
+<script>
+Promise.all([fetch('heat.json').then(r=>r.json()),fetch('cand/index.json').then(r=>r.json())]).then(([D,I])=>{
+let W='1D',open=null;const lim={'1D':3,'1W':6,'1M':12};
+const col=v=>{if(v==null)return'#333';const t=Math.max(-1,Math.min(1,v/lim[W]));return t>=0?d3.interpolateRgb('#2b3a33','#1fa463')(t):d3.interpolateRgb('#3a2d31','#d1495b')(-t)};
+const f=v=>(v>0?'+':'')+v.toFixed(2)+'%';
+document.getElementById('as').textContent='As of close, '+D.asof+' · '+D.sectors.length+' sectors · '+D.sectors.reduce((a,s)=>a+s.n,0).toLocaleString('en-IN')+' stocks';
+const tabs=document.getElementById('tabs');['1D','1W','1M'].forEach(w=>{const b=document.createElement('button');b.textContent=w==='1D'?'Today':w==='1W'?'1 week':'1 month';b.onclick=()=>{W=w;draw()};b.dataset.w=w;tabs.appendChild(b)});
+document.getElementById('back').onclick=()=>{open=null;draw()};
+function tree(){const el=document.getElementById('tm');el.innerHTML='';const w=el.clientWidth,h=el.clientHeight;
+let items=open?D.subs.filter(s=>s.name.startsWith(open+'|')).map(s=>({...s,label:s.name.split('|')[1]})):D.sectors.map(s=>({...s,label:s.name}));
+const root=d3.hierarchy({children:items}).sum(d=>d.mcap||0);d3.treemap().size([w,h]).paddingInner(1).round(true)(root);
+root.leaves().forEach(n=>{const d=n.data,c=document.createElement('div');c.className='c';const x=n.x1-n.x0,y=n.y1-n.y0;Object.assign(c.style,{left:n.x0+'px',top:n.y0+'px',width:x+'px',height:y+'px',background:col(d[W])});
+if(x>46&&y>30){c.innerHTML='<b></b><span></span>';c.firstChild.textContent=d.label;c.lastChild.textContent=d[W]==null?'':f(d[W])}
+if(!open)c.onclick=()=>{open=d.name;if(I.sectors[d.name]){sel.value='S|'+d.name;chart()}draw()};el.appendChild(c)})}
+function bars(){const a=[...D.sectors].filter(s=>s[W]!=null).sort((x,y)=>y[W]-x[W]);const mx=Math.max(...a.map(s=>Math.abs(s[W])));
+document.getElementById('bars').innerHTML=a.map(s=>{const p=Math.abs(s[W])/mx*50;const st=s[W]>=0?`left:50%;width:${p}%;background:var(--up)`:`left:${50-p}%;width:${p}%;background:var(--dn)`;return`<div class="bar"><div class="n">${s.name}</div><div class="t"><div class="z"></div><div class="f" style="${st}"></div></div><div class="v ${s[W]>=0?'up':'dn'}">${f(s[W])}</div></div>`}).join('')}
+function lists(){const a=[...D.subs].filter(s=>s[W]!=null&&s.n>=8).sort((x,y)=>y[W]-x[W]);const r=s=>`<div class="row"><span>${s.name.split('|')[1]} <span class="mut">(${s.name.split('|')[0]})</span></span><b class="${s[W]>=0?'up':'dn'}">${f(s[W])}</b></div>`;
+document.getElementById('top').innerHTML=a.slice(0,6).map(r).join('');document.getElementById('bot').innerHTML=a.slice(-6).reverse().map(r).join('')}
+function tv(){const a=D.sectors.filter(s=>s.tv20>0).map(s=>({...s,x:s.tv/s.tv20*100})).sort((p,q)=>q.x-p.x);const mx=Math.max(...a.map(s=>s.x),150);
+document.getElementById('tv').innerHTML=a.map(s=>`<div class="bar"><div class="n">${s.name}</div><div class="t"><div class="z" style="left:${100/mx*100}%"></div><div class="f" style="left:0;width:${s.x/mx*100}%;background:${s.x>=100?'var(--up)':'#4b5563'}"></div></div><div class="v">${Math.round(s.x)}%</div></div>`).join('')}
+function br(){const a=[...D.sectors].sort((x,y)=>y.up/(y.up+y.dn)-x.up/(x.up+x.dn));
+document.getElementById('br').innerHTML=a.map(s=>{const t=s.up+s.dn||1;return`<div class="bar"><div class="n">${s.name}</div><div class="br"><div style="width:${s.up/t*100}%;background:var(--up)"></div><div style="width:${s.dn/t*100}%;background:var(--dn)"></div></div><div class="v">${s.up}/${s.dn}</div></div>`}).join('')}
+function movers(){const box=document.getElementById('mv');box.hidden=!open;if(!open)return;const M=(D.movers[open]||{})[W]||{up:[],dn:[]};const r=x=>`<div class="row"><span><b>${x.s||x.n}</b><small>${x.n}</small></span><b class="${x[W]>=0?'up':'dn'}">${f(x[W])}</b></div>`;document.getElementById('mvh').textContent='Top movers in '+open+' · '+(W==='1D'?'today':W==='1W'?'1 week':'1 month');document.getElementById('mup').innerHTML=M.up.map(r).join('');document.getElementById('mdn').innerHTML=M.dn.map(r).join('')}
+
+
+function sma(a,n){const o=[];let s=0;for(let i=0;i<a.length;i++){s+=a[i];if(i>=n)s-=a[i-n];if(i>=n-1)o.push(s/n)}return o}
+const sel=document.getElementById('sel');const G={};I.groups.forEach(g=>G[(g.k+'|'+g.name)]=g);
+I.groups.filter(g=>g.k==='S').sort((p,q)=>p.name.localeCompare(q.name)).forEach(g=>{const o=document.createElement('option');o.value='S|'+g.name;o.textContent=g.name;sel.appendChild(o)});
+const og=document.createElement('optgroup');og.label='Sub-sectors';I.groups.filter(g=>g.k==='U').sort((p,q)=>p.name.localeCompare(q.name)).forEach(g=>{const o=document.createElement('option');o.value='U|'+g.name;o.textContent=g.name.replace('|',' · ');og.appendChild(o)});sel.appendChild(og);
+let RNG='1Y',TF='D',STY='C',MA={50:true,100:true,200:true},cache={},chartObj=null;
+const RN={'1M':21,'3M':63,'6M':126,'1Y':252,'3Y':756,'5Y':1260,'All':1e9};
+function btns(id,opts,get,set){const el=document.getElementById(id);el.innerHTML='';opts.forEach(([k,l])=>{const b=document.createElement('button');b.textContent=l;b.className=get(k)?'on':'';b.onclick=()=>{set(k);chart()};el.appendChild(b)})}
+function agg(a,tf){if(tf==='D')return a;const m=new Map();a.forEach(r=>{const d=new Date(r[0]+'T00:00:00Z');let k;if(tf==='M')k=r[0].slice(0,7);else{const t=new Date(d);t.setUTCDate(d.getUTCDate()-((d.getUTCDay()+6)%7));k=t.toISOString().slice(0,10)}const x=m.get(k);if(!x)m.set(k,[r[0],r[1],r[2],r[3],r[4]]);else{x[2]=Math.max(x[2],r[2]);x[3]=Math.min(x[3],r[3]);x[4]=r[4];x[0]=r[0]}});return[...m.values()]}
+async function chart(){const v=sel.value,g=G[v];if(!g)return;
+btns('rng',Object.keys(RN).map(k=>[k,k]),k=>k===RNG,k=>RNG=k);btns('tfs',[['D','Daily'],['W','Weekly'],['M','Monthly'],['C','Candles'],['L','Line'],[50,'50 DMA'],[100,'100 DMA'],[200,'200 DMA']],k=>k==='C'?STY==='C':k==='L'?STY==='L':['D','W','M'].includes(k)?TF===k:MA[k],k=>{if(k==='C'||k==='L')STY=k;else if(['D','W','M'].includes(k))TF=k;else MA[k]=!MA[k]});
+if(!cache[g.id])cache[g.id]=await fetch('cand/g'+g.id+'.json').then(r=>r.json());
+const raw=cache[g.id];const dl=raw.map(r=>r[4]);const tfd=agg(raw,TF);
+const el=document.getElementById('ch');el.innerHTML='';
+const c=LightweightCharts.createChart(el,{width:el.clientWidth,height:340,layout:{background:{color:'#0d1117'},textColor:'#8b949e'},grid:{vertLines:{color:'#1b222c'},horzLines:{color:'#1b222c'}},rightPriceScale:{borderColor:'#262d36'},timeScale:{borderColor:'#262d36'},crosshair:{mode:0}});chartObj=c;
+const t=r=>r[0];
+const main=STY==='C'?c.addCandlestickSeries({upColor:'#2ea36b',downColor:'#d1495b',borderVisible:false,wickUpColor:'#2ea36b',wickDownColor:'#d1495b'}):c.addLineSeries({color:'#e6edf3',lineWidth:2});
+main.setData(tfd.map(r=>STY==='C'?{time:r[0],open:r[1],high:r[2],low:r[3],close:r[4]}:{time:r[0],value:r[4]}));
+const cl=tfd.map(r=>r[4]);const colr={50:'#58a6ff',100:'#a371f7',200:'#e5a03a'};
+Object.keys(MA).forEach(n=>{if(!MA[n])return;const a=sma(cl,+n);if(!a.length)return;const s=c.addLineSeries({color:colr[n],lineWidth:1.5,priceLineVisible:false,lastValueVisible:false});s.setData(a.map((x,i)=>({time:tfd[i+(+n)-1][0],value:x})))});
+const hi=Math.max(...raw.map(r=>r[2]));main.createPriceLine({price:hi,color:'#e3b341',lineWidth:1,lineStyle:2,title:'high'});
+const a200=sma(cl,200),mk=[];for(let i=1;i<a200.length;i++){const k=i+199,p=cl[k-1]>a200[i-1],q=cl[k]>a200[i];if(p!==q)mk.push({time:tfd[k][0],position:q?'belowBar':'aboveBar',color:q?'#2ea36b':'#d1495b',shape:q?'arrowUp':'arrowDown',text:q?'above 200':'below 200'})}
+if(MA[200])main.setMarkers(mk);
+const n=raw.length-1,pc=(a,b)=>((a/b-1)*100).toFixed(1)+'%';const A=(a,k)=>{const x=sma(dl,k);return x.length?x[x.length-1]:null};
+const ab=(k)=>{const x=A(dl,k);return x==null?'':(dl[n]>x?'above ':'below ')+k+' DMA ('+pc(dl[n],x)+')'};
+document.getElementById('st').innerHTML='<b>'+dl[n].toFixed(1)+'</b> as of '+raw[n][0]+' · '+(dl[n]>=hi*0.9999?'<b>at its high</b>':'<b>'+pc(dl[n],hi).replace('-','')+' below the high</b>')+' of '+g.from+' to now · '+[ab(50),ab(100),ab(200)].filter(Boolean).join(' · ');
+document.getElementById('lg').innerHTML='Data from '+g.from+' ('+g.n+' trading days). Weighted by current market caps; NSE and BSE.';
+const days=RN[RNG];if(days<tfd.length*(TF==='D'?1:TF==='W'?5:21))c.timeScale().setVisibleLogicalRange({from:Math.max(0,tfd.length-Math.ceil(days/(TF==='D'?1:TF==='W'?5:21))),to:tfd.length+2});else c.timeScale().fitContent()}
+sel.onchange=chart;
+
+async function minis(){const el=document.getElementById('mini');const sec=I.groups.filter(g=>g.k==='S').sort((p,q)=>p.name.localeCompare(q.name));
+const all=await Promise.all(sec.map(g=>fetch('cand/g'+g.id+'.json').then(r=>r.json()).then(d=>{cache[g.id]=d;return[g,d]})));
+el.innerHTML='';all.forEach(([g,d])=>{const cl=d.map(r=>r[4]),a=sma(cl,200);if(!a.length)return;const n=cl.length-1,above=cl[n]>a[a.length-1],pc=((cl[n]/a[a.length-1]-1)*100).toFixed(1);
+const k=Math.min(252,cl.length),y=cl.slice(-k),y2=a.slice(-Math.min(a.length,k));const lo=Math.min(...y,...y2),hi=Math.max(...y,...y2);const X=(i,len)=>i/(len-1)*100,Y=v=>38-(v-lo)/(hi-lo||1)*36;
+const path=(arr,off)=>arr.map((v,i)=>(i?'L':'M')+X(i+off,k).toFixed(1)+' '+Y(v).toFixed(1)).join('');
+const c=document.createElement('div');c.className='m';c.innerHTML='<b></b><svg viewBox="0 0 100 40" width="100%" height="40" preserveAspectRatio="none"><path d="'+path(y2,k-y2.length)+'" fill="none" stroke="#e5a03a" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="'+path(y,0)+'" fill="none" stroke="'+(above?'#3fb97c':'#e5707f')+'" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg><span class="'+(above?'up':'dn')+'">'+(above?'above':'below')+' 200 DMA ('+(pc>0?'+':'')+pc+'%)</span>';c.firstChild.textContent=g.name;
+c.onclick=()=>{sel.value='S|'+g.name;chart();document.getElementById('chh').scrollIntoView({behavior:'smooth'})};el.appendChild(c)})}
+function draw(){tabs.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.w===W));document.getElementById('back').hidden=!open;tree();bars();lists();movers()}
+draw();tv();br();chart();minis();addEventListener('resize',()=>{tree();chart()})});
+</script>
