@@ -5,6 +5,9 @@ on:
       from_date:
         description: "start date YYYY-MM-DD"
         default: "2010-01-01"
+  workflow_run:
+    workflows: ["prices-store"]
+    types: [completed]
   schedule:
     - cron: "50 14 * * 1-5"     # weekday 20:20 IST, after prices-store: add the day to the sector index store (posts nothing)
 permissions:
@@ -15,6 +18,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   a:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 55
     steps:
