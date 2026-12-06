@@ -125,6 +125,64 @@ def ppt_block(isin):
 try: ESM = json.load(open(S + 'esm/bse_latest.json'))['list']
 except Exception: ESM = {}
 
+# ---- ratios from stored quarterly results (trailing four quarters) ----
+MQ = {'Mar': 0, 'Jun': 1, 'Sep': 2, 'Dec': 3}
+def qi(l):
+    m, y = l.split('-'); return (2000 + int(y)) * 4 + MQ[m]
+def ssum(by, end, k):
+    v = [by.get(end - j, {}).get(k) for j in range(4)]
+    return None if any(x is None for x in v) else sum(v)
+def metrics(P):
+    by = {}
+    for x in P['quarters']:
+        try: by[qi(x['q'])] = x
+        except Exception: pass
+    if not by: return None
+    e = max(by); M = {'asq': by[e]['q']}
+    for k in ('revenue', 'ebitda', 'pat', 'pbt', 'fin', 'oi', 'tax', 'emp', 'dep'):
+        M[k] = ssum(by, e, k); M['p_' + k] = ssum(by, e - 4, k)
+    if M['revenue'] is None or M['ebitda'] is None or M['pat'] is None: return None
+    mc = P.get('mcap_cr'); R = {'asq': M['asq']}
+    R['rev'] = round(M['revenue'], 1); R['ebitda'] = round(M['ebitda'], 1); R['pat'] = round(M['pat'], 1)
+    ly = by.get(e - 4)  # same quarter a year earlier
+    R['rev_g'] = round((by[e]['revenue'] / ly['revenue'] - 1) * 100, 1) if ly and ly.get('revenue') and ly['revenue'] > 0 else None
+    R['pat_g'] = round((by[e]['pat'] / ly['pat'] - 1) * 100, 1) if ly and ly.get('pat') and ly['pat'] > 0 else None
+    R['em'] = round(M['ebitda'] / M['revenue'] * 100, 1) if M['revenue'] > 0 else None
+    R['em_prev'] = round(M['p_ebitda'] / M['p_revenue'] * 100, 1) if M['p_revenue'] and M['p_ebitda'] is not None and M['p_revenue'] > 0 else None
+    R['nm'] = round(M['pat'] / M['revenue'] * 100, 1) if M['revenue'] > 0 else None
+    R['pe'] = round(mc / M['pat'], 1) if mc and M['pat'] > 0 else None
+    R['ps'] = round(mc / M['revenue'], 2) if mc and M['revenue'] > 0 else None
+    R['cover'] = round(M['ebitda'] / M['fin'], 1) if M['fin'] and M['fin'] > 0 and M['ebitda'] is not None else None
+    R['oi_share'] = round(M['oi'] / M['pbt'] * 100, 0) if M['oi'] is not None and M['pbt'] and M['pbt'] > 0 else None
+    R['tax_rate'] = round(M['tax'] / M['pbt'] * 100, 0) if M['tax'] is not None and M['pbt'] and M['pbt'] > 0 else None
+    R['emp_pct'] = round(M['emp'] / M['revenue'] * 100, 1) if M['emp'] is not None and M['revenue'] > 0 else None
+    R['dep_pct'] = round(M['dep'] / M['revenue'] * 100, 1) if M['dep'] is not None and M['revenue'] > 0 else None
+    return R
+MET = {P['isin']: metrics(P) for P in pages}
+PINFO = {P['isin']: P for P in pages}
+
+# ---- peers: same machine-grouped business sub-group (taxonomy v0), only companies we hold results for ----
+import math, statistics
+SUB = {}
+try:
+    T = json.load(open(os.environ.get('TAXONOMY') or '/home/claude/fingod-company-data/taxonomy/business_groups.json'))
+    for g in T['groups']:
+        for sg in g.get('subgroups', []):
+            ms = [m['isin'] for m in sg.get('members', [])]
+            for i in ms: SUB[i] = (sg.get('name') or '', ms)
+except Exception: pass
+def peers_block(isin):
+    if isin not in SUB or not MET.get(isin): return None
+    nm, ms = SUB[isin]; me = PINFO[isin].get('mcap_cr') or 1
+    oth = [i for i in ms if i != isin and MET.get(i)]
+    if len(oth) < 2: return None
+    oth.sort(key=lambda i: abs(math.log((PINFO[i].get('mcap_cr') or 1) / me)))
+    row = lambda i: [i, PINFO[i].get('name'), round(PINFO[i].get('mcap_cr') or 0), MET[i]['rev_g'], MET[i]['em'], MET[i]['nm'], MET[i]['pe']]
+    def med(k):
+        v = [MET[i][k] for i in oth if MET[i].get(k) is not None]
+        return round(statistics.median(v), 1) if len(v) >= 3 else None
+    return {'group': nm, 'n': len(oth), 'rows': [row(i) for i in oth[:8]], 'med': {'rev_g': med('rev_g'), 'em': med('em'), 'nm': med('nm'), 'pe': med('pe')}}
+
 idx_rows = []
 for P in pages:
     isin = P['isin']
@@ -136,7 +194,7 @@ for P in pages:
          'cov': {'expected': C.get('expected') or [], 'held': C.get('held') or [], 'missing': C.get('missing') or [],
                  'cc_found': C.get('concalls_found'), 'cc_read': C.get('concalls_read'), 'cc_latest': C.get('latest_concall'), 'ar_fy': C.get('annual_report_fy')},
          'claims': {'total': CL.get('total'), 'by': CL.get('by_category') or {}},
-         'seg': trim(A.get('segments') or [], 10, 80), 'ar': ar_block(isin), 'price': price_block(isin), 'calls': calls_block(P), 'ppt': ppt_block(isin),
+         'seg': trim(A.get('segments') or [], 10, 80), 'ark': {k: A.get(k) for k in ('promoter_holding_pct', 'promoter_pledge_pct', 'employees', 'dividend_per_share', 'order_book_cr')}, 'ratios': MET.get(isin), 'peers': peers_block(isin), 'ar': ar_block(isin), 'price': price_block(isin), 'calls': calls_block(P), 'ppt': ppt_block(isin),
          'esm': (ESM.get(isin) or {}).get('st')}
     json.dump(d, open(f"{OUT}/data/{isin}.json", 'w'), separators=(',', ':'))
     idx_rows.append([isin, P.get('sym') or '', P.get('name') or '', s, round(P.get('mcap_cr') or 0), complete, len(P['quarters'])])

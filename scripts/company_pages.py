@@ -58,7 +58,7 @@ def page(i):
         if not n: continue
         held.append(q)
         t = tiers.get((i, q)) or {}
-        rows.append({"q": lab(q), "revenue": n["rev"], "ebitda": n["ebitda"], "pat": n["pat"], "margin_pct": round(n["ebitda"] / n["rev"] * 100, 1), "verdict": t.get("tier"), "verdict_version": "v2.1" if t else None, "tags": t.get("tags"), "verdict_notes": (t.get("caps") or []) + (t.get("v21_notes") or []) if t else None})
+        rows.append({"q": lab(q), "revenue": n["rev"], "ebitda": n["ebitda"], "pat": n["pat"], "margin_pct": round(n["ebitda"] / n["rev"] * 100, 1), "oi": n.get("oi"), "dep": n.get("dep"), "fin": n.get("fin"), "pbt": n.get("pbt"), "tax": n.get("tax"), "emp": n.get("emp"), "verdict": t.get("tier"), "verdict_version": "v2.1" if t else None, "tags": t.get("tags"), "verdict_notes": (t.get("caps") or []) + (t.get("v21_notes") or []) if t else None})
     calls = cc.get(d.get("scrip")) or cc.get("NSE:" + (d.get("sym") or "")) or []
     d["quarters"] = rows
     d["completeness"] = {"expected": [lab(q) for q in expect], "held": [lab(q) for q in expect if q in held], "missing": [{"q": lab(q), "reason": "not in results store (not filed, not fetched, or filer is half-yearly)"} for q in expect if q not in held], "concalls_found": len(calls), "concalls_read": sum(1 for c in calls if c["read"]), "latest_concall": max([c["day"] for c in calls], default=None)}
