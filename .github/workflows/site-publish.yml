@@ -30,6 +30,7 @@ jobs:
           python3 scripts/sector_unify.py > /dev/null
           python3 scripts/sector_heat_data.py site/sectors/heat.json
           python3 scripts/sector_candles.py site/sectors/cand
+          python3 scripts/sector_rotation.py site/sectors/rot.json
           du -sh site; ls site | head
       - uses: actions/setup-node@v4
         with:

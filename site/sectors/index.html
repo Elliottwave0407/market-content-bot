@@ -28,6 +28,7 @@ button.back{background:none;border:0;color:var(--mut);font-size:13px;padding:0;m
 <div id="mv" hidden><h2 id="mvh"></h2><p class="mut">Stocks above ₹100 cr market cap, for the period selected above.</p><div class="two"><div class="box"><h3>Top 10 gainers</h3><div id="mup"></div></div><div class="box"><h3>Top 10 losers</h3><div id="mdn"></div></div></div></div>
 <p class="mut">Box size = market cap. Colour = market-cap-weighted price change. Tap a sector to open its sub-sectors and top movers; then tap a sub-sector to chart it.</p>
 <h2>All sectors at a glance</h2><p class="mut">Last year of each sector index with its 200-day average (orange). Green: trading above the 200 DMA. Red: below. Tap one to open its full chart below.</p><div id="mini" class="mg"></div>
+<div id="rotbox"><h2>Sector rotation</h2><p class="mut">Each dot is measured against the whole market. Right of the centre line: outperforming its own 26-week trend. Above it: that relative strength is improving over 4 weeks. The tail shows the last 8 weeks. Descriptive only, not a recommendation.</p><div class="ctl" id="rtog"></div><div id="rot" style="margin-top:8px"></div><div class="mut" id="rinfo" style="margin:6px 0">Tap a dot for details.</div><div class="two" id="rq"></div></div>
 <h2 id="chh">Sector and sub-sector chart</h2><p class="mut">Our own market-cap-weighted index. Pinch or drag to zoom and move. Candle high and low are the weighted highs and lows of the member stocks, so they mark an outer range.</p>
 <select id="sel"></select>
 <div class="ctl" id="rng"></div><div class="ctl" id="tfs"></div>
@@ -41,7 +42,7 @@ button.back{background:none;border:0;color:var(--mut);font-size:13px;padding:0;m
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/lightweight-charts@4.1.3/dist/lightweight-charts.standalone.production.js"></script>
 <script>
-Promise.all([fetch('heat.json').then(r=>r.json()),fetch('cand/index.json').then(r=>r.json())]).then(([D,I])=>{
+Promise.all([fetch('heat.json').then(r=>r.json()),fetch('cand/index.json').then(r=>r.json()),fetch('rot.json').then(r=>r.json()).catch(()=>null)]).then(([D,I,RT])=>{
 let W='1D',open=null;const lim={'1D':3,'1W':6,'1M':12};
 const col=v=>{if(v==null)return'#333';const t=Math.max(-1,Math.min(1,v/lim[W]));return t>=0?d3.interpolateRgb('#2b3a33','#1fa463')(t):d3.interpolateRgb('#3a2d31','#d1495b')(-t)};
 const f=v=>(v>0?'+':'')+v.toFixed(2)+'%';
@@ -102,5 +103,34 @@ const path=(arr,off)=>arr.map((v,i)=>(i?'L':'M')+X(i+off,k).toFixed(1)+' '+Y(v).
 const c=document.createElement('div');c.className='m';c.innerHTML='<b></b><svg viewBox="0 0 100 40" width="100%" height="40" preserveAspectRatio="none"><path d="'+path(y2,k-y2.length)+'" fill="none" stroke="#e5a03a" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="'+path(y,0)+'" fill="none" stroke="'+(above?'#3fb97c':'#e5707f')+'" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg><span class="'+(above?'up':'dn')+'">'+(above?'above':'below')+' 200 DMA ('+(pc>0?'+':'')+pc+'%)</span>';c.firstChild.textContent=g.name;
 c.onclick=()=>{sel.value='S|'+g.name;chart();document.getElementById('chh').scrollIntoView({behavior:'smooth'})};el.appendChild(c)})}
 function draw(){tabs.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.w===W));document.getElementById('back').hidden=!open;tree();bars();lists();movers()}
-draw();tv();br();chart();minis();addEventListener('resize',()=>{tree();chart()})});
+let RK='S',RSEL=null;
+function rotation(){const box=document.getElementById('rotbox');if(!RT){box.hidden=true;return}
+let L=RT.groups.filter(g=>g.k===RK);if(RK==='U'){const ok=new Set(D.subs.filter(x=>x.n>=8).map(x=>x.name));L=L.filter(g=>ok.has(g.name))}
+const lab=g=>g.name.replace('|',' · ');
+const tg=document.getElementById('rtog');tg.innerHTML='';
+[['S','Sectors'],['U','Sub-sectors']].forEach(([k,l])=>{const b=document.createElement('button');b.textContent=l;b.className=RK===k?'on':'';b.onclick=()=>{RK=k;RSEL=null;rotation()};tg.appendChild(b)});
+const el=document.getElementById('rot');const w=el.clientWidth||340,h=Math.round(Math.min(480,Math.max(340,w*1.1)));
+const dv=L.map(g=>{const p=g.t[g.t.length-1];return Math.max(Math.abs(p[0]-100),Math.abs(p[1]-100))}).sort((a,b)=>a-b);let m=Math.min(10,Math.max(3,Math.ceil((dv[Math.floor(dv.length*0.85)]||3)*1.4)));const far=new Set(L.filter(g=>{const p=g.t[g.t.length-1];return RK==='S'&&Math.max(Math.abs(p[0]-100),Math.abs(p[1]-100))>=(dv[Math.max(0,dv.length-8)]||0)}).map(g=>g.name));
+const pad=24,cl=(v,a,b)=>Math.max(a,Math.min(b,v)),X=v=>cl(pad+(v-(100-m))/(2*m)*(w-2*pad),pad+6,w-pad-6),Y=v=>cl(pad+(1-(v-(100-m))/(2*m))*(h-2*pad),pad+6,h-pad-6);
+const q=p=>p[0]>=100?(p[1]>=100?'Leading':'Weakening'):(p[1]>=100?'Improving':'Lagging');
+const C={Leading:'#2ea36b',Weakening:'#d29922',Lagging:'#d1495b',Improving:'#388bfd'};
+const x0=X(100),y0=Y(100),R=w-pad,B=h-pad;
+let s=`<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" style="display:block;touch-action:manipulation">`;
+s+=`<rect x="${x0}" y="${pad}" width="${R-x0}" height="${y0-pad}" fill="${C.Leading}" opacity=".12"/><rect x="${x0}" y="${y0}" width="${R-x0}" height="${B-y0}" fill="${C.Weakening}" opacity=".12"/><rect x="${pad}" y="${y0}" width="${x0-pad}" height="${B-y0}" fill="${C.Lagging}" opacity=".12"/><rect x="${pad}" y="${pad}" width="${x0-pad}" height="${y0-pad}" fill="${C.Improving}" opacity=".12"/>`;
+s+=`<line x1="${x0}" y1="${pad}" x2="${x0}" y2="${B}" stroke="#8b949e" opacity=".5"/><line x1="${pad}" y1="${y0}" x2="${R}" y2="${y0}" stroke="#8b949e" opacity=".5"/>`;
+s+=`<text x="${R-4}" y="${pad+14}" text-anchor="end" fill="${C.Leading}" font-size="12" font-weight="600">Leading</text><text x="${R-4}" y="${B-6}" text-anchor="end" fill="${C.Weakening}" font-size="12" font-weight="600">Weakening</text><text x="${pad+4}" y="${B-6}" fill="${C.Lagging}" font-size="12" font-weight="600">Lagging</text><text x="${pad+4}" y="${pad+14}" fill="${C.Improving}" font-size="12" font-weight="600">Improving</text>`;
+s+=`<text x="${w/2}" y="${h-4}" text-anchor="middle" fill="#8b949e" font-size="10">relative trend vs its 26-week average →</text><text transform="translate(10 ${h/2}) rotate(-90)" text-anchor="middle" fill="#8b949e" font-size="10">relative momentum, 4 weeks →</text>`;
+const sel=L.find(g=>g.name===RSEL);
+if(sel){const pts=sel.t.map(p=>X(p[0])+','+Y(p[1])).join(' ');s+=`<polyline points="${pts}" fill="none" stroke="#e6edf3" stroke-width="1.5" opacity=".8"/>`;sel.t.forEach((p,i)=>{s+=`<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="${2+i*0.4}" fill="#e6edf3" opacity="${0.25+0.75*i/(sel.t.length-1)}"/>`})}
+L.forEach((g,i)=>{const p=g.t[g.t.length-1],cx=X(p[0]),cy=Y(p[1]),on=g.name===RSEL;
+s+=`<circle cx="${cx}" cy="${cy}" r="${on?7:5.5}" fill="${C[q(p)]}" stroke="${on?'#fff':'none'}" stroke-width="2" pointer-events="none"/>`;
+if(far.has(g.name)||on){const t=lab(g),tt=t.length>16?t.slice(0,15)+'…':t,right=cx>w-110;s+=`<text x="${right?cx-9:cx+9}" y="${cy+3}" text-anchor="${right?'end':'start'}" fill="#c9d1d9" font-size="9.5" pointer-events="none">${tt}</text>`}
+s+=`<circle cx="${cx}" cy="${cy}" r="14" fill="transparent" data-i="${i}" style="cursor:pointer"/>`});
+el.innerHTML=s+'</svg>';
+el.querySelectorAll('circle[data-i]').forEach(c=>c.onclick=()=>{RSEL=L[+c.dataset.i].name;rotation()});
+const sg=v=>(v>0?'+':'')+v.toFixed(1)+'%';
+document.getElementById('rinfo').innerHTML=sel?`<b>${lab(sel)}</b>: ${q(sel.t[sel.t.length-1])}. Relative trend ${sel.t[sel.t.length-1][0].toFixed(1)}, momentum ${sel.t[sel.t.length-1][1].toFixed(1)}. Against the market: 1 month ${sg(sel.r1)}, 3 months ${sg(sel.r3)}. Data to ${RT.asof}.`:'Tap a dot for details. Data to '+RT.asof+'.';
+const lists=['Leading','Weakening','Improving','Lagging'].map(n=>{const a=L.filter(g=>q(g.t[g.t.length-1])===n).sort((u,v)=>v.t[v.t.length-1][0]-u.t[u.t.length-1][0]);return`<div class="box"><h3 style="color:${C[n]}">${n} (${a.length})</h3>${a.map(g=>`<div class="row"><span>${lab(g)}</span><b class="${g.r3>=0?'up':'dn'}">${sg(g.r3)}</b></div>`).join('')||'<span class="mut">none</span>'}</div>`}).join('');
+document.getElementById('rq').innerHTML=lists}
+draw();tv();br();chart();minis();rotation();addEventListener('resize',()=>{tree();chart();rotation()})});
 </script>
