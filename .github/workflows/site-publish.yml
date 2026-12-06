@@ -22,6 +22,10 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Elliottwave0407/fingod-company-data
+          path: fcd
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -31,6 +35,8 @@ jobs:
           python3 scripts/sector_heat_data.py site/sectors/heat.json
           python3 scripts/sector_candles.py site/sectors/cand
           python3 scripts/sector_rotation.py site/sectors/rot.json
+          CLAIMS_DIR=fcd/claims TAXONOMY=fcd/taxonomy/business_groups.json PAGES_OUT=pg python3 scripts/company_pages.py 0
+          python3 scripts/site_company_data.py pg site/company
           du -sh site; ls site | head
       - uses: actions/setup-node@v4
         with:

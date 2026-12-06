@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>FinGod Companies</title>
+<style>
+:root{color-scheme:dark;--bg:#0d1117;--card:#161b22;--fg:#e6edf3;--mut:#8b949e;--line:#262d36;--up:#2ea36b;--dn:#d1495b;--amb:#d29922}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--fg);font:15px/1.4 system-ui,sans-serif;margin:0;padding-block:16px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));max-width:900px;margin-inline:auto}
+a{color:inherit;text-decoration:none}h1{font-size:20px;margin:0 0 4px}.mut{color:var(--mut);font-size:12px}.back{display:inline-block;color:var(--mut);font-size:13px;margin-bottom:10px}
+input[type=search]{width:100%;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:12px;font-size:16px;margin:12px 0 8px}
+label{font-size:13px;color:var(--mut)}.r{display:flex;justify-content:space-between;gap:10px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:6px 0}.r b{display:block;font-size:14px;overflow-wrap:anywhere}.r span{font-size:12px;color:var(--mut)}.r>div{min-width:0}.tag{font-size:11px;border-radius:10px;padding:2px 8px;white-space:nowrap;align-self:center}.ok{background:#1f3a2c;color:#6fd3a0}.pt{background:#3a3220;color:#e3b341}
+</style></head><body>
+<a class="back" href="/">← FinGod</a><h1>Companies</h1><p class="mut" id="as"></p>
+<input type="search" id="q" placeholder="Search name or symbol" autocomplete="off" autocapitalize="off">
+<label><input type="checkbox" id="cp"> Complete data only</label>
+<div id="out"></div><p class="mut" id="more"></p>
+<p class="mut" style="margin-top:20px">Figures come from exchange filings stored by FinGod and are refreshed every weekday evening. "Complete" means every expected quarter of results is held, concall transcripts are read and an annual report is read. Facts only: no ratings, scores or recommendations. Test version.</p>
+<script>
+fetch('companies.json').then(r=>r.json()).then(D=>{
+const q=document.getElementById('q'),cp=document.getElementById('cp'),out=document.getElementById('out'),more=document.getElementById('more');
+document.getElementById('as').textContent=D.n.toLocaleString('en-IN')+' companies with at least 6 quarters of results · data built '+D.asof;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function go(){const t=q.value.trim().toLowerCase();let a=D.rows;if(cp.checked)a=a.filter(r=>r[5]);if(t)a=a.filter(r=>r[1].toLowerCase().includes(t)||r[2].toLowerCase().includes(t));
+const n=a.length;a=a.slice(0,60);out.innerHTML=a.map(r=>`<a class="r" href="c.html?i=${r[0]}"><div><b>${esc(r[2])}</b><span>${esc(r[1])}${r[3]?' · '+esc(r[3]):''} · ₹${r[4].toLocaleString('en-IN')} cr</span></div><span class="tag ${r[5]?'ok':'pt'}">${r[5]?'Complete':'Partial'}</span></a>`).join('')||'<p class="mut">No match.</p>';more.textContent=n>60?'Showing the 60 largest of '+n.toLocaleString('en-IN')+'. Type to narrow.':''}
+q.oninput=go;cp.onchange=go;go()});
+</script></body></html>

@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>FinGod Company</title>
+<style>
+:root{color-scheme:dark;--bg:#0d1117;--card:#161b22;--fg:#e6edf3;--mut:#8b949e;--line:#262d36;--up:#2ea36b;--dn:#d1495b;--amb:#d29922;--bar:#388bfd}
+*{box-sizing:border-box}body{background:var(--bg);color:var(--fg);font:14px/1.45 system-ui,sans-serif;margin:0;padding-block:16px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));max-width:900px;margin-inline:auto}
+a{color:var(--mut)}h1{font-size:20px;margin:6px 0 2px;overflow-wrap:anywhere}h2{font-size:15px;margin:22px 0 6px}.mut{color:var(--mut);font-size:12px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin:8px 0;min-width:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.chip{font-size:12px;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:3px 10px}.ok{color:#6fd3a0;border-color:#2c5a43}.pt{color:#e3b341;border-color:#5a4b1f}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:12px}th,td{text-align:right;padding:6px 4px;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}th{color:var(--mut);font-weight:500;font-size:12px}
+.up{color:var(--up)}.dn{color:var(--dn)}svg{display:block;width:100%;height:auto}
+.st{padding:8px 0;border-bottom:1px solid var(--line)}.st:last-child{border:0}.st small{display:block;color:var(--mut);font-size:11px;margin-bottom:2px}
+.seg{display:flex;gap:8px;align-items:center;font-size:13px;margin:4px 0}.seg .n{flex:0 0 42%;min-width:0;overflow-wrap:anywhere}.seg .t{flex:1;background:#222a33;height:8px;border-radius:4px}.seg .f{height:8px;border-radius:4px;background:var(--bar)}.seg .v{flex:0 0 44px;text-align:right;color:var(--mut)}
+</style></head><body>
+<a href="index.html">← Companies</a><div id="app"><p class="mut">Loading…</p></div>
+<script>
+const id=new URLSearchParams(location.search).get('i')||'';
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const MON={Mar:3,Jun:6,Sep:9,Dec:12};
+const pq=l=>{const [m,y]=l.split('-');let M=MON[m]-3,Y=+y;if(M<3){M=12;Y--}return Object.keys(MON).find(k=>MON[k]===M)+'-'+String(Y).padStart(2,'0')};
+const yq=l=>{const [m,y]=l.split('-');return m+'-'+String(+y-1).padStart(2,'0')};
+const n0=v=>v==null?'–':v.toLocaleString('en-IN',{maximumFractionDigits:0});
+const g=(a,b)=>a==null||b==null||b<=0?null:(a/b-1)*100;
+const pc=v=>v==null?'<span class="mut">n.m.</span>':`<span class="${v>0?'up':v<0?'dn':''}">${v>0?'+':''}${v.toFixed(0)}%</span>`;
+if(!/^IN[A-Z0-9]{10}$/.test(id)){document.getElementById('app').innerHTML='<p>No company selected.</p>'}
+else fetch('data/'+id+'.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(D=>{
+document.title=D.name+' · FinGod';
+const Q=D.q,by={};Q.forEach(x=>by[x.q]=x);const cur=Q[Q.length-1],pv=by[pq(cur.q)],yg=by[yq(cur.q)];
+const opm=x=>x&&x.ebitda!=null&&x.revenue>0?x.ebitda/x.revenue*100:null;
+let h=`<h1>${esc(D.name)}</h1><div class="mut">${esc(D.sym||'')}${D.scrip?' · BSE '+D.scrip:''}${D.sector?' · '+esc(D.sector)+(D.sub&&D.sub!==D.sector?' › '+esc(D.sub):''):''} · market cap ₹${n0(D.mcap)} cr</div>`;
+const C=D.cov,done=!C.missing.length&&(C.cc_read||0)>0&&C.ar_fy;
+h+=`<div class="chips"><span class="chip ${done?'ok':'pt'}">${done?'Complete data':'Partial data'}</span><span class="chip">Results ${C.held.length} of ${C.expected.length} quarters</span><span class="chip">Concalls read ${C.cc_read||0} of ${C.cc_found||0}</span><span class="chip">Annual report ${C.ar_fy?'FY'+C.ar_fy:'not read yet'}</span></div>`;
+if(C.missing.length)h+=`<div class="box mut">Not available yet: ${C.missing.map(m=>esc(m.q||m)).join(', ')}. ${esc((C.missing[0]||{}).reason||'')}</div>`;
+// results table
+const col=[['Latest ('+cur.q+')',cur],['Previous qtr',pv],['Year ago',yg]];
+const row=(lab,f,fmt)=>{const a=f(cur),b=pv?f(pv):null,c=yg?f(yg):null;return `<tr><td>${lab}</td><td>${fmt(a)}</td><td>${fmt(b)}</td><td>${fmt(c)}</td><td>${fmt===mp?dp(a,b):pc(g(a,b))}</td><td>${fmt===mp?dp(a,c):pc(g(a,c))}</td></tr>`};
+const mp=v=>v==null?'–':v.toFixed(1)+'%';const dp=(a,b)=>a==null||b==null?'<span class="mut">–</span>':`<span class="${a-b>0?'up':a-b<0?'dn':''}">${a-b>0?'+':''}${(a-b).toFixed(1)} pts</span>`;
+h+=`<h2>Latest quarter</h2><div class="box tw"><table><tr><th>₹ crore</th><th>${esc(cur.q)}</th><th>${pv?esc(pv.q):'Prev'}</th><th>${yg?esc(yg.q):'Year ago'}</th><th>QoQ</th><th>YoY</th></tr>${row('Revenue',x=>x?x.revenue:null,n0)}${row('EBITDA',x=>x?x.ebitda:null,n0)}${row('EBITDA margin',opm,mp)}${row('Net profit',x=>x?x.pat:null,n0)}</table></div><div class="mut">From exchange filings. Consolidated where filed, otherwise standalone. Growth is shown as n.m. when the base is zero or negative.</div>`;
+// bars
+const L=Q.slice(-8),W=520,H=170,pad=24,bw=(W-pad*2)/L.length;const mx=Math.max(...L.map(x=>Math.max(x.revenue||0,0)),1);
+let s=`<svg viewBox="0 0 ${W} ${H+34}" role="img" aria-label="Revenue and net profit by quarter">`;
+L.forEach((x,i)=>{const X=pad+i*bw,rh=(x.revenue||0)/mx*H,ph=Math.abs(x.pat||0)/mx*H;
+s+=`<rect x="${X+bw*0.12}" y="${H-rh}" width="${bw*0.36}" height="${rh}" fill="var(--bar)" opacity=".85"/><rect x="${X+bw*0.52}" y="${H-ph}" width="${bw*0.36}" height="${ph}" fill="${(x.pat||0)>=0?'var(--up)':'var(--dn)'}" opacity=".9"/>`;
+s+=`<text x="${X+bw/2}" y="${H+13}" text-anchor="middle" fill="#8b949e" font-size="10">${esc(x.q)}</text><text x="${X+bw/2}" y="${H+27}" text-anchor="middle" fill="#8b949e" font-size="10">${opm(x)==null?'':opm(x).toFixed(1)+'%'}</text>`});
+s+=`<text x="0" y="10" fill="#8b949e" font-size="10">▮ revenue  ▮ net profit  · below: EBITDA margin</text></svg>`;
+h+=`<h2>Last ${L.length} quarters</h2><div class="box">${s}</div>`;
+// statements
+const K=D.claims;
+if(K&&K.total){h+=`<h2>What management has said</h2><div class="mut">${K.total} statements tracked from concalls (${Object.entries(K.by).map(([k,v])=>v+' '+k.replace('_',' ')).join(', ')}). Extracted automatically from transcripts; check the source before relying on any line. Latest guidance:</div><div class="box">${(K.latest||[]).slice().reverse().map(c=>`<div class="st"><small>${esc(c.day)} · ${esc(c.period||'')}</small>${esc(c.statement)}</div>`).join('')||'<span class="mut">None recorded yet.</span>'}</div>`}
+// annual report
+const A=D.ar;
+if(A){h+=`<h2>Business (annual report FY${A.fy})</h2><div class="box">${esc(A.business||'')}${(A.segments||[]).length?'<div style="margin-top:8px">'+A.segments.map(sg=>`<div class="seg"><div class="n">${esc(sg.name)}</div><div class="t"><div class="f" style="width:${Math.min(100,sg.share_of_revenue_pct||0)}%"></div></div><div class="v">${sg.share_of_revenue_pct==null?'–':sg.share_of_revenue_pct+'%'}</div></div>`).join('')+'</div>':''}</div>`}
+h+=`<p class="mut" style="margin-top:22px">Data built ${esc(D.asof)} from stored exchange filings, concall transcripts and annual reports. Facts only: no ratings, scores or recommendations. Test version.</p>`;
+document.getElementById('app').innerHTML=h;
+}).catch(()=>{document.getElementById('app').innerHTML='<p>Company not found in the pilot set.</p>'});
+</script></body></html>
