@@ -1,5 +1,6 @@
 import json,sys,random,collections,datetime as dt
-R='/home/claude/market-content-bot/store/'
+import os as _os
+R=_os.path.join(_os.path.dirname(_os.path.abspath(__file__)),'..','store')+'/'
 mc=json.load(open(R+'mcap/mcap.json'))
 MON={'JAN':1,'FEB':2,'MAR':3,'APR':4,'MAY':5,'JUN':6,'JUL':7,'AUG':8,'SEP':9,'OCT':10,'NOV':11,'DEC':12}
 def per(s):
