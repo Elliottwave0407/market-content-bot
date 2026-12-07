@@ -2,9 +2,9 @@
 import json, os, re, sys, time, urllib.parse, urllib.request, xml.etree.ElementTree as ET
 sys.path.insert(0, "scripts")
 try:
-    from ci_out import p
+    from ci_out import p, publish
 except Exception:
-    p = print
+    p = print; publish = lambda: None
 UA = {"User-Agent": "Mozilla/5.0"}
 W = json.load(open("store/watchlist.json")); DRY = os.environ.get("DRY", "1") == "1"
 out = "store/ext_news" + ("_dry" if DRY else ""); os.makedirs(out, exist_ok=True)
@@ -24,3 +24,4 @@ for w in W:
         p(w["name"], "ERR", str(e)[:80])
     time.sleep(1.5)
 p("total headlines", tot)
+publish()
