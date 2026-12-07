@@ -143,6 +143,7 @@ def metrics(P):
         M[k] = ssum(by, e, k); M['p_' + k] = ssum(by, e - 4, k)
     if M['revenue'] is None or M['ebitda'] is None or M['pat'] is None: return None
     mc = P.get('mcap_cr'); R = {'asq': M['asq']}
+    R['pbt'] = None if M['pbt'] is None else round(M['pbt'], 1); R['fin'] = None if M['fin'] is None else round(M['fin'], 1)
     R['rev'] = round(M['revenue'], 1); R['ebitda'] = round(M['ebitda'], 1); R['pat'] = round(M['pat'], 1)
     ly = by.get(e - 4)  # same quarter a year earlier
     R['rev_g'] = round((by[e]['revenue'] / ly['revenue'] - 1) * 100, 1) if ly and ly.get('revenue') and ly['revenue'] > 0 else None
@@ -183,6 +184,49 @@ def peers_block(isin):
         return round(statistics.median(v), 1) if len(v) >= 3 else None
     return {'group': nm, 'n': len(oth), 'rows': [row(i) for i in oth[:8]], 'med': {'rev_g': med('rev_g'), 'em': med('em'), 'nm': med('nm'), 'pe': med('pe')}}
 
+# ---- balance sheet and cash flow: store/balance (NSE integrated filings) and store/balance_pdf (read from BSE result PDFs, balanced statements only) ----
+BAL = collections.defaultdict(list)
+def pdate(t):
+    try: return datetime.datetime.strptime(str(t).strip()[:11].title(), '%d-%b-%Y').strftime('%Y-%m-%d')
+    except Exception:
+        try: return datetime.datetime.strptime(str(t).strip()[:10], '%d.%m.%Y').strftime('%Y-%m-%d')
+        except Exception: return None
+for fn in ('balance', 'balance_pdf'):
+    if os.path.exists(S + fn + '/numbers.jsonl'):
+        for r in jl(S + fn + '/numbers.jsonl'):
+            dt = pdate(r.get('to'))
+            if dt and r.get('isin') and r.get('n'): BAL[r['isin']].append((dt, 0 if str(r.get('cons', '')).lower().startswith('cons') else 1, r))
+def bal_block(isin):
+    rows = BAL.get(isin)
+    if not rows: return None
+    rows.sort(key=lambda t: (t[0], -t[1])); dt = rows[-1][0]
+    cur = [t for t in rows if t[0] == dt]; cur.sort(key=lambda t: t[1]); n = cur[0][2]['n']
+    prev = [t for t in rows if t[0] < dt and t[0] <= (datetime.date.fromisoformat(dt) - datetime.timedelta(days=150)).isoformat()]
+    pn = None
+    if prev:
+        pd_ = max(t[0] for t in prev); pc_ = sorted([t for t in prev if t[0] == pd_], key=lambda t: t[1])[0]; pn = pc_[2]['n']
+    g = lambda k: n.get(k)
+    borrow = None
+    if g('borrowings') is not None: borrow = g('borrowings')
+    elif g('borrowings_noncurrent') is not None or g('borrowings_current') is not None: borrow = (g('borrowings_noncurrent') or 0) + (g('borrowings_current') or 0)
+    cash = None if g('cash') is None else g('cash') + (g('other_bank_balances') or 0)
+    R_ = MET.get(isin) or {}
+    B = {'to': dt, 'basis': 'consolidated' if cur[0][1] == 0 else 'standalone', 'src': 'nse' if 'xbrl' in cur[0][2] else 'bse_pdf'}
+    B['assets'] = g('assets'); B['equity'] = g('equity'); B['borrow'] = None if borrow is None else round(borrow, 1); B['cash'] = None if cash is None else round(cash, 1)
+    B['net_debt'] = None if borrow is None or cash is None else round(borrow - cash, 1)
+    eq = g('equity')
+    B['de'] = round(borrow / eq, 2) if borrow is not None and eq and eq > 0 else None
+    B['cur'] = round(g('current_assets') / g('current_liabilities'), 2) if g('current_assets') and g('current_liabilities') else None
+    B['rec_days'] = round(g('trade_receivables') / R_['rev'] * 365) if g('trade_receivables') is not None and R_.get('rev') and R_['rev'] > 0 else None
+    B['inv_days'] = None
+    B['roe'] = round(R_['pat'] / eq * 100, 1) if R_.get('pat') is not None and eq and eq > 0 else None
+    cap = None if g('assets') is None or g('current_liabilities') is None else g('assets') - g('current_liabilities')
+    B['roce'] = round((R_['pbt'] + R_['fin']) / cap * 100, 1) if R_.get('pbt') is not None and R_.get('fin') is not None and cap and cap > 0 else None
+    B['cfo'] = g('cfo_ytd'); B['cfo_days'] = g('ytd_days')
+    B['capex'] = g('capex_ytd'); B['pe_note'] = 'ratios use the last 4 quarters of profit over the latest balance sheet (no averaging)'
+    if pn: B['prev'] = {'equity': pn.get('equity'), 'borrow': (pn.get('borrowings') if pn.get('borrowings') is not None else ((pn.get('borrowings_noncurrent') or 0) + (pn.get('borrowings_current') or 0)) if (pn.get('borrowings_noncurrent') is not None or pn.get('borrowings_current') is not None) else None), 'cash': pn.get('cash'), 'assets': pn.get('assets')}
+    return B
+
 idx_rows = []
 for P in pages:
     isin = P['isin']
@@ -194,7 +238,7 @@ for P in pages:
          'cov': {'expected': C.get('expected') or [], 'held': C.get('held') or [], 'missing': C.get('missing') or [],
                  'cc_found': C.get('concalls_found'), 'cc_read': C.get('concalls_read'), 'cc_latest': C.get('latest_concall'), 'ar_fy': C.get('annual_report_fy')},
          'claims': {'total': CL.get('total'), 'by': CL.get('by_category') or {}},
-         'seg': trim(A.get('segments') or [], 10, 80), 'ark': {k: A.get(k) for k in ('promoter_holding_pct', 'promoter_pledge_pct', 'employees', 'dividend_per_share', 'order_book_cr')}, 'ratios': MET.get(isin), 'peers': peers_block(isin), 'ar': ar_block(isin), 'price': price_block(isin), 'calls': calls_block(P), 'ppt': ppt_block(isin),
+         'seg': trim(A.get('segments') or [], 10, 80), 'ark': {k: A.get(k) for k in ('promoter_holding_pct', 'promoter_pledge_pct', 'employees', 'dividend_per_share', 'order_book_cr')}, 'ratios': MET.get(isin), 'bal': bal_block(isin), 'peers': peers_block(isin), 'ar': ar_block(isin), 'price': price_block(isin), 'calls': calls_block(P), 'ppt': ppt_block(isin),
          'esm': (ESM.get(isin) or {}).get('st')}
     json.dump(d, open(f"{OUT}/data/{isin}.json", 'w'), separators=(',', ':'))
     idx_rows.append([isin, P.get('sym') or '', P.get('name') or '', s, round(P.get('mcap_cr') or 0), complete, len(P['quarters'])])
