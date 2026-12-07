@@ -16,6 +16,8 @@ on:
         default: "3"
       gem_cap:
         default: "300"
+      only:
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -39,6 +41,7 @@ jobs:
           RETRY: ${{ github.event_name == 'schedule' && '1' || github.event.inputs.retry }}
           WORKERS: ${{ github.event.inputs.workers || '3' }}
           GEM_CAP: ${{ github.event.inputs.gem_cap || '450' }}
+          ONLY: ${{ github.event.inputs.only }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEY_OVERFLOW: ${{ secrets.GEMINI_API_KEY_CONCALL }}
           GEMINI_API_KEY_RESULTS: ${{ secrets.GEMINI_API_IMAGE_SCANNED_RESULTS }}
