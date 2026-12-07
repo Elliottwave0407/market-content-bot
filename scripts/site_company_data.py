@@ -63,7 +63,7 @@ for f in sorted(glob.glob(S + 'prices/d/*.csv.gz')):
         except ValueError: continue
         if c > 0 and pc > 0 and r[0] not in px[r[2]][r[1]]: px[r[2]][r[1]][r[0]] = (c, pc)
 
-def price_block(isin):
+def price_block(isin, fdates=()):
     ex = px[isin]; side = 'N' if len(ex['N']) >= len(ex['B']) else 'B'; D = ex[side]
     if len(D) < 30: return None
     days = sorted(D); idx = []; v = 1.0
@@ -80,7 +80,15 @@ def price_block(isin):
         y, w, _ = datetime.date.fromisoformat(d).isocalendar(); wk[(y, w)] = [d, round(p, 2)]
     m1 = None
     if days[-1] in bench and len(days) > 252 and days[-253] in bench: m1 = round((bench[days[-1]] / bench[days[-253]] - 1) * 100, 1)
-    return {'ex': 'NSE' if side == 'N' else 'BSE', 'last': round(last, 2), 'date': days[-1], 'r1m': ret(21), 'r3m': ret(63), 'r6m': ret(126), 'r1y': ret(252),
+    rx = []
+    for fd in sorted(set(fdates), reverse=True):
+        b = max([i for i, d in enumerate(days) if d < fd] or [-1])
+        if b < 0 or b + 1 >= len(adj): continue
+        def at(n): return round((adj[b + n] / adj[b] - 1) * 100, 1) if b + n < len(adj) else None
+        rx.append({'d': fd, 'b': round(adj[b], 2), 'r1': at(1), 'r5': at(5), 'r20': at(20)})
+        if len(rx) >= 4: break
+    ev = [d for d in sorted(set(fdates)) if days[0] < d <= days[-1]][-8:]
+    return {'first': days[0], 'n': len(days), 'rx': rx[::-1], 'ev': ev, 'ex': 'NSE' if side == 'N' else 'BSE', 'last': round(last, 2), 'date': days[-1], 'r1m': ret(21), 'r3m': ret(63), 'r6m': ret(126), 'r1y': ret(252),
             'hi': round(hi, 2), 'lo': round(lo, 2), 'sma50': sma(50), 'sma200': sma(200), 'mkt1y': m1, 'w': [wk[k] for k in sorted(wk)][-160:]}
 
 # annual report (latest year file)
@@ -202,9 +210,9 @@ def bal_block(isin):
     rows.sort(key=lambda t: (t[0], -t[1])); dt = rows[-1][0]
     cur = [t for t in rows if t[0] == dt]; cur.sort(key=lambda t: t[1]); n = cur[0][2]['n']
     prev = [t for t in rows if t[0] < dt and t[0] <= (datetime.date.fromisoformat(dt) - datetime.timedelta(days=150)).isoformat()]
-    pn = None
+    pn = None; prev_dt = None
     if prev:
-        pd_ = max(t[0] for t in prev); pc_ = sorted([t for t in prev if t[0] == pd_], key=lambda t: t[1])[0]; pn = pc_[2]['n']
+        pd_ = max(t[0] for t in prev); prev_dt = pd_; pc_ = sorted([t for t in prev if t[0] == pd_], key=lambda t: t[1])[0]; pn = pc_[2]['n']
     g = lambda k: n.get(k)
     borrow = None
     if g('borrowings') is not None: borrow = g('borrowings')
@@ -222,10 +230,68 @@ def bal_block(isin):
     B['roe'] = round(R_['pat'] / eq * 100, 1) if R_.get('pat') is not None and eq and eq > 0 else None
     cap = None if g('assets') is None or g('current_liabilities') is None else g('assets') - g('current_liabilities')
     B['roce'] = round((R_['pbt'] + R_['fin']) / cap * 100, 1) if R_.get('pbt') is not None and R_.get('fin') is not None and cap and cap > 0 else None
+    B['rec'] = g('trade_receivables'); B['inv'] = g('inventories'); B['pat_ytd'] = None
     B['cfo'] = g('cfo_ytd'); B['cfo_days'] = g('ytd_days')
     B['capex'] = g('capex_ytd'); B['pe_note'] = 'ratios use the last 4 quarters of profit over the latest balance sheet (no averaging)'
-    if pn: B['prev'] = {'equity': pn.get('equity'), 'borrow': (pn.get('borrowings') if pn.get('borrowings') is not None else ((pn.get('borrowings_noncurrent') or 0) + (pn.get('borrowings_current') or 0)) if (pn.get('borrowings_noncurrent') is not None or pn.get('borrowings_current') is not None) else None), 'cash': pn.get('cash'), 'assets': pn.get('assets')}
+    if pn: B['prev'] = {'equity': pn.get('equity'), 'borrow': (pn.get('borrowings') if pn.get('borrowings') is not None else ((pn.get('borrowings_noncurrent') or 0) + (pn.get('borrowings_current') or 0)) if (pn.get('borrowings_noncurrent') is not None or pn.get('borrowings_current') is not None) else None), 'cash': pn.get('cash'), 'assets': pn.get('assets'), 'rec': pn.get('trade_receivables'), 'inv': pn.get('inventories'), 'to': prev_dt}
     return B
+
+import re
+TOPICS = [('order_book', 'Order book'), ('capacity', 'Capacity'), ('capex', 'Capex'), ('margin', 'Margin'), ('demand', 'Demand'), ('guidance', 'Revenue and outlook')]
+FUT = re.compile(r'(FY\s?-?\s?(20)?(2[7-9]|3\d)|\b20(2[7-9]|3\d)\b|(Mar|Mar-)\s?-?2[7-9]\b|next (two|three|five) years|long.term)', re.I)
+def said_block(P, isin, A):
+    its = []   # (day, kind, cat, statement, period, url)
+    for k in {str(P.get('scrip') or ''), str(P.get('sym') or '')} - {''}:
+        for r in CALLS.get(k, []):
+            for x in r.get('items') or []:
+                its.append((r.get('day') or '', 'call', x.get('cat'), x.get('statement') or '', x.get('period') or '', r.get('src')))
+    for d, r in PPT[isin].items():
+        for x in r.get('items') or []:
+            its.append((d, 'presentation', x.get('cat'), x.get('statement') or '', x.get('period') or '', r.get('url')))
+    fy = (A or {}).get('fy')
+    for x in (A or {}).get('outlook') or []:
+        its.append(('', 'annual report FY' + str(fy), 'guidance', x.get('statement') if isinstance(x, dict) else str(x), '', (A or {}).get('src')))
+    for x in (A or {}).get('capex_plans') or []:
+        if isinstance(x, dict) and x.get('item'): its.append(('', 'annual report FY' + str(fy), 'capex', x['item'] + (f" (₹{float(x['amount_cr']):g} cr)" if isinstance(x.get('amount_cr'), (int, float)) else '') + (f" · {x['timeline']}" if x.get('timeline') else ''), x.get('timeline') or '', (A or {}).get('src')))
+    for x in (A or {}).get('orders_or_contracts') or []:
+        its.append(('', 'annual report FY' + str(fy), 'order_book', x.get('statement') if isinstance(x, dict) else str(x), '', (A or {}).get('src')))
+    its = [i for i in its if i[3] and len(str(i[3])) >= 20]
+    T = []
+    for cat, title in TOPICS:
+        L = sorted([i for i in its if i[2] == cat], key=lambda i: i[0])
+        if not L: continue
+        pick = [L[0]] + ([L[-1]] if L[-1][0] != L[0][0] and L[-1][3][:40] != L[0][3][:40] else [])
+        T.append({'t': title, 'n': len(L), 'a': [{'d': i[0] or None, 'k': i[1], 's': trim(i[3], 240), 'p': i[4] or None, 'u': i[5]} for i in pick]})
+    due, seen = [], set()
+    for i in sorted(its, key=lambda i: i[0], reverse=True):
+        if i[1] == 'presentation' or not i[4] or not FUT.search(i[4]): continue
+        k = i[3][:50]
+        if k in seen: continue
+        seen.add(k); due.append({'d': i[0] or None, 'k': i[1], 's': trim(i[3], 220), 'p': i[4], 'u': i[5]})
+        if len(due) >= 6: break
+    return {'t': T, 'due': due}
+
+def call_links(P):
+    L = {}
+    for k in {str(P.get('scrip') or ''), str(P.get('sym') or '')} - {''}:
+        for r in CALLS.get(k, []): L[r['day']] = r.get('src')
+    return [{'day': d, 'src': L[d]} for d in sorted(L, reverse=True)[:12]]
+def ppt_links(isin):
+    return [{'day': d, 'url': PPT[isin][d].get('url')} for d in sorted(PPT[isin], reverse=True)[:8]]
+
+# result filing dates by NSE symbol and BSE code
+FDATE = collections.defaultdict(set)
+def _d(x):
+    try: return datetime.datetime.strptime(x[:11], '%d-%b-%Y').strftime('%Y-%m-%d')
+    except Exception: return None
+for r_ in jl(S + 'results_if/filings.jsonl'):
+    d_ = _d(str(r_.get('filed') or ''))
+    if d_ and r_.get('sym'): FDATE['S' + r_['sym']].add(d_)
+for r_ in jl(S + 'result_events/bse_raw.jsonl'):
+    if r_.get('code') and r_.get('filed'): FDATE['B' + str(r_['code'])].add(str(r_['filed'])[:10])
+def fdates_for(P):
+    f = set(FDATE.get('S' + str(P.get('sym') or ''), ()))
+    return f if f else set(FDATE.get('B' + str(P.get('scrip') or ''), ()))
 
 LED = {}
 try:
@@ -236,6 +302,7 @@ for P in pages:
     isin = P['isin']
     C = P.get('completeness') or {}; A = P.get('annual_report') or {}; CL = P.get('claims') or {}
     s, ss = sec.get(isin, ('', ''))
+    A_full = ar_block(isin)
     complete = int(not C.get('missing') and (C.get('concalls_read') or 0) > 0 and bool(A.get('fy')))
     if LED.get(isin): complete = int(all(v[0] == 'ok' for v in LED[isin]['d'].values()))
     d = {'isin': isin, 'sym': P.get('sym'), 'name': P.get('name'), 'scrip': P.get('scrip'), 'mcap': P.get('mcap_cr'), 'sector': s, 'sub': ss, 'asof': today,
@@ -243,7 +310,7 @@ for P in pages:
          'cov': {'expected': C.get('expected') or [], 'held': C.get('held') or [], 'missing': C.get('missing') or [],
                  'cc_found': C.get('concalls_found'), 'cc_read': C.get('concalls_read'), 'cc_latest': C.get('latest_concall'), 'ar_fy': C.get('annual_report_fy')},
          'claims': {'total': CL.get('total'), 'by': CL.get('by_category') or {}},
-         'seg': trim(A.get('segments') or [], 10, 80), 'ark': {k: A.get(k) for k in ('promoter_holding_pct', 'promoter_pledge_pct', 'employees', 'dividend_per_share', 'order_book_cr')}, 'ratios': MET.get(isin), 'bal': bal_block(isin), 'peers': peers_block(isin), 'ar': ar_block(isin), 'price': price_block(isin), 'calls': calls_block(P), 'ppt': ppt_block(isin),
+         'seg': trim(A.get('segments') or [], 10, 80), 'ark': {k: A.get(k) for k in ('promoter_holding_pct', 'promoter_pledge_pct', 'employees', 'dividend_per_share', 'order_book_cr')}, 'ratios': MET.get(isin), 'bal': bal_block(isin), 'peers': peers_block(isin), 'ar': A_full, 'price': price_block(isin, fdates_for(P)), 'said': said_block(P, isin, A_full), 'calls': call_links(P), 'ppt': ppt_links(isin),
          'esm': (ESM.get(isin) or {}).get('st'), 'half': P.get('half') or [], 'basic': bool(P.get('basic')),
          'led': (LED.get(isin) or {}).get('d'), 'listing': {'seg': (LED.get(isin) or {}).get('seg'), 'grp': (LED.get(isin) or {}).get('grp')}}
     json.dump(d, open(f"{OUT}/data/{isin}.json", 'w'), separators=(',', ':'))
