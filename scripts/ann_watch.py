@@ -58,10 +58,12 @@ try:
         ss = nse.sess(); time.sleep(1)
         for idx in ("sme", "equities"):
             for a_, z_ in (("01-01-2025", "31-12-2025"), ("01-01-2026", to.strftime("%d-%m-%Y")), ("01-12-2024", "31-12-2024")):
-                try:
-                    j = ss.get("https://www.nseindia.com/api/corporate-announcements", params={"index": idx, "symbol": w["sym"], "from_date": a_, "to_date": z_}, headers=H, timeout=60).json()
-                except Exception as ex:
-                    j = []; p("NSE err", w["sym"], idx, repr(ex)[:70])
+                j = []
+                for att in range(4):
+                    try:
+                        j = ss.get("https://www.nseindia.com/api/corporate-announcements", params={"index": idx, "symbol": w["sym"], "from_date": a_, "to_date": z_}, headers=H, timeout=60).json(); break
+                    except Exception as ex:
+                        time.sleep(6 * (att + 1)); ss = nse.sess()
                 if not isinstance(j, list): p("NSE nonlist", w["sym"], idx, str(j)[:80]); j = []
                 for x in j:
                     k = (x.get("an_dt"), x.get("attchmntFile"), x.get("desc"))
