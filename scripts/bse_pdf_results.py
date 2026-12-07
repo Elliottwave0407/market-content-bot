@@ -1,0 +1,86 @@
+"""Bulk results reader for BSE companies that have a result filing PDF but no numbers in our stores (7 Dec 2026).
+Source list: store/result_events/bse_raw.jsonl (BSE 'Result' announcements with attachments). Targets: ledger rows with results gap.
+Reads the NEWEST filing per company with the half-year reader (rule reader first; every figure passes the strict arithmetic gate in sme_half.sme_ok).
+No LLM is used here (so it never competes with the one NVIDIA engine); a filing the rule reader cannot read is recorded with its reason and retried when a model lane is free.
+Writes store/results_bse_pdf/numbers.jsonl (rows) and _done.json (code -> reason or ok). Env: DRY (default 1: folder results_bse_pdf_dry), MAXN, BUDGET_MIN (150), WORKERS (3), RETRY (1 = re-read companies recorded as failed), ONLY (comma list of codes)."""
+import os, sys, json, time, tempfile, requests
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+os.environ.setdefault("RULE_OCR_ENGINE", "rapid")
+from concurrent.futures import ThreadPoolExecutor
+from ci_out import p, publish
+import sme_half as sh, pdf_card as pc, results_fetcher as rf
+import gemini_read as gr
+gr.read_pdf = lambda *a, **k: (None, "llm disabled in bulk run")
+try:
+    import nim_read as _nr
+    _nr.read_pdf = lambda *a, **k: (None, "llm disabled in bulk run")
+except Exception: pass
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "store")
+DRY = (os.environ.get("DRY") or "1") == "1"; MAXN = int(os.environ.get("MAXN") or "0"); BUDGET = float(os.environ.get("BUDGET_MIN") or "150"); W = int(os.environ.get("WORKERS") or "3")
+OUT = os.path.join(ROOT, "results_bse_pdf_dry" if DRY else "results_bse_pdf"); os.makedirs(OUT, exist_ok=True)
+DATA = os.path.join(OUT, "numbers.jsonl"); STATE = os.path.join(OUT, "_done.json")
+try: done = json.load(open(STATE))
+except Exception: done = {}
+led = json.load(open(os.path.join(ROOT, "coverage", "ledger.json")))["rows"]
+mc = json.load(open(os.path.join(ROOT, "mcap", "mcap.json")))
+tgt = {}
+for r in led:
+    if r["d"]["results"][0] == "gap" and mc.get(r["isin"], {}).get("s"):
+        tgt[str(mc[r["isin"]]["s"])] = (r["isin"], r["name"])
+ev = {}
+for l in open(os.path.join(ROOT, "result_events", "bse_raw.jsonl"), encoding="utf-8"):
+    try: x = json.loads(l)
+    except Exception: continue
+    c = str(x.get("code"))
+    if c in tgt and x.get("att") and (c not in ev or x["filed"] > ev[c]["filed"]): ev[c] = x
+only = set((os.environ.get("ONLY") or "").split(",")) - {""}
+todo = [c for c in ev if (not only or c in only) and (c not in done or (os.environ.get("RETRY") == "1" and done[c] != "ok"))]
+no_filing = [c for c in tgt if c not in ev]
+p("targets", len(tgt), "with a result PDF", len(ev), "without any result filing since Apr-2024", len(no_filing), "| todo", len(todo), "dry" if DRY else "live")
+if MAXN: todo = todo[:MAXN]
+t0 = time.time(); rows_new = []; n = ok = 0
+
+def get_pdf(att):
+    for folder in ("AttachLive", "AttachHis"):
+        try: rr = requests.get(f"https://www.bseindia.com/xml-data/corpfiling/{folder}/{att}", headers=pc.UA, timeout=45)
+        except Exception: continue
+        if rr.content[:4] == b"%PDF": return rr.content
+    return b""
+
+def one(c):
+    if time.time() - t0 > BUDGET * 60: return c, None, "budget"
+    x = ev[c]; isin, name = tgt[c]
+    try:
+        content = get_pdf(x["att"])
+        if not content: return c, None, "pdf not downloadable"
+        res, why = sh.read_half_card(content, None, name)
+        if not res: return c, None, str(why)[:160]
+        out = []
+        for q in res["quarters"]:
+            m = q["m"]
+            if q["q"].strip() and m.get("revenue") is not None:
+                out.append({"code": c, "name": name, "isin": isin, "q": q["q"], "basis": res["basis"], "period": "H", **{k: m.get(k) for k in ("revenue", "ebitda", "pbt", "pat", "eps")}, "filed": x["filed"][:10], "src": "bse_pdf_half"})
+        return c, out, "ok" if out else "no rows"
+    except Exception as e:
+        return c, None, "error " + type(e).__name__
+
+with ThreadPoolExecutor(W) as ex:
+    for c, out, why in ex.map(one, todo):
+        if why == "budget": continue
+        n += 1; done[c] = why
+        if out: ok += 1; rows_new += out
+        if n % 20 == 0:
+            p("progress", n, "ok", ok, round((time.time() - t0) / 60), "min")
+            json.dump(done, open(STATE + ".tmp", "w")); os.replace(STATE + ".tmp", STATE)
+old = []
+if os.path.exists(DATA): old = [l for l in open(DATA, encoding="utf-8") if l.strip()]
+have = {(json.loads(l)["code"], json.loads(l)["q"], json.loads(l)["basis"]): l for l in old}
+for r in rows_new: have[(r["code"], r["q"], r["basis"])] = json.dumps(r) + "\n"
+tmp = DATA + ".tmp"
+with open(tmp, "w", encoding="utf-8") as f: f.writelines(have.values())
+os.replace(tmp, DATA)
+json.dump(done, open(STATE + ".tmp", "w")); os.replace(STATE + ".tmp", STATE)
+import collections
+p("end: read", n, "ok", ok, "rows total", len(have))
+for k, v in collections.Counter(w if w == "ok" else w[:60] for w in done.values()).most_common(12): p("  ", v, k)
+publish()
