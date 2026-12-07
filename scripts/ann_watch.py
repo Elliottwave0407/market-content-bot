@@ -55,13 +55,15 @@ try:
         if w.get("code") or not w.get("sym"): continue
         if only and w["sym"] not in only: continue
         rows, seen = [], set()
+        ss = nse.sess(); time.sleep(1)
         for idx in ("sme", "equities"):
             for a_, z_ in (("01-01-2025", "31-12-2025"), ("01-01-2026", to.strftime("%d-%m-%Y")), ("01-12-2024", "31-12-2024")):
                 try:
                     j = ss.get("https://www.nseindia.com/api/corporate-announcements", params={"index": idx, "symbol": w["sym"], "from_date": a_, "to_date": z_}, headers=H, timeout=60).json()
                 except Exception as ex:
-                    j = []
-                for x in (j if isinstance(j, list) else []):
+                    j = []; p("NSE err", w["sym"], idx, repr(ex)[:70])
+                if not isinstance(j, list): p("NSE nonlist", w["sym"], idx, str(j)[:80]); j = []
+                for x in j:
                     k = (x.get("an_dt"), x.get("attchmntFile"), x.get("desc"))
                     if k in seen: continue
                     seen.add(k)
