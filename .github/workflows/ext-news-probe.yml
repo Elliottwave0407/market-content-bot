@@ -1,0 +1,24 @@
+name: ext-news-probe
+on:
+  workflow_dispatch:
+    inputs:
+      dry:
+        default: "1"
+permissions:
+  contents: write
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - env:
+          DRY: ${{ github.event.inputs.dry || '1' }}
+        run: python -u scripts/ext_news_probe.py
+      - run: |
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add store/ext_news store/ext_news_dry 2>/dev/null || true
+          git diff --cached --quiet || (git commit -qm "ext news probe" && git pull -q --rebase && git push -q)
