@@ -90,7 +90,7 @@ for r in cos:
     elif "NSE mainboard" not in r["seg"]:
         d["balance"] = ["gap", "bse_only_balance_reader_pending"]
     else:
-        d["balance"] = ["gap", "no_numbers_from_xbrl (banks/insurers use other tags, or filing has no balance sheet): bank reader pending"]
+        d["balance"] = ["gap", "no_nse_integrated_filing_listed: balance sheet to be read from the result PDF (reader pending)"]
     # concall
     if r["concall"]:
         d["concall"] = ["ok", ""]
