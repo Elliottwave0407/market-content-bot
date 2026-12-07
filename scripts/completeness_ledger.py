@@ -42,7 +42,8 @@ if len(_pf) > 160:
     for r in csv.reader(gzip.open(_pf[-110], "rt")):
         if len(r) > 3: old_traded.add(r[2])
 # balance sheets held
-bal = {r.get("isin") for r in jl(os.path.join(S, "balance", "numbers.jsonl"))}
+bal = {r.get("isin") for r in jl(os.path.join(S, "balance", "numbers.jsonl"))} | {r.get("isin") for r in jl(os.path.join(S, "balance_pdf", "numbers.jsonl"))}
+pdf_res = {r.get("isin") for r in jl(os.path.join(S, "results_bse_pdf", "numbers.jsonl"))}      # read from result PDFs after the nightly universe file was built
 # concall transcripts filed on an exchange (by BSE code or NSE symbol), any month
 cf_codes, cf_syms = set(), set()
 for f in glob.glob(os.path.join(S, "concall_filings", "*.jsonl")):
@@ -64,7 +65,8 @@ for r in cos:
     active = i in traded
     d = {}
     # results
-    if r["results"]:
+    if r["results"] or i in pdf_res:
+        r["results"] = True
         d["results"] = ["ok", ""]
     elif not active:
         d["results"] = ["gap", "not_trading_30d (inferred: suspended or delisted): check weekly"]

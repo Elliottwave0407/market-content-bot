@@ -18,7 +18,9 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests
-      - run: python scripts/universe_coverage.py | tee coverage.txt
+      - run: |
+          set -o pipefail
+          python scripts/universe_coverage.py | tee coverage.txt
       - run: python scripts/completeness_ledger.py
       - name: Save
         run: |
