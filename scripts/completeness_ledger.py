@@ -109,7 +109,9 @@ for r in cos:
     elif r["ar_listed"]:
         d["ar"] = ["gap", "listed_not_read (unread, partial or scanned): ar-read/ar-deep retry"]
     else:
-        d["ar"] = ["gap", "no_annual_report_filing_found: retry weekly"]
+        if old_traded and i not in old_traded: d["ar"] = ["gap", "recently_listed_first_annual_report_not_yet_due: retry weekly"]
+        elif not active: d["ar"] = ["gap", "not_trading_30d_no_annual_report_found: retry weekly"]
+        else: d["ar"] = ["gap", "no_annual_report_filing_found_in_listing: retry weekly"]
     for k, (st, why) in d.items():
         summ[k]["ok" if st == "ok" else why.split(":")[0].split(" (")[0]] += 1
     rows.append({"isin": i, "sym": r.get("sym"), "name": r["name"], "seg": r["seg"], "grp": g, "d": d})
