@@ -12,6 +12,8 @@ on:
         default: "0"
       workers:
         default: "3"
+      gem_cap:
+        default: "300"
 permissions:
   contents: write
 concurrency:
@@ -34,6 +36,10 @@ jobs:
           BUDGET_MIN: ${{ github.event.inputs.budget_min || '150' }}
           RETRY: ${{ github.event.inputs.retry }}
           WORKERS: ${{ github.event.inputs.workers || '3' }}
+          GEM_CAP: ${{ github.event.inputs.gem_cap || '300' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_OVERFLOW: ${{ secrets.GEMINI_API_KEY_CONCALL }}
+          GEMINI_API_KEY_RESULTS: ${{ secrets.GEMINI_API_IMAGE_SCANNED_RESULTS }}
         run: python -u scripts/bse_pdf_results.py
       - name: Save
         if: always()

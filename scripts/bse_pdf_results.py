@@ -1,7 +1,7 @@
 """Bulk results reader for BSE companies that have a result filing PDF but no numbers in our stores (7 Dec 2026).
 Source list: store/result_events/bse_raw.jsonl (BSE 'Result' announcements with attachments). Targets: ledger rows with results gap.
 Reads the NEWEST filing per company with the half-year reader (rule reader first; every figure passes the strict arithmetic gate in sme_half.sme_ok).
-No LLM is used here (so it never competes with the one NVIDIA engine); a filing the rule reader cannot read is recorded with its reason and retried when a model lane is free.
+Rule reader first, then Gemini (result-card keys, capped by GEM_CAP per run, quiet window only: never 13 Jan-20 Feb, 13 Apr-20 May, 13 Jul-20 Aug, 13 Oct-20 Nov). NVIDIA is NOT used here (one engine rule). A filing neither can read is recorded with its reason and retried.
 Writes store/results_bse_pdf/numbers.jsonl (rows) and _done.json (code -> reason or ok). Env: DRY (default 1: folder results_bse_pdf_dry), MAXN, BUDGET_MIN (150), WORKERS (3), RETRY (1 = re-read companies recorded as failed), ONLY (comma list of codes)."""
 import os, sys, json, time, tempfile, requests
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -10,7 +10,12 @@ from concurrent.futures import ThreadPoolExecutor
 from ci_out import p, publish
 import sme_half as sh, pdf_card as pc, results_fetcher as rf
 import gemini_read as gr
-gr.read_pdf = lambda *a, **k: (None, "llm disabled in bulk run")
+os.environ.setdefault("PDF_TRIES", "1")
+_gem_orig = gr.read_pdf; GEMN = [0]; GEMCAP = int(os.environ.get("GEM_CAP") or "300")
+def _gem(*a, **k):      # quiet window only: Gemini result-card keys, capped per run
+    if GEMN[0] >= GEMCAP: return None, "gemini cap for this run reached"
+    GEMN[0] += 1; return _gem_orig(*a, **k)
+gr.read_pdf = _gem
 try:
     import nim_read as _nr
     _nr.read_pdf = lambda *a, **k: (None, "llm disabled in bulk run")
@@ -38,6 +43,7 @@ todo = [c for c in ev if (not only or c in only) and (c not in done or (os.envir
 no_filing = [c for c in tgt if c not in ev]
 p("targets", len(tgt), "with a result PDF", len(ev), "without any result filing since Apr-2024", len(no_filing), "| todo", len(todo), "dry" if DRY else "live")
 if MAXN: todo = todo[:MAXN]
+KEY = pc.geminikey()
 t0 = time.time(); rows_new = []; n = ok = 0
 
 def get_pdf(att):
@@ -53,7 +59,7 @@ def one(c):
     try:
         content = get_pdf(x["att"])
         if not content: return c, None, "pdf not downloadable"
-        res, why = sh.read_half_card(content, None, name)
+        res, why = sh.read_half_card(content, KEY, name)
         if not res: return c, None, str(why)[:160]
         out = []
         for q in res["quarters"]:
