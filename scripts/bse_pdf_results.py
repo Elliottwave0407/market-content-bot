@@ -53,13 +53,46 @@ def get_pdf(att):
         if rr.content[:4] == b"%PDF": return rr.content
     return b""
 
+def read_quarterly(content, x, c, isin, name):
+    """quarterly filing (mainboard): rule reader, then Gemini; each column must pass the arithmetic check on its own; columns that fail are dropped, never shown wrong"""
+    out = None; err = None
+    try:
+        import rule_read as rr_
+        out, err = rr_.read_pdf(content, hint=x.get("head") or "", qhint=x.get("qcode"))
+    except Exception as e: err = repr(e)[:60]
+    if out is None:
+        out, err = gr.read_pdf(KEY, pc.MODEL, content, tries=1, timeout=90)
+    if out is None: return None, err
+    k = pc.K.get(str(out.get("unit", "")).lower()); cols = out.get("quarter_end_columns") or []
+    qe = [pc.parse_qend(z) for z in cols[:3]]
+    if not k or len(qe) < 3 or None in qe: return None, "unit or columns unreadable"
+    mon = [z[0] * 12 + z[1] for z in qe]
+    if (mon[0] - mon[1], mon[0] - mon[2]) in ((12, 3), (12, 1)) : pass
+    if sorted((mon[0] - mon[1], mon[0] - mon[2])) != [3, 12]: return None, "columns are not a quarterly layout"
+    rows = []
+    for basis in ("consolidated", "standalone"):
+        d = out.get(basis)
+        if not isinstance(d, dict) or pc.val(d, "revenue", 0) is None or pc.val(d, "pat", 0) is None: continue
+        for i in range(3):
+            di = {kk: [vv[i]] for kk, vv in d.items() if isinstance(vv, list) and len(vv) > i}
+            ok, n = pc.arith_ok(di)
+            if not ok: continue
+            m = pc.to_m(d, i, k)
+            if m["revenue"] is None: continue
+            rows.append({"code": c, "name": name, "isin": isin, "q": rf.qlabel(rf.qcode(qe[i][0], qe[i][1])), "basis": basis, "period": "Q", **{kk: m.get(kk) for kk in ("revenue", "ebitda", "pbt", "pat", "eps")}, "filed": x["filed"][:10], "src": "bse_pdf_qtr"})
+        if rows and basis == "consolidated": break
+    return (rows or None), "no column passed the arithmetic check" if not rows else "ok"
+
 def one(c):
     if time.time() - t0 > BUDGET * 60: return c, None, "budget"
     x = ev[c]; isin, name = tgt[c]
     try:
         content = get_pdf(x["att"])
         if not content: return c, None, "pdf not downloadable"
-        res, why = sh.read_half_card(content, KEY, name)
+        res, why = sh.read_half_card(content, KEY, name, need_ebitda=False)
+        if not res and "not a half-yearly" in str(why):
+            qrows, qwhy = read_quarterly(content, x, c, isin, name)
+            return c, qrows, "ok" if qrows else "quarterly: " + str(qwhy)[:140]
         if not res: return c, None, str(why)[:160]
         out = []
         for q in res["quarters"]:

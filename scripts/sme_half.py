@@ -31,7 +31,7 @@ def sme_ok(d, i):
     if pbt <= 0 and pat > 0.5 * abs(pbt) + 1.5: return False
     return True
 
-def read_half_card(content, key, name=""):
+def read_half_card(content, key, name="", need_ebitda=True):
     """-> (dict(basis, q, quarters), 'ok') or (None, reason). Reads a half-yearly results PDF (SME). Columns: current half | preceding half | same half last year."""
     out, err = None, None
     if os.environ.get("HALF_NIM_ONLY") != "1":
@@ -130,7 +130,7 @@ def read_half_card(content, key, name=""):
             why = f"{basis} both comparison half-years failed arithmetic checks"; continue
         if cur["revenue"] and prev["revenue"] and cur["revenue"] > 0 and prev["revenue"] > 0 and (cur["revenue"] / prev["revenue"] > 50 or prev["revenue"] / cur["revenue"] > 50):
             why = f"{basis} figures inconsistent with the previous half-year"; continue
-        if cur.get("ebitda") is None or (oks[1] and prev.get("ebitda") is None) or (oks[2] and yago.get("ebitda") is None):
+        if need_ebitda and (cur.get("ebitda") is None or (oks[1] and prev.get("ebitda") is None) or (oks[2] and yago.get("ebitda") is None)):
             why = f"{basis} operating profit not derivable (finance cost or expenses missing)"; continue
         qs = [{"q": rf.qlabel(q), "m": cur}, {"q": rf.qlabel(q - 2), "m": prev}, {"q": " ", "m": empty}, {"q": " ", "m": empty}, {"q": rf.qlabel(q - 4), "m": yago}]
         return {"basis": basis, "q": q, "quarters": qs, "note": "arithmetic-checked"}, "ok"
