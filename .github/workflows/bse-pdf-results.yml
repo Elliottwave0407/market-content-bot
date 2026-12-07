@@ -45,7 +45,8 @@ jobs:
         if: always()
         run: |
           git config user.name market-content-bot && git config user.email bot@users.noreply.github.com
-          git add store/results_bse_pdf store/results_bse_pdf_dry 2>/dev/null || true
+          git add store/results_bse_pdf 2>/dev/null || true
+          git add store/results_bse_pdf_dry 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -q -m "BSE PDF results"
           for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep 4; done
