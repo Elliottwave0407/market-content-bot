@@ -34,7 +34,7 @@ def trim(o, ns=8, ss=330):
 pages = []
 for f in sorted(glob.glob(PG + '/IN*.json')):
     P = json.load(open(f))
-    if isinstance(P, dict) and P.get('quarters'): pages.append(P)
+    if isinstance(P, dict) and P.get('isin'): pages.append(P)
 isins = {P['isin'] for P in pages}
 
 # sector names
@@ -227,19 +227,25 @@ def bal_block(isin):
     if pn: B['prev'] = {'equity': pn.get('equity'), 'borrow': (pn.get('borrowings') if pn.get('borrowings') is not None else ((pn.get('borrowings_noncurrent') or 0) + (pn.get('borrowings_current') or 0)) if (pn.get('borrowings_noncurrent') is not None or pn.get('borrowings_current') is not None) else None), 'cash': pn.get('cash'), 'assets': pn.get('assets')}
     return B
 
+LED = {}
+try:
+    for r_ in json.load(open(S + 'coverage/ledger.json'))['rows']: LED[r_['isin']] = r_
+except Exception: pass
 idx_rows = []
 for P in pages:
     isin = P['isin']
     C = P.get('completeness') or {}; A = P.get('annual_report') or {}; CL = P.get('claims') or {}
     s, ss = sec.get(isin, ('', ''))
     complete = int(not C.get('missing') and (C.get('concalls_read') or 0) > 0 and bool(A.get('fy')))
+    if LED.get(isin): complete = int(all(v[0] == 'ok' for v in LED[isin]['d'].values()))
     d = {'isin': isin, 'sym': P.get('sym'), 'name': P.get('name'), 'scrip': P.get('scrip'), 'mcap': P.get('mcap_cr'), 'sector': s, 'sub': ss, 'asof': today,
          'q': [{k: x.get(k) for k in ('q', 'revenue', 'ebitda', 'pat', 'margin_pct')} for x in P['quarters']],
          'cov': {'expected': C.get('expected') or [], 'held': C.get('held') or [], 'missing': C.get('missing') or [],
                  'cc_found': C.get('concalls_found'), 'cc_read': C.get('concalls_read'), 'cc_latest': C.get('latest_concall'), 'ar_fy': C.get('annual_report_fy')},
          'claims': {'total': CL.get('total'), 'by': CL.get('by_category') or {}},
          'seg': trim(A.get('segments') or [], 10, 80), 'ark': {k: A.get(k) for k in ('promoter_holding_pct', 'promoter_pledge_pct', 'employees', 'dividend_per_share', 'order_book_cr')}, 'ratios': MET.get(isin), 'bal': bal_block(isin), 'peers': peers_block(isin), 'ar': ar_block(isin), 'price': price_block(isin), 'calls': calls_block(P), 'ppt': ppt_block(isin),
-         'esm': (ESM.get(isin) or {}).get('st')}
+         'esm': (ESM.get(isin) or {}).get('st'), 'half': P.get('half') or [], 'basic': bool(P.get('basic')),
+         'led': (LED.get(isin) or {}).get('d'), 'listing': {'seg': (LED.get(isin) or {}).get('seg'), 'grp': (LED.get(isin) or {}).get('grp')}}
     json.dump(d, open(f"{OUT}/data/{isin}.json", 'w'), separators=(',', ':'))
     idx_rows.append([isin, P.get('sym') or '', P.get('name') or '', s, round(P.get('mcap_cr') or 0), complete, len(P['quarters'])])
 idx_rows.sort(key=lambda r: -r[4])
