@@ -293,6 +293,29 @@ def fdates_for(P):
     f = set(FDATE.get('S' + str(P.get('sym') or ''), ()))
     return f if f else set(FDATE.get('B' + str(P.get('scrip') or ''), ()))
 
+import re as _re
+def ann_block(P):
+    rows = []
+    for fn_ in (S + 'ann_watch/%s.jsonl' % P.get('scrip'), S + 'ann_watch/nse_%s.jsonl' % P.get('sym')):
+        if os.path.exists(fn_): rows += jl(fn_)
+    if not rows: return None
+    def day(r):
+        x = str(r.get('filed') or '')
+        for f in ('%Y-%m-%dT%H:%M:%S', '%Y-%m-%d', '%d-%b-%Y %H:%M:%S', '%d-%b-%Y'):
+            try: return datetime.datetime.strptime(x[:len(datetime.datetime.now().strftime(f))+2].strip(), f).strftime('%Y-%m-%d')
+            except Exception: pass
+        return x[:10]
+    def txt(r):
+        t = (r.get('more') or r.get('head') or '').strip()
+        t = _re.sub(r'^Announcement under Regulation 30 \(LODR\)-[^ ]*( [A-Z/][A-Za-z/ -]+? -)?\s*', '', t)
+        return _re.sub(r'\s+', ' ', t)[:260]
+    def pick(subs, n):
+        out = [{'d': day(r), 't': txt(r)} for r in rows if any(k in (r.get('sub') or '') or k in (r.get('cat') or '') for k in subs)]
+        out.sort(key=lambda r: r['d'], reverse=True); return out[:n]
+    return {'meets': pick(('Analyst / Investor Meet', 'Analysts/Institutional'), 6), 'press': pick(('Press Release',), 6), 'mgmt': pick(('Change in Management', 'Cessation'), 6),
+            'orders': pick(('Award of Order',), 6), 'deals': pick(('Acquisition', 'Joint Venture', 'Allotment of Equity', 'Credit Rating'), 6),
+            'n_transcripts': sum(1 for r in rows if 'Transcript' in (r.get('sub') or '')), 'n_ppt': sum(1 for r in rows if 'Presentation' in (r.get('sub') or '')), 'n_all': len(rows)}
+
 LED = {}
 try:
     for r_ in json.load(open(S + 'coverage/ledger.json'))['rows']: LED[r_['isin']] = r_
@@ -310,7 +333,7 @@ for P in pages:
          'cov': {'expected': C.get('expected') or [], 'held': C.get('held') or [], 'missing': C.get('missing') or [],
                  'cc_found': C.get('concalls_found'), 'cc_read': C.get('concalls_read'), 'cc_latest': C.get('latest_concall'), 'ar_fy': C.get('annual_report_fy')},
          'claims': {'total': CL.get('total'), 'by': CL.get('by_category') or {}},
-         'seg': trim(A.get('segments') or [], 10, 80), 'ark': {k: A.get(k) for k in ('promoter_holding_pct', 'promoter_pledge_pct', 'employees', 'dividend_per_share', 'order_book_cr')}, 'ratios': MET.get(isin), 'bal': bal_block(isin), 'peers': peers_block(isin), 'ar': A_full, 'price': price_block(isin, fdates_for(P)), 'said': said_block(P, isin, A_full), 'calls': call_links(P), 'ppt': ppt_links(isin),
+         'seg': trim(A.get('segments') or [], 10, 80), 'ark': {k: A.get(k) for k in ('promoter_holding_pct', 'promoter_pledge_pct', 'employees', 'dividend_per_share', 'order_book_cr')}, 'ratios': MET.get(isin), 'bal': bal_block(isin), 'peers': peers_block(isin), 'ar': A_full, 'price': price_block(isin, fdates_for(P)), 'said': said_block(P, isin, A_full), 'ann': ann_block(P), 'calls': call_links(P), 'ppt': ppt_links(isin),
          'esm': (ESM.get(isin) or {}).get('st'), 'half': P.get('half') or [], 'basic': bool(P.get('basic')),
          'led': (LED.get(isin) or {}).get('d'), 'listing': {'seg': (LED.get(isin) or {}).get('seg'), 'grp': (LED.get(isin) or {}).get('grp')}}
     json.dump(d, open(f"{OUT}/data/{isin}.json", 'w'), separators=(',', ':'))
