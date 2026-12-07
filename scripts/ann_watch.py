@@ -46,4 +46,30 @@ with BSE(download_folder="/tmp") as b:
         c = {}
         for r in rows: c[r["cat"]] = c.get(r["cat"], 0) + 1
         tot += len(rows); p(w["name"][:26], w["code"], len(rows), "errs", errs, dict(sorted(c.items(), key=lambda x: -x[1])[:5]))
+# NSE-only (SME) companies: NSE corporate-announcements by symbol
+try:
+    import nse_results as nse
+    ss = nse.sess()
+    H = {"Referer": "https://www.nseindia.com/companies-listing/corporate-filings-announcements"}
+    for w in json.load(open("store/watchlist.json")):
+        if w.get("code") or not w.get("sym"): continue
+        if only and w["sym"] not in only: continue
+        rows, seen = [], set()
+        for idx in ("sme", "equities"):
+            for a_, z_ in (("01-01-2025", "31-12-2025"), ("01-01-2026", to.strftime("%d-%m-%Y")), ("01-12-2024", "31-12-2024")):
+                try:
+                    j = ss.get("https://www.nseindia.com/api/corporate-announcements", params={"index": idx, "symbol": w["sym"], "from_date": a_, "to_date": z_}, headers=H, timeout=60).json()
+                except Exception as ex:
+                    j = []
+                for x in (j if isinstance(j, list) else []):
+                    k = (x.get("an_dt"), x.get("attchmntFile"), x.get("desc"))
+                    if k in seen: continue
+                    seen.add(k)
+                    rows.append({"id": x.get("seq_id") or str(k), "filed": x.get("an_dt"), "cat": x.get("desc"), "sub": x.get("desc"), "head": (x.get("attchmntText") or "")[:300], "att": x.get("attchmntFile"), "more": (x.get("attchmntText") or "")[:600], "nse": True})
+                time.sleep(0.5)
+        with open(f"store/ann_watch/nse_{w['sym']}.jsonl", "w") as f:
+            for r in rows: f.write(json.dumps(r) + "\n")
+        tot += len(rows); p("NSE", w["sym"], len(rows))
+except Exception as ex:
+    p("NSE branch error", repr(ex)[:120])
 p("total", tot); publish()
