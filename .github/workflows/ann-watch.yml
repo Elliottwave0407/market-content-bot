@@ -1,0 +1,27 @@
+name: ann-watch
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        default: ""
+  schedule:
+    - cron: "10 1 * * *"
+permissions:
+  contents: write
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - env:
+          ONLY: ${{ github.event.inputs.only }}
+        run: python -u scripts/ann_watch.py
+      - run: |
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add store/ann_watch
+          git diff --cached --quiet || (git commit -qm "ann watch" && git pull -q --rebase && git push -q)
