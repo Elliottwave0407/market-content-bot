@@ -1,0 +1,22 @@
+# read-only probe: what BSE returns for companies we hold no results for
+name: bse-gap-probe
+on:
+  workflow_dispatch:
+    inputs:
+      codes:
+        default: "532720,545032,532468,533095,545031,543766,512267,532485,530499,545033"
+permissions:
+  contents: read
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python scripts/bse_gap_probe.py
+        env:
+          CODES: ${{ github.event.inputs.codes }}
