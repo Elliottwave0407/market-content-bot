@@ -308,7 +308,9 @@ def ann_block(P):
     def txt(r):
         t = (r.get('more') or r.get('head') or '').strip()
         t = _re.sub(r'^Announcement under Regulation 30 \(LODR\)-[^ ]*( [A-Z/][A-Za-z/ -]+? -)?\s*', '', t)
-        return _re.sub(r'\s+', ' ', t)[:260]
+        t = _re.sub(r'^(Release / Media Release|Intimation|Outcome|Update|Disclosure)\s+(Intimation of |Intimation |Press Release )?', '', t)
+        t = _re.sub(r'\s+', ' ', t)
+        return (t[:1].upper() + t[1:])[:260]
     def pick(subs, n):
         out = [{'d': day(r), 't': txt(r)} for r in rows if any(k in (r.get('sub') or '') or k in (r.get('cat') or '') for k in subs)]
         out.sort(key=lambda r: r['d'], reverse=True); return out[:n]
