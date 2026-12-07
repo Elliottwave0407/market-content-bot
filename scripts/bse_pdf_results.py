@@ -38,8 +38,13 @@ for l in open(os.path.join(ROOT, "result_events", "bse_raw.jsonl"), encoding="ut
     except Exception: continue
     c = str(x.get("code"))
     if c in tgt and x.get("att") and (c not in ev or x["filed"] > ev[c]["filed"]): ev[c] = x
+def retryable(w):      # quota, network and one-off errors are retried; a filing that was read and found unusable is retried only on RETRY_ALL
+    return os.environ.get("RETRY_ALL") == "1" and w != "ok" or str(w).startswith(("read failed", "pdf read failed", "error", "pdf not downloadable", "gemini cap"))
+import season
+if os.environ.get("SEASON_GUARD", "1") == "1" and season.is_peak():
+    p("results season peak: this bulk reader leaves the Gemini keys to the live result cards; exiting"); publish(); sys.exit(0)
 only = set((os.environ.get("ONLY") or "").split(",")) - {""}
-todo = [c for c in ev if (not only or c in only) and (c not in done or (os.environ.get("RETRY") == "1" and done[c] != "ok"))]
+todo = [c for c in ev if (not only or c in only) and (c not in done or (os.environ.get("RETRY") == "1" and retryable(done[c])))]
 no_filing = [c for c in tgt if c not in ev]
 p("targets", len(tgt), "with a result PDF", len(ev), "without any result filing since Apr-2024", len(no_filing), "| todo", len(todo), "dry" if DRY else "live")
 if MAXN: todo = todo[:MAXN]

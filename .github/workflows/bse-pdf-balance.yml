@@ -1,5 +1,7 @@
 name: bse-pdf-balance
 on:
+  schedule:
+    - cron: "50 10 * * *"
   workflow_dispatch:
     inputs:
       dry:
@@ -31,12 +33,12 @@ jobs:
       - run: sudo apt-get install -y tesseract-ocr >/dev/null
       - run: pip install -r requirements.txt rapidocr-onnxruntime
       - env:
-          DRY: ${{ github.event.inputs.dry || '1' }}
+          DRY: ${{ github.event_name == 'schedule' && '0' || github.event.inputs.dry || '1' }}
           MAXN: ${{ github.event.inputs.maxn || '0' }}
           BUDGET_MIN: ${{ github.event.inputs.budget_min || '150' }}
-          RETRY: ${{ github.event.inputs.retry }}
+          RETRY: ${{ github.event_name == 'schedule' && '1' || github.event.inputs.retry }}
           WORKERS: ${{ github.event.inputs.workers || '3' }}
-          GEM_CAP: ${{ github.event.inputs.gem_cap || '300' }}
+          GEM_CAP: ${{ github.event.inputs.gem_cap || '450' }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEY_OVERFLOW: ${{ secrets.GEMINI_API_KEY_CONCALL }}
           GEMINI_API_KEY_RESULTS: ${{ secrets.GEMINI_API_IMAGE_SCANNED_RESULTS }}
