@@ -30,6 +30,17 @@ traded = set()
 for f in sorted(glob.glob(os.path.join(S, "prices", "d", "*.csv.gz")))[-30:]:
     for r in csv.reader(gzip.open(f, "rt")):
         if len(r) > 3: traded.add(r[2])
+# BSE result filings (any, and with a PDF attachment)
+fil_codes, pdf_codes = set(), set()
+for x in jl(os.path.join(S, "result_events", "bse_raw.jsonl")):
+    c_ = str(x.get("code")); fil_codes.add(c_)
+    if x.get("att"): pdf_codes.add(c_)
+# recent listing: present in the newest price file but absent from the file about 150 days back
+_pf = sorted(glob.glob(os.path.join(S, "prices", "d", "*.csv.gz")))
+old_traded = set()
+if len(_pf) > 160:
+    for r in csv.reader(gzip.open(_pf[-110], "rt")):
+        if len(r) > 3: old_traded.add(r[2])
 # balance sheets held
 bal = {r.get("isin") for r in jl(os.path.join(S, "balance", "numbers.jsonl"))}
 # concall transcripts filed on an exchange (by BSE code or NSE symbol), any month
@@ -57,14 +68,18 @@ for r in cos:
         d["results"] = ["ok", ""]
     elif not active:
         d["results"] = ["gap", "not_trading_30d (inferred: suspended or delisted): check weekly"]
-    elif g in SME_G:
-        d["results"] = ["gap", "bse_sme_half_yearly_pdf_reader_pending: retry nightly once reader ships"]
+    elif code and str(code) in pdf_codes:
+        d["results"] = ["gap", "result_pdf_filed_not_yet_read: bulk reader retries (half-year SME, scanned, unusual layout)"]
+    elif code and str(code) in fil_codes:
+        d["results"] = ["gap", "result_filing_has_no_pdf: retry weekly"]
+    elif old_traded and i not in old_traded:
+        d["results"] = ["gap", "recently_listed_first_result_not_yet_due: retry nightly"]
     elif g in ("Z", "ZP"):
-        d["results"] = ["gap", "bse_group_z_non_compliant (inferred): retry nightly"]
+        d["results"] = ["gap", "no_result_filing_since_apr_2024, bse_group_z (inferred non-compliant): retry weekly"]
     elif r["seg"] == ["NSE mainboard"] or r["seg"] == ["NSE SME"]:
         d["results"] = ["gap", "nse_only_no_integrated_filing_read: retry nightly"]
     else:
-        d["results"] = ["gap", "trading_but_no_result_read: classify then retry nightly"]
+        d["results"] = ["gap", "no_result_filing_on_bse_since_apr_2024 (inferred: not filing, exempt or suspended): retry weekly"]
     # balance
     if i in bal:
         d["balance"] = ["ok", ""]

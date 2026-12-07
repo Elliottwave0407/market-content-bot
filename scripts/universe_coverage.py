@@ -53,7 +53,7 @@ def jl(p):
 for r in jl(os.path.join(S, "results_if", "numbers.jsonl")):
     i = r.get("isin") or sym2isin.get(r.get("sym"))
     if i: held[i].add(r.get("to"))
-for f in ("results_bse", "results_hist"):
+for f in ("results_bse", "results_hist", "results_bse_pdf"):
     for r in jl(os.path.join(S, f, "numbers.jsonl")):
         if r.get("isin"): held[r["isin"]].add(r.get("q"))
 posted = set()
