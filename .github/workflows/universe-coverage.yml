@@ -19,6 +19,7 @@ jobs:
           python-version: "3.12"
       - run: pip install requests
       - run: python scripts/universe_coverage.py | tee coverage.txt
+      - run: python scripts/completeness_ledger.py
       - name: Save
         run: |
           git config user.name market-content-bot && git config user.email bot@users.noreply.github.com
