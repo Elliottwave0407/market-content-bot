@@ -1545,3 +1545,17 @@
 08 12:20:11 pdf nim reader Progrex Ventures Ltd: ok (gemini: gemini skipped (repeat of same filing x2))
 08 12:20:15 pdf pdf current col Progrex Ventures Ltd standalone ok=False/3: revenue=0.0, other_income=0.0, total_income=0.0, total_expenses=9.93, finance_costs=0.0, depreciation=0.04, pbt=-550.65, tax=0.0, pat=-550.65, eps=None
 08 12:20:15 pdf pdf accepted on printed-numbers check (table arithmetic not reconciled) Progrex Ventures Ltd standalone
+08 12:48:46 seen 500371 Samtel India Ltd-$ cat=Result early=False bse_time=17:41:13 dissem=17:41:13
+08 12:49:10 seen 545031 Crystal Crop Protection Ltd cat=Board Meeting early=True bse_time=18:18:38 dissem=18:18:38
+08 12:49:14 pdf consolidated results statement found in the PDF text: standalone card blocked Crystal Crop Protection Ltd
+08 12:49:14 pdf rule reader Crystal Crop Protection Ltd: ok
+08 12:49:14 pdf pdf current col Crystal Crop Protection Ltd consolidated ok=True/3: revenue=9767.4, other_income=98.41, total_income=9865.81, total_expenses=9100.52, finance_costs=249.06, depreciation=523.4, pbt=764.91, tax=200.65, pat=564.26, ep
+08 12:49:14 pdf pdf rule-read previous/year-ago column [4] does not reconcile and BSE history does not confirm it Crystal Crop Protection Ltd consolidated
+08 12:49:14 pdf pdf has consolidated but it failed checks: not falling back to standalone Crystal Crop Protection Ltd
+08 12:49:14 pdf rule-read numbers rejected by later checks, AI reader will retry: Crystal Crop Protection Ltd
+08 12:49:35 pdf rule reader Samtel India Ltd-$: rule: no text layer | ocr: rule: no results table page
+08 12:49:48 pdf nim reader Samtel India Ltd-$: nim: no text layer (scanned) (gemini: HTTP 503 on gemini-flash-lite-latest | results-key: parse JSONDecodeEr)
+08 12:49:48 pdf pdf read failed Samtel India Ltd-$: HTTP 503 on gemini-flash-lite-latest | results-key: parse JSONDecodeError('Expecting value: line 41 column 7 (char 548)'); nim: no text layer (scanned)
+08 12:51:34 pdf rule reader Samtel India Ltd-$: rule: no text layer | ocr: rule: no results table page
+08 12:51:39 pdf nim reader Samtel India Ltd-$: nim: no text layer (scanned) (gemini: parse JSONDecodeError('Expecting value: line 41 column 7 (char 548)'))
+08 12:51:39 pdf pdf read failed Samtel India Ltd-$: parse JSONDecodeError('Expecting value: line 41 column 7 (char 548)'); nim: no text layer (scanned)
