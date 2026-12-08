@@ -17,7 +17,7 @@ PROMPT = ("You write three short sections of an investor profile page for an Ind
  "plant: 0 to 4 sentences ONLY if capacity, utilisation, plant or order-book facts exist: compare stated capacity or order book with revenue, and say plainly where the figures do not reconcile or cannot be checked. Otherwise []. "
  "positives, concerns, watch: 2 to 4 sentences each, factual, based only on the data (what to watch = dated things the company said will happen, and the next result). "
  "STRICT RULES: use only numbers that appear in the data (the data includes a 'calc' object of precomputed changes; use those for growth and points changes); never invent or estimate a number; "
- "no rating, no buy/sell/hold, no price target, no advice; no hype words; if the data is too thin for a section return []. Write in the company's perspective as stated, and say 'the company says' for claims.")
+ "Money figures are in Rs crore unless the data says otherwise: write them as Rs X crore, rounded to at most one decimal place. Write ratios in plain words (say 'receivable days', 'cash from operations', never raw field names like cfo_days or de). Say which period each figure belongs to. No rating, no buy/sell/hold, no price target, no advice; no hype words, no judging words like high, low, strong or weak unless the company itself said so; if the data is too thin for a section return []. Write in the company's perspective as stated, and say 'the company says' for claims.")
 def num_set(txt):
     out = set()
     for m in re.finditer(r"-?\d[\d,]*\.?\d*", txt):
