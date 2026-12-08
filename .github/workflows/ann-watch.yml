@@ -24,4 +24,7 @@ jobs:
       - run: |
           git config user.name bot; git config user.email bot@users.noreply.github.com
           git add store/ann_watch
-          git diff --cached --quiet || (git commit -qm "ann watch" && git pull -q --rebase && git push -q)
+          git diff --cached --quiet && exit 0
+          git commit -qm "ann watch"
+          for i in 1 2 3 4; do git pull -q --rebase --autostash && git push -q && exit 0; sleep $((i*6)); done
+          exit 1
