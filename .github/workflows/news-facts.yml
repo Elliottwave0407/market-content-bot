@@ -1,0 +1,35 @@
+name: news-facts
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        default: "543349,543920,532686"
+      per:
+        default: "5"
+      dry:
+        default: "1"
+permissions:
+  contents: write
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - env:
+          GEMINI_API_KEY_NEWS: ${{ secrets.GEMINI_API_KEY_NEWS }}
+          ONLY: ${{ github.event.inputs.only }}
+          PER: ${{ github.event.inputs.per }}
+          DRY: ${{ github.event.inputs.dry }}
+        run: python -u scripts/news_facts.py
+      - run: |
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add store/news_facts store/news_facts_dry 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -qm "news facts"
+          for i in 1 2 3 4; do git pull -q --rebase --autostash && git push -q && exit 0; sleep $((i*6)); done
+          exit 1
