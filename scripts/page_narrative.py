@@ -26,7 +26,9 @@ def num_set(txt):
             v = float(s); out.add(str(round(v, 0))); out.add("%g" % round(v, 1)); out.add("%g" % round(v, 2)); out.add(str(int(abs(v)))) if abs(v) < 1e12 else 0
         except Exception: pass
     return out
+BAD = re.compile(r"\b(null|none|nan|undefined|surge[ds]?|soar(ed|s)?|skyrocket\w*|plunge[ds]?|buy|sell|hold rating|target price|undervalued|overvalued|multibagger)\b|cfo_days|_pct|_days", re.I)
 def ok_sentence(sn, allowed):
+    if BAD.search(sn): return False
     t = re.sub(r"\b(FY|H|Q)\s?-?\d{1,2}\b", " ", sn); t = re.sub(r"\b(19|20)\d\d\b", " ", t); t = re.sub(r"\b\d{1,2}(st|nd|rd|th)\b", " ", t)
     for m in re.finditer(r"\d[\d,]*\.?\d*", t):
         s = m.group(0).replace(",", "").rstrip(".")
