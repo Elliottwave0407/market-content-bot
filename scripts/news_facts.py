@@ -28,14 +28,14 @@ def get_pdf(att):
         if r.content[:4] == b"%PDF": return r.content
     return b""
 def norm(t): return re.sub(r"[^a-z0-9]", "", t.lower())[:90]
-done = 0
-for w in WL:
+import concurrent.futures as cf
+def one(w):
     code = w.get("code"); key_ = code or w.get("sym")
-    if ONLY and key_ not in ONLY: continue
+    if ONLY and key_ not in ONLY: return 0
     fp = f"store/ann_watch/{code}.jsonl" if code else f"store/ann_watch/nse_{w['sym']}.jsonl"
     outp = f"{OUT}/{w['isin']}.json"
-    if os.path.exists(outp) and not FORCE: continue
-    if not os.path.exists(fp): p(w["name"][:22], "no announcements file"); continue
+    if os.path.exists(outp) and not FORCE: return 0
+    if not os.path.exists(fp): p(w["name"][:22], "no announcements file"); return 0
     rows = [json.loads(l) for l in open(fp)]
     sel = [r for r in rows if r.get("att") and any(k in (r.get("sub") or "") for k in ("Press Release", "Investor Presentation", "Presentation"))]
     def fk(r):
@@ -56,8 +56,9 @@ for w in WL:
             if not t or k in seen: continue
             seen.add(k)
             res.append({"day": fk(r), "doc": r["sub"], "att": r["att"], **{kk: f.get(kk, "") for kk in ("topic", "period", "kind")}, "fact": t})
-        time.sleep(1)
-    if bad == len(sel) and sel: p(w["name"][:22], "all reads failed, not saved"); continue
+        time.sleep(0.5)
+    if bad == len(sel) and sel: p(w["name"][:22], "all reads failed, not saved"); return 0
     json.dump({"isin": w["isin"], "name": w["name"], "key": key_, "docs": len(sel), "failed": bad, "facts": res}, open(outp, "w"), indent=0)
-    done += 1; p(w["name"][:24], "docs", len(sel), "failed", bad, "facts", len(res))
+    p(w["name"][:24], "docs", len(sel), "failed", bad, "facts", len(res)); return 1
+with cf.ThreadPoolExecutor(3) as ex: done = sum(ex.map(one, WL))
 p("companies done this run", done); publish()
