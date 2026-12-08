@@ -3,11 +3,13 @@ on:
   workflow_dispatch:
     inputs:
       only:
-        default: "543349,543920,532686"
+        default: ""
       per:
-        default: "5"
+        default: "6"
       dry:
         default: "1"
+      force:
+        default: ""
 permissions:
   contents: write
 jobs:
@@ -25,6 +27,7 @@ jobs:
           ONLY: ${{ github.event.inputs.only }}
           PER: ${{ github.event.inputs.per }}
           DRY: ${{ github.event.inputs.dry }}
+          FORCE: ${{ github.event.inputs.force }}
         run: python -u scripts/news_facts.py
       - run: |
           git config user.name bot; git config user.email bot@users.noreply.github.com
