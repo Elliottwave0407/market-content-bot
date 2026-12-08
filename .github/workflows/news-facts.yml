@@ -10,6 +10,10 @@ on:
         default: "1"
       force:
         default: ""
+      redo:
+        default: ""
+      workers:
+        default: "3"
 permissions:
   contents: write
 jobs:
@@ -28,6 +32,8 @@ jobs:
           PER: ${{ github.event.inputs.per }}
           DRY: ${{ github.event.inputs.dry }}
           FORCE: ${{ github.event.inputs.force }}
+          REDO_FAILED: ${{ github.event.inputs.redo }}
+          WORKERS: ${{ github.event.inputs.workers }}
         run: python -u scripts/news_facts.py
       - if: always()
         run: |

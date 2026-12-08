@@ -34,7 +34,12 @@ def one(w):
     if ONLY and key_ not in ONLY: return 0
     fp = f"store/ann_watch/{code}.jsonl" if code else f"store/ann_watch/nse_{w['sym']}.jsonl"
     outp = f"{OUT}/{w['isin']}.json"
-    if os.path.exists(outp) and not FORCE: return 0
+    if os.path.exists(outp) and not FORCE:
+        if os.environ.get("REDO_FAILED") == "1":
+            try:
+                if json.load(open(outp)).get("failed", 0) == 0: return 0
+            except Exception: pass
+        else: return 0
     if not os.path.exists(fp): p(w["name"][:22], "no announcements file"); return 0
     rows = [json.loads(l) for l in open(fp)]
     sel = [r for r in rows if r.get("att") and any(k in (r.get("sub") or "") for k in ("Press Release", "Investor Presentation", "Presentation"))]
@@ -50,6 +55,9 @@ def one(w):
         c = get_pdf(r["att"])
         if not c: bad += 1; continue
         out, err = gr.read_pdf(KEY, pc.MODEL, c, tries=2, timeout=120, prompt=PROMPT)
+        for _ in range(3):
+            if out is not None or not err or "429" not in err: break
+            time.sleep(40); out, err = gr.read_pdf(KEY, pc.MODEL, c, tries=2, timeout=120, prompt=PROMPT)
         if out is None: bad += 1; p(w["name"][:20], "read fail", (err or "")[:70]); continue
         for f in (out.get("facts") or [])[:12]:
             t = (f.get("fact") or "").strip(); k = norm(t)
@@ -60,5 +68,5 @@ def one(w):
     if bad == len(sel) and sel: p(w["name"][:22], "all reads failed, not saved"); return 0
     json.dump({"isin": w["isin"], "name": w["name"], "key": key_, "docs": len(sel), "failed": bad, "facts": res}, open(outp, "w"), indent=0)
     p(w["name"][:24], "docs", len(sel), "failed", bad, "facts", len(res)); return 1
-with cf.ThreadPoolExecutor(3) as ex: done = sum(ex.map(one, WL))
+with cf.ThreadPoolExecutor(int(os.environ.get("WORKERS") or "3")) as ex: done = sum(ex.map(one, WL))
 p("companies done this run", done); publish()
