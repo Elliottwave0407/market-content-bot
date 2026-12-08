@@ -1,0 +1,44 @@
+name: narrative
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        default: ""
+permissions:
+  contents: write
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Elliottwave0407/fingod-company-data
+          path: fcd
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Build page data for the watchlist
+        run: |
+          CLAIMS_DIR=fcd/claims TAXONOMY=fcd/taxonomy/business_groups.json PAGES_OUT=pg python3 scripts/company_pages.py 0
+          python3 scripts/company_pages_basic.py pg
+          mkdir pg49
+          python3 - <<'PY'
+          import json, shutil
+          for w in json.load(open("store/watchlist.json")): shutil.copy(f"pg/{w['isin']}.json", "pg49/") if __import__("os").path.exists(f"pg/{w['isin']}.json") else None
+          PY
+          python3 scripts/site_company_data.py pg49 out49
+      - env:
+          GEMINI_API_KEY_NEWS: ${{ secrets.GEMINI_API_KEY_NEWS }}
+          ONLY: ${{ github.event.inputs.only }}
+        run: python -u scripts/page_narrative.py out49
+      - if: always()
+        run: |
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add store/narrative 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -qm "narratives"
+          for i in 1 2 3 4; do git pull -q --rebase --autostash && git push -q && exit 0; sleep $((i*6)); done
+          exit 1
