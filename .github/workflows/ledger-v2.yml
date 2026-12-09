@@ -1,0 +1,39 @@
+name: ledger-v2
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "40 16 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: ledger-v2
+  cancel-in-progress: false
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Elliottwave0407/fingod-company-data
+          path: fcd
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Stages 1-3 (stores) then the page export, then the page check
+        run: |
+          python3 scripts/sector_unify.py > /dev/null
+          python3 scripts/completeness_ledger.py | tail -3
+          CLAIMS_DIR=fcd/claims TAXONOMY=fcd/taxonomy/business_groups.json PAGES_OUT=pg python3 scripts/company_pages.py 0 | tail -1
+          python3 scripts/company_pages_basic.py pg | tail -1
+          python3 scripts/site_company_data.py pg out | tail -1
+          python3 scripts/ledger_v2.py out | while IFS= read -r l; do echo "::notice::$l"; done
+      - if: always()
+        run: |
+          git config user.name market-content-bot && git config user.email bot@users.noreply.github.com
+          git add store/coverage 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Ledger v2 (page-level completeness)"
+          for i in 1 2 3 4; do git pull --rebase -q --autostash origin main && git push -q origin main && break; sleep 4; done
