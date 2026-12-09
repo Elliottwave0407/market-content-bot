@@ -30,6 +30,7 @@ seen = set(); T = []
 for v in todo:
     if v["isin"] in seen: continue
     seen.add(v["isin"]); T.append(v)
+T = [v for v in T if desc(v["isin"])]      # a name alone is not enough: only companies whose own annual-report business description we hold (accuracy first)
 T.sort(key=lambda v: -OKN.get(v["isin"], 0))      # companies with data first (they matter most to a reader)
 if MAXN: T = T[:MAXN]
 p("unclassified todo", len(T), "dry" if DRY else "live")

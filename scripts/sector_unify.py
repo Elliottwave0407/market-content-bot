@@ -58,6 +58,8 @@ YF2NSE = {
 def main():
     s = json.load(open("store/sector_map/sector_map.json")); x = s.get("companies", s); out = {}
     cnt = Counter(); miss = Counter()
+    try: FILL = json.load(open("store/sector_map/sector_fill.json"))      # classified from the company's own business description (scripts/sector_fill.py); only 'described' answers
+    except Exception: FILL = {}
     for c, r in x.items():
         sec = sub = src = None
         if r.get("nse_sector"): sec, src = r["nse_sector"], "nse"
@@ -68,6 +70,8 @@ def main():
                 sec = YF2NSE.get(yi)
                 if sec: src = "yahoo-mapped"
                 else: miss[yi] += 1
+        f = FILL.get(r.get("isin"))
+        if not sec and f and f.get("src") == "described" and f.get("sector"): sec, sub, src = f["sector"], (sub or f.get("subsector")), "described"
         out[c] = {"name": r.get("name"), "isin": r.get("isin"), "symbol": r.get("symbol") or r.get("nse_symbol"), "sector": sec, "subsector": sub, "sector_src": src}
         cnt[src] += 1
     old = 0
