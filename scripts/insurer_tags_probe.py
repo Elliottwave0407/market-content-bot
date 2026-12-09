@@ -26,4 +26,4 @@ for r in rows:
         k = sorted(best, key=lambda x: -len(best[x]))[:1]
         p(s, r.get("to"), r["xbrl"][-40:], "periods:", len(best))
         for kk in k: p(" ", kk, "; ".join(x for x in best[kk] if re.search(r"Profit|Tax|Surplus|Income|Premium|Expense|Revenue|Loss", x))[:1500])
-publish("insurer tags")
+publish()
