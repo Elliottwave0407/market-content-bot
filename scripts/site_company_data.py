@@ -3,7 +3,7 @@ PAGES_DIR = output of scripts/company_pages.py (one JSON per ISIN). Writes OUT_D
 Facts only: no verdict tier, tags, scores or ratings are copied. Nothing is typed in by hand; every number comes from the stores.
 Per company: quarterly results, coverage, price history (split-adjusted by chaining close/previous close), annual-report facts (latest year), concall statements by call,
 presentation facts, exchange surveillance (ESM) flag. Machine-extracted text is trimmed, never rewritten."""
-import sys, os, json, glob, gzip, csv, datetime, collections
+import re, sys, os, json, glob, gzip, csv, datetime, collections
 PG, OUT = sys.argv[1], sys.argv[2]
 os.makedirs(OUT + '/data', exist_ok=True)
 S = 'store/'
