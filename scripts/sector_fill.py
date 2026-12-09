@@ -24,7 +24,8 @@ def desc(i):
         pr = "; ".join((x.get("name") if isinstance(x, dict) else str(x)) or "" for x in pr[:6])
         return ((b.get("description") or "")[:260] + (" | products: " + pr[:160] if pr else "")).strip()
     except Exception: return ""
-todo = [v for v in sm.values() if v.get("isin") and not v.get("sector") and v["isin"] not in done]
+LED = {r["isin"] for r in json.load(open("store/coverage/ledger.json"))["rows"]}      # only companies that have a page (ETFs, bonds and debt series are not companies)
+todo = [v for v in sm.values() if v.get("isin") in LED and not v.get("sector") and v["isin"] not in done]
 seen = set(); T = []
 for v in todo:
     if v["isin"] in seen: continue
@@ -53,6 +54,8 @@ kept = low = bad = 0
 for k in range(0, len(T), BATCH):
     chunk = T[k:k + BATCH]; items = [{"i": v["isin"], "name": v.get("name"), "symbol": v.get("symbol"), "about": desc(v["isin"])} for v in chunk]
     res, err = ask(items)
+    if res is None:
+        time.sleep(20); res, err = ask(items)
     if res is None: p("batch", k, "failed", err); time.sleep(10); continue
     byi = {v["isin"]: v for v in chunk}
     for x in res if isinstance(res, list) else []:
