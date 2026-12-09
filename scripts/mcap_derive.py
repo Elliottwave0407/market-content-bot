@@ -17,6 +17,8 @@ for u in ("https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv", "htt
                 except Exception: pass
     except Exception as e: p("list failed", u[-18:], repr(e)[:80])
 if os.path.exists("store/mcap/face_value_xbrl.json"): fv.update({k: v for k, v in json.load(open("store/mcap/face_value_xbrl.json")).items() if k not in fv})
+OKFV = {0.1, 0.5, 1.0, 2.0, 5.0, 10.0, 100.0}      # real Indian face values only; anything else is a mis-tagged filing and is ignored
+fv = {k: v for k, v in fv.items() if v in OKFV}
 p("face values", len(fv))
 if len(fv) > 1000: json.dump(fv, open("store/mcap/face_value%s.json" % SUF, "w"), separators=(",", ":"))
 elif os.path.exists("store/mcap/face_value.json"): fv = json.load(open("store/mcap/face_value.json")); p("using stored face values", len(fv))
@@ -39,7 +41,7 @@ for f in sorted(glob.glob("store/prices/d/*.csv.gz"))[-12:]:
         if c > 0 and (r[2] not in px or (r[0], r[1] == "N") >= (px[r[2]][0], px[r[2]][2])): px[r[2]] = (r[0], c, r[1] == "N")
 mc = json.load(open("store/mcap/mcap.json")); out = {}
 for i, (d, sc) in cap.items():
-    if i in fv and fv[i] > 0 and i in px:
+    if fv.get(i) in OKFV and i in px:
         sh = sc * 1e7 / fv[i]; out[i] = {"m": round(sh * px[i][1] / 1e7, 1), "shares": int(sh), "fv": fv[i], "price": px[i][1], "px_date": px[i][0], "cap_to": d.isoformat()}
 p("derived", len(out), "of which BSE has no market cap", sum(1 for i in out if not (mc.get(i) or {}).get("m")))
 rat = [out[i]["m"] / mc[i]["m"] for i in out if (mc.get(i) or {}).get("m")]

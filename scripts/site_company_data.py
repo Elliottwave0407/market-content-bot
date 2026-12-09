@@ -36,6 +36,12 @@ for f in sorted(glob.glob(PG + '/IN*.json')):
     P = json.load(open(f))
     if isinstance(P, dict) and P.get('isin'): pages.append(P)
 isins = {P['isin'] for P in pages}
+# market cap for companies BSE's list does not cover: paid-up capital / face value x last close (scripts/mcap_derive.py; checked against BSE's own figure, 91% within 5%)
+try:
+    _MD = json.load(open(S + 'mcap/mcap_derived.json'))
+    for P in pages:
+        if not P.get('mcap_cr') and (_MD.get(P['isin']) or {}).get('m'): P['mcap_cr'] = _MD[P['isin']]['m']; P['mcap_est'] = True
+except Exception: pass
 
 # sector names
 sec = {}
@@ -383,7 +389,7 @@ for P in pages:
     A_full = ar_block(isin)
     complete = int(not C.get('missing') and (C.get('concalls_read') or 0) > 0 and bool(A.get('fy')))
     if LED.get(isin): complete = int(all(v[0] == 'ok' for v in LED[isin]['d'].values()))
-    d = {'isin': isin, 'sym': P.get('sym'), 'name': P.get('name'), 'scrip': P.get('scrip'), 'mcap': P.get('mcap_cr'), 'sector': s, 'sub': ss, 'asof': today,
+    d = {'isin': isin, 'sym': P.get('sym'), 'name': P.get('name'), 'scrip': P.get('scrip'), 'mcap': P.get('mcap_cr'), 'mcap_est': bool(P.get('mcap_est')), 'sector': s, 'sub': ss, 'asof': today,
          'q': [{k: x.get(k) for k in ('q', 'revenue', 'ebitda', 'pat', 'margin_pct')} for x in P['quarters']],
          'cov': {'expected': C.get('expected') or [], 'held': C.get('held') or [], 'missing': C.get('missing') or [],
                  'cc_found': C.get('concalls_found'), 'cc_read': C.get('concalls_read'), 'cc_latest': C.get('latest_concall'), 'ar_fy': C.get('annual_report_fy')},
