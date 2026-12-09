@@ -16,6 +16,7 @@ for u in ("https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv", "htt
                 try: fv[x["ISIN NUMBER"].strip()] = float(x["FACE VALUE"])
                 except Exception: pass
     except Exception as e: p("list failed", u[-18:], repr(e)[:80])
+if os.path.exists("store/mcap/face_value_xbrl.json"): fv.update({k: v for k, v in json.load(open("store/mcap/face_value_xbrl.json")).items() if k not in fv})
 p("face values", len(fv))
 if len(fv) > 1000: json.dump(fv, open("store/mcap/face_value%s.json" % SUF, "w"), separators=(",", ":"))
 elif os.path.exists("store/mcap/face_value.json"): fv = json.load(open("store/mcap/face_value.json")); p("using stored face values", len(fv))
