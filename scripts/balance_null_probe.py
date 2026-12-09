@@ -30,7 +30,10 @@ for k in samp:
     if "Assets" not in t: why.append("no Assets tag")
     if not re.search(r"instant>", t): why.append("no instant contexts")
     if "explicitMember" in t and not re.search(r"<(?:\w+:)?context[^>]*>(?:(?!explicitMember).)*?instant>", t, re.S): why.append("all contexts dimensional")
-    key = "200 but " + (", ".join(why) or "tags present, date mismatch?"); c[key] += 1; ex.setdefault(key, (r["xbrl"], r.get("name"), r.get("cons"), len(t)))
+    inst = sorted(set(re.findall(r"instant>([^<]+)<", t)))[:6]; tags = sorted(set(re.findall(r"<(?:[\w\-]+:)(Assets|Equity|EquityAttributableToOwnersOfParent|CurrentAssets|Liabilities|EquityAndLiabilities|NoncurrentAssets)\s[^>]*contextRef", t)))
+    nd = len(re.findall(r"explicitMember", t)); to = k[1]
+    key = "200: instants=%s has_to=%s tags=%s dims=%d" % (len(inst), any(x.startswith(to[7:11] + "-") and to[3:6].upper() in "JANFEBMARAPRMAYJUNJULAUGSEPOCTNOVDEC" for x in inst), ",".join(tags), nd)
+    c[key] += 1; ex.setdefault(key, (r["xbrl"].split("/")[-1], r.get("name"), r.get("cons"), len(t), to, inst))
     time.sleep(0.5)
 for k, v in c.most_common(): p(v, k, "| e.g.", ex.get(k))
 publish()
