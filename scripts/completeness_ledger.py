@@ -42,7 +42,7 @@ if len(_pf) > 160:
     for r in csv.reader(gzip.open(_pf[-110], "rt")):
         if len(r) > 3: old_traded.add(r[2])
 # balance sheets held
-bal = {r.get("isin") for r in jl(os.path.join(S, "balance", "numbers.jsonl"))} | {r.get("isin") for r in jl(os.path.join(S, "balance_pdf", "numbers.jsonl"))}
+bal = {r.get("isin") for r in jl(os.path.join(S, "balance", "numbers.jsonl")) if r.get("n")} | {r.get("isin") for r in jl(os.path.join(S, "balance_pdf", "numbers.jsonl")) if r.get("n")}      # a period row with no numbers is not a balance sheet we hold
 pdf_res = {r.get("isin") for r in jl(os.path.join(S, "results_bse_pdf", "numbers.jsonl"))}      # read from result PDFs after the nightly universe file was built
 # concall transcripts filed on an exchange (by BSE code or NSE symbol), any month
 cf_codes, cf_syms = set(), set()
