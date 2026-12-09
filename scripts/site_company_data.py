@@ -233,6 +233,7 @@ def peers_block(isin):
 
 # ---- balance sheet and cash flow: store/balance (NSE integrated filings) and store/balance_pdf (read from BSE result PDFs, balanced statements only) ----
 BAL = collections.defaultdict(list)
+import re as _re
 _DFMT = ('%d-%b-%Y', '%d-%B-%Y', '%d.%m.%Y', '%d/%m/%Y', '%d-%m-%Y', '%B %d, %Y', '%b %d, %Y', '%B %d %Y', '%d %B %Y', '%d %b %Y', '%d %B, %Y', '%Y-%m-%d', '%d-%b-%y', '%d.%m.%y', '%d/%m/%y', '%d-%m-%y', '%d %b, %Y', '%dst %B %Y', '%d %B,%Y')
 def pdate(t):      # the PDF reader returns the date as printed: parse every printed form we have seen (a failed parse silently dropped 579 companies' balance sheets until 10 Dec)
     x = re.sub(r'(?<=\d)(st|nd|rd|th)\b', '', str(t or '').strip().replace('\u00a0', ' ')); x = re.sub(r'\bSept\b\.?', 'Sep', re.sub(r'\s+', ' ', x).title()).replace("'", '').replace('.,', ',')
@@ -240,6 +241,14 @@ def pdate(t):      # the PDF reader returns the date as printed: parse every pri
         for cand in (x, x[:11], x[:10]):
             try: return datetime.datetime.strptime(cand, f).strftime('%Y-%m-%d')
             except Exception: pass
+    import calendar      # last resort: a month and a year are enough for a balance-sheet date (period ends fall on month end); a printed impossible day such as 31.09 is clamped
+    m = _re.search(r'(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\W+(?:\d{1,2}\W+)?(\d{4}|\d{2})\b', x, _re.I) or _re.search(r'\d{1,2}\W+(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\W*(\d{4}|\d{2})\b', x, _re.I)
+    if m:
+        mo = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'].index(m.group(1).lower()) + 1; yy = int(m.group(2)); yy += 2000 if yy < 100 else 0
+        return '%04d-%02d-%02d' % (yy, mo, calendar.monthrange(yy, mo)[1])
+    m = _re.fullmatch(r'(\d{1,2})[./-](\d{1,2})[./-](\d{4})', x)
+    if m and 1 <= int(m.group(2)) <= 12:
+        yy, mo = int(m.group(3)), int(m.group(2)); return '%04d-%02d-%02d' % (yy, mo, min(int(m.group(1)), calendar.monthrange(yy, mo)[1]))
     return None
 for fn in ('balance', 'balance_pdf'):
     if os.path.exists(S + fn + '/numbers.jsonl'):
