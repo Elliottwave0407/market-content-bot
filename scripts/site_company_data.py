@@ -228,11 +228,14 @@ def peers_block(isin):
 
 # ---- balance sheet and cash flow: store/balance (NSE integrated filings) and store/balance_pdf (read from BSE result PDFs, balanced statements only) ----
 BAL = collections.defaultdict(list)
-def pdate(t):
-    try: return datetime.datetime.strptime(str(t).strip()[:11].title(), '%d-%b-%Y').strftime('%Y-%m-%d')
-    except Exception:
-        try: return datetime.datetime.strptime(str(t).strip()[:10], '%d.%m.%Y').strftime('%Y-%m-%d')
-        except Exception: return None
+_DFMT = ('%d-%b-%Y', '%d-%B-%Y', '%d.%m.%Y', '%d/%m/%Y', '%d-%m-%Y', '%B %d, %Y', '%b %d, %Y', '%B %d %Y', '%d %B %Y', '%d %b %Y', '%d %B, %Y', '%Y-%m-%d', '%d-%b-%y', '%d.%m.%y', '%d/%m/%y', '%d-%m-%y', '%d %b, %Y', '%dst %B %Y', '%d %B,%Y')
+def pdate(t):      # the PDF reader returns the date as printed: parse every printed form we have seen (a failed parse silently dropped 579 companies' balance sheets until 10 Dec)
+    x = re.sub(r'(?<=\d)(st|nd|rd|th)\b', '', str(t or '').strip().replace('\u00a0', ' ')); x = re.sub(r'\bSept\b\.?', 'Sep', re.sub(r'\s+', ' ', x).title()).replace("'", '').replace('.,', ',')
+    for f in _DFMT:
+        for cand in (x, x[:11], x[:10]):
+            try: return datetime.datetime.strptime(cand, f).strftime('%Y-%m-%d')
+            except Exception: pass
+    return None
 for fn in ('balance', 'balance_pdf'):
     if os.path.exists(S + fn + '/numbers.jsonl'):
         for r in jl(S + fn + '/numbers.jsonl'):
