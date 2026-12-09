@@ -31,9 +31,16 @@ for fn in ("results_if", "results_hist"):
     for r in jl(R + fn + "/numbers.jsonl"):
         n = r.get("n") or {}; i = r.get("isin") if r.get("isin") in {x["isin"] for x in ()} else None
         i = sym2isin.get(r.get("sym")) or r.get("isin")
-        if not i or not (80 <= (n.get("ctx_days") or 0) <= 100) or n.get("rev") in (None, 0) or n.get("pat") is None: continue
+        if not i or n.get("rev") in (None, 0) or n.get("pat") is None: continue
+        cd = n.get("ctx_days") or 0
         try: lab = qlab(r["to"])
         except Exception: continue
+        if 150 <= cd <= 200:      # half-yearly filing (SME filers): kept as a half-year row, never dropped
+            hrow = {"q": lab, "revenue": n["rev"], "ebitda": n.get("ebitda"), "pat": n["pat"], "pbt": n.get("pbt"), "src": "nse", "basis": "consolidated" if r.get("cons") == "Consolidated" else "standalone"}
+            cur = H[i].get(lab)
+            if cur is None or (hrow["basis"] == "consolidated" and cur.get("basis") != "consolidated"): H[i][lab] = hrow
+            continue
+        if not (80 <= cd <= 100): continue
         rank = (0 if r.get("cons") == "Consolidated" else 1, 0, -len(r.get("filed") or ""))
         put(i, lab, rank, {"q": lab, "revenue": n["rev"], "ebitda": n.get("ebitda"), "pat": n["pat"], "oi": n.get("oi"), "dep": n.get("dep"), "fin": n.get("fin"), "pbt": n.get("pbt"), "tax": n.get("tax"), "emp": n.get("emp"), "src": "nse"})
 for fn, src in (("results_bse", "bse_table"), ("results_bse_pdf", "bse_pdf")):
@@ -64,6 +71,7 @@ for r in led:
     for x in rows:
         x["margin_pct"] = round(x["ebitda"] / x["revenue"] * 100, 1) if x.get("ebitda") is not None and x["revenue"] else None
     half = sorted(H.get(i, {}).values(), key=lambda x: key(x["q"]))
+    for x in half: x["margin_pct"] = round(x["ebitda"] / x["revenue"] * 100, 1) if x.get("ebitda") is not None and x["revenue"] else None
     calls = cc.get(m.get("s")) or cc.get("NSE:" + (r.get("sym") or "")) or []
     P = {"isin": i, "sym": r.get("sym"), "name": r["name"], "scrip": m.get("s"), "mcap_cr": m.get("m"), "group": m.get("g"), "quarters": rows, "half": half,
          "completeness": {"expected": [], "held": [x["q"] for x in rows], "missing": [], "concalls_found": len(calls), "concalls_read": sum(1 for c in calls if c["read"]), "latest_concall": max([c["day"] for c in calls if c.get("day")] or [None]), "annual_report_fy": arfy.get(i)},

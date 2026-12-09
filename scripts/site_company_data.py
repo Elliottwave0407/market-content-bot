@@ -180,17 +180,45 @@ try:
             ms = [m['isin'] for m in sg.get('members', [])]
             for i in ms: SUB[i] = (sg.get('name') or '', ms)
 except Exception: pass
+# peer metrics: from MET (four quarters) when held, else from half-year rows (last two halves = twelve months); EBITDA is optional
+def _half_pm(P):
+    H = sorted([h for h in (P.get('half') or []) if h.get('revenue') and h.get('pat') is not None], key=lambda h: qi(h['q']))
+    if len(H) < 2: return None
+    a, b = H[-1], H[-2]
+    ttm_rev = a['revenue'] + b['revenue']; ttm_pat = a['pat'] + b['pat']; mc = P.get('mcap_cr')
+    ly = next((h for h in H if qi(h['q']) == qi(a['q']) - 2), None)
+    em = None
+    if a.get('ebitda') is not None and b.get('ebitda') is not None and ttm_rev > 0: em = round((a['ebitda'] + b['ebitda']) / ttm_rev * 100, 1)
+    return {'rev_g': round((a['revenue'] / ly['revenue'] - 1) * 100, 1) if ly and ly['revenue'] > 0 else None, 'em': em,
+            'nm': round(ttm_pat / ttm_rev * 100, 1) if ttm_rev > 0 else None, 'pe': round(mc / ttm_pat, 1) if mc and ttm_pat > 0 else None}
+PM = {}
+for P in pages:
+    m = MET.get(P['isin'])
+    if m: PM[P['isin']] = {k: m.get(k) for k in ('rev_g', 'em', 'nm', 'pe')}
+    else:
+        try:
+            h = _half_pm(P)
+            if h: PM[P['isin']] = h
+        except Exception: pass
+# groups: business-group taxonomy first, then the sector-map sub-sector for everyone else
+SUBSEC = collections.defaultdict(list)
+for i, (sc_, ss_) in sec.items():
+    if ss_ and i in isins: SUBSEC[ss_].append(i)
 def peers_block(isin):
-    if isin not in SUB or not MET.get(isin): return None
-    nm, ms = SUB[isin]; me = PINFO[isin].get('mcap_cr') or 1
-    oth = [i for i in ms if i != isin and MET.get(i)]
+    src = 'bg'
+    if isin in SUB and sum(1 for i in SUB[isin][1] if i != isin and PM.get(i)) >= 2: nm, ms = SUB[isin]
+    elif isin in sec and sec[isin][1] and len(SUBSEC.get(sec[isin][1], [])) >= 3: nm, ms = sec[isin][1], SUBSEC[sec[isin][1]]; src = 'sector'
+    else: return None
+    if not PM.get(isin): return None
+    me = PINFO[isin].get('mcap_cr') or 1
+    oth = [i for i in ms if i != isin and PM.get(i)]
     if len(oth) < 2: return None
     oth.sort(key=lambda i: abs(math.log((PINFO[i].get('mcap_cr') or 1) / me)))
-    row = lambda i: [i, PINFO[i].get('name'), round(PINFO[i].get('mcap_cr') or 0), MET[i]['rev_g'], MET[i]['em'], MET[i]['nm'], MET[i]['pe']]
+    row = lambda i: [i, PINFO[i].get('name'), round(PINFO[i].get('mcap_cr') or 0), PM[i]['rev_g'], PM[i]['em'], PM[i]['nm'], PM[i]['pe']]
     def med(k):
-        v = [MET[i][k] for i in oth if MET[i].get(k) is not None]
+        v = [PM[i][k] for i in oth if PM[i].get(k) is not None]
         return round(statistics.median(v), 1) if len(v) >= 3 else None
-    return {'group': nm, 'n': len(oth), 'rows': [row(i) for i in oth[:8]], 'med': {'rev_g': med('rev_g'), 'em': med('em'), 'nm': med('nm'), 'pe': med('pe')}}
+    return {'group': nm, 'src': src, 'n': len(oth), 'rows': [row(i) for i in oth[:8]], 'me': [PM[isin][k] for k in ('rev_g', 'em', 'nm', 'pe')], 'med': {'rev_g': med('rev_g'), 'em': med('em'), 'nm': med('nm'), 'pe': med('pe')}}
 
 # ---- balance sheet and cash flow: store/balance (NSE integrated filings) and store/balance_pdf (read from BSE result PDFs, balanced statements only) ----
 BAL = collections.defaultdict(list)
