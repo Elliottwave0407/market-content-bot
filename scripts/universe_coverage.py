@@ -72,7 +72,7 @@ for f in glob.glob(os.path.join(S, "concall_facts*", "*.jsonl")):
         if c.startswith("NSE:") and c[4:] in sym2isin: cc.add(sym2isin[c[4:]])
 import re
 nm2isin = {re.sub(r"[^a-z0-9]", "", (d.get("name") or "").lower()): i for i, d in U.items() if d.get("name")}
-pp_l, pp_r, ar_l = set(), set(), set()
+pp_l, pp_r, pp_t, ar_l = set(), set(), set(), set()
 for f in glob.glob(os.path.join(S, "ppt_listing", "*.jsonl")):
     for r in jl(f):
         i = r.get("isin") or sym2isin.get(r.get("symbol"))
@@ -82,7 +82,7 @@ for f in glob.glob(os.path.join(S, "ppt_facts", "*.jsonl")):
         i = r.get("isin") if r.get("isin") not in (None, "None") else None
         if not i and str(r.get("key", "")).startswith("N:"): i = nm2isin.get(str(r["key"])[2:].split("|")[0])
         if not i: i = nm2isin.get(re.sub(r"[^a-z0-9]", "", (r.get("name") or "").lower()))
-        if i: pp_r.add(i)
+        if i: (pp_r if r.get('items') else pp_t).add(i)      # a deck row with no extracted items (image-only, no download, empty) is tried, not read
 for f in glob.glob(os.path.join(S, "annual_reports", "*.jsonl")):
     for r in jl(f):
         i = r.get("isin") or sym2isin.get(r.get("symbol"))
@@ -100,5 +100,5 @@ for k, v in sorted(by.items(), key=lambda x: -x[1]["total"]): print("%-30s" % k 
 print("TOTAL unique ISINs", len(U))
 os.makedirs(os.path.join(S, "coverage"), exist_ok=True)
 json.dump({d["sym"]: i for i, d in U.items() if d.get("sym")}, open(os.path.join(S, "coverage", "nse_symbol_isin.json"), "w"))
-gap = [{"isin": i, "name": d["name"], "sym": d.get("sym"), "seg": sorted(d["seg"]), "results": bool(held.get(i)), "concall": i in cc, "ppt": i in pp_r, "ar_listed": i in ar_l, "ar_read": i in ar_r} for i, d in U.items()]
+gap = [{"isin": i, "name": d["name"], "sym": d.get("sym"), "seg": sorted(d["seg"]), "results": bool(held.get(i)), "concall": i in cc, "ppt": i in pp_r, "ppt_tried": (i in pp_t) and i not in pp_r, "ar_listed": i in ar_l, "ar_read": i in ar_r} for i, d in U.items()]
 json.dump({"unique_isins": len(U), "by_segment": {k: dict(v) for k, v in by.items()}, "companies": sorted(gap, key=lambda x: x["isin"])}, open(os.path.join(S, "coverage", "universe_results.json"), "w"), indent=0)

@@ -103,6 +103,8 @@ for r in cos:
     # presentations
     if r["ppt"]:
         d["ppt"] = ["ok", ""]
+    elif r.get("ppt_tried"):
+        d["ppt"] = ["gap", "deck_filed_not_readable (image-only slides, no download or empty): image reader retry"]
     else:
         d["ppt"] = ["gap", "none_in_listings_we_hold (not proof none exists)"]
     # annual report

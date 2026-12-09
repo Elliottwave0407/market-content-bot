@@ -31,7 +31,7 @@ for fn in ("results_if", "results_hist"):
     for r in jl(R + fn + "/numbers.jsonl"):
         n = r.get("n") or {}; i = r.get("isin") if r.get("isin") in {x["isin"] for x in ()} else None
         i = sym2isin.get(r.get("sym")) or r.get("isin")
-        if not i or n.get("rev") in (None, 0) or n.get("pat") is None: continue
+        if not i or n.get("rev") is None or n.get("pat") is None: continue      # zero revenue is a real figure (shell / pre-revenue companies), not a missing one
         cd = n.get("ctx_days") or 0
         try: lab = qlab(r["to"])
         except Exception: continue
