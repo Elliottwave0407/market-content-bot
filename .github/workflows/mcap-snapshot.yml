@@ -21,6 +21,11 @@ jobs:
           cache-dependency-path: requirements.txt
       - run: pip install -r requirements.txt
       - run: python scripts/mcap_snapshot.py
+      - name: Derived market caps for NSE-only companies
+        continue-on-error: true
+        env:
+          DRY: "0"
+        run: python scripts/mcap_derive.py
       - name: Save
         if: always()
         run: |
