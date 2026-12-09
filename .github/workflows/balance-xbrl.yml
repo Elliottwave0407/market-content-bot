@@ -8,6 +8,8 @@ on:
         default: "40"
       budget_min:
         default: "150"
+      retry_null:
+        default: "0"
 concurrency:
   group: balance-xbrl
   cancel-in-progress: false
@@ -28,6 +30,7 @@ jobs:
           DRY: ${{ github.event.inputs.dry }}
           MAXN: ${{ github.event.inputs.maxn }}
           BUDGET_MIN: ${{ github.event.inputs.budget_min }}
+          RETRY_NULL: ${{ github.event.inputs.retry_null }}
         run: python scripts/balance_xbrl.py
       - name: Save
         if: always()

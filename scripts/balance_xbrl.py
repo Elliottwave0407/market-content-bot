@@ -22,6 +22,8 @@ BS = {"assets": "Assets", "equity": "Equity", "equity_parent": "EquityAttributab
       "borrowings_noncurrent": "BorrowingsNoncurrent", "borrowings_current": "BorrowingsCurrent", "borrowings": "Borrowings", "cash": "CashAndCashEquivalents",
       "other_bank_balances": "BankBalanceOtherThanCashAndCashEquivalents", "trade_receivables": "TradeReceivablesCurrent", "trade_payables": "TradePayablesCurrent",
       "inventories": "Inventories", "ppe": "PropertyPlantAndEquipment", "cwip": "CapitalWorkInProgress", "goodwill": "Goodwill", "share_capital": "EquityShareCapital"}
+ALT = {"equity": ["ShareholdersFunds"], "borrowings_noncurrent": ["LongTermBorrowings"], "borrowings_current": ["ShortTermBorrowings"], "trade_receivables": ["TradeReceivables"],
+       "ppe": ["PropertyPlantAndEquipmentAndIntangibleAssets"], "share_capital": ["ShareCapital"]}
 CF = {"cfo": "CashFlowsFromUsedInOperatingActivities", "cfi": "CashFlowsFromUsedInInvestingActivities", "cff": "CashFlowsFromUsedInFinancingActivities",
       "capex": "PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities", "borrowings_raised": "ProceedsFromBorrowingsClassifiedAsFinancingActivities",
       "borrowings_repaid": "RepaymentsOfBorrowingsClassifiedAsFinancingActivities", "dividends_paid": "DividendsPaidClassifiedAsFinancingActivities"}
@@ -47,6 +49,10 @@ def parse(txt, to):
     out = {}
     for k, t in BS.items():
         v = vals.get((t, False))
+        if v is None:
+            for alt in ALT.get(k, []):
+                v = vals.get((alt, False))
+                if v is not None: break
         if v is not None: out[k] = round(v / 1e7, 2)
     for k, t in CF.items():
         v = vals.get((t, True))
@@ -64,7 +70,10 @@ for k in G:
 done = set()
 if os.path.exists(NUM):
     for l in open(NUM, encoding="utf-8"):
-        try: x = json.loads(l); done.add((x["isin"], x["to"].upper()))
+        try:
+            x = json.loads(l)
+            if x.get("n") is None and os.environ.get("RETRY_NULL") == "1": continue      # re-read periods that earlier gave no numbers (new tag names)
+            done.add((x["isin"], x["to"].upper()))
         except Exception: pass
 todo = [k for k in G if k not in done]
 if MAXN: todo = todo[:MAXN]
