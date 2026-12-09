@@ -1,0 +1,34 @@
+name: nse-mcap-fill
+on:
+  workflow_dispatch:
+    inputs:
+      dry:
+        default: "1"
+      maxn:
+        default: "30"
+permissions:
+  contents: write
+concurrency:
+  group: nse-mcap-fill
+  cancel-in-progress: false
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - env:
+          DRY: ${{ github.event.inputs.dry }}
+          MAXN: ${{ github.event.inputs.maxn }}
+        run: python -u scripts/nse_mcap_fill.py
+      - if: always()
+        run: |
+          git config user.name market-content-bot && git config user.email bot@users.noreply.github.com
+          git add store/mcap 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "NSE market caps"
+          for i in 1 2 3 4; do git pull --rebase -q --autostash origin main && git push -q origin main && break; sleep 4; done
