@@ -14,6 +14,8 @@ on:
         default: "4"
       budget_min:
         default: "150"
+      reparse_ins:
+        default: "0"
 concurrency:
   group: results-xbrl
   cancel-in-progress: false
@@ -37,6 +39,7 @@ jobs:
           SRC_DIR: ${{ github.event.inputs.src_dir }}
           WORKERS: ${{ github.event.inputs.workers }}
           BUDGET_MIN: ${{ github.event.inputs.budget_min }}
+          REPARSE_INS: ${{ github.event.inputs.reparse_ins }}
         run: python scripts/results_xbrl.py
       - name: Save
         if: always()

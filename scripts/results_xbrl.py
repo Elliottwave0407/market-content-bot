@@ -22,12 +22,15 @@ rows = [r for r in rows if r.get("xbrl") and r["xbrl"] != "None"]
 done = set(); 
 if os.path.exists(NUM):
     for l in open(NUM, encoding="utf-8"):
-        try: done.add(json.loads(l)["xbrl"])
+        try:
+            _r = json.loads(l)
+            if os.environ.get("REPARSE_INS") == "1" and ("_LI_" in _r["xbrl"] or "_GI_" in _r["xbrl"]) and not (_r.get("n") or {}).get("pat") and (_r.get("n") or {}).get("pat") != 0: continue      # insurer filings read before 10 Dec lacked the profit tag: read again
+            done.add(_r["xbrl"])
         except Exception: pass
 todo = [r for r in rows if r["xbrl"] not in done]
 if MAXN: todo = todo[:MAXN]
 p("filings", len(rows), "todo", len(todo), "dry" if DRY else "live")
-TAGS = {"rev": ["RevenueFromOperations", "RevenueOnInvestments", "InterestEarned", "Income"], "oi": ["OtherIncome"], "inc": ["Income"], "exp": ["Expenses", "OperatingExpenses"], "emp": ["EmployeeBenefitExpense", "EmployeesCost"], "dep": ["DepreciationDepletionAndAmortisationExpense"], "fin": ["FinanceCosts"], "pbt": ["ProfitBeforeTax", "ProfitLossFromOrdinaryActivitiesBeforeTax"], "tax": ["TaxExpense"], "pat": ["ProfitLossForThePeriod", "ProfitLossForPeriod", "ProfitLossFromOrdinaryActivitiesAfterTax"], "eps": ["BasicEarningsPerShareAfterExtraordinaryItems", "BasicEarningsPerShareBeforeExtraordinaryItems"], "nii": ["NetInterestIncome"]}
+TAGS = {"rev": ["RevenueFromOperations", "RevenueOnInvestments", "InterestEarned", "Income", "OperatingIncome"], "oi": ["OtherIncome"], "inc": ["Income"], "exp": ["Expenses", "OperatingExpenses"], "emp": ["EmployeeBenefitExpense", "EmployeesCost"], "dep": ["DepreciationDepletionAndAmortisationExpense"], "fin": ["FinanceCosts"], "pbt": ["ProfitBeforeTax", "ProfitLossFromOrdinaryActivitiesBeforeTax", "ProfitLossBeforeTax", "ProfitOrLossBeforeTax"], "tax": ["TaxExpense"], "pat": ["ProfitLossForThePeriod", "ProfitLossForPeriod", "ProfitLossFromOrdinaryActivitiesAfterTax", "ProfitLossAfterTaxAndExtraordinaryItems", "ProfitLossAfterTax", "ProfitOrLossAfterTax"], "eps": ["BasicEarningsPerShareAfterExtraordinaryItems", "BasicEarningsPerShareBeforeExtraordinaryItems"], "nii": ["NetInterestIncome"]}
 def dt(s):
     try: return datetime.fromisoformat(s.strip()[:10])
     except Exception: return None
