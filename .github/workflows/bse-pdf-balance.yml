@@ -45,6 +45,8 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEY_OVERFLOW: ${{ secrets.GEMINI_API_KEY_CONCALL }}
           GEMINI_API_KEY_RESULTS: ${{ secrets.GEMINI_API_IMAGE_SCANNED_RESULTS }}
+          GEMINI_API_KEY_VISION: ${{ secrets.GEMINI_API_KEY_VISION }}
+          GEMINI_API_KEY_NEWS: ${{ secrets.GEMINI_API_KEY_NEWS }}
         run: python -u scripts/bse_pdf_balance.py
       - name: Save
         if: always()

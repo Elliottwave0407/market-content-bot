@@ -97,6 +97,7 @@ def _read_core(key, model, pdf_bytes, tries=4, timeout=180, prompt=None, qd=None
 ROT = [0]
 QUOTA_OV2 = {}
 QUOTA_OV3 = {}
+QUOTA_OV4 = {}      # quota memory for the news-lane key
 QUOTA_OV = {}      # quota memory for the overflow key (kept apart from the main key's)
 
 def read_pdf(key, model, pdf_bytes, tries=4, timeout=180, prompt=None):
@@ -113,6 +114,8 @@ def read_pdf(key, model, pdf_bytes, tries=4, timeout=180, prompt=None):
     if ov and ov not in (key, rk): chain.append((ov, QUOTA_OV, "concall-key"))
     vk = os.environ.get("GEMINI_API_KEY_VISION", "").strip()
     if vk and vk not in (key, rk, ov): chain.append((vk, QUOTA_OV3, "vision-key"))      # last resort for result cards; vision/audit jobs own this key outside the results peak
+    nk = os.environ.get("GEMINI_API_KEY_NEWS", "").strip()
+    if nk and nk not in (key, rk, ov, vk): chain.append((nk, QUOTA_OV4, "news-key"))      # 9 Dec: the news lane's own project as the last resort for bulk PDF readers (quota is per project)
     for k2, qd2, lab in chain:
         o2, e2 = _read_core(k2, model, pdf_bytes, 1, timeout, prompt, qd=qd2, label=lab)
         if o2 is not None:
