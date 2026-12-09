@@ -113,7 +113,8 @@ def ar_block(isin):
 CALLS = collections.defaultdict(list)
 for f in sorted(glob.glob(S + 'concall_facts*/*.jsonl')):
     for r in jl(f):
-        if r.get('code'): CALLS[str(r['code'])].append(r)
+        if r.get('code'): CALLS[str(r['code'])[4:] if str(r['code']).startswith('NSE:') else str(r['code'])].append(r)      # NSE-filed transcripts are keyed 'NSE:SYMBOL'; pages look them up by symbol (261 companies' calls were not shown until 10 Dec)
+        if r.get('symbol') and str(r['symbol']) != str(r.get('code') or '')[4:]: CALLS[str(r['symbol'])].append(r)
 PREF = ['guidance', 'capex', 'order_book', 'margin', 'demand', 'capacity']
 def calls_block(P):
     L = {}
@@ -125,10 +126,14 @@ def calls_block(P):
         out.append({'day': d, 'src': r.get('src'), 'items': [{'cat': x.get('cat'), 'st': trim(x.get('statement') or ''), 'per': x.get('period')} for x in its]})
     return out
 
+import re as _re2
+NM2I = {_re2.sub(r'[^a-z0-9]', '', str(P.get('name') or '').lower()): P['isin'] for P in pages if P.get('name')}
 PPT = collections.defaultdict(dict)
 for f in sorted(glob.glob(S + 'ppt_facts/*.jsonl')):
     for r in jl(f):
-        if r.get('isin') in isins and r.get('items'): PPT[r['isin']][r['day']] = r
+        i_ = r.get('isin') if r.get('isin') not in (None, 'None') else None
+        if not i_: i_ = NM2I.get(_re2.sub(r'[^a-z0-9]', '', str(r.get('name') or '').lower()))      # NSE-read decks carry a name but no ISIN (956 decks were dropped until 10 Dec)
+        if i_ in isins and r.get('items'): PPT[i_][r['day']] = r
 def ppt_block(isin):
     out = []
     for d in sorted(PPT[isin], reverse=True)[:3]:
