@@ -24,12 +24,13 @@ def desc(i):
         pr = "; ".join((x.get("name") if isinstance(x, dict) else str(x)) or "" for x in pr[:6])
         return ((b.get("description") or "")[:260] + (" | products: " + pr[:160] if pr else "")).strip()
     except Exception: return ""
-LED = {r["isin"] for r in json.load(open("store/coverage/ledger.json"))["rows"]}      # only companies that have a page (ETFs, bonds and debt series are not companies)
+_L = json.load(open("store/coverage/ledger.json"))["rows"]; LED = {r["isin"] for r in _L}; OKN = {r["isin"]: sum(1 for k in r["d"] if r["d"][k][0] == "ok") for r in _L}      # only companies that have a page (ETFs, bonds and debt series are not companies)
 todo = [v for v in sm.values() if v.get("isin") in LED and not v.get("sector") and v["isin"] not in done]
 seen = set(); T = []
 for v in todo:
     if v["isin"] in seen: continue
     seen.add(v["isin"]); T.append(v)
+T.sort(key=lambda v: -OKN.get(v["isin"], 0))      # companies with data first (they matter most to a reader)
 if MAXN: T = T[:MAXN]
 p("unclassified todo", len(T), "dry" if DRY else "live")
 BASE = "https://generativelanguage.googleapis.com/v1beta"
