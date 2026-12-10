@@ -11,10 +11,10 @@ async def run():
     import edge_tts
     for v in VOICES:
         try:
-            await edge_tts.Communicate(TXT, v).save(f"{OUT}/{v}.mp3")
+            await asyncio.wait_for(edge_tts.Communicate(TXT, v).save(f"{OUT}/{v}.mp3"), 25)
             res.append(f"{v}: ok {os.path.getsize(f'{OUT}/{v}.mp3')} bytes")
         except Exception as e:
-            res.append(f"{v}: FAIL {str(e)[:100]}")
+            res.append(f"{v}: FAIL {type(e).__name__} {str(e)[:100]}")
 asyncio.run(run())
 try:
     from gtts import gTTS
@@ -22,7 +22,7 @@ try:
 except Exception as e:
     res.append(f"gtts-hi: FAIL {str(e)[:100]}")
 try:
-    from ci_out import publish
-    publish("voice probe", "\n".join(res))
+    from ci_out import p, publish
+    [p(x) for x in res]; publish()
 except Exception as e:
     print("\n".join(res), e)
