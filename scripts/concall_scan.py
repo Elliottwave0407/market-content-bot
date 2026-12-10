@@ -146,7 +146,7 @@ def find_transcripts():
                     sub = x.get("SUBCATNAME") or ""
                     if not x.get("ATTACHMENTNAME"):
                         continue
-                    is_tr = sub == "Earnings Call Transcript" or ("transcript" in txt and ("earnings" in txt or "conference call" in txt or "investor call" in txt))
+                    is_tr = sub == "Earnings Call Transcript" or ("transcript" in txt and any(w in txt for w in ("earnings", "conference call", "investor call", "concall", "con call", "con-call", "analyst", "investor", "call", "meet")))
                     if is_tr and not any(w in txt for w in ("annual general", "agm", "webinar", "postal ballot")):
                         rows.append(x)
             except Exception as e:

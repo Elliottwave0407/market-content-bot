@@ -1,5 +1,7 @@
 name: concall-coverage
 on:
+  schedule:
+    - cron: "20 3 * * *"
   workflow_dispatch:
     inputs:
       from_day:
