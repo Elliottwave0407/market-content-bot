@@ -6,15 +6,16 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 381807,
  "chunks": 10,
- "chunks_ok": 9,
+ "chunks_ok": 10,
+ "reread": 1,
  "facts": {
   "business": {
-   "description": "Voith Paper Fabrics India Limited is a full-line supplier providing customer-centric solutions from one source for efficient and sustainable papermaking processes, including product portfolio, high-end services, digitalization, project management, and consulting.",
+   "description": "Voith Paper Fabrics India Limited is a full-line supplier providing customer-centric solutions from one source for efficient and sustainable papermaking processes, including products, high-end services, digitalization, project management, and consulting.",
    "products": [
     {
-     "name": "Papermaking solutions",
+     "name": "Papermaking solutions (forming fabrics, press felts, dryer fabrics, etc.)",
      "share_of_revenue_pct": null,
-     "note": "Full-line supplier offering product portfolio, high-end services, digitalization, project management, and consulting"
+     "note": "Inferred from 'full-line supplier' and 'papermaking' context; not explicitly detailed in this part"
     },
     {
      "name": "Paper machine clothing (forming fabrics, press felts, dryer fabrics)",
@@ -24,17 +25,17 @@
     {
      "name": "Forming fabrics",
      "share_of_revenue_pct": null,
-     "note": "PMC product category"
+     "note": "Part of paper machine clothing (PMC) product range"
     },
     {
      "name": "Press fabrics",
      "share_of_revenue_pct": null,
-     "note": "PMC product category"
+     "note": "Part of paper machine clothing (PMC) product range"
     },
     {
      "name": "Dryer fabrics",
      "share_of_revenue_pct": null,
-     "note": "PMC product category"
+     "note": "Part of paper machine clothing (PMC) product range"
     },
     {
      "name": "paper machine clothing",
@@ -42,14 +43,14 @@
      "note": "for pulp, paper and board industry"
     },
     {
-     "name": "Manufactured goods",
+     "name": "Manufactured products",
      "share_of_revenue_pct": 86.2,
-     "note": "Sale of manufactured products"
+     "note": "Sale of manufactured goods"
     },
     {
      "name": "Traded goods",
      "share_of_revenue_pct": 11.9,
-     "note": "Sale of traded goods"
+     "note": "Purchase of stock-in-trade"
     },
     {
      "name": "Services",
@@ -64,28 +65,27 @@
     {
      "name": "Paper machine clothing (fabrics, rolls)",
      "share_of_revenue_pct": null,
-     "note": "Mentioned as consumables for paper machines"
+     "note": "Consumables such as fabrics and rolls mentioned in related party business description"
     },
     {
      "name": "Stock preparation systems",
      "share_of_revenue_pct": null,
-     "note": "Part of solutions for pulp and paper industry"
+     "note": "Mentioned in related party business description"
     },
     {
      "name": "Paper machines of different grades",
      "share_of_revenue_pct": null,
-     "note": "Equipment supply"
+     "note": "Mentioned in related party business description"
     },
     {
      "name": "Spare parts and automation services",
      "share_of_revenue_pct": null,
-     "note": "Lifecycle services"
+     "note": "Mentioned in related party business description"
     }
    ],
    "customers": [
     "Paper manufacturers",
-    "Paper mills",
-    "Pulp and paper industry"
+    "Paper mills"
    ],
    "geographies": [
     {
@@ -93,7 +93,7 @@
      "share_pct": null
     },
     {
-     "name": "Regions outside India",
+     "name": "Regions outside India (via Voith Group Companies)",
      "share_pct": null
     },
     {
@@ -109,13 +109,17 @@
      "share_pct": 18.4
     },
     {
+     "name": "Outside India",
+     "share_pct": null
+    },
+    {
      "name": "Foreign markets (accessed through Voith Group companies)",
      "share_pct": null
     }
    ],
    "plants": [
     {
-     "location": "113/114-A, Sector 24, Faridabad -121005, (Haryana), Delhi NCR, India",
+     "location": "113/114-A, Sector 24, Faridabad - 121005, Haryana, Delhi NCR, India",
      "capacity": ""
     },
     {
@@ -137,16 +141,19 @@
    ],
    "value_chain_position": "manufacturer",
    "end_markets": [
+    "Paper industry",
     "Packaging",
     "E-commerce",
     "Education",
     "Paper & paperboard industry",
     "FMCG",
-    "Printing and writing paper",
+    "Printing and writing",
     "Specialty paper",
     "Hygiene products",
     "pulp, paper and board industry",
-    "Pulp and paper",
+    "pulp industry",
+    "board industry",
+    "Pulp and paper industry",
     "Energy",
     "Raw materials",
     "Transport & automotive"
@@ -157,48 +164,49 @@
     "ISO 45001:2018"
    ],
    "raw_materials": [
-    "Synthetic yarn & fibers",
-    "Raw materials for paper machine clothing and machinery"
+    "Synthetic yarn",
+    "Synthetic fibers",
+    "Raw materials/machinery spares/components"
    ]
   },
   "outlook": [
    {
-    "statement": "India's paper industry is one of the fastest growing globally and produces approximately 6% of the world's total paper output and is currently the 3rd largest paper producer globally. With rising demand from packaging, e-commerce, and education, the industry is expected to grow steadily in future. However, increasing paper imports are eroding industry competitiveness, threatening job security, discouraging investment, and weakening the sector's long-term sustainability.",
+    "statement": "India's paper industry is one of the fastest growing globally, producing ~6% of world's paper output and is the 3rd largest producer; expected to grow steadily due to rising demand from packaging, e-commerce, and education. However, increasing paper imports are eroding competitiveness, threatening jobs, discouraging investment, and weakening long-term sustainability.",
     "period": "Future"
    },
    {
-    "statement": "The implementation of India's new Labour Codes from November 2025 marks a significant structural reform. Over the long term, these reforms are expected to enhance labour efficiency, governance, and workforce management practices.",
-    "period": "Long term"
+    "statement": "Global pulp and paper market valued at USD 351.7 billion in 2025, projected to grow to USD 416.56 billion by 2035 at 1.7% CAGR; Asia Pacific dominated with 56% share in 2025.",
+    "period": "2025-2035"
    },
    {
-    "statement": "Global macroeconomic and geopolitical developments have also influenced business conditions. The Middle East conflict has disrupted energy markets and logistics corridors, resulting in elevated input costs and supply chain constraints. These developments have contributed to inflationary pressures on key raw materials and operational inputs.",
-    "period": "Current"
+    "statement": "New Labour Codes implemented from November 2025 expected to enhance labour efficiency, governance, and workforce management over long term. Middle East conflict disrupting energy markets and logistics, causing elevated input costs and supply chain constraints.",
+    "period": "Ongoing"
    },
    {
-    "statement": "The Company earnestly remains in pursuit to carry out its operations in an environment friendly manner with a keen focus to reduce the consumption of energy. This is monitored regularly at various stages of production processes and suitable actions are implemented wherever needed & feasible.",
+    "statement": "The Company earnestly remains in pursuit to carry out its operations in an environment friendly manner with a keen focus to reduce the consumption of energy. Your Company strives to explore new foreign markets and to enlarge its share in the existing markets.",
     "period": "ongoing"
    },
    {
-    "statement": "Your Company strives to explore new foreign markets and to enlarge its share in the existing markets.",
-    "period": "ongoing"
-   },
-   {
-    "statement": "India's real GDP estimated to have grown by about 7.4% in FY 2025-26; manufacturing sector and industrial production witnessed stable growth. India ranks 3rd globally in paper & paperboard production volume, accounting for ~6% of world's total paper output, and is one of the fastest growing markets globally for paper and paperboard, expanding at an average rate of 3-4% per annum.",
+    "statement": "India's real GDP estimated to have grown by about 7.4% in FY 2025-26; manufacturing sector and industrial production continued to witness stable growth. India ranks 3rd globally in paper & paperboard production volume, accounting for ~6% of world's total paper output, and is one of the fastest growing markets for paper and paperboard, expanding at an average rate of 3-4% per year.",
     "period": "FY 2025-26 and ongoing"
    },
    {
-    "statement": "The Indian paper industry is poised for sustained growth, supported by structural demand drivers and evolving consumption patterns. Rapid expansion of e-commerce and organized retail continues to drive strong demand for containerboard, cartonboard, and other packaging grades. Rising literacy rates and increased spending on education support demand for writing and printing paper, while growing consumption of hygiene products contributes to overall industry growth. Sustainability remains a key focus with a shift towards recycled and eco-friendly paper products. India's low per capita paper consumption compared to global averages presents substantial long-term expansion opportunity. Technological advancements in paper manufacturing are expected to enhance product quality and broaden application areas. However, challenges remain from competition from imports, volatility in raw material prices due to geopolitical uncertainties, and the need for capacity modernisation and efficiency improvements.",
+    "statement": "The Indian paper industry is poised for sustained growth, supported by structural demand drivers and evolving consumption patterns. Rapid expansion of e-commerce and organized retail continues to drive strong demand for containerboard, cartonboard, and other packaging grades. Rising literacy rates and increased spending on education support demand for writing and printing paper, while growing consumption of hygiene products contributes to overall industry growth. Sustainability remains a key focus with a significant shift towards recycled and eco-friendly paper products. Increased investments in recycling infrastructure and circular economy practices are expected to enhance resource efficiency. Government initiatives promoting waste paper recycling will provide further impetus. India's low per capita paper consumption compared to global averages presents substantial long-term expansion opportunity. Technological advancements in paper manufacturing, including improved recycling processes, development of barrier coatings, and adoption of lightweight materials, are expected to enhance product quality and broaden application areas. However, challenges remain: competition from imports, volatility in raw material prices due to geopolitical uncertainties including ongoing conflicts in the Middle East, and the need for capacity modernisation and efficiency improvements.",
     "period": "Long-term"
    },
    {
-    "statement": "The Company intends to explore opportunities available by accessing a wider customer base in foreign markets, enabling the company to utilize its full potential in a cost effective manner, likely resulting in increased turnover and profits.",
+    "statement": "The Company will continue to track and evaluate the impact of the rules notified by the Central/State Governments post March 31, 2026 and consider the appropriate accounting effect in the relevant periods, as needed.",
+    "period": "post March 31, 2026"
+   },
+   {
+    "statement": "The Company intends to explore the opportunities available by accessing a wider customer base in foreign markets, enabling the company to utilize its full potential in a cost effective manner. This is likely to result in increased turnover and profits for our company.",
     "period": "FY 2026-27"
    }
   ],
   "orders_or_contracts": [
    {
-    "statement": "Orders Received for FY 2025/26: INR 2,315.96 million",
-    "value_cr": 231.596
+    "statement": "Orders received in FY 2025/26: INR 2,315.96 million",
+    "value_cr": 231.6
    },
    {
     "statement": "Rental income to be received for contract in hand for investment property: Within 1 year Rs. 30.43 million; Between 1 to 5 years Rs. 96.88 million (as at March 31, 2026)",
@@ -207,43 +215,42 @@
   ],
   "risks": [
    "Increasing paper imports eroding industry competitiveness",
-   "Threatening job security",
-   "Discouraging investment",
-   "Weakening sector's long-term sustainability",
-   "Elevated input costs and supply chain constraints due to Middle East conflict",
+   "Threat to job security and investment in paper sector",
+   "Geopolitical instability (Middle East conflict) disrupting energy markets and logistics",
+   "Elevated input costs and supply chain constraints",
    "Inflationary pressures on key raw materials and operational inputs",
-   "Geopolitical uncertainties including war between USA and Iran",
+   "Regulatory changes (new Labour Codes) causing exceptional costs",
    "Foreign exchange risk arising from import of raw materials, export of goods, and other transactions denominated in foreign currencies",
-   "Revenue and profit margins sensitive to changes in paper prices dragged down by cheaper imports and intense competition",
-   "Exposure to geopolitical tensions like Middle East War",
-   "Volatility in raw material and energy prices",
-   "Foreign exchange fluctuations",
-   "Disruptions in global supply chains",
-   "Increasing imports and competitive pricing pressures from international players",
-   "Ongoing shift toward digital platforms presenting long-term threat to newsprint and paper segments",
    "Fluctuations in raw material costs",
    "Rising imports",
    "Technological obsolescence",
    "Supply chain issues",
    "Stringent environmental norms",
-   "Significant dependence on key raw materials such as synthetic yarn & fibers with volatile prices",
-   "High cost associated with technological upgradation, advanced machinery and innovation initiatives",
-   "Long-term growth prospects closely linked to performance of pulp and paper sector",
-   "Industry is capital-intensive with substantial requirements for energy and raw materials",
-   "Regulatory and policy constraints imposed by government",
-   "Credit risk from receivables from customers",
-   "Liquidity risk in meeting financial liabilities",
-   "Market risk from financial instruments",
-   "Interest rate risk",
-   "Price risk",
-   "Related party transactions may cross materiality threshold requiring shareholder approval",
-   "Dependence on Voith Group companies for access to foreign markets"
+   "Sensitivity to changes in paper prices dragged down by cheaper imports and intense competition",
+   "Geopolitical tensions like the Middle East War",
+   "Volatility in raw material and energy prices",
+   "Foreign exchange fluctuations",
+   "Disruptions in global supply chains",
+   "Increasing imports and competitive pricing pressures from international players",
+   "Ongoing shift toward digital platforms presenting long-term threat to demand in newsprint and paper segments",
+   "credit risk",
+   "liquidity risk",
+   "market risk",
+   "interest rate risk",
+   "price risk",
+   "Currency risk: The Company is exposed to currency risk to the extent that there is a mismatch between currencies in which sales and purchases are denominated and the functional currency of the Company. The currencies which the Company is exposed to risk are USD, EUR, SEK, CAD, CNY, MYR, GBP, CHF, NOK and JPY.",
+   "Interest rate risk: The Company's exposure to the risk of changes in market interest rates relates primarily to the Company's fixed deposits.",
+   "Price risk: Commodity price risks fluctuation in market affects directly or indirectly the price of raw material and components used by the Company.",
+   "Liquidity risk: Exposure to the liquidity risk with contractual maturities of financial liabilities.",
+   "Transfer pricing risk: Income tax authorities made adjustments to taxable income concerning commission sales, trading segment, payment of royalty and intra group services.",
+   "Labour law risk: Implementation of new labour codes may have financial impact.",
+   "Entry tax risk: Notices of assessment under Haryana Tax on Entry of Goods into Local Area Act, 2008 for financial years 2015-16, 2016-17, and 2017-18."
   ],
   "subsidiaries": [
    {
-    "name": "The Company neither has any subsidiary, joint venture or associate company",
+    "name": "None",
     "holding_pct": null,
-    "business": ""
+    "business": "The Company neither has any subsidiary, joint venture or associate company"
    },
    {
     "name": "None",
@@ -259,17 +266,17 @@
   "related_party": [
    {
     "party": "JM Voith SE & Co. KG",
-    "nature": "Fellow Subsidiary - Sale of goods, Purchase of materials & stores, Services",
+    "nature": "Fellow Subsidiary; Sale of goods, Purchase of materials & stores, Services",
     "amount_cr": null
    },
    {
     "party": "Voith Paper (China) Co. Ltd.",
-    "nature": "Fellow Subsidiary - Purchase of goods, Purchase of materials & stores",
+    "nature": "Fellow Subsidiary; Purchase of goods, Purchase of materials & stores",
     "amount_cr": null
    },
    {
     "party": "Voith US Inc.",
-    "nature": "Fellow Subsidiary - Purchase of goods, Sale of goods, Purchase of materials & stores",
+    "nature": "Fellow Subsidiary; Sale of goods, Purchase of materials & stores",
     "amount_cr": null
    },
    {
@@ -289,7 +296,7 @@
    },
    {
     "party": "Related parties",
-    "nature": "Trade receivables",
+    "nature": "Trade receivables due from related parties",
     "amount_cr": 2.0
    },
    {
@@ -324,8 +331,88 @@
    },
    {
     "party": "Related parties",
-    "nature": "Trade payables and other balances",
+    "nature": "Trade payables",
     "amount_cr": null
+   },
+   {
+    "party": "Related parties",
+    "nature": "Other financial liabilities",
+    "amount_cr": null
+   },
+   {
+    "party": "Related parties",
+    "nature": "Other current liabilities",
+    "amount_cr": null
+   },
+   {
+    "party": "Related parties",
+    "nature": "Security deposits received",
+    "amount_cr": null
+   },
+   {
+    "party": "VP Auslandsbeteiligungen GmbH, Germany (Holding Company)",
+    "nature": "Payment of Dividend (Gross)",
+    "amount_cr": 3.252
+   },
+   {
+    "party": "Voith Paper Fabrics Asia Pacific Sdn. Bhd., Malaysia (VPFI-SU)",
+    "nature": "Sale of products",
+    "amount_cr": 4.596
+   },
+   {
+    "party": "J M Voith SE & Co. KG, Germany (VPEZ)",
+    "nature": "Sale of products",
+    "amount_cr": 7.581
+   },
+   {
+    "party": "Voith US Inc., U.S. (VPFS)",
+    "nature": "Sale of products",
+    "amount_cr": 13.265
+   },
+   {
+    "party": "Voith Canada Inc., Canada (VPFO)",
+    "nature": "Sale of products",
+    "amount_cr": 3.272
+   },
+   {
+    "party": "Voith Paper (China) Co., Ltd., China (VPFC)",
+    "nature": "Purchase of traded goods",
+    "amount_cr": 7.828
+   },
+   {
+    "party": "Voith Austria GmbH, Austria (VPFF)",
+    "nature": "Purchase of traded goods",
+    "amount_cr": 1.15
+   },
+   {
+    "party": "Voith Paper Fabrics H\u00f6gsj\u00f6 AB, Sweden (VPHS)",
+    "nature": "Purchase of traded goods",
+    "amount_cr": 4.637
+   },
+   {
+    "party": "J M Voith SE & Co. KG, Germany (VPEZ)",
+    "nature": "Technical know-how fees",
+    "amount_cr": 9.012
+   },
+   {
+    "party": "J.M. Voith SE & Co. KG, Germany (DSG)",
+    "nature": "Communication expenses",
+    "amount_cr": 1.715
+   },
+   {
+    "party": "R. Krishna Kumar",
+    "nature": "Short term employee benefits",
+    "amount_cr": 2.65
+   },
+   {
+    "party": "VPFIL Employees' Provident Fund Trust",
+    "nature": "Contribution to the funds",
+    "amount_cr": 1.591
+   },
+   {
+    "party": "VPFIL Superannuation Fund",
+    "nature": "Contribution to the funds",
+    "amount_cr": 0.757
    },
    {
     "party": "fellow subsidiary companies",
@@ -334,96 +421,81 @@
    },
    {
     "party": "JM Voith SE & Co. KG",
-    "nature": "Fellow Subsidiary; Sale of goods, Purchase of goods, Purchase of services, Purchase of materials, Purchase of capital goods",
+    "nature": "Fellow Subsidiary; Sale of goods, Purchase of goods, Purchase of services, Purchase of materials & stores, Purchase of capital goods",
     "amount_cr": 24.5
    },
    {
     "party": "Voith Paper (China) Co. Ltd.",
-    "nature": "Fellow Subsidiary; Sale of goods, Purchase of goods, Purchase of materials, Purchase of capital goods",
+    "nature": "Fellow Subsidiary; Sale of goods, Purchase of goods, Purchase of materials & stores, Purchase of capital goods",
     "amount_cr": 33.0
    },
    {
     "party": "Voith US Inc.",
-    "nature": "Fellow Subsidiary; Sale of goods, Purchase of goods, Purchase of materials, Purchase of capital goods",
+    "nature": "Fellow Subsidiary; Sale of goods, Purchase of goods, Purchase of materials & stores, Purchase of capital goods",
     "amount_cr": 51.0
    }
   ],
   "contingent_liabilities": [
    {
-    "nature": "Details of Contingent Liabilities and Commitments provided in the Notes forming part of the Financial Statements",
+    "nature": "Details of Contingent Liabilities and Commitments provided in Notes forming part of Financial Statements",
     "amount_cr": null
    },
    {
-    "nature": "Income tax dispute for AY 2023-2024 pending at Dispute Resolution Panel",
+    "nature": "Income tax dispute for AY 2023-2024",
     "amount_cr": 3.081
-   }
-  ],
-  "borrowings": [
-   {
-    "lender_or_type": "AXIS Bank Limited",
-    "amount_cr": null,
-    "note": "Banker"
    },
    {
-    "lender_or_type": "ICICI Bank Limited",
-    "amount_cr": null,
-    "note": "Banker"
+    "nature": "Income tax matters",
+    "amount_cr": 5.062
    },
    {
-    "lender_or_type": "The Hongkong and Shanghai Banking Corporation Limited",
-    "amount_cr": null,
-    "note": "Banker"
+    "nature": "Custom duty matters",
+    "amount_cr": 0.141
    },
    {
-    "lender_or_type": "BNP Paribas",
-    "amount_cr": null,
-    "note": "Banker"
+    "nature": "Labour case: Fifteen ex-contractual employees filed a case before the Industrial Tribunal-cum-Labour Court II, Haryana, seeking reinstatement with continuity of service, back wages, and related benefits. Financial impact currently unascertainable.",
+    "amount_cr": null
    },
    {
-    "lender_or_type": "None",
-    "amount_cr": 0,
-    "note": "Company had neither issued any debenture, bond or non-convertible security, nor taken any loan from banks/financial institutions as of 31st March 2026"
+    "nature": "Other labour-related cases where the liability is not presently quantifiable at various forums.",
+    "amount_cr": null
    },
    {
-    "lender_or_type": "No loans or borrowings from any lender during the year",
-    "amount_cr": 0,
-    "note": "Company did not have any loans or other borrowings"
-   },
-   {
-    "lender_or_type": "Lease liabilities",
-    "amount_cr": 0.208,
-    "note": "Current lease liabilities Rs. 0.70 million; Non-current lease liabilities Rs. 1.38 million as at March 31, 2026"
-   },
-   {
-    "lender_or_type": "Sanctioned borrowing facilities (non-fund based limits from various bankers)",
-    "amount_cr": null,
-    "note": "Details not fully provided in the excerpt"
+    "nature": "Provident Fund: Interpretative challenges on the application of Supreme Court judgement retrospectively. Provision made from date of Supreme Court order.",
+    "amount_cr": null
    }
   ],
   "auditor": {
-   "name": "Price Waterhouse Chartered Accountants LLP (Statutory), Lodha & Co. LLP, Chartered Accountants (Internal), P.C. Jain & Co., Company Secretaries (Secretarial)",
-   "opinion": "The observations of statutory auditors are self-explanatory and therefore do not call for any further comments. The Secretarial Audit Report does not contain any qualification, observation or other adverse remarks.",
+   "name": "Price Waterhouse Chartered Accountants LLP (Statutory), Lodha & Co. LLP (Internal), P.C. Jain & Co. (Secretarial)",
+   "opinion": "Observations of statutory auditors are self-explanatory and do not call for further comments",
    "key_audit_matters": [
     "Revenue recognition relating to sale of products (Refer Notes 2(ix) and 23 to the financial statements) - significant risk of material misstatement as revenue is a key performance indicator, and risk of determination of timing of transfer of control for recognition of revenue in accordance with terms of customer contracts in the correct period"
    ],
    "qualifications_or_emphasis": [
-    "Emphasis on management's assessment on certain matters relating to provident fund (Note 40(e))"
+    "Emphasis on management's assessment on certain matters relating to provident fund (Note 40(e))",
+    "Includes fee for previous auditor amounting to \u20b90.31 million"
    ]
   },
   "governance": {
    "director_changes": [
-    "Dr. Ram Sewak Sharma (DIN-02166194) appointed as Non-Executive Independent Director for initial term of 5 years commencing from 1st March 2025, approved by members via Postal Ballot on 17th April 2025",
-    "Mr. R. Krishna Kumar (DIN-05344619) liable to retire by rotation at 56th AGM and offered himself for re-appointment",
-    "Mr. Deepak Behl appointed as Company Secretary & Compliance Officer with effect from 03rd December 2025 consequent to superannuation of Mr. Gugliani",
+    "Dr. Ram Sewak Sharma appointed as Non-Executive Independent Director for 5 years from 1st March 2025, approved by Postal Ballot on 17th April 2025",
+    "Mr. R. Krishna Kumar liable to retire by rotation at 56th AGM, offered for re-appointment",
+    "Mr. Deepak Behl appointed as Company Secretary & Compliance Officer from 3rd December 2025, replacing Mr. C.S. Gugliani (superannuated)",
     "No changes were made in the composition of Board of directors during the period under review.",
     "Mr. C. S. Gugliani served as the Secretary to the Committee up to 2nd December, 2025. Subsequent to the change in Company Secretary during the year, Mr. Deepak Behl, Company Secretary & Compliance Officer, is acting as the Secretary to the Committee since 3rd December, 2025.",
     "Mr. Martin Bassmann appointed as Director w.e.f. 01/10/2024",
     "Dr. Ram Sewak Sharma appointed as Independent Director w.e.f. 01/03/2025 (approved via Postal Ballot)",
     "Mr. C. S. Gugliani superannuated as Company Secretary on 02/12/2025",
     "Mr. Deepak Behl appointed as Company Secretary & Compliance Officer w.e.f. 03/12/2025",
-    "Mr. R. Krishna Kumar reappointed as Director liable to retire by rotation and as Managing Director at 54th AGM held on 9th August 2024"
+    "Surinder Kumar Nagpal, Independent Director (till March 1, 2025)",
+    "Ram Sewak Sharma, Independent Director (w.e.f. March 1, 2025)",
+    "Benno Edmund Morlock (till October 1, 2024)",
+    "Martin Bassmann, Director (w.e.f. October 1, 2024)",
+    "C. S. Gugliani, Company Secretary (till December 02, 2025)",
+    "Deepak Behl, Company Secretary (w.e.f. December 03, 2025)",
+    "Mr. R. Krishna Kumar reappointed as Director liable to retire by rotation, and as Managing Director, at 54th AGM held on 9th August 2024"
    ],
-   "auditor_change": "M/s P.C. Jain & Co., Company Secretaries appointed at 55th AGM held on 21st August 2025 for consecutive period of 5 years (FY 2025-26 to FY 2029-30)",
+   "auditor_change": "M/s P.C. Jain & Co., Company Secretaries appointed for Secretarial Audit for 5 years (FY 2025-26 to FY 2029-30) at 55th AGM on 21st August 2025",
    "promoter_holding_pct": 74.04,
    "top_shareholders": [
     {
@@ -445,10 +517,15 @@
    ]
   },
   "litigation": [
-   "No significant or material orders were passed by any regulatory authorities, courts, or tribunals that may affect the Company's ability to continue as a going concern or influence its future operations",
+   "No significant or material orders passed by regulators, courts, or tribunals affecting going concern or future operations",
    "Fine of Rs.11,800/- levied by BSE for delay in disclosure of details of related party transactions as per regulation 23(9) of SEBI (LODR) Regulations, 2015 during FY 2023-2024",
    "The Company has disclosed the impact of pending litigations on its financial position in its financial statements \u2013 Refer Notes 21 and 40 to the financial statements",
-   "Income tax dispute of INR 30.81 million for AY 2023-2024 pending at Dispute Resolution Panel"
+   "Income tax dispute of INR 30.81 million for AY 2023-2024 pending at Dispute Resolution Panel",
+   "Income tax matters: Transfer pricing order for A.Y. 2021-2022 with adjustment of INR 50.91 million. Appeal filed with ITAT, Delhi. Favourable order received on January 23, 2026 on ground that AO failed to complete assessment within prescribed time limit.",
+   "Income tax matters: Draft order under section 144C for A.Y. 2023-2024 with proposed adjustment of INR 122.42 million. Objections filed with Dispute Resolution Panel (DRP), New Delhi. Management believes likelihood of liability is remote.",
+   "Entry tax matters: Notices under Haryana Tax on Entry of Goods into Local Area Act, 2008 for FY 2015-16, 2016-17, 2017-18. Case decided in favour of the Company as per order dated February 24, 2026.",
+   "Labour case: Fifteen ex-contractual employees filed case for reinstatement, back wages. Labour Court ruled in their favor. Company challenged via writ petition. Eight employees initiated execution proceedings. Writ petition dismissed in August 2020. Letter Patent Appeal pending before Double Bench. Company disbursed Rs. 1.13 million under Section 17-B of Industrial Disputes Act, 1947. Financial impact unascertainable.",
+   "Other labour-related cases at various forums where liability is not presently quantifiable."
   ],
   "people": {
    "employees": 136,
@@ -462,28 +539,12 @@
      "role": "Managing Director"
     },
     {
-     "name": "Ravinder Nath",
-     "role": "Director"
-    },
-    {
-     "name": "Deepti Gupta",
-     "role": "Director"
-    },
-    {
-     "name": "Pallavi Dinodia Gupta",
-     "role": "Director"
-    },
-    {
-     "name": "Ram Sewak Sharma",
-     "role": "Director (Non-Executive Independent)"
-    },
-    {
      "name": "Kalyan Dasgupta",
      "role": "Finance Controller"
     },
     {
      "name": "Deepak Behl",
-     "role": "Company Secretary (from 03/12/2025)"
+     "role": "Company Secretary & Compliance Officer (from 03/12/2025)"
     },
     {
      "name": "C.S. Gugliani",
@@ -518,12 +579,60 @@
      "role": "Director"
     },
     {
+     "name": "Ravinder Nath",
+     "role": "Director"
+    },
+    {
      "name": "Ram Sewak Sharma",
+     "role": "Director"
+    },
+    {
+     "name": "Deepti Gupta",
      "role": "Director"
     },
     {
      "name": "Deepak Behl",
      "role": "Company Secretary"
+    },
+    {
+     "name": "Ravinder Nath",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Surinder Kumar Nagpal",
+     "role": "Independent Director (till March 1, 2025)"
+    },
+    {
+     "name": "Ram Sewak Sharma",
+     "role": "Independent Director (w.e.f. March 1, 2025)"
+    },
+    {
+     "name": "Benno Edmund Morlock",
+     "role": "Director (till October 1, 2024)"
+    },
+    {
+     "name": "Martin Bassmann",
+     "role": "Director (w.e.f. October 1, 2024)"
+    },
+    {
+     "name": "Deepti Gupta",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Pallavi Dinodia Gupta",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Kalyan Dasgupta",
+     "role": "Financial Controller"
+    },
+    {
+     "name": "C. S. Gugliani",
+     "role": "Company Secretary (till December 02, 2025)"
+    },
+    {
+     "name": "Deepak Behl",
+     "role": "Company Secretary (w.e.f. December 03, 2025)"
     },
     {
      "name": "Deepak Behl",
@@ -545,66 +654,66 @@
   },
   "dividend_per_share": 10,
   "other_notable": [
-   "Total revenue for FY 2025/26: INR 2,089.49 million (9.84% growth over previous year)",
-   "Profit before tax for FY 2025/26: INR 552.38 million (2.81% growth over previous year)",
-   "Exceptional item: Gratuity provision of INR 50.97 million due to new Labour Codes effective November 21, 2025",
-   "EPS for FY 2025/26: INR 94.36 (vs INR 90.87 previous year)",
-   "Final dividend recommended @ 100% i.e. Rs. 10/- per equity share of Rs. 10/- each amounting to Rs. 43.93 million (gross)",
-   "CSR activities: Contributions for improving infrastructure facilities in schools, setting up digital learning center, and providing healthcare facilities in collaboration with NGO partners",
-   "Workforce composition as of March 31, 2026: 131 Male, 5 Female, 0 Transgender employees",
+   "Revenue from operations: INR 2,089.49 million (9.84% growth YoY)",
+   "Profit before tax: INR 552.38 million (2.81% growth YoY)",
+   "Exceptional item: Gratuity provision of INR 50.97 million due to new Labour Codes effective 21 Nov 2025",
+   "Total comprehensive income: INR 434.26 million",
+   "EPS: INR 94.36",
+   "Final dividend recommended: 100% (Rs. 10 per equity share of Rs. 10 each), amounting to Rs. 43.93 million gross",
+   "No loans, guarantees, or investments made under Section 186",
+   "No change in share capital (4,392,559 equity shares of INR 10 each)",
+   "CSR activities: Improving school infrastructure, digital learning center, healthcare facilities via NGO partners",
+   "Workforce: 131 male, 5 female, 0 transgender employees as of 31 March 2026",
    "Four Board meetings held during FY 2025-26",
-   "No frauds reported by any auditors",
-   "Company complied with applicable Secretarial Standards",
-   "No deposits invited or accepted from public",
-   "Maintenance of cost records not applicable",
-   "No proceedings under Insolvency and Bankruptcy Code, 2016",
-   "BRSR not applicable as company not in Top 1000 listed entities by market cap as at 31/12/2025",
-   "No loans, guarantees or investments made under Section 186 of Companies Act, 2013",
-   "No change in nature of business during FY 2025/26",
-   "No material changes affecting financial position since end of financial year",
-   "Entire available surplus added to brought forward balance in Statement of Profit and Loss without transfer to general reserve",
+   "No frauds reported by any auditor",
+   "Secretarial Audit Report contains no qualifications or adverse remarks",
+   "Cost records maintenance not applicable",
+   "No proceedings under Insolvency and Bankruptcy Code",
+   "56th AGM to be held in virtual mode",
    "CSR Committee comprises four directors: Mr. Martin Bassmann (Chairman), Mr. Ravinder Nath, Dr. Deepti Gupta, Mr. R. Krishna Kumar.",
    "Average net profit for CSR calculation: INR 492.00 million; 2% obligation: INR 9.840 million; Amount spent: INR 9.842 million.",
    "CSR projects funded: healthcare (Sambharye Foundation, Impact Guru Foundation, Earth Saviours Foundation), education (PHD Rural Development Foundation, E.N.D. Charitable Trust).",
-   "Solar PV plant generated 3,234 MWh, mitigated 2,351 tons CO2, saved INR 2,51,90,072 in energy costs.",
-   "R&D expenditure: Recurring INR 70.31 million (3.37% of turnover); Capital: Nil.",
-   "Foreign Exchange Earnings: INR 373.24 million; Expenditure: INR 719.02 million; Exports (excl. Nepal): INR 355.68 million.",
-   "Median employee remuneration: INR 995,890; MD remuneration ratio: 26.61x; Median remuneration change: -12.19%; MD remuneration change: 0.19%; Average employee increase (excl. MD): 7.69%.",
-   "Secretarial Audit by P. C. Jain & Co. confirms compliance with applicable laws; no major events during audit period.",
+   "Solar PV plant generated 3,234 MWh clean electricity, mitigated 2,351 tons CO2, saved INR 2,51,90,072 in energy costs.",
+   "R&D expenditure: Recurring INR 70.31 million (3.37% of total turnover); Capital: Nil.",
+   "Foreign Exchange Earnings: INR 373.24 million; Foreign Exchange Expenditure: INR 719.02 million; Exports (excl. Nepal): INR 355.68 million.",
+   "Median employee remuneration: INR 995,890; MD remuneration ratio: 26.61x; Median remuneration change: -12.19%; Average employee remuneration increase: 7.30%.",
    "Board composition: 6 directors (Non-Executive Chairman, MD, 1 Non-Executive Non-Independent, 3 Non-Executive Independent including 2 women).",
    "Independent Directors: Dr. Deepti Gupta, Ms. Pallavi Dinodia Gupta, Dr. Ram Sewak Sharma.",
    "Audit Committee: Ms. Pallavi Dinodia Gupta (Chairperson), Mr. Martin Bassmann, Dr. Deepti Gupta, Dr. Ram Sewak Sharma.",
    "Stakeholders' Relationship Committee: Mr. Ravinder Nath (Chairman), Dr. Deepti Gupta, Mr. R. Krishna Kumar.",
    "Zero investor complaints received/disposed/pending during FY 2025-26.",
-   "Related Party Transaction Policy last reviewed and approved by Board on 07th February, 2025.",
+   "Secretarial Audit by P. C. Jain & Co. (FCS 4103, CP 3349) for FY 2025-26.",
+   "Applicable laws include Factories Act, ESI Act, EPF Act, Air/Water/Environment Protection Acts, PoSH Act, Labour laws, Boiler Act, etc.",
    "Unpaid/unclaimed dividend of Rs.448,515/- for FY 2017-18 transferred to IEPF Authority during the year",
-   "5,626 shares transferred to IEPF Authority (dividends unclaimed for 7 consecutive years); aggregate 60,700 shares held by IEPF as on 31/03/2026",
-   "Sitting fees for Non-Executive Directors: INR 100,000 per Board meeting, INR 50,000 per Committee meeting",
-   "Managing Director remuneration (FY ended 31/03/2026): Basic INR 5.04 million, Performance Linked Reward INR 8.22 million, Allowances and perquisites INR 11.88 million, PF 12% of Basic, Gratuity via LIC Group Scheme, Superannuation 15% of Basic",
-   "No stock option scheme for Directors/employees; no severance fee for Non-Executive Directors",
-   "Statutory audit fees paid: INR 3.44 million (aggregate, excluding taxes) to statutory auditors and network firms",
-   "No complaints filed/pending under Sexual Harassment of Women at Workplace Act, 2013",
-   "Company follows prudent and conservative hedging policy for foreign exchange risk; uses forward contracts and other permitted instruments on need basis",
+   "5,626 shares transferred to IEPF Authority; aggregate 60,700 shares held by IEPF Authority as on 31/03/2026",
+   "Company paid INR 3.44 million (excluding taxes) to statutory auditors and their network firms for all services during the year",
+   "No stock option scheme for Directors/employees; no severance fee payable to Non-Executive Directors",
+   "Non-Executive Directors paid sitting fees: INR 100,000 per Board meeting, INR 50,000 per Committee meeting",
+   "Managing Director remuneration for FY 2025-26: Basic INR 5.04 million, Performance Linked Reward INR 8.22 million, Allowances and perquisites INR 11.88 million, PF contribution 12% of Basic, Gratuity via LIC Group Scheme, Superannuation 15% of Basic",
+   "CSR Committee: 1 meeting held on 06/08/2025; NRC: 2 meetings held on 22/05/2025 and 13/11/2025",
+   "Company follows prudent and conservative hedging policy for foreign exchange risk; may enter into forward contracts and other permitted hedging instruments",
    "Shares listed on BSE (Stock Code: 522122, Group 'X'); ISIN: INE285C01015",
-   "Annual listing fees paid to BSE for 2026/27; custodial fees paid to NSDL and CDSL for 2026/27",
-   "Registrar & Transfer Agent: MCS Share Transfer Agent Limited, New Delhi",
-   "96.75% of public shareholding dematerialized as on 31/03/2026",
-   "Unclaimed Suspense Account: 1 case, 50 shares outstanding as on 31/03/2026 (no change during year)",
-   "Quarterly financial results timeline for FY 2026-27 provided",
-   "Record date for dividend: 12/08/2026; Book closure: 13/08/2026 to 19/08/2026; Dividend payment within 30 days of AGM declaration",
-   "AGM scheduled for 19/08/2026 at 3:30 p.m. via VC/OAVM (Deemed venue: Registered Office, Faridabad)",
-   "No ADR/GDR/Warrants/Convertible instruments issued",
-   "Vigil Mechanism/Whistle Blower Policy in place; no person denied access to Audit Committee Chairman",
-   "Compliance with mandatory SEBI (LODR) requirements; non-mandatory requirements not adopted",
-   "Chairman (Mr. Martin Bassmann) and CEO (Mr. R. Krishna Kumar) are different individuals; Chairman is non-executive and not related to CEO",
-   "Internal Auditor reports briefed to Audit Committee and Board",
-   "Corporate Governance compliance certificate obtained from P.C. Jain & Co., Company Secretaries",
-   "Certificate of Non-Disqualification of Directors obtained from P.C. Jain & Co., Company Secretaries",
+   "RTA: MCS Share Transfer Agent Limited, New Delhi",
+   "No ADR/GDR/Warrant/Convertible instruments issued",
+   "Compliance certificate from P.C. Jain & Co. confirming compliance with Corporate Governance conditions and no investor grievance pending >1 month",
+   "Certificate of Non-Disqualification of Directors from P.C. Jain & Co. confirming none of the directors debarred/disqualified as of 31/03/2026",
    "Single operating segment: manufacturing and selling of paper machine clothing (Ind AS 108)",
-   "No separate reportable segment",
+   "No separate reportable segment as CODM reviews business performance at overall company level",
    "Stable demand across product categories with all major product lines registering consistent growth",
    "Implementation of 'Operational Excellence (OPEX) Programme' contributing to bottom line",
-   "Industrial relations remain healthy and collaborative"
+   "Healthy and collaborative industrial relations",
+   "Multi-generational workforce combining younger talent with senior mentors",
+   "Return on Net Worth decreased from 10.37% to 9.78% (5.67% decrease) primarily due to increase in absolute value of net-worth",
+   "No significant changes (25% or more) in key financial ratios",
+   "Eco-friendly practices: rainwater-harvesting system and installation of solar photovoltaic power plant",
+   "Freehold land in Faridabad (Gross carrying value INR 1.81 million) title deed in name of Porritts & Spencer (Asia) Limited, erstwhile name of the Company (held since July 1969)",
+   "Property, plant and equipment physically verified every alternate year; no physical verification carried out during the year per company policy",
+   "No intangible assets during the year",
+   "No revaluation of property, plant and equipment or intangible assets during the year",
+   "No proceedings for holding benami property",
+   "Inventories (except goods-in-transit and stocks held with third parties) physically verified during the year",
+   "Internal auditors: M/s Lodha & Co. LLP, Chartered Accountants",
+   "Adequate internal financial controls with reference to financial statements operating effectively as at March 31, 2026"
   ],
   "capex_plans": [
    {
@@ -618,9 +727,41 @@
     "timeline": "Less than 1 year"
    },
    {
+    "item": "Project 2",
+    "amount_cr": 0.027,
+    "timeline": "Less than 1 year"
+   },
+   {
+    "item": "Estimated amount of contracts remaining to be executed on capital account (net of advances)",
+    "amount_cr": 12.269,
+    "timeline": "As at March 31, 2026"
+   },
+   {
     "item": "Purchase of new/used machine/equipment (capital goods)",
     "amount_cr": null,
     "timeline": "FY 2026-27"
+   }
+  ],
+  "borrowings": [
+   {
+    "lender_or_type": "None",
+    "amount_cr": 0,
+    "note": "Company had neither issued any debenture, bond or non-convertible security, nor taken any loan from banks/financial institutions as of 31st March 2026"
+   },
+   {
+    "lender_or_type": "Lease liabilities",
+    "amount_cr": 0.208,
+    "note": "Current lease liabilities Rs. 0.70 million; Non-current lease liabilities Rs. 1.38 million as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Non-fund based limits from various bankers",
+    "amount_cr": null,
+    "note": "Sanctioned borrowing facilities"
+   },
+   {
+    "lender_or_type": "The Company does not have any debts",
+    "amount_cr": 0,
+    "note": "Debt-equity ratio not applicable as the Company does not have any debts"
    }
   ]
  }

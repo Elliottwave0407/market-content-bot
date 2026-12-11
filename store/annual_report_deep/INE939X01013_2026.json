@@ -6,35 +6,41 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 481351,
  "chunks": 13,
- "chunks_ok": 10,
+ "chunks_ok": 12,
+ "reread": 1,
  "facts": {
   "business": {
-   "description": "Manba Finance Limited is a retail-focused NBFC dedicated to bridging the credit gap for India's aspiring consumers and small businesses by delivering accessible, flexible and need-based financing solutions across two-wheeler, three-wheeler, used car, small business, personal loans and top-up facilities.",
+   "description": "Manba Finance Limited is a retail-focused NBFC dedicated to bridging the credit gap for India's aspiring consumers and small businesses. Its diversified lending portfolio spans two-wheeler and three-wheeler finance, used vehicle loans, small business finance, personal loans and top-up facilities.",
    "products": [
     {
      "name": "Two-Wheeler Loans",
      "share_of_revenue_pct": null,
-     "note": "Affordable financing for conventional and electric two-wheelers; Ticket Size Avg Rs 82,000; Tenure 6-36 months"
+     "note": "Ticket Size Avg Rs 82,000; Tenure 6-36 months"
     },
     {
      "name": "Three-Wheeler Loans",
      "share_of_revenue_pct": null,
-     "note": "Financing for self-employed individuals and micro-entrepreneurs through conventional and electric three-wheelers; Ticket Size Rs 1.5-3 lakh; Tenure Up to 48 months"
+     "note": "Ticket Size Rs 1.5-3 lakh; Tenure Up to 48 months"
     },
     {
      "name": "Used Car Loans",
      "share_of_revenue_pct": null,
-     "note": "Convenient financing for pre-owned vehicles; Ticket Size Rs 2-6 lakh; Tenure Up to 48 months"
+     "note": "Ticket Size Rs 2-6 lakh; Tenure Up to 48 months"
     },
     {
      "name": "Manba Vyapaar Loans (Small Business Loans)",
      "share_of_revenue_pct": null,
-     "note": "Collateral-free business loans for MSMEs; Ticket Size Rs 75,000-10 lakh; Tenure Up to 60 months"
+     "note": "Ticket Size Rs 75,000-10 lakh; Tenure Up to 60 months"
     },
     {
      "name": "Personal Loans (Top-up)",
      "share_of_revenue_pct": null,
-     "note": "Pre-approved loans for existing customers; Ticket Size Up to Rs 2 lakh; Fast, minimal-documentation disbursal"
+     "note": "Ticket Size Up to Rs 2 lakh; Fast, minimal-documentation disbursal"
+    },
+    {
+     "name": "Electric Vehicle Loan",
+     "share_of_revenue_pct": null,
+     "note": "Financing for electric two-wheelers (EV2Ws) and electric three-wheelers (EV3Ws)"
     },
     {
      "name": "Two Wheeler Loans",
@@ -57,29 +63,24 @@
      "note": ""
     },
     {
-     "name": "Vehicle Finance",
+     "name": "Pre-Owned Car Loans",
      "share_of_revenue_pct": null,
-     "note": "Mentioned as one of the strong traction areas for NBFC industry growth"
+     "note": "Flexible financing solutions enabling customers to purchase pre-owned vehicles."
     },
     {
-     "name": "Gold Loans",
+     "name": "Manba Vyapar Loans",
      "share_of_revenue_pct": null,
-     "note": "Mentioned as one of the strong traction areas for NBFC industry growth"
-    },
-    {
-     "name": "MSME Lending",
-     "share_of_revenue_pct": null,
-     "note": "Mentioned as one of the strong traction areas for NBFC industry growth"
+     "note": "Working capital and business finance solutions for micro, small and medium enterprises (MSMEs), including kirana stores, medical shops, tailors, carpenters, small manufacturers and other small businesses."
     },
     {
      "name": "Loans",
      "share_of_revenue_pct": null,
-     "note": "Principal business is lending; loan assets measured at amortised cost aggregated INR 1,58,332.11 lakhs (79.99% of total assets) as at March 31, 2026"
+     "note": "Principal business is lending; loan assets measured at amortised cost aggregated INR 1,58,332.11 lakhs (79.99% of total assets) as on March 31, 2026."
     },
     {
      "name": "New 2Ws, 3Ws, EV2Ws, EV3Ws, Used two wheeler, Personal loan, Used Car Loan and Business Loan",
      "share_of_revenue_pct": null,
-     "note": ""
+     "note": "Product categories as stated in corporate information"
     },
     {
      "name": "Term loans",
@@ -89,12 +90,17 @@
     {
      "name": "Loan processing services",
      "share_of_revenue_pct": null,
-     "note": "Processing fees amortised on EIR basis over contractual life of loan"
+     "note": "Processing fees collected towards processing of loan, amortised on EIR basis over contractual life"
     },
     {
-     "name": "Fee income services",
+     "name": "Foreclosure charges",
      "share_of_revenue_pct": null,
-     "note": "Includes foreclosure charges and initial money deposit charges"
+     "note": "Collected from loan customers for early payment/closure of loan, recognised on realisation"
+    },
+    {
+     "name": "Initial money deposit charges",
+     "share_of_revenue_pct": null,
+     "note": "Collected from customers for document processing, non-refundable, recognised using EIR method on disbursed cases"
     },
     {
      "name": "Vehicle Loan",
@@ -124,11 +130,10 @@
     "Self-employed individuals",
     "Micro-entrepreneurs",
     "MSMEs",
-    "Underserved individuals",
-    "Rural and semi-urban markets",
+    "First-time buyers",
+    "Self-employed customers",
     "Loan customers",
-    "Dealers",
-    "Employees"
+    "Dealers"
    ],
    "geographies": [
     {
@@ -156,11 +161,23 @@
      "share_pct": null
     },
     {
-     "name": "6 states in India",
+     "name": "India (6 states, 130+ locations)",
      "share_pct": null
     },
     {
      "name": "India",
+     "share_pct": null
+    },
+    {
+     "name": "Tier II and Tier III cities",
+     "share_pct": null
+    },
+    {
+     "name": "Urban and rural markets",
+     "share_pct": null
+    },
+    {
+     "name": "Semi-urban markets",
      "share_pct": null
     }
    ],
@@ -175,38 +192,72 @@
     "Used Cars",
     "Small Business",
     "Personal Loans",
-    "Retail credit",
-    "Commercial lending",
-    "Financial inclusion",
-    "retail consumers",
-    "small businesses",
-    "Retail borrowers",
-    "Corporate borrowers"
+    "Vehicle financing",
+    "Electric mobility",
+    "Used vehicle market",
+    "Retail consumers",
+    "Small businesses",
+    "Financial services"
    ],
    "brands_or_certifications": [
     "CARE Rating: BBB+",
-    "CARE BBB+ (Positive) rating for Debt Securities",
-    "CARE BBB+ (Positive) rating for Long-term bank facilities",
+    "Manba Finance",
     "NBFC registered with RBI",
-    "Certificate of Registration (CoR) from RBI under Reserve Bank of India Act, 1934"
+    "Certificate of Registration (CoR) from RBI under Reserve Bank of India Act, 1934",
+    "RBI Registration Number: 13.00610",
+    "CIN: L65923MH1996PLC099938"
+   ],
+   "competitors_named": [
+    "Banks",
+    "NBFCs",
+    "Fintechs",
+    "Captive finance companies"
    ]
   },
   "outlook": [
    {
-    "statement": "The long-term outlook for the retail lending industry remains highly encouraging, supported by rising financial inclusion, increasing demand for mobility financing and rapid digital adoption. We will continue to deepen our presence across existing markets, expand into new geographies, strengthen our technology platform and enhance customer experience while maintaining our disciplined approach to risk management and capital allocation.",
+    "statement": "The long-term outlook for the retail lending industry remains highly encouraging, supported by rising financial inclusion, increasing demand for mobility financing and rapid digital adoption.",
     "period": "Long-term"
    },
    {
-    "statement": "The Company continued to strengthen its business through strategic partnerships, digital initiatives, and geographic expansion. The Company entered into Business Correspondent partnerships with Capital Prosperity, Fincooper, Omraj, BT Finance Private Limited, EV Finserv Private Limited and Ins-Lab Private Limited, thereby enhancing its business reach and customer access. The Company launched instant loan disbursement through Juspay, implemented Straight Through Processing (STP) for used two-wheeler loans, and integrated DigiLocker for seamless loan documentation, resulting in improved operational efficiency and customer experience. Further, the Company signed a strategic Memorandum of Understanding with TVS Motor Company to become the preferred financier for TVS three-wheeler vehicles across India. The Company also strengthened its funding profile, expanded its dealer network, achieved its highest-ever seasonal disbursement, crossed the milestone of one million customers, and continued to invest in branch expansion to support future growth.",
+    "statement": "We will continue to deepen our presence across existing markets, expand into new geographies, strengthen our technology platform and enhance customer experience while maintaining our disciplined approach to risk management and capital allocation.",
+    "period": "Future"
+   },
+   {
+    "statement": "The Company entered into Business Correspondent partnerships with Capital Small Finance Bank Limited, Fincooper, Omraj, BT Finance Private Limited, EV Finserv Private Limited and Ins-Lab Private Limited, thereby enhancing its business reach and customer access. The Company launched instant loan disbursement through Juspay, implemented Straight Through Processing (STP) for used two-wheeler loans, and integrated DigiLocker for seamless loan documentation, resulting in improved operational efficiency and customer experience. Further, the Company signed a strategic Memorandum of Understanding with TVS Motor Company to become the preferred financier for TVS three-wheeler vehicles across India. The Company also strengthened its funding profile, expanded its dealer network, achieved its highest-ever seasonal disbursement, crossed the milestone of one million customers, and continued to invest in branch expansion to support future growth.",
     "period": "FY2025-26"
    },
    {
-    "statement": "NBFC sector assets under management (AUM), excluding government-owned NBFCs, are expected to grow by 18-19%, surpassing \u20b950 lakh crore by FY2026-27",
-    "period": "FY2026-27"
+    "statement": "According to industry estimates, NBFC assets under management (AUM), excluding government-owned NBFCs, are expected to grow by 18\u201319%, surpassing \u20b950 lakh crore by FY2026\u201327.",
+    "period": "FY2026\u201327"
    },
    {
-    "statement": "India's economic outlook remains favourable, underpinned by resilient domestic consumption, sustained public capital expenditure and continued policy support",
+    "statement": "India's economic outlook remains favourable, underpinned by resilient domestic consumption, sustained public capital expenditure and continued policy support.",
     "period": "Medium term"
+   },
+   {
+    "statement": "The outlook for India's vehicle financing sector remains positive, underpinned by favourable demographics, rising vehicle ownership, digitalisation of lending and improving access to credit. AUM projected to grow at 16-17% CAGR over the next two years, reaching nearly Rs 11 trillion by March 2027.",
+    "period": "Next two years (to March 2027)"
+   },
+   {
+    "statement": "The outlook for India's three-wheeler industry remains positive, supported by expanding urbanisation, increasing last-mile connectivity requirements and rising demand for affordable mobility solutions. Continued adoption of electric three-wheelers, improving financing availability and government initiatives promoting clean mobility are expected to support long-term growth.",
+    "period": "Long-term"
+   },
+   {
+    "statement": "The industry is entering a more mature, demand-driven phase, supported by narrowing price differentials between electric and ICE vehicles, expanding charging infrastructure and growing participation from established automotive manufacturers. Traditional OEMs further strengthened their leadership during the year, collectively accounting for more than half of the electric two-wheeler market.",
+    "period": "Long-term"
+   },
+   {
+    "statement": "The outlook for India's used vehicle market remains robust, supported by rising vehicle ownership aspirations, growing financing penetration and continued formalisation of the pre-owned vehicle ecosystem. Increasing digitalisation, organised retail platforms and enhanced transparency in vehicle evaluation are expected to strengthen consumer confidence and sustain long-term growth.",
+    "period": "Long-term"
+   },
+   {
+    "statement": "The outlook for the personal loan market remains positive, supported by rising consumer spending, increasing digital penetration and greater access to formal credit. However, sustained high growth, increasing exposure to near-prime borrowers and intense competition from NBFCs and fintech lenders warrant continued focus on prudent underwriting and portfolio risk management.",
+    "period": "Long-term"
+   },
+   {
+    "statement": "The outlook for India's MSME sector remains highly positive, supported by continued policy reforms, increasing formalisation, expanding digital adoption and improving access to institutional finance. Rising entrepreneurial activity, growing participation in domestic and global value chains, and sustained government support are expected to strengthen the sector's contribution to economic growth.",
+    "period": "Long-term"
    }
   ],
   "orders_or_contracts": [
@@ -219,8 +270,12 @@
     "value_cr": null
    },
    {
-    "statement": "The Company entered into Business Correspondent partnerships with Capital Prosperity, Fincooper, Omraj, BT Finance Private Limited, EV Finserv Private Limited and Ins-Lab Private Limited.",
+    "statement": "The Company entered into Business Correspondent partnerships with Capital Small Finance Bank Limited, Fincooper, Omraj, BT Finance Private Limited, EV Finserv Private Limited and Ins-Lab Private Limited.",
     "value_cr": null
+   },
+   {
+    "statement": "Allotment of Non-Convertible Debentures (NCDs) on private placement basis",
+    "value_cr": 365.0
    }
   ],
   "borrowings": [
@@ -230,59 +285,94 @@
     "note": "Raised Rs 1,265 crore through a diversified funding mix during the year"
    },
    {
-    "lender_or_type": "Non-Convertible Debentures",
-    "amount_cr": null,
-    "note": "CARE BBB+ (Positive)"
+    "lender_or_type": "Total Borrowings",
+    "amount_cr": 1548.7,
+    "note": "Borrowings: Rs 1,54,870 lakhs as per Financial Summary"
    },
    {
-    "lender_or_type": "Long-term bank facilities",
+    "lender_or_type": "Non-Convertible Debentures",
     "amount_cr": null,
-    "note": "CARE BBB+ (Positive)"
+    "note": ""
    },
    {
     "lender_or_type": "Banks and Financial Institutions",
-    "amount_cr": 1548.7,
-    "note": "Aggregate debt outstanding as on March 31, 2026"
+    "amount_cr": null,
+    "note": ""
    },
    {
-    "lender_or_type": "Bank Loans",
+    "lender_or_type": "Securitisation Borrowings (PTC)",
     "amount_cr": null,
-    "note": "Mentioned as one of the forms of debt in ALM committee terms of reference"
+    "note": ""
    },
    {
-    "lender_or_type": "Commercial Paper",
-    "amount_cr": null,
-    "note": "Mentioned as one of the forms of debt in ALM committee terms of reference"
+    "lender_or_type": "Non-Convertible Debentures (NCDs)",
+    "amount_cr": 365.0,
+    "note": "Allotted on private placement basis in multiple tranches during FY2025-26, all listed."
    },
    {
-    "lender_or_type": "Non-Convertible Debentures",
+    "lender_or_type": "Banks and financial institutions",
     "amount_cr": null,
-    "note": "Listed on BSE debt market segment with multiple ISINs"
+    "note": "Diversified funding base through established relationships with banks and financial institutions."
    },
    {
-    "lender_or_type": "Banks",
+    "lender_or_type": "Banks (working capital limits)",
+    "amount_cr": 5,
+    "note": "Sanctioned working capital limits in excess of Rs. 5 crores on basis of security of loans (assets)"
+   },
+   {
+    "lender_or_type": "Term loans",
     "amount_cr": null,
-    "note": "Working capital limits in excess of Rs. 5 crores sanctioned on basis of security of loans (assets); quarterly returns/statements filed with banks had differences compared to books of account, not material in nature"
+    "note": "Term loans availed during the year were applied for the purposes for which they were obtained"
    },
    {
     "lender_or_type": "Debt securities",
     "amount_cr": 482.88,
-    "note": "As at 31 March 2026"
+    "note": "As at 31 March 2026 (Rs. 48,287.93 lakhs)"
    },
    {
     "lender_or_type": "Borrowings (other than debt securities)",
     "amount_cr": 1065.82,
-    "note": "As at 31 March 2026"
+    "note": "As at 31 March 2026 (Rs. 1,06,581.82 lakhs)"
    },
    {
     "lender_or_type": "Lease liabilities",
     "amount_cr": 6.9,
-    "note": "As at 31 March 2026"
+    "note": "As at 31 March 2026 (Rs. 690.44 lakhs)"
    },
    {
-    "lender_or_type": "Lease liabilities",
-    "amount_cr": 7.2764,
-    "note": "Right of use assets of Rs 549.10 lakhs and lease liabilities as at 31 March 2026"
+    "lender_or_type": "Secured Non convertible debenture",
+    "amount_cr": 454.422,
+    "note": "Face value INR 1.00 lakh per debenture; Interest rates 10.65% to 13.25%; Secured by exclusive charge over book debts equivalent to 110% of loan and interest amount."
+   },
+   {
+    "lender_or_type": "Unsecured Non convertible debenture",
+    "amount_cr": 29.91,
+    "note": "Face value INR 1.00 lakh per debenture; Interest rates 11.00% to 11.50%; Not Applicable security."
+   },
+   {
+    "lender_or_type": "Term loans from banks (Secured)",
+    "amount_cr": 556.5953,
+    "note": "Secured by hypothecation of standard loan receivables; Interest range 8%-13.50%; Includes PTC transactions."
+   },
+   {
+    "lender_or_type": "Term loans from financial institutions (Secured)",
+    "amount_cr": 510.6452,
+    "note": "Secured by hypothecation of standard loan receivables; Interest range 8%-13.50%; Includes PTC transactions."
+   },
+   {
+    "lender_or_type": "Car loan from bank (Secured)",
+    "amount_cr": 2.0437,
+    "note": "Interest rate 8.85%; Monthly repayment up to 5 years."
+   },
+   {
+    "lender_or_type": "Loan repayable on demand from bank (Secured)",
+    "amount_cr": 43.8344,
+    "note": "Interest range 10%-13%; On demand up to 5 years."
+   },
+   {
+    "lender_or_type": "Unamortised processing fees",
+    "amount_cr": -3.466,
+    "note": "Adjustment to borrowings."
    },
    {
     "lender_or_type": "PTC INDIA FINANCIAL SERVICES LIMITED",
@@ -372,149 +462,149 @@
    {
     "lender_or_type": "IDBI TRUSTEESHIP SERVICES LIMITED",
     "amount_cr": 20.0,
-    "note": "Satisfaction of charge for loan facility aggregating to Rs 20.00 Cr as per satisfaction letter dated 10-07-2023"
+    "note": "Satisfaction of charge for loan facility aggregating to Rs 20.00 Cr as per satisfaction letter dated 10-07-2023, filing form CHG-4 - No Delay"
    },
    {
     "lender_or_type": "CHOLAMANDALAM INVESTMENT AND FINANCE COMPANY LIMITED",
     "amount_cr": 4.21,
-    "note": "Satisfaction of charge for loan facility aggregating to Rs 4.21 Cr as per satisfaction letter dated 18/07/2024"
+    "note": "Satisfaction of charge for loan facility aggregating to Rs 4.21 Cr as per satisfaction letter dated 18/07/2024, filing form CHG-4 - No Delay"
    },
    {
     "lender_or_type": "UTKARSH SMALL FINANCE BANK LIMITED",
     "amount_cr": 25.0,
-    "note": "Satisfaction of charge for loan facility aggregating to Rs 25.00 Cr as per satisfaction letter dated 25-08-2023"
+    "note": "Satisfaction of charge for loan facility aggregating to Rs 25.00 Cr as per satisfaction letter dated 25-08-2023, filing form CHG-4 - No Delay"
    },
    {
     "lender_or_type": "CATALYST TRUSTEESHIP LIMITED",
     "amount_cr": 1.34,
-    "note": "Satisfaction of charge for loan facility aggregating to Rs 1.34 Cr as per satisfaction letter dated 18/07/2024"
+    "note": "Satisfaction of charge for loan facility aggregating to Rs 1.34 Cr as per satisfaction letter dated 18/07/2024, filing form CHG-4 - No Delay"
    },
    {
     "lender_or_type": "IDFC FIRST BANK LIMITED",
     "amount_cr": 30.0,
-    "note": "Satisfaction of charge for loan facility aggregating to Rs 30.00 Cr as per satisfaction letter dated 12-10-2023"
+    "note": "Satisfaction of charge for loan facility aggregating to Rs 30.00 Cr as per satisfaction letter dated 12-10-2023, filing form CHG-4 - No Delay"
    },
    {
     "lender_or_type": "CAPITAL SMALL FINANCE BANK LIMITED",
     "amount_cr": 10.0,
-    "note": "Satisfaction of charge for loan facility aggregating to Rs 10.00 Cr as per satisfaction letter dated 05/08/2024"
+    "note": "Satisfaction of charge for loan facility aggregating to Rs 10.00 Cr as per satisfaction letter dated 05/08/2024, filing form CHG-4 - No Delay"
    },
    {
     "lender_or_type": "JANA SMALL FINANCE BANK LIMITED",
     "amount_cr": 25.0,
-    "note": "Satisfaction of charge for loan facility aggregating to Rs 25.00 Cr as per satisfaction letter dated 19-04-2023"
+    "note": "Satisfaction of charge for loan facility aggregating to Rs 25.00 Cr as per satisfaction letter dated 19-04-2023, filing form CHG-4 - No Delay"
    },
    {
     "lender_or_type": "NORTHERN ARC CAPITAL LIMITED",
     "amount_cr": 10.0,
-    "note": "Satisfaction of charge for loan facility aggregating to Rs 10.00 Cr as per satisfaction letter dated 08/08/2024"
+    "note": "Satisfaction of charge for loan facility aggregating to Rs 10.00 Cr as per satisfaction letter dated 08/08/2024, filing form CHG-4 - No Delay"
    },
    {
     "lender_or_type": "HINDUJA LEYLAND FINANCE LIMITED",
     "amount_cr": 15.0,
-    "note": "Satisfaction of charge for loan facility aggregating to Rs 15.00 Cr as per satisfaction letter dated 17-10-2023"
+    "note": "Satisfaction of charge for loan facility aggregating to Rs 15.00 Cr as per satisfaction letter dated 17-10-2023, filing form CHG-4 - No Delay"
    },
    {
     "lender_or_type": "A. K. CAPITAL FINANCE LIMITED",
     "amount_cr": 15.0,
-    "note": "Satisfaction of charge for loan facility aggregating to Rs 15.00 Cr as per satisfaction letter dated 23/08/2024"
+    "note": "Satisfaction of charge for loan facility aggregating to Rs 15.00 Cr as per satisfaction letter dated 23/08/2024, filing form CHG-4 - No Delay"
    },
    {
     "lender_or_type": "IDBI TRUSTEESHIP SERVICES LIMITED",
     "amount_cr": 10.0,
-    "note": "Satisfaction of charge for loan facility aggregating to Rs 10.00 Cr as per satisfaction letter dated 25-08-2023"
+    "note": "Satisfaction of charge for loan facility aggregating to Rs 10.00 Cr as per satisfaction letter dated 25-08-2023, filing form CHG-4 - No Delay"
    },
    {
     "lender_or_type": "UTKARSH SMALL FINANCE BANK LIMITED",
     "amount_cr": 12.0,
-    "note": "Satisfaction of charge for loan facility aggregating to Rs 12.00 Cr as per satisfaction letter dated 26/09/2024"
+    "note": "Satisfaction of charge for loan facility aggregating to Rs 12.00 Cr as per satisfaction letter dated 26/09/2024, filing form CHG-4 - No Delay"
    },
    {
     "lender_or_type": "NORTHERN ARC CAPITAL LIMITED",
     "amount_cr": 10.0,
-    "note": "Satisfaction of charge for loan facility aggregating to Rs 10.00 Cr as per satisfaction letter dated 13-09-2023"
+    "note": "Satisfaction of charge for loan facility aggregating to Rs 10.00 Cr as per satisfaction letter dated 13-09-2023, filing form CHG-4 - No Delay"
    },
    {
     "lender_or_type": "KOTAK MAHINDRA BANK LIMITED",
     "amount_cr": 20.0,
-    "note": "Satisfaction of charge for loan facility aggregating to Rs 20.00 Cr as per satisfaction letter dated 04/10/2024"
+    "note": "Satisfaction of charge for loan facility aggregating to Rs 20.00 Cr as per satisfaction letter dated 04/10/2024, filing form CHG-4 - No Delay"
    },
    {
     "lender_or_type": "MAGMA FINCORP LIMITED",
     "amount_cr": 15.0,
-    "note": "Satisfaction of charge for loan facility aggregating to Rs 15.00 Cr as per satisfaction letter dated 12-07-2023"
+    "note": "Satisfaction of charge for loan facility aggregating to Rs 15.00 Cr as per satisfaction letter dated 12-07-2023, filing form CHG-4 - No Delay"
    },
    {
     "lender_or_type": "MUTHOOT FINANCE LIMITED",
     "amount_cr": 10.0,
-    "note": "Satisfaction of charge for loan facility aggregating to Rs 10.00 Cr as per satisfaction letter dated 05/10/2024"
+    "note": "Satisfaction of charge for loan facility aggregating to Rs 10.00 Cr as per satisfaction letter dated 05/10/2024, filing form CHG-4 - No Delay"
    },
    {
     "lender_or_type": "SUNDARAM FINANCE LIMITED",
     "amount_cr": 10.0,
-    "note": "Satisfaction of charge for loan facility aggregating to Rs 10.00 Cr as per satisfaction letter dated 08-05-2023"
+    "note": "Satisfaction of charge for loan facility aggregating to Rs 10.00 Cr as per satisfaction letter dated 08-05-2023, filing form CHG-4 - No Delay"
    },
    {
     "lender_or_type": "MUTHOOT MONEY LIMITED",
     "amount_cr": 7.0,
-    "note": "Satisfaction of charge for loan facility aggregating to Rs 7.00 Cr as per satisfaction letter dated 05/10/2024"
+    "note": "Satisfaction of charge for loan facility aggregating to Rs 7.00 Cr as per satisfaction letter dated 05/10/2024, filing form CHG-4 - No Delay"
    },
    {
     "lender_or_type": "AMBIT FINVEST PRIVATE LIMITED",
     "amount_cr": 5.0,
-    "note": "Satisfaction of charge for loan facility aggregating to Rs 5 Cr as per satisfaction letter dated 22-03-2024"
+    "note": "Satisfaction of charge for loan facility aggregating to Rs 5 Cr as per satisfaction letter dated 22-03-2024, filing form CHG-4 - No Delay"
    },
    {
     "lender_or_type": "CATALYST TRUSTEESHIP LIMITED",
     "amount_cr": 2.49,
-    "note": "Satisfaction of charge for loan facility aggregating to Rs 2.49 Cr as per satisfaction letter dated 06/11/2024"
+    "note": "Satisfaction of charge for loan facility aggregating to Rs 2.49 Cr as per satisfaction letter dated 06/11/2024, filing form CHG-4 - No Delay"
    },
    {
     "lender_or_type": "NORTHERN ARC CAPITAL LIMITED",
     "amount_cr": 20.0,
-    "note": "Satisfaction of charge for loan facility aggregating to Rs 20.00 Cr as per satisfaction letter dated 07-02-2024"
+    "note": "Satisfaction of charge for loan facility aggregating to Rs 20.00 Cr as per satisfaction letter dated 07-02-2024, filing form CHG-4 - No Delay"
    },
    {
     "lender_or_type": "INCRED FINANCIAL SERVICES LIMITED",
     "amount_cr": 6.5,
-    "note": "Satisfaction of charge for loan facility aggregating to Rs 6.50 Cr as per satisfaction letter dated 07/11/2024"
+    "note": "Satisfaction of charge for loan facility aggregating to Rs 6.50 Cr as per satisfaction letter dated 07/11/2024, filing form CHG-4 - No Delay"
    },
    {
     "lender_or_type": "CATALYST TRUSTEESHIP LIMITED",
     "amount_cr": 2.07,
-    "note": "Satisfaction of charge for loan facility aggregating to Rs 2.07 Cr as per satisfaction letter dated 26/11/2024"
+    "note": "Satisfaction of charge for loan facility aggregating to Rs 2.07 Cr as per satisfaction letter dated 26/11/2024, filing form CHG-4 - No Delay"
    },
    {
     "lender_or_type": "MUTHOOT FINANCE LIMITED",
     "amount_cr": 5.0,
-    "note": "Satisfaction of charge for loan facility aggregating to Rs 5.00 Cr as per satisfaction letter dated 21/12/2024"
+    "note": "Satisfaction of charge for loan facility aggregating to Rs 5.00 Cr as per satisfaction letter dated 21/12/2024, filing form CHG-4 - No Delay"
    },
    {
     "lender_or_type": "CATALYST TRUSTEESHIP LIMITED",
     "amount_cr": 1.3,
-    "note": "Satisfaction of charge for loan facility aggregating to Rs 1.30 Cr as per satisfaction letter dated 26/12/2024"
+    "note": "Satisfaction of charge for loan facility aggregating to Rs 1.30 Cr as per satisfaction letter dated 26/12/2024, filing form CHG-4 - No Delay"
    },
    {
     "lender_or_type": "CATALYST TRUSTEESHIP LIMITED",
     "amount_cr": 1.83,
-    "note": "Satisfaction of charge for loan facility aggregating to Rs 1.83 Cr as per satisfaction letter dated 31/12/2024"
+    "note": "Satisfaction of charge for loan facility aggregating to Rs 1.83 Cr as per satisfaction letter dated 31/12/2024, filing form CHG-4 - No Delay"
    },
    {
     "lender_or_type": "MUTHOOT MONEY LIMITED",
     "amount_cr": 8.0,
-    "note": "Satisfaction of charge for loan facility aggregating to Rs 8.00 Cr as per satisfaction letter dated 06/01/2025"
+    "note": "Satisfaction of charge for loan facility aggregating to Rs 8.00 Cr as per satisfaction letter dated 06/01/2025, filing form CHG-4 - No Delay"
    }
   ],
   "auditor": {
    "name": "M/s KRSHNA & Associates, Chartered Accountants (ICAI Firm Registration Number: 122950W)",
    "opinion": "unmodified",
    "qualifications_or_emphasis": [
-    "Compliance is neither an assurance as to future viability nor efficiency of management",
-    "Certificate issued solely for complying with Regulations",
+    "Compliance certificate is neither an assurance as to the future viability of the Company nor of the efficiency or effectiveness with which the Management has conducted the affairs of the Company.",
+    "Form ADT-1 in relation to appointment of the Statutory Auditor was filed under the category of 'Casual Vacancy'. Due to an inadvertent procedural error in the said filing, the tenure of appointment was incorrectly reflected, which resulted in technical limitations in filing a subsequent Form ADT-1 pursuant to shareholders' approval obtained at the Annual General Meeting. The aforesaid issue was procedural/technical in nature and did not affect the validity of appointment of the Statutory Auditor.",
     "Emphasis of Matter: Note 40 - Expected credit loss on loans, reconciliation of loss allowance provisions and reconciliation of gross carrying amount",
     "Emphasis of Matter: Note 41 - Fair values of financial assets and financial liabilities",
     "Emphasis of Matter: Note 44 - Maturity analysis of assets and liabilities",
-    "Audit trail (edit log) facility not enabled at database level for payroll software"
+    "Audit trail (edit log) facility not enabled at database level for payroll accounting software"
    ],
    "key_audit_matters": [
     "Allowances for expected credit losses (ECL) as on 31st March 2026: Loan assets measured at amortised cost aggregated INR 1,58,332.11 lakhs (79.99% of total assets); significant judgement in classification and measurement; ECL involves high estimation uncertainty",
@@ -524,15 +614,21 @@
   "governance": {
    "director_changes": [
     "Ms. Nikita Shah, Executive Director shall retire by rotation and being eligible, offers her candidature for reappointment as per the provisions of the Act, at the ensuing Annual General Meeting of the Company",
-    "Mr. Nallepilly Ramaswami Parameswaran appointed as Independent Director w.e.f. 17/12/2024",
-    "Mr. Sujay Shantilal Jagani appointed as Independent Director w.e.f. 18/02/2025",
-    "Mrs. Neelam Tater regularised as Independent Director",
-    "Mr. K. Pranav Rao resigned as Chief Technology Officer w.e.f. 31st October 2025",
-    "Mr. Raj Yadav appointed as Chief Technology Officer w.e.f. 30th March 2026",
+    "Appointment of Mr. Nallepilly Ramaswami Parameswaran (DIN: 00820931) as an Independent Director of the Company (15-03-2025)",
+    "Appointment of Mr. Sujay Shantilal Jagani (DIN: 07257603) as an Independent director of the Company (15-03-2025)",
+    "Regularisation of Mrs. Neelam Tater as Independent Director (09-02-2024)",
+    "Appointment of Mrs. Nikita Manish Shah (DIN: 00171306) as Whole-time Director (09-02-2024)",
+    "Re-designation of Mr. Monil Manish Shah (DIN: 07054772) as Whole-time Director of the Company (09-02-2024)",
+    "Appointment of Mr. Jay Kushal Mota (DIN: 03105256) as Whole-time Director (09-02-2024)",
+    "Re-appointment of Mr. Manish Kiritkumar Shah (DIN: 00979854) as Managing Director (09-02-2024)",
+    "Re-appointment of Mr. Abhinav Sharma (DIN: 07641980) as an Independent Director for a second term of five years (28th AGM, 09-09-2024)",
+    "Mr. K. Pranav Rao resigned as Chief Technology Officer w.e.f. 31st October, 2025",
+    "Mr. Raj Yadav inducted as Chief Technology Officer and member of IT Strategy Committee w.e.f. March 30, 2026",
+    "The changes in the Composition of the Board of Directors that took place during the period under review were carried out in compliance with the provisions of the Act.",
     "Ms. Nikita Shah (DIN: 00171306) retires by rotation and being eligible, offers her candidature for re-appointment",
     "Mrs. Nikita Shah (DIN: 00171306), Executive Director, proposed for retirement by rotation and re-appointment at the 30th AGM"
    ],
-   "auditor_change": "M/s KRSHNA and Associates, Chartered Accountants (ICAI Firm Registration Number: 122950W) as the Statutory Auditors of the Company for a term of 3 (three) years, i.e., from the conclusion of Twenty Ninth AGM till the conclusion of the Thirty Second AGM.",
+   "auditor_change": "M/s KRSHNA and Associates, Chartered Accountants (ICAI Firm Registration Number: 122950W) appointed as the Statutory Auditors of the Company for a term of 3 (three) years, i.e., from the conclusion of Twenty Ninth AGM till the conclusion of the Thirty Second AGM.",
    "top_shareholders": [
     {
      "name": "Mr. Manish K. Shah",
@@ -553,6 +649,42 @@
     {
      "name": "Public",
      "pct": 25.03
+    },
+    {
+     "name": "Manba Investments and Securities Private Limited",
+     "pct": 27.68
+    },
+    {
+     "name": "Manish K Shah",
+     "pct": 13.06
+    },
+    {
+     "name": "Nikita M Shah",
+     "pct": 9.96
+    },
+    {
+     "name": "Manba Infotech LLP",
+     "pct": 7.17
+    },
+    {
+     "name": "Avalon Advisory And Consultant Services Private Limited",
+     "pct": 4.97
+    },
+    {
+     "name": "Manish Kirit Shah (HUF)",
+     "pct": 4.41
+    },
+    {
+     "name": "Manba Fincorp Pvt Ltd",
+     "pct": 4.16
+    },
+    {
+     "name": "Monil M Shah",
+     "pct": 3.57
+    },
+    {
+     "name": "Mansi Hardik Shah",
+     "pct": 0.01
     }
    ],
    "promoter_holding_pct": 74.97
@@ -637,36 +769,64 @@
      "role": "Company Secretary & Compliance Officer"
     },
     {
-     "name": "Mrs. Pankaja Raghavan Renoy",
+     "name": "Pankaja Raghavan Renoy",
      "role": "Senior Vice President \u2013 Sales & Collection"
     },
     {
-     "name": "Mrs. Jyoti Samir Parab",
+     "name": "Jyoti Samir Parab",
      "role": "Vice President \u2013 Personal Loans"
     },
     {
-     "name": "Mr. Raj Yadav",
+     "name": "Raj Yadav",
      "role": "Chief Technology Officer"
     },
     {
-     "name": "Ms. Mamta Shantaram Telange",
+     "name": "Mamta Shantaram Telange",
      "role": "Chief Information Officer"
     },
     {
-     "name": "Mrs. Nikita Viral Joshi",
+     "name": "Nikita Viral Joshi",
      "role": "Associate Vice President \u2013 Collections"
     },
     {
-     "name": "Mr. Sampatraj Dinesh Lalan",
+     "name": "Sampatraj Dinesh Lalan",
      "role": "Associate Vice President \u2013 Credit"
     },
     {
-     "name": "Mrs. Neha Chetan Karvir",
+     "name": "Neha Chetan Karvir",
      "role": "Senior Manager \u2013 Human Resource"
     },
     {
-     "name": "Mr. Abhay Ashok Shah",
+     "name": "Abhay Ashok Shah",
      "role": "Senior Manager \u2013 Finance"
+    },
+    {
+     "name": "Mrs. Nikita M. Shah",
+     "role": "Director"
+    },
+    {
+     "name": "Mr. Monil M. Shah",
+     "role": "Director"
+    },
+    {
+     "name": "Mr. Jay K. Mota",
+     "role": "Director"
+    },
+    {
+     "name": "Mr. Abhinav Sharma",
+     "role": "Director (CSR Committee Member)"
+    },
+    {
+     "name": "Mr. Nallepilly Ramaswami Parameswaran",
+     "role": "Director (CSR Committee Member)"
+    },
+    {
+     "name": "Chief Financial Officer",
+     "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Company Secretary and Compliance Officer",
+     "role": "Company Secretary and Compliance Officer"
     },
     {
      "name": "Manish Shah",
@@ -677,16 +837,24 @@
      "role": "Director"
     },
     {
+     "name": "Manish K. Shah",
+     "role": "Managing Director (DIN: 00979854)"
+    },
+    {
      "name": "Monil M. Shah",
-     "role": "Director"
+     "role": "Director (DIN: 07054772)"
     },
     {
      "name": "Jay K. Mota",
-     "role": "Director & CFO"
+     "role": "Director & CFO (DIN: 03105256)"
     },
     {
      "name": "Bhavisha A. Jain",
      "role": "Company Secretary"
+    },
+    {
+     "name": "Nallepilly Parameshwaran",
+     "role": "Independent Director"
     },
     {
      "name": "Manish K Shah",
@@ -713,6 +881,14 @@
      "role": "Partner"
     },
     {
+     "name": "Monil M. Shah",
+     "role": "Director"
+    },
+    {
+     "name": "Jay K. Mota",
+     "role": "Director & CFO"
+    },
+    {
      "name": "Mrs. Nikita Shah",
      "role": "Executive Director (Whole-time Director)"
     }
@@ -723,23 +899,45 @@
    "Annual Report for FY 2025-26 available at https://www.manbafinance.com/investor-financials",
    "Registrar and Share Transfer Agent: MUFG Intime India Private Limited (Formerly Link Intime India Private Limited)",
    "Board declared interim dividend of 7.5% and recommended final dividend of 2.5% subject to shareholders' approval",
-   "Company operates 130 branches and 1,596 dealer partners across six states",
-   "Digital lending platform enables over 60% of loans sanctioned within one minute and 92% within a day",
-   "CSR spend of Rs 75 lakh for educational infrastructure including library construction in Mulund",
+   "Company operates across 130 branches and 1,596 dealer partners",
+   "Digital platform enables over 60% of loans sanctioned within one minute and 92% within a day",
+   "CSR spend of Rs 75 lakh for educational infrastructure including library construction",
    "Capital Adequacy Ratio (CRAR) of 24.46%",
    "Gross NPA 3.33%, Net NPA 2.46%",
    "Return on Equity 11.65%, Return on Assets 2.63%",
    "Net Interest Margin 13.63%, Portfolio Yield 22.85%, Average Borrowing Cost 10.64%",
    "The Company is a Non-Banking Financial Company registered with Reserve Bank of India, bearing reference number 13.00610 dated April 07, 1998.",
    "Capital Adequacy Ratio (CRAR) as on March 31, 2026 stood at 24.46%.",
-   "During the financial year 2025-26, the Company has spent an amount of Rs 75.00 Lakhs towards CSR activities.",
-   "The Company has complied with the Secretarial Standards i.e. SS-1 and SS-2, relating to 'Meetings of the Board of Directors' and 'General Meetings', respectively issued by the Institute of Company Secretaries of India.",
-   "The Company has adopted a comprehensive Compensation Policy pursuant to the requirements prescribed under the Reserve Bank of India (Non-Banking Financial Companies \u2013 Governance) Directions, 2025.",
-   "The Secretarial Audit Report does not contain any qualification, reservation, adverse remark or disclaimer. The Report contains an observation regarding the filing of e-Form ADT-1 under the category of 'Casual Vacancy' due to an inadvertent procedural error, which resulted in technical limitations in filing a subsequent e-Form ADT-1 pursuant to the shareholders' approval obtained at the Annual General Meeting.",
-   "There were no frauds reported by the Auditors of the Company under Section 143(12) of the Act to the Audit Committee.",
-   "During the year under review, the Company has not received any whistle blower complaint.",
-   "There are no significant and material orders passed by the regulators or courts or tribunals that would impact the going concern status of the Company and its future operations.",
-   "Company categorized as NBFC-ML under RBI Scale Based Regulation Directions, 2025",
+   "Aggregate debt outstanding as on March 31, 2026 was Rs 1,548.70 Crore.",
+   "Net borrowings increased by Rs 326.62 Crore during FY2025-26.",
+   "The Company transferred Rs 907.13 lakhs to Reserve Fund under Section 45-IC of RBI Act, 1934.",
+   "The Company spent Rs 75.00 Lakhs towards CSR activities in FY2025-26.",
+   "The Company has complied with Secretarial Standards SS-1 and SS-2.",
+   "The Company has adopted a comprehensive Compensation Policy as per RBI (NBFC Governance) Directions, 2025.",
+   "The Company has established a vigil mechanism/Whistle Blower Policy for Directors and Employees.",
+   "The Company has no Subsidiary, Joint Venture or Associate Companies, but is an Associate Company of Manba Investments and Securities Private Limited.",
+   "The Company is not required to maintain cost records under Section 148(1) of the Companies Act, 2013.",
+   "The Company has not accepted any deposits from the public during the year under review.",
+   "No frauds were reported by the Auditors under Section 143(12) of the Act.",
+   "No significant and material orders passed by regulators/courts/tribunals impacting going concern status.",
+   "No material changes and commitments affecting financial position between end of financial year and date of report.",
+   "The Company has complied with the 'fit and proper' criteria as prescribed under RBI (NBFC Governance) Directions, 2025.",
+   "All Directors have affirmed compliance with the Code of Conduct for Board and Senior Management for FY2025-26.",
+   "The Company has adopted a Policy on Related Party Transactions available on its website.",
+   "The Company has adopted a Dividend Distribution Policy in line with SEBI Listing Regulations and RBI regulations.",
+   "The Company has adopted a Corporate Social Responsibility Policy focused on promoting education and empowering individuals, particularly children, youth and underprivileged sections of society.",
+   "The Company has adopted a Policy on 'Fit & Proper' Person Criteria for appointment of Directors and Senior Management Personnel.",
+   "The Company has adopted a Remuneration Policy for Directors, SMP, KMP and other employees.",
+   "The Company has adopted a Board-approved Compensation Policy as per RBI Directions.",
+   "The Company has adopted a Whistle Blower Policy/Vigil Mechanism.",
+   "The Company has adopted a Risk Management Framework to identify, assess, mitigate and monitor various risks.",
+   "The Company has adopted an Internal Control System commensurate with size, scale and complexity of operations.",
+   "The Company has adopted a Familiarisation Programme for Independent Directors.",
+   "The Company has adopted a Board Evaluation process.",
+   "The Company has adopted a Director KYC process as per MCA requirements.",
+   "The Company has adopted a Policy on Appointment of Directors and Senior Management Personnel.",
+   "The Company has adopted a Corporate Governance Code available on its website.",
+   "Company categorized as NBFC-ML under RBI Master Directions dated November 28, 2025",
    "Board met 9 times during FY 2025-26",
    "Audit Committee met 10 times during FY 2025-26",
    "Nomination and Remuneration Committee met 4 times during FY 2025-26",
@@ -747,38 +945,16 @@
    "Risk Management Committee met 3 times during FY 2025-26 (one adjourned)",
    "Zero sexual harassment complaints received during FY 2025-26",
    "5 shareholder complaints received and resolved during FY 2025-26",
-   "No material changes affecting financial position between year-end and report date",
-   "No instances of one-time settlement valuation or loan valuation differences",
-   "Conservation of energy and technology absorption not applicable (non-manufacturing)",
-   "Foreign exchange earnings/outgo disclosed separately in financial statements",
-   "Compliance with Maternity Benefit Act, 1961 confirmed",
-   "POSH policy available at https://www.manbafinance.com/",
-   "Familiarisation programme for Independent Directors available at company website",
-   "Corporate Governance Code accessible at https://www.manbafinance.com/policies/",
-   "Company listed on BSE (Scrip Code: 544262) and NSE (Symbol: MANBA)",
-   "ISIN: INE939X01013",
-   "Non-convertible debentures listed on BSE debt market segment with multiple ISINs",
-   "Registrar and Share Transfer Agent: MUFG Intime India Private Limited",
-   "Debenture Trustees: Vardhman Trusteeship Private Limited and SBICAP Trustee Company Limited",
-   "Corporate Identification Number: L65923MH1996PLC099938",
-   "30th AGM scheduled for September 26, 2026 at 01:00 PM through VC/OAVM",
-   "Dividend payment date on or after September 27, 2026 subject to shareholder approval",
-   "All shares held in dematerialisation form as on 31st March 2026",
-   "No commodity price risk or hedging activities",
-   "No shares in demat suspense account/unclaimed suspense account as on 31st March 2026",
-   "Certificate received from Practicing Company Secretary on Non-Disqualification of Directors - none debarred/disqualified",
-   "Code of Conduct compliance affirmed by all Directors and senior management for FY2025-26",
-   "CSR spent for FY 2026: Rs 75.00 lakhs (Education project in Mulund, Maharashtra)",
-   "Two percent of average net profit as per Section 135(5): Rs 73.1808 lakhs",
-   "Excess amount spent for FY 2026: Rs 1.8192 lakhs",
-   "Amount available for set off in succeeding financial years: Rs 2.4292 lakhs",
-   "Loan assets: Stage 3 (credit impaired) INR 5,699.77 lakhs; Stage 2 (significant increase in credit risk) INR 5,446.17 lakhs; Stage 1 INR 1,47,186.15 lakhs as at March 31, 2026",
-   "Total amount overdue for more than 90 days as at March 31, 2026: INR 5,699.77 lakhs",
-   "Company has not incurred cash losses in FY 2026 or immediately preceding financial year",
-   "No material fraud noticed or reported during the year",
-   "No whistle-blower complaints received during the year",
-   "No resignation of statutory auditor during the year",
-   "Company is not a Core Investment Company (CIC) and no CIC within the Group"
+   "No material changes affecting financial position between end of financial year and date of report",
+   "No instances of one-time settlement valuation or loan valuation from banks/financial institutions",
+   "Conservation of energy and technology absorption not applicable as company does not carry manufacturing activities",
+   "Foreign exchange earnings and outgo appear as separate item in notes to financial statements",
+   "Independent Directors meeting held on February 20, 2026 and March 30, 2026",
+   "Board evaluation found satisfactory by Independent Directors",
+   "All Independent Directors confirmed independence criteria and registration in Independent Directors' Databank",
+   "Directors Mr. Manish Shah, Mrs. Nikita Shah & Mr. Monil Shah are related to each other",
+   "Ms. Neelam Tater holds directorship in Pacific Industries Limited, Akme Fintrade (India) Limited, and Esprit Stones Limited as Non-Executive Independent Director",
+   "30th Annual General Meeting scheduled for Saturday, September 26, 2026 at 01.00 P.M. through VC/OAVM"
   ],
   "risks": [
    "credit risk",
@@ -790,27 +966,42 @@
    "reputational risk",
    "strategic risk",
    "operational risk",
-   "Global geopolitical developments and trade uncertainties",
-   "Commodity market disruptions",
-   "Financial market volatility",
-   "Evolving macroeconomic conditions",
+   "Global geopolitical developments and trade uncertainties remain key risks",
+   "Geopolitical conflicts, trade fragmentation, commodity market disruptions and financial market volatility",
+   "Persistent uncertainty in global outlook",
+   "Credit risk: Risk of financial loss arising from a customer's or counterparty's inability to meet contractual obligations.",
+   "Liquidity risk: Risk of being unable to meet financial obligations as they fall due.",
+   "Market risk: Risk arising from changes in market conditions affecting business performance and financial outcomes.",
+   "Interest rate risk: Risk of adverse impact on earnings due to fluctuations in market interest rates.",
+   "Operational risk: Risk of losses arising from process failures, system disruptions, human error or external events.",
+   "Intensifying competition from banks, NBFCs, fintechs and captive finance companies.",
+   "Evolving regulatory framework governing the NBFC sector.",
+   "Macroeconomic volatility, including inflation, interest rate fluctuations and slower economic growth.",
+   "Potential asset quality pressures arising from adverse economic conditions.",
+   "Rapid technological advancements requiring continuous investment in digital capabilities and innovation.",
+   "Business operations remain concentrated in select geographies, limiting regional diversification.",
+   "Smaller scale relative to leading banks and large NBFCs.",
+   "Customer acquisition remains significantly dependent on dealer and channel partner networks.",
+   "Exposure to economically sensitive borrower segments, including MSMEs and self-employed customers.",
    "High estimation uncertainty in Expected Credit Losses (ECL) on loan assets measured at amortised cost",
-   "Dependence on IT systems for processing significant number of daily transactions across multiple discrete IT systems",
+   "Significant judgement in classifying loan assets and applying measurement principles",
+   "Dependence on IT systems for processing significant number of daily transactions",
    "Risk of potential fraud or errors due to changes to applications and underlying data in IT systems",
-   "Audit trail (edit log) facility not enabled at database level for payroll software",
-   "impairment of financial assets",
-   "significant increase in credit risk",
-   "estimation of expected credit losses",
-   "defined benefit obligation assumptions",
-   "deferred tax asset recognition",
-   "provisions and contingent liabilities",
+   "Audit trail (edit log) feature not enabled at database level for payroll accounting software",
+   "Inherent limitations of internal financial controls including possibility of collusion or improper management override of controls",
+   "Material misstatements due to error or fraud may occur and not be detected",
+   "Projections of internal financial controls to future periods subject to risk of becoming inadequate due to changes in conditions or deterioration in compliance",
    "Credit risk on loan assets",
    "Interest rate risk",
    "Liquidity risk",
    "Operational risk",
-   "Regulatory and compliance risk",
-   "Credit risk",
-   "Market risk (interest rate risk, foreign currency risk, equity price risk, commodity risk)"
+   "The defined benefit plans expose the Company to risks such as actuarial risk, liquidity risk, market risk, legislative risk.",
+   "Credit risk: The Company recognises a financial asset to be credit impaired and in stage 3 by considering relevant objective evidence, primarily whether contractual payments of principal and/or interest are past due for more than 90 days or the loan is otherwise considered to be in default.",
+   "Significant increase in credit risk (stage 2): An assessment of whether credit risk has increased significantly since initial recognition is performed at each reporting period. Any overdue of more than 30 days past due and up to 90 days past due is considered as an indication of significant increase in credit risk.",
+   "Liquidity risk: The risk that the Company will not be able to meet its financial obligations as they become due. The Company manages liquidity risk by maintaining adequate reserves, banking facilities and reserve borrowing facilities, by continuously monitoring forecast and actual cash flows, and by matching the maturity profiles of financial assets and liabilities.",
+   "Market risk: Market risk is the risk that the fair value of future cash flows of a financial instrument will fluctuate because of changes in market prices. Market risk comprises three types of risk: interest rate risk, currency risk and other price risk, such as equity price risk and commodity risk.",
+   "Interest rate risk: The Company has majority of the borrowings under fixed Rate of Interest, so the Interest Rate Risk is at very lower side.",
+   "Foreign currency risk: The company mainly transacts in INR and hence is not exposed to any foreign currency risk."
   ],
   "subsidiaries": [
    {
@@ -824,12 +1015,22 @@
    {
     "nature": "Income Tax disputes",
     "amount_cr": 5.7648886
+   },
+   {
+    "nature": "Disputed Income Taxes",
+    "amount_cr": 6.4934
    }
   ],
   "litigation": [
-   "Income Tax Act, 1961 - Income Tax demand of INR 5,63,45,316 for FY 2017-18, ITAT appeal pending",
-   "Income Tax Act, 1961 - Income Tax demand of INR 11,46,470 for FY 2018-19, ITAT appeal pending",
-   "Income Tax Act, 1961 - Income Tax demand of INR 1,57,100 for FY 2020-21, CIT appeal pending"
+   "Income Tax appeal pending at ITAT for FY 2017-18 (Amount: INR 5,63,45,316)",
+   "Income Tax appeal pending at ITAT for FY 2018-19 (Amount: INR 11,46,470)",
+   "Income Tax appeal pending at CIT for FY 2020-21 (Amount: INR 1,57,100)",
+   "During FY 24-25, for AY 2018-19 demand was generated based on a new ground, assessment completed u/s 147 r.w.s 143(3) of IT act, challenged before CIT(A), order not in favour, appeal filed before ITAT pending.",
+   "For AY 2019-20 revised return filed and demand closed, case reopened, assessment u/s 147 r.w.s 143(3) completed, appeal filed in FY 2024-25 with CIT(A), order not in favour, appeal filed before ITAT pending.",
+   "For AY 2020-21 scrutiny notice received creating demand, rectification letter filed twice, demand reduced and nullified in FY 25-26.",
+   "For AY 2009-10 demand paid on 22.11.2022, demand cancelled but interest u/s 220(2) still shown in ITBA portal.",
+   "During FY 24-25, for AY 2021-22 case reopened and order received u/s 147 r.w.s 143(3), challenged before CIT(A).",
+   "Some short deduction of TDS appearing in portal, identified and rectified in FY 24-25, negligible figure now appearing."
   ],
   "related_party": [
    {
@@ -841,6 +1042,26 @@
     "party": "Muthoot Co Lending Payable (MM)",
     "nature": "Co-lending payable",
     "amount_cr": 2.003
+   },
+   {
+    "party": "Abhinav Sharma",
+    "nature": "Independent Director Fees",
+    "amount_cr": null
+   },
+   {
+    "party": "Neelam Tater",
+    "nature": "Independent Director Fees",
+    "amount_cr": null
+   },
+   {
+    "party": "Nallepilly Parameshwaran",
+    "nature": "Independent Director Fees",
+    "amount_cr": null
+   },
+   {
+    "party": "Sujay Jagani",
+    "nature": "Independent Director Fees",
+    "amount_cr": null
    },
    {
     "party": "Manish K Shah",
@@ -884,7 +1105,7 @@
    },
    {
     "party": "Bhavisha Jain",
-    "nature": "Company Secretary - Remuneration to KMPs",
+    "nature": "Company secretary - Remuneration to KMPs",
     "amount_cr": 0.05
    },
    {
@@ -918,17 +1139,17 @@
     "amount_cr": 0.94
    },
    {
-    "party": "Riders Autoservices Private Limited",
+    "party": "Riders Autoservices Private limited",
     "nature": "Common Director - Loan Taken or Repayment received",
     "amount_cr": 0.25
    },
    {
-    "party": "Riders Autoservices Private Limited",
+    "party": "Riders Autoservices Private limited",
     "nature": "Common Director - Loan Given or Loan Repaid",
     "amount_cr": 0.25
    },
    {
-    "party": "Riders Autoservices Private Limited",
+    "party": "Riders Autoservices Private limited",
     "nature": "Common Director - Reimbursement",
     "amount_cr": 0.0
    },
@@ -961,6 +1182,13 @@
     "party": "Anshu Shrivastava",
     "nature": "Independent Director - Sitting Fees",
     "amount_cr": 0.0
+   }
+  ],
+  "capex_plans": [
+   {
+    "item": "Estimated amount of contracts remaining to be executed on capital account and not provided for (net of advances)",
+    "amount_cr": 0,
+    "timeline": "As at 31 March 2026"
    }
   ]
  }

@@ -6,60 +6,51 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 624200,
  "chunks": 16,
- "chunks_ok": 14,
+ "chunks_ok": 16,
+ "reread": 1,
  "facts": {
   "business": {
-   "description": "Agarwal Industrial Corporation Limited manufactures and trades bitumen and bituminous products, provides logistics for bitumen and LPG, and operates wind mills. The company is also proposing to expand into EPC, development, rehabilitation, maintenance, and operation of roads, highways, expressways, bridges, flyovers, tunnels, pavements, and other civil infrastructure and transportation projects, as well as toll collection systems and related infrastructure management.",
+   "description": "Manufactures and trades bitumen and bituminous products, provides logistics for bitumen and LPG, and operates wind mills.",
    "products": [
     {
      "name": "Bitumen & Bituminous Products",
      "share_of_revenue_pct": null,
-     "note": "Manufactures & Traders"
-    },
-    {
-     "name": "Logistics for Bitumen & LPG",
-     "share_of_revenue_pct": null,
      "note": ""
     },
     {
-     "name": "Wind Mills",
+     "name": "Bitumen and Allied products",
      "share_of_revenue_pct": null,
-     "note": ""
-    },
-    {
-     "name": "Bitumen and allied products",
-     "share_of_revenue_pct": null,
-     "note": "Manufacturing and trading; used heavily in infrastructure projects"
+     "note": "Manufacturing and trading"
     },
     {
      "name": "Bulk Bitumen Logistics",
      "share_of_revenue_pct": null,
-     "note": "Transportation via specialized insulated tankers with pumping facility"
+     "note": "Transportation via specialized tankers"
     },
     {
      "name": "Bulk LPG Logistics",
      "share_of_revenue_pct": null,
-     "note": "Transportation via specialized tankers under contract with major oil companies"
+     "note": "Transportation via specialized tankers"
     },
     {
-     "name": "Power Generation (Wind Mills)",
+     "name": "Power Generation",
      "share_of_revenue_pct": null,
-     "note": "One windmill at Dhulia, Maharashtra and one in Jaisalmer, Rajasthan"
+     "note": "Wind Mills at Dhulia, Maharashtra and Jaisalmer, Rajasthan"
+    },
+    {
+     "name": "Bulk Bitumen Transportation",
+     "share_of_revenue_pct": null,
+     "note": "Logistics through own specialized tankers"
+    },
+    {
+     "name": "Bulk LPG Transportation",
+     "share_of_revenue_pct": null,
+     "note": "Logistics through own and hired specialized tankers"
     },
     {
      "name": "Transportation, Windmill",
      "share_of_revenue_pct": 4.21,
      "note": "NIC Code 60231"
-    },
-    {
-     "name": "Non-hazardous products",
-     "share_of_revenue_pct": null,
-     "note": "Manufactures and trades in non-hazardous products"
-    },
-    {
-     "name": "Products as per IS standards",
-     "share_of_revenue_pct": null,
-     "note": "Product specifications as per IS standards provided to customers as per requirement"
     },
     {
      "name": "Logistics of Bitumen and LPG",
@@ -74,7 +65,12 @@
     {
      "name": "Bitumen & Allied Products",
      "share_of_revenue_pct": null,
-     "note": "Primary segment under Ancillary Infra"
+     "note": "Ancillary Infra segment"
+    },
+    {
+     "name": "Windmill energy generation",
+     "share_of_revenue_pct": null,
+     "note": "Windmill segment"
     },
     {
      "name": "Logistics services",
@@ -84,7 +80,7 @@
     {
      "name": "Windmill power generation",
      "share_of_revenue_pct": null,
-     "note": "Small segment with losses"
+     "note": "Reported as a separate segment"
     },
     {
      "name": "Liquid Bulk Storage Facilities",
@@ -100,6 +96,11 @@
      "name": "Trading in petroleum products through authorised petrol pump of BPCL",
      "share_of_revenue_pct": null,
      "note": ""
+    },
+    {
+     "name": "Finished Goods",
+     "share_of_revenue_pct": null,
+     "note": "Inventory includes Finished Goods, Semi Finished Goods, Raw Material, Stock-in-trade (acquired for trading), Stores, Spares & Packing Material"
     },
     {
      "name": "Petroleum Products",
@@ -175,6 +176,54 @@
      "capacity": ""
     },
     {
+     "location": "Baroda (Vadodara), Gujarat",
+     "capacity": ""
+    },
+    {
+     "location": "Cochin, Kerala",
+     "capacity": "Managed through wholly-owned subsidiary Bituminex Cochin Private Limited"
+    },
+    {
+     "location": "Dighi (Maharashtra)",
+     "capacity": ""
+    },
+    {
+     "location": "Mumbai (Maharashtra)",
+     "capacity": ""
+    },
+    {
+     "location": "Vadodara (Gujarat)",
+     "capacity": ""
+    },
+    {
+     "location": "Hazira (Loading Facility, Gujarat)",
+     "capacity": ""
+    },
+    {
+     "location": "Mangalore (Karnataka)",
+     "capacity": ""
+    },
+    {
+     "location": "West Bengal",
+     "capacity": ""
+    },
+    {
+     "location": "Karwar (Karnataka) - Strategic Outsourced Storage Facility",
+     "capacity": ""
+    },
+    {
+     "location": "Haldia (West Bengal) - Strategic Outsourced Storage Facility",
+     "capacity": ""
+    },
+    {
+     "location": "Dhulia, Maharashtra - Windmill",
+     "capacity": ""
+    },
+    {
+     "location": "Jaisalmer, Rajasthan - Windmill",
+     "capacity": ""
+    },
+    {
      "location": "Honaga, Belgaum, Karnataka",
      "capacity": ""
     },
@@ -187,12 +236,44 @@
      "capacity": ""
     },
     {
-     "location": "Taloja, Dighi and Baroda",
-     "capacity": "Solar plants installed"
+     "location": "Taloja",
+     "capacity": ""
+    },
+    {
+     "location": "Dighi",
+     "capacity": ""
+    },
+    {
+     "location": "Baroda",
+     "capacity": ""
+    },
+    {
+     "location": "Assam",
+     "capacity": ""
+    },
+    {
+     "location": "Pachpadra",
+     "capacity": ""
+    },
+    {
+     "location": "Mumbai",
+     "capacity": ""
+    },
+    {
+     "location": "Baroda Factory",
+     "capacity": ""
+    },
+    {
+     "location": "Hyd",
+     "capacity": ""
     },
     {
      "location": "Karwar",
      "capacity": "liquid bulk Storage facilities/Terminal"
+    },
+    {
+     "location": "Karwar",
+     "capacity": ""
     }
    ],
    "value_chain_position": "manufacturer",
@@ -208,16 +289,27 @@
     "transportation projects",
     "Infrastructure projects (road construction)",
     "Industrial consumers",
-    "Infrastructure development",
+    "Oil marketing companies",
+    "Road construction (highways & expressways, airports & runways)",
+    "Waterproofing",
     "Road construction",
-    "Infrastructure",
+    "Infrastructure projects",
+    "Domestic fuel",
+    "Industrial fuel",
+    "Infrastructure development",
+    "Infra",
     "Logistics",
     "Energy",
+    "Infrastructure",
     "Petroleum"
    ],
    "customers": [
-    "Major oil companies in India like HPCL, BPCL and IOCL",
-    "Other major consumers of Bitumen and LPG",
+    "HPCL",
+    "BPCL",
+    "IOCL",
+    "Industrial consumers",
+    "Road construction projects",
+    "construction sites",
     "Construction Companies",
     "Infrastructure Developer",
     "Government Agencies",
@@ -245,10 +337,26 @@
     {
      "name": "UAE",
      "share_pct": null
+    },
+    {
+     "name": "Export",
+     "share_pct": null
     }
+   ],
+   "raw_materials": [
+    "Bitumen (imported and domestic)",
+    "LPG (domestic refineries and bulk imports)",
+    "Crude oil",
+    "Bitumen",
+    "LPG",
+    "HSD/OIL",
+    "Tyres and Spare Parts",
+    "HSD & Oil",
+    "Tyre & Spare Parts"
    ],
    "brands_or_certifications": [
     "Authorized Service Centre of Ashok Leyland",
+    "ISO Certified manufacturing facilities",
     "Certification of Registration by the Standards Certification Council, Maharashtra for Honaga, Belgaum Plant",
     "Certification of Registration by the Standards Certification Council, Maharashtra for Ranoli, Vadodara Plant",
     "Certification of Registration (Certification of Management System) by the United Accreditation Foundation for Taloja Plant",
@@ -256,10 +364,16 @@
     "IS standards",
     "Bharat Petroleum Corporation Limited authorised petrol pump"
    ],
-   "raw_materials": [
-    "HSD & Oil",
-    "Tyre & Spare Parts",
-    "crude oil"
+   "competitors_named": [
+    "Indian Oil Corporation Ltd.",
+    "Hindustan Petroleum Corporation Limited",
+    "Bharat Petroleum Corporation Ltd.",
+    "Oil & Natural Gas Corporation Ltd.",
+    "Total India",
+    "Tiki Tar Industries India Ltd.",
+    "Juno Bitumix Pvt. Ltd.",
+    "Universal Bituminous Industries Pvt. Ltd.",
+    "Swastik Tar Industries"
    ]
   },
   "subsidiaries": [
@@ -291,27 +405,27 @@
    {
     "name": "Bituminex Cochin Private Limited",
     "holding_pct": 100,
-    "business": "Manufacturing and trading of bitumen and high-grade bituminous products, catering to infrastructure demand across Southern India"
+    "business": "Manufacturing and trading bitumen and high-grade bituminous products, catering heavily to infrastructure demand across Southern India"
    },
    {
     "name": "AICL Overseas FZ-LLC",
     "holding_pct": 100,
-    "business": "Global ship chartering and maritime logistics, operating from Ras Al Khaimah, UAE"
+    "business": "Global ship chartering and maritime logistics, operates in compliance with ODI guidelines of RBI"
    },
    {
     "name": "Agarwal Translink Private Limited",
     "holding_pct": 100,
-    "business": "Primary logistics arm managing large-scale overland transportation of Bitumen, LPG, and LSHS; owns specialized fleet of bitumen tankers; operates a retail petroleum outlet under BPCL at Shahpur, Asangaon, Maharashtra"
+    "business": "Primary logistics arm, managing large-scale overland transportation of Bitumen, LPG, and LSHS; owns specialized fleet of bitumen tankers; operates retail petroleum outlet under BPCL at Shahpur, Asangaon"
    },
    {
     "name": "AICL Finance Private Limited",
     "holding_pct": 100,
-    "business": "Has not yet commenced business activities; currently in the process of obtaining necessary approvals from relevant statutory authorities"
+    "business": "Not yet commenced business activities, currently in process of obtaining necessary approvals from relevant statutory authorities"
    },
    {
     "name": "Konkan Storage System (Karwar) Private Limited",
     "holding_pct": 100,
-    "business": "Operates strategic port-based bulk liquid storage and terminal facilities at Karwar, Karnataka; acquired effective January 29, 2026"
+    "business": "Manages strategic port-based bulk liquid storage and terminal facilities at Karwar, Karnataka; acquired effective January 29, 2026"
    },
    {
     "name": "WOS",
@@ -324,12 +438,22 @@
     "business": ""
    },
    {
+    "name": "AICL Overseas FZ-LLC",
+    "holding_pct": 100,
+    "business": "Material subsidiary incorporated in UAE"
+   },
+   {
+    "name": "Bituminex Cochin Private Limited",
+    "holding_pct": 100,
+    "business": "Manages operations in Cochin, Kerala"
+   },
+   {
     "name": "Bituminex Cochin Private Limited",
     "holding_pct": 100,
     "business": ""
    },
    {
-    "name": "AICL Overseas FZ LLC",
+    "name": "AICL Overseas FZ-LLC",
     "holding_pct": 100,
     "business": ""
    },
@@ -339,7 +463,7 @@
     "business": ""
    },
    {
-    "name": "AICL Finance Private Limited",
+    "name": "AICL Finance Private Ltd",
     "holding_pct": 100,
     "business": ""
    },
@@ -349,14 +473,29 @@
     "business": ""
    },
    {
-    "name": "Konkan Storage Systems (Karwar) Private Limited",
-    "holding_pct": 100,
-    "business": "Storage systems"
-   },
-   {
     "name": "AICL Overseas FZ LLC",
     "holding_pct": 100,
-    "business": "Overseas subsidiary"
+    "business": ""
+   },
+   {
+    "name": "AICL Finance Private Limited",
+    "holding_pct": 100,
+    "business": "Yet to commence operations"
+   },
+   {
+    "name": "Konkan Storage System (Karwar) Private Limited",
+    "holding_pct": 100,
+    "business": "Acquired 100% equity stake on January 29, 2026"
+   },
+   {
+    "name": "RKCIPL Karmala Tembhurni Highways Private Limited",
+    "holding_pct": 26,
+    "business": "Associate Company"
+   },
+   {
+    "name": "AICL Finance Private Limited",
+    "holding_pct": 100,
+    "business": ""
    },
    {
     "name": "Bituminex Cochin Private Limited",
@@ -381,7 +520,7 @@
    {
     "name": "Konkan Storage Systems (Karwar) Private Limited",
     "holding_pct": 100,
-    "business": "Liquid bulk Storage facilities/Terminal at Karwar"
+    "business": "Liquid bulk storage facilities/terminal at Karwar"
    },
    {
     "name": "Bituminex Cochin Private Limited",
@@ -406,7 +545,7 @@
    {
     "name": "Konkan Storage Systems (Karwar) Private Limited",
     "holding_pct": 100,
-    "business": "Indian wholly owned subsidiary; acquired on 8th July, 2025 for Rs. 2,200 lakhs"
+    "business": "Indian wholly owned subsidiary; acquired on 8th July 2025 for Rs. 2,200 lakhs"
    },
    {
     "name": "Konkan Storage Systems (Karwar) Private Limited",
@@ -418,7 +557,12 @@
     "business": "Petroleum vessels operation"
    },
    {
-    "name": "Agarwal Industrial Corporation Private Limited",
+    "name": "Agarwal Industrial Corporation Limited - Bituminex Cochin Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Indian Subsidiary - Agarwal Translink Private Limited",
     "holding_pct": null,
     "business": ""
    },
@@ -438,45 +582,35 @@
    "opinion": "Unqualified",
    "qualifications_or_emphasis": [
     "No qualification, reservation or adverse remark in Auditors' Report",
-    "No fraud reported by Auditor under Section 143(12)",
-    "Quarterly returns/statements filed with banks for working capital limits not in agreement with books of account (Note 19)",
-    "Unsecured loan to overseas wholly owned subsidiary AICL Overseas FZ LLC of Rs. 2,592.96 lakhs granted during year, year-end outstanding Rs. 9,465.70 lakhs, repayable on demand",
-    "Guarantee provided for loan availed by overseas wholly owned subsidiary outstanding Rs. 3,700.00 lakhs",
-    "Undisputed statutory dues: no arrears >6 months as at 31st March 2026",
-    "Disputed statutory dues: Income Tax Rs. 3,777.83 lacs (AY 2023-24), LBT Rs. 11.29 lacs, Custom Duty Rs. 81.99 lacs, Municipal Tax Rs. 11.78 lacs",
-    "No fraud noticed or reported during audit",
-    "No whistle-blower complaints received",
-    "Company has not defaulted in loan repayments or interest payments",
-    "Term loans applied for intended purposes",
-    "No funds raised on short-term basis used for long-term purposes",
-    "CSR fully spent, no unspent amount requiring transfer",
-    "No resignation of statutory auditors during year",
-    "Audit trail feature operated throughout FY 2025-26 for all transactions, not tampered with, preserved per statutory requirements",
+    "No fraud reported under Section 143(12)",
+    "Quarterly returns/statements filed with banks for working capital limits not in agreement with books of account (details in note no 19)",
     "There are no qualifications or adverse remarks by the respective auditors in the CARO reports of the said companies included in the Consolidated Financial Statements."
    ],
    "key_audit_matters": [
-    "Revenue recognition and cut-off assertion - testing controls around dispatches/deliveries, inventory reconciliations, circularization of receivable balances, substantive testing of cut-off and analytical review procedures",
+    "Revenue recognition - cut-off is key assertion; inappropriate cut-off can result in material misstatement. Audit procedures included testing controls around dispatches/deliveries, inventory reconciliations, circularization of receivable balances, substantive testing of cut-off and analytical review procedures.",
     "Revenue recognition cut-off risk"
    ]
   },
   "governance": {
    "director_changes": [
+    "Mr. Balraj Subramaniam appointed as Independent Director w.e.f 31.07.2024",
     "Mr. Suresh Nair appointed as Independent Director w.e.f 28.08.2023",
     "Mr. Mahendra Pimpale appointed as Independent Director w.e.f 28.08.2023",
     "Ms. Khushboo Lalji appointed as Independent Woman Director w.e.f 28.08.2023",
-    "Mr. Balraj Subramaniam appointed as Independent Director w.e.f 31.07.2024",
-    "Ms. Khushboo Lalji (Independent Woman Director) appointed on the Board of material subsidiary AICL Overseas FZ-LLC pursuant to Regulation 24 of Listing Regulations",
+    "Ms. Khushboo Lalji (Independent Woman Director) appointed on Board of material subsidiary AICL Overseas FZ-LLC",
     "Ms. Yashee Agrawal appointed as Company Secretary and Compliance Officer w.e.f June 16, 2025",
     "Mrs. Khushboo Mahesh Lalji added as Audit Committee member w.e.f June 01, 2026",
     "Mr. Jaiprakash Agarwal retires by rotation at ensuing AGM, eligible for re-appointment",
+    "Mrs. Khushboo Lalji added as member of Audit Committee w.e.f June 01, 2026",
     "Ms. Yashee Agrawal appointed as Company Secretary & Compliance Officer with effect from June 16, 2025",
+    "Appointed qualified Company Secretary & Compliance Officer with effect from 16th June 2025",
     "Balraj Subramaniam appointed as Independent Director on July 31, 2024",
     "Mr. Balraj Subramaniam appointed as Director w.e.f. 31st July 2024",
     "Ms. Yashee Agrawal appointed as Company Secretary w.e.f. 16th June 2025",
     "Mr. Balraj Subramaniam, Director (w.e.f. 31st July 2024)",
     "Ms. Yashee Agrawal, Company Secretary (w.e.f. 16th June 2025)"
    ],
-   "auditor_change": "M/s. Singhal Sanklecha & Co LLP appointed as Statutory Auditors at 30th AGM held on September 13, 2024 for 5 years till 35th AGM",
+   "auditor_change": "M/s. Singhal Sanklecha & Co LLP appointed as Statutory Auditors at 30th AGM held on September 13, 2024 for 5 years",
    "promoter_holding_pct": 57.1972,
    "top_shareholders": [
     {
@@ -628,6 +762,22 @@
      "role": "CS and Compliance Officer"
     },
     {
+     "name": "Mr. Mahendra Agarwal",
+     "role": "Non-Executive, Non-Independent Director"
+    },
+    {
+     "name": "Jaiprakash Agarwal",
+     "role": "Managing Director"
+    },
+    {
+     "name": "Vipin Agarwal",
+     "role": "CFO"
+    },
+    {
+     "name": "Mr. Mahendra Agarwal",
+     "role": "Director"
+    },
+    {
      "name": "Jai Prakash Agarwal",
      "role": "Managing Director"
     },
@@ -668,12 +818,48 @@
      "role": "Company Secretary & Compliance Officer"
     },
     {
-     "name": "CFO",
-     "role": "Key Managerial Personnel"
+     "name": "",
+     "role": "CFO"
     },
     {
-     "name": "CS",
-     "role": "Key Managerial Personnel"
+     "name": "",
+     "role": "CS"
+    },
+    {
+     "name": "Mahendra Agarwal",
+     "role": "Director"
+    },
+    {
+     "name": "Vipin Agarwal",
+     "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Yashee Agrawal",
+     "role": "Company Secretary"
+    },
+    {
+     "name": "Ramchandra Agarwal",
+     "role": "Whole Time Director"
+    },
+    {
+     "name": "Suresh Nair",
+     "role": "Director"
+    },
+    {
+     "name": "Khushboo Lalji",
+     "role": "Director"
+    },
+    {
+     "name": "Mahendra Pimpale",
+     "role": "Director"
+    },
+    {
+     "name": "Balraj Subramaniam",
+     "role": "Director (w.e.f. 31st July 2024)"
+    },
+    {
+     "name": "Yashee Agrawal",
+     "role": "Company Secretary (w.e.f. 16th June 2025)"
     },
     {
      "name": "Jaiprakash Agarwal",
@@ -688,15 +874,27 @@
      "role": "Whole Time Director (DIN: 01335107)"
     },
     {
-     "name": "Vipin Agarwal",
-     "role": "Chief Financial Officer"
+     "name": "Directors",
+     "role": "Directors remuneration Rs 432 lakhs (2026), Rs 388 lakhs (2025)"
     },
     {
-     "name": "Yashee Agrawal",
-     "role": "Company Secretary"
+     "name": "Mr. Kishan Kumar Agarwal",
+     "role": "Director"
     },
     {
-     "name": "Mr. Mahendra Agarwal",
+     "name": "Mr. Vipin Agarwal",
+     "role": "Director & Chief Financial Officer"
+    },
+    {
+     "name": "Mr. Mukul Agarwal",
+     "role": "Director"
+    },
+    {
+     "name": "Mr. Virel Agarwal",
+     "role": "Director"
+    },
+    {
+     "name": "Mr. Yash Agarwal",
      "role": "Director"
     },
     {
@@ -713,70 +911,18 @@
     },
     {
      "name": "Mr. Balraj Subramaniam",
-     "role": "Director (w.e.f. 31st July 2024)"
-    },
-    {
-     "name": "Ms. Yashee Agrawal",
-     "role": "Company Secretary (w.e.f. 16th June 2025)"
-    },
-    {
-     "name": "Jaiprakash Agarwal",
-     "role": "Managing Director"
-    },
-    {
-     "name": "Ramchandra Agarwal",
-     "role": "Whole Time Director"
-    },
-    {
-     "name": "Mahendra Agarwal",
      "role": "Director"
     },
     {
-     "name": "Kishan Kumar Agarwal",
+     "name": "Mr. Swapnil Udepurkar",
      "role": "Director"
     },
     {
-     "name": "Vipin Agarwal",
-     "role": "Director & Chief Financial Officer"
-    },
-    {
-     "name": "Mukul Agarwal",
+     "name": "Mr. Sourabh Saryan",
      "role": "Director"
     },
     {
-     "name": "Virel Agarwal",
-     "role": "Director"
-    },
-    {
-     "name": "Yash Agarwal",
-     "role": "Director"
-    },
-    {
-     "name": "Suresh Nair",
-     "role": "Director"
-    },
-    {
-     "name": "Khushboo Lalji",
-     "role": "Director"
-    },
-    {
-     "name": "Mahendra Pimpale",
-     "role": "Director"
-    },
-    {
-     "name": "Balraj Subramaniam",
-     "role": "Director"
-    },
-    {
-     "name": "Swapnil Udepurkar",
-     "role": "Director"
-    },
-    {
-     "name": "Sourabh Saryan",
-     "role": "Director"
-    },
-    {
-     "name": "Priti Lodha",
+     "name": "Mrs. Priti Lodha",
      "role": "Director"
     }
    ],
@@ -784,66 +930,66 @@
   },
   "dividend_per_share": 3.3,
   "other_notable": [
-   "AGM scheduled for Thursday, September 24, 2026 at 12.00 Noon through Video Conferencing",
-   "Dividend record date: September 17, 2026",
-   "Dividend payment date: On or before October 23, 2026",
-   "E-voting period: September 21, 2026 (9:00 A.M.) to September 23, 2026 (5:00 P.M.)",
-   "Proposed new main objects include trading of chemical and petrochemical products, EPC and infrastructure projects, toll collection systems, road construction machinery, engineering consultancy, and transportation/warehousing/logistics for bitumen and construction materials",
+   "AGM scheduled for September 24, 2026 via Video Conference",
+   "Dividend record date: September 17, 2026; payment on or before October 23, 2026",
+   "E-voting period: September 21, 2026 (9:00 AM) to September 23, 2026 (5:00 PM)",
+   "Proposed new main objects include EPC for roads/highways/bridges, toll collection systems, road construction machinery, engineering consultancy, and logistics for bitumen/petroleum/construction materials",
+   "Omnibus approval sought for related party transactions for FY 2026-27",
+   "Remuneration approval sought for Mr. Mahendra Agarwal as Non-Executive Director for FY 2027-28",
    "Cost Auditor appointed: Mr. Vinayak Kulkarni (Membership No. 28559) for FY 2026-27",
-   "Omnibus approval sought for Related Party Transactions for FY 2026-27",
-   "Remuneration approval sought for Mr. Mahendra Agarwal as Non-Executive Director for period April 1, 2027 to March 31, 2028",
-   "Registrar & Transfer Agent: MUFG Intime India Private Limited (formerly Link Intime India Private Limited)",
-   "Bankers: Kotak Mahindra Bank, Axis Bank Limited, IDFC First Bank Ltd, HDFC Bank Ltd, RBL Bank Limited, Union Bank Of India",
-   "Bulk Bitumen Import & Storage Facilities at Karwar, Haldia Port, Dighi Port, Hazira Port, Mangalore, Mumbai",
+   "Registrar & Transfer Agent: MUFG Intime India Private Limited",
+   "Bankers: Kotak Mahindra Bank, Axis Bank, IDFC First Bank, HDFC Bank, RBL Bank, Union Bank of India",
+   "Bulk bitumen import & storage facilities at Karwar, Haldia Port, Dighi Port, Hazira Port, Mangalore, Mumbai",
    "Workshop at Shahapur, Asangaon (Maharashtra)",
-   "Associate Company: RKCIPL Karmala Tembhurni Highways Private Limited",
-   "Omnibus approval for Related Party Transactions for FY 2026-27 approved by Board and Audit Committee on May 29, 2026, total limit Rs 24,329 Lakhs",
-   "Approval sought for remuneration of Rs 2,00,00,000 (Two Crore) to Mr. Mahendra Agarwal, Non-Executive Non-Independent Director, for advisory services for period April 1, 2027 to March 31, 2028",
-   "Approval sought for alteration of Memorandum of Association to add new Main and Ancillary Objects: Chemical & Petrochemical Sector, Infrastructure & EPC Sector, Toll & Transit Management, Ancillary Operations",
-   "Cost Auditor appointed: Mr. Vinayak Kulkarni (Membership No. 28559) at remuneration of Rs 90,000 (Consolidated) plus taxes for FY 2026-27",
-   "AICL Overseas FZ-LLC classified as Material Subsidiary pursuant to Regulation 16(1)(c) of Listing Regulations",
-   "During transit, a portion of consignment was stolen by vehicle driver resulting in physical shortage; formal refund claim filed for goods stolen in transit (occurred after year end)",
+   "Associate company: RKCIPL Karmala Tembhurni Highways Private Limited",
+   "Cost Auditor appointed: Mr. Vinayak Kulkarni (Membership No. 28559) at remuneration of Rs. 90,000 (Consolidated) plus taxes for FY 2026-27",
+   "Omnibus approval for Related Party Transactions for FY 2026-27 approved by Board and Audit Committee on May 29, 2026",
+   "Remuneration of Rs. 2,00,00,000 (Two Crore) approved for Mr. Mahendra Agarwal for advisory services for period April 1, 2027 to March 31, 2028",
+   "Approval sought for alteration of Object Clause of MoA to add Chemical & Petrochemical, Infrastructure & EPC, Toll & Transit Management, and Ancillary Operations",
+   "AICL Overseas FZ-LLC classified as Material Subsidiary per Regulation 16(1)(c) of Listing Regulations",
+   "RKCIPL Karmala Tembhurni Highways Private Limited became Associate Company per Section 2(6) of Companies Act, 2013",
+   "Consolidated financial statements include subsidiaries: Bituminex Cochin Private Limited, AICL Overseas FZ-LLC, Agarwal Translink Private Limited, AICL Finance Private Limited, Konkan Storage System (Karwar) Private Limited (consolidated for 3 months Jan-Mar 2026)",
+   "Authorized Service Centre of Ashok Leyland at Mumbai, Baroda, Jodhpur",
+   "Wind Mills at Dhulia, Maharashtra and Jaisalmer, Rajasthan",
+   "Bulk Bitumen Storage Facilities at Dighi, Mumbai, Vadodara, Hazira, Mangalore, West Bengal (Company-owned); Karwar, Haldia (Outsourced)",
+   "Manufacturing & Storage Units at Taloja, Belgaum, Baroda, Hyderabad, Rangia, Pachpadra City, Cochin (via subsidiary)",
+   "Liquid Bulk Storage & Terminal Facilities at Mangalore, Baroda, Dighi, Taloja",
    "Company has transferred unpaid dividends and corresponding shares to IEPF",
-   "Directors & Officers Insurance taken from Zurich Kotak General Insurance Company",
+   "Directors & Officers Insurance taken from Zurich Kotak General Insurance",
    "Board met 5 times during FY 2025-26",
    "16 Committee meetings conducted including Audit, NRC, Stakeholders Relationship, Risk Management, CSR",
-   "Foreign Exchange Earnings: Rs 742.98 Lakhs, Outgo: Rs 90,301.22 Lakhs for FY 2025-26",
-   "No deposits accepted from public during the year",
-   "Company complied with Secretarial Standards SS-1 & SS-2",
+   "Equity shares listed on BSE and NSE, listing fees for 2026-27 paid",
    "No proceedings under IBC Code 2016",
-   "No cases of sexual harassment received during FY 2025-26",
-   "Cost Auditor: Mr. Vinayak Kulkarni appointed for FY 2025-26, proposed for FY 2026-27",
-   "Internal Auditor: Ms. Rashmi Agarwal appointed for FY 2025-26 and FY 2026-27",
-   "Secretarial Auditor: M/s. P. M. Vala & Associates appointed for 5 years from 31st AGM",
-   "Independent Directors paid Rs 20,000 sitting fee for Board meetings only",
-   "No remuneration or sitting fee paid to Independent Directors otherwise",
-   "Company listed on BSE and NSE, listing fees paid for 2026-27",
-   "Unclaimed/unpaid dividend as on March 31, 2026: Rs 3.01 Lakhs",
-   "The Company acquired 26% of the Equity Share Capital of RKCIPL Karmala Tembhurni Highways Private Limited, thereby making it an Associate Company.",
-   "The Board of Directors comprises 8 Directors: 3 Executive Non-Independent Directors, 1 Non-Executive Non-Independent Director, and 4 Independent Directors (including 1 Woman Director).",
-   "The Company has five Committees of the Board as on March 31, 2026: Audit Committee, Nomination & Remuneration Committee, Stakeholders' Relationship Committee, Risk Management Committee, and Corporate Social Responsibility (CSR) Committee.",
-   "The board has recommended a final dividend of Rs. 3.30/- per share on equity share of the Face Value of Rs.10/each, fully paid up for the financial year 2025-26.",
-   "The securities of the Company are listed on BSE Ltd. and The National Stock Exchange of India Ltd. (NSE). Listing fees have been paid to both stock exchanges for the financial year 2026-27.",
-   "CSR obligation for FY 2025-26: Rs. 34.11 lakh; Amount spent: Rs. 225.60 lakh; Excess spent available for set-off: Rs. 89.65 lakh",
-   "CSR focus areas: Eradicating hunger, poverty and malnutrition; Promoting education; Promoting gender equality; Promoting health care and sanitation",
-   "CSR projects undertaken in Jodhpur (Rajasthan), Taloja (Maharashtra), Baroda (Gujarat)",
-   "Number of days of accounts payables: 11.42 days (FY 2025-26) vs 24.69 days (FY 2024-25)",
-   "Purchases from trading houses: 75.37% of total purchases (FY 2025-26)",
-   "Sales to top 10 dealers/distributors: 47.57% of total sales (FY 2025-26)",
-   "Exports: Nil",
-   "Anti-corruption policy: Draft finalized, modifications under consideration, to be placed before Board",
-   "Revenue from operations FY 2026: Rs 1,330.81 crore; FY 2025: Rs 2,019.49 crore",
-   "Total energy consumption FY 2026: 54,118,048.387 MJ; FY 2025: 66,866,891.604 MJ",
-   "Total water withdrawal FY 2026: 1,459,352 kl; FY 2025: 3,318,079 kl",
-   "Zero liquid discharge not implemented",
-   "No external assurance on environmental parameters for FY 2026",
-   "Member of Hindustan Chamber of Commerce, Mumbai (National reach)",
-   "CSR focus areas: Eradicating hunger, poverty and malnutrition and Promoting Health Care; Promoting education",
-   "Grievance redressal mechanism for community: emails and corporate inbox contact@aicltd.in",
-   "Job creation wages FY 2026: Rural 9.03%, Urban 62.27%, Metropolitan 28.70% of total wage cost",
-   "Directly sourced from MSMEs/small producers FY 2026: 1.03%; FY 2025: Nil",
-   "No assessment of value chain partners for environmental impacts or human rights",
-   "No life cycle assessments conducted"
+   "Complied with Secretarial Standards SS-1 & SS-2",
+   "No public deposits accepted",
+   "Code of Conduct for Prohibition of Insider Trading established",
+   "Website: www.aicltd.in",
+   "Maternity Benefit Act compliance stated",
+   "No ESOP, sweat equity, or differential voting rights shares issued",
+   "No revision of financial statements or Board's Report",
+   "No change in nature of business",
+   "The Company acquired 100% of the Equity Share capital of Konkan Storage Systems (Karwar) Private Limited by infusing an amount of \u20b922,00,00,018 (Rupees Twenty-Two Crore and Eighteen Only), thereby making KSSKPL a wholly owned subsidiary of the Company.",
+   "The Company acquired 26% of the Equity Share Capital of RKCIPL Karmala Tembhurni Highways Private Limited, thereby making an Associate Company.",
+   "The Board of Directors comprises total 8 (Eight) Directors out of which 3 (Three) are Executive Non-Independent Directors and 1 (One) is Non-Executive Non-Independent Director, and 4 (Four) are Independent Directors of which one is a Woman Director.",
+   "During the year under review, the Board of Directors of the Company met Five (5) times and the period between any two meetings did not exceed 120 days.",
+   "Two (2) separate meeting of Independent Directors was held on January 15, 2026 and February 14, 2026 inter-alia to review the performance of Non-Independent Directors and the Board as a whole.",
+   "The median remuneration of employees of the Company in the financial year 2025-26 is \u20b9 3.24 lakhs. Percentage increase in the median remuneration of all employees in the Financial Year 2025-26 is 12.89%.",
+   "Number of permanent employees on the rolls of the Company as on March 31, 2026: 90",
+   "The board has recommended a final dividend of Rs. 3.30/- per share on equity share of the Face Value of Rs.10/each, fully paid up for the financial year 2025-26, which if sanctioned, will be paid on or before October 23, 2026.",
+   "The securities of the Company are listed on BSE Ltd. and The National Stock Exchange of India Ltd. (NSE). Listing fees have been paid to both the stock exchanges for the financial year 2026-27.",
+   "Registrars and share transfer agents: MUFG Intime India Private Limited, C-101, 247 Park, LBS Marg, Vikhroli (West), Mumbai \u2013 400 083",
+   "Investor Complaints: Pending at the beginning of the year i.e., April 1, 2025: 0; Received during the year: 0; Resolved during the year: 0; Pending at the end of the year i.e., March 31, 2026: 0",
+   "99.99% of paid-up share capital dematerialised as on 31st March 2026",
+   "No outstanding GDRs/ADRs/warrants/convertible instruments, sweat equity or ESOS",
+   "Total fees for all services paid to statutory auditor and network entities: Rs 13,73,451",
+   "Sexual Harassment complaints: 0 filed, 0 disposed, 0 pending during FY 2026",
+   "Company complied with all mandatory requirements of corporate governance under SEBI (LODR) Regulations, 2015",
+   "Whistle Blower Policy adopted and disclosed on website",
+   "Board accepted and acted on all mandatory recommendations of its committees",
+   "Internal Auditor reports to Managing Director/CFO and Audit Committee",
+   "Independent Directors meeting conducted",
+   "Risk Management Committee constituted",
+   "Credit rating: CRISIL A/Negative"
   ],
   "outlook": [
    {
@@ -851,32 +997,48 @@
     "period": "FY 2026-27"
    },
    {
+    "statement": "With a view to expanding its business operations and exploring new avenues for growth, profitability, and revenue diversification, the Board of Directors has approved for diversification of the company's business activities by way of adding new proposed Main and Ancillary Objective in Chemical & Petrochemical Sector, Infrastructure & EPC Sector, Toll & Transit Management, and Ancillary Operations.",
+    "period": "Future"
+   },
+   {
+    "statement": "Indian bitumen market estimated between $3.45 billion and $4.57 billion, expanding at a steady CAGR of roughly 4%. Consumption volume hovers around 8.5 to 8.8 million metric tonnes (MMT). Approximately 88% to 96% of domestic bitumen consumption is funneled directly into road construction. Mega-initiatives like the Bharatmala Pariyojana, PM Gati Shakti, and continuous expansions of national highways (surpassing 146,000 km) dictate baseline demand.",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "Global bitumen market valued at approximately $60.02 billion in 2026, growing at a CAGR of roughly 4.7% to 4.9%. Developed economies in North America and Europe are rapidly migrating toward Polymer-Modified Bitumen (PMB), crumb-rubber modified asphalt, and climate-resilient mixtures. Stricter environmental rules are pressing international refiners to adopt lower-emission processing, cold-mix emulsions, and circular practices like Reclaimed Asphalt Pavement (RAP).",
+    "period": "2026 onwards"
+   },
+   {
+    "statement": "The Group remains committed to navigating these external challenges with resilience and pursuing sustainable growth and improved profitability in the periods ahead.",
+    "period": "periods ahead"
+   },
+   {
     "statement": "Setting up training programs for its value chain partners is under consideration of the Company",
-    "period": "ongoing"
+    "period": ""
    },
    {
     "statement": "Evolvement of an equal opportunity policy as per the Rights of Persons with Disabilities Act, 2016 is under process",
-    "period": "ongoing"
+    "period": ""
    },
    {
     "statement": "Transition assistance programme to facilitate continued employability and the management of career endings resulting from retirement or termination of employment is under revision",
-    "period": "ongoing"
+    "period": ""
    },
    {
     "statement": "The Company is considering to initiate specific initiatives or innovative technology or solutions to improve resource efficiency, or reduce impact due to emissions / effluent discharge / waste generated",
-    "period": "ongoing"
+    "period": ""
    },
    {
     "statement": "Disaster Management plans are also under active consideration",
-    "period": "ongoing"
+    "period": ""
    },
    {
     "statement": "Our Company may consider getting involved in Social Impact Assessments (SIA) of projects, if any, in future",
-    "period": "future"
+    "period": ""
    },
    {
     "statement": "The Company will take appropriate steps to track input material sourced from MSMEs / small producers in future",
-    "period": "future"
+    "period": ""
    }
   ],
   "capex_plans": [
@@ -891,6 +1053,11 @@
     "timeline": "As on March 31, 2026"
    },
    {
+    "item": "Capital expenditure during the year",
+    "amount_cr": 25.3714,
+    "timeline": "FY ended March 31, 2026"
+   },
+   {
     "item": "Installation of solar plants at Taloja, Dighi and Baroda",
     "amount_cr": null,
     "timeline": "FY 2025"
@@ -902,6 +1069,11 @@
    },
    {
     "item": "Commercial Vehicles",
+    "amount_cr": 0,
+    "timeline": "As at 31st March 2026"
+   },
+   {
+    "item": "Capital commitments (net of advances)",
     "amount_cr": 0,
     "timeline": "As at 31st March 2026"
    },
@@ -922,29 +1094,40 @@
    }
   ],
   "risks": [
-   "Geopolitical uncertainties and challenging external environment",
-   "Seasonal nature of businesses leading to revenue variation",
-   "Theft of consignment during transit (reported after year end)",
-   "Writ Petition filed in Bombay High Court regarding PMC demand, financial impact unknown due to pending assessments",
-   "Customs Appeals pending at CESTAT Hyderabad regarding Special Additional Duty refunds of Rs 86.55 Lakhs",
+   "Geopolitical uncertainties",
+   "Challenging external environment",
+   "Seasonal nature of businesses",
+   "Property Tax disputes with Panvel Municipal Corporation",
+   "LBT demand on erstwhile merged company",
+   "Theft of consignment during transit",
+   "Writ Petition filed in Bombay High Court regarding PMC demand, matter pending adjudication, financial impact not known",
+   "Customs appeals pending at CESTAT Hyderabad regarding Special Additional Duty refunds of Rs 86.55 Lakhs",
    "GST penalty appeal pending before Appellate Authority for Rs 2,47,192 regarding e-way bill non-compliance",
    "Non-compliance with Regulation 6(1) of SEBI LODR due to non-appointment of qualified Company Secretary (subsequently complied)",
+   "Foreign exchange risk due to foreign currency loans and trade payables",
+   "No hedging activities for foreign exchange risk",
+   "Commodity price risk not material but no hedging activities",
+   "Non-compliance with Regulation 6(1) of SEBI (LODR) Regulations, 2015 during part of quarter ended June 2025",
+   "Disruptions in supply chains",
+   "Volatile operating environment due to war in the Middle East",
+   "Heightened input cost pressures",
+   "Supply-side constraints",
+   "Intensified competition across the industry",
+   "Fluctuations in the economy caused by changes in global and domestic economies",
+   "Competition in the industry",
+   "Changes in government policies and regulations",
+   "Fluctuations in interest rates",
    "No significant social or environmental concerns and/or risks arising from production or disposal of products/services",
-   "No operations/offices in/around ecologically sensitive areas",
-   "No cases of anti-competitive conduct",
-   "Revenue cut-off risk leading to material misstatement",
-   "Working capital limits sanctioned in excess of Rs. 5 crores with quarterly returns not in agreement with books of account",
-   "Undisputed statutory dues including income tax demand of Rs. 3,777.83 lacs for AY 2023-24 pending at CIT(Appeal)",
-   "LBT demand of Rs. 11.29 lacs stayed by High Court",
-   "Custom duty demand of Rs. 81.99 lacs pending at CESTAT",
-   "Municipal corporation tax demand of Rs. 11.78 lacs pending at Bombay High Court",
+   "Volatility in Crude Oil prices, Currency fluctuation of Rupee vis-\u00e0-vis other prominent currencies coupled with demand\u2013supply scenario in the world market affect the effective price and availability.",
+   "The exchange rates have been volatile in the recent years and may continue to be volatile in the future. Hence the operating results and financials of the Company may be impacted due to volatility of the rupee against foreign currencies.",
+   "Liquidity risk: The risk that an entity will encounter difficulty in meeting obligations associated with financial liabilities that are settled by delivering cash or another financial asset.",
+   "Credit risk: The risk of financial loss to the Company if a customer or counter-party fails to meet its contractual obligations.",
    "Revenue recognition cut-off risk",
-   "Decrease in net profit and return on equity",
-   "Decrease in inventory and trade payables turnover ratios",
-   "Dependence on related party transactions",
+   "Concentration of loans and guarantees to subsidiary AICL Overseas FZ-LLC",
+   "Related party transactions with KMP relatives and their concerns",
    "Foreign currency risks hedged using forward foreign exchange contracts",
-   "Credit risk on trade receivables managed through provision matrix based on historically observed default rates adjusted for forward-looking estimates",
-   "Liquidity risk managed through offsetting financial assets and liabilities where legally enforceable right exists",
+   "Credit risk on trade receivables managed via provision matrix based on historical default rates and forward-looking estimates",
+   "Liquidity risk managed via working capital facilities secured by hypothecation of inventories",
    "Foreign currency risk due to foreign currency borrowing and trade payables",
    "Commodity price risk due to fluctuation in prices of crude oil",
    "Credit risk from trade receivables, cash and cash equivalents, deposits with banks and other financial instruments",
@@ -952,99 +1135,119 @@
   ],
   "related_party": [
    {
-    "party": "Bituminex Cochin Private Limited",
-    "nature": "Wholly Owned Subsidiary",
-    "amount_cr": null
+    "party": "Mr. Jaiprakash Agarwal, Managing Director",
+    "nature": "Remuneration",
+    "amount_cr": 1.75
    },
    {
-    "party": "AICL Overseas FZ-LLC",
-    "nature": "Wholly Owned Subsidiary",
-    "amount_cr": null
+    "party": "Mr. Lalit Agarwal, Whole Time Director",
+    "nature": "Remuneration",
+    "amount_cr": 1.75
    },
    {
-    "party": "Agarwal Translink Private Limited",
-    "nature": "Wholly Owned Subsidiary",
-    "amount_cr": null
+    "party": "Mr. Ramchandra Agarwal, Whole Time Director",
+    "nature": "Remuneration",
+    "amount_cr": 1.75
    },
    {
-    "party": "AICL Finance Private Limited",
-    "nature": "Wholly Owned Subsidiary",
-    "amount_cr": null
+    "party": "Mr. Mahendra Agarwal, Director (Advisory Services)",
+    "nature": "Remuneration",
+    "amount_cr": 1.75
    },
    {
-    "party": "Konkan Storage System (Karwar) Private Limited",
-    "holding_pct": 100,
-    "business": "Wholly Owned Subsidiary"
+    "party": "Mr. Vipin Agarwal, CFO",
+    "nature": "Remuneration",
+    "amount_cr": 0.6
    },
    {
-    "party": "RKCIPL Karmala Tembhurni Highways Private Limited",
-    "nature": "Associate Company",
-    "amount_cr": null
+    "party": "Ms. Yashee Agrawal, Company Secretary",
+    "nature": "Remuneration",
+    "amount_cr": 0.12
+   },
+   {
+    "party": "Mr. Nilesh Agarwal",
+    "nature": "Place of Profit",
+    "amount_cr": 0.3
+   },
+   {
+    "party": "Mr. Virel Agarwal",
+    "nature": "Place of Profit",
+    "amount_cr": 0.3
+   },
+   {
+    "party": "Mrs. Pooja Agarwal",
+    "nature": "Rent Payable",
+    "amount_cr": 0.12
    },
    {
     "party": "Mr. Jaiprakash Agarwal",
-    "nature": "Managing Director (KMP)",
-    "amount_cr": null
-   },
-   {
-    "party": "Mr. Ramchandra Agarwal",
-    "nature": "Whole Time Director (KMP)",
-    "amount_cr": null
-   },
-   {
-    "party": "Mr. Mahendra Agarwal",
-    "nature": "Director (KMP)",
-    "amount_cr": null
+    "nature": "Rent Payable",
+    "amount_cr": 0.24
    },
    {
     "party": "Mr. Lalit Agarwal",
-    "nature": "Whole Time Director (KMP)",
-    "amount_cr": null
+    "nature": "Rent Payable",
+    "amount_cr": 0.24
    },
    {
-    "party": "Mr. Vipin Agarwal",
-    "nature": "Chief Financial Officer (KMP)",
-    "amount_cr": null
-   },
-   {
-    "party": "Ms. Yashee Agrawal",
-    "nature": "Company Secretary (KMP)",
-    "amount_cr": null
+    "party": "Agarwal Translink Pvt Ltd",
+    "nature": "Sub-Contract Payment / Freight Payment / Purchase of HSD & Oil / Sale of Spare Parts & Oil / Labour Charges Receipt",
+    "amount_cr": 23.5
    },
    {
     "party": "ANZ Transporters",
-    "nature": "Concerns in which Directors are interested",
-    "amount_cr": null
+    "nature": "Freight Payment / Transportation Charges / Sale of Spare Parts & Oil / Labour Charges Receipt",
+    "amount_cr": 18.0
    },
    {
     "party": "Agarwal Gas Carriers",
-    "nature": "Concerns in which Directors are interested",
-    "amount_cr": null
+    "nature": "Freight Payment / Transportation Charges / Sale of Spare Parts & Oil / Labour Charges Receipt",
+    "amount_cr": 6.0
    },
    {
     "party": "Agarwal Motor Repairs",
-    "nature": "Concerns in which Directors are interested",
-    "amount_cr": null
+    "nature": "Transportation Charges / Labour Charges Receipt",
+    "amount_cr": 1.0
    },
    {
-    "party": "Balaji Tyre",
-    "nature": "Concerns in which Relatives of KMP are interested",
-    "amount_cr": null
+    "party": "Balaji Tyres",
+    "nature": "Purchase of Tyres & Spare Parts",
+    "amount_cr": 2.0
    },
    {
-    "party": "Shree Balaji Engineering Work",
-    "nature": "Concerns in which Relatives of KMP are interested",
-    "amount_cr": null
-   },
-   {
-    "party": "Murlidhar Ishwardas",
-    "nature": "Concerns in which Relatives of KMP are interested",
-    "amount_cr": null
+    "party": "Muralidhar Ishwardas",
+    "nature": "Purchase of HSD & Oil",
+    "amount_cr": 0.8
    },
    {
     "party": "Shiva Roadline",
-    "nature": "Concerns in which Relatives of KMP are interested",
-    "amount_cr": null
+    "nature": "Transportation Charges Received",
+    "amount_cr": 0.5
+   },
+   {
+    "party": "AICL Overseas FZ-LLC",
+    "nature": "Loan to Wholly Owned Subsidiary / Guarantee to Wholly Owned Subsidiary / Interest & Guarantee Commission Receipt",
+    "amount_cr": 105.0
+   },
+   {
+    "party": "AICL Finance Pvt Ltd",
+    "nature": "Payment made on behalf",
+    "amount_cr": 0.12
+   },
+   {
+    "party": "Bituminex Cochin Private Limited",
+    "nature": "Sale of Material",
+    "amount_cr": 5.0
+   },
+   {
+    "party": "Konkan Storage System (Karwar) Private Limited",
+    "nature": "Sale of Material",
+    "amount_cr": 10.0
+   },
+   {
+    "party": "RKCIPL Karmala Tembhurni Highways Private Limited",
+    "nature": "Sale of Material",
+    "amount_cr": 5.0
    },
    {
     "party": "Mr. Mahendra Agarwal",
@@ -1052,29 +1255,209 @@
     "amount_cr": null
    },
    {
+    "party": "AICL Overseas FZ-LLC",
+    "nature": "Loan given to wholly-owned subsidiary",
+    "amount_cr": 94.66
+   },
+   {
+    "party": "Mr. Jaiprakash Agarwal",
+    "nature": "Managing Director - Remuneration",
+    "amount_cr": 0.9
+   },
+   {
+    "party": "Mr. Jaiprakash Agarwal",
+    "nature": "Managing Director - Rent",
+    "amount_cr": 0.168
+   },
+   {
+    "party": "Mr. Ramchandra Agarwal",
+    "nature": "Whole Time Director - Remuneration",
+    "amount_cr": 0.9
+   },
+   {
+    "party": "Mr. Lalit Agarwal",
+    "nature": "Whole Time Director - Remuneration",
+    "amount_cr": 0.9
+   },
+   {
+    "party": "Mr. Lalit Agarwal",
+    "nature": "Whole Time Director - Rent",
+    "amount_cr": 0.15
+   },
+   {
+    "party": "Mr. Mahendra Agarwal",
+    "nature": "Director - Remuneration",
+    "amount_cr": 0.54
+   },
+   {
+    "party": "Mrs. Pooja Agarwal",
+    "nature": "Relatives of KMP - Rent",
+    "amount_cr": 0.054
+   },
+   {
+    "party": "Mr. Vipin Agarwal",
+    "nature": "Chief Financial Officer - Remuneration",
+    "amount_cr": 0.42
+   },
+   {
+    "party": "Ms. Yashee Agrawal",
+    "nature": "Company Secretary - Remuneration",
+    "amount_cr": 0.0613
+   },
+   {
+    "party": "Mr. Nilesh Agarwal",
+    "nature": "Relatives of KMP - Salary",
+    "amount_cr": 0.216
+   },
+   {
+    "party": "Mr. Virel Agarwal",
+    "nature": "Relatives of KMP - Salary",
+    "amount_cr": 0.3
+   },
+   {
+    "party": "ANZ Transporters",
+    "nature": "Firm in which Directors are Partners - Freight Paid",
+    "amount_cr": 3.5411
+   },
+   {
+    "party": "ANZ Transporters",
+    "nature": "Firm in which Directors are Partners - Transportation Charges Received",
+    "amount_cr": 0.8037
+   },
+   {
+    "party": "ANZ Transporters",
+    "nature": "Firm in which Directors are Partners - Labour charges Received",
+    "amount_cr": 0.0147
+   },
+   {
+    "party": "ANZ Transporters",
+    "nature": "Firm in which Directors are Partners - Spare Parts & Oil",
+    "amount_cr": 0.0106
+   },
+   {
+    "party": "Agarwal Gas Carriers",
+    "nature": "Firm in which Directors are Partners - Freight Paid",
+    "amount_cr": 2.7635
+   },
+   {
+    "party": "Agarwal Gas Carriers",
+    "nature": "Firm in which Directors are Partners - Labour charges Received",
+    "amount_cr": 0.0147
+   },
+   {
+    "party": "Agarwal Gas Carriers",
+    "nature": "Firm in which Directors are Partners - Spare Parts & Oil",
+    "amount_cr": 0.0065
+   },
+   {
+    "party": "Agarwal Motor Repairs",
+    "nature": "Proprietorship - Transportation Charges Received",
+    "amount_cr": 2.8631
+   },
+   {
+    "party": "Murlidhar Ishwardas Balotra",
+    "nature": "Concern in which Relative of KMP are interested - Purchase of HSD/OIL",
+    "amount_cr": 0.4843
+   },
+   {
+    "party": "Balaji Tyres",
+    "nature": "Proprietorship - Tyres and Spare Parts purchased",
+    "amount_cr": 1.2015
+   },
+   {
+    "party": "Agarwal Translink P. Ltd",
+    "nature": "Company in which Directors are Directors - Freight Paid",
+    "amount_cr": 6.6121
+   },
+   {
+    "party": "Agarwal Translink P. Ltd",
+    "nature": "Company in which Directors are Directors - Transportation Charges Received",
+    "amount_cr": 0.9545
+   },
+   {
+    "party": "Agarwal Translink P. Ltd",
+    "nature": "Company in which Directors are Directors - Labour charges Received",
+    "amount_cr": 0.0077
+   },
+   {
+    "party": "Agarwal Translink P. Ltd",
+    "nature": "Company in which Directors are Directors - Spare Parts & Oil",
+    "amount_cr": 0.0196
+   },
+   {
+    "party": "Agarwal Translink P. Ltd",
+    "nature": "Company in which Directors are Directors - HSD/OIL",
+    "amount_cr": 5.3272
+   },
+   {
+    "party": "Bituminex Cochin Pvt Ltd",
+    "nature": "100% Subsidiary - Sale of Material to Subsidiary",
+    "amount_cr": 3.6668
+   },
+   {
+    "party": "AICL Overseas FZ-LLC",
+    "nature": "100% Subsidiary - Loan Given",
+    "amount_cr": 25.9297
+   },
+   {
+    "party": "AICL Overseas FZ-LLC",
+    "nature": "100% Subsidiary - Loan received back",
+    "amount_cr": 1.0041
+   },
+   {
+    "party": "AICL Overseas FZ-LLC",
+    "nature": "100% Subsidiary - Interest Received",
+    "amount_cr": 6.901
+   },
+   {
+    "party": "AICL Overseas FZ-LLC",
+    "nature": "100% Subsidiary - Guarantee Commission",
+    "amount_cr": 0.5288
+   },
+   {
+    "party": "Konkan Storage System (Karwar) Limited",
+    "nature": "100% Subsidiary - Expenses Payment made on behalf",
+    "amount_cr": 0.8129
+   },
+   {
+    "party": "Konkan Storage System (Karwar) Limited",
+    "nature": "100% Subsidiary - Investment in equity shares",
+    "amount_cr": 22
+   },
+   {
+    "party": "RKCIPL Karmala Tembhurni Highways Pvt Limited",
+    "nature": "26% Associates Company - Investment in equity shares",
+    "amount_cr": 2.6e-05
+   },
+   {
+    "party": "Shiva Roadline",
+    "nature": "Proprietorship - Transportation Charges Received",
+    "amount_cr": 0.1343
+   },
+   {
     "party": "Related Parties",
     "nature": "Sales",
     "amount_cr": 8.5
    },
    {
-    "party": "Related parties",
+    "party": "Related Parties",
     "nature": "Loans & advances given",
     "amount_cr": 94.66
    },
    {
-    "party": "Related parties",
+    "party": "Related Parties",
     "nature": "Investment in Related Parties",
     "amount_cr": 40.73
    },
    {
-    "party": "Konkan Storage Systems (Karwar) Private Limited",
-    "nature": "Investment in equity shares resulting in wholly owned subsidiary",
-    "amount_cr": null
+    "party": "AICL Overseas FZ LLC",
+    "nature": "Unsecured loan granted to overseas wholly owned subsidiary",
+    "amount_cr": 94.657
    },
    {
     "party": "AICL Overseas FZ LLC",
-    "nature": "Unsecured loan granted and guarantee provided for loan availed by subsidiary",
-    "amount_cr": 94.657
+    "nature": "Guarantee provided for loan taken by overseas wholly owned subsidiary from bank",
+    "amount_cr": 37.0
    },
    {
     "party": "AICL Overseas FZ LLC",
@@ -1085,6 +1468,26 @@
     "party": "Firms in which directors and/or relative of directors are partners/proprietor",
     "nature": "Advances recoverable",
     "amount_cr": 11.25
+   },
+   {
+    "party": "Subsidiary",
+    "nature": "Interest on loan to subsidiary",
+    "amount_cr": 6.901
+   },
+   {
+    "party": "Subsidiary",
+    "nature": "Guarantee commission from subsidiary",
+    "amount_cr": 0.5288
+   },
+   {
+    "party": "Subsidiary",
+    "nature": "Stand-by Letter of Credit (SBLC) issued by banker in favor of overseas subsidiary",
+    "amount_cr": 37.0
+   },
+   {
+    "party": "Subsidiary",
+    "nature": "Loan to Subsidiary (Unhedged Foreign currency exposure)",
+    "amount_cr": 94.6571
    },
    {
     "party": "Jaiprakash Agarwal",
@@ -1389,31 +1792,31 @@
   ],
   "contingent_liabilities": [
    {
-    "nature": "Property Tax related Bills from Panvel Municipal Corporation for Industrial Plots No.36 & 37 at MIDC Industrial Estate, Taloja, Dist. Raigad, amounting to Rs 2,39,225/- & Rs 12,31,501/- respectively; Civil Writ Petition filed by Taloja Manufacturers' Association (TMA) and its Members (Company being a Member) jointly in the H'ble High Court of Judicature at Bombay against the State of Maharashtra & Others, pending for disposal",
+    "nature": "Property Tax related Bills from Panvel Municipal Corporation for Industrial Plots No.36 & 37 at MIDC Taloja (Rs 2,39,225 & Rs 12,31,501)",
+    "amount_cr": 0.1470726
+   },
+   {
+    "nature": "LBT demand on erstwhile merged Company Agarwal Petrochem Private Limited by Panvel Municipal Corporation",
     "amount_cr": null
    },
    {
-    "nature": "LBT demand raised by Panvel Municipal Corporation (PMC) on erstwhile merged Company, Agarwal Petrochem Private Limited",
+    "nature": "Civil Writ Petition filed by Taloja Manufacturers' Association against State of Maharashtra & Others regarding Property Tax bills",
     "amount_cr": null
    },
    {
-    "nature": "Special Additional Duty refunds - Customs Appeals at CESTAT Hyderabad",
+    "nature": "Customs appeals for Special Additional Duty refunds of Rs 86.55 Lakhs",
     "amount_cr": 0.8655
    },
    {
-    "nature": "GST penalty under Section 129(1)(a) of CGST Act",
+    "nature": "GST penalty demand of Rs 2,47,192",
     "amount_cr": 0.0247192
    },
    {
-    "nature": "PMC demand - Writ Petition in Bombay High Court",
+    "nature": "PMC demand case pending in Bombay High Court",
     "amount_cr": null
    },
    {
-    "nature": "Income Tax demand for AY 2023-24",
-    "amount_cr": 37.7783
-   },
-   {
-    "nature": "LBT Demand",
+    "nature": "Local Body Tax (LBT) Demand",
     "amount_cr": 0.1129
    },
    {
@@ -1425,12 +1828,8 @@
     "amount_cr": 0.1178
    },
    {
-    "nature": "Guarantee issued for Borrowing - AICL Overseas FZ-LLC",
-    "amount_cr": 37.0
-   },
-   {
-    "nature": "Income Tax Paid - Under Protest",
-    "amount_cr": 0.88
+    "nature": "Income Tax Demand for AY 2023-24",
+    "amount_cr": 37.7783
    },
    {
     "nature": "GST Paid - Under Protest",
@@ -1439,6 +1838,42 @@
    {
     "nature": "Custom Duty - Under Protest",
     "amount_cr": 0.002
+   },
+   {
+    "nature": "Stand-by Letter of Credit (SBLC) issued by banker in favor of overseas subsidiary",
+    "amount_cr": 37.0
+   },
+   {
+    "nature": "Claims against the Company not acknowledged as debts - Goods and Services Tax",
+    "amount_cr": 0.0555
+   },
+   {
+    "nature": "Claims against the Company not acknowledged as debts - Income Tax",
+    "amount_cr": 37.7783
+   },
+   {
+    "nature": "Claims against the Company not acknowledged as debts - Local Body Tax",
+    "amount_cr": 0.1411
+   },
+   {
+    "nature": "Claims against the Company not acknowledged as debts - Special Additional Duty",
+    "amount_cr": 0.8199
+   },
+   {
+    "nature": "Claims against the Company not acknowledged as debts - Municipal Corporation Tax",
+    "amount_cr": 0.1178
+   },
+   {
+    "nature": "Claim by port landlord towards minimum guarantee tariff",
+    "amount_cr": 1.5884
+   },
+   {
+    "nature": "Guarantee issued for Borrowing of AICL Overseas FZ-LLC",
+    "amount_cr": 37.0
+   },
+   {
+    "nature": "Income Tax Paid - Under Protest",
+    "amount_cr": 0.88
    },
    {
     "nature": "Goods and Services Tax",
@@ -1472,69 +1907,84 @@
     "note": "CRISIL Long term Rating \u2013 Crisil A/Negative"
    },
    {
-    "lender_or_type": "Bank(s)",
+    "lender_or_type": "Bank loans",
     "amount_cr": null,
-    "note": "Guarantees provided on behalf of WOS to bank(s)"
+    "note": "Company has met all obligations towards repayment of principal and interest"
+   },
+   {
+    "lender_or_type": "Foreign currency loan",
+    "amount_cr": null,
+    "note": "Company has foreign currency loan and trade payables, exposed to foreign exchange risk"
    },
    {
     "lender_or_type": "Banks",
     "amount_cr": null,
-    "note": "Working capital limits in excess of Rs. 5 crores secured by current assets; quarterly returns not in agreement with books of account"
+    "note": "Working capital limits in excess of Rs. 5 crores sanctioned on basis of security of current assets; quarterly returns/statements filed with banks not in agreement with books of account (details in note no 19)"
    },
    {
-    "lender_or_type": "Bank",
-    "amount_cr": 37.0,
-    "note": "Guarantee provided for loan taken by overseas wholly owned subsidiary AICL Overseas FZ LLC"
+    "lender_or_type": "Term loans",
+    "amount_cr": null,
+    "note": "Term loans availed during the year were applied for the purposes for which they were obtained"
    },
    {
     "lender_or_type": "Short Term Borrowings",
     "amount_cr": 141.98,
-    "note": "As at 31st March 2026 (Rs 14,198.47 lakhs)"
+    "note": "As at 31st March 2026 (Current Borrowings)"
    },
    {
     "lender_or_type": "Long Term Borrowings",
     "amount_cr": 5.56,
-    "note": "As at 31st March 2026 (Rs 556.48 lakhs)"
+    "note": "As at 31st March 2026 (Non-Current Borrowings)"
    },
    {
     "lender_or_type": "HDFC Bank Ltd - Vehicle Loans",
     "amount_cr": 9.05,
-    "note": "Secured against specific vehicle financed, interest 7.49% to 9.07% p.a., repayable in EMIs"
+    "note": "Secured against specific vehicle financed; ROI 7.49% to 9.07% p.a.; repayable in equated monthly installments"
    },
    {
-    "lender_or_type": "Kotak Mahindra Bank - Working Capital",
+    "lender_or_type": "Kotak Mahindra Bank - Working Capital Facility",
     "amount_cr": 69.5,
-    "note": "Secured against hypothecation of stock, book debts, current assets, movable fixed assets; further secured by FD of Rs 700 lakhs as 10% cash margin"
+    "note": "Secured against hypothecation of stock, book debts, current assets, movable fixed assets; further secured by FD of Rs. 700 lakhs as 10% cash margin; ROI 7.30% to 9.25% p.a."
    },
    {
-    "lender_or_type": "IDFC First Bank - Working Capital",
+    "lender_or_type": "IDFC First Bank - Working Capital Facility",
     "amount_cr": 25.0,
-    "note": "Secured against hypothecation of stock, book debts, current assets, movable fixed assets; further secured by FD of Rs 250 lakhs as 10% cash margin"
+    "note": "Secured against hypothecation of stock, book debts, current assets, movable fixed assets; further secured by FD of Rs. 250 lakhs as 10% cash margin; ROI 7.75% to 10.15% p.a."
    },
    {
-    "lender_or_type": "HDFC Bank Ltd - Working Capital",
-    "amount_cr": 80.0,
-    "note": "Secured against hypothecation of stock, book debts, current assets, movable fixed assets; further secured by FD of Rs 500 lakhs as 10% cash margin"
+    "lender_or_type": "HDFC Bank Ltd - Working Capital Facility",
+    "amount_cr": 50.0,
+    "note": "Secured against hypothecation of stock, book debts, current assets, movable fixed assets; further secured by FD of Rs. 500 lakhs as 10% cash margin; ROI 7.40% to 9.00% p.a."
    },
    {
-    "lender_or_type": "Axis Bank Ltd - Working Capital",
-    "amount_cr": 120.0,
-    "note": "Secured against hypothecation of stock, book debts, current assets, movable fixed assets; further secured by FD of Rs 700 lakhs as 10% cash margin"
+    "lender_or_type": "Axis Bank Ltd - Working Capital Facility",
+    "amount_cr": 70.0,
+    "note": "Secured against hypothecation of stock, book debts, current assets, movable fixed assets; further secured by FD of Rs. 700 lakhs as 10% cash margin; ROI 7.05% to 9.65% p.a."
    },
    {
-    "lender_or_type": "RBL Bank - Working Capital",
-    "amount_cr": 40.0,
-    "note": "Secured against hypothecation of stock, book debts, current assets, movable fixed assets"
+    "lender_or_type": "RBL Bank - Working Capital Facility",
+    "amount_cr": 25.0,
+    "note": "Secured against hypothecation of stock, book debts, current assets, movable fixed assets; ROI 7.10% p.a."
    },
    {
-    "lender_or_type": "HDFC Bank Ltd - Overdraft against FD",
+    "lender_or_type": "HDFC Bank Ltd - Overdraft against Fixed Deposit",
     "amount_cr": 2.28,
-    "note": "Secured against fixed deposits of Rs 641.41 lakhs"
+    "note": "Secured against fixed deposits of Rs. 641.41 lakhs; ROI 1% over FD rate"
    },
    {
-    "lender_or_type": "Union Bank of India - Overdraft against FD",
-    "amount_cr": 3.17,
-    "note": "Secured against fixed deposits of Rs 641.41 lakhs"
+    "lender_or_type": "Union Bank of India - Overdraft against Fixed Deposit",
+    "amount_cr": 3.15,
+    "note": "Secured against fixed deposits of Rs. 641.41 lakhs; ROI 1% over FD rate and 7.70% p.a."
+   },
+   {
+    "lender_or_type": "Borrowings (Total)",
+    "amount_cr": 147.5495,
+    "note": "As at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Secured working capital credit facility from Banks (Undrawn)",
+    "amount_cr": 130.9721,
+    "note": "As at 31st March 2026"
    },
    {
     "lender_or_type": "Borrowings (Current)",
@@ -1552,82 +2002,84 @@
     "note": "As at 31st March 2026: Rs. 33,596.24 lakhs"
    },
    {
-    "lender_or_type": "Cash Credit & Overdraft Accounts",
+    "lender_or_type": "Banks (Cash Credit & Overdraft Accounts)",
     "amount_cr": 24.52,
-    "note": "Secured by hypothecation of inventories"
+    "note": "Secured by hypothecation of inventories; details in note 19"
    },
    {
     "lender_or_type": "HDFC Bank Ltd - Vehicle Loans",
     "amount_cr": 11.43,
-    "note": "Secured against hypothecation of specific vehicle financed; interest 7.49% to 9.07% p.a.; repayable in equated monthly installments; some charges pending registration with ROC"
+    "note": "Secured against hypothecation of specific vehicle financed; interest rate 7.49% to 9.07% p.a.; repayable in equated monthly installments"
    },
    {
     "lender_or_type": "Axis Bank Ltd - Vehicle Loans",
     "amount_cr": 0.53,
-    "note": "Secured against hypothecation of specific vehicle financed; interest 8.40% p.a.; repayable in equated monthly installments"
+    "note": "Secured against hypothecation of specific vehicle financed; interest rate 8.40% p.a.; repayable in equated monthly installments"
    },
    {
-    "lender_or_type": "HDFC Bank Ltd - Term Loans (AICL Overseas FZ LLC)",
+    "lender_or_type": "HDFC Bank Ltd - Term Loan (AICL Overseas FZ LLC)",
     "amount_cr": 185.49,
-    "note": "Foreign currency term loans for purchase of petroleum vessels; secured against specific vessels and cross-collateralized; interest 3M SOFR/LIBOR + 2.00% to 2.50% p.a.; SBLC facility of parent company secured against hypothecation of stock, book debts, current assets, movable & immovable fixed assets of parent company and immovable property of its directors"
+    "note": "Foreign currency term loans for purchase of petroleum vessels; secured against specific vessels and cross-collateralized; interest rates 3M SOFR/LIBOR + 2.00% to 2.50%"
    },
    {
-    "lender_or_type": "Working Capital Finance - Kotak Mahindra Bank",
-    "amount_cr": 0,
-    "note": "Sanction limit Rs 6,950 lakhs; credit balance in cash credit account; secured by hypothecation of stock, book debts, current assets, movable fixed assets and fixed deposit worth Rs 700 lakhs as 10% cash margin"
+    "lender_or_type": "Working Capital Finance - Multiple Banks",
+    "amount_cr": 138.5,
+    "note": "Secured against hypothecation of stock, book debts, current assets, movable fixed assets; includes cash credit, WCDL, overdraft; interest rates 7.05% to 10.55%"
    },
    {
-    "lender_or_type": "Working Capital Finance - IDFC First Bank",
-    "amount_cr": 0,
-    "note": "Sanction limit Rs 2,500 lakhs; credit balance in cash credit account; secured by hypothecation of stock, book debts, current assets, movable fixed assets and fixed deposit worth Rs 250 lakhs as 10% cash margin"
+    "lender_or_type": "Kotak Mahindra Bank - Working Capital",
+    "amount_cr": 69.5,
+    "note": "Secured against hypothecation of current assets and fixed deposit of Rs 700 lakhs as 10% cash margin; interest 8.10% to 9.10%"
    },
    {
-    "lender_or_type": "Working Capital Finance - HDFC Bank Ltd",
-    "amount_cr": 0,
-    "note": "Sanction limit Rs 5,000 lakhs; credit balance in cash credit account; secured by hypothecation of stock, book debts, current assets, movable fixed assets and fixed deposit worth Rs 500 lakhs as 10% cash margin"
+    "lender_or_type": "HDFC Bank Ltd - Working Capital",
+    "amount_cr": 50.0,
+    "note": "Secured against hypothecation of current assets and fixed deposit of Rs 500 lakhs as 10% cash margin; interest 8.50% to 9.75%"
    },
    {
-    "lender_or_type": "Working Capital Finance - Axis Bank Ltd",
-    "amount_cr": 0,
-    "note": "Sanction limit Rs 7,000 lakhs; credit balance in cash credit account; secured by hypothecation of stock, book debts, current assets, movable fixed assets and fixed deposit worth Rs 700 lakhs as 10% cash margin"
+    "lender_or_type": "Axis Bank Ltd - Working Capital",
+    "amount_cr": 70.0,
+    "note": "Secured against hypothecation of current assets and fixed deposit of Rs 700 lakhs as 10% cash margin; interest 7.75% to 9.85%"
    },
    {
-    "lender_or_type": "Working Capital Finance - RBL Bank",
-    "amount_cr": 0,
-    "note": "Sanction limit Rs 2,500 lakhs; credit balance in cash credit account; secured by hypothecation of stock, book debts, current assets, movable fixed assets"
+    "lender_or_type": "IDFC First Bank - Working Capital",
+    "amount_cr": 25.0,
+    "note": "Secured against hypothecation of current assets and fixed deposit of Rs 250 lakhs as 10% cash margin; interest 9.75% to 10.55%"
    },
    {
-    "lender_or_type": "Overdraft from Banks against Fixed Deposits",
-    "amount_cr": 0.55,
-    "note": "Secured against fixed deposits of Rs 676.42 lakhs held with respective banks"
+    "lender_or_type": "RBL Bank - Working Capital",
+    "amount_cr": 25.0,
+    "note": "Secured against hypothecation of current assets; interest 7.10%"
    },
    {
-    "lender_or_type": "Total Non-Current Borrowings (as at 31st March 2026)",
-    "amount_cr": 121.76,
-    "note": "Includes vehicle loans, term loans of overseas subsidiary"
+    "lender_or_type": "Overdraft against Fixed Deposits - Multiple Banks",
+    "amount_cr": 6.76,
+    "note": "Secured against fixed deposits of Rs 676.42 lakhs"
    },
    {
-    "lender_or_type": "Total Current Borrowings (as at 31st March 2026)",
-    "amount_cr": 214.2,
-    "note": "Includes working capital finance, overdraft, current maturity of long term borrowings"
+    "lender_or_type": "Total borrowings including current maturities",
+    "amount_cr": 263.1386,
+    "note": "Net debt as at 31st March 2026"
    }
   ],
   "litigation": [
-   "Civil Writ Petition filed by Taloja Manufacturers' Association (TMA) and its Members (Company being a Member) jointly in the H'ble High Court of Judicature at Bombay against the State of Maharashtra & Others regarding Property Tax bills from Panvel Municipal Corporation, pending for disposal",
-   "LBT demand raised by Panvel Municipal Corporation (PMC) on erstwhile merged Company, Agarwal Petrochem Private Limited",
-   "Writ Petition in Bombay High Court against PMC demand - interim relief granted, matter pending adjudication",
-   "Three Customs Appeals filed at CESTAT Hyderabad against Commissioner (Appeals) orders setting aside refund of Special Additional Duty aggregating Rs 86.55 Lakhs",
-   "Appeal filed before Appellate Authority against GST penalty of Rs 2,47,192 for e-way bill non-compliance",
-   "Penalty / Fine of Rs. 1,59,640 imposed by GST Authority due to discrepancy in goods transported vs declared in tax invoice and e-way bill; Company filed refund claim for goods stolen in transit.",
-   "Income Tax demand of Rs. 3,777.83 lacs for AY 2023-24 pending at Commissioner of Income Tax (Appeal)",
-   "LBT Demand of Rs. 11.29 lacs for Jan-Mar 2017 stayed by High Court",
-   "Custom Act Special Additional Duty of Rs. 81.99 lacs for FY 2016-17 & 2017-18 pending at CESTAT, Hyderabad",
-   "Panvel Municipal Corporation Tax of Rs. 11.78 lacs from FY 2016-17 onwards pending at Bombay High Court",
-   "GST Paid - Under Protest: Rs 5.55 Lakhs (as at 31st March 2026)",
-   "Custom Duty - Under Protest: Rs 0.20 Lakhs (as at 31st March 2026)",
+   "Civil Writ Petition filed by Taloja Manufacturers' Association (TMA) and its Members (Company being a Member) jointly in H'ble High Court of Judicature at Bombay against State of Maharashtra & Others regarding Property Tax bills - pending for disposal",
+   "Property Tax dispute with Panvel Municipal Corporation for Industrial Plots No.36 & 37 at MIDC Taloja",
+   "LBT demand dispute with Panvel Municipal Corporation on erstwhile merged Company Agarwal Petrochem Private Limited",
+   "Writ Petition in Bombay High Court against PMC demand - interim relief granted, matter pending",
+   "Three Customs appeals filed at CESTAT Hyderabad against Commissioner (Appeals) orders setting aside refund orders for Rs 86.55 Lakhs",
+   "GST penalty appeal filed before Appellate Authority for Rs 2,47,192 regarding e-way bill non-compliance",
+   "Penalty/Fine of Rs. 1,59,640 imposed by GST Authority due to goods stolen in transit during transportation, resulting in discrepancy between actual quantity received and particulars declared in tax invoice and e-way bill. Company filed formal refund claim.",
+   "Fine of Rs. 27,000 each from NSE and BSE due to casual vacancy arising from resignation of erstwhile Compliance Officer & Company Secretary w.e.f. closing of business hours on February 20, 2025",
+   "Local Body Tax (LBT) Demand of Rs. 11.29 lakhs for Jan-March 2017 - stayed by Hon. High Court in response to Writ Petition",
+   "Custom Act Special Additional Duty of Rs. 81.99 lakhs for FY 2016-17 & 2017-18 - pending at CESTAT, Custom Division Bench-2, Hyderabad",
+   "Panvel Municipal Corporation Tax of Rs. 11.78 lakhs for FY 2016-17 onwards - Civil Writ Petition filed with Hon. Bombay High Court through Taloja Manufacturers Association",
+   "Income Tax Demand of Rs. 3,777.83 lakhs for Assessment Year 2023-24 - pending at Commissioner of Income Tax (Appeal)",
+   "The Company's pending litigations comprise of claims against the Company and proceedings pending with tax, other authorities and court.",
    "Pending litigation as at 31st March 2026 disclosed in Note 37 to consolidated financial statements",
-   "Claims against the Group not acknowledged as debts: Goods and Services Tax, Income Tax, Local Body Tax, Special Additional Duty, Municipal Corporation Tax",
-   "Claim by port landlord towards minimum guarantee tariff (sum equivalent to claim deposited with court and shown under Security Deposit)"
+   "Income Tax Paid - Under Protest: Rs. 87.90 lakhs",
+   "GST Paid - Under Protest: Rs. 6.04 lakhs",
+   "Custom Duty - Under Protest: Rs. 0.20 lakhs"
   ],
   "orders_or_contracts": [
    {

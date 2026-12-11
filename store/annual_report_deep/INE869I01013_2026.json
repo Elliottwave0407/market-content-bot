@@ -6,7 +6,8 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 960383,
  "chunks": 25,
- "chunks_ok": 22,
+ "chunks_ok": 25,
+ "reread": 1,
  "facts": {
   "business": {
    "description": "GTPL Hathway Limited is India's largest Multi-System Operator (MSO) and a leading private wired Broadband service provider, delivering Digital TV, High-Speed Broadband, and OTT services across 26 states and 5 Union Territories, connecting 12 Mn+ households.",
@@ -14,32 +15,27 @@
     {
      "name": "Digital TV",
      "share_of_revenue_pct": null,
-     "note": "975+ channels including 97+ HD, 130+ owned & operated platform services, 9.40 Mn active STBs, 8.70 Mn paying subscribers, 48K+ business partners, prepaid model with 80%+ digital collection"
+     "note": "975+ channels including 97+ HD, 130+ owned & operated channels, 9.40 Mn active STBs, 8.70 Mn paying subscribers, 48K+ business partners, HITS platform (GTPL Infinity) launched Nov 2025"
     },
     {
      "name": "Broadband",
      "share_of_revenue_pct": null,
-     "note": "High-speed wireline connectivity up to 200 Mbps with unlimited data, 1.06 Mn active subscribers, 5.95 Mn Homepass, 75% FTTX-enabled, ARPU Rs 465, avg data consumption 436 GB/month"
+     "note": "Up to 200 Mbps speed with unlimited data, 1.06 Mn active subscribers, 5.95 Mn Homepass, 75% Homepass FTTX-enabled, ARPU Rs 465, avg data consumption 436 GB/month"
     },
     {
      "name": "OTT Aggregation (GTPL Genie+)",
      "share_of_revenue_pct": null,
-     "note": "20+ premium streaming apps (JioHotstar, SonyLIV, ZEE5) in single subscription across mobile, tablet, smart TV"
-    },
-    {
-     "name": "GTPL Infinity (HITS)",
-     "share_of_revenue_pct": null,
-     "note": "Headend-in-the-Sky satellite platform delivering ~1,000 TV channels (~100 HD) pan-India via Telkom-4 satellite (PT Telkomsat partnership), greenfield teleport in Ahmedabad, single dish antenna reception, 24-hour partner go-live"
+     "note": "25+ OTT apps including JioHotstar, SonyLIV, ZEE5, unified streaming across mobile, tablet, smart TV"
     },
     {
      "name": "GTPL Buzz",
      "share_of_revenue_pct": null,
-     "note": "Integrated self-service & entertainment platform: subscription management, payments, 400+ Live TV channels, multilingual support on Android/iOS/web"
+     "note": "Self-service & entertainment platform: subscription management, payments, 400+ Live TV channels, multilingual support"
     },
     {
      "name": "GTPL GIVA",
      "share_of_revenue_pct": null,
-     "note": "AI-powered conversational chatbot for 24/7 customer support across WhatsApp, App, website; 9 languages; ~35% complaints raised via assistant"
+     "note": "AI-powered chatbot for 24/7 customer support across WhatsApp, App, website; ~35% complaints raised via assistant; supports 9 languages"
     },
     {
      "name": "Digital Television Business",
@@ -54,12 +50,27 @@
     {
      "name": "Wired Broadband",
      "share_of_revenue_pct": null,
-     "note": "ISP revenue Rs 5,580 million in FY2025-26; 1,060 thousand subscribers; ARPU Rs 465; 5.95 million home pass"
+     "note": "High-speed internet through fiber network with unlimited data plans for residential, enterprise, and small business customers; 1,060 thousand subscribers as of March 2026"
     },
     {
      "name": "In-House Platform Services",
      "share_of_revenue_pct": null,
-     "note": "GTPL Buzz, GTPL Genie+, OTT bundles, cloud gaming, Live TV, AI-enabled customer service, vernacular digital applications"
+     "note": "GTPL Buzz, GTPL Genie+, cloud gaming, Live TV, AI-enabled customer service, vernacular digital applications, OTT bundles (DistroTV, OTTplay)"
+    },
+    {
+     "name": "Enterprise & Government Services",
+     "share_of_revenue_pct": null,
+     "note": "1,750+ enterprise customers and 30+ government projects"
+    },
+    {
+     "name": "Cable TV services",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Wired broadband services",
+     "share_of_revenue_pct": null,
+     "note": ""
     },
     {
      "name": "Digital TV and Wired Broadband Service Provider",
@@ -72,14 +83,14 @@
      "note": "Core operations focus on service delivery rather than manufacturing physical products; uses set-top boxes and related devices"
     },
     {
-     "name": "Cable TV services",
+     "name": "Digital Cable TV Services",
      "share_of_revenue_pct": null,
-     "note": ""
+     "note": "Includes Conditional Access System (CAS) and Subscriber Management System (SMS)"
     },
     {
-     "name": "Broadband/Internet services",
+     "name": "Cable Television subscription",
      "share_of_revenue_pct": null,
-     "note": ""
+     "note": "Revenue recognition from Cable Television business identified as Key Audit Matter due to significance of volumes of data processed by IT systems for subscription revenue including impact of subscription plans and related agreements with local cable operators"
     },
     {
      "name": "Cable TV subscription",
@@ -112,69 +123,69 @@
      "note": "Recognised over the time when the criteria for recognising revenue over the time as per IND AS 115 are met"
     },
     {
-     "name": "Other Operating Revenues",
+     "name": "Other Operating Income",
      "share_of_revenue_pct": null,
      "note": "Comprises of fees received for Lease & Rent of Equipment, consultancy services and License Fees"
     },
     {
      "name": "HITS Broadcasting services",
      "share_of_revenue_pct": null,
-     "note": "Headend-In-The-Sky platform licensed for 10-year period"
+     "note": "10-year license obtained from MIB, capitalised on go-live of HITS project"
     },
     {
      "name": "Internet Service Provider (ISP)",
      "share_of_revenue_pct": null,
-     "note": "Revenue from ISP business included in Sale of Services"
+     "note": "Revenue from ISP license included in Sale of Services"
     },
     {
      "name": "Subscription Income",
-     "share_of_revenue_pct": null,
-     "note": "Revenue of Rs 8,684.80 Million for year ended March 31, 2026"
+     "share_of_revenue_pct": 36.0,
+     "note": "Revenue from cable TV subscription services"
     },
     {
      "name": "Placement / Marketing Income / Incentive Income",
-     "share_of_revenue_pct": null,
-     "note": "Revenue of Rs 14,324.44 Million for year ended March 31, 2026"
+     "share_of_revenue_pct": 59.4,
+     "note": "Revenue from channel placement and marketing incentives"
     },
     {
      "name": "Projects (Including O&M)",
-     "share_of_revenue_pct": null,
-     "note": "Revenue of Rs 955.31 Million for year ended March 31, 2026"
+     "share_of_revenue_pct": 4.0,
+     "note": "EPC project revenue including O&M"
     },
     {
      "name": "Activation Income",
-     "share_of_revenue_pct": null,
-     "note": "Revenue of Rs 48.69 Million for year ended March 31, 2026"
+     "share_of_revenue_pct": 0.2,
+     "note": "Activation revenue"
     },
     {
      "name": "Cable Television Franchise",
      "share_of_revenue_pct": null,
-     "note": "Represents purchase consideration of a network mainly attributable to acquisition of subscribers and other rights, permission etc. attached to a network. Useful life 5-20 years as per contractual terms."
+     "note": "Represents purchase consideration of a network mainly attributable to acquisition of subscribers and other rights, permission etc. attached to a network."
     },
     {
      "name": "Non-Compete Franchise",
      "share_of_revenue_pct": null,
-     "note": "Intangible asset with useful life 5-20 years as per contractual terms."
+     "note": "Represents purchase consideration of a network mainly attributable to acquisition of subscribers and other rights, permission etc. attached to a network."
     },
     {
      "name": "Internet Service Provider Franchise",
      "share_of_revenue_pct": null,
-     "note": "Intangible asset."
+     "note": ""
     },
     {
      "name": "Movie & Serial Rights",
      "share_of_revenue_pct": null,
-     "note": "Intangible asset."
+     "note": ""
     },
     {
      "name": "Software",
      "share_of_revenue_pct": null,
-     "note": "Useful life 1-5 years."
+     "note": ""
     },
     {
      "name": "Set Top Boxes (STBs)",
      "share_of_revenue_pct": null,
-     "note": "Capitalised when issued from warehouse for installation at customer premises. Useful life 5-8 years based on technical advice."
+     "note": "Capitalised when issued from warehouse for installation at customer premises; useful life 5-8 years."
     },
     {
      "name": "Co-Axial Cables",
@@ -187,49 +198,70 @@
      "note": "Useful life 10 years."
     },
     {
-     "name": "Project Revenue",
+     "name": "ISP services",
      "share_of_revenue_pct": null,
-     "note": "Revenue from projects awarded to the Group"
+     "note": ""
     },
     {
-     "name": "Placement Services",
+     "name": "Internet Services Provider Access Revenue",
      "share_of_revenue_pct": null,
-     "note": "Revenue recognised over time"
+     "note": "Revenue from internet services under ISP license"
     },
     {
-     "name": "EPC Contract Revenue",
+     "name": "Placement / Marketing Income",
+     "share_of_revenue_pct": null,
+     "note": "Revenue from placement and marketing services"
+    },
+    {
+     "name": "Activation Charges",
+     "share_of_revenue_pct": null,
+     "note": "Revenue from activation charges"
+    },
+    {
+     "name": "Other Operational Income",
+     "share_of_revenue_pct": null,
+     "note": "Other operating revenues"
+    },
+    {
+     "name": "Placement services",
+     "share_of_revenue_pct": null,
+     "note": "Revenue recognised over time although customer pays up-front in full"
+    },
+    {
+     "name": "EPC contract revenue",
      "share_of_revenue_pct": null,
      "note": "Revenue recognised on completion of milestone with reference to end to end connectivity of each location"
     }
    ],
    "customers": [
-    "12 Mn+ households (Digital TV & Broadband)",
-    "48,000+ local cable operators (business partners)",
-    "200+ broadcasters",
-    "1,750+ enterprise clients",
-    "30+ government projects",
+    "12 Mn+ households (Digital TV + Broadband)",
+    "Local Cable Operators (48,000+ business partners)",
+    "200+ Broadcasters",
+    "1,750+ Enterprise clients",
+    "30+ Government projects",
     "Residential households",
     "Enterprises",
     "Small businesses",
-    "1,750+ enterprise customers",
+    "Government projects",
     "Cable TV subscribers",
     "Broadband subscribers",
     "Business-to-Business (B2B) customers, including Local Cable Operators (LCOs) and broadcasters",
     "Business-to-Consumer (B2C) direct subscribers",
-    "Commercial establishments",
+    "Primary (PP) customers",
+    "Secondary (SP) customers",
+    "local cable operators",
     "Subscribers",
     "Cable Operators",
     "Broadcasters",
     "Project-based customers",
-    "One customer contributing Rs 6,225.80 Million (March 31, 2026)",
-    "One customer contributing Rs 1,088.09 Million (March 31, 2025)",
-    "Local cable operators",
-    "Subscribers / cable operators",
-    "Distribution and reseller network",
-    "Concerned parties for lease & rent of equipment and consultancy services",
-    "Subscribers for cable TV and broadband services",
-    "Content providers/broadcasters for placement & marketing",
-    "Collection affiliates"
+    "Wide customer base distributed economically and geographically for cable business",
+    "One major customer contributing Rs 6,225.80 Million in FY2026 (Rs 1,088.09 Million in FY2025)",
+    "Broadcasters/Channels for placement/marketing",
+    "EPC Contractor for sub-contract works",
+    "subscribers / cable operators",
+    "distribution and reseller network",
+    "concerned parties for lease & rent of equipment and consultancy services",
+    "The Group has one customer contributing Rs 8,676.15 Million (March 31, 2025, one customer contributing Rs 2,307.55 Million) to the revenue of the Group."
    ],
    "geographies": [
     {
@@ -245,11 +277,11 @@
      "share_pct": null
     },
     {
-     "name": "Gujarat (largest MSO and wired broadband provider)",
+     "name": "Gujarat (Largest MSO and wired broadband provider)",
      "share_pct": null
     },
     {
-     "name": "West Bengal (second-largest MSO)",
+     "name": "West Bengal (Second-largest MSO)",
      "share_pct": null
     },
     {
@@ -261,7 +293,11 @@
      "share_pct": 100
     },
     {
-     "name": "India (Gujarat, Maharashtra)",
+     "name": "India",
+     "share_pct": 100
+    },
+    {
+     "name": "licensed service area",
      "share_pct": null
     },
     {
@@ -271,129 +307,116 @@
    ],
    "plants": [
     {
+     "location": "Ahmedabad, Gujarat (Primary Headend, Greenfield Teleport for HITS)",
+     "capacity": "NOC with 24x7 operations; HITS platform powered by Telkom-4 satellite (PT Telkomsat), ~1,000 TV channels including ~100 HD"
+    },
+    {
+     "location": "Kolkata, West Bengal (Secondary Headend)",
+     "capacity": "Strengthening coverage and service quality across Eastern India"
+    },
+    {
      "location": "Ahmedabad, Gujarat",
-     "capacity": "Primary Headend (central hub for nationwide services), Greenfield teleport for GTPL Infinity HITS platform"
+     "capacity": "Primary headend; one of world's largest C-band teleport facilities; multiple C-band transponders on Telkom-4 satellite"
     },
     {
      "location": "Kolkata, West Bengal",
-     "capacity": "Secondary Headend (strengthening coverage and service quality across Eastern India)"
-    },
-    {
-     "location": "Ahmedabad, Gujarat",
-     "capacity": "NOC (Network Operations Centre) - 24x7 operations, operational backbone for nationwide network services"
-    },
-    {
-     "location": "Ahmedabad, Gujarat",
-     "capacity": "Primary headend, nationwide Network Operations Centre (NOC), one of world's largest C-band teleport facilities, multiple C-band transponders on Telkom-4 satellite"
-    },
-    {
-     "location": "Kolkata, West Bengal",
-     "capacity": "Regional headend, secondary headend"
+     "capacity": "Regional headend"
     },
     {
      "location": "Nationwide",
-     "capacity": "Over 100,000 km owned optical fiber, 336 offices, distribution network delivering 975+ TV channels including 97+ HD channels"
+     "capacity": "Over 100,000 km owned optical fiber; 336 offices; Network Operations Centre (NOC) in Ahmedabad; secondary headend in Kolkata; distribution network delivering 975+ channels"
+    },
+    {
+     "location": "Headend locations across operational areas",
+     "capacity": "Multiple headend locations with infrastructure redundancy"
+    },
+    {
+     "location": "Disaster Recovery (DR) site in Kolkata",
+     "capacity": "Real-time data replication for customer data, CAS, SMS applications, ERP systems, and network redundancy"
     },
     {
      "location": "Various locations across India",
-     "capacity": "Cable TV network infrastructure, HITS platform, broadband network"
-    },
-    {
-     "location": "Various locations across India",
-     "capacity": "Network infrastructure including STBs, networking equipment, HITS platform"
+     "capacity": "Cable TV CGUs and HITS platform"
     }
    ],
    "competitors_named": [
     "Free DTH (rural markets)",
     "Bundled telecom offerings",
-    "Smaller regional MSOs (40-45 Mn subscribers)",
+    "Smaller MSOs (40-45 Mn subscribers)",
     "DTH operators",
     "Telecom broadband providers",
     "OTT platforms",
-    "Other MSOs",
-    "FreeDish"
+    "Other MSOs"
    ],
    "value_chain_position": "manufacturer",
    "end_markets": [
     "Residential households (Digital TV, Broadband, OTT)",
     "Enterprises (B2B broadband, government projects)",
-    "Local cable operators (content distribution)",
+    "Local Cable Operators (wholesale distribution)",
     "Digital TV subscribers",
     "Broadband subscribers",
     "Enterprise clients",
     "Government projects",
     "cable television",
     "broadband",
-    "Residential entertainment and connectivity",
-    "Enterprise connectivity",
     "Digital entertainment",
-    "Broadband services",
-    "Residential digital connectivity",
-    "Digital infrastructure",
-    "Digital television distribution",
-    "Wired broadband services",
-    "Media & Entertainment",
-    "Telecommunications",
-    "Television distribution",
+    "Broadband connectivity",
+    "Enterprise connectivity",
+    "Government digital infrastructure",
     "Residential cable TV",
     "Residential broadband",
+    "Digital television distribution",
+    "Wired broadband services",
+    "Residential consumers",
+    "Business customers",
+    "Television distribution",
     "Broadcasting services",
     "Cable television subscribers",
     "Internet service subscribers",
-    "EPC Infrastructure",
+    "Cable television distribution",
+    "Broadband internet services (through subsidiaries)",
+    "EPC infrastructure projects",
     "Internet service",
-    "Residential cable TV subscribers",
-    "Residential broadband subscribers",
-    "Commercial/institutional customers",
-    "Content broadcasters",
-    "Internet services"
+    "Cable TV",
+    "Internet Services",
+    "Projects (Including O&M)",
+    "television channels distribution",
+    "Internet through digital cable",
+    "Optical Fiber Cable infrastructure"
    ],
    "brands_or_certifications": [
-    "GTPL Infinity",
+    "GTPL Infinity (HITS)",
+    "GTPL GIGA\u00ae",
     "GTPL Buzz",
     "GTPL Genie+",
     "GTPL GIVA",
-    "GTPL GIGA\u00ae",
     "India Ratings: IND AA-/Stable (LT), IND A1+ (WC)",
-    "Brand ambassadors: Kartik Aaryan, Rashmika Mandanna (previously Boman Irani)",
+    "Brand Ambassadors: Boman Irani, Kartik Aaryan, Rashmika Mandanna",
     "GTPL FIBER",
-    "GTPL Ledger",
-    "CRM for MSO",
+    "GTPL Infinity",
+    "GTPL Infinity (HITS platform)",
     "IND AA-/Stable (LT) credit rating",
     "IND A1+ (WC) credit rating",
-    "ISO 45001",
-    "ISO 27001 certified Information Security Management System (ISMS)",
+    "ISO 45001 guidelines alignment for OHS management",
+    "ISO 27001-certified Information Security Management System (ISMS)",
     "ISO 9001:2015",
     "ISO 20000-1:2018",
     "ISO 27001:2013",
-    "ISO 45001 (Health and Safety Management System)",
-    "ISO 27001",
-    "HITS License from Ministry of Information and Broadcasting",
-    "GTPL Hathway",
-    "HITS Broadcasting License from Ministry of Information and Broadcasting"
+    "ISO 27001 certified for Information Security Management System",
+    "HITS License from Ministry of Information and Broadcasting"
    ],
    "raw_materials": [
-    "Optical fiber",
-    "C-band satellite transponders (Telkom-4)",
-    "Customer premises equipment (CPE)",
-    "Headend equipment",
-    "Network infrastructure hardware",
     "Set-top boxes",
     "Network equipment",
     "Copper cables",
-    "Packaging materials",
     "Cables",
     "Satellite Communication Equipments",
-    "Set-Top Boxes (STBs)",
-    "Networking & Installation Equipment",
-    "Satellite Communication Cables",
-    "Optical Fiber Cables",
-    "Customer Premises Equipment"
+    "Network infrastructure"
    ]
   },
   "outlook": [
    {
-    "statement": "Four core priorities for next decade: 1) Accelerate consolidation of smaller MSOs (40-45 Mn subscribers), 2) Expand Digital TV via GTPL Infinity into rural/cable-dark/underserved markets, 3) Strengthen broadband via B2B acquisition, converting 12 Mn Digital TV households, and OTT/content integration, 4) Restore margins to 23-25% EBITDA and ROCE to ~15% over 2-3 years as GTPL Infinity benefits flow through.",
+    "statement": "Four core priorities for next decade: 1) Accelerate consolidation in Digital TV (discussions underway with significant players). 2) Expand Digital TV in underserved/rural/cable-dark markets via GTPL Infinity HITS platform. 3) Strengthen Broadband via three levers: B2B/government-led acquisition, unlock addressable market by converting 12 Mn Digital TV households, integrate OTT/enriched content as value-added services. 4) Restore and expand margins: target EBITDA margin 23-25% and ROCE ~15% over 2-3 years as GTPL Infinity benefits flow through.",
     "period": "Next 2-3 years / Third decade"
    },
    {
@@ -401,20 +424,20 @@
     "period": "Next 3 years"
    },
    {
-    "statement": "GTPL Infinity to expand addressable market beyond traditional ecosystem (332 Mn households vs 194 Mn connected), enable pan-India reach with cost efficiency, and bundle Digital TV + Broadband + OTT.",
+    "statement": "GTPL Infinity HITS platform roadmap to exceed 1,000 channels (currently ~800 including ~100 HD); enables pan-India expansion with single dish antenna, 24-hour partner go-live, lower delivery costs.",
     "period": "Ongoing"
    },
    {
     "statement": "The global economy is expected to maintain a stable growth trajectory through CY 2026, supported by resilient demand, sustained investment, and favourable financial conditions. Global GDP is forecast to increase by 3.1% in 2026 and strengthen marginally to 3.2% in 2027.",
-    "period": "CY 2026, CY 2027"
+    "period": "CY 2026-2027"
    },
    {
-    "statement": "The Indian economy is expected to record 7.7% GDP growth in FY 2025-26, positioning India among the world's fastest-growing major economies. The RBI expects the Indian economy to remain resilient in FY 2026-27, with real GDP growth projected at 6.9% and CPI inflation at 4.6%.",
-    "period": "FY 2025-26, FY 2026-27"
+    "statement": "The Indian economy is expected to record 7.7% GDP growth in FY 2025-26, positioning India among the world's fastest-growing major economies. The RBI expects the Indian economy to remain resilient in FY 2026-27, supported by strong macroeconomic fundamentals, with projected real GDP growth of 6.9% and CPI inflation at 4.6%.",
+    "period": "FY 2025-26 to FY 2026-27"
    },
    {
-    "statement": "The global media and entertainment industry was valued at US$ 3.12 Trillion in CY 2026 and is projected to reach US$ 3.78 Trillion by CY 2031, expanding at a 3.93% CAGR. India's Media & Entertainment industry is expected to surpass \u20b93 Trillion by CY 2027.",
-    "period": "CY 2026-CY 2031, CY 2027"
+    "statement": "The global media and entertainment industry was valued at US$ 3.12 Trillion in CY 2026 and is projected to reach US$ 3.78 Trillion by CY 2031, expanding at a 3.93% CAGR. India's Media & Entertainment industry expanded to \u20b92.78 Trillion (US$ 32 Billion) in 2025, registering 9% growth, and is expected to surpass \u20b93 Trillion by CY 2027.",
+    "period": "CY 2026-2031"
    },
    {
     "statement": "Next phase of India's fixed broadband market expected to be driven by four structural factors: rising incomes expanding addressable market, growing demand for reliable high-capacity connectivity driving media-rich consumption, rapid FWA deployment accelerating broadband penetration in underserved markets, government initiatives supporting infrastructure expansion and lowering deployment barriers.",
@@ -446,14 +469,14 @@
    },
    {
     "statement": "The Company has set a long-term target to increase women's representation to 10% by FY 2027.",
-    "period": "FY 2027"
-   },
-   {
-    "statement": "The Company aims to achieve 100% training coverage on health and safety for all permanent employees.",
-    "period": "Future"
+    "period": "By FY 2027"
    },
    {
     "statement": "Going forward, we aim to expand the scope and coverage of our Scope 3 emissions, progressively including all relevant categories in line with evolving standards and best practices.",
+    "period": "Future"
+   },
+   {
+    "statement": "We aim to achieve 100% training coverage on health and safety for all permanent employees.",
     "period": "Future"
    },
    {
@@ -463,19 +486,11 @@
    {
     "statement": "Management is of the view that the recoverable amount of the respective CGUs exceeds their carrying amount. Accordingly, no impairment loss is required to be recognised.",
     "period": "Year ended March 31, 2026"
-   },
-   {
-    "statement": "The Board of Directors have recommended dividend of Rs 2 per fully paid up equity share of Rs 10/- each for the financial year ended March 31, 2026 on outstanding paid up share capital of the Company as on date, in its board meeting held on April 15, 2026, subject to approval of shareholders at ensuing Annual General Meeting of the Company.",
-    "period": "FY 2025-26"
-   },
-   {
-    "statement": "Management is of the view that the recoverable amount of the respective CGUs exceeds their carrying amount. Accordingly, no impairment loss is required to be recognised in the financial statements for the year ended March 31, 2026.",
-    "period": "Year ended March 31, 2026"
    }
   ],
   "capex_plans": [
    {
-    "item": "Total capex FY 2025-26",
+    "item": "FY 2025-26 Capital Expenditure",
     "amount_cr": 290,
     "timeline": "FY 2025-26"
    },
@@ -490,19 +505,9 @@
     "timeline": "FY 2025-26"
    },
    {
-    "item": "Planned capex next 3 years",
+    "item": "Planned Capex over next 3 years",
     "amount_cr": 1000,
     "timeline": "Next 3 years"
-   },
-   {
-    "item": "Set-Top Boxes",
-    "amount_cr": 18.52,
-    "timeline": "As at March 31, 2026"
-   },
-   {
-    "item": "Satellite Communication Equipments- HITS",
-    "amount_cr": 10.94,
-    "timeline": "As at March 31, 2026"
    },
    {
     "item": "Maintenance / Sustaining Capex",
@@ -510,14 +515,19 @@
     "timeline": "50% through Redeployment and 50% through Fresh Purchase of STBs"
    },
    {
-    "item": "Capital Commitments",
-    "amount_cr": 75.98,
-    "timeline": "3-5 years basis the business plan"
+    "item": "HITS License fee",
+    "amount_cr": 10.0,
+    "timeline": "Capitalised during current year on go-live of HITS project"
    },
    {
-    "item": "HITS Project License Fee Capitalisation",
-    "amount_cr": 10,
-    "timeline": "During current year on go-live of HITS Project"
+    "item": "Capital Commitments",
+    "amount_cr": 75.98,
+    "timeline": "3-5 years basis the business plan of the Company to ensure seamless delivery of critical components required for business growth"
+   },
+   {
+    "item": "Capital Commitments",
+    "amount_cr": 90.41,
+    "timeline": "3-5 years basis the business plan of the Group"
    }
   ],
   "orders_or_contracts": [
@@ -530,24 +540,16 @@
     "value_cr": null
    },
    {
-    "statement": "Company has obtained approval from the Ministry of Information and Broadcasting (MIB) to establish, maintain, and operate a Headend-In-The-Sky (HITS) Broadcasting services platform for a 10-year period",
+    "statement": "Company has obtained approval from MIB to establish, maintain, and operate a Headend-In-The-Sky (HITS) Broadcasting services platform for a 10-year period",
     "value_cr": 10.0
    },
    {
-    "statement": "Acquired remaining 49% stake in GTPL Vision Services Private Limited for cash consideration of Rs 113.10 Million",
+    "statement": "Share transfer agreement to acquire balance 49% equity stake in GTPL Vision Services Private Limited for cash consideration of Rs 113.10 Million",
     "value_cr": 11.31
    },
    {
-    "statement": "Subscribed to preferential issue of 57,30,000 equity shares of GTPL Sorath Telelink Private Limited",
-    "value_cr": null
-   },
-   {
-    "statement": "The Company was appointed as sub-contractor to execute the works Laying of Optical Fiber Cable (OFC) and its allied infrastructure from km. 697.220 (MP-Gujarat Boarder) to km 844.800 of Delhi-Vadodara expressway and from km. 26.600 to 378.722 of Mumbai -Vadodara Express and from km. 0.000 to 79.900 of spur to JNPT on EPC mode in the state of Gujarat and Maharashtra (Package-II). During the current year, The Company has achieved cumulative 46.33%(Previous year 24.18%) Completion of the said project and recognised revenue amounting to Rs 183.35 Million (previous year Rs 200.49 Million).",
+    "statement": "The Company was appointed as sub-contractor to execute the works Laying of Optical Fiber Cable (OFC) and its allied infrastructure from km. 697.220 (MP-Gujarat Boarder) to km 844.800 of Delhi-Vadodara expressway and from km. 26.600 to 378.722 of Mumbai -Vadodara Express and from km. 0.000 to 79.900 of spur to JNPT on EPC mode in the state of Gujarat and Maharashtra (Package-II). During the current year, The Company has achieved cumulative 46.33% (Previous year 24.18%) Completion of the said project and recognised revenue amounting to Rs 183.35 Million (previous year Rs 200.49 Million).",
     "value_cr": 18.335
-   },
-   {
-    "statement": "The Parent has paid a one-time application fee of \u20b9100 Million and has obtained approval from the Ministry of Information and Broadcasting (MIB) to establish, maintain, and operate a Headend-In-The-Sky (HITS) Broadcasting services platform for a 10-year period.",
-    "value_cr": 10
    },
    {
     "statement": "The Parent was appointed as sub-contractor to execute the works Laying of Optical Fiber Cable (OFC) and its allied infrastructure from km. 697.220 (MP-Gujarat Boarder) to km 844.800 of Delhi-Vadodara expressway and from km. 26.600 to 378.722 of Mumbai-Vadodara Express and from km. 0.000 to 79.900 of spur to JNPT on EPC mode in the state of Gujarat and Maharashtra (Package-II)",
@@ -557,45 +559,46 @@
   "risks": [
    "Mounting competition from free DTH in rural markets",
    "Bundled telecom offerings",
-   "Increasingly platform-agnostic content consumption",
+   "Increasingly platform-agnostic nature of content",
    "Smaller MSOs (40-45 Mn subscribers) may struggle to sustain operations requiring ongoing investment",
    "Economics of wireless connectivity becoming more challenging",
-   "Forward-looking statements subject to assumptions, risks, uncertainties",
+   "Forward-looking statements subject to assumptions, risks, uncertainties; actual results may differ materially",
    "The Company operates in a highly regulated, competitive and rapidly evolving environment, providing great opportunities while also exposing the Company to underlying risks that have the potential to impact our ability to achieve our strategic objectives.",
    "Geopolitical uncertainties including evolving US-China trade dynamics and instability in the Middle East",
    "Energy market disruptions and supply chain realignments",
    "Inflationary pressures from higher energy prices and supply chain disruptions",
-   "Potential supply chain disruptions and elevated crude oil prices creating inflationary and growth pressures",
+   "Potential supply chain disruptions and elevated crude oil prices",
+   "Delay in giving prior intimation to stock exchanges about board meetings (one day delay for meeting held on 16th April 2025)",
    "Customer retention remains challenging amid intense competition from DTH, OTT platforms, and telecom broadband providers",
    "Wired broadband business remains concentrated in selected states despite nationwide cable presence",
    "Digital TV business continues to face structural pressure from evolving digital content consumption and OTT adoption",
    "Intensifying competition from DTH operators, telecom broadband providers and OTT platforms may put pressure on subscriber growth, pricing and market share",
    "Changing consumer preferences towards streaming services and digital entertainment could reduce demand for traditional cable television services",
    "Rapid advancements in broadband technologies and digital content delivery require continuous investment to remain competitive",
-   "Regulatory changes and increasing compliance requirements in the broadcasting and telecom sectors could impact operations and industry dynamics",
+   "Regulatory changes and increasing compliance requirements in broadcasting and telecom sectors could impact operations and industry dynamics",
    "Talent risk: fierce competition for technology roles (Digital Headend Engineers, application developers, cybersecurity specialists); attrition among senior leadership and subject-matter experts during technology transformation",
    "Talent attrition and sourcing challenges in specialized technology roles",
    "Compliance obligations under the Digital Personal Data Protection (DPDP) Act, 2023",
    "Supply chain and procurement disruption risk arising from evolving geopolitical and logistics conditions",
    "Geopolitical disruptions to key shipping routes (e.g., Strait of Hormuz) increasing risk of deployment delays, cost escalation, and working capital pressure",
+   "Tightening marine insurance environment with elevated war-risk premiums and reduced reinsurance capacity",
    "Pending appointment of a Data Protection Officer and undeployed consent management platform exposing the Company to regulatory and reputational risk",
    "Governance and Accountability risk related to Customer Relationship Management (CRM) framework",
    "Waste Management and circular economy risk",
    "Information Protection and cyber risk",
-   "Regulatory compliance risk",
    "evolving regulatory landscape",
    "climate-related risks",
    "technological advancements",
    "information security and cyber-related risks",
    "energy efficiency and responsible resource management",
    "data security and privacy",
-   "Non-compliance by value chain partners with statutory dues (PF, ESIC)",
-   "Human rights violations in value chain (child labour, forced labour)",
-   "Workplace safety incidents",
-   "Environmental regulatory non-compliance",
-   "Water stress in operational areas",
-   "Greenhouse gas emissions",
+   "Cyber security threats and data privacy risks",
+   "Service disruptions from maintenance or operational issues",
+   "Anti-competitive conduct risks",
+   "Environmental impact from value chain partners",
+   "Business continuity risks from disasters",
    "The Company does not have any foreign receivable, however it has foreign exchange exposure in terms of letter of credit or other arrangements with foreign suppliers for import of capital goods and services. The risks are monitored and tracked on regular basis.",
+   "Revenue recognition from Cable Television business due to significance of volumes of data processed by IT systems for subscription revenue including impact of subscription plans and related agreements with local cable operators",
    "Impairment assessment of Goodwill and Investment in Subsidiaries, Joint Ventures and Associates: The Company determines the recoverable amount of Goodwill and its investments in subsidiaries, associates and joint ventures by estimating the future cash flows from operations of these entities. The future cash flows comprise forecasts of revenue, operating costs, discount rates, terminal growth and overheads based on current and anticipated market conditions that have been considered by the management. Such revenue projections are inherently uncertain due to market conditions and changing customer preferences.",
    "Contingencies: Management judgement is required for assessing the possible outcomes of contingencies, claims and litigations against the Company and estimating the possible outflow of resources, if any, in respect of such contingencies, claims and litigations. Due to uncertainties associated with such matters, there is a possibility that conclusion of the open contingencies, claims and litigations, the outcome may differ significantly.",
    "Control over Subsidiaries: The Company evaluates its control over the entities where it holds significant voting rights and considers them as Subsidiaries where it exercises control over their operations.",
@@ -605,49 +608,58 @@
    "Impairment risk on investments in subsidiaries and joint ventures",
    "Credit risk on trade receivables and loans to subsidiaries",
    "Regulatory risk in cable and broadcasting sector",
-   "DoT demand of Rs 9,754.15 Million for license fee including cable TV revenue",
-   "Income Tax matters related to Allowance/Disallowance: Rs 38.50 Million",
+   "DoT demand of Rs 9,754.15 Million for license fee including cable TV revenue (contingent liability)",
+   "Income Tax matters: Rs 38.50 Million (FY2026), Rs 156.66 Million (FY2025)",
    "Sales Tax/VAT matters: Rs 2.39 Million",
    "Service Tax matters (RCM): Rs 207.76 Million",
-   "GST matters: Rs 515.44 Million",
+   "GST matters: Rs 515.44 Million (FY2026), Rs 18.01 Million (FY2025)",
    "Customs matters (STB classification): Rs 486.64 Million",
    "Entertainment Tax matters: Rs 41.36 Million",
-   "Interest rate risk on floating rate borrowings",
-   "Foreign currency risk on USD payables",
-   "Credit risk on trade receivables",
-   "Liquidity risk - current liabilities exceed current assets by Rs 4,335.36 Million",
-   "Fall in interest rates",
-   "Adverse salary growth",
-   "Change in demographic experience",
-   "Change in regulations",
-   "Investment Risk",
-   "Interest Risk",
-   "Longevity Risk",
-   "Salary Risk",
-   "Demand from DOT in connection with levy of license fees aggregating to Rs. 9,754.15 million",
-   "Ongoing litigation between Internet Service Providers and Department of Telecommunications in connection with levy of license fee on pure internet services in case of GTPL Broadband Private Limited aggregating to Rs. 3,657.24 million",
-   "Ongoing litigation with the Department of Telecommunications for levy of license fee on pure internet services in case of GTPL KCBPL Broadband Private Limited",
-   "Increase in churn rates may lead to reduction in estimated useful life of customer base and increase in amortisation charge.",
-   "Impairment of goodwill and investments in joint ventures & associates based on future cash flow forecasts.",
+   "Interest rate risk on floating rate borrowings (7.91% weighted avg rate, Rs 1,719.21 Million exposure)",
+   "Foreign currency risk on payables (US$ 24.34 Million exposure)",
+   "Credit risk on trade receivables (ECL provision Rs 1,134.04 Million)",
+   "Liquidity risk: Current liabilities exceed current assets by Rs 4,335.36 Million",
+   "Fall in interest rates affecting gratuity plan",
+   "Adverse salary growth affecting gratuity plan",
+   "Change in demographic experience affecting gratuity plan",
+   "Change in regulations affecting gratuity plan",
+   "Investment risk in gratuity plan assets",
+   "Interest risk in gratuity plan",
+   "Longevity risk in gratuity plan",
+   "Salary risk in gratuity plan",
+   "Demand from DOT for license fees aggregating to Rs 9,754.15 million (contingent liability)",
+   "Ongoing litigation between ISPs and DOT for license fee on pure internet services for GTPL Broadband Private Limited aggregating to Rs 3,657.24 million (contingent liability)",
+   "Ongoing litigation with DOT for levy of license fee on pure internet services for GTPL KCBPL Broadband Private Limited (contingent liability)",
+   "Increase in churn rates may lead to reduction in estimated useful life and increase in amortisation charge.",
+   "Impairment of Goodwill and investments in Joint ventures & associates based on future cash flow forecasts.",
    "Taxable temporary differences and deferred tax liabilities.",
    "Foreign currency exchange differences on monetary items.",
-   "Breach of material covenant for long-term loan arrangement may cause liability to become payable on demand.",
-   "Credit risk from trade receivables (significant increase in credit risk categories)",
-   "Impairment risk in subsidiaries/joint ventures",
-   "Regulatory risk in cable/broadcasting sector",
-   "Dependence on key lenders and borrowing facilities",
-   "Supplier finance arrangement dependency",
-   "Audit trail at database level not applicable for SaaS ERP as database operated by third party software service provider",
-   "Impairment indicators existed for certain investments in subsidiary companies"
+   "Contingent liabilities from possible obligations.",
+   "Breach of material covenant for long-term loan arrangement.",
+   "Market risk: interest rate risk, foreign currency risk",
+   "Credit risk: customer default risk",
+   "Liquidity risk: shortage of funds to meet contractual obligations",
+   "Regulatory risk: Department of Telecommunications license fee demands",
+   "Litigation risk: ongoing legal proceedings with DoT and other authorities",
+   "The Plan is defined benefit in nature which is sponsored by the Parent and hence it underwrites all the risks pertaining to the plan. Thus the Group is exposed to various risks in providing the gratuity benefit such as fall in interest rates, adverse salary growth, change in demographic experience, change in regulations. This may result in an increase in cost of providing these benefits to employees in future.",
+   "Investment Risk - The present value of the defined benefit plan liability is calculated using a discount rate which is determined by reference to market yields at the end of the reporting period on government bonds.",
+   "Interest Risk - A decrease in the bond interest rate will increase the plan liability; however, this will be partially offset by an increase in the return on the plan's debt investments.",
+   "Longevity Risk - The present value of the defined benefit plan liability is calculated by reference to the best estimate of the mortality of plan participants both during and after their employment. An increase in the life expectancy of the plan participants will increase the plan's liability.",
+   "Salary Risk - The present value of the defined plan liability is calculated by reference to the future salaries of plan participants. As such, an increase in the salary of the plan participants will increase the plan's liability."
   ],
   "borrowings": [
    {
-    "lender_or_type": "Net debt position",
+    "lender_or_type": "Net Debt",
     "amount_cr": 0,
-    "note": "Net Debt Free as of March 31, 2026; Net debt-to-equity 0.17x; Net operating cash flow Rs 3,601 Million; Free cash flow positive for 8th consecutive year"
+    "note": "Company became Net Debt Free as of FY 2025-26; Net debt-to-equity ratio 0.17x"
    },
    {
-    "lender_or_type": "Non-Current Borrowings (including Current Maturities of Non-Current Borrowings)",
+    "lender_or_type": "banks",
+    "amount_cr": null,
+    "note": "Working capital limits in excess of Rs. 5 crores sanctioned on basis of security of current assets"
+   },
+   {
+    "lender_or_type": "Non-Current Borrowings (including Current Maturities)",
     "amount_cr": 133.544,
     "note": "As at March 31, 2026"
    },
@@ -667,29 +679,29 @@
     "note": "Shown within borrowings in current liabilities"
    },
    {
+    "lender_or_type": "Long-term loans",
+    "amount_cr": null,
+    "note": "Charge created against entire movable and immovable properties with net carrying amount of Rs 7168.44 Million"
+   },
+   {
     "lender_or_type": "HDFC Bank - Term Loans (Secured)",
     "amount_cr": 39.37,
     "note": "Floating rate 6.83%-7.43%, secured by movable fixed assets and current assets"
    },
    {
-    "lender_or_type": "HDFC Bank - Working Capital Term Loans (Secured)",
-    "amount_cr": 13.61,
-    "note": "Floating rate 7.43%, secured by movable fixed assets and current assets"
-   },
-   {
     "lender_or_type": "HDFC Bank - Term Loans (Unsecured)",
-    "amount_cr": 10.5,
-    "note": "Floating rate 6.95%-8.25%"
+    "amount_cr": 24.11,
+    "note": "Floating rate 7.75%-8.25%"
    },
    {
     "lender_or_type": "Shinhan Bank - Working Capital Term Loan (Unsecured)",
     "amount_cr": 25.28,
-    "note": "Floating rate 7.75%"
+    "note": "Rate 7.75%"
    },
    {
     "lender_or_type": "Shinhan Bank - Term Loan (Unsecured)",
     "amount_cr": 16.5,
-    "note": "Floating rate 7.60%"
+    "note": "Rate 7.60%"
    },
    {
     "lender_or_type": "Axis Bank - Cash Credit/OD (Secured)",
@@ -704,12 +716,32 @@
    {
     "lender_or_type": "Yes Bank - Cash Credit/OD (Secured)",
     "amount_cr": 9.64,
-    "note": "Rate 8.24%, secured by current assets"
+    "note": "Rate 8.24%, secured by current assets (excl. Bharat Net Project assets)"
    },
    {
-    "lender_or_type": "Yes Bank - Short Term Loans (Secured/Unsecured)",
+    "lender_or_type": "Yes Bank - Short Term Loan (Secured)",
     "amount_cr": 0.0,
-    "note": "Rate 8.00%, secured by current assets/Unsecured"
+    "note": "Rate 8.00%, limit Rs 100 Million, secured by current assets"
+   },
+   {
+    "lender_or_type": "Yes Bank - Short Term Loan (Unsecured)",
+    "amount_cr": 0.0,
+    "note": "Rate 8.00%, limit Rs 350 Million"
+   },
+   {
+    "lender_or_type": "Total Long Term Borrowings",
+    "amount_cr": 63.48,
+    "note": "Includes current maturities Rs 70.06 cr"
+   },
+   {
+    "lender_or_type": "Total Short Term Borrowings",
+    "amount_cr": 108.84,
+    "note": "Includes current maturities Rs 52.40 cr (secured) + Rs 17.67 cr (unsecured)"
+   },
+   {
+    "lender_or_type": "Hathway Cable and Datacom Limited",
+    "amount_cr": 0.403,
+    "note": "Entities having significant influence over the Company"
    },
    {
     "lender_or_type": "Banks",
@@ -717,69 +749,129 @@
     "note": "As per sanctioned letter issued by Banks, the Company is required to submit Book Debts Statement (excluding debtors related to EPC Project) on quarterly basis and Cash Flow Statement on half yearly basis to the Banks."
    },
    {
-    "lender_or_type": "HDFC Bank - Term Loans",
-    "amount_cr": 143.17,
-    "note": "Secured by movable fixed assets and current assets; rates 6.83%-8.25%"
+    "lender_or_type": "Bank overdrafts",
+    "amount_cr": null,
+    "note": "Shown within borrowings in current liabilities."
    },
    {
-    "lender_or_type": "Union Bank of India - Term Loans",
-    "amount_cr": 8.61,
-    "note": "Secured by collateral properties; rate 9.43%"
+    "lender_or_type": "HDFC Bank Term Loan",
+    "amount_cr": 45.26,
+    "note": "Secured, various facilities totaling Rs 452.58 Million as at March 31, 2026"
    },
    {
-    "lender_or_type": "ICICI HFC - Term Loan",
+    "lender_or_type": "HDFC Bank Vehicle Loan",
+    "amount_cr": 0.3,
+    "note": "Secured, Rs 3.04 Million as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Union Bank of India Term Loan",
+    "amount_cr": 8.02,
+    "note": "Secured, Rs 80.12 Million as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "ICICI HFC Term Loan",
     "amount_cr": 1.31,
-    "note": "Secured by property mortgage; rate 12.00%"
+    "note": "Secured, Rs 13.09 Million as at March 31, 2026"
    },
    {
-    "lender_or_type": "Shinhan Bank - Working Capital/Term Loans",
-    "amount_cr": 41.78,
-    "note": "Unsecured loans; rates 7.60%-7.75%"
+    "lender_or_type": "Shinhan Bank Working Capital Term Loan",
+    "amount_cr": 25.28,
+    "note": "Unsecured, Rs 252.77 Million as at March 31, 2026"
    },
    {
-    "lender_or_type": "Yes Bank - Cash Credit/OD/Short Term Loans",
-    "amount_cr": 9.64,
-    "note": "Secured by current assets; rates 8.00%-8.24%"
+    "lender_or_type": "Shinhan Bank Term Loan",
+    "amount_cr": 16.5,
+    "note": "Unsecured, Rs 165.00 Million as at March 31, 2026"
    },
    {
-    "lender_or_type": "HDFC Bank - Cash Credit/OD",
-    "amount_cr": 27.65,
-    "note": "Secured by current assets and FD margins; rates 6.50%-7.75%"
-   },
-   {
-    "lender_or_type": "Axis Bank - Cash Credit/OD",
-    "amount_cr": 22.8,
-    "note": "Secured by current assets; rate 7.25%"
-   },
-   {
-    "lender_or_type": "Union Bank of India - Cash Credit/OD",
-    "amount_cr": 3.12,
-    "note": "Secured by collateral properties; rate 9.43%"
-   },
-   {
-    "lender_or_type": "ICICI Bank - Cash Credit/OD",
-    "amount_cr": 3.25,
-    "note": "Secured by current assets and movable fixed assets; rate 8.50%"
-   },
-   {
-    "lender_or_type": "Ugro Capital - Term Loan",
+    "lender_or_type": "Ugro Capital Term Loan",
     "amount_cr": 0,
-    "note": "Loan closed in current financial year; rate 17.00%"
+    "note": "Loan closed in current financial year"
    },
    {
-    "lender_or_type": "Vehicle Loans (HDFC Bank, ICICI Bank)",
-    "amount_cr": 0.44,
-    "note": "Secured by hypothecation of vehicles; rates 8.55%"
+    "lender_or_type": "ICICI Bank Term Loan",
+    "amount_cr": 0,
+    "note": "Loan closed in current financial year"
    },
    {
-    "lender_or_type": "Unsecured Loans from Banks/FIs/Others",
+    "lender_or_type": "Axis Bank Cash Credit/OD",
+    "amount_cr": 22.8,
+    "note": "Secured, Rs 227.99 Million as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "HDFC Bank Cash Credit/OD",
+    "amount_cr": 11.58,
+    "note": "Secured, Rs 115.77 Million as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Yes Bank Cash Credit/OD",
+    "amount_cr": 9.64,
+    "note": "Secured, Rs 96.42 Million as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Yes Bank Short Term Loan",
+    "amount_cr": 0,
+    "note": "Rs 0 as at March 31, 2026 (Rs 450 Million previous year)"
+   },
+   {
+    "lender_or_type": "Union Bank of India Cash Credit/OD",
+    "amount_cr": 3.12,
+    "note": "Secured, Rs 31.23 Million as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "HDFC Bank Vehicle Loan (Short term)",
+    "amount_cr": 0.14,
+    "note": "Secured, Rs 1.40 Million as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "ICICI Bank Cash Credit/OD",
+    "amount_cr": 3.25,
+    "note": "Secured, Rs 32.51 Million as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Unsecured Loans from Banks/FIs",
     "amount_cr": 24.11,
-    "note": "Includes loans from related parties (\u20b90.40 cr)"
+    "note": "Rs 241.10 Million as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Unsecured Loans from Others",
+    "amount_cr": 3.81,
+    "note": "Rs 38.07 Million as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Unsecured Loans from Related Parties",
+    "amount_cr": 0.4,
+    "note": "Rs 4.03 Million as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Floating Rate Borrowings",
+    "amount_cr": 222.78,
+    "note": "Average interest rate 10.54% as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Fixed Rate Borrowings",
+    "amount_cr": 0.3,
+    "note": "Average interest rate not specified"
+   },
+   {
+    "lender_or_type": "Total Borrowings",
+    "amount_cr": 223.09,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "ICICI Bank Cash Credit/OD",
+    "amount_cr": 0.01,
+    "note": "7.00% interest rate, Fixed Deposit amounting Rs 1,00,000/- of Metrocast Network India Private Limited"
+   },
+   {
+    "lender_or_type": "Hathway Cable and Datacom Limited",
+    "amount_cr": 0.403,
+    "note": "Entities having significant influence over the Parent"
    },
    {
     "lender_or_type": "Bank working capital facilities",
     "amount_cr": null,
-    "note": "Sanctioned on the basis of security of current assets. Quarterly statements filed are in agreement with books of accounts."
+    "note": "The Parent and it's Subsidiaries have working capital facilities sanctioned by bank on the basis of security of current assets. Quarterly Statement filed by the Parent and it's subsidiaries with bank are in agreement with the books of accounts."
    }
   ],
   "auditor": {
@@ -787,15 +879,16 @@
    "opinion": "The Auditors' Report does not contain any qualification, reservation, adverse remark or disclaimer.",
    "qualifications_or_emphasis": [
     "Delay of one day in giving prior intimation to NSE and BSE about Board Meeting held on 16th April 2025 pursuant to Regulation 29 of SEBI LODR Regulations. Company paid required fine and fully complied.",
-    "Emphasis of Matter: Demand from DOT in connection with the levy of license fees aggregating to Rs. 9,754.15 million. No provision recognized; contingent liability disclosed.",
+    "Emphasis of Matter: Demand from DOT in connection with the levy of license fees aggregating to Rs. 9,754.15 million. The Company is confident that it has good grounds on merit to defend itself. No provision recognized. Contingent liability includes such demand.",
     "To the best of our knowledge and belief, in our opinion, term loans availed by the Company were, applied by the Company during the year for the purposes for which the loans were obtained.",
     "To the best of our knowledge, no fraud by the Company and no material fraud on the Company has been noticed or reported during the year.",
-    "Emphasis of Matter: Demand from DOT in connection with levy of license fees aggregating to Rs. 9,754.15 million - no provision recognized",
-    "Emphasis of Matter: Ongoing litigation between Internet Service Providers and Department of Telecommunications for levy of license fee on pure internet services in case of GTPL Broadband Private Limited aggregating to Rs. 3,657.24 million - no provision recognized",
-    "Emphasis of Matter: Ongoing litigation with the Department of Telecommunications for levy of license fee on pure internet services in case of GTPL KCBPL Broadband Private Limited - no provision recognized",
-    "Our aforesaid report under Section 143(3)(i) of the Act on the adequacy and operating effectiveness of the internal financial controls with reference to consolidated financial statements in so far as it relates to 23 subsidiary companies, 1 associate company and 2 joint ventures, which are companies incorporated in India, is based solely on the corresponding reports of the auditors of such companies incorporated in India."
+    "Emphasis of Matter: Demand from DOT for license fees aggregating to Rs 9,754.15 million - no provision recognized, considered contingent liability",
+    "Emphasis of Matter: Ongoing litigation between ISPs and DOT for license fee on pure internet services for GTPL Broadband Private Limited aggregating to Rs 3,657.24 million - no provision recognized, considered contingent liability",
+    "Emphasis of Matter: Ongoing litigation with DOT for levy of license fee on pure internet services for GTPL KCBPL Broadband Private Limited - no provision recognized, considered contingent liability",
+    "Our opinion is not modified in respect of the above matter."
    ],
    "key_audit_matters": [
+    "Revenue Recognition - subscription revenue from Cable Television business due to significance of volumes of data processed by IT systems for subscription revenue including impact of subscription plans and related agreements with local cable operators",
     "Revenue Recognition from Cable Television business"
    ]
   },
@@ -803,25 +896,26 @@
    "director_changes": [
     "Mr. Ajay Singh (DIN: 06899567), Director of the Company, retires by rotation at the ensuing AGM and being eligible, offers himself for re-appointment.",
     "Re-appointment of Mr. Rajendra Dwarkadas Hingwala (DIN: 00160602) for a second term of 3 (three) consecutive years with effect from July 13, 2026 to July 12, 2029, not liable to retire by rotation and notwithstanding his attaining the age of seventy-five years, subject to the approval of the shareholders of the Company.",
-    "Re-appointment of Mr. Anirudhsinh Jadeja (DIN: 00461390) as a Managing Director of the Company and the shareholders of the Company approved his re-appointment at the 19th Annual General Meeting held on September 26, 2025. The tenure of Mr. Anirudhsinh Jadeja as Managing Director of the Company is up to December 07, 2028.",
+    "Re-appointment of Mr. Anirudhsinh Jadeja (DIN: 00461390) as a Managing Director of the Company approved by shareholders at the 19th Annual General Meeting held on September 26, 2025. The tenure of Mr. Anirudhsinh Jadeja as Managing Director of the Company is up to December 07, 2028.",
     "Re-appointment of Mr. Anirudhsinh Jadeja (DIN: 00461390) as Managing Director approved at AGM held on September 26, 2025",
     "Re-appointment of Mr. Anirudhsinh Jadeja (DIN: 00461390) as a Managing Director",
+    "Appointment of Mr. Rajendra Dwarkadas Hingwala as an Independent Director",
     "Re-appointment of Mr. Amit Shah (DIN: 02450422) as a Whole-time Director",
     "Re-appointment of Mrs. Divya Momaya (DIN: 00365757) as an Independent Director",
     "Appointment of Mr. Dhiren Dalal (DIN: 01218886) as an Independent Director",
     "Appointment of Mr. Sunil Sanghvi (DIN: 10690982) as an Independent Director",
-    "Appointment of Mr. Rajendra Dwarkadas Hingwala as an Independent Director",
-    "Re-Appointment of Mrs. Parul Anirudhsinh Jadeja (DIN: 02410284) as a Managing Director (GTPL Broadband Private Limited)",
-    "Re-Appointment of Mr. Ranveersinh Anirudhsinh Jadeja (DIN: 07976876) as a Whole-Time Director (GTPL Broadband Private Limited)",
+    "Re-Appointment of Mrs. Parul Anirudhsinh Jadeja (DIN: 02410284) as a Managing Director",
+    "Re-Appointment of Mr. Ranveersinh Anirudhsinh Jadeja (DIN: 07976876) as a Whole-Time Director",
     "Mr. Falgun Shah, Independent Director (upto September 27, 2024)",
     "Mr. Kunal Chandra, Independent Director (upto September 27, 2024)",
     "Mr. Sunil Rameshbhai Sanghvi (w.e.f September 28, 2024)",
     "Mr. Dhiren Vrajlal Dalal (w.e.f September 28, 2024)",
-    "Mr. Ajay Singh (DIN: 06899567) retires by rotation at the AGM",
-    "Mr. Rajendra Dwarkadas Hingwala (DIN: 00160602) re-appointed as Independent Director for second term of 3 years w.e.f. July 13, 2026",
+    "Mr. Ajay Singh (DIN: 06899567) retires by rotation at the AGM and is recommended for re-appointment",
+    "Mr. Rajendra Dwarkadas Hingwala (DIN: 00160602) re-appointed as Independent Director for second term of 3 consecutive years w.e.f. July 13, 2026",
     "Re-appointment of Mr. Rajendra Dwarkadas Hingwala (DIN: 00160602) as Independent Director for a second term of 3 years from July 13, 2026, subject to shareholder approval via special resolution.",
     "Mr. Ajay Singh (DIN: 06899567), Non-Executive Director, liable to retire by rotation at the AGM."
    ],
+   "auditor_change": "M/s. Deloitte Haskins & Sells, Chartered Accountants (Firm Registration No. 117365W) were appointed as the Statutory Auditors of the Company for a term of 5 (Five) consecutive years at the 16th Annual General Meeting held on June 10, 2022 to hold the office from the conclusion of 16th Annual General Meeting till the conclusion of 21st Annual General Meeting of the Company.",
    "promoter_holding_pct": 75.0,
    "top_shareholders": [
     {
@@ -859,10 +953,6 @@
     {
      "name": "Jio Content Distribution Holdings Private Limited",
      "pct": 0.64
-    },
-    {
-     "name": "Siddharth Kanaksinh Rana",
-     "pct": 0.0
     },
     {
      "name": "Hathway Cable and Datacom Limited",
@@ -945,14 +1035,6 @@
      "role": "Contact Person"
     },
     {
-     "name": "",
-     "role": "Board of Directors (7 members)"
-    },
-    {
-     "name": "",
-     "role": "Key Managerial Personnel (3 male, 1 female)"
-    },
-    {
      "name": "Mr. Ajay Singh",
      "role": "Chairman (Non-Executive, Non-Independent)"
     },
@@ -1021,6 +1103,10 @@
      "role": "Company Secretary and Compliance Officer"
     },
     {
+     "name": "Hardik Sutaria",
+     "role": "Partner, Deloitte Haskins & Sells"
+    },
+    {
      "name": "Mr. Amit Shah",
      "role": "Whole time Director"
     },
@@ -1030,19 +1116,19 @@
     },
     {
      "name": "Mr. Falgun Shah",
-     "role": "Independent Director"
+     "role": "Independent Director (upto September 27, 2024)"
     },
     {
      "name": "Mr. Sunil Rameshbhai Sanghvi",
-     "role": "Independent Director"
+     "role": "Independent Director (w.e.f September 28, 2024)"
     },
     {
      "name": "Mr. Dhiren Vrajlal Dalal",
-     "role": "Independent Director"
+     "role": "Independent Director (w.e.f September 28, 2024)"
     },
     {
      "name": "Mr. Kunal Chandra",
-     "role": "Independent Director"
+     "role": "Independent Director (upto September 27, 2024)"
     },
     {
      "name": "Mr. Ajay Singh",
@@ -1062,65 +1148,65 @@
   "dividend_per_share": 2,
   "other_notable": [
    "20th AGM scheduled September 28, 2026 at 12:30 PM IST via VC/OAVM",
-   "Dividend recommended 20% (Rs 2 per share) for 9th consecutive year",
-   "Consolidated income Rs 37,466 Million (7% YoY), EBITDA Rs 4,323 Million (11.5% margin), Operating EBITDA Rs 4,028 Million (22% margin)",
-   "Standalone income Rs 24,725 Million (11% YoY), EBITDA Rs 2,369 Million",
-   "PAT Rs 1,069 Million (FY26), Net Worth Rs 11,463 Million",
-   "Digital TV: 9.40 Mn active STBs, 8.70 Mn paying subscribers, 130+ owned channels",
-   "Broadband: 1.06 Mn active subscribers, 5.95 Mn Homepass, 15K YoY Homepass increase",
-   "1,00,000+ km owned network infrastructure, 975+ channels delivered",
-   "Technology partnerships: Oracle, Nokia, Aprecomm, Nagra, Harmonic",
-   "Cloud gaming added to service array",
-   "GIVA enhanced with AI and NLP-powered conversations in 9 languages",
-   "CSR: Education for tribals (ongoing)",
+   "Annual Report FY 2025-26 available at webapi.gtpl.net and www.gtpl.net",
+   "Consolidated Income FY26: Rs 37,466 Million (7% YoY growth); EBITDA: Rs 4,323 Million (11.5% margin); Operating EBITDA: Rs 4,028 Million (22% margin)",
+   "Standalone Income FY26: Rs 24,725 Million (11% growth); EBITDA: Rs 2,369 Million",
+   "Free cash flow positive for 8th consecutive year; Net operating cash flow Rs 3,601 Million",
+   "Dividend recommended: 20% of face value (Rs 2 per share) for 9th consecutive year",
+   "Digital TV: 9.40 Mn active STBs, 8.70 Mn paying subscribers, >80% digital collection, 100% prepaid base",
+   "Broadband: 1.06 Mn active subscribers, 15K net additions, 5.95 Mn Homepass, 75% FTTX-enabled",
+   "Network: 1,00,000+ km owned infrastructure, 975+ channels including 97+ HD",
+   "Partnerships: Oracle, Nokia, Aprecomm, Nagra, Harmonic, PT Telkomsat (Telkom-4 satellite)",
+   "CSR: Expanded scope for tribal education; brand campaign 'Connection Dil Se' launched",
    "CSR spend of Rs 18.84 Million i.e. 2% of the average net profit of the immediately preceding three financial years towards identified and approved CSR initiatives covered under Schedule VII to the Act, through implementing agencies.",
-   "Active Digital TV Subscriber base stands at 9.40 Million as of March 31, 2026.",
-   "Total home-pass stands at 5.95 Million and active connected homes stand at 1.06 Million as on March 31, 2026 for broadband.",
-   "60% workforce covered under skill development training in FY 2025-26.",
-   "94% employees trained on human rights in FY 2025-26.",
-   "100% return to work rate after parental leave in FY 2025-26.",
-   "63,810 CSR beneficiaries in FY 2025-26.",
-   "Brand ambassadors: Gia (customer support) and Gimmi (brand voice/storytelling).",
-   "Registered Office: 202, Sahajanand Shopping Center, Opposite Swaminarayan Mandir, Shahibaug, Ahmedabad - 380 004, Gujarat, India.",
-   "Corporate Office: 'GTPL HOUSE', Sindhu Bhavan Road, Bodakdev, Ahmedabad - 380 059, Gujarat, India.",
+   "63,810 CSR beneficiaries in FY 2025-26",
+   "100% return to work rate after parental leave in FY 2025-26",
+   "94% employees trained on human rights in FY 2025-26",
+   "60% workforce covered under skill development training",
+   "Brand ambassadors: Gia (customer support) and Gimmi (brand voice/storytelling)",
+   "Registered Office: 202, Sahajanand Shopping Center, Opposite Swaminarayan Mandir, Shahibaug, Ahmedabad - 380 004, Gujarat, India",
+   "Corporate Office: 'GTPL HOUSE', Sindhu Bhavan Road, Bodakdev, Ahmedabad - 380 059, Gujarat, India",
    "CIN: L64204GJ2006PLC048908",
    "Website: www.gtpl.net",
    "Statutory Auditors: Deloitte Haskins & Sells, Chartered Accountants",
-   "Secretarial Auditors: M/s. Chirag Shah & Associates, Practicing Company Secretaries (Firm Registration No. P2000GJ069200) for 5 consecutive financial years commencing from FY 2025-26 to FY 2029-30.",
-   "Cost Auditors: M/s. Rajendra Patel & Associates, Cost Accountant for FY 2026-27.",
+   "Secretarial Auditors: M/s. Chirag Shah & Associates, Practicing Company Secretaries (Firm Registration No. P2000GJ069200) appointed for 5 consecutive financial years from FY 2025-26 to FY 2029-30",
+   "Cost Auditors: M/s. Rajendra Patel & Associates, Cost Accountant appointed for FY 2026-27",
    "Registrar and Share Transfer Agent: MUFG Intime India Private Limited",
    "Bankers: HDFC Bank, Axis Bank, YES Bank, Shinhan Bank",
-   "5 Board Meetings held during the financial year ended March 31, 2026.",
-   "No cases/complaints filed during the year under POSH Act.",
+   "5 Board Meetings held during FY 2025-26",
+   "No cases/complaints filed during the year under POSH Act",
    "Annual Return as on March 31, 2026 available at https://bit.ly/4x92O1l",
-   "Vigil Mechanism/ Whistle Blower Policy accessible at https://bit.ly/42OBEPG",
+   "Vigil Mechanism/Whistle Blower Policy accessible at https://bit.ly/42OBEPG",
    "CSR Policy accessible at https://bit.ly/4nJGSWB",
    "Nomination and Remuneration Policy accessible at http://bit.ly/3JroykJ",
    "Policy on Materiality of Related Party Transactions accessible at http://bit.ly/47uIRrs",
    "Dividend Distribution Policy accessible at http://bit.ly/4fwUCjo",
-   "Material Subsidiary Policy accessible at https://bit.ly/4dFnkhy",
-   "Financial statements uploaded on Company's website at http://bit.ly/4owHIWv",
-   "Subsidiary financial statements accessible at http://bit.ly/45atCCH",
-   "Multiple subsidiaries and joint ventures dissolved/ceased during the year: GTPL Swastik Communication, GTPL Parth World Vision, GTPL Lucky Video Cable, GTPL SK Vision, Airlink Communication, GTPL Krishna Cable Network (dissolved w.e.f November 25, 2025), GTPL Raj World Vision (dissolved w.e.f November 12, 2025), GTPL Om Sai Network LLP (ceased to be JV w.e.f November 14, 2025)",
+   "Policy for determining Material Subsidiaries accessible at https://bit.ly/4dFnkhy",
+   "14 entities dissolved w.e.f November 25, 2025: GTPL Swastik Communication, GTPL Parth World Vision, GTPL Lucky Video Cable, GTPL SK Vision, Airlink Communication, GTPL Krishna Cable Network, GTPL Raj World Vision (dissolved w.e.f November 12, 2025)",
+   "GTPL Om Sai Network LLP ceased to be Joint Venture w.e.f November 14, 2025",
    "CSR obligation for FY 2025-26: \u20b91,88,44,000; Amount spent: \u20b91,88,44,000; No unspent amount",
-   "Foreign Exchange Earnings FY 2025-26: \u20b940.10 million; Foreign Exchange Outgo FY 2025-26: \u20b9419.17 million",
-   "No technology absorption or R&D expenditure reported",
-   "No energy conservation equipment capital investment reported",
-   "Digital TV subscribers grew ~1.5x over last 8 years; wired broadband subscribers grew nearly 4x; revenue CAGR ~16%; positive free cash flow; PAT positive for 8 consecutive years; net worth doubled over 8 years; consistent dividend payout track record; 20% dividend recommended for FY2025-26",
-   "Technology partnerships: Oracle (cloud infrastructure, database, Fusion Applications), Broadpeak, Ateme, Harmonic (headend/broadcasting), Juniper Networks, Nokia, Alepo (network operations), ZTE, Nokia, Aprecomm, Jiuzhou, Changhong, OVT (CPE), NAGRA Kudelski, Fortinet, Verimatrix (cybersecurity/content protection), DistroTV, OTTplay (OTT/gaming), Yellow.ai, Affle (AI digital solutions), Magnaquest (subscriber lifecycle), proprietary BSS applications (CRM for MSO, GTPL Ledger)",
-   "48,000+ Last Mile Operators (LMOs) as business partners; collaborative bottom-up approach",
-   "India broadband subscribers crossed 1 billion milestone (1,065.88 million) by March 2026; mobile wireless dominant (1,002.27 million), fixed wired 46.51 million, fixed wireless 17.10 million",
-   "Media & Entertainment sector reached Rs 2.78 Trillion (US$32 Billion) in CY2025, projected 2.8% growth to Rs 2.86 Trillion in 2026, CAGR 7%+ to Rs 3.3 Trillion by CY2028",
-   "India's DPI ecosystem: 144+ Crore Aadhaar, 57.71 Crore Jan Dhan accounts, UPI 2,170 Crore transactions worth Rs 28.33 Lakh Crore (Jan 2026), DigiLocker 67.63 Crore users, CoWIN 220+ Crore vaccine doses",
-   "TRAI regulatory updates: QoS framework consultation, MyCall app upgrade, nationwide drive tests, interconnection review, M2M/IoT consultation, V2X spectrum consultation, satellite communication framework, microwave backhaul spectrum recommendations, Rating Manual 2026, PM-WANI expansion consultation, Domestic Leased Circuits tariff review",
-   "MeitY: AI Governance Guidelines (Nov 2025), DPDP Rules 2025 (3 phases), SGI Amendment Rules 2026, Comprehensive Cyber Security Audit Policy (Jul 2025)",
-   "RBI: Framework for Responsible AI in Financial Sector (Aug 2025) - fairness audits, AI disclosure for credit decisions, outsourcing AI risk assessments",
-   "MIB: Draft amendments to TV Rating Agencies Policy Guidelines (Nov 2025) - reduce net worth requirement from Rs 200M to Rs 50M, raise cross-holding limit 10% to 20%, expand measurement panels, exclude landing page viewership from metrics",
-   "Broadcasting & Cable Services (Seventh Amendment) Regulations 2026 - strengthen audit framework, address repetitive audits and infrastructure sharing, improve regulatory oversight, reduce compliance burdens",
-   "ESG reporting covers full extent of operations across 26 states in India for FY 2025-26",
-   "Materiality assessment conducted in FY 2023, periodically reviewed",
-   "ESG strategy structured around four pillars: Governing Ethically, Thriving Workplace, Progressive Partnership, Limiting Environmental Footprint",
-   "38% decrease in Energy Intensity from FY 2022-23 to FY 2025-26"
+   "Foreign Exchange Earnings FY 2025-26: \u20b940.10 Million; Foreign Exchange Outgo FY 2025-26: \u20b9419.17 Million",
+   "Company not engaged in manufacturing/processing activity; no technology import in last 3 years; no R&D expenditure",
+   "Secretarial Audit conducted by Chirag Shah & Associates (FCS 5545, CP 3498) for FY ended March 31, 2026",
+   "Reporting currency for subsidiaries/associates/JVs: Indian Rupee in Million; Reporting period: April 1, 2025 to March 31, 2026",
+   "Digital TV active subscribers: 9.40 million (FY2025-26)",
+   "Wired broadband home pass: 5.95 million (FY2025-26)",
+   "Wired broadband subscribers: 1,060 thousand (March 2026)",
+   "Broadband ARPU: Rs 465 (FY2025-26)",
+   "EBITDA: Rs 4,323 million (FY2025-26)",
+   "Digital TV subscription revenue: Rs 11,862 million (FY2025-26)",
+   "ISP revenue: Rs 5,580 million (FY2025-26)",
+   "Current ratio: 0.50x (FY2025-26)",
+   "Net debt-to-equity: 0.17x (FY2025-26)",
+   "Debt-service coverage ratio: 3.31x (FY2025-26)",
+   "Return on equity: 1% (FY2025-26)",
+   "Return on capital employed: 2% (FY2025-26)",
+   "Net profit ratio: 0.00 (FY2025-26)",
+   "PAT positive for eight consecutive years",
+   "20% dividend recommended for FY2025-26",
+   "Consistent dividend payout track record",
+   "Positive free cash flow generation",
+   "Doubled net worth over last eight years"
   ],
   "subsidiaries": [
    {
@@ -1136,7 +1222,7 @@
    {
     "name": "GTPL Vision Services Private Limited",
     "holding_pct": null,
-    "business": "Became wholly owned subsidiary w.e.f August 05, 2025 after acquisition of balance 49% equity stake"
+    "business": "Became wholly owned subsidiary w.e.f August 05, 2025 post acquisition of balance 49% equity stake"
    },
    {
     "name": "Metro Cast Network India Private Limited",
@@ -1146,17 +1232,17 @@
    {
     "name": "GTPL Solanki Cable Network Private Limited",
     "holding_pct": 51.0,
-    "business": "Cable TV/Broadband"
+    "business": "Cable network"
    },
    {
     "name": "GTPL Zigma Vision Private Limited",
     "holding_pct": 100.0,
-    "business": "Cable TV/Broadband"
+    "business": "Cable network"
    },
    {
     "name": "GTPL SK Network Private Limited",
     "holding_pct": 51.0,
-    "business": "Cable TV/Broadband"
+    "business": "Cable network"
    },
    {
     "name": "GTPL Broadband Private Limited",
@@ -1166,97 +1252,97 @@
    {
     "name": "GTPL SMC Network Private Limited",
     "holding_pct": 51.0,
-    "business": "Cable TV/Broadband"
+    "business": "Cable network"
    },
    {
     "name": "GTPL Vision Services Private Limited",
     "holding_pct": 100.0,
-    "business": "Cable TV/Broadband"
+    "business": "Cable network"
    },
    {
     "name": "GTPL Narmada Cyberzone Private Limited",
     "holding_pct": 60.0,
-    "business": "Cable TV/Broadband"
+    "business": "Cable network"
    },
    {
     "name": "GTPL Link Network Private Limited",
     "holding_pct": 51.0,
-    "business": "Cable TV/Broadband"
+    "business": "Cable network"
    },
    {
     "name": "GTPL VVC Network Private Limited",
     "holding_pct": 51.0,
-    "business": "Cable TV/Broadband"
+    "business": "Cable network"
    },
    {
     "name": "GTPL Parshwa Cable Network Private Limited",
     "holding_pct": 57.32,
-    "business": "Cable TV/Broadband"
+    "business": "Cable network"
    },
    {
     "name": "GTPL Insight Channel Network Private Limited",
     "holding_pct": 74.46,
-    "business": "Cable TV/Broadband"
+    "business": "Cable network"
    },
    {
     "name": "GTPL Kolkata Cable & Broadband Pariseva Limited",
     "holding_pct": 51.11,
-    "business": "Cable TV/Broadband"
+    "business": "Cable and broadband"
    },
    {
     "name": "GTPL Dahod Television Network Private Limited",
     "holding_pct": 51.0,
-    "business": "Cable TV/Broadband"
+    "business": "Cable network"
    },
    {
     "name": "GTPL Jay Santoshima Network Private Limited",
     "holding_pct": 51.0,
-    "business": "Cable TV/Broadband"
+    "business": "Cable network"
    },
    {
     "name": "GTPL Sorath Telelink Private Limited",
     "holding_pct": 100.0,
-    "business": "Cable TV/Broadband"
+    "business": "Cable network"
    },
    {
     "name": "GTPL DCPL Private Limited",
     "holding_pct": 100.0,
-    "business": "Cable TV/Broadband"
+    "business": "Cable network"
    },
    {
     "name": "DL GTPL Cabnet Private Limited",
     "holding_pct": 26.0,
-    "business": "Cable TV/Broadband"
+    "business": "Cable network"
    },
    {
     "name": "GTPL V & S Cable Private Limited",
     "holding_pct": 96.27,
-    "business": "Cable TV/Broadband"
+    "business": "Cable network"
    },
    {
     "name": "GTPL Junagadh Network Private Limited",
     "holding_pct": 51.0,
-    "business": "Cable TV/Broadband"
+    "business": "Cable network"
    },
    {
     "name": "GTPL Kaizen Infonet Private Limited",
     "holding_pct": 100.0,
-    "business": "Cable TV/Broadband"
+    "business": "Cable network"
    },
    {
     "name": "GTPL Abhilash Communication Private Limited",
     "holding_pct": 70.88,
-    "business": "Cable TV/Broadband"
+    "business": "Cable network"
    },
    {
     "name": "GTPL Rajwadi Network Private Limited",
     "holding_pct": 72.0,
-    "business": "Cable TV/Broadband"
+    "business": "Cable network"
    },
    {
     "name": "Metro Cast Network India Private Limited",
     "holding_pct": 50.1,
-    "business": "Cable TV/Broadband"
+    "business": "Cable network"
    },
    {
     "name": "GTPL KCBPL Broad Band Private Limited",
@@ -1271,117 +1357,137 @@
    {
     "name": "GTPL Solanki Cable Network Private Limited",
     "holding_pct": 51,
-    "business": "Cable network"
+    "business": ""
    },
    {
     "name": "GTPL Zigma Vision Private Limited",
     "holding_pct": 100,
-    "business": "Cable network"
+    "business": ""
    },
    {
     "name": "GTPL SK Network Private Limited",
     "holding_pct": 51,
-    "business": "Cable network"
+    "business": ""
    },
    {
     "name": "GTPL Broadband Private Limited",
     "holding_pct": 100,
-    "business": "Broadband services"
+    "business": ""
    },
    {
     "name": "GTPL SMC Network Private Limited",
     "holding_pct": 51,
-    "business": "Cable network"
+    "business": ""
    },
    {
     "name": "GTPL Vision Services Private Limited",
     "holding_pct": 100,
-    "business": "Cable network"
+    "business": ""
    },
    {
     "name": "GTPL Narmada Cyberzone Private Limited",
     "holding_pct": 60,
-    "business": "Cable network"
+    "business": ""
    },
    {
     "name": "GTPL Link Network Private Limited",
     "holding_pct": 51,
-    "business": "Cable network"
+    "business": ""
    },
    {
     "name": "GTPL VVC Network Private Limited",
     "holding_pct": 51,
-    "business": "Cable network"
+    "business": ""
    },
    {
     "name": "GTPL Parshwa Cable Network Private Limited",
     "holding_pct": 57.32,
-    "business": "Cable network"
+    "business": ""
    },
    {
     "name": "GTPL Insight Channel Network Private Limited",
     "holding_pct": 74.46,
-    "business": "Cable network"
+    "business": ""
    },
    {
     "name": "GTPL Kolkata Cable & Broad Band Pariseva Limited",
     "holding_pct": 51.11,
-    "business": "Cable and broadband"
+    "business": ""
    },
    {
     "name": "GTPL Dahod Television Network Private Limited",
     "holding_pct": 51,
-    "business": "Cable network"
+    "business": ""
    },
    {
     "name": "GTPL Jay Santoshima Network Private Limited",
     "holding_pct": 51,
-    "business": "Cable network"
+    "business": ""
    },
    {
     "name": "GTPL Sorath Telelink Private Limited",
     "holding_pct": 100,
-    "business": "Cable network"
+    "business": ""
    },
    {
     "name": "GTPL DCPL Private Limited",
     "holding_pct": 100,
-    "business": "Cable network"
+    "business": ""
    },
    {
     "name": "Metro Cast Network India Private Limited",
     "holding_pct": 50.1,
-    "business": "Cable network"
+    "business": ""
    },
    {
     "name": "GTPL V & S Cable Private Limited",
     "holding_pct": 96.27,
-    "business": "Cable network"
+    "business": ""
    },
    {
     "name": "GTPL Junagadh Network Private Limited",
     "holding_pct": 51,
-    "business": "Cable network"
+    "business": ""
    },
    {
     "name": "GTPL Kaizen Infonet Private Limited",
     "holding_pct": 100,
-    "business": "Cable network"
+    "business": ""
    },
    {
     "name": "GTPL Abhilash Communication Private Limited",
     "holding_pct": 70.88,
-    "business": "Cable network"
+    "business": ""
    },
    {
     "name": "GTPL KCBPL Broad band Private Limited",
     "holding_pct": 51.11,
-    "business": "Broadband"
+    "business": ""
+   },
+   {
+    "name": "DL GTPL Broadband Private Limited",
+    "holding_pct": 26,
+    "business": ""
    },
    {
     "name": "GTPL Rajwadi Network Private Limited",
     "holding_pct": 72,
-    "business": "Cable network"
+    "business": ""
+   },
+   {
+    "name": "DEN Networks Limited",
+    "holding_pct": null,
+    "business": "Cable and Datacom"
+   },
+   {
+    "name": "Hathway Cable and Datacom Limited",
+    "holding_pct": null,
+    "business": "Cable and Datacom"
+   },
+   {
+    "name": "Hathway Bhawani Cabletel and Datacom Limited",
+    "holding_pct": null,
+    "business": "Cable and Datacom"
    },
    {
     "name": "GTPL Kolkata Cable & Broad Band Pariseva Limited",
@@ -1441,7 +1547,7 @@
    {
     "name": "GTPL Vision Services Private Limited",
     "holding_pct": 100,
-    "business": "Cable TV network"
+    "business": "Cable TV network (became wholly owned subsidiary during the year)"
    },
    {
     "name": "GTPL Narmada Cyberzone Private Limited",
@@ -1456,7 +1562,7 @@
    {
     "name": "GTPL Sorath Telelink Private Limited",
     "holding_pct": 100,
-    "business": "Cable TV network"
+    "business": "Cable TV network (became wholly owned subsidiary during previous year)"
    },
    {
     "name": "GTPL Kolkata Cable & Broad Band Pariseva Limited",
@@ -1521,57 +1627,362 @@
    {
     "name": "GTPL Broadband Private Limited",
     "holding_pct": null,
-    "business": "Subsidiary for which corporate guarantee issued"
-   },
-   {
-    "name": "GTPL Sorath Telelink Private Limited",
-    "holding_pct": null,
-    "business": ""
-   },
-   {
-    "name": "GTPL DCPL Private Limited",
-    "holding_pct": null,
-    "business": ""
-   },
-   {
-    "name": "GTPL Zigma Vision Private Limited",
-    "holding_pct": null,
-    "business": ""
-   },
-   {
-    "name": "GTPL Narmada Cyberzone Private Limited",
-    "holding_pct": null,
-    "business": ""
+    "business": "Subsidiary for which corporate guarantee issued to HDFC Bank for Working Capital"
    },
    {
     "name": "GTPL Link Network Private Limited",
     "holding_pct": null,
-    "business": ""
+    "business": "Cable network"
+   },
+   {
+    "name": "GTPL SK Network Private Limited",
+    "holding_pct": null,
+    "business": "Cable network"
+   },
+   {
+    "name": "GTPL SMC Network Private Limited",
+    "holding_pct": null,
+    "business": "Cable network"
+   },
+   {
+    "name": "GTPL Solanki Cable Network Private Limited",
+    "holding_pct": null,
+    "business": "Cable network"
+   },
+   {
+    "name": "GTPL VVC Network Private Limited",
+    "holding_pct": null,
+    "business": "Cable network"
+   },
+   {
+    "name": "GTPL Zigma Vision Private Limited",
+    "holding_pct": null,
+    "business": "Cable network"
+   },
+   {
+    "name": "GTPL Insight Channel Network Private Limited",
+    "holding_pct": null,
+    "business": "Cable network"
+   },
+   {
+    "name": "GTPL Vision Services Private Limited",
+    "holding_pct": null,
+    "business": "Cable network"
+   },
+   {
+    "name": "GTPL Narmada Cyberzone Private Limited",
+    "holding_pct": null,
+    "business": "Cable network"
+   },
+   {
+    "name": "GTPL Parshwa Cable Network Private Limited",
+    "holding_pct": null,
+    "business": "Cable network"
+   },
+   {
+    "name": "GTPL Sorath Telelink Private Limited",
+    "holding_pct": null,
+    "business": "Cable network"
+   },
+   {
+    "name": "GTPL Kolkata Cable & Broad Band Pariseva Limited",
+    "holding_pct": null,
+    "business": "Cable and broadband"
+   },
+   {
+    "name": "GTPL Dahod Television Network Private Limited",
+    "holding_pct": null,
+    "business": "Cable network"
+   },
+   {
+    "name": "GTPL Jay Santoshima Network Private Limited",
+    "holding_pct": null,
+    "business": "Cable network"
+   },
+   {
+    "name": "DL GTPL Cabnet Private Limited",
+    "holding_pct": null,
+    "business": "Cable network"
+   },
+   {
+    "name": "GTPL V & S Cable Private Limited",
+    "holding_pct": null,
+    "business": "Cable network"
+   },
+   {
+    "name": "GTPL Bansidhar Telelink Private Limited",
+    "holding_pct": null,
+    "business": "Cable network"
+   },
+   {
+    "name": "GTPL DCPL Private Limited",
+    "holding_pct": null,
+    "business": "Cable network"
+   },
+   {
+    "name": "GTPL Abhilash Communication Private Limited",
+    "holding_pct": null,
+    "business": "Cable network"
+   },
+   {
+    "name": "GTPL Junagadh Network Private Limited",
+    "holding_pct": null,
+    "business": "Cable network"
+   },
+   {
+    "name": "GTPL Kaizen Infonet Private Limited",
+    "holding_pct": null,
+    "business": "Cable network"
+   },
+   {
+    "name": "GTPL Rajwadi Network Private Limited",
+    "holding_pct": null,
+    "business": "Cable network"
+   },
+   {
+    "name": "Metro Cast Network India Private Limited",
+    "holding_pct": null,
+    "business": "Cable network"
+   },
+   {
+    "name": "DL GTPL Broadband Private Limited",
+    "holding_pct": null,
+    "business": "Broadband services"
+   },
+   {
+    "name": "GTPL Sorath Telelink Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary with impairment indicator"
+   },
+   {
+    "name": "GTPL DCPL Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary with impairment indicator"
+   },
+   {
+    "name": "GTPL Zigma Vision Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary with impairment indicator"
    },
    {
     "name": "GTPL Broadband Private Limited (GBPL)",
     "holding_pct": null,
-    "business": ""
+    "business": "Broadband subsidiary with license fee litigation"
    },
    {
     "name": "GTPL KCBPL Broadband Private Limited",
     "holding_pct": null,
-    "business": ""
+    "business": "Step-down subsidiary with license fee litigation"
+   },
+   {
+    "name": "GTPL Narmada Cyberzone Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary with prior year impairment"
+   },
+   {
+    "name": "GTPL Link Network Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary with prior year impairment"
    },
    {
     "name": "DL GTPL Cabnet Private Limited",
     "holding_pct": 26,
-    "business": ""
+    "business": "digital cable distribution network"
+   },
+   {
+    "name": "GTPL Solanki Cable Network Private Limited",
+    "holding_pct": 51.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL Zigma Vision Private Limited",
+    "holding_pct": 100.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL SK Network Private Limited",
+    "holding_pct": 51.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL Broadband Private Limited",
+    "holding_pct": 100.0,
+    "business": "Internet Service Provider Business"
+   },
+   {
+    "name": "GTPL SMC Network Private Limited",
+    "holding_pct": 51.0,
+    "business": "Digital Cable TV Business"
    },
    {
     "name": "GTPL Vision Services Private Limited",
-    "holding_pct": 100,
-    "business": "Cable TV and broadband services"
+    "holding_pct": 100.0,
+    "business": "Digital Cable TV Business"
    },
    {
-    "name": "GTPL Cabnet Private Limited",
-    "holding_pct": null,
-    "business": "Cable TV services"
+    "name": "GTPL Narmada Cyberzone Private Limited",
+    "holding_pct": 60.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL Link Network Private Limited",
+    "holding_pct": 51.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL VVC Network Private Limited",
+    "holding_pct": 51.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL Parshwa Cable Network Private Limited",
+    "holding_pct": 57.32,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL Jay Santoshima Network India Private Limited",
+    "holding_pct": 51.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL Sorath Telelink Private Limited",
+    "holding_pct": 100.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "DL GTPL Cabnet Private Limited",
+    "holding_pct": 26.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL V & S Cable Private Limited",
+    "holding_pct": 96.27,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL DCPL Private Limited",
+    "holding_pct": 100.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL KCBPL Broadband Private Limited",
+    "holding_pct": 51.11,
+    "business": "Internet Service Provider Business"
+   },
+   {
+    "name": "GTPL Junagadh Network Private Limited",
+    "holding_pct": 51.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL Kaizen Infonet Private Limited",
+    "holding_pct": 100.0,
+    "business": "Internet Service Provider Business"
+   },
+   {
+    "name": "GTPL Abhilash Communication Private Limited",
+    "holding_pct": 70.88,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL Rajwadi Network Private Limited",
+    "holding_pct": 72.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "Metro Cast Network India Private Limited",
+    "holding_pct": 50.1,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "DL GTPL Broadband Private Limited",
+    "holding_pct": 26.0,
+    "business": "Internet Service Provider Business"
+   },
+   {
+    "name": "GTPL Ma Bhagawati Entertainment Services",
+    "holding_pct": 0.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL Narmada Cable Services",
+    "holding_pct": 0.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL Vraj Cable",
+    "holding_pct": 51.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL World View Cable",
+    "holding_pct": 0.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL World Vision",
+    "holding_pct": 0.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL Leo Vision",
+    "holding_pct": 0.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL Jyoti Cable",
+    "holding_pct": 0.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL Khusboo Video Channel",
+    "holding_pct": 0.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL Khambhat Cable Network",
+    "holding_pct": 0.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL Shreenathji Communication",
+    "holding_pct": 0.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL Crazy Network",
+    "holding_pct": 0.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL Sai World Channel",
+    "holding_pct": 51.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL Swastik Communication",
+    "holding_pct": 0.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL Tridev Cable Network",
+    "holding_pct": 0.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL Parth World Vision",
+    "holding_pct": 0.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL Lucky Video Cable",
+    "holding_pct": 0.0,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "GTPL Shiv Cable Network",
+    "holding_pct": 0.0,
+    "business": "Digital Cable TV Business"
    },
    {
     "name": "GTPL Insight Channel Network India",
@@ -1594,6 +2005,16 @@
     "business": "Digital Cable TV Business"
    },
    {
+    "name": "GTPL Broadband Private Limited",
+    "holding_pct": 37.48,
+    "business": "Digital Cable TV Business"
+   },
+   {
+    "name": "Metro Cast Network India Private Limited",
+    "holding_pct": 2.05,
+    "business": "Digital Cable TV Business"
+   },
+   {
     "name": "Hathway Digital Limited",
     "holding_pct": null,
     "business": ""
@@ -1604,27 +2025,12 @@
     "business": ""
    }
   ],
-  "litigation": [
-   "Supreme Court upheld CCI's jurisdiction over broadcasting sector (Jan 27, 2026), dismissing special leave petition by Joint Star Private Limited challenging Kerala High Court decision permitting CCI investigations",
-   "Demand from DOT in connection with the levy of license fees aggregating to Rs. 9,754.15 million. The Company is confident that it has good grounds on merit to defend itself. No provision recognized; contingent liability disclosed.",
-   "Contingencies, claims and litigations against the Company (Refer Note No. 30 related to such contingencies, claims and litigations)",
-   "Payment made under protest: Rs 171.55 Million (March 31, 2026)",
-   "DoT demand of Rs 9,754.15 Million for license fee - contested in TDSAT",
-   "Income Tax matters - Allowance/Disallowance disputes",
-   "Sales Tax/VAT matters - Tax rate disputes",
-   "Service Tax matters - Reverse Charge Mechanism applicability",
-   "GST matters - Detention of vehicles, RCM, excess ITC, short payment",
-   "Customs matters - Classification of Set Top Boxes and Digital Equipments",
-   "Entertainment Tax matters - Applicability of Act",
-   "Demand from DOT in connection with levy of license fees aggregating to Rs. 9,754.15 million",
-   "Ongoing litigation between Internet Service Providers and Department of Telecommunications for levy of license fee on pure internet services in case of GTPL Broadband Private Limited aggregating to Rs. 3,657.24 million",
-   "Ongoing litigation with the Department of Telecommunications for levy of license fee on pure internet services in case of GTPL KCBPL Broadband Private Limited",
-   "Payment made under protest: \u20b9270.89 Million (March 31, 2026)",
-   "Various joint ventures dissolved during the year (Airlink Communication, GTPL Krishna Cable Network, GTPL Krishna Cable Services, GTPL Pearl Communication Network, GTPL Rainbow Multi Channel, GTPL Raj World Vision, GTPL Om Sai Network LLP, GTPL Shree Sai Cable Network, GTPL Parshwa Shivani Vision, GTPL Parshwa Shivani World Vision, GTPL Parshwa Shivshakti World)",
-   "No proceeding has been initiated or pending against the group Companies for holding any benami property under the Benami Transactions (Prohibition) Act, 1988",
-   "The Group does not have any transactions with struck off Companies"
-  ],
   "related_party": [
+   {
+    "party": "Related parties",
+    "nature": "All contracts / arrangements / transactions entered by the Company during the financial year with related parties were in ordinary course of business and on an arm's length basis. The Company has entered into material contract/arrangement/transaction with related party in terms of the provisions of Regulation 23 of SEBI Listing Regulations and in accordance with the Policy of the Company on Materiality of Related Party Transactions and dealing with Related Party Transactions.",
+    "amount_cr": null
+   },
    {
     "party": "related parties",
     "nature": "Purchases",
@@ -1647,23 +2053,23 @@
    },
    {
     "party": "GTPL Broadband Private Limited",
-    "nature": "Investment in subsidiary by adjusting an outstanding loan",
+    "nature": "Loan given to subsidiary converted to equity subscription",
     "amount_cr": 154.987
    },
    {
     "party": "Related party",
-    "nature": "Interest accrued on ICD given to related party",
+    "nature": "Interest accrued on ICD given to related party converted to loan",
     "amount_cr": 0.953
    },
    {
     "party": "GTPL Vision Services Private Limited",
-    "nature": "Acquisition of remaining 49% stake (1,00,000 equity shares)",
+    "nature": "Acquisition of 49% stake for Rs 113.10 Million",
     "amount_cr": 11.31
    },
    {
     "party": "GTPL Sorath Telelink Private Limited",
-    "nature": "Acquisition of remaining 49% stake (72,609 equity shares) and subscription to preferential issue (57,30,000 equity shares)",
-    "amount_cr": 0.73
+    "nature": "Acquisition of 49% stake for Rs 7.26 Million (previous year) and subscription to preferential issue of 57,30,000 equity shares (current year)",
+    "amount_cr": null
    },
    {
     "party": "Subsidiary companies",
@@ -1672,7 +2078,7 @@
    },
    {
     "party": "Hathway Cable and Datacom Ltd.",
-    "nature": "Promoter/Shareholder (37.32% holding)",
+    "nature": "Promoter/Shareholder (37.32% holding), Placement Expenses",
     "amount_cr": null
    },
    {
@@ -1686,28 +2092,13 @@
     "amount_cr": null
    },
    {
-    "party": "Kanaksinh Bhurubha Rana",
-    "nature": "Promoter/Shareholder (4.17% holding)",
-    "amount_cr": null
-   },
-   {
-    "party": "Jio Content Distribution Holdings Private Limited",
-    "nature": "Promoter/Shareholder (0.64% holding)",
-    "amount_cr": null
-   },
-   {
-    "party": "Siddharth Kanaksinh Rana",
-    "nature": "Promoter/Shareholder (0.00% holding)",
-    "amount_cr": null
-   },
-   {
     "party": "Related Parties",
     "nature": "Loans repayable on demand",
     "amount_cr": 0.4
    },
    {
     "party": "Related Parties",
-    "nature": "Interest income on loans",
+    "nature": "Interest Income on Loans",
     "amount_cr": 6.27
    },
    {
@@ -1716,228 +2107,313 @@
     "amount_cr": 38.67
    },
    {
+    "party": "GTPL Broadband Private Limited",
+    "nature": "Subscription / Repairing / Activation",
+    "amount_cr": 86.357
+   },
+   {
+    "party": "GTPL Broadband Private Limited",
+    "nature": "Equipment Lease & Rent Income",
+    "amount_cr": 17.37
+   },
+   {
+    "party": "GTPL Broadband Private Limited",
+    "nature": "Corporate Guarantee Commission",
+    "amount_cr": 0.515
+   },
+   {
+    "party": "GTPL Broadband Private Limited",
+    "nature": "Interest Income",
+    "amount_cr": 6.275
+   },
+   {
+    "party": "GTPL Broadband Private Limited",
+    "nature": "Trade Purchase-Other Material",
+    "amount_cr": 8.116
+   },
+   {
+    "party": "GTPL Broadband Private Limited",
+    "nature": "Consultancy Income",
+    "amount_cr": 0.9
+   },
+   {
+    "party": "GTPL Broadband Private Limited",
+    "nature": "Repayment of loans given",
+    "amount_cr": -48.717
+   },
+   {
+    "party": "GTPL Broadband Private Limited",
+    "nature": "Subscription of Shares",
+    "amount_cr": 0
+   },
+   {
+    "party": "GTPL Broadband Private Limited",
+    "nature": "Reimbursement of Expense Received",
+    "amount_cr": 21.872
+   },
+   {
+    "party": "GTPL Broadband Private Limited",
+    "nature": "Reimbursement of Expense Paid",
+    "amount_cr": 1.687
+   },
+   {
+    "party": "GTPL Broadband Private Limited",
+    "nature": "Cloud Space usage charges",
+    "amount_cr": 0.695
+   },
+   {
+    "party": "GTPL Broadband Private Limited",
+    "nature": "Collection Charges",
+    "amount_cr": 0.003
+   },
+   {
+    "party": "GTPL Broadband Private Limited",
+    "nature": "Re-imbursement of ERP Expenses",
+    "amount_cr": 0.595
+   },
+   {
+    "party": "GTPL Kolkata Cable & Broad Band Pariseva Limited",
+    "nature": "Subscription / Repairing / Activation",
+    "amount_cr": 61.99
+   },
+   {
+    "party": "GTPL Kolkata Cable & Broad Band Pariseva Limited",
+    "nature": "Commission Income",
+    "amount_cr": 31.7
+   },
+   {
+    "party": "GTPL Kolkata Cable & Broad Band Pariseva Limited",
+    "nature": "Equipment Lease & Rent Income",
+    "amount_cr": 5.02
+   },
+   {
+    "party": "GTPL Kolkata Cable & Broad Band Pariseva Limited",
+    "nature": "Licenese Fees and SMS & CAS Income",
+    "amount_cr": 14.4
+   },
+   {
+    "party": "GTPL Kolkata Cable & Broad Band Pariseva Limited",
+    "nature": "Placement and Other Marketing charges",
+    "amount_cr": 31.699
+   },
+   {
+    "party": "GTPL Kolkata Cable & Broad Band Pariseva Limited",
+    "nature": "Reimbursement of ERP Expenses",
+    "amount_cr": 0.595
+   },
+   {
+    "party": "GTPL Kolkata Cable & Broad Band Pariseva Limited",
+    "nature": "Trade Sale - STB",
+    "amount_cr": 0.054
+   },
+   {
+    "party": "GTPL Vision Services Private Limited",
+    "nature": "Subscription / Repairing / Activation",
+    "amount_cr": 100.69
+   },
+   {
+    "party": "MetroCast Network India Pvt Ltd",
+    "nature": "Subscription / Repairing / Activation",
+    "amount_cr": 423.73
+   },
+   {
+    "party": "MetroCast Network India Pvt Ltd",
+    "nature": "Placement and Other Marketing charges",
+    "amount_cr": 66.63
+   },
+   {
+    "party": "MetroCast Network India Pvt Ltd",
+    "nature": "Commission Income",
+    "amount_cr": 6.66
+   },
+   {
+    "party": "MetroCast Network India Pvt Ltd",
+    "nature": "Trade Sale - STB",
+    "amount_cr": 16.8
+   },
+   {
+    "party": "JioStar India Private Limited",
+    "nature": "Pay channel Cost",
+    "amount_cr": 836.648
+   },
+   {
+    "party": "JioStar India Private Limited",
+    "nature": "Placement Income and Marketing Incentive",
+    "amount_cr": 622.58
+   },
+   {
+    "party": "Reliance Jio Infocomm Limited",
+    "nature": "Bandwidth and Lease charges of Equipments",
+    "amount_cr": 16.135
+   },
+   {
+    "party": "Reliance Industries Limited",
+    "nature": "Bandwidth and Lease charges of Equipments",
+    "amount_cr": 0.31
+   },
+   {
+    "party": "Pruthvi Broadcasting Services Private Limited",
+    "nature": "Rent Expenses",
+    "amount_cr": 0.74
+   },
+   {
+    "party": "IndiaCast Media Distribution Private Limited",
+    "nature": "Placement Income and Marketing Incentive",
+    "amount_cr": 0
+   },
+   {
+    "party": "Network18 Media & Investments Limited",
+    "nature": "Pay channel Cost",
+    "amount_cr": 0
+   },
+   {
+    "party": "Viacom 18 Media Private Limited",
+    "nature": "Advertisement Income",
+    "amount_cr": 0
+   },
+   {
+    "party": "Jio Platforms Limited",
+    "nature": "Advertisement Expenses",
+    "amount_cr": 0.05
+   },
+   {
+    "party": "Mr. Anirudhsinh Jadeja",
+    "nature": "Short term Employee Benefits",
+    "amount_cr": 4.854
+   },
+   {
+    "party": "Mr. Anirudhsinh Jadeja",
+    "nature": "Post Employment Benefits",
+    "amount_cr": 0.162
+   },
+   {
+    "party": "Mr. Amit Shah",
+    "nature": "Short term Employee Benefits",
+    "amount_cr": 1.194
+   },
+   {
+    "party": "Mr. Amit Shah",
+    "nature": "Rent Expenses",
+    "amount_cr": 0.286
+   },
+   {
+    "party": "Mr. Amit Shah",
+    "nature": "Post Employment Benefits",
+    "amount_cr": 0.056
+   },
+   {
+    "party": "Mr. Paramveersinh Jadeja",
+    "nature": "Rent Expenses",
+    "amount_cr": 0.115
+   },
+   {
+    "party": "Mr. Paramveersinh Jadeja",
+    "nature": "Post Employment Benefits",
+    "amount_cr": 0.069
+   },
+   {
+    "party": "Mr. Paramveersinh Jadeja",
+    "nature": "Short term Employee Benefits",
+    "amount_cr": 0.307
+   },
+   {
     "party": "Related parties (Refer Note No. 41)",
     "nature": "Loans and advances in the nature of loans",
     "amount_cr": 44.884
    },
    {
     "party": "Hathway Cable and Datacom Limited",
-    "nature": "Promoter/Shareholder (37.32% holding)",
+    "nature": "Shareholder (37.32%)",
     "amount_cr": null
    },
    {
-    "party": "Advances to Related Party",
-    "nature": "Unsecured advances considered good",
-    "amount_cr": 2.22
+    "party": "Pruthvi Broadcasting Services Private Limited",
+    "nature": "Shareholder (21.09%)",
+    "amount_cr": null
    },
    {
-    "party": "Receivable from Collection Affiliates",
-    "nature": "Other financial assets",
-    "amount_cr": 8.22
+    "party": "Anirudhsinh Noghubha Jadeja",
+    "nature": "Shareholder (11.78%)",
+    "amount_cr": null
    },
    {
-    "party": "GTPL Vraj Cable",
-    "nature": "Trade Receivables",
-    "amount_cr": 0.554
+    "party": "Gujarat Television Private Limited",
+    "nature": "Associate Company",
+    "amount_cr": 5.436
    },
    {
-    "party": "GTPL Sai World Channel",
-    "nature": "Trade Receivables",
-    "amount_cr": 0.433
-   },
-   {
-    "party": "Airlink Communication",
-    "nature": "Trade Receivables",
-    "amount_cr": 0.218
-   },
-   {
-    "party": "GTPL Krishna Cable Network",
-    "nature": "Trade Receivables",
-    "amount_cr": 0.193
-   },
-   {
-    "party": "GTPL Krishna Cable Service",
-    "nature": "Trade Receivables",
-    "amount_cr": 0.03
-   },
-   {
-    "party": "GTPL Om Sai Network LLP",
-    "nature": "Trade Receivables",
-    "amount_cr": 0.025
+    "party": "GTPL Pooja Cable Services",
+    "nature": "Joint Venture",
+    "amount_cr": 0.816
    },
    {
     "party": "GTPL Sai Cable",
-    "nature": "Trade Receivables",
-    "amount_cr": 0.044
-   },
-   {
-    "party": "GTPL Shree Sai Cable Network",
-    "nature": "Trade Receivables",
-    "amount_cr": 0.063
-   },
-   {
-    "party": "GTPL SLC Cable Network",
-    "nature": "Trade Receivables",
-    "amount_cr": 0.579
+    "nature": "Joint Venture",
+    "amount_cr": 0.046
    },
    {
     "party": "GTPL So Lucky Cable Network",
-    "nature": "Trade Receivables",
-    "amount_cr": 0.407
+    "nature": "Joint Venture",
+    "amount_cr": 1.11
    },
    {
-    "party": "GTPL Rainbow Multi Channel",
-    "nature": "Trade Receivables",
-    "amount_cr": 0.083
+    "party": "GTPL SLC Cable Network",
+    "nature": "Joint Venture",
+    "amount_cr": 0.3
    },
    {
-    "party": "GTPL Raj world Vision",
-    "nature": "Trade Receivables",
-    "amount_cr": 0.604
-   },
-   {
-    "party": "Gujarat Television Private Limited",
-    "nature": "Trade Receivables",
-    "amount_cr": 3.118
+    "party": "Universal VCN Cable Network LLP",
+    "nature": "Joint Venture",
+    "amount_cr": 1.4
    },
    {
     "party": "Hathway Cable and Datacom Limited",
-    "nature": "Trade Receivables",
-    "amount_cr": 0.19
-   },
-   {
-    "party": "Mantavya News Private Limited",
-    "nature": "Trade Receivables",
-    "amount_cr": 3.259
-   },
-   {
-    "party": "IndiaCast Media Distribution Private Limited",
-    "nature": "Trade Receivables",
-    "amount_cr": 38.474
-   },
-   {
-    "party": "Jiostar India Private Limited",
-    "nature": "Trade Receivables",
-    "amount_cr": 134.111
-   },
-   {
-    "party": "Network18 Media & Investments Limited",
-    "nature": "Trade Receivables",
-    "amount_cr": 3.804
-   },
-   {
-    "party": "Viacom18 Media Private Limited",
-    "nature": "Trade Receivables",
-    "amount_cr": 0.172
-   },
-   {
-    "party": "Reliance Projects and Property Management Services Limited",
-    "nature": "Trade Receivables",
-    "amount_cr": 0.118
-   },
-   {
-    "party": "Reliance Retail Limited",
-    "nature": "Trade Receivables",
-    "amount_cr": 0.001
-   },
-   {
-    "party": "GTPL Parshwa Shivani Vision",
-    "nature": "Advance from Customer",
-    "amount_cr": 0.01
-   },
-   {
-    "party": "GTPL Parshwa Shivani World Vision",
-    "nature": "Advance from Customer",
-    "amount_cr": 0.019
-   },
-   {
-    "party": "GTPL Parshwa Shivshakti World",
-    "nature": "Advance from Customer",
-    "amount_cr": 0.018
-   },
-   {
-    "party": "GTPL Pearl Communication Network",
-    "nature": "Advance from Customer",
-    "amount_cr": 0.04
-   },
-   {
-    "party": "GTPL Pooja Cable Services",
-    "nature": "Advance from Customer",
-    "amount_cr": 0.136
-   },
-   {
-    "party": "GTPL S K Vision",
-    "nature": "Advance from Customer",
-    "amount_cr": 0.003
-   },
-   {
-    "party": "Gujarat Television Private Limited",
-    "nature": "Advance to Related Party",
-    "amount_cr": 2.32
-   },
-   {
-    "party": "Airlink Communication",
-    "nature": "Trade and other payables",
-    "amount_cr": 0.027
-   },
-   {
-    "party": "GTPL Krishna Cable Network",
-    "nature": "Trade and other payables",
-    "amount_cr": 0.007
-   },
-   {
-    "party": "GTPL Pooja Cable Services",
-    "nature": "Trade and other payables",
-    "amount_cr": 0.033
-   },
-   {
-    "party": "Gujarat Television Private Limited",
-    "nature": "Trade and other payables",
-    "amount_cr": 0.532
-   },
-   {
-    "party": "Mr. Amit Shah",
-    "nature": "Trade and other payables",
-    "amount_cr": 0.001
-   },
-   {
-    "party": "Jiostar India Private Limited",
-    "nature": "Trade and other payables",
-    "amount_cr": 275.662
-   },
-   {
-    "party": "Network18 Media & Investments Limited",
-    "nature": "Trade and other payables",
-    "amount_cr": 43.162
-   },
-   {
-    "party": "Reliance Jio Infocomm Limited",
-    "nature": "Trade and other payables",
-    "amount_cr": 11.386
-   },
-   {
-    "party": "Hathway Cable and Datacom Limited",
-    "nature": "Borrowings",
+    "nature": "Entities having significant influence over the Parent",
     "amount_cr": 0.403
    },
    {
-    "party": "Gujarat Television Private Limited",
-    "nature": "Advance to Suppliers",
-    "amount_cr": 0.002
+    "party": "Pruthvi Broadcasting Services Private Limited",
+    "nature": "Entities having significant influence over the Parent",
+    "amount_cr": 0.74
+   },
+   {
+    "party": "IndiaCast Media Distribution Private Limited",
+    "nature": "Fellow Subsidiaries of Entities having significant influence over the Parent",
+    "amount_cr": 0.158
+   },
+   {
+    "party": "Network18 Media & Investments Limited",
+    "nature": "Fellow Subsidiaries of Entities having significant influence over the Parent",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "JioStar India Private Limited",
+    "nature": "Fellow Subsidiaries of Entities having significant influence over the Parent",
+    "amount_cr": 124.587
+   },
+   {
+    "party": "Reliance Jio Infocomm Limited",
+    "nature": "Fellow Subsidiaries of Entities having significant influence over the Parent",
+    "amount_cr": 9.934
+   },
+   {
+    "party": "Reliance Industries Limited",
+    "nature": "Ultimate Parent of the entities having significant influence over the Parent",
+    "amount_cr": 0.31
    },
    {
     "party": "Mr. Anirudhsinh Jadeja",
-    "nature": "Post Employment Benefits",
+    "nature": "Key Managerial Personnel",
     "amount_cr": 0.579
    },
    {
     "party": "Mr. Amit Shah",
-    "nature": "Post Employment Benefits",
+    "nature": "Key Managerial Personnel",
     "amount_cr": 0.285
    },
    {
-    "party": "Mr. Parmveersinh Jadeja",
-    "nature": "Post Employment Benefits",
+    "party": "Mr. Paramveersinh Jadeja",
+    "nature": "Close Member of Key Management Personnel",
     "amount_cr": 0.026
    },
    {
@@ -1946,14 +2422,123 @@
     "amount_cr": 0.222
    }
   ],
+  "litigation": [
+   "Supreme Court upheld CCI's jurisdiction over broadcasting sector (Jan 27, 2026), dismissing special leave petition by Joint Star Private Limited challenging Kerala High Court decision permitting CCI investigations",
+   "No material instances of anti-competitive conduct identified or reported during the reporting year",
+   "Demand from DOT in connection with the levy of license fees aggregating to Rs. 9,754.15 million",
+   "Maharashtra Entertainment Duty Tax dispute for 2013-2014 & 2014-2015 pending at Bombay High Court",
+   "Customs Duty disputes for 2012-2013 & 2013-2014 pending at CESTAT \u2013 Ahmedabad",
+   "Customs Duty dispute for June-2013 to December, 2016 pending at CESTAT \u2013 Mumbai",
+   "Service Tax disputes for 2014-2015 to 2017-2018 pending at CESTAT \u2013 Ahmedabad",
+   "Service Tax dispute for 2015-2016 to 2017-2018 pending at The Additional Director General (Audit)",
+   "Income Tax dispute for 2017-2018 pending at Commissioner of Income Tax (Appeals)",
+   "Gujarat Value Added Tax dispute for 2009-2010 pending at VAT Tribunal, Ahmedabad",
+   "Maharashtra Value Added Tax dispute for 2009-2010 pending at VAT Tribunal, Nagpur",
+   "Goods & Services Tax dispute for 2023-2024 pending at Tamil Nadu State Tax Officer (Adjudication)",
+   "Goods & Services Tax dispute for 2023-2024 pending at Commissioner of Tamil Nadu State Tax (Appeals)",
+   "Goods & Services Tax dispute for 2022-2023 pending at Commissioner of Tamil Nadu State Tax (Appeals)",
+   "Goods & Services Tax dispute for 2021-2022 pending at The Deputy Commissioner CGST Madhya Pradesh",
+   "Goods & Services Tax dispute for 2019-2020 pending at Joint Commissioner CGST Ahmedabad",
+   "Goods & Services Tax dispute for 2020-2021 pending at Joint Commissioner CGST Ahmedabad",
+   "Goods & Services Tax dispute for 2019-2020 to 2022-2023 pending at Commissioner of Tamil Nadu State Tax (Appeals)",
+   "The Indian Telegraph Act, 1885 - License Fees dispute for 2007-2016 pending at Telecom Dispute Settlement and Appellate Tribunal",
+   "Contingencies, claims and litigations against the Company (Refer Note No. 30 related to such contingencies, claims and litigations)",
+   "Various partnership firms and joint ventures dissolved during the year (GTPL Ma Bhagawati Entertainment Services, GTPL World View Cable, GTPL World Vision, GTPL Leo Vision, GTPL Khusboo Video Channel, GTPL Khambhat Cable Network, GTPL Shrinathji Communication, GTPL Swastik Communication, GTPL Tridev Cable Network, GTPL Parth World Vision, GTPL Lucky Video Cable, GTPL S K VISION, GTPL Om Sai Network LLP, Airlink Communication, GTPL Krishna Cable Service, GTPL Krishna Cable Network, GTPL Pearl Communication Network, GTPL Rainbow Multi Channel, GTPL Raj World Vision, GTPL Crazy Network, GTPL Jyoti Cable, GTPL Narmada Cable Service, GTPL Shiv Cable Network, GTPL Shree Sai Cable Network)",
+   "DoT demand of Rs 9,754.15 Million for license fee including cable TV revenue - contested based on Supreme Court AGR judgment clarification and TDSAT stay order",
+   "Income Tax matters related to Allowance/Disallowance",
+   "Sales Tax/VAT matters related to Tax Rates",
+   "Service Tax matters related to Applicability of Reverse Charge Mechanism (RCM)",
+   "GST matters related to Detention of Vehicles, RCM, Excess ITC, Short payment",
+   "Customs matters related to Classification of Set Top Boxes and Digital Equipments",
+   "Entertainment Tax matters related to Applicability of the Act",
+   "Demand from DOT for license fees aggregating to Rs 9,754.15 million",
+   "Ongoing litigation between ISPs and DOT for license fee on pure internet services for GTPL Broadband Private Limited aggregating to Rs 3,657.24 million",
+   "Ongoing litigation with DOT for levy of license fee on pure internet services for GTPL KCBPL Broadband Private Limited",
+   "DoT demand of Rs 9,754.15 Million on Parent for license fee including cable TV revenue",
+   "TDSAT proceedings on license fee demands for non-telecom revenue",
+   "Supreme Court civil appeal on ISPAI judgment regarding Pure Internet Services exclusion",
+   "GTPL Broadband Private Limited license fee dispute on Pure Internet Services",
+   "GTPL KCBPL Broadband Private Limited license fee dispute on Pure Internet Services",
+   "GTPL Kolkata Cable & Broadband Pariseva Limited shareholder dispute in Calcutta High Court and Supreme Court",
+   "Various tax litigation: Income tax, Sales Tax/VAT, Entertainment tax, Customs, Service Tax, GST",
+   "No proceeding has been initiated or pending against the group Companies for Parent any benami property under the Benami Transactions (Prohibition) Act, 1988"
+  ],
   "contingent_liabilities": [
    {
     "nature": "Demand from DOT in connection with the levy of license fees aggregating to Rs. 9,754.15 million including penalty and interest",
     "amount_cr": 975.415
    },
    {
+    "nature": "Maharashtra Entertainment Duty Tax",
+    "amount_cr": 4.136
+   },
+   {
+    "nature": "Customs Duty (2012-2013 & 2013-2014)",
+    "amount_cr": 4.356
+   },
+   {
+    "nature": "Customs Duty (June-2013 to December, 2016)",
+    "amount_cr": 34.298
+   },
+   {
+    "nature": "Service Tax (2014-2015 to 2017-2018)",
+    "amount_cr": 12.876
+   },
+   {
+    "nature": "Service Tax (2015-2016 to 2017-2018)",
+    "amount_cr": 7.394
+   },
+   {
+    "nature": "Income Tax (2017-2018)",
+    "amount_cr": 0
+   },
+   {
+    "nature": "Gujarat Value Added Tax (2009-2010)",
+    "amount_cr": 0.0194
+   },
+   {
+    "nature": "Maharashtra Value Added Tax (2009-2010)",
+    "amount_cr": 0.0046
+   },
+   {
+    "nature": "Goods & Services Tax (2023-2024)",
+    "amount_cr": 0.0508
+   },
+   {
+    "nature": "Goods & Services Tax (2023-2024)",
+    "amount_cr": 0.003
+   },
+   {
+    "nature": "Goods & Services Tax (2022-2023)",
+    "amount_cr": 0.0108
+   },
+   {
+    "nature": "Goods & Services Tax (2021-2022)",
+    "amount_cr": 0.082
+   },
+   {
+    "nature": "Goods & Services Tax (2019-2020)",
+    "amount_cr": 2.364
+   },
+   {
+    "nature": "Goods & Services Tax (2020-2021)",
+    "amount_cr": 0.2123
+   },
+   {
+    "nature": "Goods & Services Tax (2019-2020 to 2022-2023)",
+    "amount_cr": 22.263
+   },
+   {
+    "nature": "The Indian Telegraph Act, 1885 - License Fees (2007-2016)",
+    "amount_cr": 975.415
+   },
+   {
     "nature": "Claims against the Company where possibility of outflow is remote",
     "amount_cr": null
+   },
+   {
+    "nature": "Payment made under protest",
+    "amount_cr": 17.16
    },
    {
     "nature": "Income Tax matters related to Allowance/Disallowance",
@@ -1964,7 +2549,7 @@
     "amount_cr": 0.24
    },
    {
-    "nature": "Service Tax matters related to Reverse Charge Mechanism (RCM)",
+    "nature": "Service Tax matters related to Applicability of Reverse Charge Mechanism (RCM)",
     "amount_cr": 20.78
    },
    {
@@ -1980,7 +2565,7 @@
     "amount_cr": 4.14
    },
    {
-    "nature": "DoT demand for license fee including cable TV revenue (Principal Rs 2,286.50 Million + interest/penalty Rs 7,467.65 Million)",
+    "nature": "DoT Demand for License Fee (Principal Rs 2,286.50 Million + Interest/Penalty Rs 7,467.65 Million)",
     "amount_cr": 975.42
    },
    {
@@ -1988,17 +2573,60 @@
     "amount_cr": 975.415
    },
    {
-    "nature": "Levy of license fee on pure internet services in case of GTPL Broadband Private Limited",
+    "nature": "Ongoing litigation between ISPs and DOT for license fee on pure internet services for GTPL Broadband Private Limited",
     "amount_cr": 365.724
    },
    {
-    "nature": "Levy of license fee on pure internet services in case of GTPL KCBPL Broadband Private Limited",
+    "nature": "Ongoing litigation with DOT for levy of license fee on pure internet services for GTPL KCBPL Broadband Private Limited",
     "amount_cr": null
    },
-   "Claims against the Group where possibility of outflow of resources in settlement is remote are not disclosed as contingent liabilities.",
    {
-    "nature": "Payment made under protest",
-    "amount_cr": 27.09
+    "nature": "Claims against the Group where possibility of outflow is remote are not disclosed; contingent liabilities disclosed for possible obligations from past events confirmed by uncertain future events not wholly within control, or present obligations where outflow not probable or cannot be reliably estimated.",
+    "amount_cr": null
+   },
+   {
+    "nature": "Income tax matters related to allowance / disallowance",
+    "amount_cr": 25.83
+   },
+   {
+    "nature": "Sales Tax / VAT matters related to Tax Rates",
+    "amount_cr": 8.48
+   },
+   {
+    "nature": "Entertainment tax matters related to applicability of the Act",
+    "amount_cr": 5.98
+   },
+   {
+    "nature": "Customs matters related to Classification of Set Top Boxes and others Digital Equipments",
+    "amount_cr": 83.93
+   },
+   {
+    "nature": "Service Tax matters related to Applicability of Reverse Charge Mechanism (RCM)",
+    "amount_cr": 32.63
+   },
+   {
+    "nature": "GST matters related to Detention of Vehicles, Applicability of Reverse Charge Mechanism (RCM), Excess ITC claimed in GSTR 9 as compared to ITC claimed in GSTR 3B and Short payment of GST due to short declaration of customers advances in GSTR 3B",
+    "amount_cr": 76.41
+   },
+   {
+    "nature": "License Fee on Non-Telecom revenue",
+    "amount_cr": 3.9
+   },
+   {
+    "nature": "DoT demand on Parent for license fee including cable TV revenue (Principal Rs 2,286.50 Million + interest/penalty Rs 7,467.65 Million)",
+    "amount_cr": 975.42
+   },
+   {
+    "nature": "GTPL Broadband Private Limited license fee on Pure Internet Services (estimated)",
+    "amount_cr": 365.72
+   },
+   {
+    "nature": "GTPL KCBPL Broadband Private Limited license fee on Pure Internet Services (estimated)",
+    "amount_cr": 33.51
+   },
+   {
+    "nature": "GTPL Kolkata Cable & Broadband Pariseva Limited shareholder dispute",
+    "amount_cr": 2.48
    }
   ]
  }

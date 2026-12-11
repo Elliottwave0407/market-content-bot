@@ -6,12 +6,72 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 743089,
  "chunks": 19,
- "chunks_ok": 11,
+ "chunks_ok": 18,
+ "reread": 1,
  "facts": {
   "business": {
-   "description": "Kamat Hotels (India) Limited operates in the hospitality sector, managing hotels and related infrastructure.",
-   "value_chain_position": "service",
+   "description": "Kamat Hotels (India) Limited operates hotels and resorts under brands including The Orchid (Asia's first 5-Star Ecotel), Fort JadhavGadh (Maharashtra's only Fort Heritage Hotel), Lotus Resorts, IRA Hotels, Toyam by Orchid Hotels, and Dr. Vithal Kamats \u2013 Original Family Restaurant chain across India.",
    "products": [
+    {
+     "name": "The Orchid Hotels",
+     "share_of_revenue_pct": null,
+     "note": "5-star eco-friendly hotels"
+    },
+    {
+     "name": "Fort JadhavGadh",
+     "share_of_revenue_pct": null,
+     "note": "Heritage hotel"
+    },
+    {
+     "name": "Lotus Resorts",
+     "share_of_revenue_pct": null,
+     "note": "Eco beach resorts"
+    },
+    {
+     "name": "IRA Hotels",
+     "share_of_revenue_pct": null,
+     "note": "Business and leisure hotels"
+    },
+    {
+     "name": "Toyam by Orchid Hotels",
+     "share_of_revenue_pct": null,
+     "note": "Luxury wellness retreat"
+    },
+    {
+     "name": "Dr. Vithal Kamats \u2013 Original Family Restaurant chain",
+     "share_of_revenue_pct": null,
+     "note": "Vegetarian restaurant chain"
+    },
+    {
+     "name": "Hotel operations (The Orchid hotels)",
+     "share_of_revenue_pct": null,
+     "note": "Includes energy-efficient LED lighting, smart master control panels, heat pumps, VFDs, water aerators, STP recycling, ozonator for pool, vermi-composting"
+    },
+    {
+     "name": "The Orchid",
+     "share_of_revenue_pct": 65,
+     "note": "Flagship brand anchoring revenue mix; 65% of sales from repeat customers"
+    },
+    {
+     "name": "Mahodadhi Palace",
+     "share_of_revenue_pct": null,
+     "note": "Premium brand"
+    },
+    {
+     "name": "IRA by Orchid",
+     "share_of_revenue_pct": null,
+     "note": "Mid-premium brand"
+    },
+    {
+     "name": "Room Income",
+     "share_of_revenue_pct": 60,
+     "note": "Largest revenue contributor"
+    },
+    {
+     "name": "Food & Beverage (F&B)",
+     "share_of_revenue_pct": 40,
+     "note": "Balance of operating revenue"
+    },
     {
      "name": "Sale of rooms, banquets, food & beverages and allied services relating to hotel operations",
      "share_of_revenue_pct": null,
@@ -40,7 +100,7 @@
     {
      "name": "Interest income",
      "share_of_revenue_pct": null,
-     "note": "Recorded using the effective interest rate (EIR) for all financial instruments measured at amortised cost."
+     "note": "Recorded using the effective interest rate (EIR). Included in other income."
     },
     {
      "name": "Income from rentals",
@@ -50,17 +110,12 @@
     {
      "name": "Hotel operations",
      "share_of_revenue_pct": null,
-     "note": "Operates hotels and resorts under brands like The Orchid, Fort Jadhavgadh, Mahodadhi Palace, Lotus Konark"
+     "note": "Operates hotels and resorts including The Orchid Mumbai, Fort Jadhav Gadh, Mahodadhi Puri, Lotus Konark/Goa, and Orchid Dehradun"
     },
     {
      "name": "Leasing of investment properties",
      "share_of_revenue_pct": null,
-     "note": "Rental income from investment properties: Rs 129.94 lakhs in FY2026, Rs 128.79 lakhs in FY2025"
-    },
-    {
-     "name": "Room income",
-     "share_of_revenue_pct": null,
-     "note": "Rs. 15,271.09 lakhs in FY2026"
+     "note": "Rental income from investment properties: Rs 129.94 lakhs in FY2026 and Rs 128.79 lakhs in FY2025"
     },
     {
      "name": "Food and banquet income",
@@ -73,14 +128,9 @@
      "note": "Rs. 500.10 lakhs in FY2026"
     },
     {
-     "name": "Time share business",
-     "share_of_revenue_pct": null,
-     "note": "Rs. 89.76 lakhs in FY2026"
-    },
-    {
      "name": "Other operating revenue",
      "share_of_revenue_pct": null,
-     "note": "Includes swimming and health club, conference and banqueting, laundry, license fees, etc."
+     "note": "Includes time share, swimming/health club, conference, laundry, car rental, license fees, etc."
     },
     {
      "name": "Hotel operations (rooms, banquets, food & beverages, allied services)",
@@ -88,14 +138,14 @@
      "note": "Revenue recognized upon rendering of service, net of GST/indirect taxes"
     },
     {
-     "name": "Loyalty program",
-     "share_of_revenue_pct": null,
-     "note": "Revenue allocated to award points is deferred and recognized on redemption"
-    },
-    {
      "name": "Royalty fees and consultancy charges",
      "share_of_revenue_pct": null,
      "note": "Recognized in the period to which it relates under business contract agreement"
+    },
+    {
+     "name": "Membership fees (initial non-refundable and annual)",
+     "share_of_revenue_pct": null,
+     "note": "Initial fee recognized over validity period; annual fee on time proportion basis"
     },
     {
      "name": "Management fees",
@@ -103,9 +153,14 @@
      "note": "Recognized in accordance with hotel management arrangement terms"
     },
     {
-     "name": "Membership fees (initial non-refundable and annual)",
+     "name": "Loyalty program points",
      "share_of_revenue_pct": null,
-     "note": "Initial fee recognized over validity period; annual fees on time proportion basis"
+     "note": "Revenue allocated to award points deferred and recognized on redemption"
+    },
+    {
+     "name": "Dividend income",
+     "share_of_revenue_pct": null,
+     "note": "Accounted when right to receive is established"
     },
     {
      "name": "Rental income",
@@ -113,17 +168,58 @@
      "note": "Recognized on straight-line basis over lease term"
     },
     {
-     "name": "Export incentives",
+     "name": "Export incentives/benefits",
      "share_of_revenue_pct": null,
      "note": "Recognized when right to receive payment/credit is established"
     },
     {
-     "name": "Rental income from investment properties",
+     "name": "Hospitality services (hotels and resorts)",
      "share_of_revenue_pct": null,
-     "note": "Derived from leasing of land and buildings under cancellable/non-cancellable operating leases"
+     "note": "Includes room revenue, food and beverages, and other operating supplies"
     }
    ],
+   "customers": [
+    "Business travelers",
+    "Leisure travelers",
+    "Couples",
+    "Families",
+    "Guests at The Orchid hotels",
+    "luxury travellers",
+    "business travellers",
+    "budget-conscious tourists",
+    "heritage enthusiasts",
+    "repeat customers (65% of sales)",
+    "Domestic leisure travelers",
+    "Wedding segment",
+    "MICE (Meetings, Incentives, Conferences, Exhibitions)",
+    "Corporate conferences",
+    "Hotel guests",
+    "Members (loyalty program)",
+    "Business contract parties (royalty/consultancy)",
+    "Hotel management arrangement counterparties",
+    "Tenants of investment properties",
+    "Corporate clients",
+    "Event organizers",
+    "Time share members",
+    "Retail tenants"
+   ],
    "geographies": [
+    {
+     "name": "India",
+     "share_pct": null
+    },
+    {
+     "name": "India (Mumbai, Pune, Goa, Odisha, Himachal, etc.)",
+     "share_pct": null
+    },
+    {
+     "name": "Pan-India presence across cities including Mumbai, Pune, Nashik, Gujarat, Bhubaneshwar, Konark, Puri, Shimla, Manali, Goa, Chandigarh, Noida, Ayodhya, Hyderabad",
+     "share_pct": null
+    },
+    {
+     "name": "India",
+     "share_pct": 88
+    },
     {
      "name": "Maharashtra (Mumbai, Pune, Nashik, Murud, Aurangabad, Panchgani)",
      "share_pct": null
@@ -153,10 +249,6 @@
      "share_pct": null
     },
     {
-     "name": "India",
-     "share_pct": null
-    },
-    {
      "name": "Mumbai",
      "share_pct": null
     },
@@ -165,61 +257,153 @@
      "share_pct": null
     },
     {
-     "name": "Pune",
+     "name": "Orissa (Puri, Konark, Bhubaneswar)",
      "share_pct": null
     },
     {
-     "name": "Himachal",
+     "name": "Himachal Pradesh (Shimla, Manali)",
      "share_pct": null
+    },
+    {
+     "name": "Punjab (Chandigarh)",
+     "share_pct": null
+    },
+    {
+     "name": "India",
+     "share_pct": 100
     }
    ],
-   "raw_materials": [
-    "Stock of food, beverages, stores and operating supplies",
-    "Food and beverages",
-    "Stores and operating supplies",
-    "Food",
-    "Beverages",
-    "Stores",
-    "Operating supplies"
-   ],
-   "end_markets": [
-    "Hospitality",
-    "Real estate leasing",
-    "Tourism",
-    "hotel operations",
-    "Hospitality and tourism",
-    "Commercial leasing",
-    "Domestic tourism",
-    "Business travel",
-    "Leisure travel",
-    "Events and conferences"
-   ],
-   "brands_or_certifications": [
-    "The Orchid",
-    "Fort Jadhavgadh",
-    "Mahodadhi Palace",
-    "Lotus Konark",
-    "Orchid Dehradun",
-    "Lotus Eco Beach Resort",
-    "Fort Jadhav Gadh",
-    "Mahodadhi Puri",
-    "Orchid Passaros",
-    "Lotus Resort",
-    "IRA",
-    "Fort JadhavGADH",
-    "Asia's Pioneering Hospitality Chain of Environmentally Sensitive Hotels & Resorts"
-   ],
    "plants": [
+    {
+     "location": "The Orchid Hotel Mumbai, Vile Parle, 70-C, Nehru Road, Near Santacruz Airport, Vile Parle (E), Mumbai - 400099",
+     "capacity": "372 Luxury Rooms"
+    },
+    {
+     "location": "The Orchid Hotel Pune, Pune-Banglore Road, Near Balewadi Sports Complex, Balewadi, Pune 411045",
+     "capacity": "386 Luxury Rooms"
+    },
+    {
+     "location": "The Orchid Hotel Lonavala, 10/1, Old Mumbai-Pune Highway, Valvan, Lonavala 410401",
+     "capacity": "36 Luxury Rooms"
+    },
+    {
+     "location": "The Orchid Hotel Shimla, Shimla Bypass Road, Sanjauli, Shimla, Himachal Pradesh 171006",
+     "capacity": "96 Luxury Rooms"
+    },
+    {
+     "location": "The Orchid Hotel Manali, Shuru, Naggar Road, Manali, Himachal Pradesh - 175 143",
+     "capacity": "47 Luxury Rooms"
+    },
+    {
+     "location": "The Orchid Hotel Jamnagar, Khampaliya Highway, opp. Swan Sweet Factory, Jamnagar, Gujarat 361006",
+     "capacity": "45 Luxury Rooms"
+    },
+    {
+     "location": "The Orchid Passaros Goa, Benaulim Beach Road, Via Maria Hall, Vaswaddo Salcete, Margao, Benaulim, Goa 403716",
+     "capacity": "57 Luxury Rooms"
+    },
+    {
+     "location": "The Orchid Hotel Chandigarh, Tricity Trade Tower, Patiala Rd, near Nabha, Chandigarh, Zirakpur, Punjab 140603",
+     "capacity": "122 Luxury Rooms"
+    },
+    {
+     "location": "The Orchid Rishivan Rishikesh, Atali Majal, Tok Patty Dogi, Majal Gaon, Tehri Garhwal, Uttarakhand",
+     "capacity": "54 Luxury Rooms"
+    },
+    {
+     "location": "The Orchid Hotel Panchgani, Millennium Park, Survey no 13, Near Bhartividyapith godavali village, Panchgani, Mahabaleshwar, Satara-412805",
+     "capacity": "70 Luxury Rooms"
+    },
+    {
+     "location": "The Orchid Hotel Dwarkadish - Dwarka, Near Fern Sattva Resort, Opposite to Saibaba Temple, NH:51 Village, Baradia, Dwarka, Gujarat 361335",
+     "capacity": "63 Luxury Rooms"
+    },
+    {
+     "location": "The Orchid Hotel Dehradun, 19, Subhash Rd, near Rajpur Road, Irigation Colony, Karanpur, Dehradun, Uttarakhand 248001",
+     "capacity": "82 Luxury Rooms"
+    },
+    {
+     "location": "The Orchid Hotel Gwalior, Pandit Bhawan, Roshni Ghar Road, Opposite Power House, Lashkar, Gird, Lashkar City, Gwalior, Madhya Pradesh, 474009",
+     "capacity": "50 Luxury Rooms"
+    },
+    {
+     "location": "Fort Jadhavgadh Pune, Jadhavwadi, Hadapsar Saswad Road, Pune 412301, Maharashtra",
+     "capacity": "58 Luxury Rooms"
+    },
+    {
+     "location": "Toyam by Orchid, GAT NO. 556, Varve Khurd, Pune-Satara Road, Tal- Bhor, Pune-412206",
+     "capacity": "21 Luxury Rooms"
+    },
+    {
+     "location": "Lotus Eco Beach Resort, Murud Beach-Dapoli, District Ratnagiri Murud Rd, Dapoli, Maharashtra 415713",
+     "capacity": "39 Luxury Rooms"
+    },
+    {
+     "location": "Lotus Eco Beach Resort, Konark, Konark - Puri Marine Drive Road, P.O. Khalkatapatna, Near Ramachandi Temple, Puri, Odisha - 752111",
+     "capacity": "32 Luxury Rooms"
+    },
+    {
+     "location": "IRA By Orchid Hotels, Bhubaneswar, A/19, Puri - Cuttack Rd, near Jatri Niwas, Laxmisagar, Bhubaneswar, Odisha 751006",
+     "capacity": "111 Luxury Rooms"
+    },
+    {
+     "location": "IRA By Orchid Hotels, Nashik, Near Nasardi Bridge, Nashik - Pune Road, Nashik, Maharashtra 422011",
+     "capacity": "32 Luxury Rooms"
+    },
+    {
+     "location": "IRA By Orchid Hotels, Chhatrapati Sambhajinagar, Beed Bypass Rd, PWD Colony, Aurangabad, Maharashtra 431005",
+     "capacity": "33 Luxury Rooms"
+    },
+    {
+     "location": "IRA By Orchid Hotels, Ayodhya, Q59R+RM5, Ashapur Village, Darshan Nagar, Faizabad, Uttar Pradesh 224123",
+     "capacity": "49 Luxury Rooms"
+    },
+    {
+     "location": "IRA By Orchid Hotels, Noida Sector 62, Khasra No.133, Noida Khora Road, Ghaziabad-201001",
+     "capacity": "62 Luxury Rooms (Additional rooms in second phase)"
+    },
+    {
+     "location": "IRA By Orchid Hotels, Hyderabad, 1-9/C/14, Vittal Rao Nagar, Madhapur, Hyderabad, Telangana - 500081",
+     "capacity": "60 Luxury Rooms"
+    },
+    {
+     "location": "IRA By Orchid Hotels, Porvorim, Porvorim Regency, Kadamba Depo Road, Socorro Porvorim Goa 403521",
+     "capacity": "43 Guest Rooms"
+    },
+    {
+     "location": "IRA By Orchid Hotels, Dwarka, Near Reliance Gate, Beside Jagannath Temple, Dwarka Porbandar Highway, Gujarat, Dwarka - 361335",
+     "capacity": "49 Luxury Rooms"
+    },
+    {
+     "location": "IRA By Orchid Hotels, Bhavnagar, 3rd Floor, Himalaya Mall, Opp, Victoria Park Rd, ISCON Mega City, Vidhyanagar, Bhavnagar, Gujarat 364002",
+     "capacity": "50 Luxury Rooms"
+    },
+    {
+     "location": "The Orchid Hotel, Mumbai",
+     "capacity": "Central Sewage Treatment Plant (STP), vermi-compost generation 200 KG/month"
+    },
+    {
+     "location": "Hyderabad",
+     "capacity": "63 keys (IRA by Orchid under Lease Agreement, Inaugurated)"
+    },
+    {
+     "location": "Porvorim",
+     "capacity": "43 keys (IRA by Orchid under Management Agreement, Inaugurated)"
+    },
+    {
+     "location": "Dwarka",
+     "capacity": "50 keys (IRA by Orchid under Management Agreement, Inaugurated)"
+    },
+    {
+     "location": "Konark, Odisha",
+     "capacity": "Lotus Resort"
+    },
     {
      "location": "The Orchid Mumbai",
      "capacity": ""
     },
     {
      "location": "Lotus Eco Beach Resort Goa",
-     "capacity": ""
-    },
-    {
-     "location": "Orchid Pune",
      "capacity": ""
     },
     {
@@ -235,11 +419,11 @@
      "capacity": ""
     },
     {
-     "location": "Orchid Dehradun",
+     "location": "Orchid Pune",
      "capacity": ""
     },
     {
-     "location": "Corporate office (upcoming projects)",
+     "location": "Orchid Dehradun",
      "capacity": ""
     },
     {
@@ -251,303 +435,132 @@
      "capacity": "Hotel structure with land"
     },
     {
-     "location": "Orchid Hotels Pune Private Limited, Balewadi, Pune",
+     "location": "Balewadi, Pune (Orchid Hotels Pune Private Limited)",
      "capacity": "Hotel property"
     },
     {
-     "location": "Envotel Hotels Himachal Private Limited",
+     "location": "Himachal (Envotel Hotels Himachal Private Limited)",
      "capacity": "Hotel property"
-    },
-    {
-     "location": "Ilex Developers and Resorts Limited",
-     "capacity": "Resort property"
     }
    ],
-   "customers": [
-    "Hotel guests",
-    "Loyalty program members",
-    "Business contract parties for royalty/consultancy",
-    "Hotel management arrangement counterparties",
-    "Membership holders",
-    "Tenants for rental properties",
-    "Tenants of investment properties",
-    "Corporate clients for banquets and conferences",
-    "Time share members",
-    "Retail tenants in hotel properties"
+   "value_chain_position": "manufacturer",
+   "end_markets": [
+    "Hospitality",
+    "Tourism",
+    "Food service",
+    "hotel accommodation",
+    "Hospitality / Hotel guests",
+    "leisure travel",
+    "business travel",
+    "weddings",
+    "MICE",
+    "Real estate leasing",
+    "hotel operations",
+    "Domestic and international tourists",
+    "Business travelers",
+    "Event and conference organizers",
+    "Events and conferences",
+    "hotels",
+    "resorts"
+   ],
+   "brands_or_certifications": [
+    "The Orchid (Asia's first 5-Star Ecotel)",
+    "Fort JadhavGadh (Maharashtra's only Fort Heritage Hotel)",
+    "Lotus Resorts",
+    "IRA Hotels",
+    "Toyam by Orchid Hotels",
+    "Dr. Vithal Kamats \u2013 Original Family Restaurant chain",
+    "The Orchid",
+    "IRA by Orchid",
+    "Eco-friendly hotel certifications implied",
+    "Fort JadhavGadh",
+    "Mahodadhi Palace",
+    "The Orchid (Ecotel Hotel, Asia's first chain of 5-star environmentally sensitive hotel)",
+    "Fort Jadhav Gadh",
+    "Mahodadhi",
+    "Lotus",
+    "Lotus Eco Beach Resort",
+    "Mahodadhi Puri",
+    "Lotus Konark",
+    "Orchid Passaros",
+    "Lotus Resort",
+    "Fort Jadhavgadh",
+    "IRA",
+    "Fort JadhavGADH",
+    "Asia's Pioneering Hospitality Chain of Environmentally Sensitive Hotels & Resorts"
+   ],
+   "raw_materials": [
+    "Fuel",
+    "LPG",
+    "Stock of food, beverages, stores and operating supplies",
+    "Food and beverages",
+    "Food",
+    "Beverages",
+    "Stores",
+    "Operating supplies",
+    "Stores and operating supplies"
    ]
   },
-  "risks": [
-   "Unpaid statutory dues including provident fund, employees' state insurance, and income tax outstanding for more than six months",
-   "Pending litigation disputes under Finance Act (Service Tax) and Income Tax Act",
-   "Title deed issue for a building (Rs. 1.96 lakhs) held since 1994 with insufficient legal documentation",
-   "Estimates and underlying assumptions are reviewed on an ongoing basis. Revisions to accounting estimates are recognised in the period in which the estimates are revised and future periods are affected.",
-   "Key assumptions concerning the future and other key sources of estimation uncertainty at the reporting date that have a significant risk of causing a material adjustment to the carrying amounts of assets and liabilities within the next financial year.",
-   "Property, plant & equipment, investment property and Intangible assets: The Company has estimated the useful life, residual value and method of depreciation / amortization based on its internal technical assessment. Further, the Company has estimated that scrap value of property, plant & equipment and investment property would be able to cover the residual value & decommissioning costs.",
-   "Impairment of financial assets: The impairment provisions for standalone financial assets are based on assumptions about risk of default and expected loss rates. The Company uses judgement in making these assumptions and selecting the inputs to the impairment calculation based on industry practice, Company's past history and existing market conditions as well as forward-looking estimates at the end of each reporting period.",
-   "Contingencies: Management judgement is required for estimating the possible outflow of resources, if any, in respect of contingencies / claim / litigations against the Company as it is not possible to predict the outcome of pending matters with accuracy.",
-   "Income taxes: Provision for tax liabilities requires judgements on the interpretation of tax legislation, developments in case law and potential outcomes of tax audits and appeals which may be subject to significant uncertainty.",
-   "Measurement of defined benefit plan & other long-term benefits: The cost of the defined benefit gratuity plan / other long-term benefits and the present value of the gratuity obligation / other long-term benefits are determined using actuarial valuations. An actuarial valuation involves making various assumptions that may differ from actual developments in the future. These include the determination of the discount rate, future salary increases and mortality rates. Due to the complexities involved in the valuation and its long-term nature, a defined benefit obligation / other long-term benefits are highly sensitive to changes in these assumptions.",
-   "Loyalty program: The Company estimates the fair value of points awarded under the loyalty program based on past experience of use of points by customers and expected usage in future.",
-   "Impairment of investment in subsidiaries and joint venture entity: In the opinion of the management, investments/ advances in subsidiaries are considered long term and strategic in nature and in view of future business growth / asset base, the value of long term investments and loan & advances given are considered good except in case of a subsidiary and joint venture, considering adverse factors which have severely affected its financial position and expansion plans, on a consideration of prudence, provision has been made for impairment of investment/ advances.",
-   "Impairment of non-financial assets: The carrying amounts of assets are reviewed at each balance sheet date for any indication of impairment based on internal / external factors. An impairment loss is recognized wherever the carrying amount of an asset exceeds its recoverable amount.",
-   "Impairment of investments in subsidiaries (OHPPL: Rs 4,327.75 lakhs, Ilex: Rs 533.00 lakhs)",
-   "Loans to subsidiaries considered doubtful (Mahodadhi Palace: Rs 418.74 lakhs)",
-   "Interest waived on loan to Mahodadhi Palace since 28 Feb 2017 due to adverse financial position",
-   "Loan to related party impaired by Rs 47.35 lakhs in FY2026",
-   "Capital advances considered doubtful (Rs 99.01 lakhs gross, Rs 59.65 lakhs impaired)",
-   "Other advances considered doubtful (Rs 488.62 lakhs fully impaired) related to a proposed hospitality project where owner did not fulfil obligations",
-   "Title deeds of immovable property (Building, Rs 1.96 lakhs) not held in company's name since 1994 due to insufficient legal documentation",
-   "Legal proceedings against a party for incomplete project with counter claim for compensation and interest",
-   "Significant credit risk in trade receivables",
-   "Litigation with Enforcement Directorate (ED)",
-   "Retrospective disallowance of Input Tax Credit on civil construction work",
-   "Changes in labour codes impacting employee benefit expenses",
-   "Material uncertainty related to going concern for subsidiaries OHPPL and MPPL",
-   "Lease expiry for Lotus Resort - Konark (extended only up to September 2026)",
-   "Dispute over lease rent with Director of Sports for OHPPL (liability of Rs. 2,185.04 lakhs)",
-   "Enforcement Directorate investigation with deposited amounts and provisions",
-   "Credit risk from trade receivables, loans, investments, cash and cash equivalents, bank deposits and other financial assets",
-   "Liquidity risk - inability to meet financial obligations",
-   "Interest rate risk on floating rate borrowings (50 bps change impacts profit before tax by Rs. 43.27 lakhs)",
-   "No foreign currency exchange risk as company deals only in functional currency",
-   "Estimation uncertainty in loyalty points redemption",
-   "Contingencies/claims/litigations outcome uncertainty",
-   "Tax legislation interpretation and audit outcomes uncertainty",
-   "Impairment assessment of investments and non-financial assets",
-   "Business combination fair value estimation judgments",
-   "Corporate guarantee obligations",
-   "Going concern assessment",
-   "Legal proceedings initiated against a public trust for non-fulfilment of infrastructure obligations for a proposed hospitality project in Mumbai, with counterclaims for compensation and interest",
-   "Uncertainty in recovery of capital advances and other advances considered doubtful, subject to legal proceedings",
-   "Impact of retrospective disallowance of Input Tax Credit on civil construction work under Finance Bill 2025",
-   "Dispute over lease rent levied by Director of Sports, Pune for Orchid Hotels Pune Private Limited (liability of Rs 2,185.04 lakhs accounted)",
-   "Property tax disputes with Pune Municipal Corporation for Orchid Hotels Pune Private Limited",
-   "Arbitration proceedings ongoing for lease premium, bank guarantee, property tax and other matters",
-   "Litigation with Enforcement Directorate (ED) - provision for contingencies",
-   "Interest/penalty on lease disputes to be accounted upon resolution",
-   "COVID-19 force majeure application for lease rent waiver pending approval",
-   "Low probability of taxable profits for subsidiaries OHPPL, EHHPL, CHPL leading to unrecognized deferred tax assets of Rs 396.31 lakhs",
-   "Credit risk from counterparty failure to repay or service debt",
-   "Liquidity risk - risk that the Group cannot meet its financial obligations",
-   "Interest rate risk - exposure to floating rate borrowings",
-   "Market risk - no foreign currency exchange risk as Group does not deal in currency other than functional currency",
-   "Enforcement Directorate (ED) investigation and related legal proceedings",
-   "Lease extension uncertainty for Lotus Resort\u2013Konark unit (current extension only up to September 2026)",
-   "Interest rate risk: defined benefit obligation calculated using discount rate based on government bonds; if bond yields fall, obligation tends to increase.",
-   "Salary inflation risk: higher than expected salary increases will increase defined benefit obligation.",
-   "Demographic risk: variability of results due to unsystematic nature of decrements including mortality, withdrawal, disability, and retirement."
-  ],
-  "contingent_liabilities": [
-   {
-    "nature": "Service Tax disputes under Finance Act, 1994",
-    "amount_cr": 1.4033
-   },
-   {
-    "nature": "Income Tax disputes under Income-tax Act, 1961",
-    "amount_cr": 23.1462
-   },
-   {
-    "nature": "Deposit under protest with Prothonotary and Senior Master, Bombay High Court",
-    "amount_cr": 12.32
-   },
-   {
-    "nature": "Legal proceedings for incomplete project with counter claim",
-    "amount_cr": null
-   },
-   {
-    "nature": "Litigation with Enforcement Directorate (ED)",
-    "amount_cr": null
-   },
-   {
-    "nature": "Dispute over lease rent levied by Director of Sports for OHPPL (period 1st November 2014 to 31st March 2026)",
-    "amount_cr": 21.85
-   },
-   {
-    "nature": "Enforcement Directorate investigation - Holding Company deposited Rs. 1,567.00 lakhs in Prothonotary Account, recognised cumulative provision of Rs. 500.00 lakhs",
-    "amount_cr": 5.0
-   },
-   {
-    "nature": "Legal proceedings with a public trust over incomplete hospitality project in Mumbai; counterclaim for compensation and interest",
-    "amount_cr": null
-   },
-   {
-    "nature": "Deposit under protest with Prothonotary & Senior Master, Bombay High Court (refer note 59)",
-    "amount_cr": 12.3231
-   },
-   {
-    "nature": "Dispute over lease rent levied by Director of Sports, Pune for Orchid Hotels Pune Private Limited",
-    "amount_cr": 21.8504
-   },
-   {
-    "nature": "Property tax disputes with Pune Municipal Corporation for Orchid Hotels Pune Private Limited",
-    "amount_cr": null
-   },
-   {
-    "nature": "Arbitration proceedings for lease premium, bank guarantee, property tax and other matters",
-    "amount_cr": null
-   },
-   {
-    "nature": "Disputed indirect tax demands (including amount paid under protest of Rs. 4.82 lakhs)",
-    "amount_cr": 2.0783
-   },
-   {
-    "nature": "Disputed direct tax demands",
-    "amount_cr": 23.1461
-   },
-   {
-    "nature": "Claims against the group not acknowledged as debts (including employee claims)",
-    "amount_cr": 0.7124
-   },
-   {
-    "nature": "Disputed claim of additional premium by the Director of Sports (Government of Maharashtra)",
-    "amount_cr": 2.25
-   },
-   {
-    "nature": "Open import license",
-    "amount_cr": 0.6378
-   },
-   {
-    "nature": "Corporate guarantee issued by the group to secure bank guarantee obtained by the group",
-    "amount_cr": 0.23
-   },
-   {
-    "nature": "Joint corporate guarantee with other entities to Axis Finance Limited for credit facility availed by Holding Company (company's share not quantifiable)",
-    "amount_cr": 134
-   }
-  ],
-  "borrowings": [
-   {
-    "lender_or_type": "Non-current borrowings",
-    "amount_cr": 86.5451,
-    "note": "As at 31st March 2026"
-   },
-   {
-    "lender_or_type": "Non-current lease liabilities",
-    "amount_cr": 53.4691,
-    "note": "As at 31st March 2026"
-   },
-   {
-    "lender_or_type": "Current lease liabilities",
-    "amount_cr": 3.4911,
-    "note": "As at 31st March 2026"
-   },
-   {
-    "lender_or_type": "Long-term borrowings",
-    "amount_cr": null,
-    "note": "Proceeds from long-term borrowings in FY2025: Rs 102.0681 crore; Repayment of non-convertible debentures / long-term borrowings in FY2026: Rs 17.6888 crore, in FY2025: Rs 174.2284 crore"
-   },
-   {
-    "lender_or_type": "Non-convertible debentures",
-    "amount_cr": null,
-    "note": "Repayment of non-convertible debentures / long-term borrowings in FY2026: Rs 17.6888 crore, in FY2025: Rs 174.2284 crore"
-   },
-   {
-    "lender_or_type": "Lease liabilities",
-    "amount_cr": null,
-    "note": "Payment of lease liabilities inclusive of initial direct cost in FY2026: Rs 7.0954 crore, in FY2025: Rs 2.404 crore"
-   },
-   {
-    "lender_or_type": "Axis Finance Limited",
-    "amount_cr": 86.5451,
-    "note": "Term loan of Rs. 19,425 lakhs secured by mortgage of The Orchid Mumbai and KHIL House, negative lien on Lotus Eco Beach Resort Goa, hypothecation of cashflows and movable assets, pledge of shares, corporate and personal guarantees"
-   },
-   {
-    "lender_or_type": "Inter-corporate loan - related parties",
-    "amount_cr": 0,
-    "note": "Fully repaid during current year (was Rs. 269.86 lakhs in previous year)"
-   },
-   {
-    "lender_or_type": "Non-current financial liabilities: Borrowings",
-    "amount_cr": 86.55,
-    "note": "As at 31st March 2026; all borrowings bear floating rate of interest"
-   },
-   {
-    "lender_or_type": "Non-current Lease liabilities",
-    "amount_cr": 53.47,
-    "note": "As at 31st March 2026"
-   },
-   {
-    "lender_or_type": "Current Lease liabilities",
-    "amount_cr": 3.49,
-    "note": "As at 31st March 2026"
-   },
-   {
-    "lender_or_type": "Axis Finance Limited",
-    "amount_cr": 86.8272,
-    "note": "Term loan sanctioned Rs 19,425 lakhs, secured by mortgage of The Orchid Mumbai, KHIL House, negative lien on Orchid Passaros Goa, hypothecation of cashflows and movable fixed assets, pledge of 100% shares of corporate guarantor group, corporate and personal guarantees. Interest at AFL RR less 5.4% spread (10.75% p.a.). Repayment schedule from FY2026 to FY2036."
-   },
-   {
-    "lender_or_type": "Kotak Mahindra Prime Limited",
-    "amount_cr": null,
-    "note": "Vehicle loan for subsidiary ILEX, hypothecation of vehicle, repayable monthly at 9.88% till 5th April 2027"
-   },
-   {
-    "lender_or_type": "Inter-corporate loan (MPPL)",
-    "amount_cr": 19.8671,
-    "note": "Payable on availability of funds, interest waived till financial position improves"
-   },
-   {
-    "lender_or_type": "Inter-corporate loan (EHHPL)",
-    "amount_cr": 3.7662,
-    "note": "Repayable based on funds available but not later than 10 years from FY2019-20, interest @9% p.a."
-   },
-   {
-    "lender_or_type": "Inter-corporate loan from related parties",
-    "amount_cr": 0.0,
-    "note": "Rs 216.58 lakhs fully repaid during current year"
-   },
-   {
-    "lender_or_type": "Total borrowings",
-    "amount_cr": 110.7584,
-    "note": "As at 31st March, 2026"
-   },
-   {
-    "lender_or_type": "Borrowings bearing floating rate of interest",
-    "amount_cr": 86.5451,
-    "note": "As at 31st March, 2026"
-   },
-   {
-    "lender_or_type": "Non-current financial liabilities: Borrowings",
-    "amount_cr": 106.735,
-    "note": "As at 31st March, 2026"
-   },
-   {
-    "lender_or_type": "Current financial liabilities: Borrowings",
-    "amount_cr": 4.0234,
-    "note": "As at 31st March, 2026"
-   },
-   {
-    "lender_or_type": "Lease liabilities",
-    "amount_cr": 122.4334,
-    "note": "As at 31st March, 2026"
-   },
-   {
-    "lender_or_type": "Book overdraft",
-    "amount_cr": 0.2243,
-    "note": "As at 31st March, 2026"
-   }
-  ],
   "auditor": {
-   "name": "N. A. Shah Associates LLP",
-   "opinion": "Unmodified opinion on standalone financial statements and internal financial controls",
-   "qualifications_or_emphasis": [
-    "Title deed of building (Rs. 1.96 lakhs) not held in company's name since 1994 due to insufficient legal documentation",
-    "Unpaid statutory dues: Provident Fund (Rs. 1.01 lakhs), ESI (Rs. 0.02 lakhs), Income Tax (Rs. 694.44 lakhs) outstanding >6 months",
-    "Disputed statutory dues: Service Tax Rs. 140.33 lakhs, Income Tax Rs. 2,314.62 lakhs (net of Rs. 954.09 lakhs paid under protest)",
-    "Material uncertainty related to going concern for OHPPL and MPPL",
-    "Enforcement Directorate investigation - deposited Rs. 1,567.00 lakhs, recognised provision of Rs. 500.00 lakhs, withdrew and deposited Rs. 500.00 lakhs with ED, received Rs. 1,773.52 lakhs including interest",
-    "Lease for Lotus Resort - Konark expired February 2024, extended only up to September 2026, management confident of further extension",
-    "Dispute over lease rent with Director of Sports for OHPPL - liability of Rs. 2,185.04 lakhs, arbitrator appointed by Bombay High Court",
-    "CARO unfavorable remarks for subsidiaries: Kamat Hotels (India) Limited (Holding Company) - clauses 3(i)(c), 3(vii)(a), 3(vii)(b); Orchid Hotels Pune Private Limited - clauses 3(vii)(a), 3(vii)(b); Envotel Hotels Himachal Private Limited - clauses 3(vii)(a), 3(vii)(b); Chandi Hospitality Private Limited - clause 3(xvii); Orchid Hotels Eastern (India) Private Limited - clause 3(vii)(a)."
-   ],
+   "name": "M/s. N. A. Shah Associates LLP",
+   "opinion": "No instances of fraud reported under Section 143(12); Eligibility Certificate received confirming appointment within prescribed limits",
    "key_audit_matters": [
+    "Withdrawal of Scheme of Arrangement (Merger by Absorption) between Savarwadi Rubber Agro Private Limited, Treeo Resort Private Limited, and Kamat Hotels (India) Limited approved by Board on November 08, 2025",
+    "Company had not published bi-monthly newspaper advertisements regarding special window for re-lodgement of transfer requests for July 2025 to December 2025 as required under SEBI Circular; commenced publication from February 2026 onwards",
+    "No Key Audit Matters to communicate in the audit report.",
     "Material uncertainty related to going concern for OHPPL and MPPL"
+   ],
+   "qualifications_or_emphasis": [
+    "Non-compliance with SEBI Circular on bi-monthly newspaper advertisements for period July 2025 to December 2025",
+    "Emphasis of Matter 1: With reference to note no. 46 of the standalone financial statements, pursuant to an Enforcement Directorate (ED) investigation, the Company had deposited Rs. 1,567.00 lakhs in the Prothonotary Account in accordance with the interim order dated 28th June, 2023 of the Hon'ble Bombay High Court. Pending final adjudication and without prejudice to its rights and contentions, the Company recognised a cumulative provision of Rs. 500.00 lakhs, disclosed as an exceptional expense in earlier years. Subsequently, pursuant to an order dated 09th January, 2025 of the PMLA Court, the Company withdrew the deposited amount from the Prothonotary Account and deposited Rs. 500.00 lakhs with the ED. The Company received Rs. 1,773.52 lakhs from the Prothonotary Account on 29th April, 2025, including interest of Rs. 206.52 lakhs, of which Rs. 165.31 lakhs and Rs. 41.21 lakhs were recognised as exceptional income in the year ended 31st March, 2025 and 31st March, 2026, respectively. As at the date of these standalone financial statements, no further communication has been received from the ED. Conclusion not modified.",
+    "Emphasis of Matter 2: Reference is invited to note no. 47 of the standalone financial statements in respect of the Company's original lease for its unit (Lotus Resort - Konark) expired in February, 2024. While the Company had applied for an extension, the lease has, as of now, been extended only up to September, 2026. However, the Company continues to operate the said resort and based on past experience and ongoing discussions with the Government of Odisha, the management is confident that the lease will be further extended. Accordingly, no change has been made in the estimated useful life of its property, plant and equipment and intangible assets (net book value as of 31st March, 2026: Rs. 301.66 lakhs). Conclusion not modified.",
+    "Emphasis on pending litigations (Refer note no. 14.1 and 45.1)",
+    "Unpaid statutory dues including provident fund, employees' state insurance, and income tax outstanding for more than six months",
+    "Disputed statutory dues under Finance Act, 1994 and Income-tax Act, 1961",
+    "Building with gross carrying value Rs. 1.96 lakhs held since 1st April, 1994 with insufficient legal documentation",
+    "Material uncertainty related to going concern for OHPPL and MPPL",
+    "ED investigation and PMLA Court proceedings - deposit of Rs. 1,567.00 lakhs, withdrawal and deposit of Rs. 500.00 lakhs with ED",
+    "Lease for Lotus Resort - Konark expired February 2024, extended only up to September 2026",
+    "Dispute over lease rent levied by Director of Sports for OHPPL - liability of Rs. 2,185.04 lakhs",
+    "CARO unfavorable remarks for subsidiaries: Kamat Hotels (India) Limited (Holding Company) - clauses 3(i)(c), 3(vii)(a), 3(vii)(b); Orchid Hotels Pune Private Limited - clauses 3(vii)(a), 3(vii)(b); Envotel Hotels Himachal Private Limited - clauses 3(vii)(a), 3(vii)(b); Chandi Hospitality Private Limited - clause 3(xvii); Orchid Hotels Eastern (India) Private Limited - clause 3(vii)(a)"
    ]
   },
   "governance": {
-   "auditor_change": "No resignation of statutory auditors during the year",
+   "director_changes": [
+    "Mr. Milind Wadekar appointed as Chief Financial Officer w.e.f August 01, 2026",
+    "Mrs. Smita Nanda resigned as Chief Financial Officer w.e.f May 15, 2026",
+    "Mr. Ajit Naik appointed as Independent Director",
+    "Mr. Tej Contractor appointed as Independent Director",
+    "Mrs. Smita B. Nanda resigned as Chief Financial Officer effective closure of business hours of May 15, 2026.",
+    "Mr. Milind Wadekar (ACA) appointed as Chief Financial Officer and Key Managerial Personnel with effect from August 01, 2026.",
+    "Changes in composition of Board of Directors during period under review carried out in compliance with provisions of the Act",
+    "Mrs. Smita Nanda resigned as Chief Financial Officer w.e.f. May 15, 2026.",
+    "Mr. Milind Wadekar appointed as Chief Financial Officer w.e.f. August 01, 2026.",
+    "None of the directors are disqualified as on 31st March, 2026 from being appointed as a director in terms of Section 164(2) of the Act"
+   ],
+   "auditor_change": "Statutory Auditors M/s. N. A. Shah Associates LLP re-appointed for 5 years from 35th AGM (2022) until 40th AGM (2027); Secretarial Auditors M/s DM & Associates re-appointed for 5 years from April 1, 2025 to March 31, 2030",
    "promoter_holding_pct": 57.78,
    "top_shareholders": [
+    {
+     "name": "Promoter and Promoter Group",
+     "pct": 57.78
+    },
+    {
+     "name": "Directors and their relatives (other than promoter)",
+     "pct": 0.047
+    },
+    {
+     "name": "Mutual Fund",
+     "pct": 0.0034
+    },
+    {
+     "name": "Corporate Bodies",
+     "pct": 4.77
+    },
+    {
+     "name": "Individual and other",
+     "pct": 37.4
+    },
     {
      "name": "Vishal Amusements Limited",
      "pct": 18.25
@@ -590,31 +603,192 @@
     }
    ]
   },
-  "litigation": [
-   "Service Tax disputes: Rs. 77.54 lakhs (2014-15) at CESTAT Mumbai; Rs. 28.98 lakhs (2015-16), Rs. 30.40 lakhs (2016-17), Rs. 3.41 lakhs (2017-18) at Deputy Commissioner Service Tax",
-   "Income Tax disputes: Rs. 642.96 lakhs (2017-18) at ITAT Appeals; Rs. 1,671.66 lakhs (2022-23) at CIT Appeals",
-   "Deposit under protest with Prothonotary and Senior Master, Bombay High Court (Rs 1,232.31 lakhs as at 31st March 2025)",
-   "Legal proceedings against a party for incomplete project with counter claim for compensation and interest",
-   "Litigation with Enforcement Directorate (ED) - provision for disputed claims",
-   "Enforcement Directorate investigation - Holding Company deposited Rs. 1,567.00 lakhs in Prothonotary Account per Bombay High Court interim order dated 28th June 2023, recognised cumulative provision of Rs. 500.00 lakhs as exceptional expense, subsequently withdrew and deposited Rs. 500.00 lakhs with ED per PMLA Court order dated 9th January 2025, received Rs. 1,773.52 lakhs including interest of Rs. 206.52 lakhs on 29th April 2025",
-   "Dispute over lease rent levied by Director of Sports for OHPPL for period 1st November 2014 to 31st March 2026 - liability of Rs. 2,185.04 lakhs accounted, Hon'ble Bombay High Court appointed sole arbitrator in year ended 31st March 2020",
-   "Lease for Lotus Resort - Konark expired February 2024, extended only up to September 2026, ongoing discussions with Government of Odisha for further extension",
-   "Contingencies/claims/litigations against the Group and JV (outcome not predictable with accuracy)",
-   "Legal proceedings initiated against a public trust for non-fulfilment of infrastructure obligations for a proposed hospitality project in Mumbai; counterclaim for compensation and interest",
-   "Matter pending with Prothonotary & Senior Master, Bombay High Court (deposit under protest of Rs. 1,232.31 lakhs as at 31st March 2025)",
-   "Dispute over lease rent levied by Director of Sports, Pune for Orchid Hotels Pune Private Limited - arbitration proceedings commenced",
-   "Property tax disputes with Pune Municipal Corporation for Orchid Hotels Pune Private Limited - Municipal Appeal pending",
-   "Arbitration petition before Hon'ble Bombay High Court for lease premium, bank guarantee, property tax and other matters",
-   "Litigation with Enforcement Directorate (ED) - provision for contingencies made",
-   "Enforcement Directorate (ED) investigation - Holding Company deposited Rs. 1,567.00 lakhs in Prothonotary Account per interim order dated 28th June, 2023 of Hon'ble Bombay High Court",
-   "PMLA court order dated 9th January, 2025 allowing Company to withdraw deposited amount and deposit Rs. 500.00 lakhs with ED",
-   "Holding Company received funds from Prothonotary Account on 29th April, 2025 amounting to Rs. 1,773.52 lakhs (including interest of Rs. 206.52 lakhs)",
-   "Holding Company deposited demand draft dated 16th June, 2025 of Rs. 500.00 lakhs with ED on 18th June, 2025",
-   "Dispute regarding Bandra Kurla Project (refer note no. 15.1)",
-   "GST matter under dispute - favorable order received dated 06th April, 2026 subsequent to reporting date"
-  ],
   "people": {
    "key_management": [
+    {
+     "name": "Dr. Vithal V. Kamat",
+     "role": "Executive Chairman and Managing Director"
+    },
+    {
+     "name": "Mr. Vishal V. Kamat",
+     "role": "Executive Director"
+    },
+    {
+     "name": "Ms. Vidita V. Kamat",
+     "role": "Non-Executive Non-Independent Director"
+    },
+    {
+     "name": "Mr. Kaushal Kamal Kishore Biyani",
+     "role": "Non-Executive Non-Independent Director"
+    },
+    {
+     "name": "Mr. Vilas R. Koranne",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Mr. Ramnath P. Sarang",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Mrs. Harinder Pal Kaur",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Mr. Sanjeev B. Rajgarhia",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Mr. Ajit Naik",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Mr. Tej Contractor",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Mr. Milind Wadekar",
+     "role": "Chief Financial Officer (appointed w.e.f August 01, 2026)"
+    },
+    {
+     "name": "Mrs. Smita Nanda",
+     "role": "Chief Financial Officer (resigned w.e.f May 15, 2026)"
+    },
+    {
+     "name": "Mr. Nikhil Singh",
+     "role": "Company Secretary & Compliance Officer"
+    },
+    {
+     "name": "Dr. Vithal V. Kamat",
+     "role": "Executive Chairman & Managing Director"
+    },
+    {
+     "name": "Mr. Vishal Vithal Kamat",
+     "role": "Executive Director"
+    },
+    {
+     "name": "Ms. Vidita Vithal Kamat",
+     "role": "Non-Executive Director & Non-Independent Director"
+    },
+    {
+     "name": "Mr. Kaushal Kamalkishore Biyani",
+     "role": "Non-Executive Director & Non-Independent Director"
+    },
+    {
+     "name": "Mr. Vilas Ramchandra Koranne",
+     "role": "Non-Executive Independent Director"
+    },
+    {
+     "name": "Mr. Ramnath Pursu Sarang",
+     "role": "Non-Executive Independent Director"
+    },
+    {
+     "name": "Mr. Sanjeev Badriprasad Rajgarhia",
+     "role": "Non-Executive Independent Director"
+    },
+    {
+     "name": "Mrs. Harinder Pal Kaur",
+     "role": "Non-Executive Independent Director"
+    },
+    {
+     "name": "Mr. Tej Mayur Contractor",
+     "role": "Non-Executive Independent Director"
+    },
+    {
+     "name": "Mr. Ajit Naik",
+     "role": "Non-Executive Independent Director"
+    },
+    {
+     "name": "Mrs. Smita B. Nanda",
+     "role": "Chief Financial Officer (resigned effective May 15, 2026)"
+    },
+    {
+     "name": "Mr. Milind Wadekar",
+     "role": "Chief Financial Officer (appointed effective August 01, 2026)"
+    },
+    {
+     "name": "Ramnath P. Sarang",
+     "role": "Director"
+    },
+    {
+     "name": "Milind Wadekar",
+     "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Nikhil Singh",
+     "role": "Company Secretary"
+    },
+    {
+     "name": "Mr. Kaushal K. Biyani",
+     "role": "Non-Executive Non-Independent Director"
+    },
+    {
+     "name": "Mr. Vilas R. Koranne",
+     "role": "Non-Executive Independent Director"
+    },
+    {
+     "name": "Mr. Ramnath P. Sarang",
+     "role": "Non-Executive Independent Director"
+    },
+    {
+     "name": "Mr. Sanjeev B. Rajgarhia",
+     "role": "Non-Executive Independent Director"
+    },
+    {
+     "name": "Mr. Tej M. Contractor",
+     "role": "Non-Executive Independent Director"
+    },
+    {
+     "name": "Mrs. Smita B. Nanda",
+     "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Mr. Nikhil Singh",
+     "role": "Company Secretary"
+    },
+    {
+     "name": "Ms. Vidita V. Kamat",
+     "role": "Non Executive Non Independent Director"
+    },
+    {
+     "name": "Mr. Vilas R. Koranne",
+     "role": "Non Executive Independent Director"
+    },
+    {
+     "name": "Mrs. Harinder Pal Kaur",
+     "role": "Non Executive Independent Director"
+    },
+    {
+     "name": "Mr. Ramnath P. Sarang",
+     "role": "Non Executive Independent Director"
+    },
+    {
+     "name": "Mr. Sanjeev B. Rajgarhia",
+     "role": "Non Executive Independent Director"
+    },
+    {
+     "name": "Mr. Tej M. Contractor",
+     "role": "Non Executive Independent Director"
+    },
+    {
+     "name": "Mr. Ajit A. Naik",
+     "role": "Non Executive Independent Director"
+    },
+    {
+     "name": "Mr. Kaushal K. Biyani",
+     "role": "Non Executive Non Independent Director"
+    },
+    {
+     "name": "Mrs. Smita Nanda",
+     "role": "Chief Financial Officer (Resigned w.e.f. May 15, 2026)"
+    },
+    {
+     "name": "Mr. Milind Wadekar",
+     "role": "Chief Financial Officer (Appointed w.e.f. August 01, 2026)"
+    },
+    {
+     "name": "Jayant Franklin",
+     "role": "Vice President - Human Resource"
+    },
     {
      "name": "Dr. Vithal V. Kamat",
      "role": "Executive Chairman & Managing Director (DIN: 00195341)"
@@ -628,28 +802,20 @@
      "role": "Chief Financial Officer"
     },
     {
-     "name": "Nikhil Singh",
-     "role": "Company Secretary"
-    },
-    {
      "name": "Dr. Vithal V. Kamat",
-     "role": "Executive Chairman and Managing Director"
+     "role": "Executive Chairman and Managing Director (personal guarantor for term loan)"
     },
     {
      "name": "Vishal V. Kamat",
-     "role": "Director/Promoter"
+     "role": "Promoter (personal guarantor for term loan)"
     },
     {
      "name": "Dr. Vithal V. Kamat",
-     "role": "Executive Chairman & Managing Director"
-    },
-    {
-     "name": "Ramnath P. Sarang",
-     "role": "Director"
+     "role": "Executive Chairman / Promoter"
     },
     {
      "name": "Mr. Vishal V. Kamat",
-     "role": "Promoter, Personal Guarantor"
+     "role": "Managing Director / Promoter"
     },
     {
      "name": "Mrs. Vidita V. Kamat",
@@ -672,299 +838,248 @@
      "role": "Director"
     },
     {
-     "name": "Mr. Vishal V. Kamat",
-     "role": "Executive Director"
-    },
-    {
-     "name": "Mrs. Smita Nanda",
+     "name": "Mrs. Smita Bimal Nanda",
      "role": "Chief Financial Officer (upto 15.05.2026)"
-    },
-    {
-     "name": "Mr. Nikhil Singh",
-     "role": "Company Secretary"
     }
-   ]
+   ],
+   "employees": 1012
   },
   "other_notable": [
-   "No dividend declared or paid during FY 2025-26",
-   "Company has not defaulted on loan repayments or interest payments",
-   "No fraud noticed or reported during the year",
-   "No whistleblower complaints received",
-   "Internal audit system commensurate with size and nature of business",
-   "Audit trail (edit log) facility operated throughout the year in accounting software",
-   "No funds advanced/loaned/invested to intermediaries for ultimate beneficiaries",
-   "No funds received from funding parties for ultimate beneficiaries",
-   "Company not declared wilful defaulter by any bank/financial institution",
-   "Term loans applied for intended purposes",
-   "No short-term funds used for long-term purposes",
-   "No preferential allotment or private placement of shares during the year",
-   "Related party transactions compliant with Sections 177 and 188 of Companies Act",
-   "CSR unspent amounts transferred to special account for ongoing projects",
-   "No cash losses in current and immediately preceding financial year",
-   "Company not a Nidhi Company, not required to register under RBI Act 45-IA",
-   "No non-cash transactions with directors or connected persons",
-   "Internal financial controls adequate and operating effectively as at 31st March 2026",
-   "The standalone financial statements are prepared in Indian Rupees which is also the Company's functional currency. All amounts are rounded to the nearest rupees in lakhs.",
-   "The standalone financial statements have been prepared in accordance with Indian Accounting Standards (Ind AS) notified under Companies (Indian Accounting Standards) Rules, 2015 as amended from time to time.",
-   "The standalone financial statements have been prepared on an accrual and going concern basis except for certain financial assets and liabilities (including derivative instruments) and defined benefit plans \u2013 plan assets which have been measured at fair value.",
-   "The Company was incorporated on 21st March, 1986 under Companies Act, 1956 and is domiciled in India. The registered office of the Company is located at 70 \u2013 C, Nehru Road, Near Santacruz Airport, Vile Parle (East), Mumbai \u2013 400 099, India. Its shares are listed and traded on the Bombay Stock Exchange and National Stock Exchange in India.",
-   "The standalone financial statements of the Company for the year ended 31st March, 2026 were approved and adopted by board of directors of the Company in their meeting held on 12th May, 2026.",
-   "Cash flow statement has been prepared under \"indirect method\" as set out in Ind AS 7 - \"Statement of Cash Flow\".",
-   "Based on the nature of service i.e. hospitality and the time between rendering of services and their realization in cash and cash equivalents, 12 months has been considered by the Company for the purpose of current / non-current classification of assets and liabilities.",
-   "Inventories comprises of stock of food, beverages, stores and operating supplies and are valued at lower of cost (computed on weighted average basis) or net realizable value. Purchase of operating supplies (other than initial acquisition during the pre-commencement of the hotel and commencement of new restaurants / outlets) is charged to statement of profit and loss in the year of consumptions.",
-   "Computer softwares are amortized in 10 years on straight line basis.",
-   "The Company's investment in instruments of subsidiaries, associates and jointly controlled entities are accounted for at cost.",
-   "The Company has elected not to recognize right-of-use assets and lease liabilities for leases of low-value assets and short-term leases.",
-   "The Company determines the lease term as the non-cancellable period of a lease, together with both periods covered by an option to extend the lease if the Company is reasonably certain to exercise that option; and periods covered by an option to terminate the lease if the Company is reasonably certain not to exercise that option.",
-   "Deferred tax assets are recognised only to the extent that it is probable that future taxable profit will be available against which such deferred tax assets can be utilized.",
-   "Provisions, contingent liabilities, contingent assets and commitments are reviewed at each balance sheet date.",
-   "Non-current assets are classified as held for sale if their carrying amount will be recovered principally through a sale transaction rather than through continuing use and a sale is considered highly probable.",
-   "Basic earnings per share is computed using the net profit for the year attributable to the shareholders' and weighted average number of shares outstanding during the year.",
-   "Diluted earnings per share is computed using the net profit for the year attributable to the shareholders' and weighted average number of shares outstanding during the year adjusted for the effects of all dilutive potential equity shares.",
-   "Right-of-use assets (Land & building) increased from Rs 2,379.72 lakhs (Mar 2025) to Rs 5,680.63 lakhs (Mar 2026) due to additions of Rs 3,791.82 lakhs in FY2026",
-   "Capital work-in-progress includes projects: Stamp duty & brokerage for corporate office, Stamp duty & registration for Orchid Dehradun, Lifts & elevators for The Orchid Mumbai, Cascade Work for The Orchid Mumbai, Architectural fees for Mahodadhi Puri and Lotus Konark",
-   "Investment properties fair value: Rs 1,666.67 lakhs (Mar 2026) vs Rs 1,512.76 lakhs (Mar 2025); properties located at Kottayam (Kerala), Baddi (Himachal Pradesh), residential flat at Nagpur, office building in Mumbai",
-   "Profit from leasing of investment properties after depreciation: Rs 75.07 lakhs (FY2026) vs Rs 80.71 lakhs (FY2025)",
-   "Ilex Developers and Resorts Limited reclassified from joint venture to subsidiary w.e.f. 1st April 2025 per Shareholders' Arrangement Agreement dated 19th June 2025",
-   "Recent accounting pronouncements: Ind AS 1, Ind AS 7, Ind AS 107, Ind AS 12, Ind AS 21 amendments reviewed; no significant impact determined",
-   "Expenditure on incomplete project written off in earlier years with provision for deposit paid",
-   "Government of India notified four Labour Codes on 21st November 2025, impacting employee benefits",
-   "Capital advance of Rs. 129 lakhs from 2007-08 settled during year, received Rs. 255.06 lakhs",
-   "Finance Bill 2025 retrospectively disallowed ITC on civil construction work",
-   "Term loan repayment schedule extends to FY2035-36",
-   "Lease liabilities increased significantly from Rs. 2,126.96 lakhs to Rs. 5,696.02 lakhs",
-   "All amounts in INR Lakhs unless otherwise stated",
-   "Company has eight subsidiaries",
-   "No derivative financial instruments",
-   "No crypto currency or virtual currency trading/investing",
-   "Not declared wilful defaulter by any bank/financial institution",
-   "No charges/satisfaction pending registration with ROC beyond statutory period",
-   "Complied with number of layers prescribed under Companies Act",
-   "No funds received from funding parties for lending/investing on their behalf",
-   "Term loans secured against current assets, not required to file quarterly returns of current assets",
-   "No benami property proceedings initiated or pending",
-   "No transactions with struck off companies",
-   "No scheme of arrangements entered under sections 230-237 of Companies Act",
-   "No undisclosed income surrendered/disclosed in tax assessments"
+   "39th AGM scheduled for September 26, 2026 at 11:30 AM through VC/OAVM",
+   "Proposed Employee Stock Option Scheme 2026 (ESOS 2026) for up to 8,84,500 options",
+   "Approval sought for grant of ESOPs to employees of subsidiary companies",
+   "Approval sought for continuation of Mr. Vilas R. Koranne as Non-Executive Independent Director beyond age 75 years",
+   "CSR initiatives focused on girl child education through Indira Venkatesh Foundation",
+   "Environmental commitment including 3Rs (Recycle, Reuse, Reduce), beach clean-ups, eco-friendly Ganesh Visarjan",
+   "Corporate Environment Responsibility (CER) programs educating over 400,000 students",
+   "Registered Office: 70-C, Nehru Road, Near Santacruz Airport, Vile Parle (East), Mumbai - 400 099",
+   "Registrar and Transfer Agent: MUFG Intime India Private Limited",
+   "Bankers: Canara Bank, State Bank of India, Axis Bank, Punjab National Bank, Kotak Mahindra Bank, HDFC Bank, UCO Bank",
+   "39th AGM convened through VC/OAVM on September 26, 2026 (implied by e-voting cut-off date September 18, 2026 and e-voting period September 23-25, 2026).",
+   "Remote e-voting period: September 23, 2026 (9:30 a.m.) to September 25, 2026 (5:00 p.m.).",
+   "Cut-off date for voting eligibility: September 18, 2026.",
+   "E-voting facilitated by MUFG Intime India Private Limited (MUFG) via InstaVote platform.",
+   "Scrutinizers appointed: Mr. Dinesh Kumar Deora (COP No. 4119) and Mr. Tribhuwneshwar Kaushik (COP No. 16207) of M/s. DM & Associates Company Secretaries LLP.",
+   "Registered Office: 70-C, Nehru Road, Near Santacruz Airport, Vile Parle (East), Mumbai - 400 099, Maharashtra, India.",
+   "Corporate Office: 10, St. James Court, Netaji Subhash Road, Marine Lines, Mumbai, Maharashtra - 400020.",
+   "Company website: www.khil.com.",
+   "RTA: MUFG Intime India Private Limited, C-101, 247 Park, LBS Marg, Vikhroli West, Mumbai \u2013 400083.",
+   "SEBI mandated KYC, PAN, Nomination updates for physical shareholders; Forms ISR-1, ISR-3, ISR-4, SH-13, SH-14 referenced.",
+   "Unclaimed dividends/shares details uploaded on www.khil.com/unclaimed-shares-dividend.html and MCA website.",
+   "Members can inspect Register of Directors/KMP and Register of Contracts during AGM by emailing cs@khil.com.",
+   "Equity shares under compulsory DEMAT trading per SEBI circular dated May 29, 2020.",
+   "Green Initiative: Members urged to register/update email addresses with DP/RTA.",
+   "Explanatory Statement mentions Item No. 4 and Item No. 5 regarding a Scheme for eligible employees to share in value creation and improved shareholder returns (details truncated).",
+   "ESOS 2026 (Employee Stock Option Scheme 2026) approved by Board, subject to shareholder approval: total 8,84,500 options, each convertible into one equity share of face value Rs. 10; exercise price not lower than face value and not exceeding market price on grant date; vesting period 1-5 years; exercise period 4 years from vesting; max 2,50,000 options per employee; fair value method for valuation per IND AS 102; implemented directly by Nomination and Remuneration Committee; fresh issuance of shares; no loan or secondary acquisition contemplated.",
+   "Continuation of Mr. Vilas R. Koranne (DIN: 09151665) as Non-Executive Independent Director beyond age 75 years (attains 75 on September 08, 2027) approved by Board, subject to special resolution; appointed for second term of five years from June 29, 2026 to June 28, 2031.",
+   "CSR obligation for FY 2025-26: Rs. 98,28,102; collaboration with Indira Venketesh Foundation (IVF) for promoting education among children and women in government primary schools in Orissa and Maharashtra.",
+   "No dividend recommended for FY 2025-26 to prioritize debt reduction and financial stability.",
+   "No transfer to General Reserve for FY 2025-26.",
+   "No deposits accepted during the year.",
+   "Annual return (Form MGT-7) available at https://www.khil.com/annual-reports.html.",
+   "Audited financial statements of subsidiaries available at https://www.khil.com/khil-subsidiary.html.",
+   "Nomination and Remuneration Policy available at https://www.khil.com/other-policies.html.",
+   "Four Board meetings held during FY 2025-26 with gap not exceeding 120 days.",
+   "Independent Directors meeting conducted to review performance of Non-Independent Directors, Board, Executive Chairman, and information flow.",
+   "All Audit Committee recommendations accepted by Board during the year.",
+   "CSR obligation for FY 2025-26: Rs. 98.28 lakh; spent Rs. 1.30 lakh; unspent Rs. 96.98 lakh transferred to Unspent CSR Account on April 6, 2026 for ongoing projects with Indira Venketesh Foundation (IVF) in Odisha",
+   "Independent Directors meeting held on February 3, 2026",
+   "Secretarial Auditor observation: Company did not publish newspaper advertisement for re-lodgment of transfer requests bi-monthly per SEBI circular dated July 2, 2025; Management response: commenced publication from February 2026 per subsequent clarification dated January 30, 2026",
+   "Internal Auditors: M/s Kirtane & Pandit LLP appointed July 31, 2025 for FY 2025-26",
+   "No fraud reported by Statutory or Secretarial Auditors",
+   "Cost audit not applicable",
+   "Maternity Benefit Act compliance affirmed; no complaints",
+   "No amounts transferred to IEPF",
+   "No one-time loan settlements",
+   "Accounting software has audit trail feature operating throughout year; no tampering observed",
+   "Vigil Mechanism established; details on website",
+   "Performance evaluation process for Board, Committees, and Directors established",
+   "Loans given: Opening Rs. 19,431.45 lakh, Movement Rs. 33.18 lakh, Closing Rs. 19,464.63 lakh",
+   "Investments: Opening Rs. 5,039.68 lakh, Movement Rs. 0.33 lakh (fair value adjustment), Closing Rs. 5,040.01 lakh",
+   "Guarantees/Security: Nil",
+   "Related party transactions: all in ordinary course and at arm's length; omnibus approval by Audit Committee",
+   "No pecuniary relationship with Non-Executive Directors except sitting fees",
+   "No differential voting rights shares or sweat equity issued",
+   "No ESOP scheme",
+   "No scheme for purchase of own shares by employees/trustees",
+   "Energy conservation: LED transition (80% less energy), light sensors, smart master control panels, heat pump replacing diesel generator, VFDs on pumps (10-15% electricity saving), atrium for natural light",
+   "Water saving: aerators on taps/showers (70% saving), Geberit flush tanks (7L vs 14L), shower aerators (9L/min vs 19L/min), STP recycling, ozonator for pool",
+   "Waste management: source segregation, vermi-composting (200 kg/month used internally and sent to external gardens)"
   ],
-  "related_party": [
+  "outlook": [
    {
-    "party": "Related parties",
-    "nature": "Loans given",
-    "amount_cr": 1.4053
+    "statement": "The Company is soon going to launch new hotels in cities like Gwalior, Dehradun, Nashik, Bhavnagar etc. in the Financial Year 2026-27.",
+    "period": "FY 2026-27"
    },
    {
-    "party": "Related parties",
-    "nature": "Repayment of loans received",
-    "amount_cr": 0.6
+    "statement": "Company will continue to leverage favourable macro and sectoral tailwinds by strengthening presence in Tier II and Tier III markets, driving topline growth through upcoming project pipeline, improving operational efficiency with emphasis on optimisation of key cost elements including electricity, manpower, and other operating expenses, supported by continued digitalisation initiatives to enhance direct bookings, digital media sales, and online marketing effectiveness. Strategy anchored in asset-light expansion model under KHIL 3.0 framework, complemented by selective renovation and upgradation of existing properties to support improvements in ARRs and occupancy levels, while maintaining financial discipline and strong net cash position.",
+    "period": "FY2027"
    },
    {
-    "party": "Plaza Hotels Private Limited",
-    "nature": "Security deposit for leasehold land (director of company is also member); Loan to promoter",
-    "amount_cr": 80.0
+    "statement": "ICRA expects Indian hospitality industry's revenues to grow by 7-9% year-on-year in FY2027, following 9-12% growth in FY2026. Premium hotel occupancies expected to remain stable at 72-74%, while ARRs projected to rise further to INR 8,600-8,800, supported by sustained demand from leisure travel, business travel, weddings, and MICE segment. ICRA estimates operating margins for leading hotel companies to remain strong at 34-36% in FY2027.",
+    "period": "FY2027"
    },
    {
-    "party": "Orchid Hotels Pune Private Limited",
-    "nature": "Loan to subsidiary",
-    "amount_cr": 175.12
+    "statement": "UN Tourism initially projecting international tourist arrivals to grow by 3%-4% in 2026, though ongoing conflict in Middle East expected to reduce growth by approximately 1-2 percentage points. Improving connectivity, continued recovery across key tourism markets, and major global events such as 2026 FIFA World Cup in North America expected to support international travel demand over medium term.",
+    "period": "2026"
    },
    {
-    "party": "Mahodadhi Palace Private Limited",
-    "nature": "Loan to subsidiary (considered doubtful, interest waived since 2017)",
-    "amount_cr": 4.19
+    "statement": "RBI projects GDP growth of around 6.6% in FY2027, reflecting gradual moderation amid global uncertainties, geopolitical tensions, elevated crude oil prices, adverse weather-related risks, and evolving trade dynamics. CPI inflation averaged 2.1% in FY2026, expected to move towards 5.1% in FY2027.",
+    "period": "FY2027"
    },
    {
-    "party": "Ilex Developers and Resorts Limited",
-    "nature": "Loan to subsidiary/joint venture",
-    "amount_cr": 5.71
+    "statement": "As the newly added properties stabilise and operating leverage improves, the Company expects return ratios to recover progressively over the medium term.",
+    "period": "Medium term"
    },
    {
-    "party": "Chandi Hospitality Private Limited",
-    "nature": "Loan to subsidiary",
-    "amount_cr": 1.31
+    "statement": "Supply-lag tailwind that supported the FY2025-26 occupancy cycle is expected to fade from FY2027, with new inventory in metros likely to moderate pricing power and RevPAR growth.",
+    "period": "From FY2027"
+   }
+  ],
+  "orders_or_contracts": [
+   {
+    "statement": "The Company has entered into various Management Agreements, Lease Agreements, Revenue Sharing Agreements for Management and Operations of its properties across India.",
+    "value_cr": null
    },
    {
-    "party": "Orchid Hotel Pune Private Limited",
-    "nature": "Trade receivable",
-    "amount_cr": 1.7008
+    "statement": "Opened six new hotels in FY 2025-26: The Orchid Hotel, Chandigarh (Leased, April 15, 2025); The Orchid Rishivan Hotel, Rishikesh (Revenue Sharing, September 22, 2025); IRA by Orchid Hotel, Hyderabad (Leased, September 22, 2025); The Orchid Hotel, Panchgani (Leased, September 24, 2025); IRA by Orchid, Dwarka (Management Contract, October 18, 2025); IRA by Orchid Porvorim, Goa (Management Contract, October 18, 2025).",
+    "value_cr": null
    },
    {
-    "party": "Ilex Developers & Resorts Limited",
-    "nature": "Trade receivable",
-    "amount_cr": 0
+    "statement": "Shareholders' Arrangement Agreement dated 19th June 2025 with ILEX, Plaza Hotels Private Limited and Sangli Rubber Agro Private Limited for acquisition of operational and management control over Ilex Developers and Resorts Limited",
+    "value_cr": null
    },
    {
-    "party": "Envotel Hotels Himachal Private Limited",
-    "nature": "Trade receivable",
-    "amount_cr": 0.218
-   },
-   {
-    "party": "Chandi Hospitality Private Limited",
-    "nature": "Trade receivable",
-    "amount_cr": 0.4659
-   },
-   {
-    "party": "Wholly owned subsidiary",
-    "nature": "Interest receivable on loans and advances",
-    "amount_cr": 14.6099
-   },
-   {
-    "party": "Joint venture",
-    "nature": "Interest receivable on loans and advances",
-    "amount_cr": 0.2738
-   },
-   {
-    "party": "Promoter company",
-    "nature": "Interest receivable on loans and advances",
-    "amount_cr": 2.3381
-   },
-   {
-    "party": "Related parties",
-    "nature": "Trade payable",
-    "amount_cr": 2.4707
-   },
-   {
-    "party": "Related party",
-    "nature": "Deposit from related party",
-    "amount_cr": 0.5084
-   },
-   {
-    "party": "Corporate guarantor group",
-    "nature": "Corporate guarantee for term loan",
-    "amount_cr": null
-   },
-   {
-    "party": "Plaza Hotels Private Limited",
-    "nature": "Loan to promoter company",
-    "amount_cr": 12.9895
-   },
-   {
-    "party": "Plaza Hotels Private Limited",
-    "nature": "Security deposit for leasehold land (fair valued under Ind AS 109)",
-    "amount_cr": 80.0
-   },
-   {
-    "party": "Plaza Hotels Private Limited",
-    "nature": "Interest receivable on loans and advances",
-    "amount_cr": 2.3381
-   },
-   {
-    "party": "Ilex Developers & Resorts Limited",
-    "nature": "Loan to joint venture (reclassified as subsidiary from 1st April 2025)",
-    "amount_cr": 0.0
-   },
-   {
-    "party": "Ilex Developers & Resorts Limited",
-    "nature": "Interest receivable on loans and advances",
-    "amount_cr": 0.0
-   },
-   {
-    "party": "Inter-corporate loan - related parties",
-    "nature": "Borrowing",
-    "amount_cr": 0.0
-   },
-   {
-    "party": "Trade payables - related parties",
-    "nature": "Trade payable",
-    "amount_cr": 1.4586
-   },
-   {
-    "party": "Deposit from related party",
-    "nature": "Deposit",
-    "amount_cr": 0.0
-   },
-   {
-    "party": "Interest income on loan to JV & related party",
-    "nature": "Interest income",
-    "amount_cr": 2.5979
-   },
-   {
-    "party": "Corporate guarantor group (Orchid Hotels Pune Private Limited, Envotel Hotels Himachal Private Limited, Ilex Developers and Resorts Limited, Plaza Hotels Private Limited, Savarwadi Rubber Argo Private Limited)",
-    "nature": "Corporate guarantee for term loan",
-    "amount_cr": null
-   },
-   {
-    "party": "Dr. Vithal V. Kamat, Mr. Vishal V. Kamat",
-    "nature": "Personal guarantee for term loan",
-    "amount_cr": null
-   },
-   {
-    "party": "Ilex Developers & Resorts Limited",
-    "nature": "Management fees income, reimbursement of staff deputation expenses, laundry service expense, loan recovered, interest earned, interest recovered, reimbursement of expenses",
-    "amount_cr": 0
-   },
-   {
-    "party": "Plaza Hotels Private Limited",
-    "nature": "Royalty expense for leasehold land, loan recovered, loan repaid, interest provided, interest recovered, interest paid, interest earned, amount payable towards tax on commission related corporate guarantee, amount paid against trade payables",
-    "amount_cr": 6.0237
-   },
-   {
-    "party": "Vishal Amusements Limited",
-    "nature": "Amount paid during the year",
-    "amount_cr": 0
-   },
-   {
-    "party": "Talent Hotels Private Limited",
-    "nature": "Interest provided, interest paid, loan repaid during the year",
-    "amount_cr": 0.3359
-   },
-   {
-    "party": "Greenboom Developers and Resort Limited",
-    "nature": "Amount paid during the year",
-    "amount_cr": 0.0001
-   },
-   {
-    "party": "Dr. Vithal V. Kamat",
-    "nature": "Royalty expenses, remuneration paid, amount paid against outstanding dues",
-    "amount_cr": 1.096
-   },
-   {
-    "party": "Mr. Vishal V. Kamat",
-    "nature": "Remuneration paid",
-    "amount_cr": 1.0605
-   },
-   {
-    "party": "Mr. Ramnath Sarang",
-    "nature": "Directors sitting fees",
-    "amount_cr": 0.015
-   },
-   {
-    "party": "Mrs. Harinder Pal Kaur",
-    "nature": "Directors sitting fees",
-    "amount_cr": 0.01
-   },
-   {
-    "party": "Mr. Sanjeev B. Rajgarhia",
-    "nature": "Directors sitting fees",
-    "amount_cr": 0.01
-   },
-   {
-    "party": "Mrs. Vidita Kamat",
-    "nature": "Directors sitting fees",
-    "amount_cr": 0.01
-   },
-   {
-    "party": "Mr. Ajit Anant Naik",
-    "nature": "Directors sitting fees",
-    "amount_cr": 0.01
-   },
-   {
-    "party": "Mr. Tej Mayur Contractor",
-    "nature": "Directors sitting fees",
-    "amount_cr": 0.01
-   },
-   {
-    "party": "Mr. Vilas Ramchandra Koranne",
-    "nature": "Directors sitting fees",
-    "amount_cr": 0.015
-   },
-   {
-    "party": "Kamat Hotels (India) Limited - Employees gratuity trust",
-    "nature": "Contribution to post employment benefit plan",
-    "amount_cr": 0.6655
+    "statement": "Shareholders' Arrangement Agreement dated 19th June, 2025 entered into by the Holding Company with ILEX, with Plaza Hotels Private Limited and Sangli Rubber Agro Private Limited as the confirming parties, the Holding Company acquired operational and management control over ILEX with effect from 1st April, 2025.",
+    "value_cr": null
    }
   ],
   "subsidiaries": [
+   {
+    "name": "Orchid Hotels Pune Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Mahodadhi Palace Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Kamats Restaurants (India) Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Fort Jadhavgadh Hotels Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Orchid Hotels Eastern (I) Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Envotel Hotels Himachal Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Chandi Hospitality Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Ilex Developers & Resorts Limited",
+    "holding_pct": null,
+    "business": "Became subsidiary with effect from 1st April, 2025 pursuant to Shareholders Arrangement Agreement entered between Kamat Hotels (India) Limited, Plaza Hotels Private Limited, Sangli Rubber Agro Private Limited and Ilex Developers & Resorts Limited."
+   },
+   {
+    "name": "Orchid Hotels Pune Private Limited",
+    "holding_pct": 100,
+    "business": "Hotel operations"
+   },
+   {
+    "name": "Mahodadhi Palace Private Limited",
+    "holding_pct": 100,
+    "business": "Hotel operations"
+   },
+   {
+    "name": "Kamats Restaurants (India) Private Limited",
+    "holding_pct": 100,
+    "business": "Yet to commence operations"
+   },
+   {
+    "name": "Fort Jadhavgadh Hotels Private Limited",
+    "holding_pct": 100,
+    "business": "Yet to commence operations"
+   },
+   {
+    "name": "Orchid Hotels Eastern (I) Private Limited",
+    "holding_pct": 100,
+    "business": "Yet to commence operations"
+   },
+   {
+    "name": "Envotel Hotels Himachal Private Limited",
+    "holding_pct": 100,
+    "business": "Hotel operations"
+   },
+   {
+    "name": "Chandi Hospitality Private Limited",
+    "holding_pct": 100,
+    "business": "Hotel operations"
+   },
+   {
+    "name": "Ilex Developers & Resorts Limited",
+    "holding_pct": 32.92,
+    "business": "Developers & Resorts"
+   },
+   {
+    "name": "ORCHID HOTELS PUNE PRIVATE LIMITED",
+    "holding_pct": null,
+    "business": "Hospitality (subsidiary of Kamat Hotels (India) Limited)"
+   },
+   {
+    "name": "Savarwadi Rubber Agro Private Limited (formerly known as Kamats Amusements Private Limited)",
+    "holding_pct": null,
+    "business": "Part of withdrawn Scheme of Arrangement (Merger by Absorption)"
+   },
+   {
+    "name": "Treeo Resort Private Limited",
+    "holding_pct": null,
+    "business": "Part of withdrawn Scheme of Arrangement (Merger by Absorption)"
+   },
+   {
+    "name": "Orchid Hotels Pune Private Limited",
+    "holding_pct": null,
+    "business": "Hotel operations"
+   },
+   {
+    "name": "Mahodadhi Palace Private Limited",
+    "holding_pct": null,
+    "business": "Hotel operations"
+   },
+   {
+    "name": "Ilex Developers and Resorts Limited",
+    "holding_pct": null,
+    "business": "Hotel operations"
+   },
+   {
+    "name": "Chandi Hospitality Private Limited",
+    "holding_pct": null,
+    "business": "Hotel operations"
+   },
+   {
+    "name": "Plaza Hotels Private Limited",
+    "holding_pct": null,
+    "business": "Hotel operations"
+   },
+   {
+    "name": "Not specified in the provided text",
+    "holding_pct": null,
+    "business": "Investments in subsidiaries and joint ventures reported at Rs. 5,006.00 lakhs as at 31st March, 2026"
+   },
    {
     "name": "Orchid Hotels Pune Private Limited (OHPPL)",
     "holding_pct": null,
@@ -977,11 +1092,6 @@
    },
    {
     "name": "Orchid Hotels Eastern (India) Private Limited",
-    "holding_pct": null,
-    "business": "Hotel operations"
-   },
-   {
-    "name": "Mahodadhi Palace Private Limited",
     "holding_pct": null,
     "business": "Hotel operations"
    },
@@ -1003,17 +1113,22 @@
    {
     "name": "Ilex Developers and Resorts Limited",
     "holding_pct": 32.92,
-    "business": "Developers and resorts (reclassified from joint venture to subsidiary w.e.f. 1st April 2025)"
+    "business": "Real estate development and resorts"
    },
    {
     "name": "Orchid Hotel Pune Private Limited",
     "holding_pct": null,
-    "business": "Hotel operations"
+    "business": "Hotel operations (corporate guarantor for term loan)"
+   },
+   {
+    "name": "Envotel Hotels Himachal Private Limited",
+    "holding_pct": null,
+    "business": "Hotel operations (corporate guarantor for term loan)"
    },
    {
     "name": "Ilex Developers & Resorts Limited",
     "holding_pct": null,
-    "business": "Hotel operations"
+    "business": "Developers and resorts (corporate guarantor for term loan)"
    },
    {
     "name": "OHPPL",
@@ -1068,12 +1183,17 @@
    {
     "name": "Ilex Developers and Resorts Limited",
     "holding_pct": 32.92,
-    "business": "Joint venture reclassified as subsidiary with effect from 1st April 2025; operational and management control acquired via Shareholders' Arrangement Agreement dated 19th June 2025"
+    "business": "Joint venture reclassified as subsidiary with effect from 1st April, 2025; operational and management control acquired via Shareholders' Arrangement Agreement dated 19th June, 2025."
    },
    {
     "name": "Orchid Hotels Pune Private Limited (OHPPL)",
     "holding_pct": null,
-    "business": "Hotel operations in Pune"
+    "business": "Subsidiary company that had paid unsecured advance under a Joint Development Agreement (JDA) for property development on leasehold land."
+   },
+   {
+    "name": "Orchid Hotels Pune Private Limited (OHPPL)",
+    "holding_pct": null,
+    "business": "Hotel operations at Balewadi, Pune"
    },
    {
     "name": "Envotel Hotels Himachal Private Limited (EHHPL)",
@@ -1083,60 +1203,45 @@
    {
     "name": "Ilex Developers and Resorts Limited (ILEX)",
     "holding_pct": 32.92,
-    "business": "Resort development and operations"
+    "business": "Developers and resorts; classified as subsidiary from 1st April 2025 per Shareholders' Arrangement Agreement"
    },
    {
     "name": "Plaza Hotels Private Limited",
     "holding_pct": null,
-    "business": "Hotel operations"
+    "business": "Corporate guarantor for term loan"
    },
    {
     "name": "Savarwadi Rubber Agro Private Limited",
     "holding_pct": null,
-    "business": "Owns Sewage Treatment Plant"
+    "business": "Owns Sewage Treatment Plant mortgaged as security"
    },
    {
     "name": "Chandi Hospitality Private Limited (CHPL)",
     "holding_pct": 100,
-    "business": "Hospitality, acquired for Rs 1.00 lakh on 3rd February 2025"
-   },
-   {
-    "name": "Vishal Amusements Limited (VAL)",
-    "holding_pct": null,
-    "business": "Merged entity holding promoter shares"
-   },
-   {
-    "name": "Kamats Development Private Limited",
-    "holding_pct": null,
-    "business": "Development activities"
-   },
-   {
-    "name": "Sangli Rubber Agro Private Limited",
-    "holding_pct": null,
-    "business": "Agro activities"
+    "business": "Hospitality; acquired for Rs 1.00 lakh on 3rd February 2025"
    },
    {
     "name": "Kamats Super Snacks Private Limited (KSSPL)",
     "holding_pct": null,
-    "business": "Merged with VAL in 2018, shares transferred to VAL in February 2025"
+    "business": "Merged with Vishal Amusements Limited per NCLT order dated 16th May 2018"
    },
    {
     "name": "Kamburger Foods Private Limited (KFPL)",
     "holding_pct": null,
-    "business": "Merged with VAL in 2018, shares transferred to VAL in February 2025"
+    "business": "Merged with Vishal Amusements Limited per NCLT order dated 16th May 2018"
    },
    {
-    "name": "Orchid Hotels Pune Private Limited",
-    "holding_pct": 100,
-    "business": "Hotel operations"
+    "name": "Vishal Amusements Limited (VAL)",
+    "holding_pct": null,
+    "business": "Promoter group entity; received shares of KSSPL and KFPL on 19th February 2025"
+   },
+   {
+    "name": "MPPL",
+    "holding_pct": null,
+    "business": "Subsidiary with intercorporate loan of Rs 1,986.71 lakhs"
    },
    {
     "name": "Fort Jadhav Gadh Hotels Private Limited",
-    "holding_pct": 100,
-    "business": "Hotel operations"
-   },
-   {
-    "name": "Mahodadhi Palace Private Limited",
     "holding_pct": 100,
     "business": "Hotel operations"
    },
@@ -1151,16 +1256,6 @@
     "business": "Hotel operations"
    },
    {
-    "name": "Envotel Hotels Himachal Private Limited",
-    "holding_pct": 100,
-    "business": "Hotel operations"
-   },
-   {
-    "name": "Chandi Hospitality Private Limited",
-    "holding_pct": 100,
-    "business": "Hotel operations"
-   },
-   {
     "name": "Ilex Developers & Resorts Limited",
     "holding_pct": 32.92,
     "business": "Hotel and resort development"
@@ -1168,74 +1263,736 @@
    {
     "name": "OHPPL",
     "holding_pct": null,
-    "business": "hotel property under Build, Operate and Transfer arrangement"
+    "business": "Hotel property under Build, Operate and Transfer arrangement for 60 years; current liabilities substantially exceed current assets but accounts prepared on going concern basis."
    },
    {
     "name": "ILEX",
     "holding_pct": null,
-    "business": "hotel building renovation, management and operation under Business Contract Agreement"
+    "business": "Hotel building renovation, management and operation under Business Contract Agreement for 20 years, extendable by 10 years."
    },
    {
     "name": "EHPPL",
     "holding_pct": null,
-    "business": "hotel properties under non-cancellable leases"
+    "business": "Hotel properties under non-cancellable leases for 15 years."
    },
    {
     "name": "MPPL",
     "holding_pct": null,
-    "business": "hotel properties under non-cancellable leases"
+    "business": "Hotel properties under non-cancellable leases for 50 years; incurred losses, impairment loss of Rs. 348.41 lakhs in previous year, net worth fully eroded but accounts prepared on going concern basis."
    }
+  ],
+  "related_party": [
+   {
+    "party": "Savarwadi Rubber Agro Private Limited (SRAPL)",
+    "nature": "Monthly compensation of Rs. 2,00,000 w.e.f May 01, 2026 along with one-time refundable security deposit of Rs. 1,00,00,000 for usage of land owned by SRAPL; sewage treatment plant usage agreement executed.",
+    "amount_cr": 1.0
+   },
+   {
+    "party": "Orchid Hotels Pune Private Limited",
+    "nature": "Loans and advances in the nature of loans to firms/Companies in which directors are interested",
+    "amount_cr": 175.1162
+   },
+   {
+    "party": "Mahodadhi Palace Private Limited",
+    "nature": "Loans and advances in the nature of loans to firms/Companies in which directors are interested",
+    "amount_cr": 4.1874
+   },
+   {
+    "party": "Ilex Developers and Resorts Limited",
+    "nature": "Loans and advances in the nature of loans to firms/Companies in which directors are interested",
+    "amount_cr": 5.7088
+   },
+   {
+    "party": "Chandi Hospitality Private Limited",
+    "nature": "Loans and advances in the nature of loans to firms/Companies in which directors are interested",
+    "amount_cr": 1.3053
+   },
+   {
+    "party": "Plaza Hotels Private Limited",
+    "nature": "Loans and advances in the nature of loans to firms/Companies in which directors are interested",
+    "amount_cr": 12.9895
+   },
+   {
+    "party": "Related parties",
+    "nature": "Transactions with related parties are in compliance with Section 177 and Section 188 of the Act and disclosed in standalone financial statements as required under Ind AS 24 (Refer note no. 48)",
+    "amount_cr": null
+   },
+   {
+    "party": "Related parties",
+    "nature": "Loans given",
+    "amount_cr": 1.4053
+   },
+   {
+    "party": "Related parties",
+    "nature": "Repayment of loans received",
+    "amount_cr": 0.6
+   },
+   {
+    "party": "Plaza Hotels Private Limited",
+    "nature": "Security deposit for leasehold land (director of company is also member)",
+    "amount_cr": 80
+   },
+   {
+    "party": "Orchid Hotels Pune Private Limited",
+    "nature": "Loan outstanding",
+    "amount_cr": 175.1162
+   },
+   {
+    "party": "Mahodadhi Palace Private Limited",
+    "nature": "Loan outstanding (impaired)",
+    "amount_cr": 4.1874
+   },
+   {
+    "party": "Ilex Developers and Resorts Limited",
+    "nature": "Loan outstanding",
+    "amount_cr": 5.7088
+   },
+   {
+    "party": "Chandi Hospitality Private Limited",
+    "nature": "Loan outstanding",
+    "amount_cr": 1.3053
+   },
+   {
+    "party": "Plaza Hotels Private Limited",
+    "nature": "Loan outstanding",
+    "amount_cr": 12.9895
+   },
+   {
+    "party": "Orchid Hotel Pune Private Limited",
+    "nature": "Trade receivable",
+    "amount_cr": 1.7008
+   },
+   {
+    "party": "Envotel Hotels Himachal Private Limited",
+    "nature": "Trade receivable",
+    "amount_cr": 0.218
+   },
+   {
+    "party": "Chandi Hospitality Private Limited",
+    "nature": "Trade receivable",
+    "amount_cr": 0.4659
+   },
+   {
+    "party": "Ilex Developers & Resorts Limited",
+    "nature": "Trade receivable",
+    "amount_cr": 0
+   },
+   {
+    "party": "Wholly owned subsidiary",
+    "nature": "Interest receivable on loans and advances",
+    "amount_cr": 14.6099
+   },
+   {
+    "party": "Joint venture",
+    "nature": "Interest receivable on loans and advances",
+    "amount_cr": 0.2738
+   },
+   {
+    "party": "Promoter company",
+    "nature": "Interest receivable on loans and advances",
+    "amount_cr": 2.3381
+   },
+   {
+    "party": "Related parties",
+    "nature": "Trade payables",
+    "amount_cr": 2.4707
+   },
+   {
+    "party": "Related party",
+    "nature": "Deposit from related party",
+    "amount_cr": 0.5084
+   },
+   {
+    "party": "Wholly owned subsidiary, JV & related party",
+    "nature": "Interest income on loans",
+    "amount_cr": 23.734
+   },
+   {
+    "party": "Plaza Hotels Private Limited",
+    "nature": "Security deposit for leasehold land (interest-free); director of Holding Company is also member",
+    "amount_cr": 80.0
+   },
+   {
+    "party": "Plaza Hotels Private Limited",
+    "nature": "Loan to promoter company",
+    "amount_cr": 12.99
+   },
+   {
+    "party": "Ilex Developers and Resorts Limited",
+    "nature": "Loan to joint venture (reclassified as subsidiary from 1st April, 2025)",
+    "amount_cr": 6.21
+   },
+   {
+    "party": "Ilex Developers & Resorts Limited",
+    "nature": "Trade receivable",
+    "amount_cr": 0.8
+   },
+   {
+    "party": "Dr. Vithal V. Kamat",
+    "nature": "Personal guarantee for term loan",
+    "amount_cr": null
+   },
+   {
+    "party": "Mr. Vishal V. Kamat",
+    "nature": "Personal guarantee for term loan",
+    "amount_cr": null
+   },
+   {
+    "party": "Orchid Hotels Pune Private Limited",
+    "nature": "Corporate guarantor for term loan",
+    "amount_cr": null
+   },
+   {
+    "party": "Envotel Hotels Himachal Private Limited",
+    "nature": "Corporate guarantor for term loan",
+    "amount_cr": null
+   },
+   {
+    "party": "Ilex Developers and Resorts Limited",
+    "nature": "Corporate guarantor for term loan; 32.92% equity stake held",
+    "amount_cr": null
+   },
+   {
+    "party": "Plaza Hotels Private Limited",
+    "nature": "Corporate guarantor for term loan; promoter group entity",
+    "amount_cr": null
+   },
+   {
+    "party": "Savarwadi Rubber Agro Private Limited",
+    "nature": "Corporate guarantor for term loan; owns STP mortgaged as security",
+    "amount_cr": null
+   },
+   {
+    "party": "Related parties (trade payables)",
+    "nature": "Outstanding dues",
+    "amount_cr": 1.46
+   },
+   {
+    "party": "Related parties (deposit from related party)",
+    "nature": "Non-current financial liability",
+    "amount_cr": 0.45
+   },
+   {
+    "party": "Inter-corporate loan - related parties",
+    "nature": "Unsecured borrowing fully repaid during FY2026",
+    "amount_cr": 2.7
+   },
+   {
+    "party": "Loan to JV & related party",
+    "nature": "Interest income",
+    "amount_cr": 2.6
+   },
+   {
+    "party": "Ilex Developers & Resorts Limited",
+    "nature": "Management fees income, reimbursement of staff deputation expenses, laundry service expense, loan recovered, interest earned/recovered",
+    "amount_cr": 0
+   },
+   {
+    "party": "Plaza Hotels Private Limited",
+    "nature": "Royalty expense for leasehold land, loan recovered/repaid, interest provided/recovered/paid/earned, amount paid against trade payables",
+    "amount_cr": 6.02
+   },
+   {
+    "party": "Vishal Amusements Limited",
+    "nature": "Amount paid during the year",
+    "amount_cr": 0
+   },
+   {
+    "party": "Talent Hotels Private Limited",
+    "nature": "Interest provided/paid, loan repaid",
+    "amount_cr": 0.34
+   },
+   {
+    "party": "Greenboom Developers and Resort Limited",
+    "nature": "Amount paid during the year",
+    "amount_cr": 0
+   },
+   {
+    "party": "Dr. Vithal V. Kamat",
+    "nature": "Royalty expenses, remuneration paid, amount paid against outstanding dues",
+    "amount_cr": 1.1
+   },
+   {
+    "party": "Mr. Vishal V. Kamat",
+    "nature": "Remuneration paid",
+    "amount_cr": 1.06
+   },
+   {
+    "party": "Mr. Ramnath Sarang",
+    "nature": "Directors sitting fees",
+    "amount_cr": 0.02
+   },
+   {
+    "party": "Mrs. Harinder Pal Kaur",
+    "nature": "Directors sitting fees",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Mr. Sanjeev B. Rajgarhia",
+    "nature": "Directors sitting fees",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Mrs. Vidita Kamat",
+    "nature": "Directors sitting fees",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Mr. Ajit Anant Naik",
+    "nature": "Directors sitting fees",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Mr. Tej Mayur Contractor",
+    "nature": "Directors sitting fees",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Mr. Vilas Ramchandra Koranne",
+    "nature": "Directors sitting fees",
+    "amount_cr": 0.02
+   },
+   {
+    "party": "Kamat Hotels (India) Limited - Employees gratuity trust",
+    "nature": "Contribution to post employment benefit plan",
+    "amount_cr": 0.67
+   }
+  ],
+  "borrowings": [
+   {
+    "lender_or_type": "Long term borrowings (Standalone)",
+    "amount_cr": 86.5451,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Long term borrowings (Consolidated)",
+    "amount_cr": 106.735,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Total Debt",
+    "amount_cr": 110.8,
+    "note": "Reduced from INR 127.6 Cr in FY25, continuing deleveraging journey"
+   },
+   {
+    "lender_or_type": "Term loans",
+    "amount_cr": 86.5451,
+    "note": "Non-current borrowings as at 31st March, 2026; term loans applied for the purpose for which they were obtained"
+   },
+   {
+    "lender_or_type": "Lease liabilities",
+    "amount_cr": 56.9602,
+    "note": "Non-current lease liabilities Rs. 5,346.91 lakhs and current lease liabilities Rs. 349.11 lakhs as at 31st March, 2026"
+   },
+   {
+    "lender_or_type": "Long-term borrowings",
+    "amount_cr": null,
+    "note": "Proceeds from long-term borrowings in FY2025: Rs 102.0681 crore; Repayment of non-convertible debentures / long-term borrowings in FY2026: Rs 17.6888 crore, in FY2025: Rs 174.2284 crore"
+   },
+   {
+    "lender_or_type": "Non-convertible debentures",
+    "amount_cr": null,
+    "note": "Repayment of non-convertible debentures / long-term borrowings in FY2026: Rs 17.6888 crore, in FY2025: Rs 174.2284 crore"
+   },
+   {
+    "lender_or_type": "Lease liabilities",
+    "amount_cr": null,
+    "note": "Payment of lease liabilities inclusive of initial direct cost in FY2026: Rs 7.0954 crore, in FY2025: Rs 2.404 crore"
+   },
+   {
+    "lender_or_type": "Axis Finance Limited - Term loan",
+    "amount_cr": 86.5451,
+    "note": "Sanctioned Rs. 19,425 lakhs; secured by mortgage on The Orchid Mumbai and KHIL House, negative lien on Lotus Eco Beach Resort Goa, hypothecation of cashflows and movable assets, pledge of shares, corporate and personal guarantees; interest at AFL RR less 5.4% spread (10.75% p.a.); repayment schedule through FY2035-36"
+   },
+   {
+    "lender_or_type": "Inter-corporate loan - related parties",
+    "amount_cr": 0,
+    "note": "Rs. 216.58 lakhs fully repaid during current year"
+   },
+   {
+    "lender_or_type": "Non-current financial liabilities: Borrowings",
+    "amount_cr": 86.5451,
+    "note": "As at 31st March, 2026"
+   },
+   {
+    "lender_or_type": "Non-current financial liabilities: Borrowings",
+    "amount_cr": 104.2339,
+    "note": "As at 31st March, 2025"
+   },
+   {
+    "lender_or_type": "Floating rate borrowings",
+    "amount_cr": 86.5451,
+    "note": "As at 31st March, 2026 - entire borrowings at floating rate"
+   },
+   {
+    "lender_or_type": "Floating rate borrowings",
+    "amount_cr": 102.0681,
+    "note": "As at 31st March, 2025"
+   },
+   {
+    "lender_or_type": "Axis Finance Limited",
+    "amount_cr": 86.83,
+    "note": "Term loan sanctioned Rs 194.25 cr; secured by mortgage of The Orchid Mumbai, KHIL House, negative lien on Orchid Passaros Goa, hypothecation of cashflows/movable assets, pledge of corporate guarantor shares, corporate/personal guarantees; interest at AFL RR less 5.4% spread (10.75% p.a.); repayment schedule from FY2026 to FY2036"
+   },
+   {
+    "lender_or_type": "Kotak Mahindra Prime Limited",
+    "amount_cr": null,
+    "note": "Vehicle loan for subsidiary ILEX; hypothecation of vehicle; monthly instalments at 9.88% till 5th April 2027"
+   },
+   {
+    "lender_or_type": "Inter-corporate loan (MPPL)",
+    "amount_cr": 19.87,
+    "note": "Rs 1,986.71 lakhs; payable on availability of funds; interest waived till financial position improves"
+   },
+   {
+    "lender_or_type": "Inter-corporate loan (EHHPL)",
+    "amount_cr": 3.77,
+    "note": "Repayable based on funds available but not later than 10 years from FY2019-20; interest @9% p.a."
+   },
+   {
+    "lender_or_type": "Inter-corporate loan - related parties",
+    "amount_cr": 0.0,
+    "note": "Rs 216.58 lakhs fully repaid during FY2026"
+   },
+   {
+    "lender_or_type": "Total borrowings",
+    "amount_cr": 110.76,
+    "note": "As at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Floating rate borrowings",
+    "amount_cr": 86.55,
+    "note": "As at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Non-current borrowings",
+    "amount_cr": 106.74,
+    "note": "As at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Current borrowings",
+    "amount_cr": 4.02,
+    "note": "As at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Lease liabilities",
+    "amount_cr": 122.43,
+    "note": "As at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Book overdraft",
+    "amount_cr": 0.22,
+    "note": "As at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Term loans secured against current assets",
+    "amount_cr": null,
+    "note": "Group not required to file quarterly returns or statement of current assets."
+   }
+  ],
+  "litigation": [
+   "Scheme of Arrangement (Merger by Absorption) between Savarwadi Rubber Agro Private Limited (SRAPL), Treeo Resorts Private Limited (TRPL) and Kamat Hotels (India) Limited (KHIL) was approved by the Board on May 23, 2024, received NOC from BSE and NSE, but was formally withdrawn on November 08, 2025 due to prolonged delays and non-attainment of effectiveness; NCLT application not yet made.",
+   "No application pending under Insolvency and Bankruptcy Code, 2016 as on date of report",
+   "Enforcement Directorate (ED) investigation; Rs. 1,567.00 lakhs deposited in Prothonotary Account per interim order dated 28th June 2023 of the Hon'ble Bombay High Court; Rs. 500.00 lakhs provision recognised as exceptional expense in earlier years; Rs. 500.00 lakhs deposited with ED per PMLA Court order dated 09th January 2025; Rs. 1,773.52 lakhs received from Prothonotary Account on 29th April 2025 including interest of Rs. 206.52 lakhs; Rs. 165.31 lakhs and Rs. 41.21 lakhs recognised as exceptional income in years ended 31st March 2025 and 31st March 2026 respectively; no further communication from ED as at date of financial statements.",
+   "Pending litigations disclosed in standalone financial statements (Refer note no. 14.1 and 45.1)",
+   "Service Tax disputes: Rs. 77.54 lakhs (FY 2014-15) at Customs, Excise and Service Tax Appellate Tribunal; Rs. 28.98 lakhs (FY 2015-16), Rs. 30.40 lakhs (FY 2016-17), Rs. 3.41 lakhs (FY 2017-18) at Deputy Commissioner Service Tax",
+   "Income Tax disputes: Rs. 642.96 lakhs (FY 2017-18) at Income Tax Appellate Tribunal (Appeals); Rs. 1,671.66 lakhs (FY 2022-23) at Commissioner of Income Tax (Appeals)",
+   "Net of amount paid under protest of Rs. 954.09 lakhs",
+   "Deposit under protest with Prothonotary and Senior Master, Bombay High Court (Rs 1,232.31 lakhs as at 31st March 2025)",
+   "Legal proceedings against party for incomplete project with counter claim for compensation and interest",
+   "Litigation with Enforcement Directorate (ED) - provision for disputed claims",
+   "Legal proceedings for recovery of capital advance of Rs. 129 lakhs paid in 2007-08, settled during year with receipt of Rs. 255.06 lakhs",
+   "ED investigation and PMLA Court proceedings",
+   "Dispute over lease rent levied by Director of Sports for OHPPL (arbitration appointed by Bombay High Court)",
+   "Lease renewal for Lotus Resort - Konark with Government of Odisha",
+   "Contingencies/claims/litigations against the Group and JV (outcome not predictable with accuracy)",
+   "Legal proceedings initiated against a public trust for non-fulfilment of obligations on a proposed hospitality project in Mumbai; counter claim made by the other party for compensation and interest.",
+   "Deposit under protest with Prothonotary & Senior Master, Bombay High Court (refer note no. 59).",
+   "Arbitration proceedings with Director of Sports, Pune over lease premium, bank guarantee, property tax",
+   "Municipal Appeal filed against Pune Municipal Corporation for property tax revision",
+   "Litigation with Enforcement Directorate (provision for contingencies made)",
+   "Legal proceedings for recovery of capital advance of Rs 129 lakhs (settled during FY2026 for Rs 255.06 lakhs)",
+   "Enforcement Directorate (ED) investigation - Holding Company deposited Rs. 1,567.00 lakhs in Prothonotary Account per interim order dated 28th June 2023 of Hon'ble Bombay High Court",
+   "PMLA court order dated 9th January 2025 allowing Company to withdraw deposited amount and deposit Rs. 500.00 lakhs with ED",
+   "Holding Company received funds from Prothonotary Account on 29th April 2025 amounting to Rs. 1,773.52 lakhs (including interest of Rs. 206.52 lakhs)",
+   "Holding Company deposited demand draft dated 16th June 2025 of Rs. 500.00 lakhs with ED on 18th June 2025",
+   "Dispute regarding Bandra Kurla Project (refer note no. 15.1)",
+   "GST matter under dispute - favorable order received dated 6th April 2026 subsequent to reporting date",
+   "No proceedings initiated or pending for holding benami property under Benami Transactions (Prohibition) Act, 1988.",
+   "No transactions with companies struck off under Companies Act.",
+   "No scheme of arrangements entered under sections 230-237 of Companies Act, 2013.",
+   "No undisclosed income surrendered or disclosed during tax assessments."
+  ],
+  "risks": [
+   "No risk threatening the existence of the Company was identified during the year",
+   "Inflationary pressures and cost volatility from rising input costs (energy, manpower, construction materials)",
+   "Geopolitical and external shocks impacting travel sentiment and demand",
+   "Operational and execution bottlenecks (skilled manpower availability, project execution timelines, supply chain inefficiencies)",
+   "Regulatory and cybersecurity risks (increasing compliance requirements, dependence on digital platforms)",
+   "Potential cost pressures from inflation in key inputs such as energy, manpower, and real estate",
+   "External factors such as geopolitical developments impacting travel sentiment and demand",
+   "Middle East Conflict and Energy Price Shocks: Firmer crude prices and disrupted international flight connectivity weighing on travel demand and input costs.",
+   "End of the Monetary Easing Cycle: Inflation projected to rise toward 4.6-4.7% in FY2027, raising financing costs and pressuring discretionary travel spending.",
+   "Concentration on Domestic Demand: Domestic travel contributing nearly 88% of India's tourism spending, exposing sector to slowdown in domestic consumption.",
+   "Seasonal and Event-Based Dependence: Hotel demand highly seasonal and dependent on festivals, weddings, MICE, and corporate conferences.",
+   "High Fixed Operating Cost Base: Significant fixed expenses that cannot be easily scaled down during low-occupancy periods, amplified under asset-light model with rising mix of leased properties.",
+   "Lease Renewal and Expiry Risk: Non-renewal or unfavourable lease terms for growing portfolio of leased properties and management contracts.",
+   "Service Consistency Across Locations: Difficulty maintaining uniform service standards with expansion into Tier II and Tier III markets under asset-light model.",
+   "Renovation and Refurbishment Capex: Large operators stepping up renovation spending, pressuring near-term margins.",
+   "Supply Additions in Premium Segment: New inventory in metros likely to moderate pricing power and RevPAR growth from FY2027.",
+   "Complex Multi-Jurisdictional Regulation: Compliance with central, state, and municipal regulations on health, safety, taxation, environment, and licensing.",
+   "Sustainability and ESG Compliance: Rising pressure for environmentally responsible practices requiring meaningful investment.",
+   "Cybersecurity and Data Privacy: Financial, reputational, and regulatory consequences of data breach under Digital Personal Data Protection Act.",
+   "Disruption from Agentic AI in Booking: Rapid adoption of AI-powered itinerary planning reshaping hotel discovery.",
+   "Overdependence on Digital Aggregators: Reliance on third-party OTAs eroding margins through commission costs.",
+   "Climate Volatility and Localised Disruptions: Properties in weather-exposed regions face increasing risks from extreme weather events.",
+   "Sustainability Expectations from Stakeholders: Inadequate environmental management can lead to reputational damage and loss of business.",
+   "Lease for Lotus Resort - Konark expired in February 2024; extended only up to September 2026; further extension uncertain.",
+   "Enforcement Directorate (ED) investigation; Rs. 1,567.00 lakhs deposited in Prothonotary Account per interim order dated 28th June 2023; Rs. 500.00 lakhs provision recognised as exceptional expense in earlier years; Rs. 500.00 lakhs deposited with ED per PMLA Court order dated 09th January 2025; Rs. 1,773.52 lakhs received from Prothonotary Account on 29th April 2025 including interest of Rs. 206.52 lakhs; Rs. 165.31 lakhs and Rs. 41.21 lakhs recognised as exceptional income in years ended 31st March 2025 and 31st March 2026 respectively; no further communication from ED as at date of financial statements.",
+   "Material uncertainty related to events or conditions that may cast significant doubt on the Company's ability to continue as a going concern",
+   "Pending litigations impacting financial position",
+   "Unpaid statutory dues including provident fund, employees' state insurance, and income tax",
+   "Disputed statutory dues under Finance Act, 1994 (Service Tax) and Income-tax Act, 1961",
+   "Estimates and underlying assumptions are reviewed on an ongoing basis. Revisions to accounting estimates are recognised in the period in which the estimates are revised and future periods are affected.",
+   "Key assumptions concerning the future and other key sources of estimation uncertainty at the reporting date that have a significant risk of causing a material adjustment to the carrying amounts of assets and liabilities within the next financial year.",
+   "Property, plant & equipment, investment property and intangible assets represent a significant proportion of the asset base of the Company. The Company has estimated the useful life, residual value and method of depreciation / amortization based on its internal technical assessment.",
+   "The impairment provisions for standalone financial assets are based on assumptions about risk of default and expected loss rates. The Company uses judgement in making these assumptions and selecting the inputs to the impairment calculation based on industry practice, Company's past history and existing market conditions as well as forward-looking estimates at the end of each reporting period.",
+   "Management judgement is required for estimating the possible outflow of resources, if any, in respect of contingencies / claim / litigations against the Company as it is not possible to predict the outcome of pending matters with accuracy.",
+   "Provision for tax liabilities requires judgements on the interpretation of tax legislation, developments in case law and potential outcomes of tax audits and appeals which may be subject to significant uncertainty.",
+   "The cost of the defined benefit gratuity plan / other long-term benefits and the present value of the gratuity obligation / other long-term benefits are determined using actuarial valuations. An actuarial valuation involves making various assumptions that may differ from actual developments in the future. These include the determination of the discount rate, future salary increases and mortality rates. Due to the complexities involved in the valuation and its long-term nature, a defined benefit obligation / other long-term benefits are highly sensitive to changes in these assumptions.",
+   "The Company estimates the fair value of points awarded under the loyalty program based on past experience of use of points by customers and expected usage in future.",
+   "In the opinion of the management, investments/ advances in subsidiaries are considered long term and strategic in nature and in view of future business growth / asset base, the value of long term investments and loan & advances given are considered good except in case of a subsidiary and joint venture, considering adverse factors which have severely affected its financial position and expansion plans, on a consideration of prudence, provision has been made for impairment of investment/ advances.",
+   "The carrying amounts of assets are reviewed at each balance sheet date for any indication of impairment based on internal / external factors. An impairment loss is recognized wherever the carrying amount of an asset exceeds its recoverable amount.",
+   "Adverse financial position of subsidiaries leading to impairment of investments and loans",
+   "Interest waiver on loans to subsidiary Mahodadhi Palace Private Limited since 28th February 2017 due to adverse financial position",
+   "Impairment provisions on investments in subsidiaries and joint ventures",
+   "Doubtful loans and advances to related parties and subsidiaries",
+   "Legal disputes including deposit under protest with Bombay High Court",
+   "Legal proceedings against a party for incomplete project with counter claim for compensation and interest",
+   "Litigation with Enforcement Directorate (ED) - provision for disputed claims",
+   "Retrospective disallowance of Input Tax Credit on civil construction work per Finance Bill 2025 amendments",
+   "Labour Code changes notified November 2025 impacting gratuity and leave benefits",
+   "Significant credit risk in trade receivables (Rs. 121.33 lakhs impairment as at March 2026)",
+   "Material uncertainty related to going concern for subsidiaries OHPPL and MPPL",
+   "Credit risk from counterparty failure to repay or service debt",
+   "Liquidity risk - risk that the Company cannot meet its financial obligations",
+   "Interest rate risk - exposure to floating rate borrowings",
+   "Lease renewal uncertainty for Lotus Resort - Konark (extended only up to September 2026)",
+   "Dispute over lease rent levied by Director of Sports for OHPPL (liability of Rs. 2,185.04 lakhs)",
+   "ED investigation and PMLA Court proceedings with deposits and withdrawals",
+   "Estimation uncertainty in loyalty points redemption",
+   "Trade receivables impairment using simplified ECL approach",
+   "Investment impairment in joint ventures",
+   "Non-financial asset impairment assessment",
+   "Contingencies/litigations outcome uncertainty",
+   "Income tax provision uncertainty due to legislation interpretation and audits",
+   "Business combination fair value estimation judgments",
+   "Corporate guarantee obligations",
+   "Going concern assessment",
+   "Legal proceedings initiated against a public trust for non-fulfilment of obligations on a proposed hospitality project in Mumbai; counter claim made by the other party for compensation and interest.",
+   "Retrospective disallowance of Input Tax Credit (ITC) on civil construction work pursuant to amendments under the Finance Bill 2025, reversing the 'Safari Retreats' judgment.",
+   "Dispute over lease rent with Director of Sports, Pune (arbitration ongoing)",
+   "Property tax disputes with Pune Municipal Corporation (pending appeals)",
+   "Litigation with Enforcement Directorate (provision for contingencies)",
+   "Interest/penalty on lease disputes to be accounted upon resolution",
+   "COVID-19 force majeure waiver application pending with authorities",
+   "Low probability of taxable profits in subsidiaries OHPPL, EHHPL, CHPL leading to unrecognized deferred tax assets",
+   "Labour Code changes with financial impact presented as exceptional items",
+   "Liquidity risk - risk that the Group cannot meet its financial obligations",
+   "Market risk - though Group does not deal in foreign currency or interest bearing securities",
+   "Contingent liabilities including disputed tax demands and claims",
+   "Enforcement Directorate investigation and related legal proceedings",
+   "Lease extension uncertainty for Lotus Resort\u2013Konark unit",
+   "Interest rate risk: defined benefit obligation calculated using discount rate based on government bonds; if bond yields fall, obligation tends to increase.",
+   "Salary inflation risk: higher than expected salary increases will increase defined benefit obligation.",
+   "Demographic risk: variability of results due to unsystematic nature of decrements including mortality, withdrawal, disability, and retirement."
   ],
   "capex_plans": [
    {
-    "item": "Cascade work - The Orchid Mumbai",
+    "item": "The Orchid Nashik under Management Agreement with 57 keys",
+    "amount_cr": null,
+    "timeline": "Signed during FY2026"
+   },
+   {
+    "item": "The Orchid Panchgani under Lease Agreement with 70 keys (47 guest rooms + 23 luxury tent accommodation)",
+    "amount_cr": null,
+    "timeline": "Inaugurated during FY2026"
+   },
+   {
+    "item": "The Orchid Rishikesh under Management Agreement with 44 keys",
+    "amount_cr": null,
+    "timeline": "Signed during FY2026"
+   },
+   {
+    "item": "The Orchid Rishivan under Revenue Sharing Model with 54 keys",
+    "amount_cr": null,
+    "timeline": "Inaugurated during FY2026"
+   },
+   {
+    "item": "Cascade Work - The Orchid Mumbai",
     "amount_cr": 1.1309,
-    "timeline": "As at 31st March 2026"
+    "timeline": "As at 31st March 2026, CWIP balance Rs 113.09 lakhs"
    },
    {
-    "item": "Lifts & Elevators - Orchid Pune",
-    "amount_cr": 1.283,
-    "timeline": "As at 31st March 2026"
-   },
-   {
-    "item": "Room renovation work at Mahodadhi Puri",
-    "amount_cr": 0.9596,
-    "timeline": "As at 31st March 2026"
-   },
-   {
-    "item": "Stamp duty & brokerage - Corporate office (upcoming projects)",
+    "item": "Stamp duty and brokerage - Corporate office (upcoming projects)",
     "amount_cr": 0.5981,
-    "timeline": "As at 31st March 2026"
+    "timeline": "As at 31st March 2026, CWIP balance Rs 59.81 lakhs"
    },
    {
-    "item": "Stamp duty & registration - Orchid Dehradun",
+    "item": "Stamp duty and registration - Orchid Dehradun",
     "amount_cr": 0.3651,
-    "timeline": "As at 31st March 2026"
+    "timeline": "As at 31st March 2026, CWIP balance Rs 36.51 lakhs"
    },
    {
     "item": "Architectural fees - Lotus Konark",
     "amount_cr": 0.1401,
-    "timeline": "As at 31st March 2026"
+    "timeline": "As at 31st March 2026, CWIP balance Rs 14.01 lakhs"
    },
    {
     "item": "Architectural fees - Mahodadhi Puri",
     "amount_cr": 0.0446,
-    "timeline": "As at 31st March 2026"
+    "timeline": "As at 31st March 2026, CWIP balance Rs 4.46 lakhs"
+   },
+   {
+    "item": "Lifts and elevators - The Orchid Mumbai",
+    "amount_cr": 0.0169,
+    "timeline": "As at 31st March 2026, CWIP balance Rs 1.69 lakhs"
+   },
+   {
+    "item": "Vendor on Boarding Link Module - Corporate office",
+    "amount_cr": 0.01,
+    "timeline": "As at 31st March 2026, CWIP balance Rs 1.00 lakhs"
+   },
+   {
+    "item": "Cascade work - The Orchid Mumbai",
+    "amount_cr": 1.13,
+    "timeline": "As at 31st March, 2026"
+   },
+   {
+    "item": "Lifts & Elevators - Orchid Pune",
+    "amount_cr": 1.28,
+    "timeline": "As at 31st March, 2026"
+   },
+   {
+    "item": "Room renovation work at Mahodadhi Puri",
+    "amount_cr": 0.96,
+    "timeline": "As at 31st March, 2026"
+   },
+   {
+    "item": "Stamp duty & brokerage - Corporate office (upcoming projects)",
+    "amount_cr": 0.6,
+    "timeline": "As at 31st March, 2026"
+   },
+   {
+    "item": "Stamp duty & registration - Orchid Dehradun",
+    "amount_cr": 0.37,
+    "timeline": "As at 31st March, 2026"
+   },
+   {
+    "item": "Architectural fees - Lotus Konark",
+    "amount_cr": 0.14,
+    "timeline": "As at 31st March, 2026"
+   },
+   {
+    "item": "Architectural fees - Mahodadhi Puri",
+    "amount_cr": 0.04,
+    "timeline": "As at 31st March, 2026"
    },
    {
     "item": "Lifts & elevators - The Orchid Mumbai",
-    "amount_cr": 0.0169,
-    "timeline": "As at 31st March 2026"
+    "amount_cr": 0.02,
+    "timeline": "As at 31st March, 2026"
    },
    {
     "item": "Vendor on Boarding link Module - Corporate Office",
     "amount_cr": 0.01,
-    "timeline": "As at 31st March 2026"
+    "timeline": "As at 31st March, 2026"
+   }
+  ],
+  "contingent_liabilities": [
+   {
+    "nature": "Disputed Service Tax demands under Finance Act, 1994 for FY 2014-15 to 2017-18",
+    "amount_cr": 1.4033
    },
    {
-    "item": "Estimated amount of capital commitments to be executed on capital accounts and not provided for",
-    "amount_cr": 1.1533,
-    "timeline": "As at 31st March, 2026"
+    "nature": "Disputed Income Tax demands under Income-tax Act, 1961 for FY 2017-18 and 2022-23",
+    "amount_cr": 23.1462
+   },
+   {
+    "nature": "Deposit under protest with Prothonotary and Senior Master, Bombay High Court",
+    "amount_cr": 12.3231
+   },
+   {
+    "nature": "Legal proceedings for incomplete project - expenditure written off in earlier years, provision made for deposit paid, counter claim for compensation and interest",
+    "amount_cr": null
+   },
+   {
+    "nature": "Litigation with Enforcement Directorate (ED) - provision for disputed claims",
+    "amount_cr": null
+   },
+   {
+    "nature": "Dispute over lease rent levied by Director of Sports for OHPPL",
+    "amount_cr": 21.8504
+   },
+   {
+    "nature": "ED investigation and PMLA Court proceedings",
+    "amount_cr": 15.67
+   },
+   {
+    "nature": "Legal proceedings with a public trust over a proposed hospitality project in Mumbai; counter claim for compensation and interest.",
+    "amount_cr": null
+   },
+   {
+    "nature": "Deposit under protest with Prothonotary & Senior Master, Bombay High Court (refer note no. 59).",
+    "amount_cr": 12.32
+   },
+   {
+    "nature": "Dispute over lease rent levied by Director of Sports, Pune (arbitration ongoing)",
+    "amount_cr": 21.85
+   },
+   {
+    "nature": "Property tax disputes with Pune Municipal Corporation (pending appeals)",
+    "amount_cr": null
+   },
+   {
+    "nature": "Litigation with Enforcement Directorate (provision for contingencies)",
+    "amount_cr": 2.0
+   },
+   {
+    "nature": "Interest/penalty on lease disputes to be accounted upon resolution",
+    "amount_cr": null
+   },
+   {
+    "nature": "Disputed indirect tax demands (including amount paid under protest of Rs. 4.82 lakhs)",
+    "amount_cr": 2.08
+   },
+   {
+    "nature": "Disputed direct tax demands",
+    "amount_cr": 23.15
+   },
+   {
+    "nature": "Claims against the group not acknowledged as debts (including employee claims)",
+    "amount_cr": 0.71
+   },
+   {
+    "nature": "Disputed claim of additional premium by the Director of Sports (Government of Maharashtra)",
+    "amount_cr": 2.25
+   },
+   {
+    "nature": "Open import license",
+    "amount_cr": 0.64
+   },
+   {
+    "nature": "Corporate guarantee issued by the group to secure bank guarantee obtained by the group",
+    "amount_cr": 0.23
+   },
+   {
+    "nature": "Corporate guarantee given jointly with other fellow subsidiaries and group entities to Axis Finance Limited for credit facility availed by Holding company (company's share not quantifiable) - Gross",
+    "amount_cr": 134.0
+   },
+   {
+    "nature": "Corporate guarantee given jointly with other fellow subsidiaries and group entities to Axis Finance Limited for credit facility availed by Holding company (company's share not quantifiable) - Outstanding amount",
+    "amount_cr": 102.07
    }
   ]
  }

@@ -6,15 +6,16 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 844373,
  "chunks": 22,
- "chunks_ok": 19,
+ "chunks_ok": 21,
+ "reread": 1,
  "facts": {
   "business": {
-   "description": "Popular Vehicles and Services Ltd operates an integrated mobility ecosystem across passenger vehicles, commercial vehicles, luxury vehicles, and electric vehicles, combining vehicle sales, after-sales service, spare parts distribution, and allied solutions. The company has ~500 touchpoints across 7 states with 11,096 employees and represents 6 OEMs.",
+   "description": "Popular Vehicles and Services Ltd operates an integrated mobility ecosystem combining vehicle sales, after-sales service, spare parts distribution, and allied solutions across passenger vehicles, commercial vehicles, luxury vehicles, and electric mobility. As part of the Kuttukaran Group, the company represents leading automotive brands through a network of ~500 touchpoints across seven states with over 11,000 employees.",
    "products": [
     {
-     "name": "Passenger Vehicles (Maruti Suzuki Arena/Nexa, Honda, Audi, Jaguar Land Rover)",
+     "name": "Passenger Vehicles (Maruti Suzuki Arena/Nexa, Honda, Audi, JLR/Land Rover)",
      "share_of_revenue_pct": null,
-     "note": "Includes Maruti Suzuki, Honda, Audi, JLR dealerships"
+     "note": "Includes Maruti Suzuki, Honda, Audi, Jaguar Land Rover dealerships"
     },
     {
      "name": "Commercial Vehicles (Tata Motors CV, BharatBenz)",
@@ -24,22 +25,27 @@
     {
      "name": "Electric Vehicles (Ather Energy 2W, Piaggio 3W)",
      "share_of_revenue_pct": null,
-     "note": "Ather across Kerala, Tamil Nadu, Karnataka, Maharashtra; Piaggio 3W EV in Kerala (divested)"
+     "note": "Ather Energy 2W in Kerala, Tamil Nadu, Karnataka, Maharashtra; Piaggio 3W EV in Kerala"
     },
     {
      "name": "Spare Parts Distribution (Multi-OEM including Maruti Suzuki, Tata Motors, Ashok Leyland, BKT Tyres)",
      "share_of_revenue_pct": null,
-     "note": "Through Popular Auto Dealers Pvt Ltd across Kerala and Karnataka"
+     "note": "Through Popular Auto Dealers Pvt Ltd across Kerala and select Karnataka regions"
     },
     {
-     "name": "Aftermarket E-commerce (yanik.in)",
+     "name": "After-sales Service & Collision Repair",
+     "share_of_revenue_pct": null,
+     "note": "171 service centres across network"
+    },
+    {
+     "name": "Pre-owned Vehicles (True Value, Marqland/Ecomarq)",
+     "share_of_revenue_pct": null,
+     "note": "Maruti Suzuki True Value outlets; JLR pre-owned via Marqland"
+    },
+    {
+     "name": "Digital Aftermarket Marketplace (yanik.in)",
      "share_of_revenue_pct": null,
      "note": "Online marketplace for automotive spare parts and accessories via Zparex Digisolutions"
-    },
-    {
-     "name": "Pre-owned Vehicles (True Value, Marqland for JLR)",
-     "share_of_revenue_pct": null,
-     "note": "Maruti Suzuki True Value outlets; JLR pre-owned via Popular Autoworks"
     },
     {
      "name": "Passenger Vehicles",
@@ -69,7 +75,7 @@
     {
      "name": "Spare Parts & Accessories Distribution",
      "share_of_revenue_pct": null,
-     "note": "Includes BKT tyres distribution in Kerala and Karnataka; Zparex Digisolutions e-commerce platform"
+     "note": "Includes BKT tyres distribution in Kerala and Karnataka; Zparex online spares platform"
     },
     {
      "name": "Driving Schools",
@@ -102,44 +108,59 @@
      "note": "NIC Code 45300"
     },
     {
-     "name": "Automobile sales and services",
+     "name": "Automobile sales and servicing",
      "share_of_revenue_pct": null,
-     "note": "Authorized dealer for a leading automobile brand; vehicles manufactured in green manufacturing facilities by OEMs"
+     "note": "Authorized dealer for leading automobile brands; vehicles manufactured in green manufacturing facilities by OEMs"
     },
     {
-     "name": "Maruti Suzuki dealership",
+     "name": "New Vehicle Sales (PV, Luxury PV, CV, EV)",
      "share_of_revenue_pct": null,
-     "note": ""
+     "note": "Revenue segments: PV (Excl. Luxury) \u20b92,948.2 Cr, Luxury PV \u20b9543.9 Cr, Commercial Vehicles \u20b92,477.4 Cr, EV + Spare Parts \u20b9411.6 Cr"
     },
     {
-     "name": "Audi dealership",
+     "name": "Pre-Owned Vehicle Sales",
+     "share_of_revenue_pct": null,
+     "note": "Revenue \u20b9359 Cr in FY26"
+    },
+    {
+     "name": "Spare Parts and EV Distribution",
+     "share_of_revenue_pct": null,
+     "note": "Spares Revenue \u20b9267 Cr in FY26 (~4.2% of total revenue)"
+    },
+    {
+     "name": "Maruti Suzuki vehicles",
+     "share_of_revenue_pct": null,
+     "note": "Core dealership business"
+    },
+    {
+     "name": "Audi luxury vehicles",
      "share_of_revenue_pct": null,
      "note": "Added from Q4 FY26 in Telangana & AP via Imperion Cars"
     },
     {
-     "name": "JLR dealership",
+     "name": "JLR vehicles",
      "share_of_revenue_pct": null,
      "note": "Steady additions"
     },
     {
-     "name": "Ather 2W EV dealership",
+     "name": "Ather 2W EVs",
      "share_of_revenue_pct": null,
      "note": "6 new touchpoints in FY26"
     },
     {
-     "name": "BharatBenz CV dealership",
+     "name": "BharatBenz commercial vehicles",
      "share_of_revenue_pct": null,
      "note": "In Punjab; 4 Tata South Zonal awards; CV revenue +32%"
     },
     {
-     "name": "BKT tyre distributorship",
+     "name": "BKT tyres",
      "share_of_revenue_pct": null,
-     "note": ""
+     "note": "Distributorship"
     },
     {
      "name": "ZPAREX digital parts platform",
      "share_of_revenue_pct": null,
-     "note": ""
+     "note": "Aftermarket distribution"
     },
     {
      "name": "Automobiles (Maruti Suzuki vehicles)",
@@ -184,40 +205,45 @@
     {
      "name": "Commission, discount and incentive income",
      "share_of_revenue_pct": null,
-     "note": "Recognised when services are rendered and as per commission agreements/schemes by manufacturer"
-    },
-    {
-     "name": "Sale of vehicles",
-     "share_of_revenue_pct": null,
-     "note": ""
-    },
-    {
-     "name": "Passenger cars (excluding luxury vehicles)",
-     "share_of_revenue_pct": 46.2,
-     "note": "Revenue: Rs 29,482.46 million in FY2026"
-    },
-    {
-     "name": "Luxury vehicles",
-     "share_of_revenue_pct": 8.5,
-     "note": "Revenue: Rs 5,439.10 million in FY2026"
-    },
-    {
-     "name": "Others (spares parts retail, electric two/three-wheelers)",
-     "share_of_revenue_pct": 6.5,
-     "note": "Revenue: Rs 4,115.66 million in FY2026"
+     "note": "Recognised when services are rendered and as per scheme/arrangement provided by manufacturer"
     },
     {
      "name": "Sale of new vehicles",
      "share_of_revenue_pct": null,
-     "note": ""
+     "note": "Revenue: Rs 19,131.59 million (FY26), Rs 16,938.58 million (FY25)"
     },
     {
-     "name": "Sale of spares and accessories",
+     "name": "Sale of spare parts and accessories",
      "share_of_revenue_pct": null,
-     "note": ""
+     "note": "Revenue: Rs 2,939.65 million (FY26), Rs 2,815.26 million (FY25)"
+    },
+    {
+     "name": "Sale of pre-owned vehicles",
+     "share_of_revenue_pct": null,
+     "note": "Revenue: Rs 3,092.85 million (FY26), Rs 2,945.79 million (FY25)"
     },
     {
      "name": "Sale of services",
+     "share_of_revenue_pct": null,
+     "note": "Revenue: Rs 2,202.44 million (FY26), Rs 2,067.04 million (FY25)"
+    },
+    {
+     "name": "Passenger cars (excluding luxury vehicles)",
+     "share_of_revenue_pct": 46.2,
+     "note": "Revenue of Rs 29,482.46 million in FY2026"
+    },
+    {
+     "name": "Luxury vehicles",
+     "share_of_revenue_pct": 8.5,
+     "note": "Revenue of Rs 5,439.10 million in FY2026"
+    },
+    {
+     "name": "Others (spares parts retail sales other than through respective business segments and sale of electric vehicles - two-wheelers and three-wheelers)",
+     "share_of_revenue_pct": 6.5,
+     "note": "Revenue of Rs 4,115.66 million in FY2026"
+    },
+    {
+     "name": "Sale of spares and accessories",
      "share_of_revenue_pct": null,
      "note": ""
     }
@@ -225,13 +251,13 @@
    "customers": [
     "Individual vehicle buyers",
     "Fleet operators",
-    "Dealers, service centres, workshops (for spare parts distribution)",
-    "Corporate/institutional buyers",
+    "Commercial transport operators",
+    "Dealers, workshops, service centres (for spare parts distribution)",
+    "Electric vehicle owners",
     "Commercial fleet operators",
-    "Electric vehicle adopters",
+    "Two-wheeler EV customers",
     "Pre-owned vehicle buyers",
-    "Vehicle service and repair customers",
-    "Spare parts and accessories buyers",
+    "After-sales service customers",
     "New Vehicle Buyers",
     "Periodic Maintenance Customers",
     "Vehicle Repair Services Customers",
@@ -240,9 +266,10 @@
     "Insurance Renewals Customers",
     "Retail customers",
     "Corporate clients",
+    "Retail customers across Kerala, Tamil Nadu, Karnataka, Maharashtra, Telangana, Andhra Pradesh, and Punjab",
     "Automobile retail customers",
     "Fleet operators (CV segment)",
-    "Aftermarket service customers"
+    "Aftermarket parts buyers"
    ],
    "geographies": [
     {
@@ -278,11 +305,7 @@
      "share_pct": 53
     },
     {
-     "name": "Kerala and Karnataka",
-     "share_pct": null
-    },
-    {
-     "name": "National (4 States)",
+     "name": "National (India)",
      "share_pct": 100
     },
     {
@@ -300,52 +323,56 @@
     "Commercial vehicle retail",
     "Luxury vehicle retail",
     "Electric mobility (2W/3W)",
-    "Automotive aftermarket/spare parts",
+    "Automotive aftermarket spare parts",
+    "Vehicle servicing & collision repair",
     "Pre-owned vehicle retail",
-    "Vehicle servicing and maintenance",
     "Electric two-wheeler retail",
     "Automotive after-sales service",
     "Spare parts distribution",
-    "Pre-owned vehicle market",
-    "automobile retail",
-    "automobile servicing",
-    "digital marketing",
-    "e-commerce",
-    "automotive retail",
+    "Automotive retail",
     "After-sales service",
     "Pre-owned vehicles",
     "Driving training",
     "Insurance services",
-    "Passenger vehicles (mass & luxury)",
+    "Automobile retail",
+    "Financial and insurance products",
+    "Passenger vehicles",
+    "Luxury vehicles",
     "Commercial vehicles",
-    "Electric vehicles (2W & 4W)",
-    "Aftermarket parts & tyres",
-    "Vehicle service & repair"
+    "Electric vehicles (2W and 4W)",
+    "Aftermarket parts and tyres"
    ],
    "brands_or_certifications": [
-    "Maruti Suzuki (Arena, Nexa, True Value, Driving Schools)",
+    "Maruti Suzuki (Arena/Nexa/True Value/Driving Schools)",
     "Tata Motors Commercial Vehicles",
     "Honda Cars",
-    "Jaguar Land Rover",
+    "Jaguar Land Rover (Land Rover)",
     "BharatBenz",
     "Audi",
     "Ather Energy",
     "Piaggio (3W EV)",
     "BKT Tyres",
-    "yanik.in (e-commerce platform)",
+    "yanik.in (digital marketplace)",
     "Maruti Suzuki (Arena, Nexa, True Value, Commercial, Driving Schools)",
+    "Jaguar Land Rover",
     "Ather",
-    "Zparex Digisolutions",
     "Maruti Suzuki",
-    "Balkrishna Industries Limited (BKT)",
     "ISO 9001",
     "IATF 16949",
     "ISO 14001",
     "ISO 45001",
     "SA 8000",
+    "Maruti Suzuki India (MSIL)",
+    "Jaguar Land Rover (JLR)",
+    "Audi India (via Imperion Cars)",
+    "Tata Motors (via PMMIL)",
+    "Daimler India Commercial Vehicles (BharatBenz)",
+    "Balkrishna Industries (BKT)",
     "JLR",
     "Tata Commercial Vehicles",
+    "BKT",
     "ZPAREX",
+    "Maruti Suzuki dealer",
     "Maruti Suzuki India Limited dealership",
     "Bharat Benz Trucks dealership",
     "Audi India dealership"
@@ -356,7 +383,7 @@
    ],
    "plants": [
     {
-     "location": "Showrooms and service centers constructed on land taken under long term lease",
+     "location": "Various locations (showrooms and service centers constructed on land taken under long term lease)",
      "capacity": ""
     }
    ]
@@ -367,7 +394,7 @@
     "period": "FY27"
    },
    {
-    "statement": "Strategy for FY27 rests on five priorities: integrating recent acquisitions, deepening non-Kerala presence, increasing contribution from services/spares/premium mobility, reducing Net Debt/EBITDA from 3.1x through stronger cash generation and capital discipline, and improving operating leverage from service network investments",
+    "statement": "Strategy for FY27 rests on five priorities: integrating recent acquisitions, deepening non-Kerala presence, increasing contribution from services/spares/premium mobility, reducing Net Debt/EBITDA from 3.1x through stronger cash generation and capital discipline, and converting FY26 scale into sustainable profitable growth",
     "period": "FY27"
    },
    {
@@ -375,71 +402,83 @@
     "period": "FY27 onwards"
    },
    {
-    "statement": "Zparex Digisolutions online spares platform positioned to enhance margins and expand reach within spare parts distribution business, likely to complement existing distribution operations and support sustained profitability improvement.",
-    "period": "Medium to long term"
+    "statement": "Zparex online spares platform positioned to enhance margins and expand reach within spare parts distribution business, likely to complement existing distribution operations and support sustained profitability improvement.",
+    "period": "Medium-term"
    },
    {
-    "statement": "EV two-wheeler penetration expected to rise (McKinsey: 60-70% of new two-wheeler sales by 2030); early entry in high-potential urban centres positions company for expanding addressable opportunity and diversifying revenue mix toward future-ready mobility formats.",
-    "period": "Medium to long term"
+    "statement": "EV two-wheeler penetration expected to reach 60-70% of new two-wheeler sales by 2030 (per McKinsey), supporting continued Ather network expansion.",
+    "period": "By 2030"
    },
    {
-    "statement": "BKT distributorship in Kerala and Karnataka expected to drive operating leverage, optimise capital deployment and accelerate market penetration in non-OHT tyre segment, creating less cyclical revenue stream than vehicle sales.",
-    "period": "Medium to long term"
+    "statement": "BKT distribution arrangement expected to drive operating leverage, optimize capital deployment and accelerate market penetration in non-OHT tyre segment.",
+    "period": "Medium- to long-term"
    },
    {
-    "statement": "Return metrics (ROCE, ROE) and leverage ratios (Net Debt/EBITDA, Debt/Equity) expected to improve as integration completes and operating leverage builds.",
-    "period": "FY27 onwards"
+    "statement": "Actively expanding the company's physical presence across various regions and initiating operations in new markets, including setting up dealerships in high-potential areas, tailoring offerings to local preferences, and strengthening distribution and service networks.",
+    "period": "Ongoing"
    },
    {
-    "statement": "CSR initiative 'SurakshitMarg' was launched with an aim to foster a culture of responsible road behavior in school students and will continue until 2028.",
-    "period": "until 2028"
+    "statement": "Develop and promote the sale of electric vehicles (EVs) and invest in emission control technologies.",
+    "period": "Ongoing"
    },
    {
-    "statement": "Actively expanding the company's physical presence across various urban and rural regions and initiating operations in new markets, including setting up dealerships in high-potential areas, tailoring offerings to local preferences, and strengthening distribution and service networks.",
-    "period": "ongoing"
+    "statement": "Invest in renewable energy sources for dealership operations and promote EVs, including installation of rooftop solar for branches.",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "Expand the EV product range and provide incentives for EV purchases.",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "Launch of a digital enablement program, including awareness sessions and workshops to improve digital literacy and embed digital thinking and practices.",
+    "period": "Ongoing"
    },
    {
     "statement": "The company may consider adopting globally recognized certifications and standards, depending on regulatory requirements and strategic alignment.",
     "period": "Going forward"
    },
    {
-    "statement": "74.72% of dealers expect FY27 growth in the 3\u20137% consensus range; RBI FY27 GDP forecast 6.6% with domestic demand, PLI incentives, and GST benefits expected to sustain momentum",
+    "statement": "FY27 expected to benefit from continued geographic diversification, luxury portfolio strengthening (Audi full year contribution), commercial vehicle expansion, EV ecosystem development, service business reinforcement, aftermarket & distribution growth, portfolio rationalisation benefits, operational excellence, balance sheet discipline, and OEM relationship deepening.",
     "period": "FY27"
    },
    {
-    "statement": "April 2026 dealer growth expectation: 50.56% expect growth, 40.15% flat, 9.29% decline",
+    "statement": "74.72% of dealers expect FY27 growth in the 3\u20137% consensus range, underscoring that current uncertainty is viewed as transitional rather than structural.",
+    "period": "FY27"
+   },
+   {
+    "statement": "RBI's FY27 GDP forecast is 6.6% \u2014 domestic demand, PLI incentives, and GST benefits are expected to sustain momentum.",
+    "period": "FY27"
+   },
+   {
+    "statement": "April 2026 Growth Expectation (Dealers): 50.56% expect growth, 40.15% flat, 9.29% decline.",
     "period": "April 2026"
    },
    {
-    "statement": "Q1 FY27 (Apr\u2013Jun 2026) growth expectation: 49.81% of dealers expect growth",
+    "statement": "Apr\u2013Jun 2026 (Q1 FY27) Growth Expectation: 49.81% of dealers expect growth.",
     "period": "Q1 FY27"
    },
    {
-    "statement": "Dealer liquidity April 2026: Good 51.30%, Neutral 40.15%, Bad 8.55%",
+    "statement": "Dealer Liquidity (April 2026): Good 51.30%, Neutral 40.15%, Bad 8.55%.",
     "period": "April 2026"
    },
    {
-    "statement": "Dealer sentiment April 2026: Neutral 54.65%, Good 36.06%, Bad 9.29%",
+    "statement": "Dealer Sentiment (April 2026): Neutral 54.65%, Good 36.06%, Bad 9.29%.",
     "period": "April 2026"
    },
    {
-    "statement": "Financing conditions: 72.5% report no change \u2014 stable, no broad-based tightening",
+    "statement": "Financing Conditions: 72.5% report no change \u2014 stable, no broad-based tightening.",
     "period": "April 2026"
    },
    {
-    "statement": "West Asia supply disruption: 53.2% dealers report some form of supply/dispatch disruption",
+    "statement": "West Asia Supply Disruption: 53.2% dealers report some form of supply/dispatch disruption.",
     "period": "April 2026"
    },
    {
-    "statement": "Key FY27 headwinds per dealer survey: Economic slowdown (40.5%), OEM supply risk (30.5%), Fuel prices (14.9%)",
+    "statement": "Key FY27 Headwinds (Dealer Survey): Economic slowdown (40.5%), OEM supply risk (30.5%), Fuel prices (14.9%).",
     "period": "FY27"
    },
    {
-    "statement": "56.9% of dealers report accelerating customer interest in EV and CNG options",
-    "period": "FY27"
-   },
-   {
-    "statement": "Strategic priorities FY27: Scale Audi volumes, explore further luxury brand additions, target high-ASP premiumisation; Deepen Ather network, evaluate 4W EV OEM partnerships, e-Vitara readiness; Reduce Kerala revenue to below 50%, target double-digit growth from new geographies; Leverage India infrastructure push, grow MCV/HCV fleet business, expand BharatBenz network; Grow BKT coverage in KL, KA, improve service ASP, scale ZPAREX digital parts platform; Further deleverage, reduce Debt/EBITDA, improve interest coverage, target ~5% EBITDA margin; Target double-digit service volume growth, expand geographic service footprint; EBITDA margin expected to normalise toward ~5% as scale builds and integration costs reduce",
+    "statement": "EV/CNG Interest Acceleration: 56.9% of dealers report accelerating customer interest in EV and CNG options.",
     "period": "FY27"
    }
   ],
@@ -447,64 +486,78 @@
    "OEM concentration risk",
    "Evolving customer preferences",
    "Cybersecurity risks",
-   "Enterprise risk management needs constant vigilance",
-   "Ind AS acquisition accounting and integration costs affecting reported profitability in first year post-acquisition",
-   "Integration costs and Ind AS accounting effects from recent acquisitions (Punjab, Telangana, Andhra Pradesh) weighing on near-term profitability",
-   "Higher borrowings for acquisitions increasing Net Debt/EBITDA to 3.1x and Debt/Equity to 1.1x",
-   "One-off cess provision impacting FY26 profitability",
-   "Cyber incident at one OEM partner temporarily affecting luxury volumes",
-   "Supply constraints in Kerala moderating passenger vehicle revenue growth",
+   "Integration risk from acquired businesses (Globe, RKS Motors, Olympus Motors)",
+   "Ind AS acquisition accounting impacts on reported earnings",
+   "Working capital and inventory management challenges",
+   "Dependence on GST policy changes (GST 2.0 impact)",
+   "Rural/urban demand fluctuations",
+   "Cyber incident at one OEM partner temporarily affected luxury volumes",
+   "Integration costs and Ind AS accounting effects from acquisitions weighing on near-term profitability",
+   "Higher borrowings for acquisitions increased Net Debt/EBITDA to 3.1x from 2.2x",
    "Dependence on OEM partnerships for dealership authorizations",
-   "Cyclical nature of vehicle sales vs. more resilient after-sales revenue",
-   "Execution risk in scaling new geographies (Punjab, Telangana, Andhra Pradesh, Maharashtra, Karnataka)",
-   "Technology disruption in automotive retail (EV transition, digital platforms)",
-   "Regulatory changes (GST 2.0, emissions norms) affecting affordability and demand",
+   "Lower margins and foreseeable challenges to long-term viability in divested businesses (Honda, Piaggio)",
+   "Supply constraints in Kerala moderated passenger vehicle revenue growth",
+   "Softer service volumes in some areas offset by higher-margin collision/repair work",
    "The Company has in place a mechanism to identify, access, monitor and mitigate various risks to key business objectives. Major risks identified by the business and functions are systematically addressed through mitigating actions on a continuous basis.",
    "Increasing regulatory pressure on vehicle emissions",
    "Regulatory requirements for proper disposal of automotive waste",
    "Ensuring fair labour practices and inclusivity",
-   "Regulatory and community pressure to manage water resources sustainably",
    "Potential disruption to supply chain and operations due to climate events",
-   "Underutilization of digital tools and platforms and lack of awareness of digital tools among teams",
+   "Regulatory and community pressure to manage water resources sustainably",
+   "Underutilization of digital tools and lack of awareness of digital tools among teams",
    "Increasing digitisation leading to higher exposure to data breaches and regulatory risks",
    "High dependence on OEM policies, pricing, and supply chain disruptions",
    "Regulatory and reputational risk from mis-selling or lack of pricing transparency",
    "Regulatory non-compliance leading to fines/penalties",
-   "Environmental violations (ETP non-operation, waste disposal, wastewater discharge)",
-   "Tax compliance issues (GST, transit documents, ITC, RCM)",
-   "Labor law violations (provident fund delays)",
+   "Environmental violations (ETP operation, waste disposal, wastewater discharge)",
+   "Tax compliance issues (GST, transit documents, RCM, ITC)",
+   "Labor law compliance (provident fund contributions)",
    "Workplace safety incidents",
-   "Human rights complaints (sexual harassment)",
-   "Economic slowdown (40.5% dealers)",
-   "OEM supply risk (30.5% dealers)",
-   "Fuel prices (14.9% dealers)",
-   "West Asia supply disruption (53.2% dealers report disruption)",
+   "Human rights violations (sexual harassment, discrimination)",
+   "Elevated debt from expansion & acquisitions: Higher interest burden; elevated Debt/EBITDA",
+   "IndAS acquisition adjustments: Impacted reported profitability in FY26; one-time in nature",
+   "MSIL supply constraints in Kerala: PV (excl. luxury) volume pressure in Q4 FY26",
+   "Service segment volume decline: Mid-single digit decline in FY26 service volumes",
+   "West Asia geopolitical conflict: CV supply disruptions; fuel price volatility; freight rate impact",
+   "Kerala geographic concentration: Exposure to region-specific macro and political risks",
+   "OEM alliancing risk: Risk of missing OEM targets; high MSIL dependence",
+   "EV disruption: Shift in customer preferences; new entrant competition",
+   "Cybersecurity: Data theft; business disruption (as seen at JLR OEM)",
+   "Economic slowdown (40.5% of dealers)",
+   "OEM supply risk (30.5% of dealers)",
+   "Fuel prices (14.9% of dealers)",
+   "West Asia supply disruption (53.2% dealers report some form of supply/dispatch disruption)",
    "financial risks",
    "operational risks",
    "sectoral risks",
    "sustainability risks (particularly ESG related risks)",
    "information risks",
    "cyber security risks",
-   "GST input credit on compensation cess of \u20b961.58 million fully provided for due to subsumation of compensation cess w.e.f 22 September 2025",
-   "Goodwill impairment risk due to complexity and significant judgement in estimating recoverable amount of CGU (Keracon Equipment Private Limited)",
-   "Audit trail (edit log) feature not enabled at database layer for general ledger accounting software of Holding Company",
-   "Audit trail (edit log) feature not enabled for payroll accounting software of Holding Company and one subsidiary",
-   "Audit trail (edit log) feature not preserved for previous years as per statutory requirements for one subsidiary (general ledger and payroll) and another subsidiary (books of accounts)",
+   "GST input credit on compensation cess amounting to \u20b961.58 million fully provided for due to subsumation of compensation cess with effect from 22 September 2025",
+   "The Company did not meet the minimum required current ratio (at 31 March 2026: 0.80) and DSCR ratio (at 31 March 2026: 0.67) for a secured bank loan of Rs 482.35 million.",
+   "Exposure to credit and currency risks related to trade receivables.",
+   "Exposure to interest rate and liquidity risks related to borrowings.",
+   "Exposure to currency and liquidity risks related to trade payables and other financial liabilities.",
+   "Goodwill impairment risk due to complexity and significant judgement in determining assumptions for recoverable amount estimation",
+   "Audit trail (edit log) feature not enabled at database layer for general ledger accounting software in Holding Company",
+   "Audit trail (edit log) feature not enabled for payroll accounting software in Holding Company and one subsidiary",
+   "Audit trail (edit log) feature not preserved for previous years as per statutory requirements in one subsidiary for general ledger and payroll, and another subsidiary for books of accounts",
    "Back-up of books of account and other relevant books and papers in electronic mode for the Holding Company not kept on servers physically located in India on a daily basis during 01 April 2025 till 02 December 2025",
+   "Unfavourable remarks/qualifications in CARO reports of subsidiaries: Zparex Digisolutions Private Limited (Clause xvii), Imperion Cars Private Limited (Clause xvii), Kuttukaran Cars Private Limited (Clauses ix(d), xi(a), xvii)",
    "Credit risk on trade receivables",
    "Impairment risk on goodwill and non-financial assets",
-   "Tax disputes with amounts paid under protest",
-   "Supplier finance arrangements creating liquidity risk concentration",
-   "Covenant breach on secured bank loan: current ratio 0.80 vs required 1.0, DSCR 0.67 vs required 1.2 as at 31 March 2026",
-   "High borrowings increase: total borrowings rose to Rs 6,960.70 million from Rs 4,231.45 million",
-   "Loss before tax of Rs 133.00 million in FY2026",
-   "Unabsorbed business losses carried forward: Rs 213.23 million deferred tax asset",
-   "Contingent liabilities including GST matters Rs 182.40 million, customer claims Rs 75.13 million",
+   "Tax disputes (amounts paid under protest)",
+   "Foreign exchange rate changes",
+   "Supplier finance arrangements liquidity risk",
+   "Covenant breach risk: Parent Company did not meet minimum required current ratio (0.80 vs required 1) and DSCR (0.67 vs required 1.2) as at 31 March 2026, though bank indicated not planning to recall term loan",
+   "Credit risk, liquidity risk, and market risk per financial risk management framework",
+   "Interest rate risk and liquidity risk exposure on borrowings",
+   "Currency and liquidity risk related to trade payables and other financial liabilities",
    "Credit risk from trade receivables and other financial assets",
    "Liquidity risk in meeting financial liabilities",
    "Market risk from interest rate changes on variable rate borrowings",
    "Foreign currency risk (though no material foreign currency transactions)",
-   "Regulatory risk from new Labour Codes notified November 21, 2025"
+   "Regulatory risk from Labour Codes notified November 2025"
   ],
   "subsidiaries": [
    {
@@ -520,32 +573,32 @@
    {
     "name": "Popular Autoworks Private Limited",
     "holding_pct": 100,
-    "business": "Land Rover dealership (Marqland) in Bengaluru, Mangaluru, Nagpur"
+    "business": "Land Rover dealership (Marqland) in Bengaluru, Mangaluru, Nagpur with 3S facilities"
    },
    {
     "name": "Popular Auto Dealers Private Limited",
     "holding_pct": 100,
-    "business": "Multi-OEM spare parts distribution (Maruti Suzuki, Tata Motors, Ashok Leyland, BKT Tyres) across Kerala and Karnataka"
+    "business": "Multi-OEM spare parts distribution (Maruti Suzuki, Tata Motors, Ashok Leyland) and BKT Tyres distributorship in Kerala and select Karnataka regions"
    },
    {
     "name": "Kuttukaran Cars Private Limited",
     "holding_pct": 100,
-    "business": "Ather Energy electric two-wheeler dealership (Ecomarq) across Kerala, Tamil Nadu, Karnataka, Maharashtra"
+    "business": "Ather Energy electric 2W dealership (Ecomarq) with 18 experience centres/service facilities across Kerala, Tamil Nadu, Karnataka, Maharashtra"
    },
    {
     "name": "Zparex Digisolutions Private Limited",
     "holding_pct": 100,
-    "business": "E-commerce marketplace for automotive spare parts and accessories (yanik.in); held via Popular Mega Motors"
+    "business": "Digital automotive aftermarket strategy via yanik.in online marketplace for spare parts/accessories; held via Popular Mega Motors"
    },
    {
     "name": "Imperion Cars Private Limited",
     "holding_pct": 100,
-    "business": "Audi dealership in Hyderabad, Visakhapatnam, Vijayawada; held via Popular Mega Motors"
+    "business": "Audi dealership in Hyderabad, Visakhapatnam, Vijayawada (2 sales showrooms, 3 service facilities); held via Popular Mega Motors"
    },
    {
     "name": "Prabal Motors Private Limited",
     "holding_pct": 70.46,
-    "business": "BharatBenz dealerships across Tamil Nadu, Maharashtra, Punjab; held 70.46% by Keracon Equipments and 29.54% by PVSL"
+    "business": "BharatBenz dealerships across Tamil Nadu, Maharashtra, Punjab under Prabal Trucking banner; held 70.46% by Keracon Equipments and 29.54% by PVSL"
    },
    {
     "name": "Vision Motors Private Limited",
@@ -558,59 +611,44 @@
     "business": "Piaggio 3W EV dealership in Kerala (divested during FY26)"
    },
    {
-    "name": "Kuttukaran Cars Private Limited",
-    "holding_pct": 100,
-    "business": "Ather EV dealership operations (Maharashtra, Karnataka); Zparex Digisolutions e-commerce platform"
-   },
-   {
     "name": "Popular Auto Dealers Private Limited",
     "holding_pct": 100,
-    "business": "BKT tyre distribution (Kerala, Karnataka); formerly JCB India Limited distributor (closed)"
+    "business": "Authorised distributor for JCB India Limited (closed); BKT tyres distribution in Kerala & Karnataka; Honda dealership operated under Vision Motors (divested August 2025)"
+   },
+   {
+    "name": "Kuttukaran Cars Private Limited",
+    "holding_pct": 100,
+    "business": "Ather 3S facilities in Maharashtra, Karnataka; Piaggio three-wheeler business under Kuttukaran Green (divested August 2025)"
    },
    {
     "name": "Prabal Motors Private Limited",
     "holding_pct": 100,
-    "business": "Tata Motors Commercial Vehicles dealership; BharatBenz dealership in Punjab (acquired from Globe CV)"
+    "business": "Tata Motors Commercial Vehicles; BharatBenz dealership in Punjab (acquired from Globe CV)"
    },
    {
     "name": "Imperion Cars Private Limited",
     "holding_pct": 100,
-    "business": "Audi dealership operations in Telangana and Andhra Pradesh"
+    "business": "Audi dealership operations in Telangana & Andhra Pradesh (acquired Olympus Motors operations)"
    },
    {
-    "name": "Vision Motors",
+    "name": "Vision Motors Private Limited",
     "holding_pct": null,
-    "business": "Honda dealership (divested August 2025)"
+    "business": "Honda dealership business (divested August 2025)"
    },
    {
-    "name": "Kuttukaran Green",
+    "name": "Kuttukaran Green Private Limited",
     "holding_pct": null,
-    "business": "Piaggio three-wheeler dealership (divested August 2025)"
+    "business": "Piaggio three-wheeler EV business (divested August 2025)"
    },
    {
-    "name": "Popular Mega Motors",
+    "name": "Popular Mega Motors Private Limited",
     "holding_pct": null,
-    "business": "Tata Motors Commercial Vehicles dealership (won 4 South Zonal awards in FY26)"
-   },
-   {
-    "name": "Olympus Motors",
-    "holding_pct": null,
-    "business": "Audi dealership business acquired in Telangana and Andhra Pradesh (operations commenced January 2026)"
-   },
-   {
-    "name": "R.K.S. Motor Private Limited",
-    "holding_pct": null,
-    "business": "Maruti Suzuki dealership in Telangana (acquired via slump sale effective October 15, 2025)"
-   },
-   {
-    "name": "Globe CV Private Limited",
-    "holding_pct": null,
-    "business": "Former BharatBenz dealer in Punjab (business transferred to Prabal Motors)"
+    "business": "Tata Motors Commercial Vehicles (won 4 awards at Tata Motors South Zonal Meeting Q4 FY26)"
    },
    {
     "name": "Popular Mega Motors (India) Private Limited",
     "holding_pct": 100,
-    "business": "Automobile dealership and related services; identified as Material Subsidiary"
+    "business": "Automobile dealership and related services; identified as material subsidiary"
    },
    {
     "name": "Popular Autoworks Private Limited",
@@ -620,7 +658,7 @@
    {
     "name": "Popular Auto Dealers Private Limited",
     "holding_pct": 100,
-    "business": "Wholly owned subsidiary; authorized distributor of Balkrishna Industries Limited (BKT) in Kerala and Karnataka"
+    "business": "Wholly owned subsidiary; appointed as authorized distributor of Balkrishna Industries Limited (BKT) in Kerala and Karnataka"
    },
    {
     "name": "Kuttukaran Cars Private Limited",
@@ -630,12 +668,12 @@
    {
     "name": "Keracon Equipments Private Limited",
     "holding_pct": 100,
-    "business": "Wholly owned subsidiary"
+    "business": "Wholly owned subsidiary; holds 70.46% in Prabal Motors Private Limited"
    },
    {
     "name": "Prabal Motors Private Limited",
     "holding_pct": 29.54,
-    "business": "Subsidiary (70.46% held by Keracon Equipments Private Limited); identified as Material Subsidiary"
+    "business": "Subsidiary (70.46% held by Keracon Equipments Private Limited); identified as material subsidiary"
    },
    {
     "name": "Zparex Digisolutions Private Limited",
@@ -645,27 +683,27 @@
    {
     "name": "Imperion Cars Private Limited",
     "holding_pct": 100,
-    "business": "Step-down wholly owned subsidiary through Popular Mega Motors (India) Private Limited; trading, distribution, servicing and maintenance of automobiles and parts, online e-commerce platforms and digital marketplaces"
+    "business": "Step-down wholly owned subsidiary through Popular Mega Motors (India) Private Limited; incorporated 28th November 2025 for trading, distribution, servicing and maintenance of automobiles and parts, and operating online e-commerce platforms and digital marketplaces"
    },
    {
     "name": "Popular Mega Motors (India) Private Limited",
     "holding_pct": 100,
-    "business": "Automotive sales and services"
+    "business": "Automotive dealership"
    },
    {
     "name": "Popular Autoworks Private Limited",
     "holding_pct": 100,
-    "business": "Automotive sales and services"
+    "business": "Automotive services"
    },
    {
     "name": "Popular Auto Dealers Private Limited",
     "holding_pct": 100,
-    "business": "Automotive sales and services"
+    "business": "Automotive dealership"
    },
    {
     "name": "Kuttukaran Cars Private Limited",
     "holding_pct": 100,
-    "business": "Automotive sales and services"
+    "business": "Automotive dealership"
    },
    {
     "name": "Keracon Equipments Private Limited",
@@ -675,7 +713,7 @@
    {
     "name": "Prabal Motors Private Limited",
     "holding_pct": 100,
-    "business": "Automotive sales and services"
+    "business": "Automotive dealership"
    },
    {
     "name": "Zparex Digisolutions Private Limited",
@@ -685,52 +723,37 @@
    {
     "name": "Imperion Cars Private Limited",
     "holding_pct": 100,
-    "business": "Automotive sales and services"
+    "business": "Automotive dealership"
    },
    {
     "name": "Popular Mega Motors (India) Private Limited",
     "holding_pct": 100,
-    "business": "Wholly owned subsidiary; operates as Maruti Suzuki dealer; holds step-down subsidiaries Zparex Digisolutions Private Limited and Imperion Cars Private Limited"
-   },
-   {
-    "name": "Kuttukaran Cars Private Limited",
-    "holding_pct": 100,
-    "business": "Wholly owned subsidiary; received inter-corporate loan of \u20b94.50 crore"
+    "business": "Wholly owned subsidiary; holds step-down subsidiaries Zparex Digisolutions Private Limited and Imperion Cars Private Limited"
    },
    {
     "name": "Popular Auto Dealers Private Limited",
     "holding_pct": 100,
-    "business": "Wholly owned subsidiary; received inter-corporate loan of \u20b93.50 crore"
+    "business": "Wholly owned subsidiary"
    },
    {
     "name": "Keracon Equipments Private Limited",
     "holding_pct": 100,
-    "business": "Wholly owned subsidiary; holds step-down subsidiary Prabal Motors Private Limited"
+    "business": "Wholly owned subsidiary; holds Prabal Motors Private Limited"
    },
    {
     "name": "Prabal Motors Private Limited",
     "holding_pct": null,
-    "business": "Step-down subsidiary (deemed public company); operates as Maruti Suzuki dealer; acquired undertaking of Globe CV Private Limited (BharatBenz dealer) in Punjab"
-   },
-   {
-    "name": "Vision Motors Private Limited",
-    "holding_pct": 0,
-    "business": "Former step-down wholly owned subsidiary (held through Popular Mega Motors); disinvested for \u20b968 crore to Automart Services Private Limited"
-   },
-   {
-    "name": "Kuttukaran Green Private Limited",
-    "holding_pct": 0,
-    "business": "Former wholly owned subsidiary; disinvested for \u20b92 crore to Automart Services Private Limited"
+    "business": "Step-down subsidiary (subsidiary of Keracon Equipments Private Limited); Maruti Suzuki dealer in Punjab"
    },
    {
     "name": "Zparex Digisolutions Private Limited",
-    "holding_pct": null,
-    "business": "Step-down subsidiary incorporated through Popular Mega Motors (India) Private Limited"
+    "holding_pct": 100,
+    "business": "Step-down subsidiary (held through Popular Mega Motors (India) Private Limited); incorporated during the year"
    },
    {
     "name": "Imperion Cars Private Limited",
-    "holding_pct": null,
-    "business": "Step-down subsidiary incorporated through Popular Mega Motors (India) Private Limited"
+    "holding_pct": 100,
+    "business": "Step-down subsidiary (held through Popular Mega Motors (India) Private Limited); incorporated during the year"
    },
    {
     "name": "Popular Mega Motors (India) Private Limited",
@@ -773,6 +796,11 @@
     "business": "Step down Subsidiary (incorporated 28 November 2025 under Popular Mega Motors (India) Private Limited)"
    },
    {
+    "name": "PMMIL (Tata Motors subsidiary)",
+    "holding_pct": null,
+    "business": "Commercial Vehicles"
+   },
+   {
     "name": "Popular Mega Motors (India) Private Limited",
     "holding_pct": null,
     "business": "Material subsidiary"
@@ -785,12 +813,12 @@
    {
     "name": "Popular Mega Motors (India) Private Limited",
     "holding_pct": null,
-    "business": "automotive dealership"
+    "business": "Automotive dealership"
    },
    {
     "name": "Prabal Motors Private Limited",
     "holding_pct": null,
-    "business": "automotive dealership"
+    "business": "Automotive dealership"
    },
    {
     "name": "Keracon Equipments Private Limited",
@@ -833,69 +861,74 @@
     "business": ""
    },
    {
+    "name": "Popular Vehicles and Services Limited",
+    "holding_pct": null,
+    "business": "The Company has given unsecured interest bearing loans to its subsidiaries."
+   },
+   {
     "name": "Keracon Equipment Private Limited",
     "holding_pct": 70,
-    "business": "Cash generating unit holding 70% stake in Prabal Motors Private Limited"
+    "business": "Holds 70% stake in Prabal Motors Private Limited; part of CGU for goodwill impairment testing"
    },
    {
     "name": "Prabal Motors Private Limited",
     "holding_pct": null,
-    "business": "Entity in which Keracon Equipment Private Limited holds 70% stake"
+    "business": "Subsidiary of Keracon Equipment Private Limited (70% held)"
    },
    {
     "name": "Zparex Digisolutions Private Limited",
     "holding_pct": null,
-    "business": "Subsidiary with unfavourable remarks in CARO report (Clause xvii)"
+    "business": "Subsidiary; CIN: U63999KA2025PTC210771"
    },
    {
     "name": "Imperion Cars Private Limited",
     "holding_pct": null,
-    "business": "Subsidiary with unfavourable remarks in CARO report (Clause xvii)"
+    "business": "Subsidiary; CIN: U45100KL2025PTC098735"
    },
    {
     "name": "Kuttukaran Cars Private Limited",
     "holding_pct": null,
-    "business": "Subsidiary with unfavourable remarks in CARO report (Clause ix (d), xi (a) and xvii)"
+    "business": "Subsidiary; CIN: U34100KL2011PTC029542"
    },
    {
     "name": "Popular Mega Motors (India) Private Limited",
     "holding_pct": 100,
-    "business": "sale and services of automobiles, sale of spare parts and accessories, finance and insurance commission"
+    "business": "Sale and services of automobiles, sale of spare parts and accessories, finance and insurance commission"
    },
    {
     "name": "Popular Auto Dealers Private Limited",
     "holding_pct": 100,
-    "business": "sale and services of automobiles, sale of spare parts and accessories, finance and insurance commission"
+    "business": "Sale and services of automobiles, sale of spare parts and accessories, finance and insurance commission"
    },
    {
     "name": "Popular Auto Works Private Limited",
     "holding_pct": 100,
-    "business": "sale and services of automobiles, sale of spare parts and accessories, finance and insurance commission"
+    "business": "Sale and services of automobiles, sale of spare parts and accessories, finance and insurance commission"
    },
    {
     "name": "Kuttukaran Cars Private Limited",
     "holding_pct": 100,
-    "business": "sale and services of automobiles, sale of spare parts and accessories, finance and insurance commission"
+    "business": "Sale and services of automobiles, sale of spare parts and accessories, finance and insurance commission"
    },
    {
     "name": "Keracon Equipments Private Limited",
     "holding_pct": 100,
-    "business": "sale and services of automobiles, sale of spare parts and accessories, finance and insurance commission"
+    "business": "Sale and services of automobiles, sale of spare parts and accessories, finance and insurance commission"
    },
    {
     "name": "Imperion Cars Private Limited",
     "holding_pct": 100,
-    "business": "sale and services of automobiles, sale of spare parts and accessories, finance and insurance commission"
+    "business": "Sale and services of automobiles, sale of spare parts and accessories, finance and insurance commission"
    },
    {
     "name": "Zparex Digisolutions Private Limited",
     "holding_pct": 100,
-    "business": "sale and services of automobiles, sale of spare parts and accessories, finance and insurance commission"
+    "business": "Sale and services of automobiles, sale of spare parts and accessories, finance and insurance commission"
    },
    {
     "name": "Prabal Motors Private Limited",
     "holding_pct": 100,
-    "business": "sale and services of automobiles, sale of spare parts and accessories, finance and insurance commission"
+    "business": "Sale and services of automobiles, sale of spare parts and accessories, finance and insurance commission"
    },
    {
     "name": "Keracon Equipments Private Limited",
@@ -903,7 +936,7 @@
     "business": "CGU containing goodwill of \u20b9103.67 million"
    },
    {
-    "name": "Kuttukarn Green Private Limited",
+    "name": "Kuttukaran Green Private Limited",
     "holding_pct": null,
     "business": ""
    },
@@ -930,7 +963,7 @@
     "note": "Net Debt to EBITDA ratio stood at 3.1x in FY26"
    },
    {
-    "lender_or_type": "Acquisition financing",
+    "lender_or_type": "Acquisition-related borrowings",
     "amount_cr": null,
     "note": "Higher borrowings taken on for acquisitions in Punjab, Telangana, Andhra Pradesh; Net Debt/EBITDA rose to 3.1x from 2.2x; Debt/Equity 1.1x"
    },
@@ -940,24 +973,14 @@
     "note": "Credit Ratings for outstanding Debt Instruments/facilities amounting to \u20b96,430 Millions"
    },
    {
-    "lender_or_type": "Banks/NBFCs",
-    "amount_cr": null,
-    "note": "Caters to the financial assistance for the growth and diversification of the company"
+    "lender_or_type": "Net Debt",
+    "amount_cr": 623,
+    "note": "FY26 Net Debt; Net Debt/EBITDA 3.1x"
    },
    {
     "lender_or_type": "Total Bank Loan Facilities Rated",
     "amount_cr": 643,
-    "note": "Long Term Rating CRISIL A/Stable; Short Term Rating CRISIL A1"
-   },
-   {
-    "lender_or_type": "Banks/Financial Institutions (Working Capital)",
-    "amount_cr": null,
-    "note": "Sanctioned working capital limits in excess of five crore rupees on the basis of security of current assets; quarterly returns filed are in agreement with books of account."
-   },
-   {
-    "lender_or_type": "Term Loans",
-    "amount_cr": null,
-    "note": "Term loans were applied for the purpose for which they were obtained; no funds raised on short-term basis used for long-term purposes."
+    "note": "Rated by CRISIL Ratings Ltd"
    },
    {
     "lender_or_type": "Non-current borrowings",
@@ -980,79 +1003,114 @@
     "note": "As at 31 March 2026"
    },
    {
+    "lender_or_type": "Secured term loans from banks",
+    "amount_cr": 31.2,
+    "note": "Primary security - Hypothecation of all tangible fixed assets acquired out of the term loan; Collateral security - EM of 86.96 cents of land along with 50602 sq. ft building. Tenure: 60 months. Interest rate: 7.25% to 8.25% p.a."
+   },
+   {
+    "lender_or_type": "Secured vehicle loans from financial institutions",
+    "amount_cr": 3.87,
+    "note": "Secured by hypothecation of vehicles purchased using the fund. Tenure: 24 to 36 months. Interest rate: 7.25% to 8.25% p.a."
+   },
+   {
+    "lender_or_type": "Secured short term loans from banks (including cash credit facilities)",
+    "amount_cr": 210.85,
+    "note": "Secured by exclusive charge on the stock of cars, spares, accessories and receivables and current assets. Repayable on demand. Interest rate: 7.25% to 8.25% p.a."
+   },
+   {
+    "lender_or_type": "Secured short term loans from banks (with personal guarantee)",
+    "amount_cr": 112.92,
+    "note": "Secured by exclusive charge on the stock of cars, spares, accessories and receivables and current assets and personal guarantees of John K Paul, director of the Company. Repayable on demand. Interest rate: 7.25% to 8.25% p.a."
+   },
+   {
+    "lender_or_type": "Secured short term loans from financial institutions",
+    "amount_cr": 2.74,
+    "note": "Secured by first charge on vehicles funded through this facility. Repayable on demand. Interest rate: 7.25% to 8.25% p.a."
+   },
+   {
+    "lender_or_type": "Unsecured short term loans from banks",
+    "amount_cr": 3.56,
+    "note": "Repayable on demand. Interest rate: 7.25% to 8.25% p.a."
+   },
+   {
+    "lender_or_type": "Unsecured short term loans from financial institutions",
+    "amount_cr": 10.09,
+    "note": "Repayable on demand. Interest rate: 7.25% to 8.25% p.a."
+   },
+   {
     "lender_or_type": "Non-current borrowings",
     "amount_cr": 47.524,
-    "note": "As at 31 March 2026"
+    "note": "As at 31 March 2026 (\u20b9475.24 million)"
    },
    {
     "lender_or_type": "Current borrowings",
     "amount_cr": 648.546,
-    "note": "As at 31 March 2026"
+    "note": "As at 31 March 2026 (\u20b96,485.46 million)"
    },
    {
     "lender_or_type": "Non current borrowings including current maturities",
-    "amount_cr": 7.3504,
+    "amount_cr": 73.504,
     "note": "As at 31 March 2026"
    },
    {
     "lender_or_type": "Current borrowings",
-    "amount_cr": 62.2566,
+    "amount_cr": 622.566,
     "note": "As at 31 March 2026"
    },
    {
     "lender_or_type": "Lease liabilities",
-    "amount_cr": 70.9438,
+    "amount_cr": 709.438,
     "note": "As at 31 March 2026"
    },
    {
-    "lender_or_type": "Banks - Term loans (non-current)",
+    "lender_or_type": "Banks - Term loans (Non-current, Secured)",
     "amount_cr": 43.309,
-    "note": "Secured; includes parent Rs 482.35M and subsidiaries Rs 150.87M"
+    "note": "Parent: Rs 482.35 million secured by hypothecation of tangible fixed assets and EM of land/building owned by Kuttukkaran Trading Ventures; Subsidiaries: Rs 150.87 million secured by charge over movable properties, paripassu charge on current assets, equitable mortgage of immovable properties; interest 8.50%-8.75% p.a., tenure 48-74 months"
    },
    {
-    "lender_or_type": "Financial institutions - Vehicle loans (non-current)",
+    "lender_or_type": "Financial institutions - Vehicle loans (Non-current, Secured)",
     "amount_cr": 4.215,
-    "note": "Secured; parent Rs 94.89M, subsidiaries Rs 6.93M"
+    "note": "Parent: Rs 94.89 million secured by hypothecation of vehicles; Subsidiaries: Rs 6.93 million secured by hypothecation of respective motor vehicles; interest 8.45%-8.92% p.a., tenure 24-48 months"
    },
    {
-    "lender_or_type": "Banks - Short term loans (current)",
+    "lender_or_type": "Banks - Short term loans including cash credit (Current, Secured)",
     "amount_cr": 573.447,
-    "note": "Secured; parent Rs 2,108.53M + Rs 1,129.19M, subsidiaries Rs 2,783.47M"
+    "note": "Parent: Rs 2,108.53 million (exclusive charge on stock of cars, spares, accessories, receivables, current assets) and Rs 1,129.19 million (same security plus personal guarantees of John K Paul); Subsidiaries: Rs 2,783.47 million (equitable mortgage of Kuttukaran Trading Ventures properties, directors' properties, personal guarantees of John K Paul and Francis K Paul, corporate guarantee of Popular Vehicles and Services Limited)"
    },
    {
-    "lender_or_type": "Banks - Current portion of term loan",
-    "amount_cr": 20.013,
-    "note": "Secured"
-   },
-   {
-    "lender_or_type": "Banks - Cash credit and overdraft",
-    "amount_cr": 28.672,
-    "note": "Secured"
-   },
-   {
-    "lender_or_type": "Financial institutions - Short term loans (current)",
+    "lender_or_type": "Financial institutions - Short term loans (Current, Secured)",
     "amount_cr": 2.744,
-    "note": "Secured; parent Rs 27.44M"
+    "note": "Subsidiaries: Rs 27.44 million secured by first charge on vehicles funded through this facility"
    },
    {
-    "lender_or_type": "Financial institutions - Current portion of loan",
+    "lender_or_type": "Financial institutions - Current portion of loans (Current, Secured)",
     "amount_cr": 5.967,
-    "note": "Secured; subsidiaries Rs 59.67M"
+    "note": "Subsidiaries: Rs 59.67 million secured by equitable mortgage of Kuttukaran Trading Ventures and Kuttukaran Homes LLP properties, directors' properties, personal guarantees of John K Paul, Francis K Paul, Naveen Philip, corporate guarantee of Kuttukaran Trading Ventures"
    },
    {
-    "lender_or_type": "Banks - Short term loans (unsecured)",
+    "lender_or_type": "Banks - Short term loans (Current, Unsecured)",
     "amount_cr": 3.564,
-    "note": "Unsecured; parent Rs 35.64M"
+    "note": "Parent: Rs 35.64 million"
    },
    {
-    "lender_or_type": "Financial institutions - Short term loans (unsecured)",
+    "lender_or_type": "Financial institutions - Short term loans (Current, Unsecured)",
     "amount_cr": 14.139,
-    "note": "Unsecured; parent Rs 100.93M, subsidiaries Rs 40.46M"
+    "note": "Parent: Rs 100.93 million; Subsidiaries: Rs 40.46 million with corporate guarantee of Popular Vehicles & Services Limited"
+   },
+   {
+    "lender_or_type": "Banks - Current portion of term loan (Current, Secured)",
+    "amount_cr": 20.013,
+    "note": "Parent: Rs 200.13 million"
+   },
+   {
+    "lender_or_type": "Banks - Cash credit and overdraft facilities (Current, Secured)",
+    "amount_cr": 28.672,
+    "note": "Secured by first charge on current assets excluding specific charges for inventory funding; collateral security by equitable mortgage of immovable properties of the Group"
    },
    {
     "lender_or_type": "Banks and financial institutions",
     "amount_cr": 696.07,
-    "note": "Total borrowings as at 31 March 2026: Non-current \u20b9 47.524 cr, Current \u20b9 648.546 cr"
+    "note": "Total borrowings as at 31 March 2026: \u20b9 6,960.70 million (Non-current: \u20b9 475.24 million, Current: \u20b9 6,485.46 million)"
    },
    {
     "lender_or_type": "Variable rate long term borrowings including current maturities",
@@ -1064,27 +1122,29 @@
    "name": "M/s. BSR & Associates LLP, Chartered Accountants (Firm Registration No. 116231W/W-100024)",
    "opinion": "The Statutory Auditors' Report (Standalone and Consolidated) for the financial year ending 31st March, 2026 does not contain any qualification, reservation or adverse remark.",
    "qualifications_or_emphasis": [
-    "Did not verify correctness and appropriateness of financial records and books of accounts",
-    "Compliance of financial laws like direct and indirect tax laws not reviewed",
-    "Reliance placed on management representation for industry/sector specific laws and environmental laws",
-    "The Secretarial Audit Report is neither an assurance as to the future viability of the company nor of the efficacy or effectiveness with which the management has conducted the affairs of the company.",
-    "I have not verified the correctness and appropriateness of financial records and books of Accounts of the company.",
-    "Accounting software for general ledger: audit trail (edit log) not enabled at database layer from 01 April 2025 to 02 December 2025.",
-    "Payroll accounting software: unable to comment on audit trail at database layer due to insufficient audit evidence.",
-    "Books of account backup not kept on servers physically located in India on a daily basis during 01 April 2025 to 02 December 2025.",
-    "Back-up of books of account and other relevant books and papers in electronic mode for the Holding Company has not been kept on servers physically located in India on a daily basis during 01 April 2025 till 02 December 2025",
-    "Audit trail (edit log) feature not enabled at database layer for general ledger accounting software of Holding Company",
-    "Audit trail (edit log) feature not enabled for payroll accounting software of Holding Company and one subsidiary due to absence of sufficient and appropriate audit evidence to validate configuration",
-    "Audit trail (edit log) feature not preserved for previous years as per statutory requirements for one subsidiary (general ledger and payroll) and another subsidiary (books of accounts)"
+    "Secretarial Audit Report is neither an assurance as to the future viability of the company nor of the efficacy or effectiveness with which the management has conducted the affairs of the company",
+    "Financial laws like direct and indirect tax laws and various labour laws not reviewed in this audit",
+    "The Company is not required to appoint a Company Secretary as its paid up share capital is below the threshold limit of \u20b910 Crores.",
+    "The Company has not constituted the Audit Committee and the Nomination and Remuneration Committee as it is a wholly owned subsidiary of a Public Company and is exempted under MCA Notification dated 13th July 2017.",
+    "Mr. Naveen Philip, Managing Director, was appointed to fulfil the role of the Audit Committee for the purpose of the Vigil Mechanism.",
+    "Accounting software used for general ledger: audit trail (edit log) facility was not enabled at the database layer to log any direct changes during 01 April 2025 till 02 December 2025.",
+    "Accounting software used for payroll process: unable to comment whether audit trail feature was enabled at the database layer and operated throughout the year due to absence of sufficient and appropriate audit evidence.",
+    "Back-up of books of account in electronic mode for Holding Company not kept on servers physically located in India on daily basis during 01 April 2025 to 02 December 2025",
+    "Audit trail (edit log) feature not enabled at database layer for general ledger accounting software in Holding Company",
+    "Audit trail (edit log) feature not enabled for payroll accounting software in Holding Company and one subsidiary due to absence of sufficient audit evidence to validate configuration at database layer",
+    "Audit trail (edit log) not preserved for previous years as per statutory requirements in one subsidiary for general ledger and payroll software, and another subsidiary for books of accounts",
+    "Financial statements of two erstwhile subsidiaries (total assets \u20b9NIL, revenues \u20b91,078.47 million, net cash outflows \u20b934.74 million) unaudited but not material to Group",
+    "Eight subsidiaries audited by other auditors (total assets \u20b910,692.48 million, revenues \u20b934,298.26 million, net cash inflows \u20b9134.05 million)",
+    "Unfavourable CARO remarks in three subsidiaries: Zparex Digisolutions (Clause xvii), Imperion Cars (Clause xvii), Kuttukaran Cars (Clauses ix(d), xi(a), xvii)"
    ],
    "key_audit_matters": [
-    "Valuation of Investment in subsidiaries (amounting to \u20b91,128.71 million, 7.6% of total assets) involving significant judgements on revenue growth, discount rates, and impairment testing/fair valuation.",
-    "Goodwill impairment testing for Keracon Equipment Private Limited CGU (holding 70% stake in Prabal Motors Private Limited) involving complexity and significant judgement in determining assumptions for recoverable amount estimation"
+    "Valuation of Investment in subsidiaries (amounting to \u20b9 1,128.71 million, 7.6% of total assets as on 31 March 2026) - significant judgements involved in determining key assumptions for impairment testing/fair valuation such as revenue growth, discount rates, etc.",
+    "Goodwill impairment testing for Keracon Equipment Private Limited CGU (holding 70% in Prabal Motors Private Limited) involving significant judgement in recoverable amount estimation using discounted cash flow model with key assumptions: projected margin, revenue growth rate, terminal growth rate, discount rate"
    ]
   },
   "governance": {
    "director_changes": [
-    "Mr. Francis K. Paul resigned as Whole-Time Director and from Board/committees effective 31 March 2026",
+    "Mr. Francis K. Paul resigned as Whole-Time Director effective 31 March 2026",
     "Board recommended appointment of Mr. Paul Francis Kuttukaran as Non-Executive Director subject to shareholder approval at 42nd AGM",
     "Board committees (Audit, CSR, Risk Management, Finance & Authorisation) reconstituted effective 26 May 2026 with independent directors",
     "Mr. Neeraj Jain appointed as Independent Director for five years (approved by shareholders via special resolution at AGM on 29th September 2025)",
@@ -1096,43 +1156,43 @@
     "Mr. Neeraj Jain (DIN: 00348591) appointed as Independent Director (Non-Executive) for 5 years w.e.f. 29th September 2025",
     "Mr. Murali Narayanan (DIN: 11356917) appointed as Independent Director (Non-Executive) for 5 years w.e.f. 29th December 2025",
     "Mr. John K Paul (DIN: 00016513) re-appointed as Whole Time Director for further term from 01st April 2026 to 31st March 2028",
-    "Mr. Francis K Paul (DIN: 00018825) resigned from Board w.e.f. close of business hours on 31st March 2026",
+    "Mr. Francis K Paul (DIN: 00018825) re-appointed as Director at 41st AGM held on 29th September 2025, resigned w.e.f. close of business hours on 31st March 2026",
     "Mr. Rakesh Kumar Bhutoria (DIN: 08449728), Nominee Director resigned w.e.f. 08th December 2025",
     "Mr. John K. Paul (DIN: 00016513) re-appointed as Director at 19th AGM held on 29.07.2025",
     "Mr. Kannan Veeraiyan appointed as CEO w.e.f. 10.11.2025 for tenure up to 31.03.2027",
-    "Mr. Raj Narayan (DIN: 10933543) appointed as Additional Director w.e.f. 14.03.2025; regularized as Director at AGM on 29.07.2025",
-    "Mr. George Joseph (DIN: 00253754) appointed as Independent Director on Board of Prabal Motors w.e.f. 17.01.2025",
-    "Mr. Prashant Mohan (DIN: 00016393) appointed as Independent Director on Board of Prabal Motors w.e.f. 17.01.2025",
-    "Mr. Jacob Kurian (DIN: 00213259) appointed as Independent Director on Board of Popular Mega Motors w.e.f. 16.07.2021",
-    "Ms. Surya Jacob (PAN: AKHPJ9044Q) resigned from the position of Company Secretary w.e.f. 30th August 2025. The Company is not required to appoint a Company Secretary as its paid up share capital is below the threshold limit of \u20b910 Crores.",
-    "Mr. Mathew Thomas (DIN: 08764942), Director, who retired by rotation in terms of Section 152 of the Companies Act, 2013, was re-appointed as Director at the 28th AGM held on 29.07.2025 as recommended by the Board at their meeting held on 15.05.2025.",
-    "Mr. Neeraj Jain appointed as Independent Director w.e.f. 29th September 2025",
-    "Mr. Murali Narayanan Chinnasamy appointed as Independent Director w.e.f. 29th December 2025",
-    "Mr. Rakesh Kumar Bhutoria resigned as Nominee Director w.e.f. 8th December 2025",
-    "Mr. Francis K Paul retired as Whole-time Director and resigned as Executive Director w.e.f. 31st March 2026",
-    "Mr. George Joseph appointed as Independent Director of Muthoot Finance Limited w.e.f. 1st June 2025 and Veegaland Developers Limited w.e.f. 1st October 2025, ceased as Director of Credit Access Grameen Limited w.e.f. 8th September 2025",
+    "Mr. Raj Narayan (DIN: 10933543) appointed as Additional Director w.e.f. 14.03.2025; regularized as Director at AGM held on 29.07.2025",
+    "Mr. George Joseph (DIN: 00253754) appointed as Independent Director w.e.f. 17.01.2025",
+    "Mr. Prashant Mohan (DIN: 00016393) appointed as Independent Director w.e.f. 17.01.2025",
+    "Mr. Jacob Kurian (DIN: 00213259) appointed as Independent Director on Board of Popular Mega Motors (India) Private Limited w.e.f. 16.07.2021",
+    "Ms. Surya Jacob (PAN: AKHPJ9044Q) resigned from the position of Company Secretary w.e.f. 30th August 2025.",
+    "Mr. Mathew Thomas (DIN: 08764942), Director, who retired by rotation, was re-appointed as Director at the 28th AGM held on 29.07.2025.",
+    "Mr. Neeraj Jain appointed as Independent Director at 41st AGM on 29th September 2025 for five years",
+    "Mr. Murali Narayanan Chinnasamy appointed as Independent Director via Postal Ballot on 29th December 2025 for five years",
+    "Mr. Rakesh Kumar Bhutoria resigned as Nominee Director with effect from 8th December 2025",
+    "Mr. Francis K Paul retired as Whole Time Director and resigned as Executive Director with effect from close of business hours on 31st March 2026",
+    "Mr. George Joseph appointed as Independent Director of Muthoot Finance Limited (1st June 2025) and Veegaland Developers Limited (1st October 2025); ceased as Director of Credit Access Grameen Limited (8th September 2025)",
     "Mr. Neeraj Jain appointed as Independent Director on 29th September 2025",
     "Mr. Murali Narayanan appointed as Independent Director through Postal Ballot on 29th December 2025",
     "Mr. Rakesh Kumar Bhutoria resigned from Stakeholders Relationship Committee with effect from 10th November 2025",
     "Mr. John K. Paul inducted into Stakeholders Relationship Committee on 10th November 2025",
     "Mr. Murali Narayanan inducted into Stakeholders Relationship Committee on 10th February 2026",
     "Mr. Neeraj Jain inducted as Chairman of Risk Management Committee on 10th November 2025",
-    "Ms. Preeti Reddy, Mr. Jacob Kurian, Mr. Francis K. Paul ceased as Members of Risk Management Committee on 10th November 2025",
+    "Ms. Preeti Reddy, Mr. Jacob Kurian and Mr. Francis K. Paul ceased to be Members of Risk Management Committee on 10th November 2025",
     "Mr. Murali Narayanan inducted into Risk Management Committee on 10th February 2026",
-    "Mr. John K. Paul re-appointed as Whole Time Director via postal ballot on 10th February 2026",
+    "Mr. John K. Paul re-appointed as Whole Time Director through postal ballot on 10th February 2026",
     "Mr. Francis K Paul, Whole Time Director (upto 31 March 2026)",
     "Mr. Rakesh Kumar Bhutoria, Nominee Director (upto 8 December 2025)",
     "Mr. John Verghese, Chief Financial Officer (upto 30 June 2025)",
     "Mr. Abraham Mammen, Chief Financial Officer (w.e.f 01 July 2025)",
     "Mr. Murali Narayanan, Director (w.e.f 29 December 2025)",
     "Mr. Neeraj Jain, Director (w.e.f 29 September 2025)",
-    "Appointment of Mr. Paul Francis Kuttukaran (DIN: 11727635) as Non-Executive Non Independent Director proposed at AGM",
+    "Mr. Paul Francis Kuttukaran (DIN: 11727635) appointed as Non-Executive Non Independent Director w.e.f date of AGM",
     "Mr. Francis Kuttukaran Paul stepped down from the Board with effect from 31st March, 2026",
-    "Appointment of Mr. Paul Francis Kuttukaran as Non-Executive Non-Independent Director recommended by Nomination and Remuneration Committee and approved by Board on 26th May, 2026",
-    "Re-appointment of Mr. John Kuttukaran Paul as Director, liable to retire by rotation.",
-    "Appointment of Mr. Paul Francis Kuttukaran as Director, liable to retire by rotation."
+    "Appointment of Mr. Paul Francis Kuttukaran as Non-Executive Non-Independent Director recommended by Nomination and Remuneration Committee and approved by Board on 26th May, 2026, effective from 42nd AGM",
+    "Re-appointment of Mr. John Kuttukaran Paul (DIN: 00016513) as Director, liable to retire by rotation",
+    "Appointment of Mr. Paul Francis Kuttukaran as Director, liable to retire by rotation"
    ],
-   "auditor_change": "M/s. MSKA & Associates LLP, Chartered Accountants (Firm Registration No. 105047W / W101187) recommended for appointment as Statutory Auditors for 5 years from conclusion of 42nd AGM to 47th AGM, subject to member approval",
+   "auditor_change": "M/s. BSR & Associates LLP term expires at conclusion of 42nd AGM. Board recommended appointment of M/s. MSKA & Associates LLP, Chartered Accountants (Firm Registration No. 105047W / W101187) as Statutory Auditors for 5 consecutive years from conclusion of 42nd AGM until conclusion of 47th AGM, subject to member approval.",
    "top_shareholders": [
     {
      "name": "Mr. Naveen Philip",
@@ -1163,15 +1223,15 @@
      "pct": 15.0608
     },
     {
-     "name": "Francis K Paul",
+     "name": "Francis K Paul - Promoter",
      "pct": 20.39
     },
     {
-     "name": "John K Paul",
+     "name": "John K Paul - Promoter",
      "pct": 20.39
     },
     {
-     "name": "Naveen Philip",
+     "name": "Naveen Philip - Promoter",
      "pct": 20.39
     },
     {
@@ -1202,7 +1262,7 @@
     },
     {
      "name": "John K. Paul",
-     "role": "Whole-Time Director"
+     "role": "Whole-Time Director (Maruti Suzuki dealership operations)"
     },
     {
      "name": "Francis K. Paul",
@@ -1222,7 +1282,7 @@
     },
     {
      "name": "Mr. Francis K. Paul",
-     "role": "Whole Time Director (ceased 31st March 2026)"
+     "role": "Whole Time Director"
     },
     {
      "name": "Mr. Raj Narayan",
@@ -1230,7 +1290,7 @@
     },
     {
      "name": "Mr. Abraham Mammen",
-     "role": "Group Chief Financial Officer (w.e.f. 01st July 2025)"
+     "role": "Group Chief Financial Officer"
     },
     {
      "name": "Mr. Varun T.V.",
@@ -1245,16 +1305,8 @@
      "role": "Whole Time Director"
     },
     {
-     "name": "Mr. Abraham Mammen",
-     "role": "Group Chief Financial Officer"
-    },
-    {
      "name": "Mr. Varun T.V",
      "role": "Company Secretary and Compliance Officer"
-    },
-    {
-     "name": "Mr. Sojan Chacko",
-     "role": "Internal Auditor / Group Internal Auditor"
     },
     {
      "name": "Mr. Kannan Veeraiyan",
@@ -1262,15 +1314,7 @@
     },
     {
      "name": "Mr. Sojan Chacko",
-     "role": "Head \u2013 Internal Audit / Internal Auditor (Kerala, overall oversight)"
-    },
-    {
-     "name": "M/s Kumar Jain & Associates",
-     "role": "Internal Auditors (Tamil Nadu, Karnataka, Punjab)"
-    },
-    {
-     "name": "M/s V.R. Saboo & Co.",
-     "role": "Internal Auditors (Telangana, Maharashtra)"
+     "role": "Internal Auditor (Head \u2013 Internal Audit) with overall oversight and coordination across all States"
     },
     {
      "name": "Mr. Benny K.J.",
@@ -1389,20 +1433,44 @@
      "role": "Company Secretary"
     },
     {
+     "name": "Francis K Paul",
+     "role": "Promoter, Director"
+    },
+    {
+     "name": "John K Paul",
+     "role": "Promoter, Director"
+    },
+    {
+     "name": "Naveen Philip",
+     "role": "Promoter, Director"
+    },
+    {
+     "name": "Naveen Philip John",
+     "role": "Managing Director (DIN: 00018827)"
+    },
+    {
+     "name": "K Paul",
+     "role": "Whole Time Director (DIN: 00016513)"
+    },
+    {
+     "name": "Varun T V",
+     "role": "Company Secretary (Membership no. A22044)"
+    },
+    {
      "name": "John K Paul",
      "role": "Whole Time Director"
     },
     {
      "name": "John K Paul",
-     "role": "Director"
+     "role": "Director of the Company"
     },
     {
      "name": "Francis K Paul",
-     "role": "Director"
+     "role": "Director of the Company"
     },
     {
      "name": "Naveen Philip",
-     "role": "Director"
+     "role": "Director of the Company and promoter director of the Group"
     },
     {
      "name": "Mr. Francis K Paul",
@@ -1438,131 +1506,151 @@
     },
     {
      "name": "Mr. Paul Francis Kuttukaran",
-     "role": "Director"
+     "role": "Director (proposed appointment)"
     }
    ]
   },
   "other_notable": [
-   "Company incorporated in 1983; listed on BSE/NSE on 19 March 2024",
-   "FY26 consolidated total income grew 15.2% to Rs 6,401 crore from Rs 5,562 crore in FY25",
-   "Q4 FY26 revenue grew ~28% YoY, strongest quarter",
-   "New vehicle volumes reached 53,452 units, up 21.2% YoY",
-   "New vehicle inventory days improved to ~29 days from ~41 days",
-   "Reported EBITDA Rs 203 crore (up 16% YoY); adjusted EBITDA Rs 200.9 crore (up 28% YoY excluding divested businesses, acquisition items, one-off provisions)",
-   "Reported net loss Rs 12.5 crore due to Ind AS acquisition accounting and integration costs",
-   "Commercial vehicle revenue grew 31.3% (best ever); Ather 2W volumes up 102%, EV service volumes up 79%; 6 new Ather touchpoints opened",
-   "Service revenue grew 8.3% despite mid-single digit volume decline",
-   "Revenue from outside Kerala grew to ~47% of total from 28% at IPO",
-   "Divested Vision Motors and Kuttukaran Green (non-core) at arm's length based on independent valuation, unlocking Rs 70 crore redeployed to higher-return opportunities",
-   "Acquired Globe, RKS Motors, Olympus Motors expanding CV and dealership footprint",
-   "Entered Telangana (Maruti Suzuki), Punjab (BharatBenz), Telangana & Andhra Pradesh (Audi)",
-   "Commenced BKT tyre distributorship in Kerala and Karnataka",
-   "JLR Nagpur operations commenced 1 April 2026",
-   "PMMIL (Tata Motors subsidiary) won 4 awards at South Zonal Meeting",
+   "Company incorporated in 1983; commenced first Maruti Suzuki dealership in Trivandrum, Kerala in 1984 as part of Maruti's first batch of dealers in India",
+   "Listed on BSE (544144) and NSE (PVSL) on 19 March 2024",
    "42nd AGM scheduled for 28 August 2026 at 4:00 PM IST via VC/OAVM",
-   "Revenue from operations grew 15% to \u20b96,381 Cr in FY26",
-   "EBITDA recovered to \u20b9203 Cr from \u20b9175 Cr, margin held at 3.2%",
-   "PBT: -\u20b913.30 Cr; PAT: -\u20b912.50 Cr in FY26",
-   "Luxury vehicle revenues grew ~16% YoY (JLR: \u20b9524 Cr vs \u20b9471 Cr)",
-   "Service revenue resilient at \u20b9968 Cr (+8.3%) despite -5.8% volume decline",
-   "Pre-owned vehicle volume: 11,000 units (+3.4%); revenue: \u20b9358 Cr (-0.8%)",
-   "Commercial vehicle volume: 12,546 units (+30%); revenue: \u20b92,477 Cr (+31.5%)",
-   "EV volume: 8,154 units (+89%); revenue: \u20b9146 Cr (+68%)",
-   "Passenger vehicle volume: 32,752 units (+8.7%); revenue: \u20b93,492 Cr (+5.8%)",
-   "Network: ~500 touchpoints across 7 states (208 showrooms/sale outlets, 171 service centres, 77 spare parts touchpoints)",
-   "Revenue mix outside Kerala: ~47% in FY26 vs 38% in FY25",
-   "New vehicle inventory days: 29 (better than industry average)",
-   "CSR: SurakshitMarg road safety initiative - 191 schools engaged, 57,400 students involved, 146 road safety clubs, \u20b936.25 lakh utilized",
-   "Customer service: 6 OEM call centres, 24x7 Maruti support, 50+ call centres for other OEMs, 500+ trained personnel, 100% grievance redressal tracking",
-   "Digital: 1 proprietary app, 7 digital campaigns, 100% online booking enabled, 5+ digital platforms, ERP/CRM/HRMS integrated, 80% cloud-enabled",
-   "Training: 500+ sessions annually, 360\u00b0 staff development model, 6 OEM tie-ups",
-   "Ranked 1434th in top 2000 listed companies by market capitalization as on 31st December 2025",
-   "Listing fees paid to BSE and NSE for FY 2025-26",
-   "No dividend recommended for FY 2025-26 due to losses",
-   "No transfer to reserves due to losses",
-   "Unpaid/unclaimed dividend of \u20b941,467.50 and 82,935 equity shares relating to FY 2024-25 to be transferred to IEPF upon expiry of seven years",
-   "Code of Practices for Fair Disclosure of UPSI and Insider Trading Policy available on company website",
-   "Board met 6 times during FY 2025-26",
-   "Independent Directors meeting held on 31st March 2026",
-   "Statutory Auditors did not report any fraud under Section 143(12)",
-   "No material weaknesses in Internal Financial Controls reported",
-   "Cost records maintenance not required",
-   "No deposits accepted/renewed during the year",
+   "FY26 Consolidated Total Income: \u20b96,401 crore (up 15.2% from \u20b95,562 crore in FY25)",
+   "FY26 New vehicle volumes: 53,452 units (up 21.2% YoY)",
+   "FY26 Reported EBITDA: \u20b9203 crore (up 16% YoY); Adjusted EBITDA: \u20b9200.9 crore (up 28% YoY)",
+   "FY26 Reported Net Loss: \u20b912.5 crore (attributed to Ind AS acquisition accounting and integration costs)",
+   "Revenue from outside Kerala grew to ~47% of total (from 28% at IPO)",
+   "Divested Vision Motors and Kuttukaran Green, unlocking \u20b970 crore redeployed to higher-return opportunities",
+   "Acquired Globe, RKS Motors, Olympus Motors expanding CV and dealership footprint",
+   "Entered Punjab (BharatBenz), Telangana (Maruti Suzuki, Audi), Andhra Pradesh (Audi)",
+   "Ather 2W volumes up 102%, EV service volumes up 79%, 6 new Ather touchpoints added",
+   "Tata Motors subsidiary PMMIL won 4 awards at South Zonal Meeting",
+   "JLR Nagpur operations commenced 1 April 2026",
+   "BKT Tyre distributorship commenced in Kerala and Karnataka",
+   "E-commerce business (yanik.in) launched",
+   "Revenue from outside Kerala increased to ~47% in FY26 from ~38% in FY25",
+   "Total touchpoints ~500 across 7 states as of March 31, 2026",
+   "Luxury vehicle revenues grew ~16% YoY (JLR: \u20b9524 Cr FY26 vs \u20b9471 Cr FY25)",
+   "Services & Repairs revenue rose to \u20b9968 Cr from \u20b9894 Cr despite 5.8% volume decline",
+   "Commercial vehicle volumes rose to 12,546 units from 9,658 units (+30%)",
+   "EV volumes more than doubled to 8,154 units from 4,313 units (Ather-led)",
+   "Pre-owned vehicle volumes 11,000 units (+3.4% YoY)",
+   "New vehicle inventory days at 29, slightly better than industry average",
+   "ROCE 5.7% (FY25: 7.2%), ROE -2.0% (FY25: -1.64%)",
+   "PBT -\u20b913.3 Cr, PAT -\u20b912.5 Cr in FY26",
+   "CSR: SurakshitMarg road safety initiative - 191 schools engaged, 57,400 students involved, 13,668 safety pledges, 6,594 Chota Cops deputed, \u20b936.25 lakh utilized",
+   "Digital: Zparex Digisolutions positioned as e-commerce platform for spare parts; 1 proprietary app, 7 digital campaigns, 100% online booking enabled",
+   "Service network: 171 service centres, 20+ body shops, 50+ call centres, 500+ trained personnel",
+   "Popular Auto Dealers closure unlocked \u20b970 crore capital, strengthening liquidity",
+   "Standalone revenue from operations: \u20b928,492.86 million (FY2026) vs \u20b925,769.00 million (FY2025), increase of 10.57%",
+   "Standalone loss: \u20b9511.36 million (FY2026) vs \u20b9336.17 million (FY2025)",
+   "Consolidated revenue from operations: \u20b963,810.96 million (FY2026) vs \u20b955,412.29 million (FY2025), increase of 15.16%",
+   "Consolidated loss: \u20b9124.74 million (FY2026) vs \u20b9104.63 million (FY2025)",
+   "No dividend recommended for FY2026",
+   "Authorized share capital: \u20b915,00,00,000; Paid-up equity share capital: \u20b914,23,96,396 (7,11,98,198 shares of \u20b92 each)",
+   "Company ranked 1434th in top 2000 by market capitalization as on 31st December 2025",
+   "Listing fees paid to BSE and NSE for FY2025-26",
+   "Unpaid/unclaimed dividend: \u20b941,467.50 and 82,935 equity shares relating to FY2024-25 to be transferred to IEPF after seven years",
+   "CSR initiative 'SurakshitMarg' launched for road safety in school students, ongoing until 2028",
+   "CSR Committee met once on 31st March 2026",
+   "Board met 6 times during FY2026",
+   "Internal financial controls adequate and operating effectively; no material weaknesses reported",
+   "No fraud reported by statutory auditors under Section 143(12)",
    "Vision Motors Private Limited and Kuttukaran Green Private Limited ceased to be subsidiaries during the year",
-   "CSR Committee met once on 31st March 2026; CSR initiative 'SurakshitMarg' ongoing until 2028",
-   "CSR obligation for FY 2025-26: \u20b91.78 Million; Amount spent: \u20b92.38 Million (including \u20b91.13 Million spent during year, \u20b90.65 Million transferred to Unspent CSR Account, \u20b90.37 Million on 10.04.2026 and \u20b90.28 Million on 16.04.2026)",
-   "CSR Project 'SurakshitMarg' for road safety awareness implemented through K.P. Paul Foundation (CSR Registration Number: CSR00015233)",
-   "Internal Audit restructured on geographical basis: M/s Kumar Jain and Associates for Tamil Nadu and Karnataka; M/s V.R. Saboo & Co. for Telangana; Mr. Sojan Chacko for Kerala (3 years from 01.04.2026 to 31.03.2029)",
-   "Secretarial Audit by Mr. Myladoor Cherian Sajumon (ACS No. 9868; CP No. 2385) for 5 years from FY 2025-26 to FY 2029-30",
-   "Credit Rating: CRISIL A/Stable (Long Term), CRISIL A1 (Short Term) for \u20b96,430 Million bank facilities",
+   "Imperion Cars Private Limited incorporated 28th November 2025; Zparex Digisolutions Private Limited incorporated 10th November 2025",
+   "Mr. John Verghese retired as Group CFO effective 30th June 2025; Mr. Abraham Mammen appointed as Group CFO effective 1st July 2025",
+   "CSR obligation for FY 2025-26: \u20b91.78 million; amount spent: \u20b92.38 million (including \u20b91.13 million spent during year, \u20b90.65 million transferred to Unspent CSR Account, \u20b90.37 million and \u20b90.28 million transferred on 10.04.2026 and 16.04.2026 respectively)",
+   "CSR initiative 'SurakshitMarg' for road safety awareness implemented through K.P. Paul Foundation",
+   "Whistle Blower Policy established under Regulation 22 of Listing Regulations",
+   "Risk Management Policy formulated under Regulation 21 of SEBI (LODR) Regulations 2015",
+   "Internal Audit framework strengthened with geographical allocation: M/s Kumar Jain and Associates for Tamil Nadu and Karnataka; M/s V.R. Saboo & Co. for Telangana; Mr. Sojan Chacko for Kerala (3 years from 01st April 2026 to 31st March 2029)",
+   "Secretarial Auditor: Mr. Myladoor Cherian Sajumon (ACS No. 9868; CP No. 2385) appointed for 5 years from FY 2025-26 to FY 2029-30",
+   "Credit Rating: CRISIL A/Stable (Long Term), CRISIL A1 (Short Term) for \u20b96,430 million bank facilities",
    "POSH Act compliance: 4 complaints received and disposed during FY 2025-26, nil pending",
    "Maternity Benefit Act, 1961 compliance confirmed",
    "Industrial relations: cordial relationships with workers and employees at all levels",
-   "No application or proceeding under IBC, 2016",
-   "No difference between valuation at one-time settlement and loan valuation",
-   "Compliance with Secretarial Standards SS-1 and SS-2",
-   "Annual Return (Form MGT-7) available on company website",
-   "Business Responsibility and Sustainability Report (BRSR) forms part of Annual Report as Annexure G"
+   "No application made or proceeding pending under Insolvency and Bankruptcy Code, 2016",
+   "No difference between valuation at time of one-time settlement and valuation while taking loan from banks/financial institutions",
+   "Company complies with Secretarial Standards issued by ICSI"
   ],
   "capex_plans": [
    {
-    "item": "Ather 3S facilities in Nagpur, Chandrapur, Waluj, Kamptee (Maharashtra)",
+    "item": "Ather 3S facilities in Maharashtra (Nagpur, Chandrapur, Waluj, Kamptee) - commenced operations",
     "amount_cr": null,
-    "timeline": "Commenced operations; LOIs for Harsul and Hingna"
+    "timeline": "FY26"
    },
    {
-    "item": "Ather facilities in Bengaluru (Karnataka) - Experience Centre and Experience Centre+Service Centre+Warehouse (5 bays, ~550 vehicles/month)",
+    "item": "Ather facilities in Bengaluru (Experience Centre + Experience Centre/Service Centre/Warehouse with 5 bays servicing ~550 vehicles/month) - LOIs received",
     "amount_cr": null,
-    "timeline": "LOIs received; calibrated rollout in second quarter"
+    "timeline": "FY26"
    },
    {
-    "item": "Audi dealership operations in Telangana and Andhra Pradesh (Hyderabad, Visakhapatnam, Vijayawada)",
+    "item": "Ather facilities in Harsul and Hingna (Maharashtra) - LOIs received",
     "amount_cr": null,
-    "timeline": "Operations commenced January 2026"
+    "timeline": "FY26"
    },
    {
-    "item": "BharatBenz dealership acquisition in Punjab (8 facilities from Globe CV)",
+    "item": "Audi dealership operations in Telangana & Andhra Pradesh (Hyderabad, Visakhapatnam, Vijayawada) - commenced January 2026",
     "amount_cr": null,
-    "timeline": "Completed August 2025"
+    "timeline": "FY26"
    },
    {
-    "item": "Maruti Suzuki dealership acquisition in Telangana (R.K.S. Motor, 19 locations, 26 touchpoints)",
+    "item": "BharatBenz dealership acquisition in Punjab (8 facilities from Globe CV) - completed August 2025",
     "amount_cr": null,
-    "timeline": "Slump sale effective October 15, 2025"
+    "timeline": "FY26"
    },
    {
-    "item": "Invest in renewable energy sources for dealership operations and promote EVs, including installation of rooftop solar for branches",
+    "item": "R.K.S. Motor dealership acquisition in Telangana (19 locations, 26 touchpoints) - slump sale effective October 15, 2025",
     "amount_cr": null,
-    "timeline": "ongoing"
+    "timeline": "FY26"
    },
    {
-    "item": "Implement energy-efficient practices and technologies in dealership operations",
-    "amount_cr": null,
-    "timeline": "ongoing"
+    "item": "Capex",
+    "amount_cr": 102,
+    "timeline": "FY26"
    },
    {
-    "item": "Implement water-saving technologies and practices in dealership operations",
+    "item": "Scale Audi volumes; explore further luxury brand additions; target high-ASP premiumisation",
     "amount_cr": null,
-    "timeline": "ongoing"
+    "timeline": "FY27"
    },
    {
-    "item": "Develop and implement a climate resilience plan for operations and supply chain",
+    "item": "Deepen Ather network; evaluate 4W EV OEM partnerships; e-Vitara readiness",
     "amount_cr": null,
-    "timeline": "ongoing"
+    "timeline": "FY27"
    },
    {
-    "item": "Launch of a digital enablement program, including awareness sessions and workshops to improve digital literacy and embed digital thinking and practices",
+    "item": "Reduce Kerala revenue to below 50%; target double-digit growth from new geographies",
     "amount_cr": null,
-    "timeline": "ongoing"
+    "timeline": "FY27"
    },
    {
-    "item": "Strengthen IT controls, cybersecurity frameworks, and employee awareness programs",
+    "item": "Leverage India infrastructure push; grow MCV/HCV fleet business; expand BharatBenz network",
     "amount_cr": null,
-    "timeline": "ongoing"
+    "timeline": "FY27"
+   },
+   {
+    "item": "Grow BKT coverage in KL, KA; improve service cluster ASP; scale ZPAREX digital parts platform",
+    "amount_cr": null,
+    "timeline": "FY27"
+   },
+   {
+    "item": "Further deleverage; reduce Debt/EBITDA; improve interest coverage; target ~5% EBITDA margin in FY27",
+    "amount_cr": null,
+    "timeline": "FY27"
+   },
+   {
+    "item": "Target double-digit service volume growth from FY27; expand geographic service footprint",
+    "amount_cr": null,
+    "timeline": "FY27"
    },
    {
     "item": "Construction of new workshops/service centres (Capital work-in-progress)",
     "amount_cr": 10.59,
+    "timeline": "As at 31 March 2026"
+   },
+   {
+    "item": "Estimated amount of contracts remaining to be executed on capital account (net of advances)",
+    "amount_cr": 8.89,
     "timeline": "As at 31 March 2026"
    },
    {
@@ -1582,44 +1670,40 @@
     "value_cr": null
    },
    {
-    "statement": "Ather LOIs for 4 locations in Maharashtra (Nagpur, Chandrapur, Waluj, Kamptee) and 2 LOIs for Harsul and Hingna",
+    "statement": "Audi India LOIs for retail operations across Telangana and Andhra Pradesh (3 locations)",
     "value_cr": null
    },
    {
-    "statement": "Ather LOIs for 2 locations in Bengaluru (Experience Centre; Experience Centre+Service Centre+Warehouse)",
+    "statement": "Ather LOIs for facilities in Bengaluru (2 locations), Harsul and Hingna (Maharashtra)",
     "value_cr": null
    },
    {
-    "statement": "Audi LOIs for 3 locations in Telangana and Andhra Pradesh (Hyderabad, Visakhapatnam, Vijayawada)",
+    "statement": "Business Transfer Agreement for BharatBenz dealership in Punjab from Globe CV Private Limited (8 facilities)",
     "value_cr": null
    },
    {
-    "statement": "BharatBenz dealership acquisition in Punjab from Globe CV (8 facilities, vehicle inventory, operational assets, workforce)",
+    "statement": "Slump sale agreement for R.K.S. Motor Private Limited dealership business in Telangana (effective October 15, 2025)",
     "value_cr": null
    },
    {
-    "statement": "Maruti Suzuki dealership acquisition in Telangana from R.K.S. Motor (slump sale, going-concern basis)",
+    "statement": "To approve disinvestment of shares of Vision Motors Private Limited",
     "value_cr": null
    },
    {
-    "statement": "Closure of Popular Auto Dealers' JCB India Limited distributorship unlocking \u20b970 crore capital",
-    "value_cr": 70
-   },
-   {
-    "statement": "Popular Auto Dealers Private Limited appointed as an authorized distributor of Balkrishna Industries Limited (BKT) in the States of Kerala and Karnataka.",
+    "statement": "To approve the disinvestment of shares of Kuttukaran Green Private Limited",
     "value_cr": null
    },
    {
-    "statement": "Acquisition of Maruti Suzuki India Limited dealership from R.K.S Motor Private Limited, Telangana w.e.f 15 October 2025 for aggregate consideration of \u20b9 930 million plus inventories of \u20b9 50.02 million.",
-    "value_cr": 98.002
+    "statement": "Acquisition of Maruti Suzuki India Limited dealership from R.K.S Motor Private Limited, Telangana, w.e.f 15 October 2025, aggregate consideration \u20b9 930 million plus inventories \u20b9 50.02 million.",
+    "value_cr": 9.8002
    },
    {
-    "statement": "Acquisition of Bharat Benz Trucks dealership business from Globe CV Private Limited by subsidiary Prabal Motors Private Limited w.e.f 19 August 2025 for purchase consideration of \u20b9 120 million plus inventories of \u20b9 224.61 million.",
-    "value_cr": 34.461
+    "statement": "Acquisition of Bharat Benz Trucks dealership business from Globe CV Private Limited by Prabal Motors Private Limited w.e.f 19 August 2025, purchase consideration \u20b9 120 million plus inventories \u20b9 224.61 million.",
+    "value_cr": 3.4461
    },
    {
-    "statement": "Acquisition of Audi India dealership in Telangana and Andhra Pradesh from Olympus Motors Private Limited by subsidiary Imperion Cars Private Limited effective 01 January 2026 for aggregate consideration of \u20b9 97.48 million.",
-    "value_cr": 9.748
+    "statement": "Acquisition of Audi India dealership in Telangana and Andhra Pradesh from Olympus Motors Private Limited by Imperion Cars Private Limited, aggregate consideration \u20b9 97.48 million, completed effective 01 January 2026.",
+    "value_cr": 1.2572
    }
   ],
   "related_party": [
@@ -1654,7 +1738,7 @@
     "amount_cr": 3.5
    },
    {
-    "party": "Popular Vehicles and Services Limited (ultimate holding)",
+    "party": "Holding Company and other group Companies/Associates",
     "nature": "Purchase and sale of goods, fixed assets, availing or rendering of services, payment and receipt of Corporate Guarantee Commission",
     "amount_cr": null
    },
@@ -1684,161 +1768,209 @@
     "amount_cr": null
    },
    {
+    "party": "Subsidiaries (Popular Vehicles and Services Limited)",
+    "nature": "Unsecured interest bearing loans given",
+    "amount_cr": 43.71
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Interest income on loans",
+    "amount_cr": 4.79
+   },
+   {
+    "party": "Related parties",
+    "nature": "CSR expenditure",
+    "amount_cr": 0.14
+   },
+   {
     "party": "Related parties",
     "nature": "Trade receivables",
     "amount_cr": 0.0023
    },
    {
     "party": "Kuttukkaran Trading Ventures",
-    "nature": "Collateral security provider (land and building) for parent company's term loan; common collateral for subsidiaries' borrowings",
+    "nature": "Collateral security provider (land and building) for borrowings; common collateral securities for subsidiary borrowings",
     "amount_cr": null
    },
    {
     "party": "Kuttukaran Homes LLP",
-    "nature": "Collateral security provider for subsidiaries' borrowings",
+    "nature": "Equitable mortgage of immovable properties for subsidiary borrowings",
     "amount_cr": null
    },
    {
     "party": "John K Paul",
-    "nature": "Director; personal guarantee for parent and subsidiaries' borrowings",
+    "nature": "Director of the Company; personal guarantees for borrowings",
     "amount_cr": null
    },
    {
     "party": "Francis K Paul",
-    "nature": "Director; personal guarantee for subsidiaries' borrowings",
+    "nature": "Director of the Company; personal guarantees for borrowings",
     "amount_cr": null
    },
    {
     "party": "Naveen Philip",
-    "nature": "Director; personal guarantee for subsidiaries' borrowings",
-    "amount_cr": null
-   },
-   {
-    "party": "Popular Vehicles and Services Limited (Parent)",
-    "nature": "Corporate guarantee for subsidiaries' borrowings",
+    "nature": "Director of the Company and promoter director of the Group; personal guarantees for borrowings",
     "amount_cr": null
    },
    {
     "party": "Kuttukaran Institute for Human Resource Development, India",
     "nature": "Revenue from operations, Expense reimbursed by the Company, Expense reimbursed on behalf of the Company",
-    "amount_cr": 0.801
+    "amount_cr": 0.0833
    },
    {
     "party": "Kuttukaran Trading Ventures, India",
     "nature": "Other Income, Purchase of assets, Purchase of vehicles/accessories and spares, Expense reimbursed by the Company, Expense reimbursed on behalf of the Company, Repairs and maintenances, Rent paid, Labour Charges",
-    "amount_cr": 1.961
+    "amount_cr": 0.2024
    },
    {
     "party": "Regiis Insurance Brokers Pvt Ltd",
     "nature": "Income from rent, Expense reimbursed on behalf of the Company",
-    "amount_cr": 0.075
+    "amount_cr": 0.0075
    },
    {
     "party": "Kuttukaran Homes LLP, India",
     "nature": "Rent paid",
-    "amount_cr": 2.38
+    "amount_cr": 0.238
    },
    {
     "party": "Francis K Paul",
     "nature": "Rent paid, Remuneration, Loan repaid",
-    "amount_cr": 1.759
+    "amount_cr": 0.1759
    },
    {
     "party": "John K Paul",
     "nature": "Rent paid, Remuneration, Sale of asset, Loan repaid",
-    "amount_cr": 1.167
+    "amount_cr": 0.1173
    },
    {
     "party": "Naveen Philip",
     "nature": "Rent paid, Remuneration, Loan repaid",
-    "amount_cr": 1.416
-   },
-   {
-    "party": "Rushil John",
-    "nature": "Rent paid",
-    "amount_cr": 0.087
-   },
-   {
-    "party": "Memorytrain Creatives Private Limited",
-    "nature": "Sale of asset",
-    "amount_cr": 0.015
-   },
-   {
-    "party": "K P Paul Foundation",
-    "nature": "Corporate social responsibility expenses",
-    "amount_cr": 0.141
+    "amount_cr": 0.1416
    },
    {
     "party": "Raj Narayan",
     "nature": "Remuneration, Post employment benefits",
-    "amount_cr": 1.434
+    "amount_cr": 0.1434
    },
    {
-    "party": "Other KMPs",
-    "nature": "Remuneration, Post employment benefits, Sitting fees",
-    "amount_cr": 2.515
+    "party": "Rushil John",
+    "nature": "Rent paid",
+    "amount_cr": 0.0087
+   },
+   {
+    "party": "Memorytrain Creatives Private Limited",
+    "nature": "Sale of asset",
+    "amount_cr": 0.0015
+   },
+   {
+    "party": "K P Paul Foundation",
+    "nature": "Corporate social responsibility expenses",
+    "amount_cr": 0.0141
    }
   ],
   "litigation": [
-   "Mr. John Kuttukaran Paul pleaded guilty and was convicted for violations of Sections 209(1) and 217(3) of Companies Act, 1956; fined \u20b95,000 and \u20b910,000; matter closed upon payment. Central Government approval required for his appointment/reappointment as Managing Director/Whole Time Director under Part I of Schedule V to Companies Act, 2013. Previous applications disposed of without reasons; fresh application filed and pending.",
+   "Mr. John Kuttukaran Paul convicted by Honourable Additional Chief Judicial Magistrate (Economic Offences), Ernakulam for violations of Sections 209(1) and 217(3) of Companies Act, 1956; fined \u20b95,000 and \u20b910,000; fines paid and matter closed. Central Government approval required for his appointment/reappointment as Managing Director/Whole Time Director under Part I of Schedule V to Companies Act, 2013. Previous applications in Form MR-2 disposed of by MCA without reasons. Fresh application filed for current appointment as Whole-time Director from 01.04.2026 to 31.03.2028.",
    "During the year under review, there were no significant or material orders passed by the regulators, courts or tribunals impacting the going concern status and the Company's operations in future.",
-   "Fine/Penalty - Health District Enforcement Squad, Kannur - Principle 6 - \u20b910,000 - Violation alleged regarding non-operation of ETP and improper handling/dumping of waste",
-   "Penalty - Assistant State Tax Officer, Enforcement Squad No-2 - Principle 1 - \u20b916,000 - Detention of vehicle due to lack of proper transit documents",
-   "Penalty/Fine - Legal Metrology Department, Muvattupuzha - Principle 1 - \u20b939,485 - Non-affixing of Legal Metrology seal on measuring/weighing instruments",
-   "Fine/Penalty - Manamboor Grama Panchayat - Principle 6 - \u20b95,000 - Burning plastic waste in service centre premises",
-   "Additional charge/Fine - Kerala State Electricity Board (KSEB), Anchal - Principle 1 - \u20b91,34,974 - Misuse of tariff and unauthorized connected load",
-   "Fine/Penalty - Iritty Municipality - Principle 6 - \u20b95,000 - Violation regarding discharge of waste water",
-   "Fine/Penalty - CTO-Ayanavaram Central II, Chennai - Principle 1 - \u20b920,488 - ITC availed for free service charges on invoices",
-   "Fine/Penalty - Kadannappally Panappuzha Grama Panchayat - Principle 6 - \u20b910,000 - Improper waste disposal at PDI yard",
-   "Fine/Penalty - Karimannoor Grama Panchayat - Principle 6 - \u20b930,000 - Waste disposal through unauthorized vendor",
-   "Fine/Penalty - Commercial Tax Officer - Chennai Central - Principle 1 - \u20b920,000 - Short remittance under RCM and short reversal of ITC on credit notes",
-   "Fine/Penalty - Regional Provident Fund Commissioner, Kochi - Principle 3 - \u20b933,206 - Delayed payment of provident fund contribution (COVID-19 period)",
-   "Fine/Penalty - State Tax Office-Road Squad(RS)-Intelligence - Principle 1 - \u20b91,00,000 - Address mismatch for Vanagaram stock yard",
-   "Fine/Penalty - Kalady Grama Panchayat - Principle 6 - \u20b92,500 - Damage to ETP plant tank",
-   "Income Tax demand of \u20b94.98 million for FY 2007-2008 and 2009-2010 pending before Commissioner Income Tax (Appeals), Ernakulam.",
-   "Service Tax demand of \u20b912.03 million for FY 2006-2007 to FY 2017-2018 pending before CESTAT, Bengaluru.",
-   "Service Tax demand of \u20b90.82 million for FY 2006-2007 to FY 2017-2018 pending before CESTAT, Chennai.",
-   "Service Tax demand of \u20b90.98 million for FY 2014-2017 pending before Commissioner Appeals, Ernakulam.",
-   "GST demand of \u20b95.70 million for FY 2017-2018 pending before Assistant Commissioner, GST, Chennai.",
-   "GST demand of \u20b90.33 million for FY 2022-2023 pending before State Tax Officer, GST, Kollam.",
-   "Pending litigations as at 31 March 2026 disclosed in Note 28 to consolidated financial statements impacting consolidated financial position of the Group",
-   "Various tax cases and proceedings with amounts paid under protest of \u20b9176.45 million",
+   "Fine/Penalty - Health District Enforcement Squad, Kannur - Principle 6 - Rs 10,000 - Violation alleged regarding non-operation of ETP and improper handling/dumping of waste",
+   "Penalty - Assistant State Tax Officer, Enforcement Squad No-2 - Principle 1 - Rs 16,000 - Detention of vehicle due to lack of proper transit documents",
+   "Penalty/Fine - Legal Metrology Department, Muvattupuzha - Principle 1 - Rs 39,485 - Non-affixing of Legal Metrology seal on measuring/weighing instruments",
+   "Fine/Penalty - Manamboor Grama Panchayat - Principle 6 - Rs 5,000 - Burning plastic waste in service centre premises",
+   "Additional charge/Fine - Kerala State Electricity Board (KSEB), Anchal - Principle 1 - Rs 1,34,974 - Misuse of tariff and unauthorized connected load",
+   "Fine/Penalty - Iritty Municipality - Principle 6 - Rs 5,000 - Violation regarding discharge of waste water",
+   "Fine/Penalty - CTO Ayanavaram Central II, Chennai - Principle 1 - Rs 20,488 - ITC availed for free service charges on invoices",
+   "Fine/Penalty - Kadannappally Panappuzha Grama Panchayat - Principle 6 - Rs 10,000 - Improper waste disposal at PDI yard",
+   "Fine/Penalty - Karimannoor Grama Panchayat - Principle 6 - Rs 30,000 - Waste disposal through unauthorized vendor",
+   "Fine/Penalty - Commercial Tax Officer, Chennai Central - Principle 1 - Rs 20,000 - Short remittance under RCM and short reversal of ITC on credit notes",
+   "Fine/Penalty - Regional Provident Fund Commissioner, Kochi - Principle 3 - Rs 33,206 - Delayed payment of provident fund contribution (COVID-19 period)",
+   "Fine/Penalty - State Tax Office, Vanagaram Road Squad, Chennai - Principle 1 - Rs 1,00,000 - Address mismatch for stock yard between name board vs GST certificate",
+   "Fine/Penalty - Kalady Grama Panchayat - Principle 6 - Rs 2,500 - Damage to ETP plant tank",
+   "Environmental protection and waste management regulations: ETP not in operation and waste improperly handled and dumped within service centre premises. Penalty Rs.10,000. ETP restored, waste handling practices strengthened, periodic monitoring ensured.",
+   "Legal Metrology Act and Rules: Legal Metrology seal not affixed on measuring and weighing instruments. Penalty Rs.39,485. Instruments verified, calibrated, and sealed.",
+   "Solid Waste Management Rules / Local Panchayat regulations: Plastic waste burned within Kallambalam Service Centre premises. Penalty Rs.5,000. Plastic waste burning discontinued, waste disposed through authorized agencies.",
+   "Electricity Act / KSEB Supply Code: Unauthorized connected load of 4,392 watts and misuse of electricity tariff. Additional charge Rs.1,34,974. Connected load regularized, tariff compliance ensured.",
+   "Environmental and wastewater discharge regulations: Improper discharge of wastewater. Penalty Rs.5,000. Wastewater management practices improved, disposal aligned with regulatory requirements.",
+   "Solid Waste Management Rules: Improper waste disposal at PDI Yard, Kannur. Penalty Rs.10,000. Waste disposal shifted to authorized waste management agencies, monitoring enhanced.",
+   "Environmental regulations relating to waste disposal: Waste disposed through unauthorized vendor. Penalty Rs.30,000. Unauthorized vendor engagement discontinued, only approved vendors engaged.",
+   "Environmental regulations relating to ETP maintenance: Damage to ETP tank. Penalty Rs.2,500. Damaged ETP tank repaired, preventive maintenance procedures implemented.",
+   "Income Tax dispute: \u20b94.98 million for FY 2007-2008 and 2009-2010 pending at Commissioner Income Tax (Appeals), Ernakulam",
+   "Service Tax dispute: \u20b912.03 million for FY 2006-2007 to FY 2017-2018 pending at Customs, Excise and Services Tax Appellate Tribunal, Bengaluru",
+   "Service Tax dispute: \u20b90.82 million for FY 2006-2007 to FY 2017-2018 pending at Customs, Excise and Services Tax Appellate Tribunal, Chennai",
+   "Service Tax dispute: \u20b90.98 million for FY 2014-2017 pending at Commissioner Appeals, Ernakulam",
+   "GST dispute: \u20b95.70 million for FY 2017-2018 pending at Assistant Commissioner, GST, Chennai",
+   "GST dispute: \u20b90.33 million for FY 2022-2023 pending at State Tax Officer, GST, Kollam",
    "Service tax related matters: Rs 13.83 million",
-   "Excise related matters: Rs 3.03 million",
-   "KVAT related matters: Rs 13.16 million",
-   "Income tax matters: Rs 15.91 million",
+   "GST related matters: Rs 6.03 million",
+   "Income tax related matters: Rs 4.98 million",
    "Customer claims: Rs 75.13 million",
-   "GST related matters: Rs 182.40 million",
    "Employees' state insurance/provident fund demand: Rs 8.89 million",
-   "Supreme Court judgment on PF contributions (2019) - retrospective application uncertain, no provision made"
+   "Provident Fund liability for earlier periods based on Supreme Court judgment (28 February 2019) - amount not reliably measurable, no provision made",
+   "Pending litigations as at 31 March 2026 impacting consolidated financial position (Refer Note 28)",
+   "Various tax cases and proceedings (amounts paid under protest: \u20b9176.45 million as at 31 March 2026)",
+   "Service tax related matters (Rs 13.83 million)",
+   "Excise related matters (Rs 3.03 million)",
+   "KVAT related matters (Rs 13.16 million)",
+   "Income tax matters (Rs 15.91 million)",
+   "Customer claims pending before various consumer forums (Rs 75.13 million)",
+   "GST related matters (Rs 182.40 million)",
+   "Employees' state insurance/provident fund demand (Rs 8.89 million)",
+   "Provident Fund liability for periods prior to March 2019 - Supreme Court judgment on PF components; management believes impracticable to reliably measure provision, no provision made"
   ],
+  "dividend_per_share": 0,
   "contingent_liabilities": [
    {
-    "nature": "Income Tax dispute for FY 2007-2008 and 2009-2010",
+    "nature": "Income tax and interest",
     "amount_cr": 0.498
    },
    {
-    "nature": "Service Tax dispute for FY 2006-2007 to FY 2017-2018 (Bengaluru)",
+    "nature": "Services tax, interest and penalty",
     "amount_cr": 1.203
    },
    {
-    "nature": "Service Tax dispute for FY 2006-2007 to FY 2017-2018 (Chennai)",
+    "nature": "Services tax, interest and penalty",
     "amount_cr": 0.082
    },
    {
-    "nature": "Service Tax dispute for FY 2014-2017",
+    "nature": "Services tax, interest and penalty",
     "amount_cr": 0.098
    },
    {
-    "nature": "GST dispute for FY 2017-2018",
+    "nature": "Goods and Services tax, interest and penalty",
     "amount_cr": 0.57
    },
    {
-    "nature": "GST dispute for FY 2022-2023",
+    "nature": "Goods and Services tax, interest and penalty",
     "amount_cr": 0.033
    },
    {
-    "nature": "Tax cases and proceedings",
+    "nature": "Service tax related matters",
+    "amount_cr": 1.38
+   },
+   {
+    "nature": "GST related matters",
+    "amount_cr": 0.6
+   },
+   {
+    "nature": "Income tax related matters",
+    "amount_cr": 0.5
+   },
+   {
+    "nature": "Customer claims",
+    "amount_cr": 7.51
+   },
+   {
+    "nature": "Employees' state insurance/provident fund demand",
+    "amount_cr": 0.89
+   },
+   {
+    "nature": "Corporate guarantees",
+    "amount_cr": 101.84
+   },
+   {
+    "nature": "Pending litigations as at 31 March 2026 impacting consolidated financial position",
+    "amount_cr": null
+   },
+   {
+    "nature": "Tax cases and proceedings (amounts paid under protest)",
     "amount_cr": 17.645
    },
    {

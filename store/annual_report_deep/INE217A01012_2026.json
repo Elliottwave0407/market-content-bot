@@ -6,10 +6,11 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 876318,
  "chunks": 22,
- "chunks_ok": 19,
+ "chunks_ok": 21,
+ "reread": 1,
  "facts": {
   "business": {
-   "description": "Zuari Industries Ltd. (ZIL), incorporated in 1967, is the apex Company of Adventz. The Company operates across Sugar, Power & Ethanol, Real Estate, Engineering & Construction, Biofuels, Financial and Management Services.",
+   "description": "Zuari Industries Ltd. (ZIL), incorporated in 1967, is the apex Company of Adventz. The Company operates across Sugar, Power & Ethanol, Real Estate, Engineering & Construction, Biofuels, Financial and Management Services through subsidiaries, joint ventures and strategic investments.",
    "products": [
     {
      "name": "Sugar",
@@ -27,6 +28,21 @@
      "note": "Share of SPE Division revenue"
     },
     {
+     "name": "Fuel-grade ethanol",
+     "share_of_revenue_pct": null,
+     "note": "37,276 KL produced over 316 operating days at GSMA; also produced at Zuari Envien Bioenergy's 180 KLPD grain-based distillery"
+    },
+    {
+     "name": "Distillers Dried Grains with Solubles (DDGS)",
+     "share_of_revenue_pct": null,
+     "note": "Produced at Zuari Envien Bioenergy's grain-based ethanol plant"
+    },
+    {
+     "name": "Consumer products",
+     "share_of_revenue_pct": null,
+     "note": "Portfolio includes sugar, specialty sugar, salt, staples (Atta, Maida, Sooji), and snacks under Zuari Foods and SnackPure brands"
+    },
+    {
      "name": "Value-added sugar products",
      "share_of_revenue_pct": null,
      "note": "Focus on introducing new high-margin value-added products such as khandsari sugar, jaggery"
@@ -34,10 +50,15 @@
     {
      "name": "Real Estate",
      "share_of_revenue_pct": null,
-     "note": "Monetisation of land holdings in Goa; non-bulk land inventory 11.96 acres, bulk land 260 acres"
+     "note": "Monetisation of land holdings in Goa; non-bulk land inventory 11.96 acres; bulk land 260 acres"
     },
     {
      "name": "Power (Cogeneration)",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Ethanol (Distillation)",
      "share_of_revenue_pct": null,
      "note": ""
     },
@@ -52,14 +73,29 @@
      "note": ""
     },
     {
-     "name": "Sugar & other allied products",
+     "name": "Sugar & allied products",
      "share_of_revenue_pct": null,
      "note": "Extraction & sale from sugarcane"
     },
     {
+     "name": "Sugar/Other Traded Goods",
+     "share_of_revenue_pct": 67.4,
+     "note": "Revenue INR 58,670.70 lakhs in FY2026"
+    },
+    {
+     "name": "Press-mud",
+     "share_of_revenue_pct": 0.1,
+     "note": "Revenue INR 52.65 lakhs in FY2026"
+    },
+    {
+     "name": "Fertilizers/Pesticides (Traded)",
+     "share_of_revenue_pct": 0.2,
+     "note": "Purchase of stock-in-trade INR 199.29 lakhs in FY2026"
+    },
+    {
      "name": "Engineering, procurement and construction services",
      "share_of_revenue_pct": null,
-     "note": "Design, development and construction of structures for fixed fee"
+     "note": "Fixed fee contracts for design, development and construction of structures"
     },
     {
      "name": "Real estate (flats and villas)",
@@ -69,47 +105,27 @@
     {
      "name": "Furniture",
      "share_of_revenue_pct": null,
-     "note": "Segment reported"
+     "note": "Operating segment"
     },
     {
      "name": "Financial services",
      "share_of_revenue_pct": null,
-     "note": "Segment reported"
+     "note": "Operating segment"
     },
     {
      "name": "Management services",
      "share_of_revenue_pct": null,
-     "note": "Segment reported"
+     "note": "Operating segment"
     },
     {
      "name": "Brokering services",
      "share_of_revenue_pct": null,
-     "note": "Revenue recognized when performance obligations satisfied"
+     "note": "Revenue recognized when performance obligations satisfied by rendering services"
     },
     {
-     "name": "Real estate - residential units",
+     "name": "Residential units",
      "share_of_revenue_pct": null,
-     "note": "Includes 'Exquisite Living Residences' project in Dubai"
-    },
-    {
-     "name": "Sugar and by-products (molasses, bagasse, press mud)",
-     "share_of_revenue_pct": null,
-     "note": "Sale of finished, traded and by products: INR 82,785.28 lakhs (2026), INR 83,052.80 lakhs (2025)"
-    },
-    {
-     "name": "Engineering supplies and services (EPC)",
-     "share_of_revenue_pct": null,
-     "note": "Engineering supplies and other services: INR 14,251.25 lakhs (2026), INR 6,876.86 lakhs (2025)"
-    },
-    {
-     "name": "Real estate (constructed properties, development management, land)",
-     "share_of_revenue_pct": null,
-     "note": "Revenue from sale of constructed properties and development management fees: INR 2,230.90 lakhs (2026), INR 2,772.32 lakhs (2025); Sale of land: INR 0 (2026), INR 258.42 lakhs (2025)"
-    },
-    {
-     "name": "Furniture products",
-     "share_of_revenue_pct": null,
-     "note": "Through subsidiary Indian Furniture Products Limited: Revenue INR 67.61 lakhs (2026), INR 76.33 lakhs (2025)"
+     "note": "From real estate projects like 'Exquisite Living Residences' in Dubai"
     },
     {
      "name": "Engineering services",
@@ -133,23 +149,30 @@
     "institutional and corporate segments",
     "leading brands",
     "diverse markets",
+    "Farmers (sugarcane suppliers)",
+    "Uttar Pradesh Power Corporation (power export)",
+    "Oil Marketing Companies (ethanol)",
+    "General trade retailers",
+    "Quick commerce platforms (Zepto, Swiggy Instamart)",
+    "Corporate and D2C customers",
     "Oil Marketing Companies (OMCs) for ethanol",
-    "Sugar traders and consumers",
+    "Sugar traders/consumers",
     "Power distribution companies",
-    "Homebuyers and real estate investors",
-    "EPC clients (Paradeep Phosphates, HPCL-Mittal Energy, Chambal Fertilisers)",
+    "Homebuyers and real estate customers",
     "Oil Marketing Companies (for ethanol)",
     "State utilities (for power)",
+    "Oil marketing companies (OMC)",
     "group companies",
     "outside party",
     "educational institution",
+    "Direct sales",
+    "Sales through intermediaries",
     "Oil marketing companies (OMC) for ethanol",
+    "Customers for engineering, procurement and construction contracts",
+    "Customers for real estate flats and villas",
+    "Customers for sugar, power, furniture, financial services, management services, brokering services",
     "Residential property buyers",
-    "Sugar and ethanol buyers",
-    "Oil Marketing Companies (ethanol supply contracts)",
-    "Uttar Pradesh Power Corporation Limited (power purchase arrangement)",
-    "Real estate buyers",
-    "EPC clients"
+    "Related parties (trade receivables)"
    ],
    "geographies": [
     {
@@ -161,15 +184,27 @@
      "share_pct": null
     },
     {
-     "name": "International (Dubai project via JV)",
+     "name": "Uttar Pradesh (Lakhimpur Kheri)",
      "share_pct": null
     },
     {
-     "name": "Sultanate of Oman",
+     "name": "Punjab, Haryana, Delhi NCR",
      "share_pct": null
     },
     {
-     "name": "Dubai, UAE",
+     "name": "Bengaluru, Hyderabad, Kolkata (infrastructure subsidiary)",
+     "share_pct": null
+    },
+    {
+     "name": "Dubai (St. Regis Residences project)",
+     "share_pct": null
+    },
+    {
+     "name": "India (Uttar Pradesh - Sugar/Ethanol/Power; Goa - Real Estate)",
+     "share_pct": null
+    },
+    {
+     "name": "International (Dubai - via JV)",
      "share_pct": null
     },
     {
@@ -177,7 +212,19 @@
      "share_pct": null
     },
     {
-     "name": "Cayman Islands",
+     "name": "India",
+     "share_pct": 99.5
+    },
+    {
+     "name": "Other than India",
+     "share_pct": 0.5
+    },
+    {
+     "name": "Sultanate of Oman",
+     "share_pct": null
+    },
+    {
+     "name": "Dubai, UAE",
      "share_pct": null
     },
     {
@@ -192,7 +239,19 @@
    "plants": [
     {
      "location": "Lakhimpur",
-     "capacity": "10,000 TCD Sugarcane Crushing, 40 MW Cogen Capacity, 125 KLPD Ethanol Distillery, 180 KLPD grain-based ethanol facility (commissioned Jan 2026)"
+     "capacity": "180 KLPD grain-based ethanol facility"
+    },
+    {
+     "location": "Sugar, Power & Ethanol (SPE) Division",
+     "capacity": "10,000 TCD Sugarcane Crushing, 40 MW Cogen Capacity, 125 KLPD Ethanol Distillery"
+    },
+    {
+     "location": "Lakhimpur Kheri, Uttar Pradesh (Gobind Sugar Mills Aira)",
+     "capacity": "Sugar, Power & Ethanol integrated complex; 37,276 KL fuel-grade ethanol over 316 operating days; 1,574.77 MWh power generation"
+    },
+    {
+     "location": "Lakhimpur (Zuari Envien Bioenergy)",
+     "capacity": "180 KLPD grain-based ethanol distillery (Zero Liquid Discharge), processing maize and broken rice"
     },
     {
      "location": "Sancoale Village, South Goa",
@@ -207,48 +266,46 @@
      "capacity": "10,000 TCD sugar mill, 500 TPD sugar refinery, 40 MW cogeneration power plant, 125 KLPD distillery"
     },
     {
-     "location": "Zuari Envien Bio-Energy Pvt Ltd (ZEBPL)",
-     "capacity": "180 KLPD grain-based ethanol plant (commissioned 1 Jan 2026)"
-    },
-    {
      "location": "Gobind Sugar Mills, P.O. Aira Estate, Lakhimpur Kheri, Uttar Pradesh - 262 723",
      "capacity": ""
     },
     {
-     "location": "Sancoale, Goa",
+     "location": "Sugar, Ethanol and Power plant",
      "capacity": ""
     },
     {
-     "location": "Mandya District, Mysore",
-     "capacity": ""
+     "location": "Not specified",
+     "capacity": "Not specified"
     },
     {
-     "location": "Goa (Zuarinagar, Sancoale, South Goa)",
-     "capacity": ""
-    },
-    {
-     "location": "Chennai",
-     "capacity": ""
-    },
-    {
-     "location": "Sugar factory (Holding Company)",
-     "capacity": ""
+     "location": "Not specified in this part",
+     "capacity": "Not specified"
     }
    ],
    "raw_materials": [
     "sugarcane",
-    "grain (for ethanol)",
+    "grain",
+    "Sugarcane (sourced from local command area)",
+    "Maize",
+    "Broken rice",
+    "Bagasse (for cogeneration)",
+    "Slop (for cogeneration)",
     "B-heavy molasses",
     "C-heavy molasses",
     "Sugarcane juice/sugar syrup",
-    "Maize",
     "Damaged food grains",
     "Surplus FCI rice",
     "Bagasse",
-    "molasses",
-    "Land for construction",
-    "Sugarcane (implied for sugar manufacturing)",
-    "Fertilizers / Pesticides / Furniture / Sugar (traded goods)"
+    "Molasses",
+    "Sugarcane (implied from sugar manufacturing)",
+    "Sugarcane (implied by sugar by-products)",
+    "Land for construction"
+   ],
+   "competitors_named": [
+    "Paradeep Phosphates Ltd.",
+    "Texmaco Rail & Engineering Ltd.",
+    "Texmaco Infrastructure & Holdings Ltd",
+    "Chambal Fertilisers And Chemicals Ltd."
    ],
    "value_chain_position": "manufacturer",
    "end_markets": [
@@ -259,47 +316,60 @@
     "insurance",
     "HR solutions",
     "consumer food trading",
-    "bioenergy/ethanol",
+    "bioenergy",
     "furniture",
+    "Ethanol blending programme (fuel)",
+    "Power grid (Uttar Pradesh)",
+    "Consumer food retail (staples, snacks)",
+    "Animal feed (DDGS)",
+    "Agricultural inputs (organic manure to farmers)",
     "Sugar market",
     "Ethanol market",
     "Power grid",
     "Domestic sugar consumption",
-    "Ethanol blending programme (EBP)",
-    "Export market (currently prohibited until 30 September 2026)",
-    "Fuel blending (ethanol)",
+    "Ethanol blending programme",
+    "Export market (restricted/prohibited until 30 September 2026)",
+    "Fuel blending (EBP programme)",
     "Sugar consumption",
     "Power distribution",
-    "Residential and commercial real estate",
-    "Engineering and construction services",
-    "Ethanol blending",
+    "Residential real estate",
+    "Commercial real estate",
+    "Ethanol blending market",
+    "Power market",
     "Sugar",
-    "Ethanol/Denatured Alcohol",
     "Power",
     "Ethanol",
-    "Engineering/construction",
+    "Fertilizers/Pesticides",
+    "Ethanol/Denatured Alcohol",
+    "Infrastructure/construction",
+    "Sugar industry",
+    "Power sector",
+    "Ethanol/Oil marketing companies",
     "Management services",
-    "Sugar and ethanol",
-    "Engineering and construction"
+    "Brokering services",
+    "Real estate (residential)",
+    "Sugar and by-products"
    ],
    "brands_or_certifications": [
     "Zuari",
     "The St. Regis Residences",
     "Zuari Garden City",
-    "CritiSense",
+    "IRDAI-registered",
+    "Zuari Foods",
+    "SnackPure",
+    "Zero Liquid Discharge (ZLD) facility certification",
+    "ILO Core Labour Standards alignment",
+    "UN Guiding Principles on Business and Human Rights alignment",
+    "Saksham App",
+    "Sangam platform",
     "SPE BI Cockpit",
-    "SPHERE",
-    "PROTON SI",
-    "SmartInv",
-    "SIA",
-    "WorkWell",
-    "Saksham App (farmer engagement)",
-    "Sangam (farm mechanisation platform)",
     "Critical Parameter App",
     "Ganna App",
-    "Saarthi (transporter management)",
-    "Setu (sugar sales platform)",
-    "Zuari Invest (mobile app)"
+    "Saarthi platform",
+    "DigiLog (in development)",
+    "Setu platform",
+    "Zuari Invest app",
+    "Molasses Control Order 1961 compliance"
    ]
   },
   "outlook": [
@@ -308,11 +378,11 @@
     "period": "FY27"
    },
    {
-    "statement": "Zuari Infraworld will continue to scale its asset-light development management model across key markets.",
+    "statement": "Zuari Infraworld will continue to scale its asset-light development management model across key markets. The Company expanded its DM portfolio during the year by securing mandates with an aggregate Gross Development Value (GDV) of approximately H5,000 crore.",
     "period": "FY27"
    },
    {
-    "statement": "Simon India is well positioned to deliver integrated engineering solutions and drive its next phase of sustainable growth.",
+    "statement": "Simon India is well positioned to deliver integrated engineering solutions and drive its next phase of sustainable growth with an order book of H95 crore under execution.",
     "period": "FY27"
    },
    {
@@ -320,35 +390,55 @@
     "period": "FY27"
    },
    {
-    "statement": "Zuari Insurance Brokers will continue to focus on expanding its client base, enhancing digital capabilities, and deepening partnerships across the insurance ecosystem.",
+    "statement": "Zuari Insurance Brokers will continue to focus on expanding its client base, improving operational efficiency and strengthening service capabilities.",
     "period": "FY27"
    },
    {
-    "statement": "Zuari Management Services will continue to strengthen its service capabilities, expand its advisory portfolio, and invest in technology-driven HR solutions.",
+    "statement": "Zuari Management Services will continue to strengthen its service capabilities, expand its service offerings and deepen its presence across existing and new client segments.",
     "period": "FY27"
    },
    {
-    "statement": "Overall theme for FY27 is Elevate. Integrate. Accelerate. focusing on building capabilities, working together more effectively and enhancing execution across businesses to create sustainable, long-term value.",
+    "statement": "The theme for FY27, Elevate. Integrate. Accelerate., reflects the priorities that are shaping our future and guiding our growth journey.",
     "period": "FY27"
+   },
+   {
+    "statement": "Long-term outlook for ethanol sector remained encouraging, supported by Government's continued push towards higher ethanol blending through notification of E22, E25, E27 and E30 fuel standards",
+    "period": "Long-term"
+   },
+   {
+    "statement": "Expected inflows from St. Regis Residences project in Dubai and anticipated inflow from one of the associate companies expected to enhance financial flexibility and support future growth opportunities",
+    "period": "Future"
+   },
+   {
+    "statement": "Company remains focused on enhancing existing operations while evaluating inorganic opportunities that align with long-term objectives",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "Plans underway to expand consumer products presence across additional Quick Commerce and e-commerce platforms, alongside phased expansion into new markets",
+    "period": "Future"
+   },
+   {
+    "statement": "Exploring development of AI-powered legal tool to simplify legal research, contract management, and document analysis",
+    "period": "Future"
    },
    {
     "statement": "The Division will continue to build on these initiatives by driving operational excellence, advancing cane development and digital transformation, and strengthening its product portfolio to enhance competitiveness and support sustainable long-term growth.",
     "period": "FY27 onwards"
    },
    {
-    "statement": "The Company owns approximately 523 acres of land at Sancoale Village, South Goa, and continues to actively pursue opportunities to monetize its saleable land bank in a value-accretive manner.",
+    "statement": "The Company has completed a feasibility study for the development of Phase II of the Zuari Rain Forest Project and is currently evaluating the strategic options identified in the study to determine the optimal development approach.",
     "period": "Ongoing"
    },
    {
-    "statement": "The Indian sugar industry is expected to navigate a year of heightened weather-related uncertainty. IMD has indicated likely development of El Ni\u00f1o conditions during 2026 southwest monsoon, increasing probability of below-normal rainfall across key agricultural regions. This could affect cane yields and sugar recovery, particularly in rain-fed areas of Maharashtra and Karnataka, while irrigation-supported regions such as Uttar Pradesh are expected to remain relatively resilient. Industry estimates indicate sugar inventories likely to remain adequate to meet domestic demand, supporting price stability despite potentially tighter supply scenario. Sector's performance will increasingly depend on improving farm productivity through higher-yielding cane varieties, better water-use efficiency, mechanisation and climate-resilient agronomic practices.",
-    "period": "SY27 / FY2026-27"
+    "statement": "Indian sugar industry expected to navigate heightened weather-related uncertainty with likely El Ni\u00f1o conditions during 2026 southwest monsoon, potentially affecting cane yields and sugar recovery in rain-fed areas of Maharashtra and Karnataka; irrigation-supported regions like Uttar Pradesh expected to remain resilient; sugar inventories likely adequate to meet domestic demand supporting price stability",
+    "period": "SY27"
    },
    {
-    "statement": "Global sugar market expected to remain broadly balanced in SY27, with global sugar production projected at 184.9 million tonnes. Lower production in key producing regions expected to be partly offset by higher output in India. Brazil's greater diversion of sugarcane towards ethanol likely to reduce sugar production and exports, influencing global supply dynamics. Global exports forecast to moderate to 62.6 million tonnes, while closing stocks expected to increase marginally, supported by higher inventories in India and China. Weather conditions, government policy measures, and sugar-ethanol production mix will remain key drivers of global sugar availability and price trends.",
-    "period": "SY27 (2026/27 season)"
+    "statement": "Global sugar market expected to remain broadly balanced in SY27 with global sugar production projected at 184.9 million tonnes; lower production in key regions partly offset by higher output in India; global exports forecast to moderate to 62.6 million tonnes; closing stocks expected to increase marginally supported by higher inventories in India and China",
+    "period": "SY27"
    },
    {
-    "statement": "India expected to remain fastest-growing major economy in FY2026-27, with GDP growth projections between 6.0% and 6.9%. RBI projects GDP growth at approximately 6.7%. Expansion supported by continued government capital expenditure and recovery in private consumption. Services sector continued to be principal driver of growth.",
+    "statement": "India expected to remain fastest-growing major economy in FY2026-27 with GDP growth projections between 6.0% and 6.9%; expansion supported by continued government capital expenditure and recovery in private consumption",
     "period": "FY2026-27"
    },
    {
@@ -360,15 +450,15 @@
     "period": "Future"
    },
    {
-    "statement": "Residential sales value growth expected to moderate further to 4-6% in FY2027, as both price appreciation and demand stabilise. Average selling prices expected to grow at 3-5% in FY2027. Demand growth also expected to moderate.",
+    "statement": "Residential sales value growth expected to moderate further to 4-6% in FY2027 as price appreciation and demand stabilise. Average selling prices expected to grow at 3-5% in FY2027. Demand growth also expected to moderate.",
     "period": "FY2027"
    },
    {
-    "statement": "Warehousing stock projected to expand by 12-14% year-on-year to 550-570 million sq. ft. by March 2027. Grade A warehousing stock projected to reach 310-320 million sq. ft. by March 2027.",
+    "statement": "Warehousing stock projected to expand 12-14% YoY to 550-570 million sq ft by March 2027. Grade A warehousing stock expected to reach 310-320 million sq ft by March 2027.",
     "period": "By March 2027"
    },
    {
-    "statement": "Office sector expected to maintain healthy absorption levels and remain on long-term growth trajectory, supported by GCCs, flex operators, talent pool, and policy environment.",
+    "statement": "Office sector expected to maintain healthy absorption levels and remain on long-term growth trajectory supported by GCCs, flex operators, talent pool, and policy environment.",
     "period": "Medium-term"
    },
    {
@@ -380,7 +470,7 @@
     "period": "Going forward"
    },
    {
-    "statement": "ZEBPL to focus on optimising feedstock sourcing, enhancing operational efficiencies, and maximising plant utilisation.",
+    "statement": "ZEBPL to focus on optimising feedstock sourcing, enhancing operational efficiencies, maximising plant utilisation.",
     "period": "Going forward"
    },
    {
@@ -389,10 +479,6 @@
    },
    {
     "statement": "The Company continues to strengthen its cyber security framework to safeguard critical systems, business operations and sensitive information.",
-    "period": "ongoing"
-   },
-   {
-    "statement": "The Company adopts a disciplined approach to cash flow planning, supported by regular monitoring of working capital, healthy liquidity buffers and efficient collection mechanisms, enabling financial flexibility and business continuity.",
     "period": "ongoing"
    },
    {
@@ -408,15 +494,24 @@
     "period": "FY2025-26"
    },
    {
-    "statement": "Management is confident of generating sufficient taxable profits in the near future considering the power purchase arrangement with Uttar Pradesh Power Corporation Limited, signed contracts for supply of ethanol with Oil Marketing Companies, reduced finance costs due to expected repayment of term loans, future expansion plans and industry focused trade policies of the government.",
-    "period": "near future"
+    "statement": "In May 2025, MCA notified amendments to Ind AS 21 - The Effects of Changes in Foreign Exchange Rates, applicable w.e.f. April 1, 2025. The Group has reviewed the amendment and has determined that it does not have any significant impact in its consolidated financial statements.",
+    "period": "FY2026 onwards"
+   },
+   {
+    "statement": "In August 2025, MCA notified the amendments to Ind AS 1, Presentation of Financial Statements, Ind AS 7, Statement of Cash Flows and Ind AS 107, Financial Instruments: Disclosures and Ind AS 12, International Tax Reform Pillar Two Model Rules. The Group has reviewed the amendments and determined that it does not have any significant impact in its consolidated financial statements.",
+    "period": "FY2026 onwards"
    }
   ],
   "capex_plans": [
    {
     "item": "180 KLPD grain-based ethanol facility at Lakhimpur",
     "amount_cr": null,
-    "timeline": "Commissioned Jan 2026"
+    "timeline": "commissioned in Jan 2026"
+   },
+   {
+    "item": "180 KLPD grain-based ethanol distillery at Lakhimpur (Zuari Envien Bioenergy)",
+    "amount_cr": null,
+    "timeline": "Commissioned 1 January 2026; currently undergoing operational stabilization"
    },
    {
     "item": "Replacement of the existing Variable Frequency Drives (VFDs) for the Zero Mill (Mill House) and the 1,750 kg Centrifugal Machine (DS House) with advanced technology VFDs",
@@ -447,32 +542,60 @@
     "item": "Property, plant and equipment",
     "amount_cr": 0.57,
     "timeline": "As at 31 Mar 2026"
+   },
+   {
+    "item": "Property, plant and equipment additions (including borrowing costs)",
+    "amount_cr": 24.62,
+    "timeline": "FY2026"
+   },
+   {
+    "item": "Capital work-in-progress",
+    "amount_cr": 5.93,
+    "timeline": "As at 31 March 2026"
+   },
+   {
+    "item": "Intangible assets additions",
+    "amount_cr": 2.38,
+    "timeline": "FY2026"
+   },
+   {
+    "item": "Intangible assets under development",
+    "amount_cr": 0.21,
+    "timeline": "As at 31 March 2026"
    }
   ],
   "orders_or_contracts": [
    {
-    "statement": "Simon India secured new orders worth Rs 100.3 crore during FY26, including a large-capacity phosphoric acid tank project from PPL Mangalore and an Oil & Gas project from HMEL.",
+    "statement": "Simon India secured new orders worth H100.3 crore during FY26, including a large-capacity phosphoric acid tank project from PPL Mangalore and an Oil & Gas project from HMEL.",
     "value_cr": 100.3
    },
    {
-    "statement": "Simon India has an order book of Rs 95 crore under execution.",
-    "value_cr": 95
-   },
-   {
-    "statement": "Zuari Infraworld secured mandates with an aggregate Gross Development Value (GDV) of approximately Rs 5,000 crore.",
+    "statement": "Zuari Infraworld secured Development Management mandates with an aggregate Gross Development Value (GDV) of approximately H5,000 crore.",
     "value_cr": 5000
    },
    {
-    "statement": "Simon India completed projects worth approximately Rs 50 crore during the year, including the fifth evaporator project and an 8,000-tonne phosphoric acid tank for Paradeep Phosphates.",
+    "statement": "Simon India completed projects worth approximately H50 crore during the year, including the fifth evaporator project and an 8,000-tonne phosphoric acid tank for Paradeep Phosphates.",
     "value_cr": 50
    },
    {
-    "statement": "Simon India secured new orders worth Rs 100.3 crore during FY2025-26, including projects for Paradeep Phosphates Limited, HPCL-Mittal Energy Limited, and Chambal Fertilisers and Chemicals Limited.",
-    "value_cr": 100.3
+    "statement": "Simon India has an order book of H95 crore under execution.",
+    "value_cr": 95
    },
    {
-    "statement": "Zuari Infraworld secured a new Development Management mandate in Bengaluru and progressed existing projects in Hyderabad and Kolkata.",
+    "statement": "Securing non-OMC orders for ethanol at Zuari Envien Bioenergy plant",
     "value_cr": null
+   },
+   {
+    "statement": "Recruitment services closed over 220 positions",
+    "value_cr": null
+   },
+   {
+    "statement": "Payroll business expanded with employees under payroll management increasing by 15.8% over previous year",
+    "value_cr": null
+   },
+   {
+    "statement": "Simon India secured new orders worth Rs 100.3 crore during FY2025-26, including projects for Paradeep Phosphates Limited (PPL), HPCL-Mittal Energy Limited (HMEL) and Chambal Fertilisers and Chemicals Limited (CFCL).",
+    "value_cr": 100.3
    },
    {
     "statement": "ZEBPL secured orders from non-OMC customers pending the second OMC tender.",
@@ -480,14 +603,6 @@
    },
    {
     "statement": "ZISJM entrusted with project management, supervision and successful development of 'Exquisite Living Residences' project for an agreed fee per agreement dated 12 January 2023",
-    "value_cr": null
-   },
-   {
-    "statement": "Signed contracts for supply of ethanol with Oil Marketing Companies",
-    "value_cr": null
-   },
-   {
-    "statement": "Power purchase arrangement with Uttar Pradesh Power Corporation Limited",
     "value_cr": null
    }
   ],
@@ -497,110 +612,140 @@
    "volatile commodity prices",
    "changing monetary policies",
    "industry cycles",
+   "Delays in OMC tenders for ethanol offtake",
+   "Climate risk (five active regulatory consents tracked)",
+   "Cyber security risk",
+   "Regulatory compliance across environmental, labour, food, energy, corporate and cane-related requirements",
+   "Low female representation in workforce (0.3%)",
+   "Absence of external assurance for ESG disclosures",
    "In the opinion of the Board, there are presently no risks that threaten the existence of the Company.",
-   "Weather-related uncertainty: El Ni\u00f1o conditions during 2026 southwest monsoon may affect cane yields and sugar recovery",
-   "Geopolitical tensions: US-Iran war disrupting Strait of Hormuz, affecting crude oil, natural gas and fertiliser supplies",
-   "Volatile commodity markets and energy prices",
-   "Evolving trade policies and tariff changes across major economies",
-   "Supply chain disruptions along critical maritime trade routes",
-   "Regulatory changes: Sugar export policy changed from 'Restricted' to 'Prohibited' until 30 September 2026",
-   "Sugarcane pricing revisions: FRP increased by Rs 15/quintal to Rs 355/quintal, SAP increased by Rs 30/quintal to Rs 400/quintal (early) and Rs 390/quintal (general)",
-   "Proposed Draft Sugarcane (Control) Order, 2026 replacing six-decade-old regulatory framework",
-   "Adverse climatic conditions (El Ni\u00f1o) affecting sugarcane availability, crop yields, and sugar recovery",
-   "Low cane yield impacting sugar recovery, ethanol and power production",
-   "Dynamic regulatory environment influencing cane pricing, ethanol procurement, and industry parameters",
-   "Demand volatility in real estate due to inflation, interest rates, employment, consumer sentiment, taxation, regulatory changes, property prices",
+   "Weather-related uncertainty (El Ni\u00f1o conditions) affecting cane yields and sugar recovery",
+   "Geopolitical tensions and volatile commodity markets",
+   "Evolving trade policies and potential supply-chain disruptions",
+   "Government policy changes on sugar exports (prohibited until 30 September 2026)",
+   "Sugarcane pricing revisions (FRP increased by Rs 15/quintal to Rs 355/quintal, SAP by Rs 30/quintal)",
+   "Global sugar production moderation in SY27 following higher output in previous season",
+   "Adverse climatic conditions (El Ni\u00f1o) affecting sugarcane availability, crop yields and sugar recovery",
+   "Low yield / sub-optimal cane productivity impacting sugar recovery, ethanol and power production",
+   "Regulatory environment changes influencing cane pricing, ethanol procurement, industry parameters",
+   "Demand volatility in real estate sector due to inflation, interest rates, employment, consumer sentiment, taxation, regulatory changes, property prices",
    "Interest rate risk affecting borrowing costs, market sentiment, financing costs, property valuations, investment activity",
-   "Enterprise-wide risks: regulatory, liquidity, climate, cyber security, market, credit risks",
-   "Climate-related events affecting construction timelines and project costs in real estate",
-   "Regulatory Risk: The Company operates in a dynamic regulatory environment and remains committed to complying with all applicable laws and regulations.",
-   "Climate Risk: Rainfall variability and changing climatic conditions can influence sugarcane availability, yield and quality.",
-   "Cyber Security Risk: The Company continues to strengthen its cyber security framework to safeguard critical systems, business operations and sensitive information.",
-   "Market Risk: The Company is exposed to market risks arising from movements in interest rates, commodity prices and foreign exchange rates.",
-   "Interest Rate Risk: Borrowings, particularly those linked to floating interest rates, are exposed to changes in market interest rates.",
-   "Foreign Currency Risk: The Company currently has no foreign currency borrowings and, therefore, has limited direct exposure to fluctuations in foreign exchange rates.",
-   "Inventory Price Risk: Key commodities such as sugar and ethanol remain exposed to price volatility.",
-   "Credit Risk: Credit risk primarily arises from trade receivables, loans, bank balances and other financial assets.",
-   "Liquidity Risk: Maintaining adequate liquidity to meet operational requirements and financial commitments remains a key priority.",
+   "Enterprise-wide risks: regulatory, liquidity, climate, cyber security, market and credit risks",
+   "Climate-related events affecting construction timelines in real estate",
+   "Regulatory Risk: Dynamic regulatory environment including corporate, taxation laws",
+   "Climate Risk: Rainfall variability and changing climatic conditions influencing sugarcane availability, yield and quality",
+   "Cyber Security Risk: Threats to critical systems, business operations and sensitive information",
+   "Market Risk: Exposure to movements in interest rates, commodity prices and foreign exchange rates",
+   "Interest Rate Risk: Borrowings linked to floating interest rates exposed to changes in market interest rates",
+   "Foreign Currency Risk: Limited direct exposure as no foreign currency borrowings",
+   "Inventory Price Risk: Sugar and ethanol exposed to price volatility; sugar prices influenced by government policies, cane pricing, market dynamics; ethanol prices largely regulated",
+   "Credit Risk: Primarily from trade receivables, loans, bank balances and other financial assets; mitigated through cash-and-carry model for sugar, long-term PPAs for power, supplies to OMCs for ethanol",
+   "Liquidity Risk: Maintaining adequate liquidity for operational requirements and financial commitments",
    "Foreign currency risk relating to foreign currency-denominated borrowings",
    "Commodity price risk due to cyclical nature of sugar industry, higher cane price or higher production than demand affecting profitability",
-   "The Company has significant litigations outstanding as at 31st March 2026 in respect of direct tax matters. The eventual outcome of these tax proceedings is dependent on the outcome of future events and unexpected adverse outcomes could significantly impact the Company's reported profits and balance sheet position.",
+   "Significant litigations outstanding as at 31st March 2026 in respect of direct tax matters; eventual outcome dependent on future events and unexpected adverse outcomes could significantly impact the Company's reported profits and balance sheet position.",
    "Valuation of inventory requires use of judgement and assumptions regarding elimination of inter-divisional profits, allocation of costs of production, subsequent inventory sale data, current sale prices, notifications / press releases from the government authorities, estimates of expected net realisable value, etc. These assumptions are subject to inherent uncertainties and are difficult to ascertain since they are likely to be influenced by political and economic factors including uncertainties that may affect the industry on the whole.",
    "Assessment of meeting the recognition criteria as well as assessment of recoverability of deferred tax assets within the period prescribed under the tax laws involves use of significant assumptions and estimates. Determining forecasts of future results and taxable profits include key assumptions such as future growth rate and market conditions. Any change in these assumptions could have a material impact on the carrying value of deferred tax assets.",
    "Impairment assessment of non-current investments and loans in subsidiaries and joint ventures is inherently subjective due to reliance on net worth of investee, valuations of the assets held and cash flow projections of these investee companies.",
-   "Determination of amount to be recorded as a liability or disclosed as a contingent liability under Ind AS 37 is inherently subjective, and needs careful evaluation and judgement to be applied by the Management.",
+   "Provisions, Contingent Liabilities and Contingent Assets: The amounts involved are material and the application of developments during the year with the accounting principles as given under Ind AS 37, in order to determine the amount to be recorded as a liability or to be disclosed as a contingent liability, in each case, is inherently subjective, and needs careful evaluation and judgement to be applied by the Management.",
+   "Impairment of investments in subsidiaries (Indian Furniture Products Limited, Zuari Furniture Limited)",
+   "Regulatory changes from New Labour Codes",
+   "Insurance claim settlement losses",
+   "Dependence on pledged shares of Chambal Fertilizers and Chemicals Limited for borrowings",
    "Significant litigations outstanding as at 31 March 2026 which includes income tax and wealth tax",
    "Impairment assessment of non-current investments in subsidiaries and joint venture is inherently subjective",
    "Valuation of investment property requires independent valuation specialists",
    "Defined benefit obligation highly sensitive to changes in actuarial assumptions",
-   "Recoverability of deferred tax assets based on assessment of future taxable income",
+   "Recoverability of deferred tax assets based on probability of future taxable income",
+   "Useful lives of depreciable assets reviewed based on expected utility assessed by technical experts",
+   "Inventories' valuation requires judgement regarding elimination of inter-divisional profits, allocation of costs, net realisable value, government notifications",
    "Market risk: interest rate risk, currency risk, equity price risk",
    "Credit risk from trade receivables and loans to related parties",
    "Liquidity risk in meeting obligations associated with financial liabilities",
-   "Significant tax litigations (income tax and wealth tax) with material amounts and uncertain outcomes",
-   "Impairment assessment of goodwill (INR 13,197.98 lakhs) relating to real estate and sugar business",
-   "Recoverability of deferred tax assets (INR 9,561.62 lakhs) on carried forward tax losses and unabsorbed depreciation",
-   "Valuation of inventories (INR 44,713.36 lakhs) involving significant judgements on inter-divisional profits, cost allocation, and net realisable value",
-   "Going concern assessment for associate Zuari Agro Chemicals Limited which ceased fertilizer operations",
-   "Charges creation/satisfaction delays with ROC for Aditya Birla Finance Ltd (INR 4,900 lakhs) and Bajaj Finance Limited (INR 5,000 lakhs)",
+   "Significant tax litigations including income tax and wealth tax with material amounts involved",
+   "Impairment assessment of goodwill relating to real estate and sugar business (INR 13,197.98 lakhs)",
+   "Recoverability of deferred tax assets on carried forward tax losses and unabsorbed depreciation (INR 9,561.62 lakhs)",
+   "Valuation of inventories in sugar manufacturing involving judgement on inter-divisional profits, cost allocation, and net realisable value",
+   "Valuation of investments constituting 83.63% of associate's total assets with complexities in fair value determination",
+   "Going concern assessment of associate Zuari Agro Chemicals Limited which has ceased its fertilizer operations",
    "Absence of revenue from operations during the year",
    "Reliance on asset monetisation, strategic investors, and new business development to sustain operations and meet financial obligations",
    "Inherent uncertainty associated with the outcome of exploratory business initiatives, including the proposed foray into mining activities, which are subject to regulatory approvals, competitive bidding outcomes, and market conditions",
-   "Title deeds for 41,563 sq. mtrs. land pending registration in Holding Company's name",
-   "ECB waiver pending RBI approval",
-   "Preference shares redemption extended to 2029",
-   "Inter-corporate deposits and unsecured loans fully repaid during year",
-   "Ongoing litigations relating to indirect taxes with uncertain timing and outflows",
-   "Uncertainty in revenue recognition from real estate projects due to significant judgments",
-   "Inventory valuation uncertainty for construction work in progress",
-   "Impairment risk for financial assets based on expected credit loss",
-   "Deferred tax asset recognition depends on future taxable profits",
-   "Lease classification and measurement judgments",
-   "Sugar manufacturing complexity with joint/by-products valuation",
-   "Fair value measurement of financial instruments with unobservable inputs",
-   "Warranty provision estimates for EPC projects (12-24 months)",
-   "New Labour Codes impact (monetary impact recognised, further rules pending)"
+   "Contingent liability: possible obligation that arises from past events whose existence will be confirmed by the occurrence or non-occurrence of one or more uncertain future events beyond the control of the Group or a present obligation that is not recognized because it is not probable that an outflow of resources will be required to settle the obligation or cannot be measured reliably",
+   "Liquidated damages/penalties netted off with revenue based on management's assessment of estimated liability",
+   "Expected loss on contracts recognized as expense in the period in which it is foreseen, irrespective of the stage of completion",
+   "Impairment of financial assets measured through expected credit losses",
+   "Fair value measurement uncertainties for investment properties and unquoted financial assets",
+   "Land title pending registration (41,563 sq. mtrs. in name of associate Zuari Agro Chemicals Limited)",
+   "Credit impaired trade receivables (INR 1,891.13 lakhs as at 31 Mar 2026)",
+   "Credit impaired inter-corporate deposits (INR 425 lakhs allowance)",
+   "Disputed trade receivables (INR 150.76 lakhs)"
   ],
   "subsidiaries": [
    {
     "name": "Zuari Infraworld India Ltd. (ZIIL)",
     "holding_pct": null,
-    "business": "Real Estate - high-end residential and commercial properties, Development Management"
+    "business": "Real Estate - engaged in creating high-end residential and commercial properties"
    },
    {
     "name": "Simon India Ltd. (SIL)",
     "holding_pct": null,
-    "business": "Engineering & Construction - Engineering, PMC, EPC services for fertilizers, chemicals, oil & gas"
+    "business": "Engineering & Construction - Offers Engineering, PMC, EPC and other services across fertilisers and chemicals"
    },
    {
     "name": "Zuari Finserv Ltd. (ZFL)",
     "holding_pct": null,
-    "business": "Financial Services - multi-state financial services provider, trading, distribution of financial products, depository participant services, RTA services"
+    "business": "Financial Services - operates as a multi-state financial services provider"
    },
    {
     "name": "Zuari Insurance Brokers Ltd. (ZIBL)",
     "holding_pct": null,
-    "business": "Insurance - IRDAI-registered insurance broker, diverse insurance and risk management services"
+    "business": "Insurance - IRDAI-registered company providing diverse insurance and risk management services"
    },
    {
     "name": "Zuari Management Services Ltd. (ZMSL)",
     "holding_pct": null,
-    "business": "HR Solutions - manpower outsourcing, recruitment, payroll, executive search, training, advisory services"
+    "business": "HR Solutions - comprehensive HR solutions provider offering staffing, payroll, executive search, and training services"
    },
    {
     "name": "Zuari International Ltd. (ZIntL)",
     "holding_pct": null,
-    "business": "Consumer Food Trading - sugar and non-sugar products under 'Zuari' brand in North India"
+    "business": "Consumer Food Trading - specialised in consumer food trading, offering sugar and non-sugar products under 'Zuari' brand"
    },
    {
     "name": "Zuari Furniture Ltd. (formerly Forte Furniture Products India Ltd.)",
     "holding_pct": null,
-    "business": "Furniture - wide range of furniture for residential and commercial customers"
+    "business": "Furniture - offers wide range of furniture emphasizing quality and value"
    },
    {
     "name": "Indian Furniture Products Ltd. (IFPL)",
     "holding_pct": null,
     "business": "Furniture"
+   },
+   {
+    "name": "Zuari Envien Bioenergy Private Limited (ZEBPL)",
+    "holding_pct": null,
+    "business": "Grain-based ethanol production (180 KLPD distillery at Lakhimpur, commissioned 1 Jan 2026)"
+   },
+   {
+    "name": "Infrastructure subsidiary",
+    "holding_pct": null,
+    "business": "Real estate development through asset-light Development Management model; St. Regis Residences project in Dubai; expanding in Bengaluru, Hyderabad, Kolkata"
+   },
+   {
+    "name": "Engineering subsidiary (Simon India)",
+    "holding_pct": null,
+    "business": "Engineering services for fertilisers, chemicals, and allied industries; Proton SI AI-powered Project Control Tower"
+   },
+   {
+    "name": "Management services subsidiary",
+    "holding_pct": null,
+    "business": "HR solutions business (recruitment, payroll); business advisory services"
+   },
+   {
+    "name": "Financial services subsidiary (Zuari Finserv)",
+    "holding_pct": null,
+    "business": "Unified financial services platform offering bouquet of financial products; CRM system for lead management"
    },
    {
     "name": "Zuari International Limited (ZIntL)",
@@ -620,27 +765,27 @@
    {
     "name": "Zuari Infraworld India Ltd. (ZIIL)",
     "holding_pct": null,
-    "business": "Real estate development; The St. Regis Residences, Downtown Dubai (50:50 JV) entered handover phase; Development Management Model projects in Bengaluru, Hyderabad, Kolkata"
+    "business": "Real estate development; The St. Regis Residences, Downtown Dubai (232 ultra-luxury residences, 50:50 JV) entered handover/possession phase; Development Management Model projects in Bengaluru, Hyderabad, Kolkata"
    },
    {
     "name": "Zuari International Ltd. (ZIntL)",
     "holding_pct": null,
-    "business": "Consumer products distribution; expanded quick commerce partnerships (Zepto, Instamart); introduced staples; planning Punjab expansion"
+    "business": "Consumer products; expanded quick commerce presence via Zepto, Instamart; introduced staples; planning Punjab expansion; onboarding BigBasket, Blinkit, Amazon, Flipkart"
    },
    {
     "name": "Simon India Ltd. (SIL)",
     "holding_pct": null,
-    "business": "Engineering, Procurement and Construction (EPC); secured orders worth Rs 100.3 crore in FY26"
+    "business": "Engineering, Procurement and Construction (EPC); specialised engineering solutions; secured orders worth Rs 100.3 crore in FY26"
    },
    {
     "name": "Zuari Management Services Ltd. (ZMSL)",
     "holding_pct": null,
-    "business": "Payroll management, recruitment, manpower outsourcing; implemented Adrenalin HRMS across group"
+    "business": "Payroll management, recruitment, manpower outsourcing; implemented Adrenalin HRMS across ZIL and subsidiaries"
    },
    {
     "name": "Zuari Finserv Ltd. (ZFL)",
     "holding_pct": null,
-    "business": "Integrated financial services platform; launched Zuari Invest mobile app; revamped website; corporate financial solutions"
+    "business": "Integrated financial services platform; launched Zuari Invest mobile app; revamped website; corporate financial solutions including bulk/block deals"
    },
    {
     "name": "Zuari Insurance Brokers Ltd. (ZIBL)",
@@ -660,32 +805,32 @@
    {
     "name": "ZIAVPL (Zuari IAV Pvt. Ltd.)",
     "holding_pct": null,
-    "business": "Achieved highest-ever throughput; renegotiated OMC agreements"
+    "business": "Achieved highest-ever throughput; renegotiation of OMC agreements improved margins"
    },
    {
     "name": "ZEBPL (Zuari Envien Bio-Energy Pvt Ltd)",
     "holding_pct": null,
-    "business": "180 KLPD grain-based ethanol plant commissioned 1 Jan 2026; commercial production commenced and stabilised"
+    "business": "180 KLPD grain-based ethanol plant commissioned 1 Jan 2026; commercial production commenced and plant stabilised"
    },
    {
     "name": "Zuari International Limited (ZIntL)",
     "holding_pct": null,
-    "business": ""
+    "business": "Material unlisted subsidiary company, incorporated on 9 October 1995 in the State of Goa"
    },
    {
     "name": "Zuari Infraworld India Limited",
     "holding_pct": 100,
-    "business": "Real estate / Infrastructure"
+    "business": "Real estate"
    },
    {
     "name": "Indian Furniture Products Limited",
     "holding_pct": 72.45,
-    "business": "Furniture products"
+    "business": "Furniture"
    },
    {
     "name": "Simon India Limited",
     "holding_pct": 100,
-    "business": "Engineering / Project services"
+    "business": "Engineering"
    },
    {
     "name": "Zuari Management Services Limited",
@@ -695,7 +840,7 @@
    {
     "name": "Zuari International Limited",
     "holding_pct": 100,
-    "business": "Trading / Investments"
+    "business": "Investment/holding"
    },
    {
     "name": "Zuari Finserv Limited",
@@ -710,67 +855,97 @@
    {
     "name": "Zuari Furniture Limited",
     "holding_pct": 100,
-    "business": "Furniture products"
+    "business": "Furniture"
    },
    {
     "name": "Zuari Infra Middle East Limited",
     "holding_pct": null,
-    "business": "Real estate / Infrastructure (UAE)"
+    "business": "Real estate (Subsidiary of Zuari Infraworld India Ltd.)"
    },
    {
     "name": "Zuari Infraworld SJM Properties LLC",
     "holding_pct": null,
-    "business": "Real estate / Infrastructure (UAE)"
+    "business": "Real estate (Subsidiary of Zuari Infra Middle East Limited)"
    },
    {
     "name": "Simon India Limited",
     "holding_pct": null,
-    "business": "engineering"
+    "business": "Engineering"
    },
    {
     "name": "Zuari Management Services Limited",
     "holding_pct": null,
-    "business": "management services"
+    "business": "Management Services"
    },
    {
     "name": "Zuari Infraworld India Limited",
     "holding_pct": null,
-    "business": "infrastructure"
+    "business": "Infrastructure"
    },
    {
     "name": "Zuari International Limited",
     "holding_pct": null,
-    "business": "international operations"
+    "business": "International Trading"
    },
    {
     "name": "Zuari Finserv Limited",
     "holding_pct": null,
-    "business": "financial services"
+    "business": "Financial Services"
    },
    {
     "name": "Zuari Insurance Brokers Limited",
     "holding_pct": null,
-    "business": "insurance broking"
+    "business": "Insurance Broking"
    },
    {
     "name": "Indian Furniture Products Limited (IFPL)",
     "holding_pct": null,
-    "business": "furniture"
+    "business": "Furniture Manufacturing"
    },
    {
     "name": "Zuari Furniture Limited (formerly Forte Furniture Products Private Limited)",
     "holding_pct": null,
-    "business": "furniture"
+    "business": "Furniture Manufacturing"
    },
    {
     "name": "Indian Furniture Products Limited",
-    "holding_pct": 72.45,
-    "business": "Furniture"
+    "holding_pct": null,
+    "business": "Furniture business"
+   },
+   {
+    "name": "Zuari Furniture Limited (formerly Forte Furniture Products India Limited)",
+    "holding_pct": null,
+    "business": "Furniture business"
+   },
+   {
+    "name": "Simon India Limited",
+    "holding_pct": null,
+    "business": "Wholly owned subsidiary"
+   },
+   {
+    "name": "Zuari Infraworld India Limited",
+    "holding_pct": null,
+    "business": "Real estate"
+   },
+   {
+    "name": "Indian Furniture Products India Limited",
+    "holding_pct": null,
+    "business": "Subsidiary"
+   },
+   {
+    "name": "Globalware Trading and Holdings Limited",
+    "holding_pct": null,
+    "business": "Trading and holdings"
+   },
+   {
+    "name": "Adventz Finance Private Limited",
+    "holding_pct": null,
+    "business": "Finance"
    },
    {
     "name": "Simon India Limited",
     "holding_pct": 100.0,
-    "business": ""
+    "business": "Engineering/Construction"
    },
    {
     "name": "Zuari Management Services Limited",
@@ -780,12 +955,12 @@
    {
     "name": "Zuari Infraworld India Limited",
     "holding_pct": 100.0,
-    "business": "Infrastructure/Real Estate"
+    "business": "Real Estate/Infrastructure"
    },
    {
     "name": "Zuari International Limited",
     "holding_pct": 100.0,
-    "business": ""
+    "business": "Investment/Holding"
    },
    {
     "name": "Zuari Finserv Limited",
@@ -803,24 +978,19 @@
     "business": "Furniture"
    },
    {
-    "name": "Zuari Infraworld India Limited",
-    "holding_pct": null,
-    "business": "Real estate"
-   },
-   {
     "name": "Zuari International Limited",
     "holding_pct": null,
-    "business": ""
+    "business": "Not specified"
    },
    {
     "name": "Zuari Management Services Limited",
     "holding_pct": null,
-    "business": ""
+    "business": "Management services"
    },
    {
     "name": "Simon India Limited",
     "holding_pct": null,
-    "business": ""
+    "business": "Not specified"
    },
    {
     "name": "Indian Furniture Products Limited",
@@ -843,6 +1013,16 @@
     "business": "Financial services"
    },
    {
+    "name": "Zuari Insurance Brokers Limited",
+    "holding_pct": null,
+    "business": "Insurance broking"
+   },
+   {
+    "name": "Zuari IAV Private Limited",
+    "holding_pct": null,
+    "business": "Not specified"
+   },
+   {
     "name": "Zuari Infraworld India Limited",
     "holding_pct": null,
     "business": ""
@@ -850,15 +1030,30 @@
    {
     "name": "Zuari Infra Middle East Limited",
     "holding_pct": null,
-    "business": "a subsidiary of Zuari Infraworld India Limited"
+    "business": ""
    },
    {
     "name": "Zuari Infraworld SJM Properties LLC",
     "holding_pct": null,
-    "business": "a subsidiary of Zuari Infra Middle East Limited"
+    "business": ""
+   },
+   {
+    "name": "Zuari Management Services Limited",
+    "holding_pct": null,
+    "business": ""
    },
    {
     "name": "Indian Furniture Products Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Simon India Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Zuari International Limited",
     "holding_pct": null,
     "business": ""
    },
@@ -875,322 +1070,134 @@
    {
     "name": "Zuari Furniture Limited (formerly Forte Furniture Products India Limited)",
     "holding_pct": null,
-    "business": "(w.e.f. 30th September 2024)"
+    "business": ""
    },
    {
-    "name": "Zuari Furniture Limited (formerly Forte Furniture Products India Limited)",
+    "name": "Zuari Envien Bioenergy Private Limited",
     "holding_pct": null,
     "business": ""
    },
    {
-    "name": "Zuari Infraworld India Limited",
+    "name": "Zuari IAV Private Limited",
     "holding_pct": null,
-    "business": "Real estate development"
+    "business": ""
    },
    {
-    "name": "Indian Furniture Products India Limited",
+    "name": "Simon Engineering and Partners LLC",
     "holding_pct": null,
-    "business": "Furniture manufacturing"
+    "business": "Engineering services (Sultanate of Oman)"
    },
    {
-    "name": "Simon India Limited",
+    "name": "Brajbhumi Nirmaan Private Limited",
     "holding_pct": null,
-    "business": "Wholly owned subsidiary of Holding Company"
+    "business": "Joint venture - real estate/construction"
    },
    {
     "name": "Zuari Infraworld SJM Properties LLC (ZISJM)",
     "holding_pct": null,
-    "business": "Project developer for Dubai real estate project"
+    "business": "Real estate development in Dubai, UAE; wholly owned subsidiary of Zuari Industries Limited"
    },
    {
-    "name": "Zuari Management Services Limited",
+    "name": "Burj District Development Limited (BDDL)",
     "holding_pct": null,
-    "business": "Holds shares in Zuari Agro Chemicals Limited"
+    "business": "JV company in Cayman Islands between ZISJM and Green Tree Property Management Co. LLC"
    },
    {
-    "name": "Premium Exchange and Finance Limited",
+    "name": "Burj District One Limited (BDO)",
     "holding_pct": null,
-    "business": ""
-   },
-   {
-    "name": "Globalware Trading and Holdings Limited",
-    "holding_pct": null,
-    "business": ""
-   },
-   {
-    "name": "Adventz Finance Private Limited",
-    "holding_pct": null,
-    "business": ""
+    "business": "Wholly owned subsidiary of BDDL; owns plot of land for 'Exquisite Living Residences' project in Jebel Ali Freezone, Dubai"
    },
    {
     "name": "Indian Furniture Products Limited",
     "holding_pct": 86.05,
-    "business": "Furniture products"
+    "business": "Furniture"
    },
    {
     "name": "Simon India Limited",
-    "holding_pct": 100.0,
+    "holding_pct": 100,
     "business": "Engineering, procurement and construction (EPC) services"
    },
    {
     "name": "Zuari Infraworld India Limited",
-    "holding_pct": 100.0,
+    "holding_pct": 100,
     "business": "Real estate development"
    },
    {
-    "name": "Zuari Furniture Limited (formerly Forte Furniture Products India Limited)",
-    "holding_pct": 100.0,
-    "business": "Furniture products"
+    "name": "Zuari International Limited",
+    "holding_pct": 100,
+    "business": ""
    },
    {
     "name": "Zuari Infra Middle East Limited",
-    "holding_pct": 100.0,
-    "business": "Real estate/infrastructure (UAE)"
+    "holding_pct": 100,
+    "business": "Real estate/infrastructure"
    },
    {
     "name": "Zuari Infraworld SJM Properties LLC",
-    "holding_pct": 100.0,
-    "business": "Real estate (UAE)"
-   }
-  ],
-  "borrowings": [
-   {
-    "lender_or_type": "State Bank of India",
-    "amount_cr": null,
-    "note": "Listed as Banker"
-   },
-   {
-    "lender_or_type": "Canara Bank",
-    "amount_cr": null,
-    "note": "Listed as Banker"
-   },
-   {
-    "lender_or_type": "ICICI Bank",
-    "amount_cr": null,
-    "note": "Listed as Banker"
-   },
-   {
-    "lender_or_type": "Non-Convertible Debentures (NCDs)",
-    "amount_cr": 200,
-    "note": "2,000 outstanding secured, redeemable, unlisted NCDs of face value of Rs 10,00,000/- each, aggregating to Rs 200 Crore as at end of FY26"
-   },
-   {
-    "lender_or_type": "7% Non-Convertible Redeemable Preference Shares (NCRPS)",
-    "amount_cr": 5.08,
-    "note": "50,81,448, 7% NCRPS of face value of Rs 10/- each remain outstanding as on the date of this Report (after redemption of 81,448 shares post FY26)"
-   },
-   {
-    "lender_or_type": "Floating interest rate borrowings",
-    "amount_cr": null,
-    "note": "Exposed to changes in market interest rates; managed through prudent debt management and appropriate hedging strategies"
-   },
-   {
-    "lender_or_type": "Short Term Bank Facilities",
-    "amount_cr": 5.85,
-    "note": "Rated CARE A3"
-   },
-   {
-    "lender_or_type": "Long Term Bank Facilities",
-    "amount_cr": 661.64,
-    "note": "Rated CARE BBB-; Stable"
-   },
-   {
-    "lender_or_type": "Non-current borrowings",
-    "amount_cr": 301.07,
-    "note": "As at 31 Mar 2026"
-   },
-   {
-    "lender_or_type": "Current borrowings",
-    "amount_cr": 857.3,
-    "note": "As at 31 Mar 2026"
-   },
-   {
-    "lender_or_type": "Variable rate borrowings",
-    "amount_cr": 794.6,
-    "note": "As at 31 Mar 2026"
-   },
-   {
-    "lender_or_type": "Fixed rate borrowings",
-    "amount_cr": 363.77,
-    "note": "As at 31 Mar 2026"
-   },
-   {
-    "lender_or_type": "Working capital demand loan (USD 55.50 lakhs)",
-    "amount_cr": 52.53,
-    "note": "Fully hedged against currency risk"
-   },
-   {
-    "lender_or_type": "Aditya Birla Finance Ltd.",
-    "amount_cr": 49.0,
-    "note": "Charge creation/satisfaction involves practical challenges, 30 days delay, ROC Goa"
-   },
-   {
-    "lender_or_type": "Bajaj Finance Limited",
-    "amount_cr": 50.0,
-    "note": "Company in process of filing charge creation/satisfaction with concerned ROC"
-   },
-   {
-    "lender_or_type": "State Bank of India and District Co-Operative Bank Limited",
-    "amount_cr": null,
-    "note": "Hypothecation charge on entire Current Assets and Charge on pledge of finish, W.I.P goods, Raw Material and additional charge on land, Building and plant and machinery"
-   },
-   {
-    "lender_or_type": "ICICI Bank Limited",
-    "amount_cr": 28.98,
-    "note": "Rupee term loan, 9.65% p.a., secured by pari passu charge on Sugar/Ethanol/Power plant assets and pledge of 12,00,000 Chambal Fertilizers shares"
-   },
-   {
-    "lender_or_type": "Canara Bank",
-    "amount_cr": 173.93,
-    "note": "Rupee term loan, 9.85% p.a., secured by mortgage of land in Mandya and Goa, pledge of 800,000 Chambal Fertilizers shares"
-   },
-   {
-    "lender_or_type": "Bajaj Finance Limited",
-    "amount_cr": 467.22,
-    "note": "Multiple facilities totaling INR 46,722 lakhs across 3 loans, secured by pledge of Chambal Fertilizers shares"
-   },
-   {
-    "lender_or_type": "Tata Capital Limited",
-    "amount_cr": 131.8,
-    "note": "Two facilities totaling INR 13,180 lakhs, secured by pledge of Chambal Fertilizers and Gillette India shares"
-   },
-   {
-    "lender_or_type": "Axis Finance Limited",
-    "amount_cr": 346.06,
-    "note": "Three facilities totaling INR 34,606 lakhs, secured by mortgage of land in Goa and Chennai, pledge of Chambal Fertilizers shares"
-   },
-   {
-    "lender_or_type": "Jio Credit Limited",
-    "amount_cr": 79.0,
-    "note": "Facility of INR 9,000 lakhs, 9.10% p.a., secured by pledge of 4,143,000 Chambal Fertilizers shares"
-   },
-   {
-    "lender_or_type": "360 One Wealth Prime Limited",
-    "amount_cr": 92.76,
-    "note": "Facility of INR 10,000 lakhs, 10.25% p.a., secured by pledge of Chambal Fertilizers and Gillette India shares"
-   },
-   {
-    "lender_or_type": "Aditya Birla Finance Limited",
-    "amount_cr": 66.7,
-    "note": "Two facilities totaling INR 6,670 lakhs, secured by pledge of Chambal Fertilizers and Zuari Agro Chemicals shares"
-   },
-   {
-    "lender_or_type": "Aditya Birla Capital Limited",
-    "amount_cr": 24.15,
-    "note": "Facility of INR 2,500 lakhs, 9.50% p.a., secured by pledge of 2,750,000 Zuari Agro Chemicals shares"
-   },
-   {
-    "lender_or_type": "Nuvama Wealth Finance Limited",
-    "amount_cr": 40.0,
-    "note": "Short term loan, 10.50% p.a., secured by pledge of Chambal Fertilizers and Zuari Agro Chemicals shares"
-   },
-   {
-    "lender_or_type": "Barclays Investment and Loans (India) Private Limited",
-    "amount_cr": 187.0,
-    "note": "Loan, 10.30% p.a., secured by pledge of Chambal Fertilizers and Gillette India shares"
-   },
-   {
-    "lender_or_type": "State Bank of India",
-    "amount_cr": 131.07,
-    "note": "Cash credit and working capital demand loans totaling INR 13,107 lakhs"
-   },
-   {
-    "lender_or_type": "Zila Sahakari Bank Limited",
-    "amount_cr": 123.98,
-    "note": "Cash credit facilities, 8.15% p.a., secured by first charge on current assets and pari passu charge on land/building/plant"
-   },
-   {
-    "lender_or_type": "ICICI Bank Limited (WCDL)",
-    "amount_cr": 10.0,
-    "note": "Working capital demand loan, 10.20% p.a."
-   },
-   {
-    "lender_or_type": "Non-Convertible Debentures",
-    "amount_cr": 199.54,
-    "note": "Secured, unrated, unlisted NCDs of INR 20,000 lakhs, 11.00% p.a., redeemable 30 Sep 2026, secured by pledge of Chambal Fertilizers and Gillette India shares"
-   },
-   {
-    "lender_or_type": "7% NCRPS",
-    "amount_cr": 5.24,
-    "note": "Liability component, redeemable after 12 years from allotment"
-   },
-   {
-    "lender_or_type": "8.5% NCRPS",
-    "amount_cr": 167.28,
-    "note": "114.50 lakh shares, cumulative, redeemable Mar 2029 (85L) and Mar 2027 (29.5L), at price band INR 150-217/share"
-   },
-   {
-    "lender_or_type": "External Commercial Borrowing",
-    "amount_cr": 4.21,
-    "note": "From Fabryki Mebli FORTE, 2.5% + EURIBOR, 72 months, lender waived amount but pending RBI approval"
-   },
-   {
-    "lender_or_type": "Silverstone Securities Private Limited",
-    "amount_cr": 0,
-    "note": "Secured loan of INR 1,900 lakhs (31 March 2025) carrying interest @ 12.00% p.a., fully repaid during the year"
-   },
-   {
-    "lender_or_type": "Term loans (implied)",
-    "amount_cr": null,
-    "note": "Expected repayment of term loans to reduce finance costs"
+    "holding_pct": 100,
+    "business": "Real estate"
    }
   ],
   "auditor": {
    "name": "M/s V Sankar Aiyar & Co., Chartered Accountants",
-   "opinion": "The Auditors' Reports on the standalone and consolidated financial statements do not contain any qualification, reservation or adverse remark and are self-explanatory and do not require any further explanation.",
+   "opinion": "No qualification, reservation or adverse remark; self-explanatory",
    "key_audit_matters": [
-    "Assessment of tax litigations, provisions and contingent liabilities (refer Note 23, 38(i) and 40A of standalone financial statements)",
-    "Provisions and Contingent Liabilities",
+    "Assessment of tax litigations, provisions and contingent liabilities",
+    "Provisions, Contingent Liabilities and Contingent Assets under Ind AS 37",
     "Impairment assessment of non-current investments and loans in subsidiaries and joint ventures",
     "Valuation of Inventory",
     "Recoverability of deferred tax assets",
-    "Assessment of tax litigations, provisions and contingent liabilities",
     "Impairment Assessment of Goodwill (INR 13,197.98 lakhs relating to real estate and sugar business)",
-    "Recoverability of deferred tax assets (INR 9,561.62 lakhs on carried forward tax losses and unabsorbed depreciation)",
-    "Valuation of Inventories (INR 44,713.36 lakhs at balance sheet date)",
-    "Investments valuation (associate Texmaco Infrastructure & Holdings Limited - investments constitute 83.63% of total assets)",
+    "Recoverability of deferred tax assets (INR 9,561.62 lakhs for carried forward tax losses and unabsorbed depreciation)",
+    "Valuation of Inventories (INR 44,713.36 lakhs at 31 March 2026)",
+    "Investments valuation (constituting 83.63% of associate's total assets)",
     "Estimates with respect to recognition of deferred tax assets on unused tax losses (associate Zuari Agro Chemicals Limited)",
-    "Assessment of Going Concern Basis (associate Zuari Agro Chemicals Limited ceased fertilizer operations)",
+    "Assessment of Going Concern Basis (associate Zuari Agro Chemicals Limited)",
     "Assessment of the appropriateness of the going concern assumption for the Holding Company",
-    "Provision made for Right of way charges in relation to laying Company's Pipeline on Government Land (Zuari IAV Private Limited)"
+    "Provision made for Right of Way charges in relation to laying Company's Pipeline on Government Land (Zuari IAV Private Limited)"
    ],
    "qualifications_or_emphasis": [
-    "The title deeds of all immovable properties (other than properties where the Company is the lessee and the lease agreements are duly executed in favour of the lessee) disclosed in the financial statements are held in the name of the Company except as provided in Note No. 49... Name of the company Zuari Agro Chemicals Investment Limited has changed several times, mutation in property / Zuari Industries Limited is pending.",
-    "The quarterly returns / statements filed by the Company with such banks are not in agreement with the books of accounts of the Company.",
-    "The Company has not entered into any non-cash transactions with directors or persons connected with him.",
-    "The Company is not required to be registered under section 45-IA of the Reserve Bank of India Act, 1934.",
-    "There is one Core Investment Company (CIC) as a part of Group which is not required to be registered with Reserve Bank of India. The auditor has not separately evaluated whether the information provided by the management is accurate and complete.",
-    "The Company has not incurred cash losses during the financial year covered by audit and in the immediately preceding financial year.",
-    "There has been no resignation of the statutory auditors during the year.",
-    "No material uncertainty exists as on the date of the audit report that company is capable of meeting its liabilities existing at the date of balance sheet as and when they fall due within a period of one year from the balance sheet date.",
-    "The Company is not required to spend any amount on corporate social responsibility under section 135 of the Companies Act during the year.",
-    "Audit trail (edit log) feature not enabled at database level for Zuari IAV Private Limited (component auditor unable to comment)",
+    "Title deeds of immovable properties not held in the name of the Company (Note No. 49)",
+    "Quarterly returns/statements filed with banks for working capital limits not in agreement with books of accounts (Note No. 50(G))",
+    "Internal audit report considered for the period under audit",
+    "No non-cash transactions with directors or persons connected",
+    "Company not required to be registered under section 45-IA of RBI Act, 1934",
+    "One Core Investment Company (CIC) as part of Group not required to be registered with RBI; not separately evaluated for accuracy and completeness",
+    "No cash losses during financial year and immediately preceding financial year",
+    "No resignation of statutory auditors during the year",
+    "No material uncertainty exists regarding capability to meet liabilities within one year from balance sheet date",
+    "Company not required to spend on CSR under section 135 of Companies Act",
+    "Audit trail (edit log) feature not enabled at database level for Zuari IAV Private Limited",
     "Component auditor of New Eros Tradecom Limited has not reported on audit trail",
-    "Reporting on audit trail of component entities not done by auditors of Zuari Infraworld India Limited (wholly owned subsidiary) in their audit report on consolidated financial statements"
+    "Reporting on audit trail of Zuari Infraworld India Limited not done by auditors on consolidated financial statements"
    ]
   },
   "governance": {
    "director_changes": [
+    "Mrs. Jyotsna Poddar (DIN: 00055736) retires by rotation and offers herself for re-appointment at 58th AGM on 21 September 2026",
+    "Continuation of Mr. Saroj Kumar Poddar (DIN: 00008654) as Non-Executive Director proposed as Special Resolution at 58th AGM",
     "Re-appointment of Mr. Saroj Kumar Poddar (DIN: 00008654) as Director, liable to retire by rotation",
     "Continuation of Mr. Saroj Kumar Poddar (DIN: 00008654), aged 75 years, as Non-Executive Director",
     "Continuation of Mrs. Jyotsna Poddar (DIN: 00055736), aged 75 years, as Non-Executive Director",
     "Mr. Alok Saxena (DIN: 08640419) appointed as Additional Director w.e.f. 13 November 2025; subsequently appointed as Non-Executive Director by Members via Postal Ballot on 22 January 2026",
-    "Mr. Sanjeev Lall (DIN: 08740906) appointed as Additional Director (Independent Director) for 5 years w.e.f. 13 November 2025; approved by Members via Special Resolution through Postal Ballot on 22 January 2026",
-    "Mr. Nishant Dalal resigned as Chief Financial Officer and KMP w.e.f. close of business hours on 27 February 2026",
-    "Mr. Jatin Jain appointed as Chief Financial Officer and KMP w.e.f. 28 February 2026",
-    "Mr. Alok Saxena re-appointed as Whole-time Director and KMP (Executive Director) for 2 years w.e.f. 1 July 2026 to 30 June 2028; approved by Members via Special Resolution through Postal Ballot on 28 June 2026",
-    "Mr. Akshay Poddar (DIN: 00008686) appointed as Additional Director w.e.f. 13 November 2025; subsequently appointed as Non-Executive Director by Members via Ordinary Resolution through Postal Ballot on 22 January 2026",
-    "Mr. Akshay Poddar was appointed as a Non-Executive Director of the Company with effect from 13 November 2025.",
-    "Mr. Sanjeev Lall was appointed as an Independent Director of the Company with effect from 13 November 2025.",
-    "Mr. Athar Shahab resigned as a Non-Executive Director of Zuari Agro Chemicals Limited with effect from close of business hours on 2 June 2026.",
+    "Mr. Sanjeev Lall (DIN: 08740906) appointed as Additional Director (Independent) for 5 years w.e.f. 13 November 2025; approved by Members via Special Resolution through Postal Ballot on 22 January 2026",
+    "Mr. Nishant Dalal resigned as CFO and KMP w.e.f. close of business hours on 27 February 2026",
+    "Mr. Jatin Jain appointed as CFO and KMP w.e.f. 28 February 2026",
+    "Mr. Alok Saxena re-appointed as Whole-time Director (Executive Director) for 2 years w.e.f. 1 July 2026 to 30 June 2028; approved by Members via Special Resolution through Postal Ballot on 28 June 2026",
+    "Mr. Akshay Poddar appointed as Additional Director w.e.f. 13 November 2025; appointed as Non-Executive Director by Members via Ordinary Resolution through Postal Ballot on 22 January 2026",
+    "Mr. Akshay Poddar appointed as Non-Executive Director with effect from 13 November 2025",
+    "Mr. Sanjeev Lall appointed as Independent Director with effect from 13 November 2025",
+    "Mr. Athar Shahab resigned as Non-Executive Director of Zuari Agro Chemicals Limited with effect from close of business hours on 2 June 2026",
+    "Mr. Nishant Dalal resigned and ceased to be Chief Financial Officer and Key Managerial Personnel with effect from close of business hours on 27 February 2026",
+    "Mr. Jatin Jain appointed as Chief Financial Officer and Key Managerial Personnel with effect from 28 February 2026",
     "Mr. Akshay Poddar appointed as Non-Executive Director on November 13, 2025",
     "Mr. Sanjeev Lall appointed as Independent Director on November 13, 2025",
-    "Mr. Nishant Dalal resigned as Chief Financial Officer and Key Managerial Personnel w.e.f. close of business hours on February 27, 2026.",
-    "Mr. Jatin Jain appointed as Chief Financial Officer and Key Managerial Personnel w.e.f. February 28, 2026.",
-    "Mr. Sanjeev Lall (DIN: 08740906) appointed as Independent Director for 5 years from November 13, 2025 to November 12, 2030, approved by Members via Postal Ballot on January 22, 2026.",
-    "Mr. Akshay Poddar (DIN: 00008686) appointed as Additional Director (Non-Executive) w.e.f. November 13, 2025, subsequently appointed as Non-Executive Director by Members via Postal Ballot on January 22, 2026.",
-    "Mr. Athar Shahab elected as Chairman of CSR Committee w.e.f. August 12, 2025.",
-    "Mr. Sanjeev Lall inducted as member of CSR Committee w.e.f. November 13, 2025.",
+    "Mr. Nishant Dalal resigned and ceased to be Chief Financial Officer and Key Managerial Personnel of the Company with effect from the close of business hours on February 27, 2026.",
+    "Mr. Jatin Jain was appointed as the Chief Financial Officer and Key Managerial Personnel of the Company with effect from February 28, 2026.",
+    "Mr. Sanjeev Lall (DIN: 08740906) was appointed as an Independent Director of the Company for a term of five (5) consecutive years commencing from November 13, 2025 to November 12, 2030 (both days inclusive) by the Board of Directors of the Company, based on the recommendation of the Nomination and Remuneration Committee, subject to the approval of the Members of the Company. Subsequently, the Members approved his appointment as an Independent Director by way of a Special Resolution passed through Postal Ballot on January 22, 2026.",
+    "Mr. Akshay Poddar (DIN: 00008686) was appointed as an Additional Director of the Company with effect from November 13, 2025 by the Board of Directors of the Company, based on the recommendation of the Nomination and Remuneration Committee of the Company. Subsequently, the Members appointed him as a Non-Executive Director of the Company by way of an Ordinary Resolution passed through Postal Ballot on January 22, 2026.",
+    "Mr. Athar Shahab, Managing Director of the Company and a member of CSR Committee was elected as Chairman of the CSR Committee with effect from 12 August 2025.",
+    "Mr. Sanjeev Lall was inducted as a member of the CSR Committee with effect from 13 November 2025.",
     "Mr. Deepak Amitabh \u2013 Independent and Non-Executive Director (w.e.f. 11 December 2024)",
     "Mr. Sanjeev Lall \u2013 Independent and Non-Executive Director (w.e.f. 13 November 2025)",
     "Mr. Akshay Poddar \u2013 Non-Executive Director (w.e.f. 13 November 2025)",
@@ -1266,6 +1273,38 @@
      "pct": 9.86
     },
     {
+     "name": "New Eros Tradecom Limited",
+     "pct": 4.02
+    },
+    {
+     "name": "Saroj Kumar Poddar as Trustee",
+     "pct": 4.03
+    },
+    {
+     "name": "Duke Commerce Limited",
+     "pct": 1.01
+    },
+    {
+     "name": "Jyotsna Poddar",
+     "pct": 1.25
+    },
+    {
+     "name": "Saroj Kumar Poddar as Individual",
+     "pct": 1.08
+    },
+    {
+     "name": "Akshay Poddar",
+     "pct": 0.07
+    },
+    {
+     "name": "Adventz Securities Enterprises Limited",
+     "pct": 0.33
+    },
+    {
+     "name": "Jeewan Jyoti Medical Society",
+     "pct": 0.47
+    },
+    {
      "name": "Bombay Trading Co Private Limited",
      "pct": null
     },
@@ -1280,21 +1319,61 @@
     {
      "name": "Texmaco Infrastructure and Holdings Limited",
      "pct": 9.26
-    },
-    {
-     "name": "Saroj Kumar Poddar as Trustee",
-     "pct": 4.03
-    },
-    {
-     "name": "New Eros Tradecom Limited",
-     "pct": 4.02
     }
    ],
-   "auditor_change": "M/s. V Sankar Aiyar & Co re-appointed as Statutory Auditors for second term of five consecutive years from conclusion of 57th AGM till conclusion of 62nd AGM",
+   "auditor_change": "Re-appointed M/s. V Sankar Aiyar & Co as Statutory Auditors for second term of 5 years from conclusion of 57th AGM till conclusion of 62nd AGM",
    "promoter_holding_pct": 56.71
   },
   "people": {
    "key_management": [
+    {
+     "name": "Saroj Kumar Poddar",
+     "role": "Chairman"
+    },
+    {
+     "name": "Athar Shahab",
+     "role": "Managing Director"
+    },
+    {
+     "name": "Jatin Jain",
+     "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Yadvinder Goyal",
+     "role": "Company Secretary"
+    },
+    {
+     "name": "Vijay V. Paranjape",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Jyotsna Poddar",
+     "role": "Non-Executive Director"
+    },
+    {
+     "name": "Suneet S. Maheshwari",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Akshay Poddar",
+     "role": "Non-Executive Director"
+    },
+    {
+     "name": "Deepak Amitabh",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Alok Saxena",
+     "role": "Executive Director"
+    },
+    {
+     "name": "Manju Gupta",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Sanjeev Lall",
+     "role": "Independent Director"
+    },
     {
      "name": "Mr. Saroj K. Poddar",
      "role": "Chairman"
@@ -1308,35 +1387,15 @@
      "role": "Executive Director"
     },
     {
-     "name": "Mr. Jatin Jain",
-     "role": "Chief Financial Officer"
-    },
-    {
-     "name": "Mr. Yadvinder Goyal",
-     "role": "Company Secretary"
-    },
-    {
      "name": "Mr. Vijay V. Paranjape",
      "role": "Independent Director"
-    },
-    {
-     "name": "Mrs. Jyotsna Poddar",
-     "role": "Non-Executive Director"
     },
     {
      "name": "Mr. Suneet S. Maheshwari",
      "role": "Independent Director"
     },
     {
-     "name": "Mr. Akshay Poddar",
-     "role": "Non-Executive Director"
-    },
-    {
      "name": "Mr. Deepak Amitabh",
-     "role": "Independent Director"
-    },
-    {
-     "name": "Mr. Sanjeev Lall",
      "role": "Independent Director"
     },
     {
@@ -1344,59 +1403,51 @@
      "role": "Independent Director"
     },
     {
-     "name": "Yadvinder Goyal",
-     "role": "Company Secretary"
+     "name": "Mr. Sanjeev Lall",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Mrs. Jyotsna Poddar",
+     "role": "Non-Executive Director"
+    },
+    {
+     "name": "Mr. Akshay Poddar",
+     "role": "Non-Executive Director"
     },
     {
      "name": "Mr. Alok Saxena",
      "role": "Whole-time Director (Executive Director)"
     },
     {
+     "name": "Mr. Jatin Jain",
+     "role": "Chief Financial Officer"
+    },
+    {
      "name": "Saroj Kumar Poddar",
-     "role": "Chairman, DIN: 00008654"
+     "role": "Chairman (DIN: 00008654)"
     },
     {
      "name": "Mr. Alok Saxena",
      "role": "Whole-time Director"
     },
     {
-     "name": "Saroj Kumar Poddar",
-     "role": "Non-Executive Chairman"
+     "name": "Mr. Yadvinder Goyal",
+     "role": "Company Secretary"
     },
     {
-     "name": "Athar Shahab",
-     "role": "Managing Director"
+     "name": "Saroj Kumar Poddar",
+     "role": "Non-Executive Chairman"
     },
     {
      "name": "Alok Saxena",
      "role": "Whole-time Director"
     },
     {
-     "name": "Jyotsna Poddar",
-     "role": "Non-Executive Director"
-    },
-    {
      "name": "Vijay Vyankatesh Paranjape",
      "role": "Independent Director"
     },
     {
-     "name": "Manju Gupta",
-     "role": "Independent Director"
-    },
-    {
      "name": "Suneet Shriniwas Maheshwari",
-     "role": "Independent Director"
-    },
-    {
-     "name": "Deepak Amitabh",
-     "role": "Independent Director"
-    },
-    {
-     "name": "Akshay Poddar",
-     "role": "Non-Executive Director"
-    },
-    {
-     "name": "Sanjeev Lall",
      "role": "Independent Director"
     },
     {
@@ -1422,10 +1473,6 @@
     {
      "name": "Vijay Vyankatesh Paranjape",
      "role": "Director"
-    },
-    {
-     "name": "Jatin Jain",
-     "role": "Chief Financial Officer"
     },
     {
      "name": "Mr. Saroj Kumar Poddar",
@@ -1460,19 +1507,7 @@
      "role": "Director"
     },
     {
-     "name": "Sushil Kumar Roongta",
-     "role": "Director"
-    },
-    {
      "name": "Manju Gupta",
-     "role": "Director"
-    },
-    {
-     "name": "Vijay V Paranjape",
-     "role": "Director"
-    },
-    {
-     "name": "Bhaskar Chatterjee",
      "role": "Director"
     },
     {
@@ -1493,7 +1528,7 @@
     },
     {
      "name": "Ajay Gupta",
-     "role": "Partner, V. Sankar Aiyar & Co. (Auditor)"
+     "role": "Partner, V. Sankar Aiyar & Co."
     }
    ],
    "employees": 613
@@ -1502,80 +1537,372 @@
    "Sugar, Power & Ethanol Division achieved highest-ever annual crushing of 159.7 lakh quintals in FY26",
    "Total cane crushed during season reached record 163.7 lakh quintals",
    "Sugar production of 14.8 lakh quintals during season, 13% increase over previous season",
-   "Highest-ever capacity utilisation of 101.7% achieved",
-   "Ethanol production registered healthy growth of over 10% during the year",
-   "180 KLPD grain-based ethanol facility at Lakhimpur commissioned in Jan 2026 through joint venture Zuari Envien Bioenergy Pvt. Ltd.",
-   "The St. Regis Residences, Dubai reached completion during the year with handovers underway",
-   "Zuari Infraworld expanded Development Management portfolio with mandates of ~Rs 5,000 crore GDV",
-   "Zuari Finserv reported EBITDA growth of over 61% and commenced implementation of new technology platform",
+   "Highest-ever capacity utilisation of 101.7% achieved during FY26",
+   "Ethanol production registered healthy growth of over 10% during FY26",
+   "The St. Regis Residences, Dubai reached completion during FY26 with handovers underway",
+   "Zuari Infraworld expanded Development Management portfolio with mandates of ~H5,000 crore GDV",
+   "Zuari Envien Bioenergy commissioned grain-based ethanol plant in Jan 2026",
+   "Zuari Indian Oil Adani Ventures achieved highest-ever throughput",
+   "Standalone total income increased to H994.9 crore from H979.9 crore in previous year",
+   "Standalone EBITDA improved to H191.5 crore",
+   "Standalone profit after tax of H12.1 crore vs loss of H37.4 crore in FY25",
+   "Consolidated total income stood at H1,155.1 crore",
+   "Consolidated EBITDA increased by 12.2% to H181 crore",
+   "Consolidated profit before tax (before exceptional items) improved to H131.5 crore vs loss of H67.8 crore",
+   "Zuari Finserv reported EBITDA growth of over 61%",
    "Zuari Insurance Brokers recorded EBITDA growth of 54%",
-   "Zuari Management Services implemented comprehensive compensation restructuring aligned with new Labour Codes",
-   "Simon India enhanced technical capabilities through strategic collaborations and onboarding domain experts",
-   "Standalone total income increased to Rs 994.9 crore from Rs 979.9 crore in previous year",
-   "Standalone EBITDA improved to Rs 191.5 crore",
-   "Standalone profit after tax of Rs 12.1 crore vs loss of Rs 37.4 crore in FY25",
-   "Consolidated total income stood at Rs 1,155.1 crore",
-   "Consolidated EBITDA increased by 12.2% to Rs 181 crore",
-   "Consolidated profit before tax (before exceptional items) improved to Rs 131.5 crore from loss of Rs 67.8 crore",
-   "58th AGM scheduled for 21 September 2026 at 02:30 P.M. through VC/OAVM",
-   "Dividend @10% i.e., Rs 1/- per equity share of face value Rs 10/- each on 2,97,81,184 equity shares for FY ended 31 March 2026",
-   "Record date for dividend: Monday, 14 September 2026",
-   "Remote e-voting period: 17 September 2026 (09:00 A.M.) to 20 September 2026 (5:00 P.M.)",
-   "Cut-off date for voting: Monday, 14 September 2026",
-   "EVEN No. 141218 for e-voting",
-   "Cost Auditor remuneration ratified at Rs 1,50,000 plus applicable taxes and out-of-pocket expenses for FY 2026-27",
+   "Simon India completed projects worth ~H50 crore including fifth evaporator and 8,000-tonne phosphoric acid tank",
+   "First structured sustainability assessment for SPE Division at GSMA conducted in FY26",
+   "ESG Report covers period 1 April 2025 to 31 March 2026, limited to directly controlled operations of SPE Division at GSMA",
+   "Digital ecosystem across SPE value chain includes Saksham, Srijan, IVRS, Farmer Sangam, Saarthi, Aira, Ezymsgs, Ganna App, CritiSense, DigiLog, SPE BI Cockpit, Setu",
+   "Zuari Finserv launched unified financial services platform and CRM system",
+   "Zuari Insights in-house performance tracking platform introduced",
+   "Catalyst digital innovation platform launched for employee idea submission",
+   "Adrenalin HRMS implementation strengthening people management",
+   "AskHR AI-powered HR assistant and Toastmasters chapter introduced",
+   "Zero fatalities, LTIFR and TRIR at zero per million hours in FY26",
+   "Gender ratio among permanent employees doubled over previous year (though female representation at 0.3%)",
+   "Cane Excellence Programme: trench planting increased from 32% (2021) to 63% (2025); autumn planting expanded from 800 ha (FY21) to 4,000 ha (FY26)",
+   "250 demonstration plots established (200 in FY26) with average yield 890 quintals/hectare",
+   "7,800 Pro Trays enabled ~6 lakh plants under Sugarcane Transplanting Programme",
+   "Community initiatives: 4.5 km drinking-water pipeline (250 families), waiting hall at Khamariya health centre (~1,000 people), solar street lights, RO plants, scholarships, medical camps",
+   "58th AGM scheduled for 21 September 2026 at 02:30 PM IST via VC/OAVM",
    "Registered Office: Jai Kisaan Club, Jalvayu Colony Road, Near MES College, Zuarinagar, Sancoale, Goa \u2013 403 726",
-   "RTA: Zuari Finserv Limited, A-32, First Floor, Mohan Cooperative Industrial Estate, Mathura Road, Badarpur, New Delhi \u2013 110044",
+   "Corporate Office: 5th Floor, Tower - A, Global Business Park, Sector-26, M.G. Road, Gurugram, Haryana - 122 002",
+   "CIN: L65921GA1967PLC000157",
+   "AGM scheduled for 21 September 2026 at 02:30 P.M. through VC/OAVM",
+   "Record date for dividend: Monday, 14 September 2026",
+   "Remote e-voting period: 17 September 2026 (09:00 A.M.) to 20 September 2026 (05:00 P.M.)",
+   "Cut-off date for voting: Monday, 14 September 2026",
+   "EVEN No. for e-voting: 141218",
+   "Registrar and Transfer Agent: Zuari Finserv Limited, A-32, First Floor, Mohan Cooperative Industrial Estate, Mathura Road, Badarpur, New Delhi \u2013 110044",
+   "Scrutinizer for e-voting: M/s Aditi Agarwal & Associates, Company Secretaries",
+   "Cost Auditor remuneration ratified: Rs 1,50,000 plus applicable taxes and out-of-pocket expenses for FY 2026-27",
    "Unclaimed dividend for FY 2018-19 due for transfer to IEPF by 02-11-2026",
-   "SEBI mandate for physical shareholders to update PAN and KYC details",
    "Special window for re-lodgement of physical securities transfer open from 5 February 2026 to 4 February 2027",
-   "Paid-up equity share capital: 2,97,81,184 equity shares of face value Rs 10/- each, aggregating to Rs 29,78,11,840/- as of 31 March 2026",
+   "Mandatory KYC update for physical shareholders including PAN, address, bank details, specimen signature",
+   "PAN must be linked with Aadhaar for KYC compliance",
+   "Paid-up equity share capital: 2,97,81,184 equity shares of face value Rs 10 each, aggregating to Rs 29,78,11,840 as of 31 March 2026",
    "Redeemed all 58,52,034, 10.5% NCRPS and 8,40,632, 7% NCRPS during FY26",
    "Registered office shifted within Goa from 'Jai Kisaan Bhawan, Zuarinagar, Goa \u2013 403726' to 'Jai Kisaan Club, Jalvayu Colony Road, Near MES College, Zuarinagar, Sancoale, Goa \u2013 403726' w.e.f. 25 May 2026",
-   "Members approved shifting of registered office from State of Goa to State of Haryana at 57th AGM on 24 September 2025; approval remains valid",
-   "Board recommended 10% dividend i.e., Rs 1/- per equity share of face value Rs 10/- each for FY26, aggregating to Rs 297.81 Lakh",
-   "Interim dividends declared and paid on NCRPS during FY26 as detailed in the report",
+   "Members approved shifting of registered office from Goa to Haryana at 57th AGM on 24 September 2025; approval remains valid",
+   "Cost Auditor Mr. Somnath Mukherjee re-appointed for FY2026-27 at remuneration of Rs 1,50,000 plus taxes and out-of-pocket expenses",
    "Four Board meetings held during FY26; all directors attended all meetings",
    "CSR Committee met once during the year on 12 August 2025",
-   "Risk Management Committee dissolved during FY26; Audit Committee now oversees risk management",
+   "Unpaid/unclaimed deposits of Rs 1,00,000 pertaining to erstwhile Companies Act, 1956 lying with Company at end of FY26",
    "No significant and material orders passed by regulators/courts/tribunals impacting going concern status",
-   "Annual Return for FY26 available on company website",
-   "Vigil Mechanism/Whistle Blower Policy in place; no person denied access to Chairman of Audit Committee during FY26",
-   "Secretarial Auditor: M/s. Aditi Agarwal & Associates, Company Secretaries (Firm Registration No.: S2011DE169300) appointed for five consecutive years from FY26 to FY30",
-   "Cost Auditor: Mr. Somnath Mukherjee, F.C.M.A., Cost Accountant (Membership No.: 5343) re-appointed for FY27",
-   "Secretarial Audit Report for FY26 does not contain any qualification, reservation or adverse remark",
-   "Cost Audit Report for FY26 does not contain any qualification, reservation or adverse remark",
-   "Company has complied with all applicable provisions of Secretarial Standards (SS-1 and SS-2)",
-   "Company has complied with POSH Act requirements, no sexual harassment complaints filed during FY26",
-   "No shares issued to employees, no equity shares with differential rights issued",
-   "No material changes or commitments affecting financial position between end of FY26 and date of report",
-   "No change in nature of business",
-   "Statutory Auditors, Secretarial Auditor and Cost Auditor have not reported any fraud under Section 143(12)",
-   "Company has complied with all applicable provisions relating to Maternity Benefit Act, 1961",
-   "Directors' Responsibility Statement confirms compliance with accounting standards, adequate internal financial controls, and systems for compliance with applicable laws",
-   "Global sugar production projected at 181.8 million tonnes for 2025/26 season (ISO), surplus of 1.6 million tonnes",
-   "India's gross sugar production estimated at 31.1 million tonnes for SY26 vs 29.6 million tonnes previous season",
-   "Ethanol Blended Petrol (EBP) Programme achieved 20% blending target during 2025-26, five years ahead of 2030 timeline",
-   "Government revised sugar export policy from 'Restricted' to 'Prohibited' until 30 September 2026",
-   "FRP increased by Rs 15/quintal to Rs 355/quintal, SAP increased by Rs 30/quintal to Rs 400/quintal (early) and Rs 390/quintal (general) for 2025-26 crushing season",
-   "Draft Sugarcane (Control) Order, 2026 proposed to replace six-decade-old regulatory framework"
+   "Secretarial Auditor appointed: M/s. Aditi Agarwal & Associates, Company Secretaries for 5 years from FY26 to FY30",
+   "Cost Auditor re-appointed: Mr. Somnath Mukherjee, F.C.M.A. for FY27",
+   "Company complied with POSH Act, no sexual harassment complaints filed during FY26"
   ],
   "dividend_per_share": 1,
+  "borrowings": [
+   {
+    "lender_or_type": "7% Non-Convertible Redeemable Preference Shares (NCRPS)",
+    "amount_cr": 5.08,
+    "note": "50,81,448 shares of face value Rs 10 each outstanding as on date of report"
+   },
+   {
+    "lender_or_type": "Secured, redeemable, unlisted Non-Convertible Debentures (NCDs)",
+    "amount_cr": 200,
+    "note": "2,000 outstanding NCDs of face value Rs 10,00,000 each as at end of FY26"
+   },
+   {
+    "lender_or_type": "Floating rate borrowings",
+    "amount_cr": null,
+    "note": "Exposed to changes in market interest rates; managed through prudent debt management and hedging strategies"
+   },
+   {
+    "lender_or_type": "Non-current borrowings",
+    "amount_cr": 301.07,
+    "note": "As at 31 Mar 2026"
+   },
+   {
+    "lender_or_type": "Current borrowings",
+    "amount_cr": 857.3,
+    "note": "As at 31 Mar 2026"
+   },
+   {
+    "lender_or_type": "ICICI Bank Limited (Rupee term loan)",
+    "amount_cr": 28.98,
+    "note": "Secured by pari passu charge on movable/immovable fixed assets of Sugar, Ethanol and Power plant and pledge of 12,00,000 shares of Chambal Fertilizers and Chemicals Limited"
+   },
+   {
+    "lender_or_type": "Canara Bank (Rupee term loan)",
+    "amount_cr": 173.93,
+    "note": "Secured by exclusive mortgage of land at Mandya (Zuari Infraworld) and Goa, and pledge of 800,000 shares of Chambal Fertilizers and Chemicals Limited"
+   },
+   {
+    "lender_or_type": "Bajaj Finance Limited (Rupee term loan)",
+    "amount_cr": 124.64,
+    "note": "Secured by pledge of 3,974,979 shares of Chambal Fertilizers (Company) and 21,22,577 shares (Simon India Limited)"
+   },
+   {
+    "lender_or_type": "Tata Capital Limited (Rupee term loan)",
+    "amount_cr": 74.9,
+    "note": "Secured by pledge of 2,400,000 shares of Chambal Fertilizers (Company) and 78,600 shares of Gillette India (Globalware Trading)"
+   },
+   {
+    "lender_or_type": "Axis Finance Limited (Rupee term loan)",
+    "amount_cr": 87.09,
+    "note": "Secured by exclusive mortgage of land at Goa and Chennai (Indian Furniture Products), and pledge of 2,790,000 shares of Chambal Fertilizers"
+   },
+   {
+    "lender_or_type": "Jio Credit Limited (Rupee term loan)",
+    "amount_cr": 79.0,
+    "note": "Secured by pledge of 4,143,000 shares of Chambal Fertilizers and Chemicals Limited"
+   },
+   {
+    "lender_or_type": "Nuvaman Wealth Finance Limited (Rupee term loan - current)",
+    "amount_cr": 40.0,
+    "note": "Secured by pledge of 1,156,000 shares of Chambal Fertilizers and 2,200,000 shares of Zuari Agro Chemicals"
+   },
+   {
+    "lender_or_type": "Non-convertible debentures (Secured, unrated, unlisted)",
+    "amount_cr": 199.54,
+    "note": "2,000 debentures of INR 10 lakhs each at 11% p.a., redeemable 30 Sept 2026; secured by pledge of shares of Chambal Fertilizers, Gillette India (Adventz Finance and Globalware)"
+   },
+   {
+    "lender_or_type": "State Bank of India (Cash credit)",
+    "amount_cr": 78.54,
+    "note": "Primary hypothecation charge on current assets, collateral 2nd charge on fixed assets"
+   },
+   {
+    "lender_or_type": "Zila Sahakari Bank Limited (Cash credit)",
+    "amount_cr": 123.98,
+    "note": "First charge on current assets, pari passu charge on land, building, plant and machinery"
+   },
+   {
+    "lender_or_type": "ICICI Bank Limited (Working capital demand loan)",
+    "amount_cr": 10.0,
+    "note": ""
+   },
+   {
+    "lender_or_type": "State Bank of India (Working capital demand loan)",
+    "amount_cr": 52.53,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Adventz Finance Private Limited (Intercorporate deposit - current)",
+    "amount_cr": 80.0,
+    "note": "Unsecured"
+   },
+   {
+    "lender_or_type": "7% Non-convertible redeemable cumulative preference shares (NCRPS)",
+    "amount_cr": 5.24,
+    "note": "5,081,448 shares of Rs. 10 each; financial liability portion"
+   },
+   {
+    "lender_or_type": "Variable rate borrowings",
+    "amount_cr": 794.6,
+    "note": "As at 31 Mar 2026"
+   },
+   {
+    "lender_or_type": "Fixed rate borrowings",
+    "amount_cr": 363.77,
+    "note": "As at 31 Mar 2026"
+   },
+   {
+    "lender_or_type": "Working capital demand loan (USD 55.50 lakhs)",
+    "amount_cr": 52.53,
+    "note": "Fully hedged against currency risk"
+   },
+   {
+    "lender_or_type": "Aditya Birla Finance Ltd.",
+    "amount_cr": 49.0,
+    "note": "Charge creation/satisfaction involves practical challenges; 30 days delay at ROC Goa"
+   },
+   {
+    "lender_or_type": "Bajaj Finance Limited",
+    "amount_cr": 50.0,
+    "note": "Company in process of filing charge creation/satisfaction with concerned ROC"
+   },
+   {
+    "lender_or_type": "State Bank of India and District Co-Operative Bank Limited",
+    "amount_cr": null,
+    "note": "Hypothecation charge on entire Current Assets and Charge on pledge of finish, W.I.P goods, Raw Material and additional charge on land, Building and plant and machinery against principal and interest amount"
+   },
+   {
+    "lender_or_type": "Interest-bearing loans and borrowings",
+    "amount_cr": null,
+    "note": "Measured at amortised cost using EIR method; Gains and losses recognised in profit or loss when liabilities derecognised or through EIR amortisation process"
+   },
+   {
+    "lender_or_type": "Non-Convertible Redeemable Preference Shares (NCRPS)",
+    "amount_cr": null,
+    "note": "Fair value of liability component estimated using market interest rate for similar non-convertible instrument; recorded as liability at amortized cost using effective interest method until extinguished upon redemption"
+   },
+   {
+    "lender_or_type": "Banks (Rupee term loans)",
+    "amount_cr": 202.91,
+    "note": "Secured non-current borrowings as at 31 Mar 2026"
+   },
+   {
+    "lender_or_type": "Banks (Rupee term loans)",
+    "amount_cr": 250.12,
+    "note": "Secured non-current borrowings as at 31 Mar 2025"
+   },
+   {
+    "lender_or_type": "ICICI Bank Limited",
+    "amount_cr": 28.98,
+    "note": "Rupee term loan, 9.65% p.a., tenure 42 months, repayable in 12 equal quarterly instalments from Jan 2025, secured by first pari passu charge on movable/immovable fixed assets of Sugar, Ethanol and Power plant and pledge of 12,00,000 shares of Chambal Fertilizers and Chemicals Limited"
+   },
+   {
+    "lender_or_type": "Canara Bank",
+    "amount_cr": 173.93,
+    "note": "Rupee term loan, 9.85% p.a., tenure 5 years, repayable in 10 half-yearly instalments from Sept 2024, secured by exclusive mortgage of land at Mandya (23.02 acre) held by Zuari Infraworld India Limited, exclusive mortgage of land at Goa (~26 acres) in company's name, and pledge of 800,000 shares of Chambal Fertilizers and Chemicals Limited"
+   },
+   {
+    "lender_or_type": "Bajaj Finance Limited",
+    "amount_cr": 124.64,
+    "note": "Rupee term loan, 9.25% p.a., repayable in 36 months from disbursement, secured by pledge of 3,974,979 shares of Chambal Fertilizers and Chemicals Limited (Holding Company) and 21,22,577 shares (Simon India Limited)"
+   },
+   {
+    "lender_or_type": "Tata Capital Limited",
+    "amount_cr": 74.9,
+    "note": "Rupee term loan, 10.09% p.a., repayable in 3 equal half-yearly instalments from Nov 2026, secured by pledge of 2,400,000 shares of Chambal Fertilizers and Chemicals Limited (Holding Company) and 78,600 shares of Gillette India Limited (Globalware Trading and Holdings Limited)"
+   },
+   {
+    "lender_or_type": "Axis Finance Limited",
+    "amount_cr": 87.09,
+    "note": "Rupee term loan, 10.40% p.a., repayable in 4 unequal annual instalments from first disbursement, secured by exclusive mortgage of land at Goa (~24.77 acres, Holding Company) and Chennai (~16.72 acres, Indian Furniture Products India Limited), and pledge of 2,790,000 shares of Chambal Fertilizers and Chemicals Limited (Holding Company)"
+   },
+   {
+    "lender_or_type": "Jio Credit Limited",
+    "amount_cr": 79.0,
+    "note": "Rupee term loan, 9.10% p.a., tenor 3 years, principal repayable anytime, secured by pledge of 4,143,000 shares of Chambal Fertilizers and Chemicals Limited (Holding Company)"
+   },
+   {
+    "lender_or_type": "360 One Wealth Prime Limited",
+    "amount_cr": 92.76,
+    "note": "Rupee term loan, 10.25% p.a., repayable Jan 2027, secured by pledge of 2,223,889 shares of Chambal Fertilisers & Chemicals Limited (Holding Company) and 122,892 shares of Gillette India Limited (Globalware Trading and Holdings Limited)"
+   },
+   {
+    "lender_or_type": "Tata Capital Limited",
+    "amount_cr": 56.91,
+    "note": "Rupee term loan, 10.09% p.a., repayable in 3 equal instalments from Jan 2027, secured by pledge of 61,970 shares of Gillette India Limited (Global Tradeware Holdings Limited) and 1,800,000 shares of Chambal Fertilisers & Chemicals Limited (Holding Company)"
+   },
+   {
+    "lender_or_type": "Bajaj Finance Limited",
+    "amount_cr": 167.98,
+    "note": "Rupee term loan, 8.85%-9.25% p.a., bullet repayment on 30 June 2027, secured by pledge of 8,149,333 shares of Chambal Fertilisers & Chemicals Limited (Holding Company)"
+   },
+   {
+    "lender_or_type": "Axis Finance Limited",
+    "amount_cr": 33.75,
+    "note": "Rupee term loan, 10.40% p.a., repayable in 4 annual unequal instalments from Jan 2026, secured by pledge of 1,212,000 shares of Chambal Fertilisers & Chemicals Limited (Holding Company), first pari passu charge on immovable property at Zuarinagar, Sancoale, South Goa, and corporate guarantee of Holding Company"
+   },
+   {
+    "lender_or_type": "Aditya Birla Finance Limited",
+    "amount_cr": 49.0,
+    "note": "Rupee term loan, 9.10% p.a., repayable in 3 annual instalments from Sept 2026, secured by pledge of 2,390,000 shares of Chambal Fertilisers & Chemicals Limited (Holding Company)"
+   },
+   {
+    "lender_or_type": "Aditya Birla Finance Limited",
+    "amount_cr": 17.7,
+    "note": "Rupee term loan, 9.50% p.a., repayable in 3 annual instalments from Dec 2026, secured by pledge of 2,328,909 shares of Zuari Agro Chemicals Limited (Zuari Management Services Limited)"
+   },
+   {
+    "lender_or_type": "Bajaj Finance Limited",
+    "amount_cr": 49.97,
+    "note": "Rupee term loan, floating rate linked to base rate (9.25% as at 31 Mar 2026), extended by 32 months, repayable Nov 2027, secured by pledge of 2,439,222 shares of Chambal Fertilisers & Chemicals Limited (Holding Company)"
+   },
+   {
+    "lender_or_type": "Axis Finance Limited",
+    "amount_cr": 215.21,
+    "note": "Rupee term loan, 10.50% p.a., repayable in 4 annual unequal instalments from Aug 2025, secured by pledge of 44,25,000 shares of Chambal Fertilisers & Chemicals Limited (Zuari Industries Limited), first pari passu charge on immovable property at Zuarinagar, Sancoale, South Goa, and corporate guarantee of Holding Company"
+   },
+   {
+    "lender_or_type": "Aditya Birla Capital Limited",
+    "amount_cr": 24.15,
+    "note": "Rupee term loan, 9.50% p.a., repayable in 3 annual equal instalments from Dec 2026, secured by pledge of 2,750,000 shares of Zuari Agro Chemicals Limited (Zuari Management Services Limited)"
+   },
+   {
+    "lender_or_type": "Bajaj Finance Limited",
+    "amount_cr": 188.0,
+    "note": "Rupee term loan, 9.50% p.a., repayable in 36 months from disbursement, secured by pledge of 4,525,000 shares of Chambal Fertilizers and Chemicals Limited (Zuari Industries Limited) and 261,300 shares of Gillette India Limited (Adventz Finance Private Limited)"
+   },
+   {
+    "lender_or_type": "Non-Convertible Debentures (financial institution)",
+    "amount_cr": 199.54,
+    "note": "Secured, unrated, unlisted NCDs, 11.00% p.a., 2,000 debentures of INR 10 lakhs each, redeemable 30 Sept 2026, secured by pledge of 4,818,333 shares of Chambal Fertilizers and Chemicals Limited (Holding Company), 107,000 shares of Gillette India Limited (Adventz Finance Private Limited), and 143,000 shares of Gillette India Limited (Globalware Trading and Holdings Limited)"
+   },
+   {
+    "lender_or_type": "7% Non-convertible redeemable preference shares (NCRPS)",
+    "amount_cr": 5.24,
+    "note": "Redeemable at par in one lot after 12 years from allotment, Board may redeem earlier with subscriber consent, dividend at 7% p.a. subject to profit availability, initially recorded at amortised cost discounting at 12% p.a."
+   },
+   {
+    "lender_or_type": "8.5% Non-convertible cumulative redeemable preference shares (NCRPS)",
+    "amount_cr": 167.28,
+    "note": "114.50 lakh shares, cumulative dividend 8.5% p.a., redeemable Mar 2029 (85 lakh shares) and Mar 2027 (29.50 lakh shares), redemption price band INR 150-217 per share, voting rights on resolutions affecting preference share rights, initially recorded at fair value discounting at 14% p.a."
+   },
+   {
+    "lender_or_type": "State Bank of India",
+    "amount_cr": 78.54,
+    "note": "Cash credit, 10.15% p.a., repayable on demand, secured by primary hypothecation charge on entire current assets including book debts (pari passu) and collateral 2nd charge on entire fixed assets (pari passu with other WC lenders)"
+   },
+   {
+    "lender_or_type": "Zila Sahakari Bank Limited",
+    "amount_cr": 123.98,
+    "note": "Cash credit facilities, 8.15% p.a., repayable on demand, secured by first charge on current assets and pari passu charge on land, building, plant and machinery"
+   },
+   {
+    "lender_or_type": "ICICI Bank Limited",
+    "amount_cr": 10.0,
+    "note": "Working capital demand loan, 10.20% p.a."
+   },
+   {
+    "lender_or_type": "State Bank of India",
+    "amount_cr": 52.53,
+    "note": "Working capital demand loan, 5.58% p.a."
+   },
+   {
+    "lender_or_type": "Nuvama Wealth Finance Limited",
+    "amount_cr": 40.0,
+    "note": "Loan from financial institution, 10.50% p.a., repayable within 365 days from disbursement, secured by pledge of 11,56,000 shares of Chambal Fertilisers & Chemicals Limited and 22,00,000 shares of Zuari Agro Chemicals Limited (Holding Company)"
+   },
+   {
+    "lender_or_type": "Barclays Investment and Loans (India) Private Limited",
+    "amount_cr": 187.0,
+    "note": "Loan from financial institution, 10.30% p.a., secured by pledge of 6,766,000 shares of Chambal Fertilisers & Chemicals Limited (Holding Company) and 126,000 shares of Gillette India Limited (Adventz Finance Private Limited)"
+   },
+   {
+    "lender_or_type": "Fabryki Mebli FORTE",
+    "amount_cr": 4.21,
+    "note": "External commercial borrowing, interest 2.5% p.a. plus EURIBOR, repayable over 72 months from disbursement, lender waived outstanding amount but pending RBI approval for waiver, no adjustment recognised in financial statements"
+   },
+   {
+    "lender_or_type": "Adventz Finance Private Limited",
+    "amount_cr": 244.0,
+    "note": "Unsecured loan, 11.50%-12.50% p.a."
+   },
+   {
+    "lender_or_type": "Garima Developers Private Limited",
+    "amount_cr": 5.0,
+    "note": "Unsecured loan, 12.00% p.a."
+   },
+   {
+    "lender_or_type": "Silverstone Securities Private Limited",
+    "amount_cr": 0,
+    "note": "Secured loan of Nil (31 March 2025: INR 1,900 lakhs), carrying interest @ 12.00% p.a. The loan was fully repaid during the year."
+   }
+  ],
   "contingent_liabilities": [
    {
-    "nature": "Various demand notices from various statutory authorities",
+    "nature": "Various demand notices from statutory authorities",
     "amount_cr": null
    },
    {
-    "nature": "Direct tax matters / Income tax litigations",
+    "nature": "Direct tax matters",
     "amount_cr": null
    },
    {
     "nature": "Income Tax",
-    "amount_cr": 154.374
+    "amount_cr": 157.1544
    },
    {
-    "nature": "Central Goods and Service Tax",
+    "nature": "Central Goods and Services Tax",
     "amount_cr": 3.1297
    },
    {
@@ -1599,23 +1926,23 @@
     "amount_cr": 5.66
    },
    {
-    "nature": "Corporate guarantees given - Zuari Infraworld India Limited",
+    "nature": "Corporate guarantees given on behalf of Zuari Infraworld India Limited",
     "amount_cr": 217.5
    },
    {
-    "nature": "Corporate guarantees given - Zuari International Limited",
+    "nature": "Corporate guarantees given on behalf of Zuari International Limited",
     "amount_cr": 34.0
    },
    {
-    "nature": "Corporate guarantees given - Zuari Envien Bio Energy Private Limited",
+    "nature": "Corporate guarantees given on behalf of Zuari Envien Bio Energy Private Limited",
     "amount_cr": 202.9
    },
    {
-    "nature": "VAT/Sales tax liability on sale of molasses - amount indeterminate",
+    "nature": "Value added tax/ Sales tax liability on sale of molasses - amount indeterminate",
     "amount_cr": null
    },
    {
-    "nature": "Tax litigations (income tax and wealth tax) - amounts involved are material, outcome dependent on future events",
+    "nature": "Tax litigations including income tax and wealth tax",
     "amount_cr": null
    },
    {
@@ -1623,11 +1950,15 @@
     "amount_cr": 9.6617
    },
    {
-    "nature": "Income tax and other tax litigations",
+    "nature": "Contingent liabilities as per accounting policy - possible obligations arising from past events, confirmed by uncertain future events beyond Group's control, or present obligations not recognized due to improbability of outflow or unreliable measurement",
     "amount_cr": null
    },
    {
-    "nature": "Indirect tax litigations (provision for litigation INR 145.87 lakhs)",
+    "nature": "Amount paid as deposits against disputed demand",
+    "amount_cr": 2.78
+   },
+   {
+    "nature": "Provision for litigation relates to the estimated outflows in respect of possible liabilities expected to arise in future in connection with ongoing litigations relating to indirect taxes.",
     "amount_cr": 1.4587
    },
    {
@@ -1661,47 +1992,31 @@
    {
     "nature": "Dividend liability on non-convertible redeemable cumulative preference shares",
     "amount_cr": 10.2352
-   },
-   {
-    "nature": "Group's share of contingent liabilities of joint ventures",
-    "amount_cr": 0.1921
-   },
-   {
-    "nature": "Group's share of contingent liabilities of associates - Demand/claims from government authorities",
-    "amount_cr": 23.6804
-   },
-   {
-    "nature": "Group's share of contingent liabilities of associates - Other claims against the company not acknowledged as debts",
-    "amount_cr": 95.962
-   },
-   {
-    "nature": "Group's share of contingent liabilities of associates - Aggregate amount of guarantees issued by banks",
-    "amount_cr": 0.2701
    }
   ],
   "litigation": [
-   "No proceedings are made or pending under the Insolvency and Bankruptcy Code, 2016",
-   "Significant litigations outstanding as at 31st March 2026 in respect of direct tax matters (Income Tax).",
-   "Income Tax disputes for various assessment years pending at Hon'ble Supreme Court, High Court of Bombay, ITAT, CIT(Appeals) amounting to Rs 15,437.40 lakhs",
-   "Central Goods and Service Tax disputes for FY 2020-21 pending at Additional Commissioner (Appeals) SGST amounting to Rs 312.97 lakhs",
-   "Wealth Tax disputes for FY 2005-06 to 2009-10 pending at Income Tax Appeals Tribunal amounting to Rs 565.78 lakhs",
+   "No proceedings made or pending under Insolvency and Bankruptcy Code, 2016",
+   "No instance of one-time settlement with any Bank or Financial Institution",
+   "Significant litigations outstanding as at 31st March 2026 in respect of direct tax matters.",
+   "Income Tax disputes for various assessment years pending at Supreme Court, High Court, ITAT, CIT(Appeals)",
+   "Central Goods and Services Tax disputes for FY 2020-21 pending at Additional Commissioner (Appeals)",
+   "Wealth Tax disputes for FY 2005-06 to 2009-10 pending at Income Tax Appeals Tribunal",
    "Deposit against disputed demands, considered doubtful: INR 745.15 lakhs (31 March 2026)",
+   "Amount received on account of litigation: INR 522.16 lakhs (non-current liability)",
    "Significant litigations outstanding as at 31 March 2026 which includes income tax and wealth tax",
-   "UP Government regulatory fees on molasses - writ petition at Hon'ble High Court Lucknow Bench",
-   "Import/Export Pass Fees on Denatured Alcohol - writ petition before Hon'ble High Court of Allahabad",
+   "UP Government regulatory fees on molasses - writ petition filed by UP Sugar Mill Association at Hon'ble High Court Lucknow Bench",
+   "Import/Export Pass Fees on Denatured Alcohol - challenged by U.P. Sugar Mills Association at Hon'ble High Court of Allahabad",
    "VAT/Sales tax liability on sale of molasses - pending with Hon'ble Supreme Court",
    "Significant income tax and wealth tax litigations outstanding as at 31 March 2026",
-   "Tax demands under protest pertaining to fertilizer undertaking demerged to Zuari Agro Chemicals Limited (balance INR 522.16 lakhs)",
+   "Tax assessments and demands up to year ended 31 March 2026",
    "Pending litigations disclosed in Note 37A, 38 and 43A to the consolidated financial statements",
-   "Title deeds for 41,563 sq. mtrs. land pending registration in Holding Company's name (in name of Zuari Agro Chemicals Limited)",
-   "8,051 rights equity shares kept in abeyance under Section 126 of Companies Act, 2013 per Special Court instructions",
-   "Ongoing litigations relating to indirect taxes (provision INR 145.87 lakhs)",
-   "Income tax and other tax litigations",
-   "Simon Engineering & Partners LLC (Oman) - subsidiary in process of terminating agreement, provision for diminution INR 10.45 lakhs and receivables INR 29.03 lakhs",
-   "The Group has certain litigations involving employees, for which a sufficiently reliable estimate of the amount of the obligation cannot be made.",
-   "UP Government levied regulatory fees on sale and captive consumption of molasses; UP Sugar Mill Association filed writ petition at Hon'ble High Court Lucknow Bench challenging this order.",
-   "Consequent to Hon'ble Supreme Court's Order dated 23 October 2024, Group received letter from Office of Assistant Excise Commissioner, Lakhimpur Kheri, Uttar Pradesh dated 17 July 2025 directing deposit of import/export pass fees on denatured alcohol retrospectively. Matter challenged by U.P. Sugar Mills Association via writ petition dated 30 July 2025 before Hon'ble High Court of Allahabad, which granted interim relief.",
-   "Value added tax/ Sales tax liability on sale of molasses - Group sold molasses without charging sales tax based on stay order by Hon'ble High Court of Allahabad, pending with Hon'ble Supreme Court."
+   "Disputed trade receivables of INR 150.76 lakhs as at 31 Mar 2026",
+   "Deposits against disputed demands of INR 278.31 lakhs as at 31 Mar 2026",
+   "Provision for litigation relates to the estimated outflows in respect of possible liabilities expected to arise in future in connection with ongoing litigations relating to indirect taxes.",
+   "The Group has certain litigations involving employees, for which a sufficiently reliable estimate of the amount of the obligation cannot be made. Based on Management assessment and in-house legal team's advice, the Management believes that the Group has reasonable chances of succeeding before the Courts / Appellate Authorities and does not foresee any material liability.",
+   "UP Government have levied regulatory fees on sale and captive consumption of molasses @ INR 20/- Qtls w.e.f 24 December 2021 vide order no 4605-5153 dated 12 January 2022 passed by the office of the Commissioner cum Molasses Controller Allahabad 2. UP Sugar Mill Association filled a writ petition at Hon'ble High Court Lucknow Bench challenging this order levying regulatory fees on molasses vide write petition no. 589 of 2022. Pending the final outcome of the litigation, the Group has deposited, under protest, the amount of regulatory fee aggregating to INR 687.23 lakhs.",
+   "Consequent to the Hon'ble Supreme Court's Order dated 23 October 2024, the Group received a letter from the Office of the Assistant Excise Commissioner, Lakhimpur Kheri, Uttar Pradesh dated 17 July 2025 directing the Group to deposit import/export pass fees levied on denatured alcohol retrospectively under the Uttar Pradesh Excise Import, Export, Transport and Possession of Denatured spirit (Twenty Fourth Amendment) Rules, 2004 (\"2004 rules\"), covering the period from FY 2018-19 up to the date of the letter. The matter was challenged by U.P. Sugar Mills Association (UPSMA) on behalf of all its members (of which the Group is also a member) by filing a writ petition dated 30 July 2025 before the Hon'ble High Court of Allahabad. The Hon'ble High Court of Allahabad granted interim relief by permitting the dispatch of ethanol without payment of import/export pass fees, subject to the execution of an indemnity bond by distillery operators for movement of trucks carrying industrial alcohol.",
+   "Value added tax/ Sales tax liability on sale of molasses. The Group has sold molasses to certain parties without charging sales tax on the basis of stay order by Hon'ble High Court of Allahabad and is pending with Hon'ble Supreme Court. Amount involved is indeterminate."
   ],
   "related_party": [
    {
@@ -1731,38 +2046,68 @@
    },
    {
     "party": "Simon India Limited",
-    "nature": "corporate guarantee given",
+    "nature": "Equity portion of corporate guarantees given",
     "amount_cr": 1.9994
    },
    {
     "party": "Indian Furniture Products Limited",
-    "nature": "corporate guarantee given",
+    "nature": "Equity portion of corporate guarantees given",
     "amount_cr": 1.7253
    },
    {
     "party": "Zuari Envien Bio Energy Private Limited",
-    "nature": "corporate guarantee given",
+    "nature": "Equity portion of corporate guarantees given",
     "amount_cr": 14.045
    },
    {
     "party": "Zuari Infraworld India Limited",
-    "nature": "corporate guarantee given",
+    "nature": "Equity portion of corporate guarantees given",
     "amount_cr": 0.58
    },
    {
-    "party": "related parties",
-    "nature": "loans and advances",
-    "amount_cr": 431.2395
+    "party": "Zuari Agro Chemicals Limited",
+    "nature": "Title deeds of land pending registration in company's name",
+    "amount_cr": 5.4032
    },
    {
-    "party": "related parties",
-    "nature": "trade receivables",
-    "amount_cr": 8.4235
+    "party": "Simon India Limited",
+    "nature": "Intercorporate deposit (non-current) / Pledge of shares for borrowings",
+    "amount_cr": 4.61
    },
    {
-    "party": "related parties",
-    "nature": "advances",
-    "amount_cr": 0.0202
+    "party": "Adventz Finance Private Limited",
+    "nature": "Intercorporate deposit (current) / Pledge of shares for NCDs",
+    "amount_cr": 80.0
+   },
+   {
+    "party": "Globalware Trading and Holdings Limited",
+    "nature": "Pledge of shares for borrowings and NCDs",
+    "amount_cr": null
+   },
+   {
+    "party": "Zuari Infraworld India Limited",
+    "nature": "Mortgage of land for borrowings",
+    "amount_cr": null
+   },
+   {
+    "party": "Indian Furniture Products India Limited",
+    "nature": "Mortgage of land for borrowings",
+    "amount_cr": null
+   },
+   {
+    "party": "Chambal Fertilizers and Chemicals Limited",
+    "nature": "Shares pledged for multiple borrowings",
+    "amount_cr": null
+   },
+   {
+    "party": "Gillette India Limited",
+    "nature": "Shares pledged for borrowings and NCDs",
+    "amount_cr": null
+   },
+   {
+    "party": "Zuari Agro Chemicals Limited",
+    "nature": "Shares pledged for borrowings",
+    "amount_cr": null
    },
    {
     "party": "Zuari Finserv Limited",
@@ -1791,78 +2136,68 @@
    },
    {
     "party": "Zuari International Limited",
-    "nature": "Inter-corporate deposits /Loans given",
+    "nature": "Inter-corporate deposits / Loans given",
     "amount_cr": 120.42
    },
    {
     "party": "Simon India Limited",
-    "nature": "Inter-corporate deposits /Loans given",
+    "nature": "Inter-corporate deposits / Loans given",
     "amount_cr": 1.5
    },
    {
     "party": "Zuari Infraworld India Limited",
-    "nature": "Inter-corporate deposits /Loans given",
+    "nature": "Inter-corporate deposits / Loans given",
     "amount_cr": 118.51
    },
    {
     "party": "Zuari Infraworld India Limited",
-    "nature": "Loan and advances given/repaid, Interest income, Sale of finished goods, Trade receivables/payables",
-    "amount_cr": 124.86
+    "nature": "Interest Income",
+    "amount_cr": 8.51
    },
    {
     "party": "Zuari International Limited",
-    "nature": "Loan and advances given/repaid, Interest income, Sale of finished goods, Trade receivables/payables",
-    "amount_cr": 113.67
+    "nature": "Interest Income",
+    "amount_cr": 1.85
    },
    {
     "party": "Zuari Management Services Limited",
-    "nature": "Loan and advances given/repaid, Interest income, Trade receivables/payables",
-    "amount_cr": 6.9
+    "nature": "Interest Income",
+    "amount_cr": 3.19
    },
    {
     "party": "Zuari Agro Chemicals Limited",
-    "nature": "Interest income, Dividend received, Loan and advances given, Amount deposited under litigation, Trade payables",
+    "nature": "Interest Income",
     "amount_cr": 31.78
    },
    {
     "party": "Indian Furniture Products Limited",
-    "nature": "Loan and advances given/repaid, Interest income, ICDs/loans receipt/repayment",
-    "amount_cr": 14.01
-   },
-   {
-    "party": "Zuari Furniture Limited",
-    "nature": "Loan and advances given/repaid, Interest income, ICDs/loans receipt/repayment, Purchase of investment",
-    "amount_cr": 8.68
+    "nature": "Interest Income",
+    "amount_cr": 1.18
    },
    {
     "party": "Simon India Limited",
-    "nature": "Loan and advances given/repaid, Interest income, Finance cost, Rental expense, Trade receivables/payables",
-    "amount_cr": 1.5
+    "nature": "Interest Income",
+    "amount_cr": 0.01
    },
    {
-    "party": "Adventz Finance Private Limited",
-    "nature": "Loan and advances taken/repaid, Finance cost",
-    "amount_cr": 80.0
+    "party": "Zuari Furniture Limited",
+    "nature": "Interest Income",
+    "amount_cr": 5.58
    },
    {
     "party": "Texmaco Infrastructure and Holding Limited",
-    "nature": "Dividend received, Rental expense, Trade payables, Security deposit given",
+    "nature": "Dividend received",
     "amount_cr": 0.4
    },
    {
-    "party": "Zuari IAV Private Limited",
-    "nature": "Dividend received, Lease rental income, Management consultancy, Trade receivables/payables",
-    "amount_cr": 2.28
-   },
-   {
-    "party": "Paradeep Phosphates Limited",
-    "nature": "Lease rental income, Trade receivables/payables, Security deposit given",
-    "amount_cr": 0.15
-   },
-   {
     "party": "Zuari Insurance Brokers Limited",
-    "nature": "Dividend received, Trade receivables/payables",
+    "nature": "Dividend received",
     "amount_cr": 2.75
+   },
+   {
+    "party": "Zuari IAV Private Limited",
+    "nature": "Dividend received",
+    "amount_cr": 0.5
    },
    {
     "party": "Mangalore Chemicals & Fertilizers Limited",
@@ -1870,28 +2205,98 @@
     "amount_cr": 0.05
    },
    {
+    "party": "Zuari IAV Private Limited",
+    "nature": "Lease rental income",
+    "amount_cr": 2.28
+   },
+   {
+    "party": "Paradeep Phosphates Limited",
+    "nature": "Lease rental income",
+    "amount_cr": 0.15
+   },
+   {
+    "party": "Zuari International Limited",
+    "nature": "Sale of Finished Goods",
+    "amount_cr": 106.0
+   },
+   {
     "party": "Zuari Finserv Limited",
-    "nature": "Purchase of assets, Trade payables, Trade receivables",
+    "nature": "Purchase of Assets",
     "amount_cr": 0.0
    },
    {
-    "party": "Globalware Trading And Holdings Limited",
-    "nature": "Trade payables",
-    "amount_cr": 0.63
+    "party": "Texmaco Infrastructure and Holding Limited",
+    "nature": "Rental Expense",
+    "amount_cr": 0.88
    },
    {
-    "party": "Adventz Industries India Private Limited",
-    "nature": "Trade payables",
-    "amount_cr": 0.41
+    "party": "Simon India Limited",
+    "nature": "Rental Expense",
+    "amount_cr": 0.26
+   },
+   {
+    "party": "Simon India Limited",
+    "nature": "Finance Cost",
+    "amount_cr": 0.37
+   },
+   {
+    "party": "Adventz Finance Private Limited",
+    "nature": "Finance Cost",
+    "amount_cr": 8.91
+   },
+   {
+    "party": "S. K. Poddar",
+    "nature": "Sitting fees payment",
+    "amount_cr": 0.04
+   },
+   {
+    "party": "Manju Gupta",
+    "nature": "Sitting fees payment",
+    "amount_cr": 0.04
+   },
+   {
+    "party": "Vijay V Paranjape",
+    "nature": "Sitting fees payment",
+    "amount_cr": 0.07
+   },
+   {
+    "party": "Jyotsna Poddar",
+    "nature": "Sitting fees payment",
+    "amount_cr": 0.03
+   },
+   {
+    "party": "Suneet Maheshwari",
+    "nature": "Sitting fees payment",
+    "amount_cr": 0.05
+   },
+   {
+    "party": "Sanjeev Laal",
+    "nature": "Sitting fees payment",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Deepak Amitabh",
+    "nature": "Sitting fees payment",
+    "amount_cr": 0.06
+   },
+   {
+    "party": "Zuari IAV Private Limited",
+    "nature": "Management Consultancy",
+    "amount_cr": 0.22
    },
    {
     "party": "Zuari Envien Bioenergy Private Limited",
-    "nature": "Commission income, Purchase of investment, Trade payables",
-    "amount_cr": 0.1
+    "nature": "Purchase of investment/Issue of Shares",
+    "amount_cr": 6.47
+   },
+   {
+    "party": "Zuari Furniture Limited",
+    "nature": "Purchase of investment/Issue of Shares",
+    "amount_cr": 6.9
    },
    {
     "party": "Zakiya Maryam Athar",
-    "nature": "Car rental lease",
+    "nature": "Car Rental Lease",
     "amount_cr": 0.09
    },
    {
@@ -1901,38 +2306,48 @@
    },
    {
     "party": "Zuari Industries Limited Non Management Employees Pension Fund",
-    "nature": "Deposit of Pension Fund",
+    "nature": "Deposit of Non Management Employees Pension Fund",
     "amount_cr": 0.02
    },
    {
-    "party": "Adventz Finance Private Limited",
-    "nature": "Unsecured loans",
-    "amount_cr": 244.0
+    "party": "Zuari Envien Bioenergy Private Limited",
+    "nature": "Commission income",
+    "amount_cr": 0.1
    },
    {
-    "party": "Garima Developers Private Limited",
-    "nature": "Unsecured loans",
-    "amount_cr": 5.0
+    "party": "Athar Shahab",
+    "nature": "Managerial Remuneration",
+    "amount_cr": 3.24
    },
    {
-    "party": "Kejriwal Investments Company Private Limited",
-    "nature": "Unsecured loans (fully repaid)",
-    "amount_cr": 0.0
+    "party": "Alok Saxena",
+    "nature": "Managerial Remuneration",
+    "amount_cr": 0.92
    },
    {
-    "party": "Globalware Trading and Holdings Limited",
-    "nature": "Pledge of shares for borrowings",
+    "party": "Group companies",
+    "nature": "Investment property leased to other group companies",
     "amount_cr": null
    },
    {
-    "party": "Zuari Agro Chemicals Limited",
-    "nature": "Associate; title deeds of land in its name",
+    "party": "Paradeep Phosphates Limited (PPL)",
+    "nature": "Received 572,582 equity shares in exchange for 306,194 equity shares of Mangalore Chemicals & Fertilizers Limited (MCFL) under Composite Scheme of Arrangement",
     "amount_cr": null
    },
    {
-    "party": "Chambal Fertilizers and Chemicals Limited",
-    "nature": "Shares pledged as security for borrowings",
+    "party": "Mangalore Chemicals & Fertilizers Limited (MCFL)",
+    "nature": "Equity shares exchanged under Composite Scheme of Arrangement",
     "amount_cr": null
+   },
+   {
+    "party": "Inter corporate deposit (related party)",
+    "nature": "Inter corporate deposit at amortised cost",
+    "amount_cr": 258.5
+   },
+   {
+    "party": "Trade receivables - related parties",
+    "nature": "Trade receivables from related parties",
+    "amount_cr": 13.6
    },
    {
     "party": "Zuari Furniture Limited",
@@ -1941,13 +2356,13 @@
    },
    {
     "party": "Zuari Furniture Limited",
-    "nature": "Guarantee Commission",
-    "amount_cr": 0.9867
+    "nature": "Brand fee",
+    "amount_cr": 0.9
    },
    {
     "party": "Zuari Furniture Limited",
-    "nature": "Brand fee",
-    "amount_cr": 0.9
+    "nature": "Guarantee Commission",
+    "amount_cr": 0.9867
    },
    {
     "party": "Zuari IAV Private Limited",

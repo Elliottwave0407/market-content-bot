@@ -6,7 +6,8 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 737191,
  "chunks": 19,
- "chunks_ok": 16,
+ "chunks_ok": 19,
+ "reread": 1,
  "facts": {
   "business": {
    "description": "SoftTech Engineers Limited provides software, platforms and digital solutions for the planning, approval, delivery and management of the built environment. The Company combines engineering intelligence, regulatory knowledge, AI, digital workflows and lifecycle data to improve how buildings and infrastructure are designed, reviewed, executed and operated.",
@@ -62,44 +63,69 @@
      "note": "Citizen and architect-facing AI compliance assistant providing accessible interpretation of building regulations. Launched FY26: Mumbai and Gujarat"
     },
     {
-     "name": "RuleBuddy PlanAssist",
+     "name": "Opticon",
      "share_of_revenue_pct": null,
-     "note": "Launched in 2020"
+     "note": "Construction ERP, launched in 2008."
     },
     {
      "name": "PWIMS",
      "share_of_revenue_pct": null,
-     "note": "Public Works Information Management System, launched 2006"
+     "note": "Public Works Information Management System, launched in 2006."
     },
     {
-     "name": "AutoDCR\u00ae",
+     "name": "AutoDCR",
      "share_of_revenue_pct": null,
-     "note": "India's first automated building plan scrutiny engine, developed 2006"
+     "note": "India's first automated building plan scrutiny engine, developed in 2000."
+    },
+    {
+     "name": "RuleBuddy PlanAssist",
+     "share_of_revenue_pct": null,
+     "note": "Launched in 2020."
     },
     {
      "name": "BIMDCR",
      "share_of_revenue_pct": null,
-     "note": "3D BIM model based automation of building permits, launched 2017"
-    },
-    {
-     "name": "STRUDS, CM, QePro, Qmate",
-     "share_of_revenue_pct": null,
-     "note": "Launched 1996"
+     "note": "3D BIM model based automation of building permits, launched in 2017."
     },
     {
      "name": "ESR/GSR",
      "share_of_revenue_pct": null,
-     "note": "Launched 2000"
+     "note": "Launched in 2000."
+    },
+    {
+     "name": "STRUDS, CM, QePro, Qmate",
+     "share_of_revenue_pct": null,
+     "note": "Launched in 1996."
+    },
+    {
+     "name": "OptiMAS",
+     "share_of_revenue_pct": null,
+     "note": "AI/ML-based construction monitoring and analytics platform"
+    },
+    {
+     "name": "CIVIT",
+     "share_of_revenue_pct": null,
+     "note": "Permit management and citizen engagement platform"
+    },
+    {
+     "name": "AmpliNxt",
+     "share_of_revenue_pct": null,
+     "note": "Construction technology platform for project management, collaboration, and analytics"
     },
     {
      "name": "CivitPERMIT",
      "share_of_revenue_pct": null,
-     "note": "AI-driven building permit management with automated CAD and BIM code checking, digital workflow, GIS integration and mobile inspection. Mature; 1,500+ cities, 18 states. Principal customers: Government and municipal authorities."
+     "note": "AI-driven building permit management with automated CAD and BIM code checking, digital workflow, GIS integration and mobile inspection. Mature; deployed in 1,500+ cities across 18 states. Principal customers: Government and municipal authorities."
     },
     {
      "name": "CivitCity",
      "share_of_revenue_pct": null,
-     "note": "Proposed AI-based city management platform for urban authorities"
+     "note": "AI-based city management platform, proposed"
+    },
+    {
+     "name": "Software development, sale of software products and software as a service",
+     "share_of_revenue_pct": null,
+     "note": ""
     },
     {
      "name": "Fixed-price contracts",
@@ -114,7 +140,7 @@
     {
      "name": "Sale of licenses",
      "share_of_revenue_pct": null,
-     "note": "Right to use recognised at time license made available; right to access recognised over access period"
+     "note": "Revenue from 'right to use' recognised at time license made available; 'right to access' recognised over access period"
     },
     {
      "name": "Traded software licenses",
@@ -125,6 +151,16 @@
      "name": "Internally generated software",
      "share_of_revenue_pct": null,
      "note": "Software development cost and its upgradation cost is capitalised as internally generated software."
+    },
+    {
+     "name": "Sale of services",
+     "share_of_revenue_pct": null,
+     "note": "Revenue of Rs 10,607.05 lakhs in 2025-26 and Rs 7,413.89 lakhs in 2024-25"
+    },
+    {
+     "name": "Sale of products (traded software)",
+     "share_of_revenue_pct": null,
+     "note": "Revenue of Rs 2,222.90 lakhs in 2025-26 and Rs 1,921.90 lakhs in 2024-25"
     },
     {
      "name": "One Time License Model",
@@ -140,6 +176,11 @@
      "name": "BIM / GIS Services",
      "share_of_revenue_pct": null,
      "note": "Revenue: Rs 325.82 lakhs (2025-26), Rs 257.16 lakhs (2024-25)"
+    },
+    {
+     "name": "Software licenses",
+     "share_of_revenue_pct": null,
+     "note": "Right to use licenses recognised at point of availability; right to access recognised over access period; traded licenses recognised on delivery"
     }
    ],
    "customers": [
@@ -152,21 +193,22 @@
     "Airports Authority of India (AAI)",
     "Housing & Urban Development Department (H&UDD), Jammu & Kashmir",
     "BMC (Brihanmumbai Municipal Corporation)",
+    "Government bodies (Urban Local Bodies, State PWDs, Central Ministries, Smart City SPVs)",
+    "Private developers and builders",
+    "Architects and consultants",
+    "Construction companies",
+    "Infrastructure agencies",
     "Urban local bodies",
     "Developers",
     "Architects",
     "Consultants",
     "Construction and infrastructure enterprises",
-    "Real estate developers",
-    "Industrial and manufacturing enterprises",
+    "Industrial and manufacturing companies",
     "Citizens",
     "Governments and urban local bodies",
     "Developers and contractors",
     "Architects, consultants and citizens",
-    "Airports Authority of India",
-    "Brihanmumbai Municipal Corporation",
-    "Mitsubishi",
-    "Metawolf",
+    "Technology partners",
     "government bodies",
     "municipalities",
     "property developers",
@@ -245,10 +287,6 @@
      "share_pct": null
     },
     {
-     "name": "Overseas",
-     "share_pct": null
-    },
-    {
      "name": "United States of America"
     },
     {
@@ -270,6 +308,10 @@
      "name": "Germany"
     },
     {
+     "name": "Outside India",
+     "share_pct": null
+    },
+    {
      "name": "United States of America",
      "share_pct": null
     },
@@ -278,72 +320,80 @@
      "share_pct": null
     }
    ],
-   "value_chain_position": "service",
+   "value_chain_position": "manufacturer",
    "end_markets": [
     "Architecture, Engineering and Construction (AEC)",
     "Urban governance and municipal administration",
     "Infrastructure development",
     "Real estate development",
     "Industrial and manufacturing",
-    "Smart cities and urban tech",
+    "Sustainability and facility management",
     "Civil Aviation Infrastructure",
     "Urban Governance & Planning",
     "Public Works",
     "Construction",
     "Smart Cities",
     "EV Charging Infrastructure",
-    "National Highways",
-    "AECO (Architectural, Engineering, Construction and Operations)",
+    "Architecture, Engineering, and Construction (AEC)",
+    "Government / Public Sector (Urban governance, infrastructure)",
+    "Architectural, Engineering, Construction and Operations (AECO)",
     "Government and urban governance",
     "Real estate and construction",
     "Infrastructure",
-    "Sustainability and facility operations",
     "Construction permitting",
     "Urban planning and management",
-    "Infrastructure approvals (airports, ports, highways, railways)",
-    "Green building and sustainability compliance",
-    "Digital twin and smart city operations",
-    "Transferable development rights",
-    "Electric vehicle charging infrastructure approvals",
+    "Infrastructure approvals",
+    "Green building compliance",
+    "Digital twin for smart cities",
+    "Development rights transactions",
     "Architectural-Engineering-Construction (AEC)",
-    "architectural-Engineering-Construction (AE)",
-    "architectural-Engineering-Construction (AE) space",
-    "property development",
-    "municipal corporations",
-    "real estate"
+    "architectural-Engineering-Construction (AE) space"
    ],
    "brands_or_certifications": [
     "Civit Suite",
     "CMMI\u00ae Maturity Level 5",
-    "Viksit Bharat Ambassador of Change Award",
-    "ViksitBharat Ambassador of Change Award",
-    "SKOCH National Awards",
-    "National e-Governance Award",
     "Make in India",
     "Digital India",
     "Indigenous Technology",
-    "Autodesk OEM Partner",
+    "ViksitBharat Ambassador of Change Award",
+    "SKOCH National Awards",
+    "National e-Governance Award",
     "ISO processes",
-    "CivitCORE",
+    "ISO 9001:2015",
+    "ISO 27001:2013",
+    "CMMI Level 3",
+    "STQC certified",
     "AutoDCR",
+    "PWIMS",
+    "BIMDCR",
+    "OptiMAS",
+    "CIVIT",
+    "AmpliNxt",
+    "CivitCORE",
     "CMMI Maturity Level 5",
-    "AmpliNXT",
+    "AutoCAD OEM partner (Autodesk)",
     "CMMI Maturity Level 5 (Development)",
-    "ISO-certified",
-    "CivitAI",
-    "CivitMETAVERSE"
+    "ISO-certified"
+   ],
+   "plants": [
+    {
+     "location": "SoftTech Towers, S NO 1/1A/7 8 15 16 17, Plot No. BCD 1-Baner, Baner Road, Baner Gaon, Pune-411045, Maharashtra, India",
+     "capacity": ""
+    },
+    {
+     "location": "Surat, India",
+     "capacity": ""
+    },
+    {
+     "location": "SoftTech Towers, S NO 1/1A/7 8 15 16 17 Plot No. B,C,D, 1-Baner, Baner Road, Pune: 411045",
+     "capacity": ""
+    }
    ],
    "competitors_named": [
     "Autodesk",
     "Dassault Syst\u00e8mes",
     "Bentley Systems",
     "Esri"
-   ],
-   "plants": [
-    {
-     "location": "SoftTech Towers, S NO 1/1A/7 8 15 16 17 Plot No. B,C,D, 1-Baner, Baner Road, Pune: 411045",
-     "capacity": ""
-    }
    ],
    "subsidiaries": [
     {
@@ -403,7 +453,7 @@
     "period": "FY 2026-27"
    },
    {
-    "statement": "Management has set a target of closing at least two major CivitBUILD transactions in the Middle East region during FY 2026-27.",
+    "statement": "Target of closing at least two major CivitBUILD transactions in the Middle East region.",
     "period": "FY 2026-27"
    },
    {
@@ -423,11 +473,19 @@
     "period": "2022"
    },
    {
+    "statement": "The Company is focused on scaling its SaaS platforms (AutoDCR, PWIMS, AmpliNxt), expanding internationally (USA, Middle East, Europe), investing in AI/ML and BIM capabilities, and driving recurring revenue growth through subscription models.",
+    "period": "FY 2026-27 and beyond"
+   },
+   {
+    "statement": "Targeting $100 million revenue in the next 3-5 years through product-led growth, strategic partnerships, and geographic expansion.",
+    "period": "Medium term (3-5 years)"
+   },
+   {
     "statement": "Extension of CivitTDRx to further municipalities is a stated priority.",
     "period": "FY 2026-27"
    },
    {
-    "statement": "Productisation for the United States market and conversion of the BMC letter of intent for CivitTWIN are stated priorities.",
+    "statement": "Productisation of CivitTWIN for the United States market and conversion of the BMC letter of intent are stated priorities.",
     "period": "FY 2026-27"
    },
    {
@@ -435,68 +493,12 @@
     "period": "FY 2026-27"
    },
    {
-    "statement": "Confirmed order book of Rs. 231.99 crore (1.7x FY26 revenue) and qualified pipeline of Rs. 436.23 crore entering FY27",
+    "statement": "Confirmed order book of Rs. 231.99 crore (1.7x FY26 revenue) and qualified pipeline of Rs. 436.23 crore; targeting DSO below 200 days, double-digit PAT growth, conversion of CivitTWIN LOI from BMC, scaling CivitTDRx beyond Mumbai, closing two major CivitBUILD transactions in Middle East, establishing Germany as flagship market, and resuming recurring revenue mix shift toward 50% target with 10-15% annual increase in pay-per-use share.",
     "period": "FY 2026-27"
    },
    {
-    "statement": "Target DSO below 200 days and continued reduction in cash conversion cycle",
-    "period": "FY 2026-27"
-   },
-   {
-    "statement": "Progress profit after tax toward double-digit growth",
-    "period": "FY 2026-27"
-   },
-   {
-    "statement": "Convert CivitTWIN letter of intent from Brihanmumbai Municipal Corporation into full deployment",
-    "period": "FY 2026-27"
-   },
-   {
-    "statement": "Scale CivitTDRx beyond Mumbai",
-    "period": "FY 2026-27"
-   },
-   {
-    "statement": "Close at least two major CivitBUILD transactions in the Middle East",
-    "period": "FY 2026-27"
-   },
-   {
-    "statement": "Establish Germany as a flagship international market",
-    "period": "FY 2026-27"
-   },
-   {
-    "statement": "Resume mix shift toward recurring revenue, targeting 10-15% annual increase in pay-per-use revenue share and progressing toward 50% recurring revenue as proportion of total sales",
-    "period": "FY 2026-27"
-   },
-   {
-    "statement": "SaaS expansion into major cities and international markets",
-    "period": "FY 2026-27"
-   },
-   {
-    "statement": "Deepen global alliances with Autodesk, Dassault and Esri",
-    "period": "FY 2026-27"
-   },
-   {
-    "statement": "Scale AI, metaverse and ESG product lines from first orders into repeatable revenue",
-    "period": "FY 2026-27"
-   },
-   {
-    "statement": "Stated ambition of 30%+ growth in recurring revenue share over next three years",
-    "period": "Next three years"
-   },
-   {
-    "statement": "Expand CivitPERMIT/CivitPLAN India pipeline while making Germany a flagship market",
-    "period": "FY 2026-27"
-   },
-   {
-    "statement": "Expand CivitINFRA into airports, ports, highways and railways",
-    "period": "FY 2026-27"
-   },
-   {
-    "statement": "Pursue large-scale Digital Twin opportunities across ports, highways, airports, industrial areas and complex infrastructure assets",
-    "period": "FY 2026-27 and beyond"
-   },
-   {
-    "statement": "Introduce CivitCity, an AI-based city-management platform for urban authorities",
-    "period": "FY 2026-27 and beyond"
+    "statement": "SaaS expansion into major cities and international markets; deepening global alliances with Autodesk, Dassault and Esri; scaling AI, metaverse and ESG product lines from first orders into repeatable revenue; increasing recurring revenue share with ambition of 30%+ growth over next three years.",
+    "period": "Medium term"
    },
    {
     "statement": "future events or conditions may cause the companies included in the Group to cease to continue as a going concern",
@@ -505,23 +507,23 @@
   ],
   "orders_or_contracts": [
    {
-    "statement": "CivitSUSTAIN orders secured from Mitsubishi for its Central Water Management Centre; pipeline established at GIFT City.",
+    "statement": "CivitSUSTAIN orders secured from Mitsubishi for its Central Water Management Centre",
     "value_cr": null
    },
    {
-    "statement": "CivitMETAVERSE orders secured from Metawolf for PIM and AXL applications.",
+    "statement": "CivitMETAVERSE orders secured from Metawolf for PIM and AXL applications",
     "value_cr": null
    },
    {
-    "statement": "CivitTDRx launched with Brihanmumbai Municipal Corporation (BMC), serving more than 18,000 developers.",
+    "statement": "CivitTDRx launched with Brihanmumbai Municipal Corporation serving more than 18,000 developers",
     "value_cr": null
    },
    {
-    "statement": "CivitTWIN deployed in Germany; Brihanmumbai Municipal Corporation issued letter of intent for AI Permit Twin deployment.",
+    "statement": "CivitTWIN deployed in Germany; Brihanmumbai Municipal Corporation issued letter of intent for AI Permit Twin deployment",
     "value_cr": null
    },
    {
-    "statement": "NHEV national portal launched and Single Window Approval System rolled out for EV ecosystem and Wayside Amenities under NHEV initiative.",
+    "statement": "NHEV national portal launched and Single Window Approval System rolled out for EV ecosystem and Wayside Amenities",
     "value_cr": null
    },
    {
@@ -529,11 +531,15 @@
     "value_cr": null
    },
    {
-    "statement": "Partnered with Housing & Urban Development Department (H&UDD), Jammu & Kashmir, to modernize building permission approval process through CivitPERMIT\u00ae",
+    "statement": "Partnered with Housing & Urban Development Department (H&UDD), Jammu & Kashmir, to modernize building permission approval process through CivitPERMIT (AutoDCR)",
     "value_cr": null
    },
    {
     "statement": "Launched BMC CivitTWIN in the presence of Hon'ble CM of Maharashtra",
+    "value_cr": null
+   },
+   {
+    "statement": "Deployed CivitPERMIT (AutoDCR)-powered Building Permission and Change of Land Use (CLU) portals",
     "value_cr": null
    },
    {
@@ -545,15 +551,23 @@
     "value_cr": null
    },
    {
-    "statement": "Orders secured for CivitSUSTAIN from Mitsubishi.",
+    "statement": "Empanelled/selected for major government programs including AMRUT 2.0 (10 states), Smart Cities Mission (multiple cities), and various State PWD/ULB contracts for AutoDCR and PWIMS implementation.",
     "value_cr": null
    },
    {
-    "statement": "Orders secured for CivitMETAVERSE from Metawolf.",
+    "statement": "Signed MoUs/partnerships with Autodesk, Esri, Bentley, and other global technology providers for joint go-to-market.",
     "value_cr": null
    },
    {
-    "statement": "CivitTDRx in service with Brihanmumbai Municipal Corporation, serving more than 18,000 developers.",
+    "statement": "Orders secured for CivitSUSTAIN from Mitsubishi in FY 2025-26.",
+    "value_cr": null
+   },
+   {
+    "statement": "Orders secured for CivitMETAVERSE from Metawolf in FY 2025-26.",
+    "value_cr": null
+   },
+   {
+    "statement": "CivitTDRx in service with Brihanmumbai Municipal Corporation serving more than 18,000 developers.",
     "value_cr": null
    },
    {
@@ -561,7 +575,7 @@
     "value_cr": null
    },
    {
-    "statement": "CivitINFRA deployed FY26 with AAI, DDA, J&K, Gujarat.",
+    "statement": "CivitINFRA deployed FY26 at AAI, DDA, J&K, Gujarat.",
     "value_cr": null
    },
    {
@@ -569,7 +583,7 @@
     "value_cr": 231.99
    },
    {
-    "statement": "Qualified pipeline of Rs. 436.23 crore as at FY26 end",
+    "statement": "Qualified pipeline of Rs. 436.23 crore",
     "value_cr": 436.23
    },
    {
@@ -581,27 +595,19 @@
     "value_cr": null
    },
    {
-    "statement": "CivitINFRA launched with Airports Authority of India",
+    "statement": "CivitBUILD order from Mitsubishi",
     "value_cr": null
    },
    {
-    "statement": "CivitBUILD traction in Middle East with Mitsubishi order",
+    "statement": "Metawolf order for CivitMETAVERSE",
     "value_cr": null
    },
    {
-    "statement": "CivitMETAVERSE Metawolf order",
+    "statement": "CivitINFRA launch with Airports Authority of India",
     "value_cr": null
    },
    {
-    "statement": "CivitTDRx Mumbai TDR launch",
-    "value_cr": null
-   },
-   {
-    "statement": "Gujarat order for CivitPERMIT/CivitPLAN",
-    "value_cr": null
-   },
-   {
-    "statement": "CivitPERMIT/CivitPLAN launched in Germany during FY26",
+    "statement": "CivitPERMIT/CivitPLAN Gujarat order and Germany launch",
     "value_cr": null
    },
    {
@@ -613,12 +619,8 @@
     "value_cr": null
    },
    {
-    "statement": "As on 31st March, 2026, the company has unsatisfied performance obligation of Rs. 11,463.99 lakhs (March 25: Rs. 8,201.12 lakhs) which is related to unfulfilled performance obligation.",
+    "statement": "Unsatisfied performance obligation of Rs. 11,463.99 lakhs as on 31st March, 2026 (March 25: Rs. 8,201.12 lakhs) related to unfulfilled performance obligation.",
     "value_cr": 114.64
-   },
-   {
-    "statement": "The Group did not have any long-term contracts including derivative contracts for which there were any material foreseeable losses.",
-    "value_cr": null
    },
    {
     "statement": "Remaining performance obligations as on 31st March 2026: Rs. 11,463.99 lakhs (March 25: Rs. 8,201.12 lakhs) related to unfulfilled performance obligations",
@@ -626,11 +628,18 @@
    }
   ],
   "risks": [
-   "Forward-looking statements require assumptions and are subject to inherent risks and uncertainties; assumptions, predictions and other forward-looking statements may not prove to be accurate.",
-   "Several factors could cause actual future results and events to differ materially from those expressed in forward-looking statements.",
-   "financial risks",
-   "operational risks",
-   "market risks",
+   "Forward-looking statements require assumptions and are subject to inherent risks and uncertainties",
+   "Several factors could cause actual future results and events to differ materially from those expressed in forward-looking statements",
+   "Concentration risk: High dependence on government contracts in India (AutoDCR/PWIMS)",
+   "Long sales cycles and payment delays in government projects",
+   "Technology obsolescence risk in rapidly evolving AEC software market",
+   "Talent acquisition and retention in competitive tech market",
+   "Foreign exchange fluctuation impact on international revenue and subsidiary financials",
+   "Regulatory and policy changes affecting government IT spending",
+   "Cybersecurity and data privacy risks",
+   "Integration and execution risk from international expansion and acquisitions",
+   "Dependence on key personnel (promoter-led management)",
+   "Compliance delays in overseas subsidiary filings (e.g., APR filing delays noted by Secretarial Auditor)",
    "Global and domestic economic conditions",
    "Geopolitical developments",
    "Regulatory and policy changes",
@@ -638,71 +647,66 @@
    "Competitive intensity",
    "Foreign-exchange movements",
    "Timing of government procurement and payment cycles",
-   "Policy, not sector growth, is the binding constraint for demand conversion",
-   "Cost of entering each jurisdiction constrains conversion of tier-two and tier-three urban local bodies",
-   "Government procurement and payment cycles \u2014 extended timelines, budgetary and political cycles, DSO of 260 days",
-   "Competitive intensity in AI-led compliance \u2014 general-purpose AI improvements may reduce value of proprietary regulatory dataset",
-   "Talent attraction and retention \u2014 scarce specialist engineers with building regulation and ML expertise",
-   "Concentration risk \u2014 revenue concentrated in government customers, India geography, construction permitting domain",
-   "High-interest-rate environment or fiscal consolidation reducing state/municipal capital expenditure",
-   "Recurring revenue share fell during FY26 (33% vs 45% in FY25) due to one-time licensing growing faster than recurring streams",
-   "Delay in transferring the amounts of unpaid dividend for the Financial Year 2017-18 due to be transferred to Investor Education and Protection Fund (IEPF) pursuant to the provisions of Section 124 of the Act.",
-   "The Annual Performance Report(s) (APR) of the Subsidiaries of the Company viz SoftTech Finland OY, Qi Square Pte Ltd and Softtech Digital Solutions Limited, were not filed under the Foreign Exchange Management (Overseas Investment) Regulations, 2022.",
+   "Forward-looking statements based on assumptions that may not prove accurate",
+   "Government procurement and payment cycles (DSO 260 days)",
+   "Competitive intensity in AI-led compliance from general-purpose AI entrants",
+   "Talent attraction and retention for engineers with building regulation and ML expertise",
+   "Concentration risk: single customer type (government), single geography (India), single regulatory domain (construction permitting)",
+   "financial risks",
+   "operational risks",
    "sectoral risks",
    "sustainability risks (particularly ESG related risks)",
    "information risks",
    "cyber security risks",
    "There is significant management judgement and estimate involved in identifying the amount, nature of expenses to be allocated to an internally generated intangible asset (software).",
+   "Variations in the discount rate used to compute the present value of the liabilities may seem small, but in practise can have a significant impact on the defined benefit liabilities.",
+   "Rising salaries will often result in higher future defined benefit payments resulting in a higher present value of liabilities especially unexpected salary increases provided at management's discretion may lead to uncertainities in estimating this increasing risk.",
    "Credit risk from counterparties defaulting on obligations, primarily related to trade receivables and unbilled revenue",
    "Liquidity risk - risk that the Company will not be able to settle or meet its obligations on time or at reasonable price",
    "Market risk - foreign currency rate risk, interest rate risk, and other price risks",
-   "Foreign currency risk from investments in overseas subsidiaries and trade payables/receivables in foreign currencies",
+   "Foreign currency risk from investments in overseas subsidiaries and trade payables/receivables",
    "Interest rate risk from debt obligations with floating interest rates",
-   "No hedging of foreign currency exposure by derivative instruments as on 31 March 2026",
-   "material uncertainty exists related to events or conditions that may cast significant doubt on the ability of the Group to continue as a going concern",
-   "impairment of intangible assets and intangible assets under development",
-   "impairment of trade receivable and contract asset",
-   "revenue recognition for fixed-price contracts",
-   "recognition of Intangible assets and its useful life",
-   "fair value measurements of financial instruments",
-   "estimation of defined benefit plan",
    "Fixed price revenue contracts involve significant judgements in estimation of efforts required to complete projects",
    "Estimates have high inherent uncertainty requiring consideration of contract progress, efforts input, efforts to complete, and ability to deliver within planned timelines",
    "Changes in estimates as contract progresses can result in material adjustments to revenue recorded",
-   "Valuation of intangible assets involves significant judgment, especially when market-based evidence is not readily available, requiring use of valuation techniques like DCF models with subjective assumptions",
+   "Valuation of intangible assets involves significant judgment, especially when market-based evidence is not readily available",
+   "DCF models rely on subjective assumptions about future cash flows, discount rates, and growth rates",
+   "Changes in expected level of usage and technological developments could significantly impact economic useful lives of intangible assets",
+   "Discount Rate Risk: Variations in the discount rate used to compute the present value of the liabilities may seem small, but in practise can have a significant impact on the defined benefit liabilities.",
+   "Future Salary Escalation and Inflation Risk: Rising salaries will often result in higher future defined benefit payments resulting in a higher present value of liabilities especially unexpected salary increases provided at management's discretion may lead to uncertainties in estimating this increasing risk.",
    "Uncertainty over future cash flows of early-stage CGU (SoftTech Digital AG) leading to goodwill impairment",
-   "Pending notification of final Central and State Rules under new Labour Codes affecting employee benefit provisions estimation"
+   "Pending notification of final Central and State Rules and related legal guidance for new Labour Codes"
   ],
   "subsidiaries": [
    {
-    "name": "SoftTech Government Solutions Inc. / SoftTech Engineers Inc.",
+    "name": "SoftTech Government Solutions Inc.",
     "holding_pct": null,
-    "business": "United States (McLean, Virginia); Government sector solutions and partner delivery; BIM services"
-   },
-   {
-    "name": "SoftTech Digital AG",
-    "holding_pct": null,
-    "business": "Germany; eBGAI platform delivery for the German market"
-   },
-   {
-    "name": "SoftTech Digital Software L.L.C.",
-    "holding_pct": null,
-    "business": "United Arab Emirates (Dubai); MENA regional operations"
+    "business": "Government sector solutions and partner delivery, United States (McLean, Virginia)"
    },
    {
     "name": "SoftTech Digital Pte Limited",
     "holding_pct": null,
-    "business": "Singapore; Asia-Pacific regional operations"
+    "business": "Asia-Pacific regional operations, Singapore"
+   },
+   {
+    "name": "SoftTech Digital AG",
+    "holding_pct": null,
+    "business": "eBGAI platform delivery for the German market, Germany"
+   },
+   {
+    "name": "SoftTech Digital Software L.L.C.",
+    "holding_pct": null,
+    "business": "MENA regional operations, United Arab Emirates (Dubai)"
    },
    {
     "name": "AmpliNxt Private Limited",
     "holding_pct": null,
-    "business": "India; Corporate venture programme incubating AECO technology start-ups"
+    "business": "Corporate venture programme incubating AECO technology start-ups, India"
    },
    {
     "name": "Envee Information Technology Private Limited",
     "holding_pct": null,
-    "business": "India; To provide IT services, software solutions, networking, training, and related technology products"
+    "business": "To provide IT services, software solutions, networking, training, and related technology products, India"
    },
    {
     "name": "Subsidiary in Germany",
@@ -720,14 +724,14 @@
     "business": "Formed in 2021"
    },
    {
-    "name": "Subsidiary in USA",
-    "holding_pct": null,
-    "business": "Formed in 2018"
-   },
-   {
     "name": "Subsidiary in Dubai (MENA)",
     "holding_pct": null,
     "business": "Formed in 2021"
+   },
+   {
+    "name": "Subsidiary in USA",
+    "holding_pct": null,
+    "business": "Formed in 2018"
    },
    {
     "name": "SoftTech Digital AG",
@@ -737,57 +741,57 @@
    {
     "name": "AmpliNxt Private Limited",
     "holding_pct": 100,
-    "business": "Wholly Owned Subsidiary"
+    "business": "Construction technology platform (AmpliNxt) for project management and collaboration"
    },
    {
     "name": "Envee Information Technology Private Limited",
     "holding_pct": null,
-    "business": "Subsidiary"
+    "business": "Software development and IT services"
    },
    {
     "name": "SoftTech Engineers Corporation Inc.",
     "holding_pct": 100,
-    "business": "Wholly Owned Subsidiary"
+    "business": "US subsidiary for North American market expansion"
    },
    {
     "name": "SoftTech Digital Pte. Ltd.",
     "holding_pct": 100,
-    "business": "Wholly Owned Subsidiary"
+    "business": "Singapore subsidiary for APAC market expansion"
    },
    {
     "name": "SoftTech Finland Oy",
     "holding_pct": 100,
-    "business": "Wholly Owned Subsidiary"
+    "business": "Finland subsidiary for European market and BIM technology development"
    },
    {
     "name": "SoftTech Digital Solutions Limited",
     "holding_pct": 100,
-    "business": "Wholly Owned Subsidiary"
+    "business": "UK subsidiary for UK/Europe market"
    },
    {
     "name": "SoftTech Digital AG",
     "holding_pct": 100,
-    "business": "Wholly Owned Subsidiary"
+    "business": "Germany subsidiary for DACH region"
    },
    {
-    "name": "SoftTech Corporation Government Solutions Inc.",
+    "name": "SoftTech Government Solutions Inc.",
     "holding_pct": null,
-    "business": "Step-down Subsidiary of SoftTech Engineers Inc."
+    "business": "Step-down subsidiary of SoftTech Engineers Inc. (USA) for US government market"
    },
    {
-    "name": "SoftTech Digital Limited Software L.L.C",
+    "name": "SoftTech Digital Software L.L.C",
     "holding_pct": null,
-    "business": "Step-down Subsidiary of SoftTech Digital Pte. Ltd."
+    "business": "Step-down subsidiary of SoftTech Digital Pte. Ltd. (Dubai, UAE) for Middle East market"
    },
    {
-    "name": "AmpliNxt Foundation (Formerly SoftTech Care Foundation)",
+    "name": "AmpliNxt Foundation (formerly SoftTech Care Foundation)",
     "holding_pct": 100,
-    "business": "Section 8 Company, Wholly Owned Subsidiary"
+    "business": "Section 8 company for CSR activities"
    },
    {
-    "name": "Not explicitly named",
+    "name": "Not individually named",
     "holding_pct": null,
-    "business": "International operations through subsidiaries in five countries in addition to Indian base"
+    "business": "International operations in five countries in addition to Indian base"
    },
    {
     "name": "SoftTech Finland OY",
@@ -805,48 +809,63 @@
     "business": ""
    },
    {
+    "name": "SoftTech Digital AG",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
     "name": "SoftTech Finland Oy.",
     "holding_pct": 100,
-    "business": ""
+    "business": "Subsidiary acquired 16th July 2018, reporting currency Euro, share capital 2.70 lakhs, reserves & surplus 66.92 lakhs, total assets 4.68 lakhs, total liabilities 68.89 lakhs, turnover Nil, profit before tax Nil, profit after tax Nil, yet to commence operations."
    },
    {
     "name": "SoftTech Engineers Inc.",
     "holding_pct": 92,
-    "business": ""
+    "business": "Subsidiary acquired 21st November 2018, reporting currency USD, share capital 8.16 lakhs, reserves & surplus 12.43 lakhs, total assets 1084.26 lakhs, total liabilities 1097.26 lakhs, investments 8.72 lakhs, turnover Nil, profit before tax Nil, profit after tax Nil."
    },
    {
     "name": "AmpliNxt Foundation (Formerly known as SoftTech Care Foundation)",
     "holding_pct": 100,
-    "business": ""
+    "business": "Subsidiary acquired 14th April 2021, reporting currency INR, share capital 1.00 lakhs, reserves & surplus (2.62) lakhs, total assets 1.80 lakhs, total liabilities 3.43 lakhs, turnover 6.55 lakhs, profit before tax (0.53) lakhs, profit after tax Nil."
    },
    {
     "name": "AmpliNxt Private Limited",
     "holding_pct": 100,
-    "business": ""
+    "business": "Subsidiary acquired 29th October 2021, reporting currency INR, share capital 4.67 lakhs, reserves & surplus 29.37 lakhs, total assets 95.06 lakhs, total liabilities 61.02 lakhs, turnover 3.50 lakhs, profit before tax (46.24) lakhs, profit after tax (46.24) lakhs."
    },
    {
     "name": "SoftTech Digital Pte. Limited",
     "holding_pct": 100,
-    "business": ""
+    "business": "Subsidiary acquired 3rd October 2022, reporting currency SGD, share capital 145.58 lakhs, reserves & surplus 222.31 lakhs, total assets 105.13 lakhs, total liabilities 209.18 lakhs, investments 27.32 lakhs, turnover Nil, profit before tax Nil, profit after tax Nil."
    },
    {
     "name": "SoftTech Digital Solutions Ltd.",
     "holding_pct": 100,
-    "business": ""
+    "business": "Subsidiary acquired 14th November 2023, reporting currency GBP, share capital 0.12 lakhs, reserves & surplus Nil, total assets 0.12 lakhs, total liabilities Nil, turnover Nil, profit before tax Nil, profit after tax Nil."
    },
    {
     "name": "Envee Information Technology Private Limited",
     "holding_pct": 80,
-    "business": ""
+    "business": "Subsidiary acquired 5th December 2024, reporting currency INR, share capital 2.50 lakhs, reserves & surplus 52.00 lakhs, total assets 143.03 lakhs, total liabilities 102.66 lakhs, investments 14.00 lakhs, turnover 431.39 lakhs, profit before tax 119.41 lakhs, provision for taxation 38.80 lakhs, profit after tax 80.61 lakhs, proposed dividend 13.64 lakhs."
+   },
+   {
+    "name": "SoftTech Digital AG",
+    "holding_pct": 100,
+    "business": "Subsidiary acquired May 19, 2025, reporting currency Euro, share capital 1134.94 lakhs, reserves & surplus 77.74 lakhs, total assets 1057.20 lakhs, total liabilities 77.73 lakhs, turnover Nil, profit before tax Nil, profit after tax Nil."
    },
    {
     "name": "SoftTech Government Solutions Inc. (Step-down)",
     "holding_pct": 100,
-    "business": ""
+    "business": "Step-down subsidiary acquired/incorporated November 14, 2018, reporting currency USD, share capital 9.39 lakhs, reserves & surplus Nil, total assets 1072.55 lakhs, total liabilities 1063.17 lakhs, turnover Nil, profit before tax Nil, profit after tax Nil."
    },
    {
     "name": "SoftTech Digital Software LLC (Step-down)",
     "holding_pct": 100,
+    "business": "Step-down subsidiary acquired/incorporated April 10, 2023, reporting currency Dirham, share capital 25.56 lakhs, reserves & surplus Nil, total assets 362.20 lakhs, total liabilities 336.65 lakhs, turnover Nil, profit before tax Nil, profit after tax Nil."
+   },
+   {
+    "name": "",
+    "holding_pct": null,
     "business": ""
    },
    {
@@ -880,9 +899,59 @@
     "business": ""
    },
    {
-    "name": "SoftTech Digital AG",
+    "name": "SoftTech Digital Software LLC",
     "holding_pct": null,
     "business": ""
+   },
+   {
+    "name": "SoftTech Government Solutions Inc",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "SoftTech Finland OY",
+    "holding_pct": 100,
+    "business": "Wholly owned subsidiary"
+   },
+   {
+    "name": "SoftTech Engineers Inc.",
+    "holding_pct": null,
+    "business": "Subsidiary"
+   },
+   {
+    "name": "SoftTech Government Solutions Inc.",
+    "holding_pct": null,
+    "business": "Step down Subsidiary"
+   },
+   {
+    "name": "AmpliNxt Private Limited",
+    "holding_pct": 100,
+    "business": "Wholly owned subsidiary"
+   },
+   {
+    "name": "SoftTech Digital Pte. Ltd",
+    "holding_pct": 100,
+    "business": "Wholly owned subsidiary"
+   },
+   {
+    "name": "SoftTech Digital Solutions Limited",
+    "holding_pct": 100,
+    "business": "Wholly owned subsidiary"
+   },
+   {
+    "name": "SoftTech Digital Software LLC",
+    "holding_pct": null,
+    "business": "Step down Subsidiary"
+   },
+   {
+    "name": "Envee Information Technology Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary"
+   },
+   {
+    "name": "SoftTech Digital AG",
+    "holding_pct": 100,
+    "business": "Wholly owned subsidiary"
    },
    {
     "name": "Softtech Digital AG",
@@ -903,6 +972,26 @@
     "name": "Qi Square Pte Ltd",
     "holding_pct": null,
     "business": "Strategic equity investment"
+   },
+   {
+    "name": "SoftTech Care Foundation",
+    "holding_pct": null,
+    "business": "Subsidiary (Section 8 company formed for CSR purpose)"
+   },
+   {
+    "name": "SoftTech Care Foundation",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Amplinxt Foundation",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "QI Square Pte. Ltd. Singapore",
+    "holding_pct": null,
+    "business": ""
    },
    {
     "name": "SoftTech Finland OY",
@@ -957,53 +1046,68 @@
   ],
   "auditor": {
    "name": "M/s. P G Bhagwat LLP, Chartered Accountants",
-   "opinion": "No qualifications or adverse remarks in the Statutory Auditors' Report",
+   "opinion": "Unqualified (no qualifications or adverse remarks in Statutory Auditors' Report)",
+   "key_audit_matters": [
+    "Delay in transferring the amounts of unpaid dividend for the Financial Year 2017-18 due to be transferred to Investor Education and Protection Fund (IEPF) pursuant to the provisions of Section 124 of the Act.",
+    "The Annual Performance Report(s) (APR) of the Subsidiaries of the Company viz SoftTech Finland OY, Qi Square Pte Ltd and Softtech Digital Solutions Limited, were not filed under the Foreign Exchange Management (Overseas Investment) Regulations, 2022, read with Reserve Bank Master Direction No. RBI/FED/2024-25/121 FED Master Direction No.15/2024-25 dated July 24, 2024.",
+    "Revenue recognition - fixed price contracts: Significant judgment in determining whether to recognize revenue on straight-line basis or percentage-of-completion basis, identifying milestones (outputs) to measure progress, and ensuring accuracy of revenue recognized based on different types of outputs.",
+    "Development costs towards intangible assets under Development: Significant value of development costs, need to assess eligible costs for capitalization, and judgment involved in assessing technical and economic feasibility, company's ability to identify and control the intangible asset, ensuring future economic benefits, and reliable measurement of development expenditures.",
+    "Revenue recognition - fixed price contracts",
+    "Development costs towards intangible assets under Development",
+    "reliance on the work done and the reports of the other auditors and the financial statements certified by the Board of Directors of the Holding Company"
+   ],
    "qualifications_or_emphasis": [
     "Delay in transferring the amounts of unpaid dividend for the Financial Year 2017-18 due to be transferred to Investor Education and Protection Fund (IEPF) pursuant to the provisions of Section 124 of the Act.",
-    "The Annual Performance Report(s) (APR) of the Subsidiaries of the Company viz SoftTech Finland OY, Qi Square Pte Ltd and Softtech Digital Solutions Limited, were not filed under the Foreign Exchange Management (Overseas Investment) Regulations, 2022.",
-    "reliance on the work done and the reports of the other auditors and the financial statements certified by the Board of Directors of the Holding Company",
-    "financial statements of four subsidiaries not audited by us, management drawn, not material to the Group",
-    "financial statements of two subsidiaries audited by other auditors",
-    "delay in transferring amounts to Investor Education and Protection Fund by Holding Company (0.10 Lakhs, 125 days delay)",
-    "CARO qualifications: SoftTech Engineers Limited - Clause ii(b); AmpliNxt Private Limited - Clause xvii"
-   ],
-   "key_audit_matters": [
-    "Revenue recognition - fixed price contracts",
-    "Development costs towards intangible assets under Development"
+    "The Annual Performance Report(s) (APR) of the Subsidiaries of the Company viz SoftTech Finland OY, Qi Square Pte Ltd and Softtech Digital Solutions Limited, were not filed under the Foreign Exchange Management (Overseas Investment) Regulations, 2022, read with Reserve Bank Master Direction No. RBI/FED/2024-25/121 FED Master Direction No.15/2024-25 dated July 24, 2024.",
+    "Quarterly returns/statements filed with banks not in agreement with unaudited books of account",
+    "Delay in transferring amounts to Investor Education and Protection Fund",
+    "Audit trail feature in accounting software operated throughout the year and preserved",
+    "The Consolidated Financial Statements include the financial statements of four subsidiaries which have not been audited by us, whose financial statements reflect total assets of Rs. 152.45 Lakhs as at March 31, 2026, revenues from operations of Rs 148.97 Lakhs, total comprehensive income of Rs. (157.70) Lakhs and net cash outflows of Rs. 2.55 Lakhs, for the year ended as on that date. These financial statements are management drawn and not material to the Group.",
+    "We did not audit the financial statements of two subsidiaries included in the Consolidated Financial Statements, whose financial statements reflect total assets of Rs. 261.50 Lakhs as at March 31, 2026, revenues from operation of Rs. 428.18 Lakhs, total comprehensive income of Rs. 36.94 Lakhs and net cash inflows of Rs. 11.64 Lakhs, for the year ended as on that date. These financial statements have been audited by other auditors whose reports have been furnished to us by the Management and our opinion on the Consolidated Financial Statements, in so far as it relates to the amounts and disclosures included in respect of these subsidiaries, is based solely on the reports of the other auditors.",
+    "The Holding Company has not declared or paid any dividend during the year under section 123 of the Act. Based on the auditor's report of other auditors of subsidiaries incorporated in India, one of the subsidiaries has declared and paid dividend and complied with section 123 of the Act.",
+    "Instances of delay in transferring amounts to the Investor Education and Protection Fund by the Holding Company during the year ended March 31, 2026: Due date 18-10-2025, Actual date 20-02-2026, Amount 0.10 Lakhs, 125 days delay.",
+    "CARO reporting: SoftTech Engineers Limited (Holding Company) - Clause ii(b); AmpliNxt Private Limited (Subsidiary) - Clause xvii"
    ]
   },
   "governance": {
    "director_changes": [
     "Mr. Deepak Bang appointed as Chief Financial Officer w.e.f September 17, 2025",
     "Ms. Aadishri Apte appointed as Company Secretary w.e.f May 26, 2026",
-    "Re-appointment of Mrs. Priti Gupta (DIN: 01735673) as director retiring by rotation",
-    "Re-appointment of Dr. Rakesh Kumar Singh (DIN: 02294988) as Independent Director for second term (Aug 12, 2027 to Aug 11, 2032)",
-    "Approval of remuneration paid to Executive Directors for FY 2025-26 and remuneration of Mr. Pratik Patel, Whole-time Director",
+    "Re-appointment of Mrs. Priti Gupta (DIN: 01735673), who retires by rotation and being eligible, offers herself for re-appointment",
+    "Re-appointment of Dr. Rakesh Kumar Singh (DIN: 02294988) as an Independent Director for a second term of five consecutive years from August 12, 2027 to August 11, 2032",
+    "Approval of remuneration paid to Executive Directors for FY 2025-26 and approval of remuneration of Mr. Pratik Patel (DIN: 08798734), Whole-time Director",
     "Mr. Sundararajan Srinivasan (DIN: 07936396) was re-appointed as an Independent Director of the Company, not liable to retire by rotation, for a second term of five consecutive years, i.e. from July 10, 2025 to July 09, 2030 through Postal Ballot.",
     "Re-appointment of Mrs. Priti Gupta (DIN: 01735673) as Whole-time Director, liable to retire by rotation.",
     "Re-appointment of Dr. Rakesh Kumar Singh (DIN: 02294988) as Independent Director for a second term of 5 years w.e.f. August 12, 2027 to August 11, 2032.",
-    "Mr. Sundararajan Srinivasan (DIN: 07936396) appointed as Non-Executive Independent Director for second term of five years from July 10, 2025 to July 09, 2030",
-    "Mr. Pratik Patel (DIN: 08798734) re-appointed as Whole-time Director at AGM held on September 27, 2025",
-    "Mrs. Priti Gupta (DIN: 01735673) seeks re-appointment as Whole-time Director at ensuing 30th AGM",
-    "Dr. Rakesh Kumar Singh (DIN: 02294988) proposed for re-appointment as Independent Director for second term from August 12, 2027 to August 11, 2032",
+    "Mr. Sundararajan Srinivasan appointed as Non-Executive Independent Director for second term (July 10, 2025 to July 09, 2030) via postal ballot",
+    "Mr. Pratik Patel re-appointed as Whole-time Director at AGM held on September 27, 2025",
+    "Mrs. Priti Gupta recommended for re-appointment as Whole-time Director at ensuing 30th AGM",
+    "Dr. Rakesh Kumar Singh proposed for re-appointment as Independent Director for second term (August 12, 2027 to August 11, 2032) at ensuing AGM",
     "Mr. Kamal Agarwal resigned as CFO w.e.f. September 16, 2025",
     "Mr. Deepak Bang appointed as CFO w.e.f. September 17, 2025",
     "Ms. Shalaka Khandelwal resigned as Company Secretary and Compliance Officer w.e.f. March 18, 2026",
     "Ms. Aadishri Apte appointed as Company Secretary and Compliance Officer w.e.f. May 26, 2026",
-    "Mr. Vijay Gupta (DIN: 01653314) was appointed as the Managing Director of the Company for a period of 5 (Five) years with effect from February 24, 2020 and the term expired on February 23, 2025 based on the recommendation of the Nomination and Remuneration Committee and approval of the Board of Directors of the Company and subject to such approval of members he was further appointed for a period of 5 (five) years from the expiry of his present term of office, that is, with effect from February 24, 2025 upto February 23, 2030.",
-    "Mrs. Priti Gupta (DIN: 01735673) was appointed as the Whole Time Director of the Company for a period of 5 (Five) years with effect from February 24, 2020 and the term had expired on February 23, 2025, based on the recommendation of the Nomination and Remuneration Committee and approval of the Board of Directors of the Company and approval of members she was further appointed for period of 5 (five) years from the expiry of her present term of office, that is, with effect from February 24, 2025 upto February 23, 2030.",
-    "Mr. Pratik Patel (DIN: 08798734) was appointed as the Whole Time Director of the Company for a period of 5 (Five) years with effect from July 18, 2020 and the term had expired on July 17, 2025 based on the recommendation of the Nomination and Remuneration Committee and approval of the Board of Directors of the Company and approval of members he was further appointed for period of 5 (five) years from the expiry of his present term of office, that is, with effect from July 18, 2025 upto July 17, 2030.",
-    "Mr. Sundararajan Srinivasan (DIN: 07936396) was appointed as an Independent Director of the Company for first term of five consecutive years from July 10, 2020 to July 09, 2025 based on the recommendation of the Nomination and Remuneration Committee and approval of the Board of Directors of the Company and approval of members by way of Postal Ballot, he was further appointed for a period of 5 (five) years from the expiry of his present term of office, that is, with effect from July 10, 2025 upto July 9, 2030.",
-    "Mr. Sridhar Pillalamarri (DIN: 00026018) was appointed as an Non-Executive Director of the Company from March 3, 2018 to March 2, 2023 based on the recommendation of the Nomination and Remuneration Committee and approval of the Board of Directors of the Company and approval of members he was further appointed as Independent Director of the Company not liable to retire by rotation, for a period of 5 (five) years that is, with effect from March 3, 2023 to March 2, 2028.",
-    "Mr. Yogeshkumar Mangubhai Desai (DIN: 10501676) was appointed based on the recommendation of the Nomination and Remuneration Committee, Board of Directors and approval of members by way of postal ballot for a period of as Independent Director of the Company not liable to retire by rotation for a period of 5 (five) years with effect from February 12, 2024 upto February 11, 2029.",
-    "Dr. Rakesh Kumar Singh (DIN: 02294988) was appointed as an Independent Director of the Company, not liable to retire by rotation, for a period of 5 (Five) years with effect from August 12, 2022 to August 11, 2027. He is eligible for re-appointment as an Independent Director, and has submitted a declaration that he meets the criteria of independence under Section 149(6) of the Act and Regulation 16(1)(b) of the SEBI Listing Regulations and in respect of whom the Company has received a notice in writing under Section 160(1) of the Act proposing his candidature for the office of Director. On Recommendation of Nomination & Remuneration Committee and the Board, proposal is made to members of the Company in ensuing AGM for re-appointment of Dr. Rakesh Kumar Singh as an Independent Director of the Company, not liable to retire by rotation, for a second term of five consecutive years, i.e. from August 12, 2027 to August 11, 2032.",
+    "Mr. Vijay Gupta (DIN: 01653314) was appointed as the Managing Director of the Company for a period of 5 (Five) years with effect from February 24, 2020 and the term expired on February 23, 2025. He was further appointed for a period of 5 (five) years from the expiry of his present term of office, that is, with effect from February 24, 2025 upto February 23, 2030.",
+    "Mrs. Priti Gupta (DIN: 01735673) was appointed as the Whole Time Director of the Company for a period of 5 (Five) years with effect from February 24, 2020 and the term had expired on February 23, 2025. She was further appointed for period of 5 (five) years from the expiry of her present term of office, that is, with effect from February 24, 2025 upto February 23, 2030.",
+    "Mr. Pratik Patel (DIN: 08798734) was appointed as the Whole Time Director of the Company for a period of 5 (Five) years with effect from July 18, 2020 and the term had expired on July 17, 2025. He was further appointed for period of 5 (five) years from the expiry of his present term of office, that is, with effect from July 18, 2025 upto July 17, 2030.",
+    "Mr. Sundararajan Srinivasan (DIN: 07936396) was appointed as an Independent Director of the Company for first term of five consecutive years from July 10, 2020 to July 09, 2025. He was further appointed for a period of 5 (five) years from the expiry of his present term of office, that is, with effect from July 10, 2025 upto July 9, 2030.",
+    "Mr. Sridhar Pillalamarri (DIN: 00026018) was appointed as a Non-Executive Director of the Company from March 3, 2018 to March 2, 2023. He was further appointed as Independent Director of the Company not liable to retire by rotation, for a period of 5 (five) years that is, with effect from March 3, 2023 to March 2, 2028.",
+    "Mr. Yogeshkumar Mangubhai Desai (DIN: 10501676) was appointed as Independent Director of the Company not liable to retire by rotation for a period of 5 (five) years with effect from February 12, 2024 upto February 11, 2029.",
+    "Dr. Rakesh Kumar Singh (DIN: 02294988) was appointed as an Independent Director of the Company, not liable to retire by rotation, for a period of 5 (Five) years with effect from August 12, 2022 to August 11, 2027. Proposal is made to members in ensuing AGM for re-appointment as an Independent Director for a second term of five consecutive years, i.e. from August 12, 2027 to August 11, 2032.",
     "Shalaka Khandelwal, Company Secretary & Compliance Officer resigned w.e.f March 18, 2026",
     "Ms. Aadishri Apte appointed as Company Secretary and Compliance officer w.e.f May 26, 2026",
-    "Mr. Pratik Sunilbhai Patel (DIN: 08798734) has been re-appointed as Whole-time Director (designated as Executive Director) in the 29th Annual General Meeting of the Company dated September 26, 2025.",
-    "Mr. Sundararajan Srinivasan (DIN: 07936396) has been re-appointed as Non-Executive, Independent Director of the Company for 2nd term for a period of 5 consecutive years w.e.f. July 10, 2025, vide Postal Ballot dated June 27, 2025.",
+    "Mr. Sundararajan Srinivasan re-appointed as Independent Director via postal ballot (results announced July 01, 2025)",
+    "Mr. Yogeshkumar Mangubhai Desai appointed as Independent Director (mentioned in non-compliance context for FY 2023-24)",
+    "Mr. Pratik Sunilbhai Patel (DIN: 08798734) re-appointed as Whole-time Director (designated as Executive Director) in the 29th Annual General Meeting dated September 26, 2025.",
+    "Mr. Sundararajan Srinivasan (DIN: 07936396) re-appointed as Non-Executive, Independent Director for 2nd term for 5 consecutive years w.e.f. July 10, 2025, vide Postal Ballot dated June 27, 2025.",
     "Mr. Kamal Agrawal resigned as Chief Financial Officer on September 16, 2025.",
     "Mr. Deepak Bang appointed as Chief Financial Officer.",
-    "Ms. Shalaka Khandelwal resigned as Company Secretary on March 18, 2026."
+    "Ms. Shalaka Khandelwal resigned as Company Secretary on March 18, 2026.",
+    "Kamal Agrawal resigned as Chief Financial Officer w.e.f September 16, 2025",
+    "Deepak Bang appointed as Chief Financial Officer w.e.f September 17, 2025",
+    "Shalaka Khandelwal resigned as Company Secretary w.e.f March 18, 2026",
+    "Aadishri Apate appointed as Company Secretary w.e.f May 26, 2026",
+    "none of the directors of the Holding Company and Indian Subsidiaries, is disqualified as on March 31, 2026 from being appointed as a director in terms of Section 164(2) of the Act"
    ],
    "top_shareholders": [
     {
@@ -1016,6 +1120,10 @@
     },
     {
      "name": "Mr. Pratik Patel",
+     "pct": null
+    },
+    {
+     "name": "Mr. Sundararajan Srinivasan",
      "pct": null
     },
     {
@@ -1039,12 +1147,12 @@
      "pct": 7.16
     },
     {
-     "name": "Non Resident Indians (NRIs)",
-     "pct": 2.33
-    },
-    {
      "name": "Any Other (specify)",
      "pct": 6.53
+    },
+    {
+     "name": "Non Resident Indians (NRIs)",
+     "pct": 2.33
     },
     {
      "name": "Vijay Gupta",
@@ -1063,7 +1171,7 @@
      "pct": 23.41
     }
    ],
-   "auditor_change": "Re-appointment of M/s P G Bhagwat LLP as Statutory Auditors for second term of five years (30th AGM to 35th AGM)",
+   "auditor_change": "Re-appointment of M/s P G Bhagwat LLP as Statutory Auditors for a second term of five consecutive years from conclusion of 30th AGM until conclusion of 35th AGM",
    "promoter_holding_pct": 18.88
   },
   "people": {
@@ -1174,7 +1282,7 @@
     },
     {
      "name": "Ms. Aadishri Apte",
-     "role": "Company Secretary and Compliance officer (appointed w.e.f May 26, 2026)"
+     "role": "Company Secretary and Compliance Officer (appointed w.e.f May 26, 2026)"
     },
     {
      "name": "Vijay Gupta",
@@ -1189,89 +1297,189 @@
      "role": "Director"
     },
     {
+     "name": "Mr. Vijay Gupta",
+     "role": "Managing Director"
+    },
+    {
+     "name": "Mrs. Priti Gupta",
+     "role": "Director"
+    },
+    {
+     "name": "Vijay Gupta",
+     "role": "Managing director"
+    },
+    {
+     "name": "Priti Gupta",
+     "role": "Executive Director"
+    },
+    {
+     "name": "Pratik Patel",
+     "role": "Executive Director"
+    },
+    {
+     "name": "Kamal Agrawal",
+     "role": "Chief Financial Officer (Resigned w.e.f September 16, 2025)"
+    },
+    {
+     "name": "Deepak Bang",
+     "role": "Chief Financial Officer (Appointed w.e.f September 17, 2025)"
+    },
+    {
+     "name": "Shalaka Khandelwal",
+     "role": "Company Secretary (Resigned w.e.f March 18, 2026)"
+    },
+    {
+     "name": "Aadishri Apate",
+     "role": "Company Secretary (Appointed w.e.f May 26, 2026)"
+    },
+    {
+     "name": "Sridhar Pillalamari",
+     "role": "Independent Director"
+    },
+    {
      "name": "Vijay Gupta",
      "role": "Managing Director"
+    },
+    {
+     "name": "Chirag Vijay Gupta",
+     "role": "Promoter"
+    },
+    {
+     "name": "Aadishri Apte",
+     "role": "Company Secretary (Appointed w.e.f May 26, 2026)"
+    },
+    {
+     "name": "Vijay Gupta",
+     "role": "Director"
+    },
+    {
+     "name": "Sundararajan Srinivasan",
+     "role": "Director"
+    },
+    {
+     "name": "Sridhar Pillalamari",
+     "role": "Director"
+    },
+    {
+     "name": "Rakesh Kumar Singh",
+     "role": "Director"
+    },
+    {
+     "name": "Yogesh Desai",
+     "role": "Director"
     }
    ],
    "employees": 582
   },
   "other_notable": [
-   "SaaS and pay-per-use revenue grew 38.6% to Rs. 31.72 crore in FY 2025-26 (25% of standalone revenue).",
-   "Recurring revenue represented 33% of standalone sales mix in FY 2025-26 vs 45% a year earlier; fall driven by faster growth in one-time licensing.",
-   "Standalone revenue and EBITDA both grew more than 37% during FY 2025-26.",
-   "Company appraised at CMMI\u00ae Maturity Level 5, the highest maturity level under the CMMI framework.",
-   "Received Viksit Bharat Ambassador of Change Award at Climate Financing Summit 2026 for contribution to Energy & Infrastructure sector.",
-   "Onboarded by Mitsubishi Electric for deployment of CivitSUSTAIN platform for its Central Water Management Centre.",
-   "Three decades of operations (1996-2026); platforms run across whole life of built asset; more than two million building permits processed.",
-   "Operations across 18 states and 1,500+ urban local bodies in India; regulatory technology capability extending into Germany.",
-   "Authorised Share Capital: Rs. 15 crore; Paid-Up Share Capital: Rs. 13.84 crore.",
-   "AGM scheduled for Tuesday, September 29, 2026 at 02:00 P.M. (IST) through VC/OAVM.",
-   "Cut-off date for E-voting: Tuesday, September 22, 2026; Remote E-voting: September 26, 2026 (09:00 a.m.) to September 28, 2026 (05:00 p.m.).",
-   "30th AGM scheduled for Tuesday, September 29, 2026 at 02:00 PM IST through VC/OAVM",
-   "Remote e-voting period: Saturday, September 26, 2026 (09:00 AM) to Monday, September 28, 2026 (05:00 PM)",
+   "SaaS and pay-per-use revenue grew 38.6% to Rs. 31.72 crore in FY 2025-26",
+   "Recurring revenue represented 33% of standalone sales mix (down from 45% a year earlier)",
+   "Company appraised at CMMI\u00ae Maturity Level 5",
+   "Received Viksit Bharat Ambassador of Change Award at Climate Financing Summit 2026",
+   "Onboarded by Mitsubishi Electric for CivitSUSTAIN deployment",
+   "30th AGM scheduled for Tuesday, September 29, 2026 at 02:00 P.M. (IST) through VC/OAVM",
+   "Cut-off date for E-voting: Tuesday, September 22, 2026",
+   "Remote E-voting period: Saturday, September 26, 2026 at 09:00 a.m. to Monday, September 28, 2026 at 05:00 p.m. (IST)",
+   "30th Annual General Meeting scheduled for Tuesday, September 29, 2026 at 02:00 P.M. IST through VC/OAVM",
+   "Remote e-voting period: Saturday, September 26, 2026 (09:00 A.M.) to Monday, September 28, 2026 (05:00 P.M.)",
    "Cut-off date for e-voting: Tuesday, September 22, 2026",
    "Registrar and Transfer Agent: MUFG Intime India Private Limited",
-   "E-voting Service Provider: NSDL",
-   "Company founded in 1996, listed on NSE and BSE in 2018",
-   "Partnered with AutoCAD OEM from Autodesk, USA in 2018",
+   "E-voting service provider: NSDL",
+   "Company website: https://softtechglobal.com/",
+   "Investor contact email: investors@softtech-engr.com",
+   "Founded in 1996 with mission to digitize governance",
+   "Listed on NSE and BSE in 2018",
    "Awarded National e-Governance Award by Government of India in 2009",
    "Boosted India's Ease of Doing Business ranking in 2009",
-   "Launched Single Window Approval System for EV Ecosystem and Wayside Amenities under NHEV Initiative",
+   "Partnered with AutoCAD OEM from Autodesk, USA in 2018",
+   "Launched CivitTWIN for BMC in presence of CM of Maharashtra Devendra Fadnavis",
    "Participated in AIA Conference on Architecture & Design, San Diego, CA",
    "Participated in Digital Building Permit Conference in Hesse, Germany",
    "Participated in NTCP Conference, Ahmedabad",
    "Participated in AI Hothouse Workshop, Pune",
-   "Participated in Build Expo Event, SoftTech x AutoDesk Event Bangalore, NAREDCO Event Vijaywada, Constro Pune, CREDAI MAHACON",
-   "No dividend recommended for FY 2025-26 to conserve resources.",
-   "Standalone Revenue from Operations for FY 2025-26: Rs 12,829.94 lakhs (38.98% increase YoY).",
-   "Standalone Net Profit After Tax for FY 2025-26: Rs 957.49 lakhs.",
-   "Consolidated Revenue from Operations for FY 2025-26: Rs 13,290.21 lakhs.",
-   "Consolidated Net Profit After Tax for FY 2025-26: Rs 532.69 lakhs.",
-   "Approval sought for waiver of recovery of excess remuneration of Rs 97.25 lakhs paid to Mr. Pratik Patel (ESOP perquisite) for FY 2025-26.",
-   "Approval sought for remuneration of Mr. Pratik Patel for remaining tenure including years with inadequate profits.",
-   "Remuneration paid to Executive Directors in FY 2025-26: Vijay Gupta Rs 81.00 lakhs, Priti Gupta Rs 15.00 lakhs, Pratik Patel Rs 109.31 lakhs (including ESOP perquisite Rs 97.25 lakhs).",
-   "Mrs. Priti Gupta shareholding: 65,583 shares. Mr. Pratik Patel shareholding: 5,71,104 shares.",
-   "Dr. Rakesh Kumar Singh sitting fees paid in FY 2025-26: Rs 1.20 lakhs.",
-   "Shares listed on NSE and BSE main board; registered with NSDL and CDSL",
-   "No amount transferred to reserves during FY 2025-26",
-   "No material related party transactions requiring shareholders' approval",
-   "All related party transactions on arm's length basis and in ordinary course of business",
-   "35,000 equity shares allotted under ESOP 2017 Plan on September 12, 2025; paid-up capital increased from Rs 13,80,71,380 to Rs 13,84,21,380",
-   "Proceeds of preferential issue used in accordance with objects stated in offer document; no deviation in FY 2025-26",
-   "Foreign exchange earnings: Rs 77.50 lakh; Outgo: Rs 1,341.82 lakh",
+   "Participated in Build Expo Event",
+   "Participated in SoftTech x AutoDesk Event, Bangalore Edition",
+   "Participated in NAREDCO Event, Vijayawada",
+   "Participated in Constro, Pune",
+   "Participated in CREDAI MAHACON",
+   "Board does not recommend dividend for FY 2025-26 to conserve resources.",
+   "Approval sought for waiver of recovery of excess remuneration of Rs. 97,25,000 paid to Mr. Pratik Patel (ESOP perquisite) for FY 2025-26.",
+   "Approval sought for remuneration to Mr. Pratik Patel for remaining tenure including years with inadequate profits.",
+   "Approval sought for remuneration paid to Executive Directors (Vijay Gupta, Priti Gupta, Pratik Patel) for FY 2025-26 which exceeded limits under Section 197.",
+   "Unclaimed dividend details provided for transfer to IEPF.",
+   "No amount transferred to reserves in FY 2025-26",
+   "35,000 equity shares allotted under ESOP 2017 Plan (face value \u20b910 each) on September 12, 2025, increasing paid-up capital from \u20b913,80,71,380 to \u20b913,84,21,380",
+   "Foreign exchange earnings: \u20b977.50 lakhs; Outgo: \u20b91,341.82 lakhs in FY 2025-26",
+   "Preferential issue proceeds utilized as per objects, no deviation (details in Note 36 of financial statements)",
+   "No material related party transactions requiring shareholder approval in FY 2025-26",
    "No fraud reported by statutory auditors",
-   "No deposits accepted under Section 73 of Companies Act, 2013",
-   "Board met 5 times during FY 2025-26: May 26, 2025; August 14, 2025; September 17, 2025; November 13, 2025; February 12, 2026",
-   "Committees: Audit, Stakeholders' Relationship, Nomination & Remuneration, CSR, Risk Management",
-   "Internal auditor: M/s Sharp & Tannan Associates (FRN: 109983W)",
-   "Secretarial auditor: M/s DTSM & Associates for 5 years from 29th AGM till AGM in 2030",
-   "No complaints under Vigil Mechanism/Whistle Blower Policy during FY 2025-26",
-   "Zero sexual harassment complaints filed/pending during FY 2025-26",
-   "Compliance with Maternity Benefit Act, 1961 (as amended) including 26 weeks maternity leave for first two children, creche facility, work-from-home options",
-   "No material changes affecting financial position between March 31, 2026 and date of board report except appointment of Ms. Aadishri Apte as CS",
+   "No deposits accepted under Section 73 of Companies Act",
+   "No material changes affecting financial position between March 31, 2026 and board report date except KMP appointments",
    "Industrial relations cordial during FY 2025-26",
-   "No change in nature of business during FY 2025-26",
-   "No significant/material orders from regulators/courts/tribunals impacting going concern status",
-   "Company not required to maintain cost records under Section 148",
-   "No IBC applications or proceedings",
-   "No one-time settlement valuation differences to disclose",
-   "Company incorporated in 1996, headquartered at SoftTech Towers, Pune, with further Indian location at Surat."
+   "CSR Committee constituted with Vijay Gupta (Chairman), Priti Gupta, and Sridhar Pillalamarri",
+   "Zero sexual harassment complaints filed in FY 2025-26",
+   "Compliance with Maternity Benefit Act including 26 weeks leave and cr\u00e8che facility",
+   "Vigil Mechanism/Whistle Blower Policy in place with zero complaints received",
+   "Internal financial controls deemed adequate and effective with no material weakness",
+   "Board met 5 times in FY 2025-26 (May 26, 2025; August 14, 2025; September 17, 2025; November 13, 2025; February 12, 2026)",
+   "Secretarial Auditor: DTSM & Associates (appointed for 5 years from 29th AGM till 2030)",
+   "Internal Auditor: M/s Sharp & Tannan Associates for FY 2025-26",
+   "Company listed on NSE and BSE main boards, registered with NSDL and CDSL",
+   "Annual return for FY 2025-26 to be uploaded at https://softtechglobal.com/investors/annual-returns/",
+   "Company incorporated in 1996 by Mr. Vijay Gupta (M.Tech from IIT Mumbai).",
+   "Equity shares listed on NSE (Symbol: SOFTTECH) and BSE (Scrip code: 543470).",
+   "Products consolidated under unified Civit brand during FY 2024-25 and FY 2025-26.",
+   "Technology partnerships with Autodesk, Dassault, Esri, SAP, Microsoft and Mitsubishi.",
+   "AmpliNXT corporate venture programme incubates next-generation technology start-ups in AECO domain.",
+   "Systems contributed to India's improvement in World Bank ease-of-doing-business performance for construction permits."
   ],
   "dividend_per_share": 0,
+  "capex_plans": [
+   {
+    "item": "R&D and product development (AI/ML, BIM, cloud-native platforms)",
+    "amount_cr": null,
+    "timeline": "Ongoing"
+   },
+   {
+    "item": "International market expansion (sales, marketing, delivery centers)",
+    "amount_cr": null,
+    "timeline": "FY 2026-27 onwards"
+   },
+   {
+    "item": "Strategic acquisitions or partnerships for technology and market access",
+    "amount_cr": null,
+    "timeline": "As opportunities arise"
+   },
+   {
+    "item": "Property, plant and equipment",
+    "amount_cr": 2.0586,
+    "timeline": "FY2026"
+   },
+   {
+    "item": "Property, plant and equipment",
+    "amount_cr": 2.069,
+    "timeline": "FY2026"
+   }
+  ],
   "related_party": [
    {
-    "party": "Vijay Gupta",
-    "nature": "Loan from Director",
+    "party": "Vijay Gupta (Managing Director and CEO)",
+    "nature": "Loan from director",
     "amount_cr": 2.4072
    },
    {
-    "party": "Priti Gupta",
-    "nature": "Loan from Director",
+    "party": "Priti Gupta (Whole-time Director)",
+    "nature": "Loan from director",
     "amount_cr": 0.6124
    },
    {
     "party": "Related parties",
-    "nature": "Contracts/arrangements/transactions",
+    "nature": "Contracts or arrangements or transactions not at arm's length basis",
+    "amount_cr": null
+   },
+   {
+    "party": "Related parties",
+    "nature": "Material contracts or arrangements or transactions at arm's length basis",
     "amount_cr": null
    },
    {
@@ -1290,14 +1498,104 @@
     "amount_cr": 0.5539
    },
    {
-    "party": "Related parties",
-    "nature": "Expense reimbursement",
-    "amount_cr": null
+    "party": "Mr. Vijay Gupta (Managing Director)",
+    "nature": "Loan from director",
+    "amount_cr": 2.4072
    },
    {
-    "party": "Directors of Holding Company",
-    "nature": "Remuneration paid",
-    "amount_cr": null
+    "party": "Mrs. Priti Gupta (Director)",
+    "nature": "Loan from director",
+    "amount_cr": 0.6124
+   },
+   {
+    "party": "East India Udyog Limited",
+    "nature": "Unsecured loan repayable on demand (non-interest bearing)",
+    "amount_cr": 0
+   },
+   {
+    "party": "Amplinxt Foundation (formerly SoftTech Care Foundation)",
+    "nature": "CSR payment to Section 8 company",
+    "amount_cr": 0.1134
+   },
+   {
+    "party": "Vijay Gupta",
+    "nature": "Loan obtained",
+    "amount_cr": 2.6688
+   },
+   {
+    "party": "Priti Gupta",
+    "nature": "Loan obtained",
+    "amount_cr": 0.28
+   },
+   {
+    "party": "Vijay Gupta",
+    "nature": "Loan repaid",
+    "amount_cr": 0.7537
+   },
+   {
+    "party": "Priti Gupta",
+    "nature": "Loan repaid",
+    "amount_cr": 0.03
+   },
+   {
+    "party": "Vijay Gupta",
+    "nature": "Interest expense",
+    "amount_cr": 0.2981
+   },
+   {
+    "party": "Priti Gupta",
+    "nature": "Interest expense",
+    "amount_cr": 0.0613
+   },
+   {
+    "party": "SoftTech Digital AG",
+    "nature": "Investment in share capital",
+    "amount_cr": 11.2511
+   },
+   {
+    "party": "SoftTech Engineers Inc.",
+    "nature": "Investment in debentures",
+    "amount_cr": 2.1639
+   },
+   {
+    "party": "SoftTech Engineers Inc.",
+    "nature": "Interest income on debentures",
+    "amount_cr": 0.5226
+   },
+   {
+    "party": "SoftTech Finland OY",
+    "nature": "Impairment provision on subsidiary",
+    "amount_cr": 0.775
+   },
+   {
+    "party": "Vijay Gupta",
+    "nature": "Non-compete fees",
+    "amount_cr": 0.6222
+   },
+   {
+    "party": "Sunilbhai Kanjibhai Patel",
+    "nature": "Rent expense",
+    "amount_cr": 0.108
+   },
+   {
+    "party": "SoftTech Digital Software LLC",
+    "nature": "Professional services availed",
+    "amount_cr": 0.2705
+   },
+   {
+    "party": "SoftTech Govt Solutions Inc",
+    "nature": "Sale of services",
+    "amount_cr": 0.004
+   },
+   {
+    "party": "SoftTech Digital Software LLC",
+    "nature": "Sale of services",
+    "amount_cr": 0.9602
+   },
+   {
+    "party": "Related parties",
+    "nature": "Expense reimbursement",
+    "amount_cr": 0.15
    },
    {
     "party": "Vijay Gupta",
@@ -1310,21 +1608,231 @@
     "amount_cr": 0.6124
    },
    {
-    "party": "Vijay Gupta and Priti Gupta",
-    "nature": "Personal guarantee for borrowings",
-    "amount_cr": null
+    "party": "Related Parties",
+    "nature": "Expense reimbursement receivable",
+    "amount_cr": 0.0049
+   },
+   {
+    "party": "Vijay Gupta",
+    "nature": "Managing Director",
+    "amount_cr": -0.81
+   },
+   {
+    "party": "Priti Gupta",
+    "nature": "Executive Director",
+    "amount_cr": -0.15
+   },
+   {
+    "party": "Pratik Patel",
+    "nature": "Executive Director",
+    "amount_cr": -0.8071
+   },
+   {
+    "party": "Kamal Agrawal",
+    "nature": "Chief Financial Officer (Resigned w.e.f September 16, 2025)",
+    "amount_cr": -0.0929
+   },
+   {
+    "party": "Shalaka Khandelwal",
+    "nature": "Company Secretary (Resigned w.e.f March 18, 2026)",
+    "amount_cr": -0.0787
+   },
+   {
+    "party": "Deepak Bang",
+    "nature": "Chief Financial Officer (Appointed w.e.f September 17, 2025)",
+    "amount_cr": -0.4745
+   },
+   {
+    "party": "Aadishri Apte",
+    "nature": "Company Secretary (Appointed w.e.f May 26, 2026)",
+    "amount_cr": -0.0024
+   },
+   {
+    "party": "Vijay Gupta",
+    "nature": "Post employee benefit",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Priti Gupta",
+    "nature": "Post employee benefit",
+    "amount_cr": -0.0282
+   },
+   {
+    "party": "Pratik Patel",
+    "nature": "Post employee benefit",
+    "amount_cr": -0.0112
+   },
+   {
+    "party": "Deepak Bang",
+    "nature": "Post employee benefit",
+    "amount_cr": -0.0091
+   },
+   {
+    "party": "Vijay Gupta",
+    "nature": "Loan obtained",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Priti Gupta",
+    "nature": "Loan obtained",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Vijay Gupta",
+    "nature": "Loan repaid",
+    "amount_cr": -0.7537
+   },
+   {
+    "party": "Sridhar Pillalamari",
+    "nature": "Directors sitting fees",
+    "amount_cr": -0.012
+   },
+   {
+    "party": "Sundararajan Srinivasan",
+    "nature": "Directors sitting fees",
+    "amount_cr": -0.012
+   },
+   {
+    "party": "Rakesh Kumar Singh",
+    "nature": "Directors sitting fees",
+    "amount_cr": -0.012
+   },
+   {
+    "party": "Yogesh Desai",
+    "nature": "Directors sitting fees",
+    "amount_cr": -0.012
+   },
+   {
+    "party": "Vijay Gupta",
+    "nature": "Interest expense",
+    "amount_cr": -0.2981
+   },
+   {
+    "party": "Priti Gupta",
+    "nature": "Interest expense",
+    "amount_cr": -0.0613
+   },
+   {
+    "party": "Sundararajan Srinivasan",
+    "nature": "Travel expense reimbursements",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Deepak Bang",
+    "nature": "Travel expense reimbursements",
+    "amount_cr": -0.0571
+   },
+   {
+    "party": "Kamal Agrawal",
+    "nature": "Travel expense reimbursements",
+    "amount_cr": -0.0344
+   },
+   {
+    "party": "Vijay Gupta",
+    "nature": "Non-compete fees",
+    "amount_cr": -0.6222
+   },
+   {
+    "party": "Sunilbhai Kanjibhai Patel",
+    "nature": "Rent expense",
+    "amount_cr": -0.108
+   },
+   {
+    "party": "Priti Gupta",
+    "nature": "Rent expense",
+    "amount_cr": -0.0163
+   },
+   {
+    "party": "Amplinxt Foundation",
+    "nature": "Expense reimbursement (net)",
+    "amount_cr": -0.0049
+   },
+   {
+    "party": "Vijay Gupta",
+    "nature": "Loan payable",
+    "amount_cr": -3.1676
+   },
+   {
+    "party": "Priti Gupta",
+    "nature": "Loan payable",
+    "amount_cr": -0.6124
+   },
+   {
+    "party": "Vijay Gupta",
+    "nature": "Interest payable",
+    "amount_cr": -0.1585
+   },
+   {
+    "party": "Priti Gupta",
+    "nature": "Interest payable",
+    "amount_cr": -0.0146
+   },
+   {
+    "party": "Vijay Gupta",
+    "nature": "Travelling advance",
+    "amount_cr": 0.001
+   },
+   {
+    "party": "Amplinxt Foundation",
+    "nature": "Expense reimbursement receivable",
+    "amount_cr": 0.0049
+   },
+   {
+    "party": "Sundararajan Srinivasan",
+    "nature": "Directors expense reimbursement payable",
+    "amount_cr": -0.0091
+   },
+   {
+    "party": "Sridhar Pillalamari",
+    "nature": "Directors sitting fees Payable",
+    "amount_cr": -0.0027
+   },
+   {
+    "party": "Sundararajan Srinivasan",
+    "nature": "Directors sitting fees Payable",
+    "amount_cr": -0.0027
+   },
+   {
+    "party": "Rakesh Kumar Singh",
+    "nature": "Directors sitting fees Payable",
+    "amount_cr": -0.0027
+   },
+   {
+    "party": "Yogesh Desai",
+    "nature": "Directors sitting fees Payable",
+    "amount_cr": -0.0027
+   },
+   {
+    "party": "SoftTech Care Foundation",
+    "nature": "Investment in share capital",
+    "amount_cr": 0.009
+   },
+   {
+    "party": "Vijay Gupta",
+    "nature": "Non-Compete Fees",
+    "amount_cr": -1.12
+   },
+   {
+    "party": "Sunilbhai Kanjibhai Patel",
+    "nature": "Rent expense",
+    "amount_cr": -0.0081
+   },
+   {
+    "party": "Priti Gupta",
+    "nature": "Rent expense",
+    "amount_cr": -0.0146
    }
   ],
   "borrowings": [
    {
     "lender_or_type": "Vijay Gupta (Managing Director and CEO)",
     "amount_cr": 2.4072,
-    "note": "Loan taken during year: 0, Loan repaid during year: 0.7537 cr, Balance as on 31.03.2026"
+    "note": "Loan from director, balance as on 31.03.2026"
    },
    {
     "lender_or_type": "Priti Gupta (Whole-time Director)",
     "amount_cr": 0.6124,
-    "note": "Loan taken during year: 0, Loan repaid during year: 0, Balance as on 31.03.2026"
+    "note": "Loan from director, balance as on 31.03.2026"
    },
    {
     "lender_or_type": "Long Term Bank Facilities",
@@ -1342,9 +1850,14 @@
     "note": "CARE A3, Reaffirmed"
    },
    {
+    "lender_or_type": "Banks or financial institutions",
+    "amount_cr": null,
+    "note": "Working capital limits in excess of five crore rupees sanctioned on the basis of security of current assets"
+   },
+   {
     "lender_or_type": "HDFC Bank ECGL",
     "amount_cr": 0.6787,
-    "note": "Rate of interest is Reference Rate plus Spread of 2.45% p.a. Reference rate, which will reset at interval of 3 months. The current rate of interest is 7.70% p.a. Secured against Personal Residencial properties of Directors Vijay Gupta situated at Bibewadi and Personal residential property of Priti Gupta situated at Wagholi, Stock, Debtors and Fixed deposit in HDFC Bank, Personal Guarantee of Mr. Vijay Gupta and Mrs.Priti Gupta."
+    "note": "Rate of interest is Reference Rate plus Spread 2.45% p.a. Reference rate, which will reset at interval of 3 months. The current rate of interest is 7.70% p.a. (i.e. Reference rate of 5.25% + 2.45%). This loan of Rs 97 Lakhs is shifted to HDFC bank in Nov-24."
    },
    {
     "lender_or_type": "ICICI Bank",
@@ -1362,7 +1875,7 @@
     "note": "Unsecured"
    },
    {
-    "lender_or_type": "Banks - working capital loans",
+    "lender_or_type": "From banks - working capital loans",
     "amount_cr": 22.9291,
     "note": "Secured"
    },
@@ -1372,9 +1885,64 @@
     "note": "Unsecured"
    },
    {
-    "lender_or_type": "Others (Current borrowings)",
+    "lender_or_type": "From others (Current borrowings)",
     "amount_cr": 0.0429,
     "note": "Unsecured"
+   },
+   {
+    "lender_or_type": "Tata Capital Financial Services Limited",
+    "amount_cr": 1.2391,
+    "note": "Secured term loan of Rs 500 lakhs for General Corporate Purpose/Capex/Expansion/WC. Outstanding as at March 31, 2026: Rs 123.91 lakhs. Interest: LTPLR 8.55% + 2.70% = 11.25% p.a. Repayment: monthly installments of Rs 20,83,300 from 10th Oct 2024. Security: Liquid collateral 15% of loan amount as SD/FD/Debt MF."
+   },
+   {
+    "lender_or_type": "Capsave Finance Private Limited",
+    "amount_cr": 3.5,
+    "note": "Secured term loan of Rs 500 lakhs for General Corporate Purpose/Capex/Expansion/WC. Outstanding as at March 31, 2026: Rs 350 lakhs. Interest: BLR 21.04% - 10.54% = 11.25% p.a. Repayment: monthly installments of Rs 16,66,667 from 11th Nov 2024. Security: NACH mandate, 3 UDCs, personal guarantee of Mr. Vijay Gupta with 4 UDCs, cash collateral 10% as non-interest bearing SD."
+   },
+   {
+    "lender_or_type": "Axis Bank (Working Capital)",
+    "amount_cr": null,
+    "note": "Secured working capital loan. Current rate 8.75% (repo + 2.50%). Security: First pari passu charge on current assets with HDFC, first pari passu on movable fixed assets with TDB/sub-servient with HDFC, first charge on immovable assets of holding company, equitable mortgages on flats at Bibewadi and Wagholi, lien on FDs (Rs 36L, Rs 243L), lien on RDs (Rs 42L, Rs 120L), lien on FD Rs 25L, negative lien on office premises Unit 5C Pentagon, personal guarantees of Vijay Gupta and Priti Gupta."
+   },
+   {
+    "lender_or_type": "Axis Bank DLOD",
+    "amount_cr": null,
+    "note": "Secured DLOD. Rate: repo + 2.50% = 8.75% p.a. Security: Exclusive hypothecation of current assets, exclusive charge on movable fixed assets (excl. TDB/ICICI funded), residential flats at Bibewadi and Wagholi, liquid collateral (BG margin Rs 2.78 cr, RDs/FDs totalling Rs 36L, 211L, 25L, 238L), negative lien on office premises Unit 5C Pentagon."
+   },
+   {
+    "lender_or_type": "ICICI Bank CC",
+    "amount_cr": null,
+    "note": "Secured cash credit. Current rate 9.50% (repo 5.50% + 4.00%), reset quarterly. Security: First pari passu charge on current assets, immovable property at Plot 13/5 Rajiv Gandhi Infotech Park Hinjewadi, exclusive charge on FD Rs 107 lakhs, exclusive charge on movable fixed assets."
+   },
+   {
+    "lender_or_type": "HDFC Bank CC",
+    "amount_cr": null,
+    "note": "Secured cash credit. Current rate 7.75% (LIBOR 5.25% + floating 2.50%). Security: Primary - Stock, Debtors, FD; Collateral - Personal guarantees, residential properties of Vijay Gupta (Bibewadi) and Priti Gupta (Wagholi)."
+   },
+   {
+    "lender_or_type": "HDFC Bank WCDL",
+    "amount_cr": 5,
+    "note": "Secured WCDL of Rs 500 lakhs sanctioned during year for working capital. Outstanding as at March 31, 2026: Rs 500 lakhs. Rate: CRR 5.25% + 2.45% = 7.70% p.a. Security: Primary - Debtors, FDs, Stock; Collateral - Residential properties of Vijay Gupta (Bibewadi) and Priti Gupta (Wagholi). Tenure: 12 months."
+   },
+   {
+    "lender_or_type": "Directors (Mr. Vijay Gupta & Mrs. Priti Gupta)",
+    "amount_cr": 3.0196,
+    "note": "Unsecured loans from directors. Mr. Vijay Gupta: Rs 240.72 lakhs (2026), Rs 316.09 lakhs (2025). Mrs. Priti Gupta: Rs 61.24 lakhs (both years). No repayment schedule, interest 10% p.a."
+   },
+   {
+    "lender_or_type": "East India Udyog Limited",
+    "amount_cr": 0,
+    "note": "Unsecured loan repayable on demand, non-interest bearing. Outstanding as at March 31, 2026: Nil (2025: Rs 167.77 lakhs). Purpose: immediate payments of tender deposit amounts."
+   },
+   {
+    "lender_or_type": "Vijay Gupta",
+    "amount_cr": 2.4072,
+    "note": "Loan payable as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Priti Gupta",
+    "amount_cr": 0.6124,
+    "note": "Loan payable as at March 31, 2026"
    },
    {
     "lender_or_type": "Term loan from banks",
@@ -1389,125 +1957,165 @@
    {
     "lender_or_type": "Non-current borrowings",
     "amount_cr": 3.46,
-    "note": "As at 31 March 2026"
+    "note": "Payable 1 year to 3 years as at 31 March 2026"
    },
    {
     "lender_or_type": "Current borrowings",
     "amount_cr": 28.27,
-    "note": "As at 31 March 2026"
-   },
-   {
-    "lender_or_type": "Long-term borrowings",
-    "amount_cr": 3.4683,
-    "note": "Non-current borrowings as at March 31, 2026"
-   },
-   {
-    "lender_or_type": "Short-term borrowings",
-    "amount_cr": 28.2698,
-    "note": "Current borrowings as at March 31, 2026"
-   },
-   {
-    "lender_or_type": "Lease Liability (Non-current)",
-    "amount_cr": 5.7296,
-    "note": "As at March 31, 2026"
-   },
-   {
-    "lender_or_type": "Lease Liability (Current)",
-    "amount_cr": 1.3654,
-    "note": "As at March 31, 2026"
+    "note": "Payable within 1 year as at 31 March 2026"
    },
    {
     "lender_or_type": "ICICI Bank",
     "amount_cr": 0.3201,
-    "note": "Term loan for renovation and interiors of new office at Baner, secured against exclusive charge on assets financed, personal guarantee by Vijay S. Gupta and Priti V. Gupta, pledge of fixed deposits of Rs. 106 Lakhs. Rate of interest 10.25%. Repayable in 60 equal monthly installments of Rs 5,41,364 from Sept-2021 to August-2026."
+    "note": "Term loan for renovation and interiors of new office at Baner, secured against exclusive charge on assets financed, personal guarantee by Mr Vijay S. Gupta and Priti V. Gupta, pledge of fixed deposits of Rs. 106 Lakhs. Rate of interest 10.25%, repaid in 60 equal monthly installments of Rs 5,41,364 from Sept-2021 to August-2026."
    },
    {
     "lender_or_type": "HDFC Bank - ECLGS",
     "amount_cr": 0.6845,
-    "note": "ECLGS loan taken over from Axis Bank to meet liquidity mismatch arising out of COVID-19. Secured against personal residential properties of directors, stock, debtors, fixed deposit in HDFC Bank, personal guarantee of Vijay Gupta and Priti Gupta. Rate of interest is Reference Rate plus Spread of 2.45% p.a., current rate 7.70% p.a. Shifted to HDFC Bank in Nov-24."
+    "note": "Taken over from Axis Bank ECLGS loan. Secured against personal residential properties of directors, stock, debtors, fixed deposit in HDFC Bank, personal guarantee of Mr. Vijay Gupta and Mrs. Priti Gupta. Rate of interest Reference Rate plus Spread of 2.45% p.a., current rate 7.70% p.a. Shifted to HDFC bank in Nov-24."
    },
    {
     "lender_or_type": "Tata Capital Limited",
     "amount_cr": 1.2392,
-    "note": "Term loan for General Corporate Purpose / Capex/ Expansion Purposes / WC purposes. Secured against collateral liquid collateral equivalent to 15% of loan amount in form of Security Deposit / Fixed Deposit Receipts / Debt Mutual Funds. Rate of interest is LTPLR plus 2.70%, current rate 11.25% p.a. Repayment in monthly installments of Rs.20,83,300 starting from 10th October 2024."
+    "note": "Loan for General Corporate Purpose / Capex/ Expansion Purposes / WC purposes. Secured against collateral liquid collateral equivalent to 15% of loan amount. Rate of interest LTPLR plus 2.70%, current rate 11.25% p.a. Repayment in monthly installments of Rs.20,83,300 from 10th October 2024."
    },
    {
     "lender_or_type": "Capsave Finance Private Limited",
     "amount_cr": 3.5,
-    "note": "Term loan for General Corporate Purpose / Capex/ Expansion Purposes / WC purposes. Secured against NACH Mandate, 3 UDC, personal guarantee of Vijay Gupta, cash collateral 10% of sanction amount. Rate of interest is CFPL Benchmark lending rate less 10.54%, current rate 11.25% p.a. Repayment in monthly installments of Rs.16,66,667 starting from 11th November 2024."
+    "note": "Loan for General Corporate Purpose / Capex/ Expansion Purposes / WC purposes. Secured against NACH mandate, personal guarantee of Mr. Vijay Gupta, cash collateral 10% of sanction amount. Rate of interest CFPL Benchmark lending rate less 10.54%, current rate 11.25% p.a. Repayment in monthly installments of Rs.16,66,667 from 11th November 2024."
    },
    {
-    "lender_or_type": "Axis Bank - Working Capital",
-    "amount_cr": null,
-    "note": "Working capital loan secured against first charge on current assets, movable fixed assets, immovable assets, equitable mortgage on flats at Bibewadi and Wagholi, lien on fixed deposits and recurring deposits, negative lien on office premises, personal guarantee from Vijay Gupta and Priti Gupta. Current rate 8.75% (repo rate + 2.50%)."
+    "lender_or_type": "Axis Bank",
+    "amount_cr": 22.9291,
+    "note": "Working capital loan secured against first charge on current assets, movable fixed assets, immovable assets, equitable mortgage on flats, lien on fixed deposits, negative lien on office premises, personal guarantee. Current rate 8.75% (repo rate + 2.50%)."
    },
    {
     "lender_or_type": "Axis Bank DLOD",
-    "amount_cr": null,
-    "note": "Secured against hypothecation of current assets, exclusive charge on movable fixed assets, residential flats at Bibewadi and Wagholi, liquid collateral including BG margin, recurring fixed deposits, FDs, negative lien on office premises. Rate of interest repo plus 2.50% i.e. 8.75% p.a."
+    "amount_cr": 0,
+    "note": "Secured against hypothecation of current assets, exclusive charge on movable fixed assets, residential flats, immovable property, liquid collateral including BG margin, recurring fixed deposits, FDs, negative lien on office premises. Rate of interest repo plus 2.50% i.e 8.75% p.a."
    },
    {
     "lender_or_type": "ICICI Bank CC",
-    "amount_cr": null,
-    "note": "Cash credit secured against first paripassu charge on current assets, immovable fixed deposits at Hinjewadi, exclusive charge on fixed deposit of Rs. 107 lakhs, exclusive charge on movable fixed assets. Rate of interest 9.50% (repo rate 5.50% + 4.00%), reset every 3 months."
+    "amount_cr": 0,
+    "note": "Secured against first paripassu charge on current assets, immovable fixed deposits, exclusive charge on fixed deposit of Rs. 107 lakhs, exclusive charge on movable fixed assets. Rate of interest Repo Rate 5.50% + 4.00% = 9.50%, reset every 3 months."
    },
    {
     "lender_or_type": "HDFC Bank CC",
-    "amount_cr": null,
-    "note": "Cash credit secured against primary security of stock, debtors, fixed deposit; collateral security of personal guarantee and personal residential properties of directors. Interest rate: Reference Rate (LIBOR Rate) plus Floating Rate."
+    "amount_cr": 0,
+    "note": "Secured against primary security: Stock, Debtors, Fixed Deposit and Stock; collateral security: Personal Guarantee, Personal Residential properties of Directors. Interest Rate: Reference Rate (LIBOR Rate) plus Floating Rate. Current LIBOR rate 5.25%."
    },
    {
     "lender_or_type": "Loan from directors (Vijay Gupta and Priti Gupta)",
     "amount_cr": 3.0274,
-    "note": "Unsecured loans from managing director Vijay Gupta (Rs 240.72 lakhs) and director Priti Gupta (Rs 61.24 lakhs) as at March 31, 2026. No repayment schedule, interest rate 10% p.a."
+    "note": "Unsecured loans from managing director Mr. Vijay Gupta (Rs 240.72 lakhs) and director Mrs Priti Gupta (Rs. 61.24 lakhs). No repayment schedule, interest rate 10% p.a."
+   },
+   {
+    "lender_or_type": "From others (Unsecured)",
+    "amount_cr": 0.0436,
+    "note": "Current borrowings, unsecured."
+   },
+   {
+    "lender_or_type": "HDFC Bank - WCDL",
+    "amount_cr": 5.0,
+    "note": "Sanctioned to meet working capital requirement of the holding company. Secured against Debtors, Fixed Deposits and Stock; Personal Residential properties of Directors Vijay Gupta (Bibewadi) and Priti Gupta (Wagholi). Tenure 12 months. Interest rate: Current reference rate plus spread of 2.45% (current rate 7.70% p.a. i.e. CRR 5.25% + 2.45%)."
+   },
+   {
+    "lender_or_type": "East India Udyog Limited",
+    "amount_cr": 0.0,
+    "note": "Unsecured loan repayable on demand, non-interest bearing, for making immediate payments of tender deposit amounts. No repayment schedule. Outstanding as at March 31, 2025: Rs. 167.77 Lakhs."
+   },
+   {
+    "lender_or_type": "Total Borrowings",
+    "amount_cr": 31.7381,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Non-current borrowings",
+    "amount_cr": 3.4683,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Current borrowings",
+    "amount_cr": 28.2698,
+    "note": "As at March 31, 2026"
    }
   ],
   "litigation": [
-   "Delay in transferring unpaid dividend for FY 2017-18 to IEPF due to procedural and processing requirements at banking end. Amount since transferred.",
-   "Annual Performance Reports (APR) of subsidiaries SoftTech Finland OY, Qi Square Pte Ltd and SoftTech Digital Solutions Limited not filed under FEMA Overseas Investment Regulations due to non-receipt of financial statements from overseas company. Company in process of filing.",
+   "Delay in transferring unpaid dividend for FY 2017-18 to IEPF due to banking procedural delays (since resolved)",
+   "Non-filing of Annual Performance Reports (APR) for overseas subsidiaries (SoftTech Finland OY, Qi Square Pte Ltd, SoftTech Digital Solutions Limited) under FEMA Overseas Investment Regulations due to non-receipt of financial statements (in process of filing)",
    "Fine of Rs. 59,000 (including GST) levied by NSE for delayed compliance of Regulation 33 for quarter ended 30th September 2020",
    "Fine of Rs. 64,900 (including GST) each levied by NSE and BSE for delayed compliance of Regulation 23(9) for half year ended 31st March 2023",
-   "Fine of Rs. 23,600 each paid to BSE and NSE for delay of 4 days in filling casual vacancy of Independent Director during FY 2023-24",
+   "Fine of Rs. 23,600 each paid to BSE and NSE for delay of 4 days in filling casual vacancy of Independent Director in FY 2023-24",
    "Delay of 2 days in filing XBRL intimation for Voting results of Postal Ballot held on May 03, 2024",
-   "Delay of 4 days in appointment of New Independent Director on February 12, 2024 upon resignation of ID on November 07, 2023",
-   "Trading application for BSE Limited submitted via incorrect issue type (Conversion of warrants/CCDs instead of preferential issue), fresh application submitted on March 18, 2024",
+   "Trading application for BSE submitted via incorrect issue type (Conversion of warrants/CCDs instead of preferential issue); fresh application submitted March 18, 2024",
+   "New Independent Director appointed on February 12, 2024 upon resignation of ID on November 07, 2023 with a delay of 4 days",
+   "Income Tax Act, 1961 - Disallowance of expenses (AY 2018-19) - Rs 274.62 Lakhs pending before Assessing Officer",
+   "Income Tax Act, 1961 - Short payment of tax and interest (AY 2023-24) - Rs 88.47 Lakhs pending before Assessing Officer",
+   "Maharashtra Goods and Services Tax Act, 2017 - Differences in IT claimed (FY 2018-19) - Rs 70.08 Lakhs pending before Dy. Commissioner",
+   "Maharashtra Goods and Services Tax Act, 2017 - ITC claimed from non-genuine/non-existent source (FY 2019-20) - Rs 5.99 Lakhs pending before Dy. Commissioner",
+   "Maharashtra Goods and Services Tax Act, 2017 - Excess ITC claimed (FY 2022-23) - Rs 48.95 Lakhs pending before Dy. Commissioner",
+   "Maharashtra Goods and Services Tax Act, 2017 - Short payment of tax and interest (FY 2023-24) - Rs 14.09 Lakhs pending before Dy. Commissioner",
    "Balances with government authorities* 27.36 3.45 * This belongs to money paid under protest, refer note 30 ii) for details",
+   "During financial year 2023-24, company had received a demand order from Dy. Commission of sales tax under The Maharashtra Goods and Services Tax Act, 2017 aggregating to Rs. 76.06 Lakhs (Rs. 115.95 lakhs as on March 2025) (including interest and penalty) for FY 2018-20 pertaining to certain delay in filing tax returns and late payment of tax. Company has filed appeal against the show cause notices stating that the relevant tax, interest and penalty has already been paid by the company at the time of filing of returns of respective periods.",
+   "During the year 2024-25 Company has received the demand order from Sales tax officer under The Maharashtra Goods & Service tax Department amounting to Rs. 48.95 Lakhs (including interest and penalty) against excess ITC claimed while filing the GSTR 3B for FY 2022-23. Company has filed reply against the same stating that no excess credit been availed for the same year and hence company is not liable to pay the same.",
+   "During the current financial year, the Company received a demand order from the Sales Tax Officer under the Maharashtra Goods and Services Tax Department amounting to Rs. 14.09 lakhs for financial year 2023 to 2024. The demand pertains to short payment of tax as per GSTR 9 as compared to GSTR 1, excess input tax credit availed, and interest on delayed payment of GSTR 3B. The Company has submitted its response to the said notice to the relevant authority.",
+   "During the year 2023-24, Company has received notice u/s.148A for reopening the assessment for AY 2018-19 by Assessing officer raising demand of Rs. 274.62 lakhs. The Company has filed the appeal to the Joint Commissioner (Appeals)/ Commissioner of Income-tax (Appeals).",
+   "During the year 2024-25, Company has received notice u/s. 148A for reopening the assessment for AY 2018-19 by Assessing officer raising demand of Rs. 88.47 lakhs. The Company has filed the appeal to the Joint Commissioner (Appeals)/ Commissioner of Income-tax (Appeals).",
    "To the best of our knowledge and information available the Company has not transacted with any company struck off under section 248 of the Companies Act, 2013 during the year.",
    "The Company does not have any transaction which is not recorded in the books of accounts that has been surrendered or disclosed as income during the year in the tax assessments under the Income Tax Act, 1961.",
    "No funds have been received by the Company from any person or entity, including foreign entities, with the understanding that the Company shall lend or invest in other persons or entities identified by the Funding Party.",
    "The company does not have any benami property, where any proceeding has been initiated or pending against the company for holding any benami property.",
-   "Pending litigations impact on consolidated financial position - Refer Note 30 ii to the Consolidated Financial Statements",
-   "Balances with government authorities includes money paid under protest (refer note 30 ii) for details).",
-   "No transactions with companies struck off under section 248 of Companies Act, 2013",
-   "No undisclosed transactions surrendered/disclosed as income in tax assessments",
-   "No Benami property proceedings initiated or pending"
-  ],
-  "capex_plans": [
-   {
-    "item": "AI-first research and development \u2014 AI-driven regulation codification and predictive analytics for CivitAI",
-    "amount_cr": null,
-    "timeline": "Continuing investment"
-   },
-   {
-    "item": "Digital twins and metaverse \u2014 Metaverse-ready planning and immersive digital twin solutions",
-    "amount_cr": null,
-    "timeline": "Continuing investment"
-   },
-   {
-    "item": "Next-generation infrastructure \u2014 Cloud-native platforms, cybersecurity frameworks and data-privacy compliance",
-    "amount_cr": null,
-    "timeline": "Continuing investment"
-   },
-   {
-    "item": "Property, plant and equipment",
-    "amount_cr": 2.0586,
-    "timeline": "FY2026"
-   }
+   "The Consolidated Financial Statements disclose the impact of pending litigations at March 31, 2026 on the consolidated financial position of the Group- Refer Note 30 ii to the Consolidated Financial Statements.",
+   "Balances with government authorities includes money paid under protest",
+   "During financial year 2023-24, holding company had received a demand order from Dy. Commission of sales tax under The Maharashtra Goods and Services Tax Act, 2017 aggregating to Rs. 76.06 Lakhs (Rs. 115.95 lakhs as on March 2025) (including interest and penalty) for FY 2018-20 pertaining to certain delay in filing tax returns and late payment of tax. Holding company has filed appeal against the show cause notices stating that the relevant tax, interest and penalty has already been paid by the company at the time of filing of returns of respective periods.",
+   "During the year 2024-25, holding company has received the demand order from Sales tax officer under The Maharashtra Goods & Service tax Department amounting to Rs. 48.95 Lakhs (including interest and penalty) against excess ITC claimed while filing the GSTR 3B for FY 2022-23. Holding company has filed reply against the same stating that no excess credit been availed for the same year and hence company is not liable to pay the same.",
+   "During the current financial year, holding company received a demand order from the Sales Tax Officer under the Maharashtra Goods and Services Tax Department amounting to Rs. 14.09 lakhs for financial year 2023 to 2024. The demand pertains to short payment of tax as per GSTR 9 as compared to GSTR 1, excess input tax credit availed, and interest on delayed payment of GSTR 3B. The holding company has submitted its response to the said notice to the relevant authority.",
+   "During the year 2023-24, holding company has received notice u/s.148A for reopening the assessment for AY 2018-19 by Assessing officer raising demand of Rs. 274.62 lakhs. The Company has filed the appeal to the Joint Commissioner (Appeals)/ Commissioner of Income-tax (Appeals).",
+   "During the year 2024-25, holding company has received notice u/s. 148A for reopening the assessment for AY 2018-19 by Assessing officer raising demand of Rs. 88.47 lakhs. The holding company has filed the appeal to the Joint Commissioner (Appeals)/ Commissioner of Income-tax (Appeals).",
+   "No transactions entered with any company struck off under section 248 of the Companies Act, 2013 during the year",
+   "No undisclosed income surrendered or disclosed during tax assessments under Income Tax Act, 1961",
+   "No Benami property proceedings initiated or pending against the Group"
   ],
   "contingent_liabilities": [
    {
-    "nature": "Pending litigations impact on consolidated financial position",
-    "amount_cr": null
+    "nature": "Disallowance of expenses under Income Tax Act, 1961",
+    "amount_cr": 2.7462
+   },
+   {
+    "nature": "Short payment of tax and interest thereon under Income Tax Act, 1961",
+    "amount_cr": 0.8847
+   },
+   {
+    "nature": "Differences in IT claimed, liability paid with GSTR 1, 3B and 2A under Maharashtra Goods and Services Tax Act, 2017",
+    "amount_cr": 0.7008
+   },
+   {
+    "nature": "ITC claimed from non-genuine/non-existent source under Maharashtra Goods and Services Tax Act, 2017",
+    "amount_cr": 0.0599
+   },
+   {
+    "nature": "Excess ITC claimed under Maharashtra Goods and Services Tax Act, 2017",
+    "amount_cr": 0.4895
+   },
+   {
+    "nature": "Short payment of tax and interest thereon under Maharashtra Goods and Services Tax Act, 2017",
+    "amount_cr": 0.1409
+   },
+   {
+    "nature": "Goods & Service Tax demands",
+    "amount_cr": 1.391
+   },
+   {
+    "nature": "Income Tax demands",
+    "amount_cr": 3.6309
+   },
+   {
+    "nature": "Other matters for which the Company is contingently liable",
+    "amount_cr": 0.0762
+   },
+   {
+    "nature": "Other matters for which the Holding Company is contingently liable",
+    "amount_cr": 0.0762
    }
   ]
  }
