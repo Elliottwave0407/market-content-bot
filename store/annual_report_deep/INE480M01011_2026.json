@@ -6,15 +6,26 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 299460,
  "chunks": 8,
- "chunks_ok": 7,
+ "chunks_ok": 8,
+ "reread": 1,
  "facts": {
   "business": {
-   "description": "Thomas Scott (India) Limited is engaged in the business of fabric and garment manufacturing and e-commerce, with design capabilities.",
+   "description": "Thomas Scott (India) Limited is engaged in the business of fabric and garment manufacturing and e-commerce, with operations in design, manufacturing, and sale of raw materials and finished goods.",
    "products": [
     {
-     "name": "Fabric and Garments",
+     "name": "Raw Material and Finished Goods",
      "share_of_revenue_pct": null,
-     "note": "Inferred from business description in director biography"
+     "note": "Sale/Purchase of Raw Material and Finished Goods and/or Services with related parties"
+    },
+    {
+     "name": "Garments & fabrics",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Men's wear / Ready-made garments",
+     "share_of_revenue_pct": null,
+     "note": "Largest component of India's textile and apparel exports; company's business is in men's wear"
     },
     {
      "name": "shirts",
@@ -58,24 +69,49 @@
     },
     {
      "name": "Cotton Fabrics",
-     "share_of_revenue_pct": 100,
-     "note": "Indigenous consumption of 37,68,950 meters valued at Rs 6,361.57 lacs in 2025-26"
+     "share_of_revenue_pct": null,
+     "note": "Qty 37,68,950 Mtrs, Value Rs 6,361.57 lacs (100% indigenous) in 2025-26"
     },
     {
      "name": "Fabrics PU",
-     "share_of_revenue_pct": 100,
-     "note": "Indigenous consumption of 24,681 meters valued at Rs 45.20 lacs in 2025-26"
+     "share_of_revenue_pct": null,
+     "note": "Qty 24,681 Mtrs, Value Rs 45.20 lacs (100% indigenous) in 2025-26"
     },
     {
      "name": "Accessories",
-     "share_of_revenue_pct": 100,
-     "note": "Indigenous consumption valued at Rs 1,430.10 lacs in 2025-26"
+     "share_of_revenue_pct": null,
+     "note": "Value Rs 1,430.10 lacs (100% indigenous) in 2025-26"
     }
    ],
    "value_chain_position": "manufacturer",
+   "geographies": [
+    {
+     "name": "International (exports to more than 100 destinations)",
+     "share_pct": null
+    }
+   ],
+   "plants": [
+    {
+     "location": "Unit No. 1 \u2013 FCC, 17/3, 9th Main, Basavapura Village, Begur Hobli, Electronic City Post, Bengaluru \u2013 560 100, Karnataka",
+     "capacity": ""
+    },
+    {
+     "location": "RajLaxmi Commercial Complex, Gala No. BD- 201 to 220, Mane Farm House, Opp. Durgesh Park, Kalher Village, Bhiwandi \u2013 421 302 India",
+     "capacity": ""
+    },
+    {
+     "location": "Reunion Clothing Company Plot No.: Z-5, Phase II, VSEZ, Dauvvada, Visakhapatnam 530 046 Andhra Pradesh India",
+     "capacity": ""
+    }
+   ],
+   "end_markets": [
+    "Men's wear",
+    "Ready-made garments",
+    "men's wear segment",
+    "domestic market"
+   ],
    "raw_materials": [
     "cotton",
-    "synthetic fibers",
     "Raw/Packing Material",
     "Cotton Fabrics",
     "Fabrics PU",
@@ -88,26 +124,9 @@
     "Raymond",
     "Trident"
    ],
-   "end_markets": [
-    "men's wear segment",
-    "branded and quality apparel",
-    "casual and smart-casual wear",
-    "e-commerce and omnichannel retail",
-    "private-label and institutional opportunities",
-    "export-oriented manufacturing"
-   ],
-   "brands_or_certifications": [
-    "GOTS for organic textiles"
-   ],
    "customers": [
     "Related Parties",
     "Other Parties"
-   ],
-   "geographies": [
-    {
-     "name": "Domestic market only",
-     "share_pct": 100
-    }
    ]
   },
   "orders_or_contracts": [
@@ -120,11 +139,11 @@
     "value_cr": 100
    },
    {
-    "statement": "Sale of goods to related party on continuous basis",
+    "statement": "Sale of goods continuous transaction with related party",
     "value_cr": 81.0287
    },
    {
-    "statement": "During the year under review, the Company has, on May 07, 2025 allotted 20,07,500 Equity Shares upon the Conversion of Warrants into Equity Shares of face value of Rs. 10/- each at a premium of Rs. 71/- per Equity Share to the Promoter & Promoter Group and other than promoter and promoter group on preferential basis of the Company.",
+    "statement": "Allotted 20,07,500 Equity Shares upon Conversion of Warrants into Equity Shares of face value Rs. 10/- each at a premium of Rs. 71/- per Equity Share to Promoter & Promoter Group and other than promoter and promoter group on preferential basis",
     "value_cr": null
    }
   ],
@@ -141,7 +160,7 @@
    },
    {
     "party": "Bang Overseas Limited",
-    "nature": "Purchase/Sale of raw materials and finished goods and/or Services",
+    "nature": "Purchase of Goods",
     "amount_cr": 116.95
    },
    {
@@ -176,23 +195,28 @@
    },
    {
     "party": "M/s. Bang Overseas Limited",
-    "nature": "Enterprise owned or significantly influenced by KMP or their relatives",
+    "nature": "Purchase of goods (Continuous Transaction)",
     "amount_cr": 116.9599
    },
    {
     "party": "M/s. Bang Overseas Limited",
-    "nature": "Enterprise owned or significantly influenced by KMP or their relatives - Purchase of fixed assets",
+    "nature": "Purchase of fixed assets (Continuous Transaction)",
     "amount_cr": null
    },
    {
     "party": "M/s. Bang Overseas Limited",
-    "nature": "Enterprise owned or significantly influenced by KMP or their relatives - Rent",
+    "nature": "Rent (Event Based)",
     "amount_cr": 0.0925
    },
    {
     "party": "M/s. Bang Overseas Limited",
-    "nature": "Enterprise owned or significantly influenced by KMP or their relatives - Trade Advance",
+    "nature": "Trade Advance (Event Based)",
     "amount_cr": 4.9557
+   },
+   {
+    "party": "Associates",
+    "nature": "Major related party transactions generally with associates; all contracts/arrangements/transactions in ordinary course of business and at arm's length basis",
+    "amount_cr": null
    },
    {
     "party": "Related Parties",
@@ -280,27 +304,27 @@
     "amount_cr": 0.0003
    },
    {
-    "party": "Bang Overseas Limited (Enterprise owned/significantly influenced by KMP)",
+    "party": "Bang Overseas Limited (Enterprise)",
     "nature": "Sale of goods & Services",
     "amount_cr": 81.0287
    },
    {
-    "party": "Bang Overseas Limited (Enterprise owned/significantly influenced by KMP)",
+    "party": "Bang Overseas Limited (Enterprise)",
     "nature": "Purchase of goods & Services",
     "amount_cr": 116.9599
    },
    {
-    "party": "Bang Overseas Limited (Enterprise owned/significantly influenced by KMP)",
+    "party": "Bang Overseas Limited (Enterprise)",
     "nature": "Rent Paid",
     "amount_cr": 0.0925
    },
    {
-    "party": "Bang Overseas Limited (Enterprise owned/significantly influenced by KMP)",
+    "party": "Bang Overseas Limited (Enterprise)",
     "nature": "Trade Advance received",
     "amount_cr": 4.9557
    },
    {
-    "party": "Bang Overseas Limited (Enterprise owned/significantly influenced by KMP)",
+    "party": "Bang Overseas Limited (Enterprise)",
     "nature": "Outstanding Receivables (payable)",
     "amount_cr": 10.0353
    }
@@ -309,27 +333,42 @@
    "name": "M/s. Bharat Gupta & Co., Chartered Accountants",
    "opinion": "No qualifications or reservation for adverse remarks or disclaimers in the Auditor's Report for FY 2025-26.",
    "qualifications_or_emphasis": [
-    "The Company has not complied with the Regulation 31 (2) & (3) of SEBI (LODR) Regulations, 2015 i.e. the listed entity shall ensure that hundred percent of shareholding of promoter(s) and promoter group is in dematerialized form as the 100% promoters shareholding is not in dematerialized form.",
+    "Non-compliance with Regulation 31(2) & (3) of SEBI (LODR) Regulations, 2015 - 100% promoters shareholding not in dematerialized form",
+    "Non-compliance with Regulation 31(2)&(3) of SEBI LODR: 100% promoter shareholding not in dematerialized form",
     "The Company has not incurred any cash losses in the financial year and in the immediately preceding financial year.",
     "There has been no resignation of the Statutory Auditors during the year.",
     "Nothing has come to attention that causes to believe that any material uncertainty exists as on the date of the audit report that company is not capable of meeting its liabilities existing at the date of balance sheet as and when they fall due within a period of one year from the balance sheet date. This is not an assurance as to the future viability of the company.",
-    "The requirement as stipulated by the provisions of section 135 are not applicable to the Company."
+    "The requirement as stipulated by the provisions of section 135 (CSR) are not applicable to the Company."
    ],
    "key_audit_matters": [
-    "No key audit matters to be communicated"
+    "We have determined that there are no key audit matters to be communicated in our report."
    ]
   },
   "governance": {
    "director_changes": [
-    "Re-appointment of Mr. Vedant Bang (DIN: 09506327) as Managing Director (E-Comm) for 3 years w.e.f. October 01, 2026 proposed at AGM",
-    "Mr. Vedant Bang retires by rotation and seeks re-appointment at AGM",
-    "Mr. Vedant Bang retires by rotation at the ensuing AGM and is eligible for reappointment.",
-    "Mr. Brijgopal Bang re-appointed as Managing Director for 3 years from December 1, 2025 to November 30, 2028.",
-    "Mrs. Usha Ghelani appointed as Additional Director (Non-Executive Independent Director) w.e.f. September 1, 2025; regularized as Independent Director at AGM on September 29, 2025.",
+    "Re-appointment of Mr. Vedant Bang (DIN: 09506327) as Managing Director (E-Comm) for 3 years w.e.f. October 01, 2026",
+    "Mr. Vedant Bang retires by rotation and seeks re-appointment at the 16th AGM",
+    "Mr. Vedant Bang retires by rotation at the ensuing AGM and is eligible for reappointment; Board recommended his reappointment.",
+    "Mr. Brijgopal Bang re-appointed as Managing Director for a further period of 3 years from December 1, 2025 to November 30, 2028.",
+    "Mrs. Usha Ghelani appointed as Additional Director (Non-Executive Independent Director) w.e.f. September 1, 2025; regularized as Independent Director at AGM held on September 29, 2025.",
     "Tenure of Mrs. Swati Sahukara completed on September 29, 2025.",
-    "Mrs. Usha Ghelani has been appointed as Additional Independent Director of the Company as on 1st September, 2025 and her appointment has been confirmed by the shareholders in the AGM dated 29th September, 2025.",
-    "Mrs. Swati Sahukara ceased to hold office as an Independent Director of the Company upon completion of her tenure in accordance with the applicable provisions of the Companies Act, 2013 and the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015."
+    "Mrs. Usha Ghelani appointed as Additional Independent Director on 01.09.2025, confirmed by shareholders in AGM dated 29.09.2025",
+    "Mrs. Swati Sahukara ceased to hold office as Independent Director upon completion of tenure on 29.09.2025",
+    "Mrs. Swati Sahukara ceased to be an Independent Director and Chairperson of Audit Committee upon completion of her second consecutive tenure from Closing of Business Hours on 29.09.2025.",
+    "Mrs. Kavita Chhajer appointed as Chairperson of the Audit Committee with effect from 30th September, 2025.",
+    "Mrs. Usha Ghelani appointed as a Member of the Audit Committee with effect from 29th September, 2025.",
+    "Mrs. Swati Sahukara ceased to be an Independent Director and Chairperson of Nomination & Remuneration Committee upon completion of her second consecutive tenure from Closing of Business Hours on 29.09.2025.",
+    "Mrs. Kavita Chhajer appointed as Chairperson of the Nomination & Remuneration Committee with effect from 30th September, 2025.",
+    "Mrs. Usha Ghelani appointed as a Member of the Nomination & Remuneration Committee with effect from 29th September, 2025.",
+    "Mrs. Swati Sahukara ceased to be an Independent Director and Chairperson of Stakeholders' Relationship Committee upon completion of her second consecutive tenure from Closing of Business Hours on 29.09.2025.",
+    "Mrs. Kavita Chhajer appointed as Chairperson of the Stakeholders' Relationship Committee with effect from 30th September, 2025.",
+    "Mrs. Usha Ghelani appointed as a Member of the Stakeholders' Relationship Committee with effect from 29th September, 2025.",
+    "Mrs. Swati Sahukara ceased to be an Independent Director and Member of Corporate Social Responsibility Committee upon completion of her second consecutive tenure from Closing of Business Hours on 29.09.2025.",
+    "Mrs. Kavita Chhajer appointed as a Member of the Corporate Social Responsibility Committee with effect from 29th September, 2025.",
+    "Mrs. Usha Ghelani appointed as Additional Independent Director on 01/09/2025, confirmed by shareholders in AGM dated 29/09/2025",
+    "Mrs. Swati Sahukara ceased to hold office as Independent Director upon completion of tenure"
    ],
+   "auditor_change": "M/s. Bharat Gupta & Co. appointed as statutory auditors for 5 years from conclusion of 12th AGM up to conclusion of 17th AGM in 2027.",
    "top_shareholders": [
     {
      "name": "Mr. Brijgopal Balaram Bang",
@@ -342,9 +381,12 @@
     {
      "name": "Mr. Vedant Bang",
      "pct": 3.67
+    },
+    {
+     "name": "Promoters",
+     "pct": 52.32
     }
-   ],
-   "auditor_change": "There has been no resignation of the Statutory Auditors during the year."
+   ]
   },
   "people": {
    "key_management": [
@@ -386,7 +428,7 @@
     },
     {
      "name": "Mr. Vedant Bang",
-     "role": "Managing Director (E-Comm)"
+     "role": "Managing Director (E-Commerce)"
     },
     {
      "name": "Mrs. Vandana Bang",
@@ -395,6 +437,10 @@
     {
      "name": "Mr. Brijgopal Balaram Bang",
      "role": "Managing Director"
+    },
+    {
+     "name": "Mr. Vedant Bang",
+     "role": "Managing Director (E-Comm)"
     },
     {
      "name": "Mrs. Vandana Bang",
@@ -425,6 +471,14 @@
      "role": "Whole Time Director"
     },
     {
+     "name": "Mrs. Vandana Bang",
+     "role": "Non-Executive Non-Independent Director"
+    },
+    {
+     "name": "Mr. Kavita Chhajed",
+     "role": "Independent Director"
+    },
+    {
      "name": "Mr. Samir Samaddar",
      "role": "Chief Financial Officer"
     },
@@ -451,6 +505,38 @@
     {
      "name": "Mr. Jagdish Mange",
      "role": "E commerce"
+    },
+    {
+     "name": "Ms. Rashi Bang",
+     "role": "Company Secretary & Compliance Officer"
+    },
+    {
+     "name": "Mr. Brijgopal Balaram Bang",
+     "role": "Director (DIN: 00112203, appointed 22/10/2010)"
+    },
+    {
+     "name": "Mr. Vedant Brijgopal Bang",
+     "role": "Director (DIN: 00356811, appointed 14/02/2022)"
+    },
+    {
+     "name": "Mrs. Vandana Bang",
+     "role": "Director (DIN: 08488909, appointed 30/06/2024)"
+    },
+    {
+     "name": "Mrs. Anuradha Shirish Paraskar",
+     "role": "Director (DIN: 02331564, appointed 15/02/2018)"
+    },
+    {
+     "name": "Mrs. Kavita Chhajer",
+     "role": "Director (DIN: 07146097, appointed 15/08/2025)"
+    },
+    {
+     "name": "Ms. Swati Sahukara",
+     "role": "Former Independent Director (DIN: 06801137, appointed 02/02/2015, ceased upon tenure completion)"
+    },
+    {
+     "name": "Mrs. Usha Ghelani",
+     "role": "Additional Independent Director (DIN: 10414386, appointed 01/09/2025, confirmed by shareholders 29/09/2025)"
     },
     {
      "name": "Brijgopal Bang",
@@ -480,11 +566,12 @@
    "Book closure from September 23, 2026 to September 29, 2026 (both days inclusive)",
    "Cut-off date for e-voting: September 22, 2026",
    "Remote e-voting period: September 25, 2026 (09:00 AM) to September 28, 2026 (05:00 PM)",
+   "Scrutinizer: Mrs. Sonam Jain, Practicing Company Secretary (Membership No. F9871, CP No. 12402)",
    "Registrar & Transfer Agent: KFin Technologies Limited",
    "Statutory Auditors: M/s. Bharat Gupta & Co., Chartered Accountants",
    "Secretarial Auditors: Mrs. Sonam Jain, Practicing Company Secretary",
    "Bankers: ICICI Bank & Bank of India",
-   "CIN: L18109MH2010PLC209302",
+   "Corporate Identity Number: L18109MH2010PLC209302",
    "Registered Office: 447, Kewal Industrial Estate, Senapati Bapat Marg, Lower Parel (W), Mumbai - 400013",
    "Corporate Office: 405-406, Kewal Industrial Estate, Senapati Bapat Marg, Lower Parel (W), Mumbai - 400013",
    "Website: www.thomasscott.org",
@@ -492,55 +579,60 @@
    "Revenue for FY 2025-26: Rs 25,488.58 Lakh (Rs 254.89 Crore)",
    "Net Profit after Tax for FY 2025-26: Rs 1,930.45 Lakh (Rs 19.30 Crore)",
    "No dividend recommended for FY 2025-26",
-   "Paid-up equity share capital as on 31.03.2026: Rs 14.67 Crore (1,46,70,380 shares of Rs 10 each)",
-   "Allotted 20,07,500 Equity Shares at premium of Rs 71 each on conversion of warrants during FY 2025-26",
-   "Proposed Related Party Transactions: Up to Rs 200 Crore with Bang Overseas Limited and up to Rs 100 Crore with Vedanta Creations Limited for purchase/sale of raw materials and finished goods and/or services for 12 months",
+   "Authorized Share Capital: Rs 20 Crore (1.9 Crore Equity Shares of Rs 10 each and 10 Lakh Redeemable Preference Shares of Rs 10 each)",
+   "Paid-up Equity Share Capital as on 31.03.2026: Rs 14.67 Crore (1.467 Crore Equity Shares of Rs 10 each)",
+   "Allotted 20,07,500 Equity Shares of Rs 10 each at a premium of Rs 71 each pursuant to conversion of Convertible Warrants during the year",
+   "Proposed Material Related Party Transactions: Up to Rs 200 Crore for purchase/sale with Bang Overseas Limited and up to Rs 100 Crore with Vedanta Creations Limited for 12 months",
    "Trade advances up to Rs 25 Crore each proposed for Bang Overseas Limited and Vedanta Creations Limited for 1 year",
-   "Reappointment of Mr. Vedant Bang as Managing Director (E-commerce) for 3 years w.e.f. 01.10.2026 at remuneration range Rs 6,00,000 to Rs 12,00,000 per month",
-   "Mr. Vedant Bang holds 5,37,936 equity shares (3.67%)",
+   "Reappointment of Mr. Vedant Bang as Managing Director (E-commerce) for 3 years w.e.f. October 01, 2026 at remuneration range of Rs 6,00,000 to Rs 12,00,000 per month",
+   "CIN: L18109MH2010PLC209302",
    "Website: https://www.thomasscott.org/",
-   "Company allotted 183,150 equity shares of Rs. 10 each at a premium of Rs. 320 each pursuant to conversion of warrants on preferential basis.",
-   "No change in registered office during FY 2025-26.",
-   "No change in nature of business during the year.",
-   "No material changes affecting financial position between end of FY 2025-26 and date of report.",
-   "No significant/material orders passed by regulators/courts/tribunals impacting going concern or operations.",
-   "No subsidiaries, joint ventures, or associates acquired as on March 31, 2026.",
+   "Company allotted 183,150 equity shares of Rs. 10 each at a premium of Rs. 320 each pursuant to conversion of warrants into equity on preferential basis.",
+   "CSR obligation for FY 2025-26 was Rs. 19.23 Lakhs; actual spent Rs. 20.00 Lakhs; excess amount for set off Rs. 76,215.96.",
+   "CSR projects: Indore City Care Hospital Foundation (Rs. 10.00 Lakhs, promoting health care including preventive health care) and Maharshi Welfare Foundation (Rs. 10.00 Lakhs, promoting education among children and women).",
+   "Secretarial Audit Report for FY 2026-27 contains adverse remarks: (1) Regulation 31(2) & (3) of SEBI LODR - promoter shareholding not 100% in dematerialized form; (2) Regulation 23(9) - 1 day delay in submission of related party transactions disclosure, fine paid.",
+   "Internal Auditors: M/s. FRG & Co., Chartered Accountants, Mumbai (FRN: 023258N).",
+   "No frauds reported by Statutory or Secretarial Auditors under Section 143(12) during the year.",
+   "Company complies with Secretarial Standards issued by ICSI.",
+   "Annual Listing Fee and Annual Custodial Fee paid for FY 2025-26 to BSE, NSE, NSDL and CDSL.",
+   "Company uses accounting software with audit trail (edit log) facility operating throughout the year for all relevant transactions; prior years' audit trail preserved.",
+   "Mr. Brijgopal Bang appointed as Designated Person for compliance with statutory obligations under Rule 9 of Appointment of Designated Person Rules 2014.",
+   "No complaints of sexual harassment received during the year; Internal Complaints Committee in place.",
+   "Company not required to maintain cost records or conduct cost audit under Section 148(1).",
    "No deposits accepted during the year; no outstanding deposits as on balance sheet date.",
-   "Internal financial controls deemed adequate and effective by the Board.",
-   "CSR obligation for FY 2025-26: Rs. 19.23 Lakhs (2% of average net profit of Rs. 961.89 Lakhs); actual spent: Rs. 20.00 Lakhs; excess for set-off: Rs. 76,215.96.",
-   "CSR projects: Indore City Care Hospital Foundation (Rs. 10 Lakhs, healthcare, Indore, Madhya Pradesh) and Maharshi Welfare Foundation (Rs. 10 Lakhs, education, Ujjain, Madhya Pradesh).",
-   "Secretarial Audit Report for FY 2026-27 contains adverse remarks: (1) Regulation 31(2)&(3) SEBI LODR - promoter shareholding not 100% dematerialized; (2) Regulation 23(9) SEBI LODR - 1 day delay in RPT disclosure submission, fine paid.",
-   "Cost audit not applicable.",
-   "Internal Auditors: M/s. FRG & Co., Chartered Accountants (FRN: 023258N); no qualifications/adverse remarks.",
-   "No frauds reported by auditors under Section 143(12).",
-   "Annual Return accessible at https://www.thomasscott.org/investor-relations.htm",
-   "CEO/CFO certification provided for FY 2025-26.",
-   "Whistle Blower Policy/Vigil Mechanism in place; no personnel denied access to Audit Committee Chairman.",
-   "No complaints of sexual harassment received during the year.",
-   "Conservation of Energy, Technology Absorption, Foreign Exchange Earnings/Outgo disclosed in Annexure-VII.",
-   "Various policies adopted and available on company website.",
-   "Compliance with Secretarial Standards confirmed.",
-   "No amount required to be transferred to IEPF.",
+   "No debt instruments issued, no fixed deposits taken, no funds mobilized under any scheme; hence no credit ratings obtained.",
    "Trading of securities not suspended during FY 2025-26.",
-   "No debt instruments issued, fixed deposits taken, or funds mobilized; no credit ratings obtained.",
-   "No penalties/strictures by stock exchanges/SEBI/statutory authorities on capital market matters in last three years.",
-   "Compliance with Maternity Benefit Act, 1961 declared.",
-   "No one-time settlement valuation difference disclosure applicable.",
-   "No application under Insolvency and Bankruptcy Code, 2016.",
-   "Accounting software with audit trail (edit log) feature used and operated throughout the year; prior years' audit trail preserved.",
-   "Mr. Brijgopal Bang appointed as Designated Person for statutory compliance.",
-   "Statutory Auditors appointed for 5 years from 12th AGM to 17th AGM (calendar year 2027).",
-   "Secretarial Auditor for FY 2026-27: Mrs. Sonam Jain, Practicing Company Secretary.",
-   "Seven Board Meetings held during FY 2025-26; max interval not more than 120 days.",
-   "15th AGM held on September 29, 2025; one EGM held on March 12, 2026.",
+   "No penalty or stricture imposed by Stock Exchanges, SEBI or any statutory authority on capital market matters during last three years.",
+   "Company complies with Maternity Benefit Act, 1961; all eligible women employees extended statutory benefits.",
+   "15th AGM held on September 29, 2025; 1 EGM held on March 12, 2026.",
+   "7 Board Meetings held during FY 2025-26; maximum interval between meetings not more than 120 days.",
    "Board Committees: Audit Committee, Nomination and Remuneration Committee, Stakeholders Relationship Committee (mandatory); CSR Committee, Securities Allotment Committee, Management & Finance Committee (non-mandatory).",
-   "All Audit Committee recommendations accepted by Board.",
-   "Annual Listing Fee and Custodial Fee paid to BSE, NSE, NSDL, CDSL for FY 2025-26."
+   "All recommendations of Audit Committee accepted by Board during the year.",
+   "Vigil Mechanism/Whistle Blower Policy in place; no personnel denied access to Chairman of Audit Committee.",
+   "Policies available on website: Whistle Blower & Vigil Mechanism, Nomination and Remuneration, Related Party Transaction, Archival, Policy for determining material events, Policy for Preservation of Documents, Policy for Procedure of Inquiry in Case of Leak of UPSI, Policy for prevention of Sexual Harassment at Workplace.",
+   "Secretarial Audit conducted by SONAM JAIN, Company Secretary (Peer Review Certificate No.5288/2022, Membership No. 9871, CP No. 12402)",
+   "CEO/CFO Certification by Samir Samaddar (CFO) and Brijgopal Bang (MD) dated 30.05.2025",
+   "Conservation of Energy: Strict usage of DG sets planned, electric load reworked between two DG sets",
+   "Technology Absorption: Implemented lean manufacturing system, reduced man-to-machine ratio, better efficiency",
+   "Foreign Exchange Earnings: Nil, Foreign Exchange Outgo: Nil",
+   "Board composition: 5 directors (2 Executive, 3 Non-Executive Independent including Women Independent Director) as on 31.03.2026",
+   "7 Board Meetings held during FY 2025-26",
+   "Audit Committee: 4 meetings held during FY 2025-26",
+   "Independent Directors meeting held on 16.02.2026",
+   "Remuneration: Mr. Vedant Bang - Rs. 90 lakh, Mr. Brijgopal Bang - Rs. 37.20 lakh, Mr. Samir Samaddar - Rs. 10 lakh, Mrs. Rashi Bang - Rs. 1.81 lakh",
+   "Median remuneration increase: 48.43% (from Rs. 1318.75 lakh to Rs. 1957.45 lakh)",
+   "No employee received remuneration >= Rs. 1.02 crore per annum or >= Rs. 8.5 lakh per month"
   ],
   "risks": [
    "Risk is an integral part of business; the company periodically assesses risks in the internal and external environment and incorporates risk treatment plans in strategy, business and operational plans.",
    "Statutory and Internal Auditors report to the Audit Committee and highlight risks associated with the organization and suggest appropriate measures.",
    "Statutory Auditors report to the Audit Committee any instance of non-adherence to procedures and manuals which may increase the risk of frauds.",
+   "100% promoters shareholding is not in dematerialized form (non-compliance with Regulation 31(2) & (3) of SEBI LODR Regulations, 2015)",
+   "Global demand uncertainties",
+   "Fluctuations in raw-material prices",
+   "Evolving international trade conditions",
+   "Strong competition from domestic and international brands",
+   "Foreign exchange risk",
    "raw-material prices",
    "demand volatility",
    "inventory levels",
@@ -548,34 +640,43 @@
    "labour costs",
    "foreign-exchange movements",
    "changes in international trade policies",
-   "intense global competition from countries like China, Bangladesh, and Vietnam",
-   "fluctuating raw material prices (cotton and synthetic fibers)",
-   "environmental and regulatory challenges",
-   "high transportation cost",
-   "rising labour costs, shortage of skilled labour and overreliance on labour-intensive technologies",
-   "frequent changes in consumer sentiments & preferences",
-   "industry risk: cyclical on supply side, large capital expenditure timing",
-   "raw material risk: exposure to vagaries of nature, cotton being principal raw material",
-   "product substitution risk: man-made fibers as substitute for cotton textiles",
-   "Market risk including interest rate risk, foreign currency exchange rates, equity prices",
-   "Credit risk from counterparty default",
-   "Liquidity risk - inability to settle obligations on time or at reasonable price"
+   "Intense Global Competition from countries like China, Bangladesh, and Vietnam",
+   "Fluctuating Raw Material Prices",
+   "Environmental and Regulatory Challenges",
+   "High Transportation Cost",
+   "Rising labour costs, the shortage of skilled labour and overreliance on labour-intensive technologies may impact the operations",
+   "Frequent changes in consumer sentiments & preferences",
+   "Industry Risk: The demand for textiles is perennial and major fluctuations occur largely due to changes in overall economic growth and manufacturing competitiveness. However, the business is cyclical on the supply side considering the quantum of capital investment involved in capacity expansion.",
+   "Raw Material Risk: The Company is exposed to the vagaries of nature, with cotton being the principal raw material for fabric manufacturing.",
+   "Product Substitution Risk: Man Made Fibers are a direct substitute for cotton textiles",
+   "Market risk (interest rate risk, foreign currency exchange rates, equity prices)",
+   "Credit risk (counterparty default, ageing of receivables)",
+   "Liquidity risk (ability to settle obligations on time)"
   ],
+  "subsidiaries": [
+   {
+    "name": "None",
+    "holding_pct": null,
+    "business": "As on March 31, 2026, the Company has not acquired any subsidiaries, joint ventures or associates."
+   }
+  ],
+  "litigation": [
+   "No significant and material orders passed by regulators, courts or tribunals impacting going concern status and company's operations in future during FY 2025-26.",
+   "No application made under the Insolvency and Bankruptcy Code, 2016 during the year.",
+   "The Company does not have pending litigations as at March 31, 2026."
+  ],
+  "dividend_per_share": 0,
   "outlook": [
+   {
+    "statement": "The men's wear market continues to undergo structural changes driven by evolving lifestyles, increasing brand awareness and changing purchasing behaviour. Key trends include increasing preference for branded and quality apparel, growing demand for comfortable, fashionable and functional clothing, continued shift towards casual and smart-casual wear, growth in organised retail and e-commerce, increasing penetration of digital and omnichannel sales, greater consumer awareness of quality and sustainability, increasing demand for differentiated products and designs, and strong competition from domestic and international brands.",
+    "period": "FY 2025-26 and beyond"
+   },
    {
     "statement": "The medium- to long-term outlook for the Indian textile and apparel sector remains constructive, supported by India's large domestic market, established manufacturing ecosystem, availability of natural and man-made fibres, skilled workforce and increasing integration with global supply chains.",
     "period": "medium- to long-term"
    },
    {
-    "statement": "The growth of organised retail, e-commerce and digital commerce is expected to continue creating opportunities for the men's wear segment.",
-    "period": "medium- to long-term"
-   },
-   {
-    "statement": "For the Company, opportunities are expected to arise from increasing demand for branded and quality apparel; growth in casual and smart-casual wear; expansion of e-commerce and omnichannel retail; product innovation and differentiated designs; expansion into new geographical markets; development of private-label and institutional opportunities; and potential growth in export-oriented manufacturing.",
-    "period": "medium- to long-term"
-   },
-   {
-    "statement": "The Company remains mindful of risks arising from raw-material prices, demand volatility, inventory levels, competition, labour costs, foreign-exchange movements and changes in international trade policies.",
+    "statement": "For the Company, opportunities are expected to arise from: Increasing demand for branded and quality apparel; Growth in casual and smart-casual wear; Expansion of e-commerce and omnichannel retail; Product innovation and differentiated designs; Expansion into new geographical markets; Development of private-label and institutional opportunities; and Potential growth in export-oriented manufacturing.",
     "period": "medium- to long-term"
    }
   ],
@@ -583,7 +684,7 @@
    {
     "lender_or_type": "ICICI Bank Ltd",
     "amount_cr": null,
-    "note": "Working capital limits sanctioned in excess of Rs 5 Crores; quarterly statements filed with bank show differences between book records and reported returns for inventory & debtors across Q1-Q4 FY2025-26"
+    "note": "Working capital limits in excess of Rs 5 Crores sanctioned on the basis of security of current assets"
    },
    {
     "lender_or_type": "Car / Home Loan (Secured)",
@@ -593,7 +694,7 @@
    {
     "lender_or_type": "Working Capital Loan From Bank (Secured)",
     "amount_cr": 44.73,
-    "note": "Secured against Hypothecation of Inventories, Receivables and Equitable Mortgage of personal Immovable Property (residential Flat) of Mr Brijgopal Bang and his Personal Guarantee"
+    "note": "Secured against Hypothecation of Inventories, Receivables and Equitable Mortgage of personal Immovable Property (residential Flat of Mr Brijgopal Bang) and his Personal Guarantee"
    },
    {
     "lender_or_type": "Unsecured Loan from Managing Director",
@@ -616,18 +717,10 @@
     "note": "As at 31st March 2026"
    },
    {
-    "lender_or_type": "Long term borrowing",
-    "amount_cr": 1.7942,
-    "note": "Contractual undiscounted cash flow as at 31st March 2026"
-   },
-   {
-    "lender_or_type": "Short term borrowing",
-    "amount_cr": 44.9641,
-    "note": "Contractual undiscounted cash flow as at 31st March 2026"
+    "lender_or_type": "Total Borrowings (Fair Value)",
+    "amount_cr": 46.7584,
+    "note": "As at 31st March 2026"
    }
-  ],
-  "litigation": [
-   "The Company does not have pending litigations as at March 31, 2026."
   ],
   "contingent_liabilities": [
    {

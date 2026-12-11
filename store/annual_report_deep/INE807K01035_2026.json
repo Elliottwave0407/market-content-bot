@@ -6,15 +6,16 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 820973,
  "chunks": 21,
- "chunks_ok": 20,
+ "chunks_ok": 21,
+ "reread": 1,
  "facts": {
   "business": {
-   "description": "S Chand And Company Limited is a premier education content provider in India with over 87 years of operating history, offering a comprehensive range of educational products and services spanning Early Learning, K-12, Higher Education, Competitive Examinations, and digital platforms. The company has a catalogue of over 14,000 titles and a distribution network of over 4,000 channel partners covering 45,000+ schools.",
+   "description": "S Chand And Company Limited is a premier education content provider in India with over 87 years of operating history. The company offers a comprehensive range of educational products and services spanning Early Learning, K-12, Higher Education, Competitive Examinations, and digital platforms, with a catalogue of over 14,000 titles.",
    "products": [
     {
      "name": "School Books (K-12)",
      "share_of_revenue_pct": null,
-     "note": "Includes Mylestone and ZEN curriculum solutions"
+     "note": "Includes curriculum-aligned titles for CBSE/ICSE and state boards, Mylestone and ZEN curriculum solutions"
     },
     {
      "name": "Higher Education Books",
@@ -89,37 +90,37 @@
     {
      "name": "Smartivity DIY educational kits",
      "share_of_revenue_pct": null,
-     "note": "Subsidiary - experiential STEM learning kits"
+     "note": "Experiential STEM learning kits"
     },
     {
      "name": "ixamBee test preparation platform",
      "share_of_revenue_pct": null,
-     "note": "Subsidiary - online competitive exam preparation"
+     "note": "Online learning resources, mock tests, practice modules for competitive exams"
     },
     {
-     "name": "Competition and reference books",
+     "name": "competition and reference books",
      "share_of_revenue_pct": null,
      "note": ""
     },
     {
-     "name": "Technical and professional books",
+     "name": "technical and professional books",
      "share_of_revenue_pct": null,
      "note": ""
     },
     {
-     "name": "Children books",
+     "name": "children books",
      "share_of_revenue_pct": null,
      "note": ""
     },
     {
      "name": "Books",
      "share_of_revenue_pct": null,
-     "note": "Revenue recognised at point in time upon delivery to transporter or customer"
+     "note": "Revenue recognised at point in time when control is transferred upon delivery to transporter or customer"
     },
     {
      "name": "Job work services",
      "share_of_revenue_pct": null,
-     "note": "Revenue recognised at point in time when control transferred, i.e., handing over goods to carrier or customer"
+     "note": "Revenue recognised at point in time when control is transferred at time of handing over goods to carrier or customer"
     },
     {
      "name": "Management fees for shared services",
@@ -127,9 +128,9 @@
      "note": "Revenue recognised over time as subsidiaries receive and consume the service"
     },
     {
-     "name": "Finished goods (published educational content)",
+     "name": "Finished goods",
      "share_of_revenue_pct": null,
-     "note": "Net of returns and discounts; includes royalty and publication expenses"
+     "note": "Net of returns and discounts"
     },
     {
      "name": "Traded goods",
@@ -139,17 +140,17 @@
     {
      "name": "Customized interactive education services",
      "share_of_revenue_pct": null,
-     "note": "Revenue recognized over time"
+     "note": ""
     },
     {
      "name": "Content licensing",
      "share_of_revenue_pct": null,
-     "note": "Revenue recognized over time"
+     "note": ""
     },
     {
      "name": "Management services",
      "share_of_revenue_pct": null,
-     "note": "Other operating revenue"
+     "note": ""
     },
     {
      "name": "educational books",
@@ -159,25 +160,26 @@
     {
      "name": "Finished goods (books)",
      "share_of_revenue_pct": null,
-     "note": "Net of returns and discounts"
+     "note": "Sale of finished goods (net of returns) Rs 9,690.16 million in FY2026; discounts Rs 2,089.01 million"
     },
     {
      "name": "Services",
      "share_of_revenue_pct": null,
-     "note": ""
+     "note": "Sale of services Rs 336.65 million in FY2026"
     },
     {
      "name": "Scrap sale",
      "share_of_revenue_pct": null,
-     "note": "Other operating revenue"
+     "note": "Other operating revenue Rs 45.79 million in FY2026"
     }
    ],
    "customers": [
-    "Schools (CBSE/ICSE/State Board/International)",
-    "Higher Education Institutions",
-    "Students (Competitive Exams)",
-    "Educators and Teachers",
-    "Channel Partners/Distributors",
+    "Schools (45,000+ covered)",
+    "Educators and teachers",
+    "Students (Early Learning to Higher Education)",
+    "Channel partners/distributors (4,000+)",
+    "Institutions and vocational training centers",
+    "International schools (IGCSE, IB, Singapore curricula)",
     "Schools",
     "Colleges",
     "Vocational institutions",
@@ -185,38 +187,31 @@
     "Learners",
     "Educational institutions",
     "Teachers",
-    "Students preparing for competitive exams",
-    "Distributors",
-    "Transporters",
-    "Government authorities"
+    "Students preparing for competitive/government exams"
    ],
    "geographies": [
+    {
+     "name": "India (domestic)",
+     "share_pct": null
+    },
+    {
+     "name": "SAARC, South Asia, Middle East, Africa (exports)",
+     "share_pct": null
+    },
+    {
+     "name": "International (through CPD Singapore)",
+     "share_pct": null
+    },
     {
      "name": "India",
      "share_pct": null
     },
     {
-     "name": "SAARC Countries",
-     "share_pct": null
-    },
-    {
-     "name": "South Asia",
+     "name": "Singapore",
      "share_pct": null
     },
     {
      "name": "Middle East",
-     "share_pct": null
-    },
-    {
-     "name": "Africa",
-     "share_pct": null
-    },
-    {
-     "name": "Over 20 countries total",
-     "share_pct": null
-    },
-    {
-     "name": "Singapore",
      "share_pct": null
     },
     {
@@ -268,31 +263,27 @@
    ],
    "raw_materials": [
     "Paper",
-    "Printing materials",
-    "Content development resources",
+    "papers",
     "Raw materials/printing materials",
-    "Printing material",
-    "papers"
+    "Raw materials",
+    "Printing material"
    ],
    "value_chain_position": "manufacturer",
    "end_markets": [
-    "Early Learning",
-    "K-12 Education",
-    "Higher Education",
-    "Competitive Examinations",
-    "Vocational Training",
-    "Professional Colleges",
+    "Education (K-12, Higher Education, Competitive Exams, Early Learning, Vocational)",
+    "International Curriculum Schools (IGCSE, IB, Singapore)",
     "School Education",
+    "Higher Education",
     "Digital Business",
     "education",
+    "Early learning",
     "K-12",
     "Competitive education",
+    "K-12 education",
     "Distance learning",
     "Competitive examination preparation",
     "Digital learning",
-    "Experiential STEM education",
-    "Publishing",
-    "EdTech"
+    "Test preparation"
    ],
    "brands_or_certifications": [
     "Mylestone",
@@ -317,7 +308,7 @@
   },
   "outlook": [
    {
-    "statement": "Operating revenues to grow in the range of 10%-15% for FY 2026-27 (excluding any acquisitions during the year)",
+    "statement": "Targeting operating revenue growth of 10%-15% for FY 2026-27 (excluding any acquisitions during the year)",
     "period": "FY 2026-27"
    },
    {
@@ -337,7 +328,7 @@
     "period": "FY 2026-27"
    },
    {
-    "statement": "Nationwide adoption of revised curriculum across whole K-12 ecosystem expected mostly within FY 2026-27 sales season",
+    "statement": "Nationwide adoption of revised K-12 curriculum expected mostly within FY 2026-27 sales season",
     "period": "FY 2026-27"
    },
    {
@@ -345,19 +336,31 @@
     "period": "FY2026-27"
    },
    {
-    "statement": "The acquisition of CPD Singapore is expected to strengthen the Company's presence in the education sector and support its strategic growth objectives in international markets.",
-    "period": "ongoing"
+    "statement": "The Company expects receivables metric to normalize within 1HFY27.",
+    "period": "1HFY27"
    },
    {
     "statement": "The Company remains positive on the growth prospects of the education content and publishing sector, supported by ongoing curriculum reforms, increasing demand for quality learning resources and the continued integration of digital learning solutions within the education ecosystem.",
     "period": "FY 2026-27"
    },
    {
-    "statement": "The implementation of the National Curriculum Framework (NCF) across school education is expected to drive wider adoption of revised syllabus books, particularly across the CBSE and ICSE segments, creating opportunities for growth in the Company's core publishing business.",
+    "statement": "Grow Operating revenues by 10%-15%.",
     "period": "FY 2026-27"
    },
    {
-    "statement": "The acquisition of CPD Singapore is expected to strengthen the Company's presence in international curriculum segments, including IB, IGCSE and Singapore curricula. The acquisition provides opportunities to expand the reach of these offerings across India, the Middle East, SAARC countries and other South Asian markets, while leveraging the Company's extensive distribution network and long-standing relationships with educational institutions.",
+    "statement": "EBITDA margin band of 17%-19%.",
+    "period": "FY 2026-27"
+   },
+   {
+    "statement": "Continuing focus on working capital metrics and cash flows.",
+    "period": "FY 2026-27"
+   },
+   {
+    "statement": "Open to evaluate M&A opportunities which fill in the gaps in our portfolio.",
+    "period": "FY 2026-27"
+   },
+   {
+    "statement": "Looking to target revenues more than Rs 400 million in the Content Licensing opportunities of our text, images and videos repositories and growing the number of clients in this segments.",
     "period": "FY 2026-27"
    },
    {
@@ -377,7 +380,7 @@
     "timeline": "FY2025-26"
    },
    {
-    "item": "Digital Printing Machine in mono colour installed in FY24-25, two 8 Colour & one 4 Colour printing machine installed in FY2025-26",
+    "item": "Digital Printing Machine in mono colour installed in FY24-25, two 8 Colour & one 4 Colour printing machine installed in FY 2025-26",
     "amount_cr": null,
     "timeline": "FY2024-25 and FY2025-26"
    }
@@ -385,32 +388,35 @@
   "risks": [
    "Higher paper costs following GST revision",
    "Global market headwinds affecting investee companies",
-   "Curriculum transition risks",
-   "Dependence on academic seasonality",
-   "impact of increase in raw material and printing cost",
-   "change in curriculum",
-   "change in education framework",
-   "implementation of NEP",
-   "higher borrowing cost",
-   "competition from other players",
-   "violation of intellectual property rights of the Company",
-   "current regulatory framework in the country",
+   "Curriculum transition execution risk",
+   "Impact of increase in raw material and printing cost",
+   "Change in curriculum",
+   "Change in education framework",
+   "Implementation of NEP",
+   "Higher borrowing cost",
+   "Competition from other players",
+   "Violation of intellectual property rights of the Company",
+   "Current regulatory framework in the country",
    "The Company does not have any commodity risk.",
-   "Risk assessment and its minimization procedures have been laid down by the Company and the same have been informed to the Board Members. These procedures are periodically reviewed to ensure that the management controls risk through means of a properly defined framework.",
+   "The Company does not have any commodity price risk exposure hedged through commodity derivatives.",
    "Geopolitical tensions in West Asia continued to pose risks to the global economic outlook during the year. Any sustained disruption to energy markets or global trade routes could result in higher crude oil prices, increased freight costs and renewed inflationary pressures.",
    "Prolonged uncertainty could also influence borrowing costs, credit demand and repayment capacity, particularly among MSMEs and other economically sensitive borrower segments, thereby creating challenges for the broader financial services ecosystem.",
-   "Seasonal nature of K-12 business (revenues concentrated around academic year commencement)",
+   "Seasonal nature of K-12 business linked to April-March academic calendar",
    "Accelerating shift towards digital learning affecting traditional print publishing demand",
    "Regulatory and curriculum-related changes (NCERT-aligned textbooks, curriculum revisions, NEP 2020)",
    "Dependence on key authors and content contributors",
    "Intellectual property and copyright risks",
    "Piracy and unauthorized content distribution (physical and digital)",
-   "Impairment of investments in subsidiaries",
-   "Credit risk on trade receivables",
-   "Dependence on related party loans and receivables",
-   "Debt covenant compliance risk",
-   "Foreign exchange fluctuation risk",
-   "Inventory obsolescence and return risk",
+   "The management has evaluated that the recoverable value in two subsidiaries is less than the carrying value as on 31 March 2026.",
+   "Interest rate risk on variable rate borrowings",
+   "Foreign currency risk (USD, DIRHAM) on operating activities",
+   "Other price risk on unlisted and listed equity investments",
+   "Commodity price risk due to fluctuation in paper prices",
+   "Investment risk on funded gratuity plans relying on insurers",
+   "Market risk (interest risk) on discount rate fluctuations",
+   "Longevity risk on gratuity benefits",
+   "Actuarial risk (salary increase and attrition/withdrawal assumptions)",
+   "Regulatory risk from changes in government regulations",
    "Credit risk from operating activities (trade receivables), deposits with banks, foreign exchange transactions and other financial instruments",
    "Liquidity risk in meeting obligations associated with financial liabilities",
    "Significant Increase in Credit Risk (SICR) when payment is more than 30 days past due",
@@ -418,13 +424,12 @@
    "Recognition of deferred tax assets relies on significant judgement regarding future taxable profits",
    "Impairment of goodwill requires significant estimates and valuation assumptions",
    "Audit trail (edit logs) feature for direct changes at database level was not enabled for accounting software",
-   "Annual impairment testing involves highly judgmental assumptions affected by future market and economic conditions which are inherently uncertain.",
    "Uncertainty about assumptions and estimates could result in outcomes that require a material adjustment to the carrying amount of assets or liabilities affected in future periods.",
    "The amount of ECLs is sensitive to changes in circumstances and of forecast economic conditions.",
    "The Group's historical credit loss experience and forecast of economic conditions may also not be representative of customer's actual default in the future.",
    "Future depreciation charge could be revised and may have an impact on the profit of the future years due to changes in expected level of usage.",
    "Impairment provisions for financial assets are based on assumptions about risk of default and expected cash loss rates.",
-   "Goodwill impairment testing involves key assumptions including estimated long term growth rates, weighted average cost of capital and estimated operating margins.",
+   "Goodwill impairment testing involves assumptions including estimated long term growth rates, weighted average cost of capital and estimated operating margins.",
    "The Group is required to comply with certain debt covenants as mentioned in the loan agreement, failure of which makes the loan to be repaid on demand at the discretion of the bank.",
    "Investment risk: For funded plans that rely on insurers for managing the assets, the value of assets certified by the insurer may not be the fair value of instruments backing the liability.",
    "Market risk (interest risk): The discount rate reflects the time value of money. An increase in discount rate leads to decrease in defined benefit obligation of the plan benefits and vice versa.",
@@ -436,8 +441,8 @@
    "Foreign currency risk: The Group's exposure to the risk of changes in foreign exchange rates relates primarily to the Group's operating activities.",
    "Price risk: The Group's investments are susceptible to market price risk arising from uncertainties about future values of the investment securities.",
    "Commodity price risk: Commodity price risk arises due to fluctuation in prices of papers.",
-   "Credit risk: The Group is not exposed to any significant credit risk from its operating activities (except trade receivables).",
-   "Liquidity risk: The risk that the Group will encounter difficulty in meeting the obligations associated with its financial liabilities."
+   "Credit risk: Credit risk is the risk that counterparty will not meet its obligations under a financial instrument or customer contract, leading to a financial loss.",
+   "Liquidity risk: Liquidity risk is the risk that the Group will encounter difficulty in meeting the obligations associated with its financial liabilities that are settled by delivering cash or another financial asset."
   ],
   "subsidiaries": [
    {
@@ -448,12 +453,12 @@
    {
     "name": "Smartivity",
     "holding_pct": 16,
-    "business": "STEM-based learning and DIY activity kits for children aged 3-14 years, AR-enabled educational toys, IoT-enabled learning products"
+    "business": "STEM-based learning and DIY activity kits for children aged 3\u201314 years, AR-enabled educational toys, IoT-enabled learning products"
    },
    {
     "name": "ixamBee",
     "holding_pct": 4.3,
-    "business": "Digital learning platform for competitive government examinations preparation (banking, insurance, railways, public sector)"
+    "business": "Digital learning platform for competitive government examinations (banking, insurance, railways, public sector)"
    },
    {
     "name": "Madhubun Educational Books",
@@ -508,7 +513,7 @@
    {
     "name": "CPD Singapore Education Services Pte. Ltd.",
     "holding_pct": null,
-    "business": "Provider of education-support services, publishing of school books in International Curriculum (IB/IGCSE) in Singapore. Reported total revenue from operations of Rs 6.29 million in FY2025-26 and net loss of Rs 3.66 million. Became step-down subsidiary from January 29, 2026."
+    "business": "Provider of education-support services, publishing of school books in International Curriculum (IB/IGCSE) in Singapore. Reported total revenue from operations of Rs 6.29 million in FY2025-26 and net loss of Rs 3.66 million. Became step-down subsidiary effective January 29, 2026."
    },
    {
     "name": "Vikas Publishing House Private Limited",
@@ -528,57 +533,57 @@
    {
     "name": "Chhaya Prakashani Limited",
     "holding_pct": 100,
-    "business": "Publishing"
+    "business": ""
    },
    {
     "name": "Vikas Publishing House Private Limited",
     "holding_pct": 100,
-    "business": "Publishing"
+    "business": ""
    },
    {
     "name": "New Saraswati House (India) Private Limited",
     "holding_pct": 100,
-    "business": "Publishing"
+    "business": ""
    },
    {
     "name": "Indian Progressive Publishing Co. Private Limited",
     "holding_pct": 100,
-    "business": "Publishing"
+    "business": ""
    },
    {
     "name": "Edutor Technologies India Private Limited",
     "holding_pct": 54.86,
-    "business": "Edutech"
+    "business": ""
    },
    {
     "name": "S. Chand Edutech Private Limited",
     "holding_pct": 69.16,
-    "business": "Edutech"
+    "business": ""
    },
    {
     "name": "BPI (India) Private Limited",
     "holding_pct": 67.83,
-    "business": "Publishing"
+    "business": ""
    },
    {
     "name": "Convergia Digital Education Private Limited",
     "holding_pct": 91.49,
-    "business": "Digital Education"
+    "business": ""
    },
    {
     "name": "Safari Digital Education Initiatives Private Limited",
     "holding_pct": 99.99,
-    "business": "Digital Education"
+    "business": ""
    },
    {
     "name": "Shri Shyamlal Printing Press Private Limited",
     "holding_pct": 100,
-    "business": "Printing"
+    "business": ""
    },
    {
     "name": "CPD Singapore Education Services Pte. Ltd.",
     "holding_pct": 100,
-    "business": "Education Services"
+    "business": ""
    },
    {
     "name": "Safari Digital Education Initiatives Private Limited",
@@ -618,12 +623,12 @@
    {
     "name": "CPD Singapore Education Services Pte. Ltd.",
     "holding_pct": 100,
-    "business": "International curriculum segment comprising Singapore, IGCSE and IB curriculum-based supplementary books for the K-12 market across India and Asia"
+    "business": "International curriculum segment comprising Singapore, IGCSE and IB curriculum-based supplementary books for the K-12 market across India and Asia."
    },
    {
     "name": "Smartivity",
     "holding_pct": 16,
-    "business": "Development of hands-on DIY educational kits promoting experiential STEM learning"
+    "business": "Development of hands-on DIY educational kits integrating STEM concepts"
    },
    {
     "name": "ixamBee",
@@ -668,32 +673,17 @@
    {
     "name": "Smartivity Labs Private Limited",
     "holding_pct": null,
-    "business": "Educational products/services"
+    "business": ""
    },
    {
-    "name": "Safari Digital Education Initiatives Private Limited",
+    "name": "S Chand Edutech Private Limited",
     "holding_pct": null,
-    "business": "Digital education"
-   },
-   {
-    "name": "Convergia Digital Education Private Limited",
-    "holding_pct": null,
-    "business": "Digital education"
-   },
-   {
-    "name": "S. Chand Edutech Private Limited",
-    "holding_pct": null,
-    "business": "EdTech"
-   },
-   {
-    "name": "BPI (India) Private Limited",
-    "holding_pct": null,
-    "business": "Publishing/Education"
+    "business": ""
    },
    {
     "name": "Edutor Technologies India Private Limited",
     "holding_pct": null,
-    "business": "Education technology"
+    "business": ""
    },
    {
     "name": "Chhaya Prakashani Limited",
@@ -701,9 +691,54 @@
     "business": "Publishing"
    },
    {
+    "name": "Vikas Publishing House Private Limited",
+    "holding_pct": null,
+    "business": "Publishing"
+   },
+   {
+    "name": "New Saraswati House (India) Private Limited",
+    "holding_pct": null,
+    "business": "Publishing"
+   },
+   {
+    "name": "Convergia Digital Education Private Limited",
+    "holding_pct": null,
+    "business": "Digital Education"
+   },
+   {
+    "name": "Safari Digital Education Initiative Private Limited",
+    "holding_pct": null,
+    "business": "Digital Education"
+   },
+   {
+    "name": "BPI (India) Private Limited",
+    "holding_pct": null,
+    "business": "Publishing"
+   },
+   {
+    "name": "S. Chand Edutech Private Limited",
+    "holding_pct": null,
+    "business": "Edutech"
+   },
+   {
+    "name": "Indian Progressive Publishing Co. Private Limited",
+    "holding_pct": null,
+    "business": "Publishing"
+   },
+   {
     "name": "Edutor Technologies India Private Limited",
     "holding_pct": null,
-    "business": ""
+    "business": "Edutech"
+   },
+   {
+    "name": "Shri Shyamlal Printing Press Private Limited",
+    "holding_pct": null,
+    "business": "Printing"
+   },
+   {
+    "name": "CPD Singapore Education Services Pte. Ltd.",
+    "holding_pct": null,
+    "business": "Education Services"
    },
    {
     "name": "Indian Progressive Publishing Co Private Limited",
@@ -723,77 +758,62 @@
    {
     "name": "Chhaya Prakashani Limited",
     "holding_pct": 100.0,
-    "business": ""
+    "business": "Subsidiary of S Chand And Company Limited"
    },
    {
     "name": "Vikas Publishing House Private Limited",
     "holding_pct": 100.0,
-    "business": ""
+    "business": "Subsidiary of S Chand And Company Limited"
    },
    {
     "name": "New Saraswati House (India) Private Limited",
     "holding_pct": 100.0,
-    "business": ""
+    "business": "Subsidiary of S Chand And Company Limited"
    },
    {
     "name": "Safari Digital Education Initiatives Private Limited",
     "holding_pct": 100.0,
-    "business": ""
+    "business": "Subsidiary of S Chand And Company Limited"
    },
    {
     "name": "S Chand Edutech Private Limited",
     "holding_pct": 100.0,
-    "business": ""
+    "business": "Subsidiary of Safari Digital Education Initiatives Private Limited"
    },
    {
     "name": "Indian Progressive Publishing Co. Private Limited",
     "holding_pct": 100.0,
-    "business": ""
+    "business": "Wholly owned subsidiary of Chhaya Prakashani Limited"
    },
    {
     "name": "Convergia Digital Education Private Limited",
     "holding_pct": 100.0,
-    "business": ""
+    "business": "Subsidiary of S Chand And Company Limited"
    },
    {
     "name": "Edutor Technologies India Private Limited",
     "holding_pct": 54.86,
-    "business": ""
+    "business": "Subsidiary of S Chand And Company Limited"
    },
    {
     "name": "BPI (India) Private Limited",
     "holding_pct": 100.0,
-    "business": ""
+    "business": "Subsidiary of S Chand And Company Limited"
    },
    {
     "name": "Shri Shyamlal Printing Press Private Limited",
     "holding_pct": 100.0,
-    "business": ""
+    "business": "Subsidiary of S Chand And Company Limited"
    },
    {
     "name": "CPD Singapore Education Services Pte. Ltd.",
     "holding_pct": 100.0,
-    "business": ""
-   },
-   {
-    "name": "Chhaya Prakashani Limited",
-    "holding_pct": null,
-    "business": "publishing of books"
-   },
-   {
-    "name": "Vikas Publishing House Private Limited",
-    "holding_pct": null,
-    "business": "publishing of books"
-   },
-   {
-    "name": "New Saraswati House (India) Private Limited",
-    "holding_pct": null,
-    "business": "publishing of books"
+    "business": "Step-down subsidiary of S Chand And Company Limited, acquired w.e.f. 29 January 2026"
    },
    {
     "name": "CPD Singapore Education Services Pte. Limited",
     "holding_pct": null,
-    "business": "publishing of books"
+    "business": ""
    },
    {
     "name": "CPD Singapore Education Services PTE Ltd",
@@ -801,32 +821,22 @@
     "business": ""
    },
    {
-    "name": "Vikas Publishing House Private Limited",
-    "holding_pct": null,
-    "business": "Publishing"
-   },
-   {
-    "name": "New Saraswati House (India) Private Limited",
-    "holding_pct": null,
-    "business": "Publishing"
-   },
-   {
     "name": "Edutor Technologies Private Limited",
     "holding_pct": null,
-    "business": "Education technology"
+    "business": "EdTech"
    },
    {
     "name": "S. Chand Edutech Private Limited",
     "holding_pct": null,
-    "business": "Education technology"
+    "business": "EdTech"
+   },
+   {
+    "name": "Safari Digital Education Initiatives Private Limited",
+    "holding_pct": null,
+    "business": "Digital Education"
    },
    {
     "name": "Indian Progressive Publishing Company Private Limited",
-    "holding_pct": null,
-    "business": ""
-   },
-   {
-    "name": "CPD Singapore Education Services Pte. Limited",
     "holding_pct": null,
     "business": ""
    }
@@ -845,7 +855,7 @@
    {
     "lender_or_type": "Long Term Bank Facilities",
     "amount_cr": 110.76,
-    "note": "Enhanced from 99.90"
+    "note": "Enhanced from 99.90 crore"
    },
    {
     "lender_or_type": "Long Term / Short Term Bank Facilities",
@@ -865,27 +875,27 @@
    {
     "lender_or_type": "Export-Import Bank of India (EXIM Bank)",
     "amount_cr": null,
-    "note": "Loan of up to USD 1.25 million approved for financing the acquisition of CPD Singapore"
+    "note": "Loan of up to USD 1.25 million approved for financing the acquisition of CPD Singapore."
    },
    {
     "lender_or_type": "RBL Bank Limited",
     "amount_cr": 5.0,
-    "note": "Modification of charge ID 100157197 on 23/01/2026 for amount 5,00,00,000"
+    "note": "Modification of charge (Charge ID 100157197) on 23/01/2026 for amount Rs 5,00,00,000."
    },
    {
     "lender_or_type": "RBL Bank Limited",
     "amount_cr": 5.28,
-    "note": "Satisfaction of charge ID 100387765 on 11/11/2020 for amount 5,28,00,000"
+    "note": "Satisfaction of charge (Charge ID 100387765) on 11/11/2020 for amount Rs 5,28,00,000."
    },
    {
     "lender_or_type": "Export-Import Bank of India",
     "amount_cr": 11.375,
-    "note": "Creation of charge ID 101218909 on 13/01/2026 for amount 11,37,50,000"
+    "note": "Creation of charge (Charge ID 101218909) on 13/01/2026 for amount Rs 11,37,50,000."
    },
    {
     "lender_or_type": "Banks (working capital)",
     "amount_cr": 52.093,
-    "note": "Working capital limit sanctioned in excess of Rs 5 crores secured by current assets; inventories Rs 520.93 million per quarterly return"
+    "note": "Working capital limit sanctioned in excess of Rs 5 crores secured by current assets; quarterly returns filed with banks in agreement with books of account"
    },
    {
     "lender_or_type": "HDFC Bank",
@@ -914,133 +924,138 @@
    },
    {
     "lender_or_type": "TATA Capital Limited",
-    "amount_cr": 0.0,
-    "note": "Term loan fully repaid during the year; was secured by pledge of 50% unlisted shares of Chhaya Prakashani Limited, 2nd pari passu charge on current and fixed movable assets, personal guarantees of directors"
+    "amount_cr": 0,
+    "note": "Term loan fully repaid during the year. Was secured by pledge of 50% unlisted shares of Chhaya Prakashani Limited, 2nd pari passu charge on present and future current and fixed movable assets, and personal guarantees of directors. Repayable in 49 equal monthly instalments of \u20b92.04 million from March 2022 at 10.75% p.a."
    },
    {
     "lender_or_type": "ICICI Bank, Yes Bank, Axis Bank, HDFC Bank",
-    "amount_cr": 1.74,
-    "note": "Vehicle loans secured by hypothecation of respective vehicles; repayable in 36-60 equal monthly installments; interest 8.25%-12.00% p.a."
+    "amount_cr": 1.742,
+    "note": "Vehicle loans secured by hypothecation of respective vehicles. Repayable in 36-60 equal monthly instalments of \u20b90.01-0.31 million at 8.25%-12.00% p.a. ICICI Bank loan fully repaid during the year."
    },
    {
-    "lender_or_type": "Mercedes-Benz Financial Services, Kotak Mahindra Prime, Toyota Financial Services",
-    "amount_cr": 0.76,
-    "note": "Vehicle loans secured by hypothecation of respective vehicles; repayable in 36-60 equal monthly installments; interest 6.52%-11.00% p.a."
+    "lender_or_type": "Mercedes-Benz Financial Services India Private Limited, Kotak Mahindra Prime Limited, Toyota Financial Services India Limited",
+    "amount_cr": 0.758,
+    "note": "Vehicle loans secured by hypothecation of respective vehicles. Repayable in 36-60 equal monthly instalments of \u20b90.10-0.20 million at 6.52%-11.00% p.a. Daimler Financial Services loan fully repaid during the year."
    },
    {
     "lender_or_type": "State Bank of India",
-    "amount_cr": 40.51,
-    "note": "Cash credit secured by first pari passu charge on current assets and movable PPE, personal guarantees of directors; interest 9.45%-10.20% p.a."
+    "amount_cr": null,
+    "note": "Cash credit secured by first pari passu charge on entire existing and future current assets and movable PPE (excluding specifically charged assets), personal guarantees of directors. Interest rate 9.45%-10.20% p.a."
    },
    {
     "lender_or_type": "RBL Bank",
-    "amount_cr": 0.0,
-    "note": "Cash credit/dropline overdraft secured by subservient charge on current assets and movable PPE, charge on immovable property at Sahibabad, personal guarantees; interest 9.75% p.a."
+    "amount_cr": null,
+    "note": "Cash credit/dropline overdraft secured by subservient charge on entire existing and future current assets and movable PPE, charge on immovable property at plot no. 40/2 A, site no. IV, UPSIDC industrial estate, Sahibabad, and personal guarantees of directors. Interest rate 9.75% p.a."
    },
    {
     "lender_or_type": "Indian Bank",
-    "amount_cr": 0.0,
-    "note": "Cash credit secured by first pari passu charge on current and fixed assets, personal guarantees; interest 7.45%-8.45% p.a."
+    "amount_cr": null,
+    "note": "Cash credit secured by first pari passu charge with HDFC Bank, Yes Bank, and SBI on entire existing and future current assets and fixed assets (excluding specifically charged assets), personal guarantees of directors. Interest rate 7.45%-8.45% p.a."
    },
    {
     "lender_or_type": "Yes Bank",
-    "amount_cr": 0.0,
-    "note": "Cash credit secured by first pari passu charge on current and fixed assets, personal guarantees; interest 7.90%-8.65% p.a."
+    "amount_cr": null,
+    "note": "Cash credit secured by first pari passu charge with HDFC Bank, Indian Bank, and SBI on entire existing and future current assets and fixed assets (excluding specifically charged assets), personal guarantees of directors. Interest rate 7.90%-8.65% p.a."
    },
    {
     "lender_or_type": "HDFC Bank, State Bank of India, Yes Bank",
-    "amount_cr": 10.0,
-    "note": "Working capital demand loans secured by first pari passu charge on current assets and movable fixed assets, personal guarantees; interest 7.00%-9.06% p.a."
+    "amount_cr": 1.0,
+    "note": "Working capital demand loans secured by first pari passu charge on entire existing and future current assets and movable fixed assets (excluding specifically charged assets) and personal guarantees of directors. For Yes Bank, secured by first pari passu charge by way of hypothecation on current assets and movable fixed assets (excluding exclusively charged assets). Interest rate 7.00%-9.06% p.a."
    },
    {
-    "lender_or_type": "HDFC Bank",
-    "amount_cr": 2.0,
-    "note": "Working capital limit"
+    "lender_or_type": "Variable rate borrowings",
+    "amount_cr": 50.513,
+    "note": "As at 31 March 2026"
    },
    {
-    "lender_or_type": "State Bank of India",
-    "amount_cr": 4.0,
-    "note": "Working capital limit"
+    "lender_or_type": "Fixed rate borrowing",
+    "amount_cr": 2.5,
+    "note": "As at 31 March 2026"
    },
    {
-    "lender_or_type": "Indian Bank",
-    "amount_cr": 2.0,
-    "note": "Working capital limit"
+    "lender_or_type": "Total borrowings",
+    "amount_cr": 53.013,
+    "note": "As at 31 March 2026"
    },
    {
-    "lender_or_type": "RBL Bank",
-    "amount_cr": 2.0,
-    "note": "Working capital limit"
+    "lender_or_type": "Borrowings (excluding current maturities of non-current borrowings and excluding interest) - On demand",
+    "amount_cr": 50.513,
+    "note": "As at 31 March 2026"
    },
    {
-    "lender_or_type": "Yes Bank",
-    "amount_cr": 2.0,
-    "note": "Working capital limit"
+    "lender_or_type": "Borrowings (current maturities of non-current borrowings excluding interest) - Less than 1 year",
+    "amount_cr": 0.638,
+    "note": "As at 31 March 2026"
    },
    {
-    "lender_or_type": "On demand borrowings",
-    "amount_cr": 5.0513,
-    "note": "Excluding current maturities of non-current borrowings and interest"
+    "lender_or_type": "Borrowings (excluding interest) - More than 1 year",
+    "amount_cr": 1.862,
+    "note": "As at 31 March 2026"
    },
    {
-    "lender_or_type": "Current maturities of non-current borrowings",
-    "amount_cr": 0.0638,
-    "note": "Less than 1 year"
+    "lender_or_type": "Working capital demand loans and cash credit (undrawn facilities)",
+    "amount_cr": 64.48,
+    "note": "As at 31 March 2026"
    },
    {
-    "lender_or_type": "Non-current borrowings",
-    "amount_cr": 0.1862,
-    "note": "More than 1 year"
+    "lender_or_type": "Non-fund based (undrawn facilities)",
+    "amount_cr": 2.557,
+    "note": "As at 31 March 2026"
    },
    {
     "lender_or_type": "Non-current borrowings (including current maturities)",
     "amount_cr": 2.4942,
-    "note": "As at 31 March 2026, in Rs million: 249.42"
+    "note": "As at 31 March 2026, in millions"
    },
    {
     "lender_or_type": "Current borrowings (excluding current maturities)",
     "amount_cr": 6.3422,
-    "note": "As at 31 March 2026, in Rs million: 634.22"
+    "note": "As at 31 March 2026, in millions"
    },
    {
     "lender_or_type": "Lease liabilities",
     "amount_cr": 4.7699,
-    "note": "As at 31 March 2026, in Rs million: 476.99"
+    "note": "As at 31 March 2026, in millions"
    },
    {
-    "lender_or_type": "Indian rupee loan from banks (secured)",
+    "lender_or_type": "Term loans - Indian rupee loan from banks (secured)",
     "amount_cr": 9.651,
-    "note": "Term loan from Deutsche Bank in Vikas Publishing House Private Limited, secured by equitable mortgage on industrial property at Sahibabad, repayable in 60 equated monthly instalments of \u20b9 3.15 millions from April 2024, interest 9.50% p.a."
+    "note": "Includes Deutsche Bank mortgage loan in Vikas Publishing House Private Limited secured by equitable mortgage on industrial property at Sahibabad; interest 9.50% p.a.; repayable in 60 equated monthly instalments of \u20b9 3.15 millions from April 2024"
    },
    {
-    "lender_or_type": "Foreign currency loan from banks (secured)",
+    "lender_or_type": "Term loans - Indian rupee loan from others (secured)",
+    "amount_cr": 0.0,
+    "note": "Tata Capital Limited loan fully repaid during the year; was secured by pledge of 50% unlisted shares of Chhaya Prakashani Limited, 2nd pari passu charge on current and fixed movable assets, personal guarantee of directors"
+   },
+   {
+    "lender_or_type": "Term loans - Foreign currency loan from banks (secured)",
     "amount_cr": 9.9,
-    "note": "Term loan from EXIM Bank in New Saraswati House (India) Private Limited for acquisition of CPD Singapore Education Services PTE Ltd, secured by first pari-passu charge on current and movable fixed assets, corporate guarantee by Holding Company, personal guarantee of directors, repayable in 24 quarterly instalments of USD 43,650 from April 2026, interest 7.17% p.a."
+    "note": "EXIM Bank loan in New Saraswati House (India) Private Limited for acquisition of CPD Singapore Education Services PTE Ltd; secured by first pari-passu charge on current assets, movable fixed assets, corporate guarantee by Holding Company, undertaking for non-disposal of shareholding, personal guarantee of directors; repayable in 24 quarterly instalments of USD 43,650 from April 2026; interest 7.17% p.a."
    },
    {
-    "lender_or_type": "Indian rupee loan from banks (secured) - Vehicle loans",
+    "lender_or_type": "Vehicle loans - Indian rupee loan from bank (secured)",
     "amount_cr": 3.5,
-    "note": "Vehicle loans from ICICI Bank, Yes Bank, Axis Bank, HDFC Bank in Holding Company and Yes Bank in Vikas Publishing House, secured by hypothecation of respective vehicles, repayable in 36-60 equal monthly instalments, interest 8.25%-12.00% p.a."
+    "note": "Vehicle loans from ICICI Bank, Yes Bank, Axis Bank, HDFC Bank in Holding Company and Yes Bank in Vikas Publishing House; secured by hypothecation of respective vehicles; interest 8.25%-12.00% (Holding) and 8.80% (Vikas); repayable in 36-60 equal monthly instalments"
    },
    {
-    "lender_or_type": "Indian rupee loan from others (secured) - Vehicle loans",
+    "lender_or_type": "Vehicle loans - Indian rupee loan from others (secured)",
     "amount_cr": 1.891,
-    "note": "Vehicle loans from Mercedes-Benz Financial Services, Kotak Mahindra Prime, Toyota Financial Services in Holding Company; Mercedes-Benz and BMW Financial Services in New Saraswati House; Mercedes-Benz in Vikas Publishing House, secured by hypothecation of respective vehicles, repayable in 36-60 equal monthly instalments, interest 6.52%-11.00% p.a."
+    "note": "Vehicle loans from Mercedes-Benz Financial Services, Kotak Mahindra Prime, Toyota Financial Services in Holding Company; Mercedes-Benz in New Saraswati House; Mercedes-Benz and BMW in Vikas Publishing House; secured by hypothecation of respective vehicles; interest 6.52%-11.00%; repayable in 36-60 equal monthly instalments"
    },
    {
     "lender_or_type": "Cash credit from banks (secured)",
     "amount_cr": 53.422,
-    "note": "Multiple cash credit facilities from SBI, HDFC, Yes Bank, Indian Bank, RBL Bank across Holding Company and subsidiaries, secured by pari passu charge on current and movable fixed assets, personal guarantees of directors, corporate guarantees, interest rates 7.45%-10.20% p.a."
+    "note": "Multiple banks: SBI, HDFC, Yes Bank, Indian Bank, RBL Bank across Holding Company, New Saraswati House, Vikas Publishing House, Shri Shyamlal Printing Press; secured by pari passu charges on current assets, movable fixed assets, corporate/personal guarantees; interest rates 7.45%-10.20%"
    },
    {
     "lender_or_type": "Indian rupee working capital demand loan from banks (secured)",
     "amount_cr": 10.0,
-    "note": "Working capital demand loans from HDFC Bank, SBI, Yes Bank in Holding Company, secured by first pari passu charge on current assets and movable fixed assets, personal guarantees of directors, interest 7.00%-9.06% p.a."
+    "note": "From HDFC Bank, SBI, Yes Bank in Holding Company; secured by first pari passu charge on current assets and movable fixed assets, personal guarantees; interest 7.00%-9.06% p.a."
    },
    {
     "lender_or_type": "Current maturities of non-current borrowings",
     "amount_cr": 6.305,
-    "note": ""
+    "note": "Includes term loans and vehicle loans current portions"
    },
    {
     "lender_or_type": "Variable rate borrowings",
@@ -1073,43 +1088,56 @@
     "note": "As at 31 March 2026"
    },
    {
-    "lender_or_type": "Lease liabilities - Less than 1 year",
-    "amount_cr": 11.211,
+    "lender_or_type": "Working capital demand loans and cash credit (undrawn)",
+    "amount_cr": 124.578,
     "note": "As at 31 March 2026"
    },
    {
-    "lender_or_type": "Lease liabilities - More than 1 year",
-    "amount_cr": 36.488,
+    "lender_or_type": "Non-fund based (undrawn)",
+    "amount_cr": 2.557,
     "note": "As at 31 March 2026"
    }
   ],
   "auditor": {
    "name": "Walker Chandiok & Co LLP, Chartered Accountants (Firm Registration No: 001076N/N500013)",
-   "opinion": "There is no qualification / reservation or adverse remark in the Audit report.",
+   "opinion": "No qualification / reservation or adverse remark in the Audit report.",
    "qualifications_or_emphasis": [
     "We have not verified the correctness and appropriateness of financial records and Books of Accounts of the Company.",
-    "The Secretarial Audit report is neither an assurance as to future viability of the Company nor of the efficacy or effectiveness with which the management has conducted the affairs of the Company.",
-    "Audit trail feature not enabled at database level for accounting software to log direct data changes (Rule 11(g) qualification)",
-    "Interim dividend declared during FY 2025-26 not paid as of audit report date",
-    "During the current year, the audit trail (edit logs) feature for any direct changes made at the database level was not enabled for the accounting software used for maintenance of books of account. However, the audit trail (edit log) at the application level for the accounting software were operating for all relevant transactions recorded in the software.",
-    "Qualification relating to maintenance of accounts and other matters connected therewith as stated in paragraph 18(b) and 18(h)(vi) regarding reporting under Rule 11(g) of Companies (Audit and Auditors) Rules, 2014.",
-    "Audit trail feature not enabled at database level for accounting software for Holding Company and four subsidiaries.",
-    "The Group has used certain accounting software for maintaining its books of account. During the current year, the audit trail (edit logs) feature for any direct changes made at the database level was not enabled for the an accounting software SAP used for maintenance of books of account of the Holding Company and its four subsidiaries. However, the audit trail (edit log) at the application level for such the accounting software were operating for all relevant transactions recorded in the software."
+    "The compliance of the provisions of Corporate and other applicable laws, rules, regulations, standards is the responsibility of management. Our examination was limited to the verification of procedures on test basis.",
+    "The Secretarial Audit report is neither an assurance as to future viability of the Company nor of the efficacy or effectiveness with which the management has conducted the affairs of the company.",
+    "Audit trail feature not enabled at database level for accounting software to log direct data changes (though audit trail operated throughout year for relevant transactions and preserved per statutory requirements)",
+    "The Company has not provided any security or granted advances in the nature of loans to companies, firms, limited liability partnerships or any other parties during the year.",
+    "The Company has not made investments in, provided guarantee and has not granted any loans to firms, limited liability partnerships or any other parties during the year.",
+    "The Company has not defaulted in repayment of its loans or borrowings or in the payment of interest thereon to any lender.",
+    "The Company has not been declared a willful defaulter by any bank or financial institution or government or any government authority.",
+    "The Company has not raised any money by way of initial public offer or further public offer (including debt instruments), during the year.",
+    "The Company has not made any preferential allotment or private placement of shares or (fully, partially or optionally) convertible debentures during the year.",
+    "The Company has not entered into any non-cash transactions with its directors or persons connected with its directors.",
+    "The Company is not a Nidhi Company and the Nidhi Rules, 2014 are not applicable to it.",
+    "The Company has not incurred any cash losses in the current financial year as well as the immediately preceding financial year.",
+    "There has been no resignation of the statutory auditors during the year.",
+    "The Company does not have any unspent amounts towards Corporate Social Responsibility in respect of any ongoing or other than ongoing project as at the end of the financial year.",
+    "During the current year, the audit trail (edit logs) feature for any direct changes made at the database level was not enabled for the accounting software used for maintenance of books of account. However, the audit trail (edit log) at the application level for the accounting software were operating for all relevant transactions recorded in the software. Furthermore, the audit trail has been preserved by the Company as per the statutory requirements for record retention.",
+    "Qualification relating to maintenance of accounts and other matters connected therewith as stated in paragraph 18(b) and 18(h)(vi)",
+    "Audit trail feature not enabled at database level for accounting software for Holding Company and four subsidiaries",
+    "During the current year, the audit trail (edit logs) feature for any direct changes made at the database level was not enabled for the accounting software SAP used for maintenance of books of account of the Holding Company and its four subsidiaries. However, the audit trail (edit log) at the application level for such the accounting software were operating for all relevant transactions recorded in the software."
    ],
    "key_audit_matters": [
     "Assessment of realisability of investments made in subsidiaries (aggregate Rs 5,761.78 million as at 31 March 2026)",
-    "Estimation of sales returns and discounts (provisions: sales returns Rs 439.50 million, discounts Rs 550.20 million)",
+    "Estimation of sales returns and discounts (provisions: Rs 439.50 million for sales returns, Rs 550.20 million for discounts)",
     "Deferred tax assets recognition (net DTA Rs 375.90 million including MAT credit and unabsorbed losses)",
-    "Estimation of sales returns and discounts: provisions for sales returns and discounts amounting to \u20b9 1,580.07 million and \u20b9 2,089.01 million respectively",
-    "Deferred tax assets: recognized deferred tax assets (net) amounting to \u20b9 717.37 million",
-    "Impairment of goodwill: goodwill of \u20b9 3,359.48 million representing significant composition of total Group assets",
-    "Annual impairment testing of CGUs involving highly judgmental assumptions on revenue growth, operating margin, discount rate, and terminal growth rates."
+    "Estimation of sales returns and discounts: The Group is involved in publishing and distribution of educational books. Due to the nature of business, the Group offers an option to the customers to return unsold inventory. Significant amount of sales returns are received in the year subsequent to the year when books are sold. Discount comprises of turnover, cash and other discount. Provision for such sales returns and discounts are estimated, deducted from revenue and accounts receivables. During the current year, the Group has made provisions for sales returns and discounts amounting to \u20b9 1,580.07 million and \u20b9 2,089.01 million respectively.",
+    "Deferred tax assets: As on 31 March 2026, the Group has recognized deferred tax assets (net) amounting to \u20b9 717.37 million. The recognition of deferred tax assets relies on the significant application of judgement by the management in respect of assessing the probability and sufficiency of future taxable profits and future reversals of existing taxable temporary differences.",
+    "Impairment of goodwill: The Group's balance sheet includes \u20b9 3,359.48 million of goodwill, representing significant composition of total Group assets. In accordance with Ind AS-36 \"Impairment of assets\", goodwill is allocated to Cash Generating Units (CGUs) which are tested annually for impairment using discounted cash-flow approach of each CGU's wherein recoverable value is compared to the carrying value of the assets.",
+    "Annual impairment testing of CGUs including sensitivity testing of key assumptions (revenue growth, operating margin, discount rate)"
    ]
   },
   "governance": {
    "director_changes": [
     "Ms. Savita Gupta (DIN:00053988) will retire by rotation at the ensuing AGM and being eligible offers herself for re-appointment.",
-    "The Board recommended her re-appointment and the same is included in the notice of the ensuing AGM.",
+    "M/s. Walker Chandiok & Co LLP recommended for re-appointment as Statutory Auditor for another term of five years (55th AGM to 60th AGM).",
+    "M/s. Ernst & Young LLP appointed as Internal Auditors effective July 01, 2025 for one year.",
+    "Mr. R.S. Bhatia appointed as Secretarial Auditor for 5 years from FY2025-26 to FY2029-30.",
     "Mr. Sharad Talwar appointed as Non-Executive Independent Director w.e.f. September 25, 2025",
     "Appointment of Mr. Sharad Talwar (DIN: 02728042) as an Independent Director of the Company (AGM 2024-25)",
     "Re-appointment of Mr. Himanshu Gupta (DIN: 00054015) as a Managing Director of the Company (AGM 2023-24)",
@@ -1119,12 +1147,12 @@
     "Approval of S Chand \u2013 Employees Stock Option Plan 2023 (AGM 2022-23)",
     "Extension of S Chand - Employees Stock Option Plan 2023 to the employees of Company's Associate Company(ies), Group Company(ies), Subsidiary Company(ies) and holding company [present or future] (AGM 2022-23)",
     "Mr. Sharad Talwar appointed as Non-Executive, Independent Director with effect from 25.09.2025",
-    "Mr. Aaryan Gupta and Mrs. Supriya Jhunjhnuwala were appointed as Additional Non-executive Non-Independent Directors on the Board of Chhaya Prakashani Limited with effect from February 11, 2026",
+    "Mr. Aaryan Gupta and Mrs. Supriya Jhunjhnuwala appointed as Additional Non-executive Non-Independent Directors on the Board of Chhaya Prakashani Limited with effect from February 11, 2026",
     "Mr. Akhil Garg, who was appointed as the Company Secretary of the Company on May 20, 2025, resigned from his position with effect from October 10, 2025. Subsequently, Ms. Krashmee Bhartiya was appointed as the Company Secretary of the Company with effect from February 10, 2026, in order to fill the vacancy arising from such resignation.",
     "Re-appointment of Ms. Savita Gupta (DIN: 00053988), who retires by rotation and being eligible, offers herself for re-appointment, as director liable to retire by rotation.",
     "Listed entities from which the person has resigned in the past three years: Nil"
    ],
-   "auditor_change": "M/s. Walker Chandiok & Co LLP recommended for re-appointment for another term of five years from conclusion of 55th AGM until conclusion of 60th AGM to be held in financial year 2030-2031.",
+   "auditor_change": "Statutory Auditor M/s. Walker Chandiok & Co LLP completing tenure at 55th AGM; Board recommended re-appointment for another 5-year term.",
    "top_shareholders": [
     {
      "name": "Mr. Himanshu Gupta",
@@ -1159,16 +1187,12 @@
      "pct": 3.45
     },
     {
-     "name": "Ms. Ankita Gupta",
+     "name": "Mrs. Ankita Gupta",
      "pct": 2.59
     },
     {
      "name": "Mr. Gaurav Kumar Jhunjhnuwala",
      "pct": 0.17
-    },
-    {
-     "name": "Mrs. Ankita Gupta",
-     "pct": 2.59
     }
    ],
    "promoter_holding_pct": 46.99
@@ -1302,11 +1326,11 @@
     },
     {
      "name": "Mr. Akhil Garg",
-     "role": "Company Secretary (resigned effective October 10, 2025)"
+     "role": "Company Secretary (resigned w.e.f. October 10, 2025)"
     },
     {
      "name": "Ms. Krashmee Bhartiya",
-     "role": "Company Secretary (appointed effective February 10, 2026)"
+     "role": "Company Secretary (appointed w.e.f. February 10, 2026)"
     },
     {
      "name": "Dinesh Kumar Jhunjhnuwala",
@@ -1327,6 +1351,14 @@
     {
      "name": "Mr. Dinesh Kumar Jhunjhnuwala",
      "role": "Director"
+    },
+    {
+     "name": "Ms. Savita Gupta",
+     "role": "Non-Executive Director"
+    },
+    {
+     "name": "Mr. Gaurav Kumar Jhunjhnuwala",
+     "role": "Non-Executive Director"
     },
     {
      "name": "Mrs. Savita Gupta",
@@ -1351,59 +1383,59 @@
    "Operating cash flows of Rs 747 million",
    "Interim dividend of Rs 4/share for FY 2025-26",
    "Mylestone curriculum adopted by 650+ schools",
-   "ZEN curriculum adopted by 500+ schools",
+   "ZEN curriculum expanded to 500+ schools",
    "Content licensing revenue grew >60% to Rs 318 million",
-   "TestCoach platform with 1 Lakh+ downloads",
-   "S Chand Academy YouTube channel: 365k+ subscribers, 30 million+ views",
-   "SmartK reaching 400+ schools",
-   "Solid Steps curriculum available in Hindi, Kannada, Telugu, Malayalam",
+   "55th AGM scheduled for September 23, 2026 at 3:00 PM via video conferencing",
+   "Cut-off date for e-voting: September 16, 2026",
+   "Remote e-voting period: September 19, 2026 (9:00 AM) to September 22, 2026 (5:00 PM)",
+   "Scrutinizer for e-voting: Mr. R.S. Bhatia, Company Secretary in Practice",
    "Strategic partnerships with Allied (ICSE Books), Penguin (English Readers), Jump Maths, Discovery, Money Prep (Financial Literacy), Speedlabs (JEE/NEET Foundation)",
    "Marketing initiatives: Mathematics Summit 2025, Hindi Diwas, Singapore EduVisit, Vietnam Channel Partner Product Briefing, World Book Fair participation, Printing Press Visits",
-   "Planned FY 2026-27 marketing: Channel Partner Briefing Thailand, EduVisit Singapore, Hindi Diwas Madhuban, Bhasha Mela, Saraswati Shikshak Samman, Mathematics Summit, Knowledge Quest, Teachers' Conclave, World Book Fair 2026, Printing Press Visits",
-   "Interim Dividend of Rs 4/- per share declared by Board on May 22, 2026 for FY2025-26, proposed to be made final dividend at ensuing AGM.",
-   "Paid-up equity share capital increased marginally from Rs 17.62 Cr to Rs 17.63 Cr due to allotment of 22,560 equity shares under ESOP schemes.",
-   "Year-end inventories higher at Rs 615.02 million vs Rs 570.04 million previous year due to NCF roll out.",
-   "Year-end receivables at Rs 1,702.50 million vs Rs 1,347.38 million previous year; slowness in collections during Q4 in certain regions and impact of war in Middle East.",
-   "Company has adequate liquidity of Rs 473.36 million vs Rs 426.65 million last year in form of Cash and Bank Balances, Deposits and Current Investments.",
-   "CSR spend of Rs 32,81,071 during FY2025-26 through Abhinandan Jan Kalyan Society (Rs 15,00,000 for healthcare) and Shyam Lal Charitable Trust (Rs 17,81,071 for education).",
-   "Foreign Exchange earnings: Rs 95.84 million; Foreign Exchange outgo: Rs 24.42 million.",
-   "Internal Auditor: M/s. Ernst & Young LLP appointed from July 1, 2025 for one year; M/s. Haribhakti & Co. LLP was previous Internal Auditor for April-June 2025.",
-   "Secretarial Auditor: Mr. R.S. Bhatia appointed for 5 years from FY2025-26 to 2029-30. No qualification/reservation/adverse remark in Secretarial Audit report.",
-   "Board met 7 times during FY2025-26.",
-   "Risk Management Committee, Audit Committee, CSR Committee, Nomination and Remuneration Committee details in Corporate Governance Report.",
-   "Vigil Mechanism/Whistle Blower Policy in place.",
-   "Compliance with POSH Act and Maternity Benefit Act.",
-   "ESOP Schemes 2012, 2018, 2023 implemented in accordance with SBEB Regulations.",
+   "Planned FY 2026-27 marketing: Channel Partner Briefing (Thailand), EduVisit 2026 (Singapore), Hindi Diwas (Madhuban), Bhasha Mela, Saraswati Shikshak Samman, Mathematics Summit, Knowledge Quest, Teachers' Conclave, World Book Fair 2026, Printing Press Visits",
+   "Interim Dividend of Rs 4/- per share declared on May 22, 2026 for FY2025-26; proposed as final dividend.",
+   "Paid-up equity share capital increased marginally to Rs 17.63 Cr (3,52,72,192 equity shares of Rs 5 each) due to allotment of 22,560 shares under ESOP schemes.",
+   "CSR spend of Rs 32,81,071 in FY2025-26 through Abhinandan Jan Kalyan Society (healthcare) and Shyam Lal Charitable Trust (education).",
+   "Foreign Exchange earnings: Rs 95.84 million; Foreign Exchange outgo: Rs 24.42 million in FY2025-26.",
+   "Inventories higher at Rs 615.02 million vs Rs 570.04 million previous year due to NCF rollout.",
+   "Year-end receivables at Rs 1,702.50 million vs Rs 1,347.38 million previous year; slowness in collections in Q4 due to certain regions and Middle East war impact.",
+   "Adequate liquidity of Rs 473.36 million vs Rs 426.65 million last year in form of Cash and Bank Balances, Deposits and Current Investments.",
+   "No deposits accepted or renewed during the year under Section 73 of the Act.",
+   "Company has complied with Secretarial Standards.",
+   "Vigil Mechanism / Whistle Blower Policy in place.",
+   "Internal Financial Controls considered sound and operating effectively.",
+   "Risk Management Policy and Committee in place.",
+   "POSH Policy and Internal Complaints Committee constituted.",
+   "Maternity Benefit Act compliance ensured with up to 26 weeks leave and other benefits.",
+   "ESOP Schemes (2012, 2018, 2023) implemented in accordance with SBEB Regulations.",
+   "Managerial Remuneration: Himanshu Gupta - Rs 27.48 million; Dinesh Kumar Jhunjhnuwala - Rs 20.26 million in FY2025-26.",
+   "Unpaid/unclaimed dividends and 779 equity shares of 36 shareholders transferred to IEPF on December 10, 2025. Total 3,102 equity shares transferred to IEPF as on March 31, 2026.",
+   "Mr. Jagdeep Singh appointed as Nodal Officer per IEPF Rules.",
+   "Annual Return for FY2025-26 to be available at www.schandgroup.com/investors/#annual-report.",
+   "Consolidated Financial Statements prepared per Companies Act, Ind AS, and Listing Regulations.",
+   "AOC-1 statement of subsidiaries enclosed as Annexure-A.",
+   "Secretarial Audit Report annexed as Annexure-B.",
+   "Employee remuneration details annexed as Annexure-C and Annexure-D.",
+   "ESOP disclosures annexed as Annexure-E.",
+   "Annual Report on CSR annexed as Annexure-F.",
+   "Corporate Governance Report annexed as Annexure-G.",
    "CSR obligation for FY 2025-26: Rs 32,81,071; fully spent.",
-   "ESOP schemes: 2012 (367,928 options), 2018 (190,000 options), 2023 (300,000 options).",
-   "During FY 2025-26, 22,560 options exercised; 30,086 options outstanding at year-end.",
-   "No one-time settlement of loans with banks or financial institutions during the year.",
-   "Secretarial Audit conducted by Rupinder Singh Bhatia, Practicing Company Secretary.",
-   "Board composition as on March 31, 2026: 8 Directors (1 Managing Director, 1 Whole-time Director, 4 Independent Directors, 2 Non-Executive Non-Independent Directors).",
+   "ESOP schemes: 2012 (367,928 options), 2018 (190,000 options), 2023 (300,000 options); face value Rs 5 each.",
+   "During FY 2025-26, 22,560 options exercised at weighted average exercise price Rs 106.12; money realized Rs 23,94,010.",
+   "No options granted during FY 2025-26.",
+   "Secretarial Audit confirms compliance with Companies Act, SEBI regulations, and industry-specific laws.",
+   "Board comprises 8 directors: 1 Managing Director, 1 Whole-time Director, 4 Independent Directors, 2 Non-Executive Non-Independent Directors (including 2 women directors).",
+   "Company has not entered any One-Time Settlement of loans with Banks or Financial Institutions during the year.",
    "Board Meetings held 7 times during FY 2025-26 on May 23, 2025, June 30, 2025, July 21, 2025, August 08, 2025, November 11, 2025, January 07, 2026 and February 12, 2026",
    "Independent Directors meet once in a financial year without the presence of non-independent directors and management",
-   "Performance evaluation of Independent Directors carried out by entire Board excluding the Director being evaluated",
-   "Familiarisation programme for Independent Directors available at www.schandgroup.com/investors/#board-committees",
+   "Company has a familiarisation programme for Independent Directors available at www.schandgroup.com/investors/#board-committees",
    "Audit Committee met 7 times during FY 2025-26",
    "Nomination and Remuneration Committee met 1 time during FY 2025-26 on August 08, 2025",
    "Stakeholders Relationship Committee met 1 time during FY 2025-26 on February 12, 2026",
    "Corporate Social Responsibility Committee met 1 time during FY 2025-26 on February 12, 2026",
    "Risk Management Committee met 2 times during FY 2025-26 on June 26, 2025 and December 19, 2025",
-   "Investor grievances: 0 complaints received, 0 resolved, 0 pending during FY 2025-26",
-   "Last 3 AGMs conducted through Video Conferencing (VC)/Other Audio-Visual Means (OAVM)",
-   "No resolution passed through postal ballot during FY 2025-26",
-   "Financial results published in 'The Financial Express' and 'Jansatta'",
+   "No investor complaints received during FY 2025-26",
    "55th AGM scheduled for September 23, 2026 at 03:00 P.M. through video conferencing",
-   "Financial year: April 01 to March 31",
-   "Interim Dividend of Rs 4/- per equity share declared on May 22, 2026, paid on June 12, 2026",
-   "Listing Fees for FY 2025-26 paid",
-   "Secretarial Audit Report of material unlisted subsidiaries attached as Annexure H",
-   "Presentations to institutional investors/analysts hosted on company website and submitted to stock exchanges",
-   "Company email for investor grievances: investors@schandgroup.com",
-   "Compliance and nodal Officer: Mr. Jagdeep Singh, Company Secretary",
-   "Interim dividend treated as final dividend for financial year 2025-26, no further dividend proposed.",
-   "Securities not suspended from trading.",
-   "All equity shares held in dematerialized mode; no transfer/transmission requests received during FY 2025-26."
+   "Financial year follows April 01 to March 31"
   ],
   "orders_or_contracts": [
    {
@@ -1415,11 +1447,11 @@
     "value_cr": null
    },
    {
-    "statement": "The Board of Directors in their meeting held on January 07, 2026, has approved availing a loan of up to USD 1.25 million from Export-Import Bank of India (\"EXIM Bank\") for financing the acquisition of CPD Singapore.",
+    "statement": "The Board of Directors in their meeting held on February 10, 2026, has approved making an investment of up to SGD 100,000 in one or more tranches in CPD Singapore for subscribing 2,50,000 equity shares on fully diluted basis.",
     "value_cr": null
    },
    {
-    "statement": "The Board of Directors in their meeting held on February 10, 2026, has approved making an investment of up to SGD 100,000 in one or more tranches in CPD Singapore for subscribing 2,50,000 equity shares on fully diluted basis.",
+    "statement": "The Board of Directors in their meeting held on January 07, 2026, has approved availing a loan of up to USD 1.25 million from Export-Import Bank of India (\"EXIM Bank\") for financing the acquisition of CPD Singapore.",
     "value_cr": null
    },
    {
@@ -1433,28 +1465,28 @@
   ],
   "related_party": [
    {
-    "party": "Not specified in detail",
+    "party": "Not specified",
     "nature": "All related party transactions were in ordinary course of business and on arm's length basis. No material related party transactions were entered during the financial year.",
     "amount_cr": null
    },
    {
-    "party": "Safari Digital Education Initiatives Private Limited - Subsidiary of the Company",
-    "nature": "Loans/advances",
+    "party": "Safari Digital Education Initiatives Private Limited",
+    "nature": "Loan/advances to subsidiary",
     "amount_cr": 1.6696
    },
    {
     "party": "Edutor Technologies Initiatives Private Limited",
-    "nature": "Loans/advances",
+    "nature": "Loan/advances to subsidiary",
     "amount_cr": 0.1933
    },
    {
-    "party": "S. Chand Edutech Private Limited - Subsidiary of the Company",
-    "nature": "Loans/advances",
+    "party": "S. Chand Edutech Private Limited",
+    "nature": "Loan/advances to subsidiary",
     "amount_cr": 0.5073
    },
    {
-    "party": "Convergia Digital Education Private Limited - Wholly Owned Subsidiary of the Company",
-    "nature": "Loans/advances",
+    "party": "Convergia Digital Education Private Limited",
+    "nature": "Loan/advances to subsidiary",
     "amount_cr": 0.2
    },
    {
@@ -1465,42 +1497,112 @@
    {
     "party": "Safari Digital Education Initiatives Private Limited",
     "nature": "Loan given",
-    "amount_cr": 16.7
+    "amount_cr": 16.696
    },
    {
     "party": "Convergia Digital Education Private Limited",
     "nature": "Loan given",
-    "amount_cr": 2.37
+    "amount_cr": 2.369
    },
    {
-    "party": "S. Chand Edutech Private Limited",
+    "party": "S Chand Edutech Private Limited",
     "nature": "Loan given",
-    "amount_cr": 5.07
+    "amount_cr": 5.072
    },
    {
     "party": "Edutor Technologies India Private Limited",
     "nature": "Loan given",
-    "amount_cr": 1.93
+    "amount_cr": 1.934
    },
    {
-    "party": "Wholly-owned subsidiaries",
-    "nature": "Receivable against sale of CCDs",
-    "amount_cr": 45.81
+    "party": "Wholly-owned subsidiary companies",
+    "nature": "Receivable against sale of 7,016 CCDs (Series 1) of \u20b9100,000 each in Convergia Digital Education Private Limited",
+    "amount_cr": 45.807
    },
    {
-    "party": "Mr. Himanshu Gupta",
-    "nature": "Personal guarantee for borrowings",
+    "party": "Chhaya Prakashani Limited",
+    "nature": "Subsidiary Company",
     "amount_cr": null
    },
    {
-    "party": "Mr. Dinesh Kumar Jhunjhnuwala",
-    "nature": "Personal guarantee for borrowings",
+    "party": "Vikas Publishing House Private Limited",
+    "nature": "Subsidiary Company",
     "amount_cr": null
    },
    {
-    "party": "KMPs",
-    "nature": "Advances to employees",
-    "amount_cr": 0.42
+    "party": "New Saraswati House (India) Private Limited",
+    "nature": "Subsidiary Company",
+    "amount_cr": null
+   },
+   {
+    "party": "Convergia Digital Education Private Limited",
+    "nature": "Subsidiary Company",
+    "amount_cr": null
+   },
+   {
+    "party": "Safari Digital Education Initiatives Private Limited",
+    "nature": "Subsidiary Company",
+    "amount_cr": null
+   },
+   {
+    "party": "S. Chand Edutech Private Limited",
+    "nature": "Subsidiary Company",
+    "amount_cr": null
+   },
+   {
+    "party": "BPI (India) Private Limited",
+    "nature": "Subsidiary Company",
+    "amount_cr": null
+   },
+   {
+    "party": "Edutor Technologies India Private Limited",
+    "nature": "Subsidiary Company",
+    "amount_cr": null
+   },
+   {
+    "party": "Shri Shyamlal Printing Press Private Limited",
+    "nature": "Subsidiary Company",
+    "amount_cr": null
+   },
+   {
+    "party": "S Chand Properties Private Limited",
+    "nature": "Enterprises over which Key Management personnel or their relatives exercise significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Sky Warehousing Private Limited",
+    "nature": "Enterprises over which Key Management personnel or their relatives exercise significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Hotel Tourist",
+    "nature": "Enterprises over which Key Management personnel or their relatives exercise significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "SC Hotel Tourist Deluxe Private Limited",
+    "nature": "Enterprises over which Key Management personnel or their relatives exercise significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Shaara IT Services Private Limited",
+    "nature": "Enterprises over which Key Management personnel or their relatives exercise significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Shyam Lal Charitable Trust",
+    "nature": "Enterprises over which Key Management personnel or their relatives exercise significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "RKG Hospitalities Private Limited",
+    "nature": "Enterprises over which Key Management personnel or their relatives exercise significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "S Chand Hotels Private Limited",
+    "nature": "Enterprises over which Key Management personnel or their relatives exercise significant influence",
+    "amount_cr": null
    },
    {
     "party": "Trade receivables from related parties",
@@ -1559,7 +1661,7 @@
    },
    {
     "party": "Key Management Personnel",
-    "nature": "Remuneration - Short term employee benefits",
+    "nature": "Remuneration",
     "amount_cr": 0.8018
    },
    {
@@ -1572,19 +1674,32 @@
    "No application was made against the Company under the Insolvency and Bankruptcy Code 2016 during the year and no proceeding is pending against the Company under IBC 2016 as at the end of financial year 2025-26.",
    "There are no significant material orders passed by the regulators / courts / tribunals against the Company which would impact the going concern status of the Company and its future operations.",
    "Pending litigations disclosed in note 53 to standalone financial statements",
-   "Income tax demand of Rs 0.72 million for AY 2015-16 pending at CIT(A)",
-   "Income tax demand of Rs 1.92 million for AY 2018-19 pending at NA",
-   "GST demand of Rs 4.82 million for AY 2017-18 pending at CIT(A)",
-   "Income Tax demand for Assessment Year 2015-16 (disallowance under section 36(1)(va) and section 69C) - pending with CIT(A), amount \u20b9 0.72 million",
-   "Income Tax demand for Assessment Year 2018-19 (lower tax rate application) - pending with CIT(A), amount \u20b9 1.92 million",
-   "GST demand for Financial Year 2017-18 (excess ITC, reversal of ITC, ineligibility of ITC) - appeal filed before Commissioner Appeals, amount \u20b9 4.82 million",
-   "Stamp duty notice under Indian Stamp Act, 1899 for non-payment on transfer of property on amalgamation and demerger (2011-12) - amount \u20b9 27.01 million",
-   "Registration fee demand under section 80A of Registration Act, 1908 - amount \u20b9 0.03 million",
-   "Impact of pending litigations on consolidated financial position disclosed in Note 46 to consolidated financial statements.",
-   "Income tax disputes for Assessment Years 2015-16, 2018-19, 2019-20 across Holding Company, Vikas Publishing House Private Limited, and Chhaya Prakashani Limited",
-   "GST disputes for Financial Years 2017-18, 2019-20, 2016-17 across Holding Company, New Saraswati House (India) Private Limited, Edutor Technologies Private Limited, S. Chand Edutech Private Limited, and Safari Digital Education Initiatives Private Limited",
-   "Stamp duty and registration fee dispute for amalgamation and demerger held in financial year 2011-12",
-   "No proceedings have been initiated or are pending against the Group for holding any benami property under the Benami Transactions (Prohibition) Act, 1988 (45 of 1988) and rules made thereunder."
+   "Income Tax Act, 1961 - Income tax - AY 2015-16 - CIT(A)",
+   "Income Tax Act, 1961 - Income tax - AY 2018-19 - NA",
+   "Goods and Services Tax Act, 2017 - GST - AY 2017-18 - CIT(A)",
+   "Income Tax demand for Assessment Year 2015-16 (disallowance under section 36(1)(va) and section 69C) - matter pending with CIT(A), amount \u20b9 0.72 million",
+   "Income Tax demand for Assessment Year 2018-19 (application of lower tax rate 25% instead of 30%) - matter pending with CIT(A), amount \u20b9 1.92 million",
+   "GST demand for Financial Year 2017-18 (excess ITC in GSTR 3B, reversal of ITC on non-business transaction and exempt supplies, ineligibility of ITC on purchase of electrical items) - appeal filed before Commissioner Appeals, amount \u20b9 4.82 million",
+   "Stamp duty notice under Indian Stamp Act, 1899 for non-payment of stamp duty on transfer of property on amalgamation and demerger held in financial year 2011-12 - district registrar contended that High Court order does not grant exemption, amount \u20b9 27.01 million",
+   "Registration fee demand notice under section 80A of Registration Act, 1908 - amount \u20b9 0.03 million",
+   "Impact of pending litigations on consolidated financial position disclosed in Note 46",
+   "Income tax demand for Assessment Year 2015-16 pending with CIT(A) - \u20b90.72 million",
+   "Income tax demand for Assessment Year 2018-19 pending with CIT(A) - \u20b91.92 million",
+   "Vikas Publishing House Private Limited - Income tax demand for AY 2019-20 - \u20b99.71 million demand vs \u20b91.52 million refund claimed",
+   "Chhaya Prakashani Limited - Income tax disputes - \u20b914.42 million",
+   "GST demand for FY 2017-18 - \u20b94.82 million pending before Commissioner Appeals",
+   "New Saraswati House (India) Private Limited - GST demand for FY 2019-20 - \u20b99.19 million reduced to \u20b95.63 million",
+   "Edutor Technologies Private Limited - GST demands for FY 2016-17 (\u20b95.21 million) and FY 2019-20 (\u20b90.63 million and \u20b91.95 million)",
+   "S. Chand Edutech Private Limited - GST demands for FY 2017-18 (\u20b90.64 million) and FY 2019-20 (\u20b95.36 million)",
+   "Safari Digital Education Initiatives Private Limited - GST demand for FY 2017-18 - \u20b94.82 million",
+   "Stamp duty and registration fee dispute for amalgamation/demerger in FY 2011-12 - \u20b927.10 million stamp duty and \u20b90.03 million registration fee",
+   "No proceedings have been initiated or are pending against the Group for holding any benami property under the Benami Transactions (Prohibition) Act, 1988.",
+   "The Group does not have transactions with companies struck-off from Registrar of Companies.",
+   "The Group has not traded or invested in Crypto currency or Virtual Currency during the financial year.",
+   "The Group has not advanced or loaned or invested funds to any other person or entity with the understanding that the Intermediary shall directly or indirectly lend or invest in other persons or entities identified by the Group or provide any guarantee, security or the like on behalf of the Ultimate Beneficiaries.",
+   "The Group has not received any funds from any person or entity with the understanding that the Group shall directly or indirectly lend or invest in other persons or entities identified by the Funding Party or provide any guarantee, security or the like on behalf of the Ultimate Beneficiaries.",
+   "The Group does not have any transaction which is not recorded in the books of accounts that has been surrendered or disclosed as income during the year in the tax assessments under the Income Tax Act, 1961.",
+   "The Group is not declared wilful defaulter by any bank or financial institution or government or any government authority."
   ],
   "contingent_liabilities": [
    {
@@ -1592,28 +1707,28 @@
     "amount_cr": null
    },
    {
-    "nature": "Income tax demand for AY 2015-16",
+    "nature": "Income tax",
     "amount_cr": 0.0072
    },
    {
-    "nature": "Income tax demand for AY 2018-19",
+    "nature": "Income tax",
     "amount_cr": 0.0192
    },
    {
-    "nature": "GST demand for AY 2017-18",
+    "nature": "GST",
     "amount_cr": 0.0482
    },
    {
     "nature": "Income Tax demand (Assessment Year 2015-16 and 2018-19)",
-    "amount_cr": 0.0264
+    "amount_cr": 0.264
    },
    {
     "nature": "Goods & Services Tax demand (Financial Year 2017-18)",
-    "amount_cr": 0.0482
+    "amount_cr": 0.482
    },
    {
     "nature": "Stamp duty (amalgamation and demerger 2011-12)",
-    "amount_cr": 0.2701
+    "amount_cr": 2.701
    },
    {
     "nature": "Registration fee",

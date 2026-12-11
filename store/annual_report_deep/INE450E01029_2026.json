@@ -6,10 +6,11 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 443480,
  "chunks": 12,
- "chunks_ok": 10,
+ "chunks_ok": 12,
+ "reread": 1,
  "facts": {
   "business": {
-   "description": "Sukhjit Starch and Chemicals Limited is one of India's oldest and leading manufacturers of starch and starch derivatives, established in 1943 in Phagwara, Punjab. The company operates as a B2B partner offering a comprehensive range of native starch, modified starches, sweeteners, starch derivatives, specialty ingredients, and maize-based co-products catering to diverse industries.",
+   "description": "Sukhjit Starch and Chemicals Limited is one of India's oldest and leading manufacturers of starch and starch derivatives, established in 1943 in Phagwara, Punjab. The company operates as a B2B partner offering a comprehensive range of starch-based solutions including Native Starch, Dextrines, Pre-gel Starch, liquid glucose, Malto-dextrin Powder, Dextrose Monohydrate, Sorbitol, Dextrose Anhydrous and allied by-products.",
    "products": [
     {
      "name": "Native Starch",
@@ -32,7 +33,7 @@
      "note": ""
     },
     {
-     "name": "Maltodextrin Powder",
+     "name": "Malto-dextrin Powder",
      "share_of_revenue_pct": null,
      "note": ""
     },
@@ -77,9 +78,34 @@
      "note": ""
     },
     {
+     "name": "Sorbitol 70%",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Maltose Dextrin Powder",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Pregel Starch",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Anhydrous Dextrose",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Monohydrate Dextrose",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
      "name": "SUKHBOND range",
      "share_of_revenue_pct": null,
-     "note": "catering to paper and packaging industry"
+     "note": "catering to the paper and packaging industry"
     },
     {
      "name": "Customised maltodextrin powders",
@@ -94,7 +120,12 @@
     {
      "name": "Crystalline and non-crystalline sorbitol variants",
      "share_of_revenue_pct": null,
-     "note": "for specialised industrial applications"
+     "note": "developed for specialised industrial applications"
+    },
+    {
+     "name": "Starch and starch derivatives",
+     "share_of_revenue_pct": null,
+     "note": "Includes maize starch, modified starches, speciality starches, and derivatives for food, pharmaceutical, paper, textile, adhesive, packaging, animal feed, and personal care applications"
     },
     {
      "name": "Maize starch",
@@ -122,16 +153,6 @@
      "note": ""
     },
     {
-     "name": "Anhydrous dextrose",
-     "share_of_revenue_pct": null,
-     "note": ""
-    },
-    {
-     "name": "Sorbitol 70%",
-     "share_of_revenue_pct": null,
-     "note": ""
-    },
-    {
      "name": "Maize bran",
      "share_of_revenue_pct": null,
      "note": "Co-product (cattle feed)"
@@ -143,37 +164,37 @@
     },
     {
      "name": "Starches",
-     "share_of_revenue_pct": null,
-     "note": "Revenue: Rs 54,773.46 lacs in FY2025-26"
+     "share_of_revenue_pct": 38.4,
+     "note": "Revenue of Rs 54,773.46 lacs in FY2025-26"
     },
     {
      "name": "Starch Derivatives",
-     "share_of_revenue_pct": null,
-     "note": "Revenue: Rs 50,254.47 lacs in FY2025-26"
+     "share_of_revenue_pct": 35.2,
+     "note": "Revenue of Rs 50,254.47 lacs in FY2025-26"
     },
     {
      "name": "By-products & Misc Sales",
-     "share_of_revenue_pct": null,
-     "note": "Revenue: Rs 37,540.10 lacs in FY2025-26"
+     "share_of_revenue_pct": 26.3,
+     "note": "Revenue of Rs 37,540.10 lacs in FY2025-26"
     },
     {
      "name": "Starch & its derivatives",
-     "share_of_revenue_pct": 99.37,
-     "note": "External revenue Rs 1,44,196.46 lacs out of consolidated Rs 1,45,104.62 lacs for year ended March 31, 2026"
+     "share_of_revenue_pct": null,
+     "note": "Includes Liquid Glucose, Dextrose Monohydrate, Dextrose Anhydrous, Sorbitol, Modified Starches and by-products"
     },
     {
      "name": "Mega food park",
-     "share_of_revenue_pct": 0.01,
+     "share_of_revenue_pct": 0.0,
      "note": "External revenue Rs 16.47 lacs"
     },
     {
      "name": "Readymade garments",
-     "share_of_revenue_pct": 0.54,
+     "share_of_revenue_pct": 0.5,
      "note": "External revenue Rs 784.22 lacs"
     },
     {
      "name": "Heavy machinery",
-     "share_of_revenue_pct": 0.07,
+     "share_of_revenue_pct": 0.1,
      "note": "External revenue Rs 107.47 lacs"
     }
    ],
@@ -189,17 +210,32 @@
     "Cosmetics",
     "Adhesives",
     "Construction materials",
-    "Biotechnology",
+    "Bio technology",
     "Processed food manufacturers",
     "Confectionery industry",
+    "Paper industry",
     "FMCG sector",
     "ethanol producers",
+    "Food and beverage sector",
+    "Pharmaceutical sector",
+    "Paper, packaging and adhesives industry",
+    "Textile industry",
+    "Animal nutrition and feed industry",
+    "Personal care and cosmetics industry",
     "Paper and packaging",
     "Animal nutrition"
    ],
    "geographies": [
     {
      "name": "India (Pan-India presence)",
+     "share_pct": null
+    },
+    {
+     "name": "India (domestic)",
+     "share_pct": null
+    },
+    {
+     "name": "Export markets (Asia, Africa, Middle East)",
      "share_pct": null
     },
     {
@@ -211,8 +247,12 @@
      "share_pct": null
     },
     {
-     "name": "Export",
-     "share_pct": null
+     "name": "India",
+     "share_pct": 99.85
+    },
+    {
+     "name": "Exports",
+     "share_pct": 0.15
     },
     {
      "name": "Punjab",
@@ -234,19 +274,23 @@
    "plants": [
     {
      "location": "Phagwara (Rehana Jattan), Punjab",
-     "capacity": "Maize grinding capacity 600 TPD; products: Maize Starch, Sorbitol, Anhydrous Dextrose, Pregel Starch, Maize Gluten, Maize Oil, Monohydrate Dextrose, Maize Germ, Other co-products"
+     "capacity": "Maize grinding capacity 600 TPD; Products: Maize Starch, Sorbitol, Anhydrous Dextrose, Pregel Starch, Maize Gluten, Maize oil, Monohydrate Dextrose, Maize Germ, Other co-products"
     },
     {
      "location": "Nizamabad, Telangana",
-     "capacity": "Maize grinding capacity 300 TPD; products: Maize Starch, Liquid Glucose, Maize Gluten, Cattle Feed, Maize Oil, Other co-products"
+     "capacity": "Maize grinding capacity 300 TPD; Products: Maize Starch, Liquid Glucose, Maize Gluten, Cattle Feed, Maize oil, Other co-products"
     },
     {
      "location": "Malda, West Bengal",
-     "capacity": "Maize grinding capacity 450 TPD; products: Maize Starch, Liquid Glucose, Anhydrous Dextrose, Monohydrate Dextrose, Maize Gluten, Maize Germ, Other co-products"
+     "capacity": "Maize grinding capacity 450 TPD; Products: Maize Starch, Liquid Glucose, Anhydrous Dextrose, Monohydrate Dextrose, Maize Gluten, Maize Germ, Other co-products"
     },
     {
      "location": "Gurplah, Himachal Pradesh",
-     "capacity": "Maize grinding capacity 250 TPD; products: Maize Starch, Liquid Glucose, Monohydrate Dextrose, Maltodextrin Powder, Maize Gluten, Maize Germ, Other co-products"
+     "capacity": "Maize grinding capacity 250 TPD; Products: Maize Starch, Liquid Glucose, Monohydrate Dextrose, Maltodextrin Powder, Maize Gluten, Maize Germ, Other co-products"
+    },
+    {
+     "location": "Phagwara, Punjab (Mega Food Park)",
+     "capacity": ""
     },
     {
      "location": "Rehana Jattan, Phagwara, Punjab",
@@ -269,7 +313,7 @@
      "capacity": ""
     },
     {
-     "location": "N.H. 34, Narayanpur, MALDA (W.B.)",
+     "location": "WBIIDC Growth Centre, N.H. 34, Narayanpur, MALDA (W.B.)",
      "capacity": ""
     },
     {
@@ -278,6 +322,10 @@
     },
     {
      "location": "Village Bathu (Gurplah), Tehsil Haroli, Distt. UNA (H.P.)",
+     "capacity": ""
+    },
+    {
+     "location": "Rehana Jattan, Phagwara",
      "capacity": ""
     },
     {
@@ -305,14 +353,6 @@
      "capacity": ""
     },
     {
-     "location": "Rehana Jattan Unit, Phagwara",
-     "capacity": ""
-    },
-    {
-     "location": "Gurplah Unit",
-     "capacity": ""
-    },
-    {
      "location": "Gurplah unit",
      "capacity": ""
     },
@@ -325,43 +365,50 @@
      "capacity": ""
     },
     {
-     "location": "Sukhjit Corn Products, Rehana Jattan, Tehsil Phagwara, Distt. Kapurthala, Punjab-144 407, India",
+     "location": "Rehana Jattan, Tehsil Phagwara, Distt. Kapurthala, Punjab-144 407",
      "capacity": ""
     },
     {
-     "location": "Sukhjit Agro Industries, Village Bathu (Gurplah), Una, Himachal Pradesh, India",
+     "location": "Village Bathu (Gurplah), Una, Himachal Pradesh",
      "capacity": ""
     },
     {
-     "location": "Sukhjit Starch Mills, P.O. Box No. 32, Armour Road, Mubarak Nagar, Nizamabad, Telangana 503 003, India",
+     "location": "P.O. Box No. 32, Armour Road, Mubarak Nagar, Nizamabad, Telangana 503 003",
      "capacity": ""
     },
     {
-     "location": "Sukhjit Starch Industries, WBIIDC Growth Centre, N.H. 34, Narayanpur, Malda, West Bengal 732 141, India",
+     "location": "WBIIDC Growth Centre, N.H. 34, Narayanpur, Malda, West Bengal 732 141",
      "capacity": ""
     }
    ],
    "raw_materials": [
     "Maize (corn)",
     "maize",
-    "Maize (basic raw material)",
-    "Packing Materials"
+    "Maize (dominant raw material, 62.05% of Indian market sourcing)",
+    "Maize (agri-produce)",
+    "Maize (basic raw material)"
    ],
    "value_chain_position": "manufacturer",
    "end_markets": [
     "Food and beverages",
     "Paper and packaging",
+    "Personal care",
     "Pharmaceuticals",
     "Textiles",
     "FMCG",
-    "Animal feed",
+    "Animal and pet nutrition",
     "Aqua feed",
     "Cosmetics",
     "Adhesives",
     "Construction materials",
-    "Biotechnology",
-    "Personal care",
+    "Bio technology",
     "ethanol",
+    "Food processing and FMCG",
+    "Pharmaceutical and nutraceutical",
+    "Paper, packaging and adhesives",
+    "Textile",
+    "Animal nutrition and feed",
+    "Personal care and cosmetics",
     "Animal nutrition",
     "starch & derivatives",
     "mega food park",
@@ -369,32 +416,68 @@
     "heavy machinery"
    ],
    "brands_or_certifications": [
-    "FSSC 22000 (SGS)",
-    "GMP (WHO)",
-    "FSSAI Licence",
-    "Halal",
-    "Kosher",
-    "SMETA (Sedex Pillar 4/Pillar 6)",
-    "Drug Licence",
+    "FSSC 22000 (Food Safety Systems Certification by SGS)",
+    "WHO GMP Certified (Phagwara Unit)",
+    "GMP Certified (Malda Unit)",
+    "Halal Certification (all 4 units)",
+    "Kosher Certification",
+    "FSSAI Licence (all 4 units)",
+    "SMETA (Sedex Pillar 4/Pillar 6) Audited manufacturing facilities",
+    "Drug Licence (Phagwara and Malda Units)",
+    "ISO certifications implied by quality standards",
     "FSSAI",
     "GMP",
     "ISO 9001:2015",
+    "Halal",
+    "Kosher",
     "Sedex",
-    "FSSC 22000"
+    "FSSC 22000",
+    "Sukhjit Corn Products",
+    "Sukhjit Agro Industries",
+    "Sukhjit Starch Mills",
+    "Sukhjit Starch Industries"
    ]
   },
   "outlook": [
    {
-    "statement": "Cautiously optimistic about the coming year; India's strong economic fundamentals, rising demand from key end-use industries, and alignment of domestic maize prices with global markets provide a supportive environment. Focus on strengthening innovation, improving export competitiveness, maintaining procurement efficiency and preserving financial discipline.",
+    "statement": "Remain cautiously optimistic about the outlook for the coming year. India's strong economic fundamentals, rising demand from key end-use industries, improving export competitiveness driven by alignment of domestic maize prices with global markets, and sustained focus on water stewardship, waste circularity, and energy efficiency provide a supportive environment for efficiency and growth.",
     "period": "FY 2026-27"
    },
    {
-    "statement": "Long-term outlook for starch industry remains encouraging, supported by evolving consumption patterns, expanding industrial applications, rising demand for processed foods, growth in pharmaceutical and nutraceutical sectors, increasing adoption of sustainable packaging, India's growing position as a global hub for generic pharmaceutical manufacturing, and growing preference for clean-label, plant-based and functional ingredients.",
+    "statement": "Long-term outlook for the starch industry remains encouraging, supported by evolving consumption patterns and expanding industrial applications. Rising demand for processed foods, growth in pharmaceutical and nutraceutical sectors, increasing adoption of sustainable packaging solutions, India's growing position as a global hub for generic pharmaceutical manufacturing, and growing preference for clean-label, plant-based and functional ingredients are creating significant opportunities for starch derivatives and specialty ingredients.",
     "period": "Long-term"
+   },
+   {
+    "statement": "Early indications of price moderation in maize are encouraging, however forecasts pointing towards a below-normal monsoon warrant a measured and cautious outlook on the agricultural landscape.",
+    "period": "Near term"
+   },
+   {
+    "statement": "Focus will remain on strengthening innovation, maintaining procurement efficiency and preserving financial discipline. Committed to carrying forward Sukhjit's enduring legacy of quality, reliability and responsible growth with the same discipline and conviction.",
+    "period": "Ongoing"
    },
    {
     "statement": "With stable raw material trends, firming product demand and supportive pricing of finished goods, we anticipate a good increase in our sales with improved margins in the current year.",
     "period": "current year"
+   },
+   {
+    "statement": "The Company has started operating profitably and we expect reasonable increase in its revenue and profits in the coming years.",
+    "period": "coming years"
+   },
+   {
+    "statement": "The Indian starch and starch derivatives industry is expected to witness decent growth over the medium term, supported by strong demand across key end-use sectors. The market is projected to grow from approximately USD 3.7 billion in 2026 to USD 5.25 billion by 2031, registering a CAGR of 7.25%.",
+    "period": "medium term (2026-2031)"
+   },
+   {
+    "statement": "Global starch industry is expected to maintain a steady growth trajectory over the medium term, projected to reach around USD 88.9 billion by 2030, growing at a CAGR of 5.5%.",
+    "period": "medium term (by 2030)"
+   },
+   {
+    "statement": "Indian economy is expected to sustain its growth momentum, with real GDP for FY 2026-27 projected in the range of 6.6%.",
+    "period": "FY 2026-27"
+   },
+   {
+    "statement": "From an agricultural perspective, the outlook remains cautious, with forecasts indicating a below-normal monsoon, which may introduce uncertainty around crop output and rural demand.",
+    "period": "near term"
    },
    {
     "statement": "The Company expects a gradual improvement in operating performance over the near to medium term, supported by stabilising raw material dynamics and a recovery in demand across major end-user industries.",
@@ -425,7 +508,7 @@
     "timeline": "Ongoing evaluation in line with long-term market demand"
    },
    {
-    "item": "modernizing some key equipment of the units to improve operations and scale up efficiencies at existing locations",
+    "item": "modernizing some key equipment of the units to improve the operations and scale up efficiencies at the existing locations",
     "amount_cr": 30,
     "timeline": "financial year 2026-27"
    },
@@ -442,37 +525,36 @@
    {
     "item": "Estimated contracts remaining to be executed on capital account",
     "amount_cr": 4.5,
-    "timeline": "Not provided"
+    "timeline": "Not specified"
    },
    {
     "item": "Consolidated capital expenditure",
     "amount_cr": 15.06,
-    "timeline": "Year ended March 31, 2026"
-   },
-   {
-    "item": "Starch & derivatives capital expenditure",
-    "amount_cr": 12.95,
-    "timeline": "Year ended March 31, 2026"
-   },
-   {
-    "item": "Readymade garments capital expenditure",
-    "amount_cr": 2.11,
-    "timeline": "Year ended March 31, 2026"
+    "timeline": "FY 2025-26"
    }
   ],
   "risks": [
-   "Volatility in raw material (maize) prices",
-   "Pricing pressure on finished goods",
-   "Limited export opportunities due to shifts in global tariff structure and geopolitical uncertainties",
-   "Muted domestic demand from certain segments",
+   "Volatility in raw material (maize) prices influenced by weather variability and increasing demand from ethanol producers",
+   "Huge pricing pressure on finished goods with limited export opportunities owing to shifts in global tariff structure/war/geo-political reasons",
+   "Muted domestic demand from certain segments, particularly FMCG sector due to weak rural demand",
    "Volatile cargo freight and elevated energy costs",
-   "Weather variability affecting maize procurement",
-   "Increasing demand for maize from ethanol producers",
-   "Below-normal monsoon forecast warranting cautious outlook on agricultural landscape",
-   "limited export opportunities owing to shifts in global tariff structure",
+   "Economic downturns and geopolitical uncertainties",
+   "Below-normal monsoon forecast impacting agricultural landscape and maize supply",
+   "Demand-supply imbalances in domestic market due to elevated raw material prices driven by strong demand from ethanol manufacturers",
+   "Temporary demand-supply imbalances impacting export competitiveness",
+   "limited export opportunities owing to shifts in the global tariff structure",
    "pricing pressure on finished goods",
    "volatility in maize prices influenced by varying demand from ethanol producers",
    "subdued demand across certain key sectors",
+   "domestic demand from certain segments, especially FMCG sector remained muted with pressure on the margins",
+   "Raw material volatility and ethanol-led demand shift",
+   "Intense competition and pricing pressures",
+   "Capacity constraints in wet milling",
+   "Quality-related challenges",
+   "Below-normal monsoon forecast impacting maize availability and pricing",
+   "Geopolitical tensions and trade frictions",
+   "Persistent inflationary pressures and restrictive monetary policy",
+   "Climatic conditions and weather-related disruptions affecting crop productivity",
    "Climate Risk: Adverse weather conditions such as erratic monsoons, floods or droughts may impact agricultural output & affect the availability of the basic raw material (Maize).",
    "Raw Material Availability and Pricing Risk: Volatility in maize prices, driven by climatic factors, Government Policies and competing demand (including ethanol production), may impact input costs and margins.",
    "Water Management Risk: The need for water conservation and responsible water usage remains critical for sustainable operations.",
@@ -482,22 +564,28 @@
    "Competition Risk: Competition from other large players may result in pricing pressures and market share challenges.",
    "Financial Liquidity Risk: Exposure to working capital requirements and commodity price movements may impact financial stability.",
    "Policy and Regulatory Risk: Changes in government policies including ethanol blending, taxation and agricultural regulation may impact raw material availability, demand and cost structures.",
+   "Commodity price risk",
+   "Foreign exchange risk",
    "Volatile economic conditions and geopolitical developments (shifts in global tariff structure/war) affecting Net Realisable Value of finished goods",
-   "Diversity of inventory storage locations and agri-produce raw material procurement seasonality",
-   "Disputed Central Excise Duty demand of Rs 28.93 crore pending since 1997, appeal before Supreme Court",
-   "Disputed Income Tax demand of Rs 7.49 crore",
-   "Disputed power charges of Rs 0.82 crore by A.P. Northern Power Distribution Company Ltd.",
-   "Disputed Central Excise Duty demand of Rs 28.93 crores since 1997 alleging sale of Maize Starch as Modified Starch, pending before Supreme Court since 2013-14",
-   "Disputed demand of Rs 0.82 crores from A.P. Northern Power Distribution Company Ltd for R&C measures, stayed by High Court of Andhra Pradesh",
-   "Income Tax demands of Rs 7.49 crores including disallowances under section 43B, settled law items, and estimation-based disallowances, appeals pending before CIT(Appeals)",
+   "Inventory management complexity due to diversity of storage locations and agri-produce raw material",
+   "Revenue recognition cut-off risk",
+   "Disputed tax liabilities (Central Excise, Income Tax, Power distribution)",
+   "Volatile economic conditions and geopolitical developments affecting Net Realisable Value of finished goods",
+   "Seasonality in procurement/availability of basic raw material (agri-produce)",
+   "Shifts in global tariff structure/war impacting inventory valuation",
+   "Disputed Central Excise Duty demand of Rs 28.93 crores since 1997 alleging sale of Maize Starch as Modified Starch",
+   "Disputed demand of Rs 0.82 crores from A.P. Northern Power Distribution Company Ltd for R&C measures",
+   "Income Tax demands of Rs 7.49 crores including disallowances under section 43B and estimation-based disallowances",
    "Export obligation of Rs 64.69 crores under EPCG scheme to be fulfilled in next 3 years"
   ],
   "auditor": {
    "name": "M/s Y. K. Sud & Co., Chartered Accountants",
-   "opinion": "Unmodified opinion on Consolidated Financial Statements",
+   "opinion": "The Auditors' report for the financial year ended 31.03.2026 does not have any qualification, reservation, adverse remark or disclaimer by the statutory auditors.",
    "key_audit_matters": [
-    "Revenue recognition - timing of transfer of control, cut-off assertion",
-    "Inventory Management & its valuation - management judgments on inventory levels, valuation, Net Realisable Value under volatile economic conditions"
+    "Revenue recognition - timing of revenue recognition and cut-off assertion",
+    "Inventory Management & its valuation - significant management judgments in determining inventory levels and valuation, especially Net Realisable Value under volatile economic conditions",
+    "Revenue recognition - timing of revenue recognition and cut-off procedures",
+    "Inventory Management & its valuation - management judgments in inventory levels, valuation, and Net Realisable Value determination under volatile economic conditions"
    ]
   },
   "governance": {
@@ -558,9 +646,15 @@
     "Appointment of Sh. Sanjeev Kumar (DIN: 10783179) as Non-Executive Independent Director w.e.f. 26th August, 2026 for 5 years upto 25th August, 2031",
     "Sh. Anil Sikka proposed for appointment on 26.08.2026",
     "Sh. Sanjeev Kumar proposed for appointment on 26.08.2026",
-    "Recommendation for the re-appointment of Ms. Shalini Umesh Chablani, Non-Executive Director of the Company, who retired by rotation and was reappointed in the Annual General Meeting of the Company."
+    "Sh. Kuldip Krishan Sardana (DIN: 00398376), Managing Director, retiring by rotation and eligible for reappointment",
+    "Smt. Shalini Umesh Chablani (DIN: 00885883), Non-Executive Director, reappointment recommended w.e.f 01st September 2026 for 3 years upto 31st August 2029",
+    "Sh. M.G. Sharma (DIN: 00398326), Executive Director, reappointed for 5 years from 1st June 2026 to 31st May 2031",
+    "Sh. Anil Sikka (DIN: 11746104) and Sh. Sanjeev Kumar (DIN: 10783179) proposed as Independent Directors for first term of 5 years from 26th August 2026 to 25th August 2031, replacing retiring Independent Directors",
+    "Recommendation for the re-appointment of Ms. Shalini Umesh Chablani, Non-Executive Director of the Company, who retired by rotation and was reappointed in the Annual General Meeting of the Company.",
+    "The changes in the composition of the Board of Directors that took place during the period under review were carried out in compliance with the provisions of the Act."
    ],
-   "promoter_holding_pct": 66.07
+   "promoter_holding_pct": 66.07,
+   "auditor_change": "No resignation of statutory auditors during the year"
   },
   "people": {
    "employees": 1210,
@@ -606,6 +700,10 @@
      "role": "Independent Director"
     },
     {
+     "name": "AMAN SETIA",
+     "role": "Sr. Vice President (Finance) & Company Secretary"
+    },
+    {
      "name": "Sh. Kuldip Krishan Sardana",
      "role": "Director"
     },
@@ -626,12 +724,64 @@
      "role": "Director (proposed)"
     },
     {
+     "name": "K. K. Sardana",
+     "role": "Managing Director (DIN: 00398376)"
+    },
+    {
+     "name": "MANJOO SARDANA",
+     "role": "Chairperson (DIN: 08533106)"
+    },
+    {
+     "name": "Sh. M.G. Sharma",
+     "role": "Executive Director (DIN: 00398326)"
+    },
+    {
+     "name": "Smt. Shalini Umesh Chablani",
+     "role": "Non-Executive Director (DIN: 00885883)"
+    },
+    {
+     "name": "Sh. Ranbir Singh Seehra",
+     "role": "Chairman, Audit Committee"
+    },
+    {
+     "name": "Sh. Suresh Arora",
+     "role": "Member, Audit Committee"
+    },
+    {
+     "name": "Sh. Vikas Uppal",
+     "role": "Member, Audit Committee"
+    },
+    {
      "name": "Shri K.K. Sardana",
      "role": "Managing Director"
     },
     {
      "name": "Shri M.G. Sharma",
      "role": "Executive Director"
+    },
+    {
+     "name": "Smt. Manjoo Sardana",
+     "role": "Chairperson (Non-Executive Promoter Director)"
+    },
+    {
+     "name": "Smt. Shalini Umesh Chablani",
+     "role": "Non-Executive Promoter Director"
+    },
+    {
+     "name": "Shri Tarsem Singh Lally",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Shri Suresh Arora",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Shri Ranbir Singh Seehra",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Shri Vikas Uppal",
+     "role": "Independent Director"
     },
     {
      "name": "Shri Aman Setia",
@@ -670,35 +820,7 @@
      "role": "Sr. Vice President (Finance)"
     },
     {
-     "name": "Sh. Tarsem Singh Lally",
-     "role": "Non Executive - Independent Director"
-    },
-    {
-     "name": "Sh. Ranbir Singh Seehra",
-     "role": "Non Executive - Independent Director"
-    },
-    {
-     "name": "Sh. Suresh Arora",
-     "role": "Non Executive - Independent Director"
-    },
-    {
-     "name": "Sh. Vikas Uppal",
-     "role": "Non Executive - Independent Director"
-    },
-    {
-     "name": "Smt. Shalini Chablani",
-     "role": "Non Executive Director"
-    },
-    {
-     "name": "Sh. Rakesh Chawla",
-     "role": "Sr Vice President & CFO"
-    },
-    {
-     "name": "Sh. Aman Setia",
-     "role": "Sr Vice President (Finance) & Company Secretary"
-    },
-    {
-     "name": "Manjoo Sardana",
+     "name": "Manoo Sardana",
      "role": "Director"
     },
     {
@@ -718,72 +840,100 @@
      "role": "Director"
     },
     {
-     "name": "Manoo Sardana",
+     "name": "Sh. Rakesh Chawla",
+     "role": "Sr Vice President & CFO"
+    },
+    {
+     "name": "Sh. Aman Setia",
+     "role": "Sr Vice President (Finance) & Company Secretary"
+    },
+    {
+     "name": "Manjoo Sardana",
      "role": "Director"
+    },
+    {
+     "name": "Sh. Tarsem Singh Lally",
+     "role": "Non Executive - Independent Director"
+    },
+    {
+     "name": "Sh. Ranbir Singh Seehra",
+     "role": "Non Executive - Independent Director"
+    },
+    {
+     "name": "Sh. Suresh Arora",
+     "role": "Non Executive - Independent Director"
+    },
+    {
+     "name": "Sh. Vikas Uppal",
+     "role": "Non Executive - Independent Director"
+    },
+    {
+     "name": "Smt. Shalini Chablani",
+     "role": "Non Executive Director"
     }
    ]
   },
   "other_notable": [
-   "Revenue FY26: Rs 1,425.68 crore (Standalone); Total Revenue Generated: Rs 1,442 crore",
-   "EBITDA FY26: Rs 92 crore; EBITDA Margin: 6.4%",
-   "PAT FY26: Rs 26 crore; PAT Margin: 1.8%",
-   "Net Worth FY26: Rs 590.58 crore",
-   "Debt to Equity Ratio FY26: 0.17 times",
-   "ROE FY26: 4%",
-   "CSR Expenditure FY26: Rs 1.27 crore",
-   "Exchequer Value through GST output liability: Rs 122 crore",
-   "R&D Investment: Rs 65 lakh",
+   "Revenue of Rs 1,425.68 crore in FY26 (Rs 1,486.19 crore in FY25)",
+   "EBITDA of Rs 92 crore in FY26 (Rs 110 crore in FY25)",
+   "PAT of Rs 26 crore in FY26 (Rs 39 crore in FY25)",
+   "Net Worth of Rs 590.58 crore in FY26 (Rs 567.24 crore in FY25)",
+   "Debt to Equity Ratio of 0.17 in FY26 (0.18 in FY25)",
+   "ROE of 4% in FY26 (7% in FY25)",
+   "EBITDA Margin of 6.4% in FY26 (7.4% in FY25)",
+   "PAT Margin of 1.8% in FY26 (2.6% in FY25)",
+   "PBT of Rs 34 crore in FY26 (Rs 53 crore in FY25)",
+   "PBT Margin of 2.4% in FY26 (3.6% in FY25)",
+   "CSR Expenditure of Rs 1.27 crore in FY26",
+   "Exchequer Value through GST output liability of Rs 122 crore",
+   "65 Lacs invested in R&D initiatives",
    "Dedicated R&D centre at Phagwara (GMP Certified)",
-   "Operational Maize Grind: 1600+ TPD",
+   "1600+ TPD Maize Grind capacity across 4 units",
    "6500+ Trees planted",
-   "1000+ Suppliers Associated",
-   "20% Dividend to Shareholders",
-   "Hydrogen production from biogas process effluents initiated",
-   "Zero Liquid Discharge systems, rainwater harvesting, biomass-based fuel systems",
+   "127 Lacs CSR expenditure",
+   "Producing hydrogen from biogas process effluents - early adopter",
+   "Zero Liquid Discharge systems implemented",
+   "Rainwater harvesting initiatives",
+   "Biomass-based fuel systems integration",
+   "Energy audits, heat recovery interventions",
    "Collaboration with PAU, leading seed companies and progressive farmers for high-yielding maize varieties",
-   "Family-oriented work culture with focus on learning, engagement, diversity and inclusion",
-   "CIN: L15321PB1944PLC001925",
-   "Regd. Office: Rehana Jattan, Tehsil Phagwara, Distt Kapurthala - 144407, Punjab, India",
-   "82nd AGM scheduled for August 26, 2026 at 10:00 AM at registered office",
-   "Remote E-voting: August 23, 2026 (9:00 AM) to August 25, 2026 (5:00 PM)",
+   "Family-oriented work culture with focus on learning and development, employee engagement, diversity and inclusion",
+   "82nd AGM scheduled for August 26, 2026 at 10:00 AM at registered office, Rehana Jattan, Teh. Phagwara-144407",
+   "Remote E-voting period: August 23, 2026 (9:00 AM) to August 25, 2026 (5:00 PM)",
    "Cut-off date for E-voting: August 20, 2026",
    "Register of Members and Share Transfer Books closed: August 21-26, 2026",
+   "CIN: L15321PB1944PLC001925",
+   "Registered Office: Rehana Jattan, Tehsil Phagwara, Distt Kapurthala - 144 407 (Pb.) India",
+   "Website: www.sukhjitgroup.com",
    "CSR Expenditure: \u20b9127 Lacs",
+   "Educational institutions supported: 5 senior secondary schools, 2 schools focused on women's education, 1 post-graduation college, 1 B.Ed. college for women",
    "9,000+ students supported through educational institutions",
-   "5 senior secondary schools supported",
-   "2 schools focused on women's education",
-   "1 post-graduation college focused on women's education",
-   "1 B.Ed. college for aspiring educators",
-   "Key employee benefits: Education allowance/subsidy for children's education, Superannuation benefits for eligible employees and key personnel, Interest-free and concessional loans, Priority/concessional treatment at reputed hospitals, Healthcare and medical support schemes, Uniform allowance, Free/subsidised canteen and mess facilities, Medical expense reimbursements, Employee recognition and reward programmes",
-   "Environmental initiatives: Methane recovery through bio-methanisation, Production of blue hydrogen gas through SMR plant, Utilisation of biomass including rice husk as primary fuel source, Periodic energy audits, Installation of heat recovery and condensate recovery systems, Evaluation of solar power plants at select manufacturing facilities, Treatment and reuse of wastewater within operations, Supply of treated water to farmers for irrigation, Installation of Zero Liquid Discharge (ZLD) systems at select production units, Community awareness initiatives on rainwater harvesting, Support for pond cleaning initiatives, Conversion of biodegradable waste into biogas, Reuse of sludge from water treatment plants as farmyard manure, Adoption of environmentally responsible waste management practices",
-   "CSR focus areas: Education and skill development, Healthcare and community well-being, Environmental sustainability, Community outreach and social inclusion",
-   "Board composition: 8 total directors (2 Executive, 2 Non-Executive, 4 Independent), 50% Independent Directors, 25% Women representation, 70% Average attendance in Board Meetings",
-   "Board committees: Audit Committee, Risk Management Committee, Corporate Social Responsibility (CSR) Committee, Nomination and Remuneration Committee, Stakeholder Relationship Committee, Share Transfer Committee, Technology and Innovations Committee, Administration & Human Resource Management Committee, Marketing & Sales Committee, Corporate Governance & Compliance Committee, Project Management Committee",
-   "Key policies: Remuneration Policy for Directors, KMPs and Other Executives, Policy for Preservation, Archival and Disposal of Documents, Board Diversity Policy, Board Evaluation Policy, Related Party Disclosure Policy, Whistle Blower Policy, Sexual Harassment Policy, Dividend Distribution Policy, Policy for Determination of Materiality, Risk Management Policy",
-   "Bankers: Punjab National Bank, G.T. Road, Phagwara-144 401",
-   "Registered Office: Rehana Jattan, Tehsil Phagwara, Distt. Kapurthala, Punjab-144 407",
-   "CIN: L15321 PB1944 PLC001925",
-   "Registrar & Share Transfer Agents: M/s. Skyline Financial Services (Pvt.) Ltd. D-153A, 1st Floor, Okhla Industrial Area, Phase-I, New Delhi-110 020",
-   "Cost Auditors: M/s Khushwinder Kumar & Associates, Audit fee of Rs. 80,000/- plus applicable taxes and reimbursement of travelling/out of pocket expenses for FY ending March 31, 2027",
-   "82nd AGM scheduled for Wednesday, 26th August, 2026 at 10.00 A.M. at registered office",
+   "Environmental initiatives: Methane recovery through bio-methanisation, production of blue hydrogen gas through SMR plant, utilisation of biomass including rice husk as primary fuel source, installation of heat recovery and condensate recovery systems, evaluation of solar power plants",
+   "Water conservation: Treatment and reuse of wastewater, supply of treated water to farmers for irrigation, installation of Zero Liquid Discharge (ZLD) systems, community awareness on rainwater harvesting, support for pond cleaning",
+   "Waste management: Conversion of biodegradable waste into biogas, reuse of sludge from water treatment plants as farmyard manure",
+   "Healthcare CSR: Blood donation and health awareness drives, eye care/dental care/medical support camps, cancer awareness and preventive healthcare, support for elderly care, partnerships with healthcare institutions",
+   "Community outreach: Free ration distribution, assistance for widows/elderly/vulnerable communities, support for institutions serving orphans/differently abled/visually impaired, collaboration with NGOs",
+   "Board composition: 8 total directors (2 Executive, 2 Non-Executive, 4 Independent), 50% Independent Directors, 25% Women representation, 70% average attendance in Board Meetings",
+   "Cost Auditor appointment: M/s Khushwinder Kumar & Associates for FY ending March 31, 2027 with audit fee of Rs. 80,000/- plus applicable taxes and reimbursement of travelling/out of pocket expenses",
+   "Registered Office: Rehana Jattan, Tehsil Phagwara, Distt. Kapurthala, Punjab-144407",
+   "Bankers: Punjab National Bank, G.T. Road, Phagwara-144401",
+   "Registrar & Share Transfer Agents: M/s. Skyline Financial Services (Pvt.) Ltd., D-153A, 1st Floor, Okhla Industrial Area, Phase-I, New Delhi-110020",
    "Record Date for dividend: Thursday, 20th August, 2026",
-   "Dividend recommended: 20% i.e. Rs. 1 per equity share of Rs. 5 each",
+   "Dividend recommended: 20% i.e. Rs. 1 per equity share of Rs. 5/- each",
    "Dividend outflow: Rs. 3.12 crore",
-   "Unclaimed dividends from FY 2019-20 to 2024-25 to be transferred to IEPF per schedule",
-   "SEBI mandates dematerialization for service requests and transfers",
-   "Remote e-voting period: 23.08.2026 (9:00 am) to 25.08.2026 (5:00 pm)",
+   "AGM date: 26.08.2026",
+   "E-voting period: 23.08.2026 (9:00 am) to 25.08.2026 (5:00 pm)",
    "Cut-off date for e-voting: 20.08.2026",
-   "Scrutinizer: Mr. Parminder Pal Singh Rally",
-   "AGM venue: The Sukhjit Starch & Chemicals Limited, Tanda Bhagana Road, Phagwara",
-   "Overall maize grinding capacity of 1,600+ TPD across four manufacturing facilities.",
-   "R&D facility at Rehana Jattan (Phagwara) focuses on developing customised, application-specific starch solutions.",
-   "Notable R&D activities include: development of high-yield maize varieties, cost-effective solutions for paper industry, customisation of sweetener formulations, collaboration with processed food manufacturers for healthier offerings, development of solutions for sugar-free confectionery, and low moisture-absorption solutions for pharmaceuticals.",
-   "CSR focus on education, healthcare, environmental sustainability and community development; initiatives include health check-ups, blood donation camps, educational programmes, rural sports, disaster management, tree plantation.",
-   "Financial Performance FY2026 vs FY2025: Revenue from operations \u20b91,425.68 cr vs \u20b91,486.19 cr; Profit after tax \u20b926.09 cr vs \u20b939.48 cr; Basic EPS \u20b98.35 vs \u20b912.64.",
-   "Key financial ratios FY2026: Debtors' turnover 13.57, Inventory turnover 18.35, Interest coverage 2.14, Current ratio 1.74, Debt-equity 0.16, Operating profit margin 4.49%, Net profit margin 1.83%, Return on net worth 4.51%.",
-   "Variance notes: Lower sales impacted debtors' and inventory turnover; lower profits impacted interest coverage, net profit margin, return on net worth; increase in net worth impacted debt-equity; lower margins on sales impacted operating and net profit margins.",
-   "Internal financial control system over financial reporting assessed as adequate and operating effectively as of 2026.",
-   "No material related party transactions with Promoters, Directors, KMPs or their Relatives; transactions with subsidiaries are in ordinary course at arm's length."
+   "Register of Members closure: 21.08.2026 to 26.08.2026",
+   "Scrutinizer: Mr. Parminder Pal Singh Rally, Practicing Company Secretary",
+   "RTA: M/s Skyline Financial Services Pvt. Ltd.",
+   "Company website: www.sukhjitgroup.com",
+   "SEBI mandate: securities to be issued in DEMAT form only for service requests",
+   "Unclaimed dividends from FY 2019-20 to 2024-25 to be transferred to IEPF after 7 years",
+   "Nomination facility available for shareholders (Form SH-13, ISR-3, SH-14)",
+   "PAN mandatory for all securities market participants",
+   "Form ISR-4 required for service requests after KYC compliance",
+   "Six (6) meetings of the Board of Directors were convened and held during the financial year 2025-26"
   ],
   "subsidiaries": [
    {
@@ -799,12 +949,17 @@
    {
     "name": "The Vijoy Steel & General Mills Company Ltd.",
     "holding_pct": 96.17,
-    "business": "operations shut down during the year"
+    "business": "operations have been shut down during the year under reference as it has not been found to be prudent to continue its operations at a lower scale"
    },
    {
     "name": "Scott Industries Ltd.",
     "holding_pct": 99.97,
-    "business": "operations shut down; most assets disposed of; efforts to realize old dues and wind up"
+    "business": "operations have been shut down. Most of its assets have been already disposed of and efforts are on to realize the old dues from its customers and wind up the Company"
+   },
+   {
+    "name": "Sukhjit Mega Food Park & Infra Ltd.",
+    "holding_pct": 100,
+    "business": "Operates a Mega Food Park in Phagwara, Punjab with state-of-art technology infrastructure for food processing units. Most assets leased out and operationalised profitably."
    },
    {
     "name": "",
@@ -815,6 +970,11 @@
     "name": "",
     "holding_pct": 96.17,
     "business": ""
+   },
+   {
+    "name": "Sukhjit Mega Food Park & Infra Ltd.",
+    "holding_pct": null,
+    "business": "Providing key infrastructure facilities & utilities to the manufacturing unit of the Company at Rehana Jattan, Phagwara"
    },
    {
     "name": "The Vijoy Steel & General Mills Co Ltd",
@@ -829,17 +989,17 @@
    {
     "name": "Sukhjit Mega Food Park & Infra Ltd.",
     "holding_pct": null,
-    "business": "Providing key infrastructural facilities & utilities to the manufacturing unit at Rehana Jattan, Phagwara. Total Assets: Rs 13,071.10 lacs, Total Revenue: Rs 6,412.86 lacs (FY2025-26)"
+    "business": "Providing key infrastructural facilities & utilities to the manufacturing unit at Rehana Jattan, Phagwara. Total assets Rs 13,071.10 lacs, total revenue Rs 6,412.86 lacs as on 31.03.2026."
    },
    {
     "name": "The Vijoy Steel & General Mills Co. Ltd.",
     "holding_pct": null,
-    "business": "Total Assets: Rs 80.27 lacs, Total Revenue: Rs 125.68 lacs (FY2025-26)"
+    "business": "Total assets Rs 80.27 lacs, total revenue Rs 125.68 lacs as on 31.03.2026."
    },
    {
     "name": "Scott Industries Ltd.",
     "holding_pct": null,
-    "business": "Total Assets: Rs 10.63 lacs, Total Revenue: Rs 16.47 lacs (FY2025-26)"
+    "business": "Total assets Rs 10.63 lacs, total revenue Rs 16.47 lacs as on 31.03.2026."
    },
    {
     "name": "Sukhjit Mega Food Park & Infra Limited",
@@ -870,9 +1030,19 @@
   "dividend_per_share": 1,
   "related_party": [
    {
-    "party": "Subsidiary companies",
-    "nature": "Transactions in the ordinary course of business at arm's length price",
+    "party": "Sukhjit Mega Food Park and Infra Ltd.",
+    "nature": "Supply of key infrastructural facilities and utilities by subsidiary to Company",
     "amount_cr": null
+   },
+   {
+    "party": "Directors",
+    "nature": "Unsecured loans received from directors (own funds)",
+    "amount_cr": 4.45
+   },
+   {
+    "party": "Sukhjit Mega Food Park & Infra Ltd. (subsidiary)",
+    "nature": "Advance receivable",
+    "amount_cr": 62.32
    },
    {
     "party": "Subsidiary Company",
@@ -886,8 +1056,8 @@
    },
    {
     "party": "Sukhjit Mega Food Park & Infra Ltd.",
-    "nature": "Subsidiary - Rent Received",
-    "amount_cr": 0.0006
+    "nature": "Subsidiary - Purchases",
+    "amount_cr": 49.75
    },
    {
     "party": "Sukhjit Mega Food Park & Infra Ltd.",
@@ -895,89 +1065,39 @@
     "amount_cr": 0.83
    },
    {
-    "party": "Sukhjit Mega Food Park & Infra Ltd.",
-    "nature": "Subsidiary - Purchases",
-    "amount_cr": 49.75
-   },
-   {
-    "party": "Trusts (Maa Ambay Girls School, Blood Donors Council, Kamla Nehru College for Women)",
-    "nature": "CSR Expenditure",
-    "amount_cr": 0.1633
+    "party": "Key Management Personnel (excluding Directors)",
+    "nature": "Remuneration (incl. Retirement Benefits)",
+    "amount_cr": 10.19
    },
    {
     "party": "Executive Directors",
     "nature": "Remuneration (incl. Retirement Benefits)",
-    "amount_cr": 1.0888
+    "amount_cr": 1.09
    },
    {
     "party": "Non-Executive Directors",
     "nature": "Commission",
-    "amount_cr": 0.1938
-   },
-   {
-    "party": "Non-Executive Directors",
-    "nature": "Sitting Fees",
-    "amount_cr": 0.045
-   },
-   {
-    "party": "Directors & KMPs",
-    "nature": "Interest on Fixed Deposits",
-    "amount_cr": 0.2042
-   },
-   {
-    "party": "Directors & KMPs",
-    "nature": "Fixed Deposit Received",
-    "amount_cr": 3.108
-   },
-   {
-    "party": "Directors & KMPs",
-    "nature": "Fixed Deposit Repaid",
-    "amount_cr": 1.581
+    "amount_cr": 0.19
    },
    {
     "party": "Relatives of Directors & KMPs",
-    "nature": "Rent Paid",
-    "amount_cr": 0.24
+    "nature": "Fixed Deposits Received",
+    "amount_cr": 1.88
    },
    {
-    "party": "Relatives of Directors & KMPs",
-    "nature": "Remuneration (incl. Retirement Benefits)",
-    "amount_cr": 4.8031
-   },
-   {
-    "party": "Relatives of Directors & KMPs",
-    "nature": "Commission",
-    "amount_cr": 0.1938
-   },
-   {
-    "party": "Relatives of Directors & KMPs",
-    "nature": "Interest on Fixed Deposits",
-    "amount_cr": 0.469
-   },
-   {
-    "party": "Relatives of Directors & KMPs",
-    "nature": "Fixed Deposit Received",
-    "amount_cr": 1.8799
-   },
-   {
-    "party": "Relatives of Directors & KMPs",
-    "nature": "Fixed Deposit Repaid",
-    "amount_cr": 1.1841
-   },
-   {
-    "party": "KMPs excluding Directors",
-    "nature": "Remuneration (incl. Retirement Benefits)",
-    "amount_cr": 1.0193
+    "party": "Trusts (Maa Ambay Girls School, Blood Donors Council, Kamla Nehru College for Women)",
+    "nature": "CSR Expenditure",
+    "amount_cr": 0.16
    },
    {
     "party": "KMPs of Holding Company (Executive Directors)",
-    "nature": "Remuneration (incl. Retirement Benefits)",
-    "amount_cr": 1.0888
+    "nature": "Remuneration including retirement benefits",
+    "amount_cr": 1.09
    },
    {
     "party": "KMPs of Holding Company (Executive Directors)",
     "nature": "Commission",
-    "amount_cr": 0.097
+    "amount_cr": 0.1
    },
    {
     "party": "KMPs of Holding Company (Executive Directors)",
@@ -987,90 +1107,110 @@
    {
     "party": "KMPs of Holding Company (Executive Directors)",
     "nature": "Fixed Deposit Repaid",
-    "amount_cr": 1.0608
+    "amount_cr": 1.06
    },
    {
     "party": "KMPs of Holding Company (Executive Directors)",
     "nature": "Interest on Fixed Deposits",
-    "amount_cr": 0.1191
+    "amount_cr": 0.12
+   },
+   {
+    "party": "Non-Executive Directors",
+    "nature": "Sitting Fees",
+    "amount_cr": 0.05
    },
    {
     "party": "Non-Executive Directors",
     "nature": "Fixed Deposit Received",
-    "amount_cr": 0.258
+    "amount_cr": 0.26
    },
    {
     "party": "Non-Executive Directors",
     "nature": "Fixed Deposit Repaid",
-    "amount_cr": 0.5202
+    "amount_cr": 0.52
    },
    {
     "party": "Non-Executive Directors",
     "nature": "Interest on Fixed Deposits",
-    "amount_cr": 0.0851
+    "amount_cr": 0.09
    },
    {
     "party": "KMPs of Subsidiary Companies (Directors)",
-    "nature": "Remuneration (incl. Retirement Benefits)",
-    "amount_cr": 1.0193
+    "nature": "Remuneration including retirement benefits",
+    "amount_cr": 1.02
    },
    {
     "party": "KMPs of Subsidiary Companies (Directors)",
     "nature": "Commission",
-    "amount_cr": 0.1938
+    "amount_cr": 0.19
    },
    {
     "party": "KMPs of Subsidiary Companies (Directors)",
     "nature": "Fixed Deposit Received",
-    "amount_cr": 3.108
+    "amount_cr": 3.11
    },
    {
     "party": "KMPs of Subsidiary Companies (Directors)",
     "nature": "Fixed Deposit Repaid",
-    "amount_cr": 1.581
+    "amount_cr": 1.58
    },
    {
     "party": "KMPs of Subsidiary Companies (Directors)",
     "nature": "Interest on Fixed Deposits",
-    "amount_cr": 0.2043
+    "amount_cr": 0.2
    },
    {
     "party": "Relatives of Directors & KMPs of Holding & Subsidiary Companies",
-    "nature": "Rent Paid",
-    "amount_cr": 0.12
-   },
-   {
-    "party": "Relatives of Directors & KMPs of Holding & Subsidiary Companies",
-    "nature": "Remuneration (incl. Retirement Benefits)",
-    "amount_cr": 2.6371
+    "nature": "Remuneration including retirement benefits",
+    "amount_cr": 2.64
    },
    {
     "party": "Relatives of Directors & KMPs of Holding & Subsidiary Companies",
     "nature": "Fixed Deposit Received",
-    "amount_cr": 0.0122
+    "amount_cr": 0.01
    },
    {
     "party": "Relatives of Directors & KMPs of Holding & Subsidiary Companies",
     "nature": "Fixed Deposit Repaid",
-    "amount_cr": 0.0373
+    "amount_cr": 0.04
    },
    {
     "party": "Relatives of Directors & KMPs of Holding & Subsidiary Companies",
     "nature": "Interest on Fixed Deposits",
-    "amount_cr": 0.0036
-   },
-   {
-    "party": "Trusts",
-    "nature": "CSR Expenditure",
-    "amount_cr": 0.1814
+    "amount_cr": 0.4
    },
    {
     "party": "Trusts",
     "nature": "Rent Received",
-    "amount_cr": 0.0558
+    "amount_cr": 0.06
    }
   ],
   "borrowings": [
+   {
+    "lender_or_type": "Directors (unsecured loans)",
+    "amount_cr": 4.45,
+    "note": "Received from directors out of their own funds, not from borrowed funds or deposits (PY: Rs 2.92 Crores)"
+   },
+   {
+    "lender_or_type": "Banks (working capital limits)",
+    "amount_cr": null,
+    "note": "Sanctioned working capital limits in excess of Rs 5 Crores, in aggregate, on the basis of security of current assets"
+   },
+   {
+    "lender_or_type": "Term Loans",
+    "amount_cr": null,
+    "note": "Applied for the purpose for which they were obtained; no diversion"
+   },
+   {
+    "lender_or_type": "Non-current Borrowings",
+    "amount_cr": 87.21,
+    "note": "As per Balance Sheet (Rs 8,720.82 Lacs)"
+   },
+   {
+    "lender_or_type": "Current Borrowings",
+    "amount_cr": 235.49,
+    "note": "As per Balance Sheet (Rs 23,549.36 Lacs)"
+   },
    {
     "lender_or_type": "Fixed Deposits (Unsecured Loans)",
     "amount_cr": 87.21,
@@ -1079,12 +1219,12 @@
    {
     "lender_or_type": "Punjab National Bank - Cash Credit (Secured)",
     "amount_cr": 120.49,
-    "note": "Secured against hypothecation of raw material, stores, semi-finished goods, finished goods, book debts; collateral: equitable mortgage of land & building of Nizamabad unit, lease rights on land of Malda unit, building and P&M of Nizamabad & Malda units"
+    "note": "Secured against hypothecation of raw material, stores, semi-finished goods, finished goods, book debts and collateral security of land & building of Nizamabad unit, lease rights on land of Malda unit, building and P&M of Nizamabad & Malda units."
    },
    {
     "lender_or_type": "Citi Bank NA - WCDL (Secured)",
     "amount_cr": 65.0,
-    "note": "Secured against charge on part of land at G T Road, Phagwara"
+    "note": "Secured against charge on part of land at G T Road, Phagwara."
    },
    {
     "lender_or_type": "YES Bank Ltd - WCDL (Unsecured)",
@@ -1092,48 +1232,65 @@
     "note": ""
    },
    {
-    "lender_or_type": "Current maturity of long term borrowing (Secured)",
-    "amount_cr": 0.0,
-    "note": "Was secured against hypothecation of P&M of Rehana Jattan Unit and collateral first pari passu charge on P&M and equitable mortgage of land & building of Gurplah Unit; NIL in current year"
-   },
-   {
     "lender_or_type": "Punjab National Bank - Cash Credit",
-    "amount_cr": 120.4936,
+    "amount_cr": 120.49,
     "note": "Secured against hypothecation of raw material, stores, semi-finished goods, finished goods, book debts and collateral security of land & building of Nizamabad unit, lease rights on land of Malda unit, building and P&M of units"
    },
    {
     "lender_or_type": "Yes Bank Ltd - Cash Credit (Sukhjit Mega Food Park)",
-    "amount_cr": 7.5253,
+    "amount_cr": 7.53,
     "note": "Secured against hypothecation of raw material, stores, semi-finished goods, finished goods and book debts of Sukhjit Mega Food Park"
    },
    {
     "lender_or_type": "Citi Bank NA - WCDL",
-    "amount_cr": 65,
-    "note": "Secured against charge on part of land located at G T Road, Phagwara"
+    "amount_cr": 65.0,
+    "note": "Secured against charge on part of land at G T Road, Phagwara"
    },
    {
     "lender_or_type": "Yes Bank Ltd - WCDL (Unsecured)",
-    "amount_cr": 50,
+    "amount_cr": 50.0,
     "note": "Unsecured"
    },
    {
     "lender_or_type": "Fixed Deposits (Unsecured, includes from Directors)",
-    "amount_cr": 87.2082,
-    "note": "Maturity period ranging from 1 to 3 years"
-   },
-   {
-    "lender_or_type": "Lease Liability",
-    "amount_cr": 15.1756,
-    "note": ""
+    "amount_cr": 87.21,
+    "note": "Maturity period 1-3 years, includes Rs 4.45 crores from Directors (PY Rs 2.92 crores)"
    }
   ],
+  "litigation": [
+   "No Corporate Insolvency Resolution Process initiated against the Company or any of its subsidiaries under the Insolvency and Bankruptcy Code, 2016",
+   "No significant and material order passed by any Regulator, Court, Tribunal which may impact the going concern status of the Company and Company's operations in future",
+   "No instance of fraud during the year under reference which required the Statutory Auditors to report to the Audit Committee and/or to the Board under Section 143(12) of Act",
+   "No case of one time settlement with any Bank or Institution",
+   "Central Excise Duty demand of Rs 28.93 Crores pending with Commissioner, GST, Jalandhar",
+   "Power distribution demand of Rs 0.82 Crores stayed by Hon'ble High Court of Andhra Pradesh",
+   "Income Tax demands of Rs 7.49 Crores pending before CIT (Appeals)",
+   "Central Excise Duty dispute of Rs 28.93 crores pending before Supreme Court since 2013-14 regarding classification of Maize Starch vs Modified Starch",
+   "A.P. Northern Power Distribution Company Ltd dispute of Rs 0.82 crores stayed by Andhra Pradesh High Court",
+   "Income Tax disputes totaling Rs 7.49 crores pending before CIT (Appeals)",
+   "Central Excise Duty dispute of Rs 28.93 crores since 1997 - CESTAT decided in favour of industry, Department's appeal pending before Supreme Court since 2013-14",
+   "A.P. Northern Power Distribution Company Ltd demand of Rs 0.82 crores - petition admitted by Andhra Pradesh High Court, demand stayed",
+   "Income Tax demands of Rs 7.49 crores - appeals filed before CIT (Appeals), pending"
+  ],
   "contingent_liabilities": [
+   {
+    "nature": "Disputed Central Excise Duty demand (excluding penalty & interest) alleging sale of Maize Starch as Modified Starch since 01/04/1997",
+    "amount_cr": 28.93
+   },
+   {
+    "nature": "Disputed demand for R&C measures by A.P. Northern Power Distribution Company Ltd., Nizamabad against exemption enjoyed by the unit",
+    "amount_cr": 0.82
+   },
+   {
+    "nature": "Disputed Income Tax demands (including disallowance u/s 43B, disallowance against Supreme Court settled law, and other disallowances)",
+    "amount_cr": 7.49
+   },
    {
     "nature": "LCs / Bank Guarantees for power connections and import of machinery",
     "amount_cr": 10.22
    },
    {
-    "nature": "Common Bond for EPCG scheme export obligation",
+    "nature": "Bond in favour of Assistant Commissioner of Customs for EPCG scheme",
     "amount_cr": 9.0
    },
    {
@@ -1141,11 +1298,11 @@
     "amount_cr": 64.69
    },
    {
-    "nature": "Disputed Central Excise Duty (excluding penalty & interest)",
+    "nature": "Disputed Central Excise Duty demand (excluding penalty & interest)",
     "amount_cr": 28.93
    },
    {
-    "nature": "Disputed demand by A.P. Northern Power Distribution Company Ltd. (excluding interest)",
+    "nature": "Disputed demand by A.P. Northern Power Distribution Company Ltd (excluding interest)",
     "amount_cr": 0.82
    },
    {
@@ -1158,28 +1315,12 @@
    },
    {
     "nature": "Bond in favour of Assistant Commissioner of Customs for EPCG scheme exemption",
-    "amount_cr": 9
-   },
-   {
-    "nature": "Pending Export obligation under EPCG scheme",
-    "amount_cr": 64.69
-   },
-   {
-    "nature": "Disputed Central Excise Duty demand (excluding penalty & interest)",
-    "amount_cr": 28.93
+    "amount_cr": 9.0
    },
    {
     "nature": "Disputed demand from A.P. Northern Power Distribution Company Ltd (excluding interest)",
     "amount_cr": 0.82
    }
-  ],
-  "litigation": [
-   "Central Excise Duty dispute: Rs 28.93 crore demand since 01/04/1997 alleging sale of Maize Starch as Modified Starch; CESTAT decided in favour of industry; Department's appeal pending before Supreme Court since 2013-14",
-   "A.P. Northern Power Distribution Company Ltd.: Rs 0.82 crore wrongly levied for R&C measures; petition admitted by Andhra Pradesh High Court; demand stayed",
-   "Income Tax: Rs 7.49 crore demand including Rs 2.51 crore disallowance u/s 43B, Rs 0.52 crore disallowance against Supreme Court settled law, Rs 4.46 crore disallowance on estimation basis; appeals filed before CIT(Appeals)",
-   "Central Excise Duty dispute of Rs 28.93 crores since 1997, pending before Supreme Court since 2013-14",
-   "A.P. Northern Power Distribution Company Ltd demand of Rs 0.82 crores, stayed by High Court of Andhra Pradesh",
-   "Income Tax demands of Rs 7.49 crores, appeals pending before CIT(Appeals)"
   ]
  }
 }

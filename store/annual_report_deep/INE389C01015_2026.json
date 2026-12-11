@@ -6,16 +6,91 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 681305,
  "chunks": 18,
- "chunks_ok": 13,
+ "chunks_ok": 18,
+ "reread": 1,
  "facts": {
   "business": {
-   "description": "The Company is a Personal Protective Equipment (PPE) manufacturer and exporter.",
-   "value_chain_position": "manufacturer",
+   "description": "Mallcom (India) Limited is an integrated personal protective equipment (PPE) manufacturer offering a comprehensive head-to-toe portfolio including protective footwear, gloves, helmets, apparel, and respiratory protection. The company operates 13 manufacturing facilities across India with over one million square feet of infrastructure and serves customers in more than 55 countries across six continents.",
    "products": [
     {
-     "name": "Safety Shoes",
+     "name": "Safety shoes",
+     "share_of_revenue_pct": 48,
+     "note": "FY 25-26 revenue mix"
+    },
+    {
+     "name": "Gloves",
+     "share_of_revenue_pct": 28,
+     "note": "FY 25-26 revenue mix"
+    },
+    {
+     "name": "Garments",
+     "share_of_revenue_pct": 22,
+     "note": "FY 25-26 revenue mix"
+    },
+    {
+     "name": "Others",
+     "share_of_revenue_pct": 2,
+     "note": "FY 25-26 revenue mix"
+    },
+    {
+     "name": "Safety footwear",
+     "share_of_revenue_pct": 48,
+     "note": "Largest product category"
+    },
+    {
+     "name": "Head protection (helmets, bump caps)",
+     "share_of_revenue_pct": null,
+     "note": "EN 812:2012-certified Coral Bump Cap launched; Ruby premium international helmet and Pro Hat with forced-air circulation in pipeline"
+    },
+    {
+     "name": "Hand protection (gloves)",
+     "share_of_revenue_pct": null,
+     "note": "PU and NBR seamless gloves for IS 6994 certification; graphene-enhanced polyethylene yarns, tungsten reinforcement, NBR-coated gauntlet glove"
+    },
+    {
+     "name": "Body protection (FR garments, high-visibility vests, arc-flash layering)",
+     "share_of_revenue_pct": null,
+     "note": "BIS-certified FR and high-visibility range; NC Flash range; warp-knit, mesh, tricot structures; RFID-based traceability"
+    },
+    {
+     "name": "Foot protection (safety shoes, gumboots, occupational footwear)",
+     "share_of_revenue_pct": null,
+     "note": "Sport-inspired safety footwear; refreshed gumboot portfolio; developed per IS 15298; CAD-based validation and prototype trials"
+    },
+    {
+     "name": "Safety helmets",
      "share_of_revenue_pct": null,
      "note": ""
+    },
+    {
+     "name": "Protective eyewear",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Face shields",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Respirators",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Protective clothing",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Hearing protection",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Safety products",
+     "share_of_revenue_pct": null,
+     "note": "Includes rainwear, helmets, and other personal protective equipment"
     },
     {
      "name": "Knitted Gloves",
@@ -38,12 +113,17 @@
      "note": ""
     },
     {
+     "name": "MVSFT (Dipped Gloves)",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
      "name": "Shoe Uppers",
      "share_of_revenue_pct": null,
      "note": ""
     },
     {
-     "name": "MSPL (Garments)",
+     "name": "Tannery",
      "share_of_revenue_pct": null,
      "note": ""
     },
@@ -80,27 +160,17 @@
     {
      "name": "Textile Garments",
      "share_of_revenue_pct": null,
-     "note": "Manufactured and Traded"
-    },
-    {
-     "name": "Others",
-     "share_of_revenue_pct": null,
-     "note": "Manufactured and Traded"
+     "note": "Manufactured and traded"
     },
     {
      "name": "Helmets",
      "share_of_revenue_pct": null,
-     "note": "Finished Goods and WIP"
-    },
-    {
-     "name": "Nitrile Dipped & Other Synthetic Gloves",
-     "share_of_revenue_pct": null,
-     "note": "Manufactured by subsidiary Mallcom VSFT Gloves Pvt. Ltd."
+     "note": "Finished goods and WIP"
     },
     {
      "name": "Personal Protective Equipment (PPE)",
      "share_of_revenue_pct": null,
-     "note": "Dealt by subsidiary Mallcom Safety Pvt. Ltd."
+     "note": "Includes Nitrile Dipped & Other Synthetic Gloves"
     },
     {
      "name": "Personal Protective Equipments (Others)",
@@ -108,26 +178,188 @@
      "note": "Finished Goods"
     }
    ],
+   "customers": [
+    "Industrial customers across manufacturing, construction, infrastructure, mining, engineering, energy, logistics and healthcare",
+    "Large industrial customers in construction, infrastructure, oil and gas, mining, manufacturing and logistics",
+    "Dealers and distributors across 15 countries",
+    "More than 150 primary customers",
+    "OEM customers",
+    "Domestic branded market customers",
+    "Export customers across 55+ countries",
+    "Infrastructure sector",
+    "Construction sector",
+    "Manufacturing sector",
+    "Engineering sector",
+    "Automotive sector",
+    "Logistics sector",
+    "Private label customers in LATAM, USA, Australia & New Zealand",
+    "Dealer and reseller network (1,000 new resellers added via SMILE programme)",
+    "Channel partners across domestic and international markets",
+    "Healthcare",
+    "Construction",
+    "Manufacturing",
+    "Oil and gas",
+    "Mining",
+    "Chemicals",
+    "Pharmaceuticals",
+    "Logistics",
+    "Infrastructure",
+    "Emergency services",
+    "Industrial workers",
+    "Corporate clients",
+    "Government agencies"
+   ],
+   "geographies": [
+    {
+     "name": "Europe",
+     "share_pct": 75,
+     "note": "Approximate share of export revenues"
+    },
+    {
+     "name": "India",
+     "share_pct": null,
+     "note": "Home market, largest revenue contributor"
+    },
+    {
+     "name": "Africa",
+     "share_pct": null,
+     "note": "Grew ~106% in FY 25-26"
+    },
+    {
+     "name": "Middle East and North Africa",
+     "share_pct": null,
+     "note": "Grew ~296% in FY 25-26"
+    },
+    {
+     "name": "United States",
+     "share_pct": null,
+     "note": "Challenged by tariff-related disruptions"
+    },
+    {
+     "name": "Asia",
+     "share_pct": 47
+    },
+    {
+     "name": "Europe",
+     "share_pct": 33
+    },
+    {
+     "name": "Americas",
+     "share_pct": 18
+    },
+    {
+     "name": "Africa",
+     "share_pct": 1
+    },
+    {
+     "name": "Australia",
+     "share_pct": 1
+    },
+    {
+     "name": "Pan-India (domestic)",
+     "share_pct": null
+    },
+    {
+     "name": "International exports (emerging PPE markets, LATAM, USA, Australia & New Zealand)",
+     "share_pct": null
+    },
+    {
+     "name": "Exports to 50+ countries across six continents",
+     "share_pct": null
+    },
+    {
+     "name": "India",
+     "share_pct": null
+    },
+    {
+     "name": "International markets",
+     "share_pct": null
+    },
+    {
+     "name": "Outside India",
+     "share_pct": null
+    },
+    {
+     "name": "Within India",
+     "share_pct": null
+    }
+   ],
    "plants": [
     {
-     "location": "Falta SEZ, Falta, 24 Parganas (South), W.B. India",
+     "location": "Chandipur, West Bengal",
+     "capacity": "Expanded facility, part of ~Rs 104.87 crore investment programme"
+    },
+    {
+     "location": "Sanand, Gujarat",
+     "capacity": "Greenfield facility, part of ~Rs 104.87 crore investment programme"
+    },
+    {
+     "location": "Ahmedabad, Gujarat",
+     "capacity": "Gloves manufacturing facility"
+    },
+    {
+     "location": "Uttarakhand",
+     "capacity": "Manufacturing facility"
+    },
+    {
+     "location": "West Bengal (multiple)",
+     "capacity": "Multiple manufacturing facilities"
+    },
+    {
+     "location": "Sanand",
+     "capacity": "Protec workwear facility, cumulative capital investment ~Rs 80.63 crore"
+    },
+    {
+     "location": "Chandipur",
+     "capacity": "Industrial safety footwear facility, investment ~Rs 24.24 crore"
+    },
+    {
+     "location": "13 manufacturing facilities across operations",
+     "capacity": "1+ million sq. ft. infrastructure, integrated production and testing capabilities"
+    },
+    {
+     "location": "Sanand, Ahmedabad (glove manufacturing facility)",
+     "capacity": "Not specified; built near raw material suppliers and skilled workforce; improved supply chain coordination and reduced procurement lead times during FY 25-26"
+    },
+    {
+     "location": "Chandipur (Community Skill Development Centre)",
+     "capacity": "Not specified"
+    },
+    {
+     "location": "Bantala (Community Skill Development Centre)",
+     "capacity": "Not specified"
+    },
+    {
+     "location": "Leather business manufacturing facilities (safety shoes, hand gloves, face masks, helmets)",
+     "capacity": "Over 1,200 employees managed by VP Operations"
+    },
+    {
+     "location": "Workwear unit (greenfield projects across domestic and international locations)",
+     "capacity": "Not specified"
+    },
+    {
+     "location": "Falta SEZ, 24 Parganas (South), West Bengal",
      "capacity": ""
     },
     {
-     "location": "Kolkata Leather Complex, Bantala, 24 Parganas (South), W.B. India",
+     "location": "Kolkata Leather Complex, Bantala, 24 Parganas (South), West Bengal",
      "capacity": ""
     },
     {
-     "location": "Ghatakpukur, Chandipur, 24 Parganas (South), W.B. India",
+     "location": "Ghatakpukur, Chandipur, 24 Parganas (South), West Bengal",
      "capacity": ""
     },
     {
-     "location": "Haridwar, Uttrakhand",
+     "location": "Haridwar, Uttarakhand",
      "capacity": ""
     },
     {
      "location": "Ahmedabad, Gujarat",
      "capacity": ""
+    },
+    {
+     "location": "Chandipur, South 24 Parganas, West Bengal",
+     "capacity": "Not specified"
     },
     {
      "location": "Plot No. SM 39/1, Sanand Industrial Estate, Opposite Ford Plant, GIDC, Near Shiyawada Cross Road, Ahmedabad, Sanand, GUJARAT, India - 382110",
@@ -158,60 +390,227 @@
      "capacity": ""
     },
     {
-     "location": "Gujarat",
-     "capacity": ""
-    },
-    {
-     "location": "West Bengal",
-     "capacity": ""
-    },
-    {
-     "location": "Uttarakhand",
-     "capacity": ""
-    },
-    {
      "location": "Ahemdabad (Gujarat Industrial Development Corporation)",
      "capacity": ""
     }
    ],
-   "geographies": [
-    {
-     "name": "Outside India",
-     "share_pct": null
-    },
-    {
-     "name": "Within India",
-     "share_pct": null
-    }
-   ],
    "raw_materials": [
+    "Polymers",
+    "Plastics",
+    "Leather",
+    "Advanced yarns",
+    "Coatings",
+    "Application-specific materials",
+    "Raw materials sourced from within India: 76%",
+    "Imported and foreign currency-linked raw materials",
+    "Fabrics and trims",
+    "ABS shell",
+    "High-density EVA cushioning",
+    "Graphene-enhanced polyethylene yarns",
+    "Tungsten reinforcement",
+    "NBR coating",
+    "Flame-retardant fabrics",
+    "Warp-knit, mesh, tricot structures",
+    "PU and NBR for seamless gloves",
+    "Materials for gumboots and safety footwear",
+    "Raw materials for safety products manufacturing",
     "Raw Materials (Including Carriage Inward)",
     "Consumable Stores",
-    "Packing Materials",
-    "Raw Materials",
-    "Stores & Consumables"
+    "Packing Materials"
    ],
+   "value_chain_position": "manufacturer",
    "end_markets": [
-    "Industrial Safety",
-    "export"
+    "Manufacturing",
+    "Construction",
+    "Infrastructure",
+    "Mining",
+    "Engineering",
+    "Energy",
+    "Logistics",
+    "Healthcare",
+    "Industrial safety",
+    "Infrastructure development",
+    "Automotive",
+    "Occupational safety",
+    "Oil and gas",
+    "Chemicals",
+    "Pharmaceuticals",
+    "Emergency services",
+    "Industrial Safety Products"
    ],
    "brands_or_certifications": [
-    "B-17 Bond",
-    "100% EOU",
-    "SEZ units"
+    "ISO",
+    "SA 8000",
+    "SEDEX",
+    "Fair Wear Foundation",
+    "EN standards",
+    "BIS",
+    "ANSI",
+    "ASTM",
+    "UKCA",
+    "AS/NZS",
+    "Mallcom brand",
+    "Protec workwear",
+    "Indian and international safety standards certifications",
+    "ICRA A long-term rating",
+    "ICRA A1 short-term rating",
+    "EN 812:2012 (Coral Bump Cap)",
+    "IS 2925 (industrial safety helmets)",
+    "IS 6994 (protective gloves against mechanical risks - certification awaited)",
+    "IS 15298 (occupational footwear)",
+    "BIS certification (FR and high-visibility products)",
+    "EN certification (planned for Ruby helmet)",
+    "DPIIT grant for Footwear Design Studio",
+    "SMILE programme (channel engagement)",
+    "Stitching Training School (workforce development)",
+    "BIS standards",
+    "Great Place to Work\u00ae certification",
+    "ICRA credit rating: [ICRA]A (Stable) for long-term, [ICRA]A1 for short-term",
+    "ISO certifications (implied by quality standards)"
    ]
   },
   "outlook": [
+   {
+    "statement": "The structural case for industrial safety in India and across the developing world remains compelling. BIS certification requirements, formalisation of manufacturing value chains, Make in India initiative and steady march of occupational safety regulation will continue to expand the addressable market for organised, quality-certified PPE providers.",
+    "period": "Coming years"
+   },
+   {
+    "statement": "Mallcom enters the coming years from a position of strength: a larger and more capable manufacturing platform, a stronger brand, a growing presence across three high-potential geographies and relationships built through decades of delivered commitments.",
+    "period": "Coming years"
+   },
+   {
+    "statement": "Current manufacturing infrastructure provides visibility to support revenues of approximately Rs 1,000 crore without proportionate incremental capital investment.",
+    "period": "Coming years"
+   },
+   {
+    "statement": "Priorities: progressively improving utilisation across all facilities, strengthening branded sales penetration in India, Africa and the Middle East, continuing to build distribution reach and customer relationships, and driving operating leverage.",
+    "period": "Coming years"
+   },
+   {
+    "statement": "Focus on improving utilisation at Sanand and Chandipur facilities, scaling PU-coated gloves and PVC gumboots, strengthening domestic branded business, and expanding across emerging international markets",
+    "period": "FY 26-27"
+   },
+   {
+    "statement": "Long-term outlook for PPE sector remains constructive supported by occupational safety awareness, stronger regulation, infrastructure development, industrial expansion, and rising preference for certified products",
+    "period": "Long-term"
+   },
+   {
+    "statement": "Quality expectations in the PPE sector will continue to rise as customers place greater emphasis on performance, compliance, traceability and manufacturing reliability. Mallcom will strengthen testing and inspection, deepen process standardisation, expand technology-led quality controls and align products with evolving customer and regulatory requirements.",
+    "period": "Ongoing / FY 26-27"
+   },
+   {
+    "statement": "Mallcom will continue strengthening innovation across head, hand, body and foot protection. The company will advance ventilated helmets, cut-resistant gloves, flame-retardant garments and contemporary safety footwear while deepening material research and customer collaboration. It will also strengthen digital traceability, shorten development cycles, increase manufacturing automation and align products with evolving BIS and international standards.",
+    "period": "FY 26-27"
+   },
+   {
+    "statement": "The workplace safety industry is expected to benefit from increasing regulatory focus, growing industrial activity and rising awareness of employee well-being. Mallcom will continue strengthening its distribution ecosystem, expanding brand visibility and deepening customer engagement across domestic and international markets, focusing on leveraging product innovation, channel partnerships and digital outreach to enhance market penetration and customer acquisition.",
+    "period": "FY 26-27 and beyond"
+   },
+   {
+    "statement": "Mallcom will continue building a future-ready workforce by combining internal career development with targeted external recruitment. The company will strengthen succession planning, deepen technical and leadership capabilities and create more opportunities for women, fresh graduates and local communities. Digital workforce systems will improve transparency and consistency, while AI and data-led tools will support better planning and decision-making.",
+    "period": "Ongoing / FY 26-27"
+   },
+   {
+    "statement": "In FY 26-27, Mallcom's CSR approach will continue to focus on high-impact, need-based interventions across road safety, education, community infrastructure, and social welfare. The company aims to deepen engagement with credible partners and strengthen programmes that deliver measurable, long-term community outcomes.",
+    "period": "FY 26-27"
+   },
+   {
+    "statement": "Global growth is projected at 3.0% in 2026, before broadly recovering to 3.4% in 2027. Global inflation is expected to rise to 4.7% in 2026, as the disinflation trend since 2024 stalls, before easing to 3.9% in 2027.",
+    "period": "2026-2027"
+   },
+   {
+    "statement": "India's expanding manufacturing base, infrastructure investments and increasing emphasis on workplace safety are expected to support sustained demand for personal protective equipment. The company has set a target of achieving Rs 1,000 crore in revenue by FY 27-28, while continuing to strengthen its portfolio with sustainable, high-quality protective solutions.",
+    "period": "FY 27-28"
+   },
+   {
+    "statement": "The Company recognizes that the competence and quality of its employees are key drivers of its sustained success and remains committed to enhancing their capabilities and equipping them with skills required to effectively adapt to technological advancements.",
+    "period": "FY 2025-26 and ongoing"
+   },
    {
     "statement": "With a vision for growth, Mallcom is committed to expanding its operational units and enhancing existing capacities, striving to attain global recognition in its sector.",
     "period": ""
    },
    {
-    "statement": "Draft Scheme of Amalgamation between Mallcom (India) Limited and its wholly-owned subsidiary Mallcom VSFT Gloves Private Limited, pursuant to Section 233 of the Companies Act, 2013, as approved by the Board of Directors in its meeting held on 19 May 2025, is currently awaiting final approval from the Kolkata Bench of the NCLT.",
+    "statement": "The lease of the industrial plot at Sanand carries an option to renew for a further period of 99 years at the end of the initial term; the Company has assessed that exercise of the option is reasonably certain and the option period has accordingly been included from the lease term.",
     "period": ""
    }
   ],
   "capex_plans": [
+   {
+    "item": "Expansion of Chandipur manufacturing facility and commissioning of greenfield facility at Sanand",
+    "amount_cr": 104.87,
+    "timeline": "Completed during FY 25-26 (24-month investment programme)"
+   },
+   {
+    "item": "Protec workwear facility at Sanand",
+    "amount_cr": 80.63,
+    "timeline": "Completed FY 25-26"
+   },
+   {
+    "item": "Industrial safety footwear facility at Chandipur",
+    "amount_cr": 24.24,
+    "timeline": "Completed FY 25-26"
+   },
+   {
+    "item": "PU-coated gloves and PVC gumboots manufacturing",
+    "amount_cr": null,
+    "timeline": "Commenced FY 25-26"
+   },
+   {
+    "item": "Total capital expenditure FY 25-26",
+    "amount_cr": 131.04,
+    "timeline": "FY 25-26"
+   },
+   {
+    "item": "Capital expenditure FY 24-25",
+    "amount_cr": 78.67,
+    "timeline": "FY 24-25"
+   },
+   {
+    "item": "Capital expenditure FY 23-24",
+    "amount_cr": 26.33,
+    "timeline": "FY 23-24"
+   },
+   {
+    "item": "Footwear Design Studio setup",
+    "amount_cr": null,
+    "timeline": "FY 25-26 (DPIIT grant awarded)"
+   },
+   {
+    "item": "Sanand glove manufacturing facility (built/expanded)",
+    "amount_cr": null,
+    "timeline": "FY 25-26 impact noted"
+   },
+   {
+    "item": "Stitching Training School establishment",
+    "amount_cr": null,
+    "timeline": "FY 25-26"
+   },
+   {
+    "item": "Automation interventions: CNC cutting machines, automatic Velcro attachment machines, packing software with ERP integration",
+    "amount_cr": null,
+    "timeline": "FY 25-26"
+   },
+   {
+    "item": "3D printer for gloves (in-house development and prototyping)",
+    "amount_cr": null,
+    "timeline": "FY 25-26"
+   },
+   {
+    "item": "Fabric inspection machines and spectrophotometers",
+    "amount_cr": null,
+    "timeline": "FY 25-26"
+   },
+   {
+    "item": "Helmet mould modifications (automatic unloading, fixed-insert technology)",
+    "amount_cr": null,
+    "timeline": "FY 25-26"
+   },
+   {
+    "item": "New moulds for sport-inspired safety footwear",
+    "amount_cr": null,
+    "timeline": "FY 25-26"
+   },
    {
     "item": "replicate solar panels and biomass heating facilities at new project in progress",
     "amount_cr": null,
@@ -223,30 +622,90 @@
     "timeline": "As at 31.03.2026"
    },
    {
-    "item": "Capex Letter of Credit for Rupee Term Loan",
-    "amount_cr": 35,
-    "timeline": ""
+    "item": "Rupee Term Loan for Capex",
+    "amount_cr": 35.0,
+    "timeline": "Repayable in 75 equal monthly instalments after a 9-month moratorium"
+   },
+   {
+    "item": "FCNR B Term Loan for Capex",
+    "amount_cr": 35.0,
+    "timeline": "Repayable in 75 equal monthly instalments after a 9-month moratorium"
    }
   ],
-  "auditor": {
-   "opinion": "Unmodified Audit Opinion",
-   "key_audit_matters": [
-    "Completeness, existence and accuracy of Revenue Recognition (Refer Note 3.01 and 23 to the standalone financial statements)",
-    "Existence and valuation of inventories",
-    "Completeness, existence and accuracy of Revenue Recognition (Refer Note 3.01 and 23 to the consolidated financial statements)",
-    "Existence and Valuation of Inventories (Refer note 3.14 and 10 of the Consolidated Financial Statements)"
-   ],
-   "name": "AGARWAL MAHESWARI & CO.",
-   "qualifications_or_emphasis": [
-    "Emphasis on pending litigations disclosed in Note 35",
-    "Provision for material foreseeable losses on long-term derivative contracts",
-    "No delay in transferring amounts to Investor Education and Protection Fund",
-    "Management representations on fund advances/receipts and Ultimate Beneficiaries",
-    "Audit trail feature in accounting software operated throughout year without tampering",
-    "No qualifications or adverse remarks in CARO reports for the Company and its subsidiaries"
-   ]
-  },
+  "risks": [
+   "Geopolitical tensions reshaping trade routes and rattling supply chains",
+   "Tariff-related disruptions in the United States from rapidly shifting policy",
+   "Raw material markets (particularly polymers and plastics) moving sharply and unpredictably",
+   "Europe burdened by subdued industrial activity and persistently elevated energy costs",
+   "Global industrial landscape caution replacing confidence",
+   "Prohibitive tariffs in the United States",
+   "Subdued demand in Europe",
+   "Lower realisations from OEM customers",
+   "Elevated raw material costs",
+   "Currency-linked input pressures",
+   "Higher employee, depreciation and finance costs from new facilities",
+   "Uncertainty in Europe and United States",
+   "Raw material prices, currency movements, tariffs, customer procurement patterns",
+   "Dependence on external labour sources could restrict production scalability, quality consistency and workforce continuity",
+   "Evolving customer expectations beyond protection alone (durability, functionality, comfort, compliance, reliable delivery)",
+   "Need to keep pace with evolving regulatory requirements and standards (BIS, international)",
+   "Global economic stagnation at 3.5% growth",
+   "Inflation volatility (global inflation expected to rise to 4.7% in 2026)",
+   "Geopolitical risks (war in Middle East, Strait of Hormuz assumptions)",
+   "Supply chain disruptions and raw material procurement lead times",
+   "Workforce availability and skill gaps in specialised manufacturing",
+   "Intense market competition from domestic manufacturers, international brands and low-cost suppliers",
+   "Supply chain disruptions due to dependence on raw material suppliers and global logistics",
+   "Product quality and liability risks as manufacturer of safety-critical products",
+   "Regulatory and export policy changes affecting profitability and market access",
+   "Working capital management challenges due to broad product portfolio and institutional customers",
+   "Foreign exchange and geopolitical risks from export-oriented operations",
+   "Reputation and product quality risks",
+   "Sustainability and ESG expectations increasing importance of sustainable manufacturing practices",
+   "Limited consumer-facing presence in retail and direct-to-consumer channels",
+   "Exposure to input cost volatility from raw material prices, freight costs and global supply chains",
+   "Limited presence in smart PPE technology adoption",
+   "Regulatory compliance risks",
+   "Market competition",
+   "Raw material price volatility",
+   "Foreign exchange fluctuations",
+   "Cybersecurity threats",
+   "Talent retention challenges",
+   "The Company is exposed to the risk of price fluctuation. The Company proactively manages these risks through forward booking and proactive vendor development practices.",
+   "Pending litigations: VAT Act 2017-18 demand of \u20b9296.24 lakh pending before West Bengal Taxation Tribunal; GST Act 2017-19 demand of \u20b9490.60 lakh (\u20b9245.30 lakh paid under protest) pending before Appellate Authority, Uttarakhand",
+   "Internal audit observations relating to ERP system",
+   "No material uncertainty exists as on the date of the audit report indicating that the Company is not capable of meeting its liabilities existing at the date of the balance sheet as and when they fall due within a period of one year",
+   "The Company operates in a regulatory and legal environment that, by nature, has a heightened element of litigation risk inherent to its operations.",
+   "The Company has not created provision for interest payable to MSME enterprises and the amount is not material to the financial statements.",
+   "The Company has not considered the impact of the New Labour Codes for its units located in West Bengal and Uttarakhand, as the respective State Governments have not yet notified the State Rules under the said Codes as at 31 March 2026.",
+   "Credit risk from trade receivables, deposits with banks, foreign exchange transactions and other financial instruments",
+   "Liquidity risk - risk that the Company may not be able to meet its financial obligations as they become due",
+   "Foreign currency risk from transactions denominated in foreign currencies (sale of goods, purchases of raw materials or capital goods)",
+   "Interest rate risk on non-current and current borrowings with floating interest rate",
+   "Price risk on investments in debt instruments measured at fair value through Other Comprehensive Income",
+   "Inventories may be subject to changing consumer demands and product developments",
+   "Significant degree of judgment required to assess net realizable value of inventories and appropriate level of provisioning for items which may be ultimately sold below cost",
+   "Existence and valuation of inventories identified as a key audit matter",
+   "Impact of New Labour Codes on gratuity liability for units in Gujarat (additional liability of Rs 5.01 lakhs recognised); impact not considered for West Bengal and Uttarakhand units as State Rules not yet notified.",
+   "Liquidity risk - risk that the Group may not be able to meet its financial obligations as they become due",
+   "Foreign currency risk from transactions denominated in foreign currencies (USD, EURO)",
+   "Price risk on debt investments measured at fair value through Other Comprehensive Income"
+  ],
   "governance": {
+   "director_changes": [
+    "Mr. Giriraj Mall (DIN: 01043022) re-appointed as Executive Director for five years from June 1, 2025 to May 31, 2030",
+    "Mr. Ajay Kumar Mall (DIN: 00470184) retires by rotation at ensuing AGM and offers himself for reappointment",
+    "Appointment of Ms. Srishty Mehra as Non-Executive Independent Director (26/07/2024)",
+    "Appointment of Ms. Mayuri Kaustubh Dhawale as Non-Executive Independent Director (26/07/2024)",
+    "Mr. Arindam Bose (DIN 05202786) is Chairperson, Non-Executive, Non-Independent Director",
+    "Mr. Ajay Kumar Mall (DIN:00470184) is Managing Director",
+    "Ms. Srishty Mehra (DIN: 01268588) is Non-Executive, Independent Director",
+    "Ms. Mayuri Kaustubh Dhavale is an Independent Women Director on the Board",
+    "None of the directors of the group's companies is disqualified as on 31st March 2026 from being appointed as a director in terms of Section 164(2) of the Act",
+    "Appointment of Mr. Rohan Mall as Whole-time Director w.e.f. 01.04.2025",
+    "Re-appointment of Mr. Ajay Kumar Mall as Managing Director for 5 years w.e.f. 01.04.2025"
+   ],
+   "auditor_change": "Appointment of M/s Agarwal Maheswari & Co. as Statutory Auditors for 5 years from 41st AGM (30/08/2025)",
    "top_shareholders": [
     {
      "name": "Mr. Ajay Kumar Mall",
@@ -265,11 +724,23 @@
      "pct": 52.2
     },
     {
+     "name": "Resident Individuals",
+     "pct": 15.82
+    },
+    {
+     "name": "Non-Resident Indians",
+     "pct": 5.64
+    },
+    {
+     "name": "Body Corporate",
+     "pct": 4.81
+    },
+    {
      "name": "Kadambini Securities Private Limited",
      "pct": 35.33
     },
     {
-     "name": "Ajay Kumar Mall",
+     "name": "AJAY KUMAR MALL",
      "pct": 16.43
     },
     {
@@ -281,25 +752,119 @@
      "pct": 5.18
     },
     {
-     "name": "Kadambini Securities Pvt. Ltd.",
-     "pct": null
+     "name": "Ajay Kumar Mall",
+     "pct": 42.15
     },
     {
-     "name": "Mallcom Holdings Pvt. Ltd.",
-     "pct": null
+     "name": "Mallcom Holdings Private Limited",
+     "pct": 20.3
+    },
+    {
+     "name": "Ajay Kumar Mall",
+     "pct": 16.43
     }
    ],
-   "promoter_holding_pct": 73.68
+   "promoter_holding_pct": 73.68,
+   "promoter_pledge_pct": 0
   },
   "people": {
+   "employees": 3500,
    "key_management": [
     {
      "name": "Ajay Kumar Mall",
-     "role": "Chairman, Managing Director & CEO"
+     "role": "Founder and Managing Director"
     },
     {
      "name": "Giriraj Mall",
      "role": "Executive Director"
+    },
+    {
+     "name": "Rohit Mall",
+     "role": "Associate Vice President"
+    },
+    {
+     "name": "Gaurav Raj",
+     "role": "Company Secretary & Compliance Officer"
+    },
+    {
+     "name": "Shyam Sundar Agrawal",
+     "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Mr. Ajay Kumar Mall",
+     "role": "Managing Director"
+    },
+    {
+     "name": "Mr. Giriraj Mall",
+     "role": "Executive Director"
+    },
+    {
+     "name": "Mayuri Kaustubh Dhavale",
+     "role": "Director"
+    },
+    {
+     "name": "Mr. Arindam Bose",
+     "role": "Director"
+    },
+    {
+     "name": "Dr. Himanshu Rai",
+     "role": "Director"
+    },
+    {
+     "name": "Srishty Mehra",
+     "role": "Director"
+    },
+    {
+     "name": "Jyoti Prakash Lakhotia",
+     "role": "Vice President - Operations (Leather Business)"
+    },
+    {
+     "name": "Rohit Mall",
+     "role": "Associate Vice President (Product Development, Branding, E-commerce, Business Development)"
+    },
+    {
+     "name": "Debraj Dutta",
+     "role": "Senior Manager \u2013 Human Resource"
+    },
+    {
+     "name": "Rahul Soni",
+     "role": "General Manager - Operations (Workwear Unit)"
+    },
+    {
+     "name": "Rohit Agarwal",
+     "role": "Zonal Sales Manager \u2013 Private Label Sales (LATAM, USA, Australia & New Zealand)"
+    },
+    {
+     "name": "Mr. Ajay Kumar Mall",
+     "role": "Chairman, Managing Director & CEO"
+    },
+    {
+     "name": "Mr. Arindam Bose",
+     "role": "Non-Executive Non-Independent Director"
+    },
+    {
+     "name": "Dr. Himanshu Rai",
+     "role": "Non-Executive Independent Director"
+    },
+    {
+     "name": "Ms. Mayuri Kaustubh Dhavale",
+     "role": "Non-Executive Independent Director"
+    },
+    {
+     "name": "Ms. Srishty Mehra",
+     "role": "Non-Executive Independent Director"
+    },
+    {
+     "name": "Mr. Shyam Sundar Agrawal",
+     "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Mr. Gaurav Raj",
+     "role": "Company Secretary & Compliance Officer"
+    },
+    {
+     "name": "Ajay Kumar Mall",
+     "role": "Chairman, Managing Director & CEO"
     },
     {
      "name": "Srishty Mehra",
@@ -311,27 +876,11 @@
     },
     {
      "name": "Arindam Bose",
-     "role": "Non-Executive, Non-Independent Director"
+     "role": "Non-Executive Non-Independent Director"
     },
     {
      "name": "Himanshu Rai",
      "role": "Non-Executive, Independent Director"
-    },
-    {
-     "name": "Shyam Sundar Agrawal",
-     "role": "Chief Financial Officer"
-    },
-    {
-     "name": "Mr. Arindam Bose",
-     "role": "Chairperson, Non-Executive, Non-Independent Director"
-    },
-    {
-     "name": "Ms. Srishty Mehra",
-     "role": "Non-Executive, Independent Director"
-    },
-    {
-     "name": "Ms. Mayuri Kaustubh Dhavale",
-     "role": "Independent Women Director"
     },
     {
      "name": "Ajay Kumar Mall",
@@ -346,10 +895,6 @@
      "role": "Company Secretary (ACS:71866)"
     },
     {
-     "name": "Mr. Ajay Kumar Mall",
-     "role": "Managing Director"
-    },
-    {
      "name": "Mr. Giriraj Mall",
      "role": "ED"
     },
@@ -360,6 +905,26 @@
     {
      "name": "Mr. Gaurav Raj",
      "role": "CS"
+    },
+    {
+     "name": "Ajay Kumar Mall",
+     "role": "Chairman & Managing Director"
+    },
+    {
+     "name": "Rohan Mall",
+     "role": "Whole-time Director"
+    },
+    {
+     "name": "Girish Kumar Mall",
+     "role": "Whole-time Director"
+    },
+    {
+     "name": "A.K. Basu",
+     "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Nidhi Marwaha",
+     "role": "Company Secretary"
     },
     {
      "name": "Mr. Ajay Kumar Mall",
@@ -381,100 +946,108 @@
      "name": "Gaurav Raj",
      "role": "Company Secretary"
     }
-   ],
-   "employees": 365
+   ]
   },
   "other_notable": [
-   "Foreign Exchange Earnings 2025-26: Rs 26,013.92 Lakhs; 2024-25: Rs 25,549.20 Lakhs",
-   "Foreign Exchange Outgo 2025-26: Rs 6,486.82 Lakhs; 2024-25: Rs 4,029.66 Lakhs",
-   "No material capital investment on energy conservation equipment during the year",
-   "R&D expenditure clubbed with normal business expenses, not shown separately",
-   "Board met 5 times in FY 2025-26: 19 May 2025, 4 August 2025, 6 October 2025, 13 November 2025, 20 January 2026",
+   "More than 90% of business comes from repeat customers",
+   "Women account for approximately 33% of workforce",
+   "Company is debt-free with no equity dilution for recent capex",
+   "Integrated manufacturing model and backward integration initiatives",
+   "Captive testing capabilities and defined quality checkpoints",
+   "Active participation in trade bodies: FIEO, AEPC, CII, CLE, SAMA",
+   "Annual production capacity: Helmets 1.2M, Apparel 3.6M, Masks 150M, Enhanced NBR Gloves 14M, Leather gloves 12M, New PU gloves 2.5M, New PVC gumboot 0.1M, Knitted gloves 2.8M, Shoes 3M",
+   "Women represent approximately 33% of workforce",
+   "Established Stitching Training School, trained 90+ stitchers, increased in-house stitching production by ~25%",
+   "Health and safety training coverage 95%, skill-development training coverage 100%",
+   "CSR expenditure Rs 0.68 crore (Rs 67.95 lakh), reached 2,000+ beneficiaries",
+   "Environmental systems at newer facilities: Zero Liquid Discharge, Sewage Treatment Plants, water reuse mechanisms",
+   "DMF recovery plant for gloves operations",
+   "Clean energy generation through boilers",
+   "Marketing arm established in UAE to deepen Middle East and Africa presence",
+   "ICRA reaffirmed long-term rating at ICRA A with Stable outlook, assigned ICRA A1 short-term rating",
+   "Current ratio improved from 1.51 to 1.54 times",
+   "Inventory declined from Rs 143.20 crore to Rs 138.40 crore despite 10.8% revenue growth",
+   "Trade receivables increased from Rs 83.30 crore to Rs 86.20 crore",
+   "Net worth increased from Rs 298.64 crore to Rs 318.37 crore (6.6% increase)",
+   "EBITDA stable at Rs 60.50 crore vs Rs 60.90 crore previous year",
+   "PAT Rs 30.00 crore (FY 24-25 included one-time capital gain of Rs 25.40 crore from land sale)",
+   "Revenue from operations grew 10.8% to Rs 539.60 crore",
+   "RoCE moderated from 16.90% to 14.62%, RoE from 19.22% to 9.42%",
+   "Depreciation increased from Rs 9.60 crore to Rs 12.40 crore, finance costs from Rs 6.10 crore to Rs 8.20 crore",
+   "Cash and cash equivalents Rs 4.00 crore as on March 31, 2026",
+   "India's registered factories projected to reach 100 million by 2030",
+   "Union Government capex commitment over Rs 12.2 lakh crore in FY 26-27",
+   "Manufacturing sector projected to contribute US$ 1 trillion to economy by 2030",
+   "PPE market: US$ 811.5 million in 2024, projected US$ 2,598.5 million in 2030",
+   "Production capacities: 1.2 million safety helmets, 2.5 million PU-coated gloves, 17 million NBR gloves, 4 million shoes",
+   "CSR contribution: Rs 67.95 lakh in FY 25-26 (Rs 91.84 lakh in FY 24-25)",
+   "CSR beneficiaries: 2,000+ reached through 5 initiatives across road safety, education, community infrastructure, health/hygiene, social inclusion",
+   "Stitching Training School contributed ~25% increase in in-house stitching production; progressing toward 50:50 male-to-female workforce ratio by FY 29-30",
+   "PQCDSMS projects cover 4 improvement dimensions",
+   "4 learning pillars: leadership, technical capability, regulatory compliance, market awareness",
+   "8 enablers of women's participation: inclusive hiring, equal opportunity, safe workplace, supportive infrastructure, health/well-being, skill development, flexible support, respectful culture",
+   "Sales team expanded from 43 to 55 members; 4 new dealers added; 13 industry exhibitions participated",
+   "SMILE programme added 1,000 new resellers",
+   "6 seminars and industry sessions on workplace safety and PPE awareness",
+   "India real GDP growth: 7.7% in FY 25-26 (7.1% in FY 24-25); Real GDP at constant prices: Rs 323.12 lakh crore",
+   "GVA growth: 7.9% in FY 25-26; Services sector expanded 9.0%; Nominal GVA: Rs 314.87 lakh crore",
+   "CPI inflation: 2.1% full-year FY 25-26; 125 bps cumulative rate reductions",
+   "DPIIT grant awarded for Footwear Design Studio setup",
+   "Helmet mould cycle reduction: ~5 seconds; ultrasonic welding reduced chin strap attachment from ~15 to 9 seconds",
+   "Lower DMF levels in PU gloves: 50% below required norms; PFAS-free formulation: 100% achieved for gumboot range",
+   "3D printer for gloves enables faster product development, greater design control, reduced external dependence",
+   "Fabric inspection machines and spectrophotometers for material assurance",
+   "RFID-based traceability for FR and high-visibility products",
+   "CAD-based validation, prototype trials, supplier collaboration for footwear development",
+   "Company earned Great Place to Work\u00ae certification in FY 24-25",
+   "Board held 5 meetings during FY 25-26",
    "Independent Directors met twice without Executive Directors and management",
-   "Mr. Giriraj Mall is brother of Mr. Ajay Kumar Mall",
-   "Remuneration FY 2025-26: Ajay Kumar Mall Rs 57,71,016; Giriraj Mall Rs 47,39,086 (includes gross salary, bonus, PF, gratuity)",
-   "Non-Executive Directors sitting fees FY 2025-26: Srishty Mehra Rs 96,000; Mayuri Kaustubh Dhavale Rs 96,000; Himanshu Rai Rs 40,000; Arindam Bose Rs 80,000",
-   "Audit Committee met 5 times in FY 2025-26 on same dates as Board",
-   "Nomination and Remuneration Committee met once on 19 May 2025",
-   "CSR Committee met once on 19 May 2025",
-   "Stakeholders Relationship Committee met once on 19 May 2025",
-   "Dividend history for the last 5 years: 30% dividend (Rs 3.00 per share) each year from 2020-21 to 2024-25, total dividend amount Rs 1,87,20,000 each year.",
-   "The Company's shares are listed on BSE Limited (539400) and National Stock Exchange of India Ltd (MALLCOM).",
-   "Registrar & Share Transfer Agent: Niche Technologies Pvt. Ltd., 3A Auckland Place, 7th Floor, Room No. 7A & 7B, Kolkata- 700017.",
-   "Credit Rating by ICRA Limited dated January 22, 2026: [ICRA]A (Stable) for Long-term, [ICRA]A1 for Short-term, for enhanced amount of Rs 120 crore.",
-   "Total fees paid to statutory auditor for FY 2025-26: Rs 10.65 Lakhs (consolidated basis).",
-   "No complaints received under Sexual Harassment of Women at Workplace Act during FY 2025-26.",
-   "Independent Directors met twice during FY 2025-26 without presence of non-independent directors and management.",
-   "No material subsidiary as defined under Regulation 16 of SEBI Listing Regulations.",
-   "Company has not raised funds through preferential allotment or Qualified Institutional Placement.",
-   "Loans and advances in the nature of loans to firms/companies in which directors are interested: NIL (excluding loans to wholly owned subsidiaries).",
-   "Five Years Highlights: Revenue from Operations Rs 53,960.64 Lakhs (2025-26), Net Profit Rs 3,004.26 Lakhs (2025-26), EBIDTA to Revenue 11.20% (2025-26), Return on Equity 9.42% (2025-26).",
-   "Final dividend proposed for year ended March 31, 2026 subject to AGM approval, in accordance with Section 123 of Companies Act",
-   "Dividend paid during year: Rs 187.20 lakh (interim, special and final)",
-   "Capital subsidy of Rs 501.90 lakh received in FY 2024-25, adjusted against PPE cost in FY 2025-26",
-   "Accounting software has audit trail (edit log) facility operating throughout year, preserved per statutory requirements",
-   "No fraud noticed or reported during year; no whistle-blower complaints received",
-   "Company not declared willful defaulter; no default in loan repayments to banks",
-   "Cost records maintained per Companies (Cost Records and Audit) Rules 2014",
-   "Internal audit system being strengthened to be commensurate with size and nature of business",
-   "CSR unspent amount for ongoing projects FY 2025-26: Rs 27.35 lakh transferred to special account within 30 days",
-   "Financial statements approved and adopted by the Board of Directors on 28th May 2026.",
-   "Registered office: EN-12, Sector-V, Salt Lake, Kolkata-700091, India.",
-   "Operating cycle ascertained as 12 months for current/non-current classification.",
-   "Financial statements prepared in accordance with Ind AS, presented in INR rounded to nearest Lakhs.",
-   "Amounts in the financial statements are presented in Rs Lakhs unless otherwise stated.",
-   "The Company has elected to apply the recognition exemption under Ind AS 116 for short-term leases (lease term of twelve months or less at commencement date without purchase option).",
-   "Right-of-use assets are included within Property, Plant and Equipment in the Balance Sheet, not presented as a separate line item.",
-   "The Company uses derivative financial instruments such as foreign exchange forward, swap and option contracts to mitigate foreign exchange rate risk.",
-   "No default in repayment of principal and interest during the year ended 31 March 2026 and 31 March 2025.",
-   "For the period of five years immediately preceding the balance sheet date: no shares allotted as fully paid-up pursuant to contracts without payment in cash, no bonus shares issued, no shares bought back.",
-   "The Equity Shares of the company are listed at NSE & BSE Limited and annual listing fees have been paid for the year.",
-   "The Company has not created provision for interest payable to MSME enterprises and the amount is not material to the financial statements.",
-   "Change in Key ratios is due to increase in other income which includes a one time profit of Rs 25.40 crores earned on sale of land and Building relating to garment Unit situated at 34B C. N Roy Road, Kolkata-39",
-   "The Government of India has consolidated multiple existing labour legislations into a unified framework comprising four Labour Codes, collectively referred to as the 'New Labour Codes' and notified these with effect from 21 November 2025.",
-   "During the year ended 31 March 2026, based on the implementation of the New Labour Codes in the State of Gujarat, the Company has recognised an additional gratuity liability amounting to \u20b94.38 lakhs in respect of its units located in Gujarat.",
-   "CSR amount required to be spent for FY 2025-26: Rs. 96.36 Lakhs; Net amount required: Rs. 95.30 Lakhs; Expenditure incurred: Rs. 67.95 Lakhs; Shortfall at end of year: Rs. 27.35 Lakhs transferred to Unspent CSR Account",
-   "CSR amount required for FY 2024-25: Rs. 90.78 Lakhs; Expenditure incurred: Rs. 178.98 Lakhs (including Rs. 87.13 Lakhs towards previous years shortfall); Excess: Rs. 1.06 Lakhs",
-   "Draft Scheme of Amalgamation between Mallcom (India) Limited and its wholly-owned subsidiary Mallcom VSFT Gloves Private Limited approved by Board on 19 May 2025, awaiting final approval from Kolkata Bench of NCLT",
-   "No delay in Registration of charge or Satisfaction with ROC beyond Statutory Period",
-   "No transactions with companies struck off under Companies Act, 2013",
-   "No transaction not recorded in books surrendered or disclosed as income in tax assessments",
-   "No revaluation of Property, Plant & Equipment or Intangible Assets during FY 2025-26",
-   "No default in borrowings; not declared wilful defaulter by any bank or financial institution",
-   "Company has not traded or invested in Crypto Currency or Virtual Currency during FY 2025-26",
-   "Bank returns/Stock statements filed with bankers generally in agreement with books of account",
-   "Balances in trade receivables, trade payables, loans, advances subject to confirmation",
-   "Financial Statements approved by Board of Directors on 28th May 2026"
+   "Company maintains cost records under Section 148 of Companies Act, 2013",
+   "Secretarial Auditor appointed: Ms. Ankita Dalmia for five consecutive financial years from FY 25-26",
+   "Unclaimed dividend of Rs 20,196 and 43 equity shares transferred to IEPF during FY 25-26",
+   "Transferred Rs 2,750 lakh to General Reserve for FY 25-26",
+   "No material changes affecting financial position between end of financial year and date of report",
+   "No change in nature of business",
+   "All Independent Directors submitted declarations of independence"
   ],
-  "risks": [
-   "The Company is exposed to the risk of price fluctuation.",
-   "The Company manufactures and sells goods which may be subject to changing consumer demands and product developments.",
-   "Pending litigations impacting financial position (VAT Act 2017-18: Rs 296.24 lakh; GST Act 2017-19: Rs 490.60 lakh gross demand, Rs 245.30 lakh net)",
-   "Internal audit observations relating to ERP system",
-   "Material uncertainty regarding future viability not assured",
-   "The Company operates in a regulatory and legal environment that, by nature, has a heightened element of litigation risk inherent to its operations.",
-   "The Company has not created provision for interest payable to MSME enterprises and the amount is not material to the financial statements.",
-   "The Company has not considered the impact of the New Labour Codes for its units located in West Bengal and Uttarakhand, as the respective State Governments have not yet notified the State Rules under the said Codes as at 31 March 2026.",
-   "Credit risk from trade receivables, deposits with banks, foreign exchange transactions and other financial instruments",
-   "Liquidity risk - risk that the Company may not be able to meet its financial obligations as they become due",
-   "Foreign currency risk from transactions denominated in foreign currencies (USD, EURO)",
-   "Interest rate risk on non-current and current borrowings with floating interest rate",
-   "Price risk on investments in debt instruments measured at fair value through Other Comprehensive Income",
-   "Inventories may be subject to changing consumer demands and product developments",
-   "Significant degree of judgment required to assess net realizable value of inventories and appropriate level of provisioning for items which may be ultimately sold below cost",
-   "Existence and valuation of inventories identified as a key audit matter",
-   "The Group operates in a regulatory and legal environment that, by nature, has a heightened element of litigation risk inherent to its operations.",
-   "The Group is involved in various litigation, arbitration and regulatory investigations and proceedings in the ordinary course of the Group's business.",
-   "Implementation of New Labour Codes in Gujarat leading to additional gratuity liability of \u20b95.01 lakhs",
-   "State Rules under New Labour Codes not yet notified in West Bengal and Uttarakhand",
-   "Derivative financial liabilities of \u20b9315.40 lakhs as at 31.03.2026",
-   "Credit risk from trade receivables and other financial instruments",
-   "Liquidity risk in meeting financial obligations",
-   "Foreign currency risk from transactions in USD and EURO",
-   "Interest rate risk on variable rate borrowings",
-   "Price risk on debt investments measured at fair value through OCI"
+  "orders_or_contracts": [
+   {
+    "statement": "More than 90% of orders from repeat customers",
+    "value_cr": null
+   },
+   {
+    "statement": "Received Rs 7 crore grant from DPIIT for research and development and export growth in footwear, including design studio establishment",
+    "value_cr": 7
+   },
+   {
+    "statement": "Export Receivables Forward contracts outstanding",
+    "value_cr": 73.26
+   },
+   {
+    "statement": "Export Receivables Forward contracts outstanding",
+    "value_cr": 32.89
+   },
+   {
+    "statement": "Outstanding export forward contracts against confirmed orders in hand",
+    "value_cr": 73.26
+   }
   ],
   "borrowings": [
+   {
+    "lender_or_type": "Working capital banking facilities",
+    "amount_cr": 120,
+    "note": "ICRA enhanced rated working capital facilities to Rs 120 crore"
+   },
+   {
+    "lender_or_type": "Net debt",
+    "amount_cr": null,
+    "note": "Net debt-to-equity at 0.38 as on March 31, 2026"
+   },
+   {
+    "lender_or_type": "Working Capital Facilities",
+    "amount_cr": 120,
+    "note": "Long-term/Short-term Fund-based/Non-Fund-based Limits rated by ICRA"
+   },
    {
     "lender_or_type": "Working Capital Facilities",
     "amount_cr": 120.0,
@@ -483,22 +1056,22 @@
    {
     "lender_or_type": "Banks (Long Term Borrowings)",
     "amount_cr": 4.4,
-    "note": "Proceeds during year: Rs 440 lakh; no opening balance"
+    "note": "Proceeds of long term borrowings during the year"
    },
    {
     "lender_or_type": "Banks (Short Term Borrowings)",
     "amount_cr": 109.1972,
-    "note": "Net increase of Rs 91.41 lakh during year"
+    "note": "Outstanding as at 31 March 2026"
    },
    {
-    "lender_or_type": "ICICI Bank",
+    "lender_or_type": "ICICI Bank - Term Loan",
     "amount_cr": 4.4,
-    "note": "Term loan secured by exclusive charge on moveable and immovable fixed assets at Sanand plant and personal guarantee of Managing Director. Repayable in 75 equal monthly instalments of Rs. 6.67 lakhs starting Oct 2025, last instalment Sep 2032. Interest rate: Repo rate - 6% + spread -3% i.e., 9% p.a. Moratorium period 9 months from first disbursement for principal."
+    "note": "Secured by exclusive charge on moveable and immovable fixed assets at Sanand plant and personal guarantee of Managing Director. Repayable in 75 equal monthly instalments of Rs. 6.67 lakhs starting Oct 2025, last instalment Sep 2032. Interest rate: Repo rate + 6% spread -3% i.e., 9% p.a. Moratorium 9 months for principal."
    },
    {
-    "lender_or_type": "Banks (Export Packing Credit)",
-    "amount_cr": 108.73,
-    "note": "Demand loans secured by hypothecation of all present/future stock and receivables, all present/future fixed assets (excluding Land & Building), corporate guarantee by Kadambini Securities Pvt Ltd and Mallcom Holdings Pvt Ltd, and personal guarantee of Managing Director."
+    "lender_or_type": "Banks - Export Packing Credit (Demand Loan)",
+    "amount_cr": 109.1972,
+    "note": "Secured by hypothecation of all present/future stock and receivables, all present/future fixed assets (excluding Land & Building), corporate guarantee by Kadambini Securities Pvt Ltd and Mallcom Holdings Pvt Ltd, and personal guarantee of Managing Director."
    },
    {
     "lender_or_type": "Total Borrowings (Long Term + Short Term)",
@@ -548,7 +1121,7 @@
    {
     "lender_or_type": "ICICI Bank Limited - Rupee Term Loan",
     "amount_cr": 4.8667,
-    "note": "Sanctioned limit Rs. 3,500 Lakhs; Outstanding Rs. 486.67 Lakhs (combined with FCNR B Term Loan); Repayable in 75 equal monthly instalments after 9-month moratorium"
+    "note": "Sanctioned limit Rs. 3,500 Lakhs; Outstanding Rs. 486.67 Lakhs; Repayable in 75 equal monthly instalments after 9-month moratorium"
    },
    {
     "lender_or_type": "ICICI Bank Limited - FCNR B Term Loan",
@@ -557,90 +1130,229 @@
    },
    {
     "lender_or_type": "Long Term Borrowings",
-    "amount_cr": 6.2366,
+    "amount_cr": 6.24,
     "note": "As at 31 March 2026"
    },
    {
     "lender_or_type": "Short Term Borrowings",
-    "amount_cr": 114.0567,
+    "amount_cr": 114.06,
     "note": "As at 31 March 2026"
    },
    {
-    "lender_or_type": "ICICI Bank - Term Loan",
-    "amount_cr": 4.8667,
-    "note": "Secured by exclusive charge on moveable and immovable fixed assets at Sanand plant and personal guarantee of Managing Director. Repayable in 75 equal monthly instalments of Rs. 6.67 lakhs starting Oct 2025, last instalment Sep 2032. Interest: Repo rate - 6% + spread -3% i.e., 9% p.a. Moratorium 9 months for principal."
+    "lender_or_type": "ICICI Bank Term Loan",
+    "amount_cr": 4.87,
+    "note": "Secured by exclusive charge on moveable and immovable fixed assets at Sanand plant and personal guarantee of Managing Director. Repayable in 75 equal monthly instalments of Rs. 6.67 lakhs starting Oct 2025, last instalment due Sep 2032. Interest rate: Repo rate - 6% + spread -3% i.e., 9% p.a. Moratorium 9 months from first disbursement for principal."
    },
    {
-    "lender_or_type": "Banks - Export Packing Credit (Demand Loan)",
-    "amount_cr": 108.7305,
-    "note": "Secured by hypothecation of all present/future stock and receivables."
+    "lender_or_type": "HDFC Bank Term Loan",
+    "amount_cr": 0.0,
+    "note": "No outstanding as at 31.03.2026; Rs. 60.36 lakhs as at 31.03.2025"
+   },
+   {
+    "lender_or_type": "Export Packing Credit (Banks)",
+    "amount_cr": 108.73,
+    "note": "Secured by hypothecation of all present/future stock and receivables. Outstanding Rs. 10,873.05 lakhs as at 31.03.2026"
    },
    {
     "lender_or_type": "Unsecured Borrowings from Others",
-    "amount_cr": 1.8367,
-    "note": ""
+    "amount_cr": 1.84,
+    "note": "Non-current portion Rs. 183.67 lakhs as at 31.03.2026"
    },
    {
-    "lender_or_type": "HDFC Bank",
+    "lender_or_type": "HDFC Bank (Term Loan)",
     "amount_cr": null,
-    "note": "Term Loan secured by all present and future Fixed Assets of MSPL and corporate guarantee of parent company Mallcom (India) Limited"
+    "note": "Secured by all present and future Fixed Assets of MSPL and further secured by corporate guarantee of parent company Mallcom (India) Limited"
    },
    {
-    "lender_or_type": "Total Borrowings (Long Term + Short Term)",
-    "amount_cr": 120.29,
-    "note": "As at 31.03.2026"
+    "lender_or_type": "Term Loan (General)",
+    "amount_cr": null,
+    "note": "Secured by fixed assets (excluding Land & Building) and Corporate guarantee by Kadambini Securities Pvt Ltd and Mallcom Holdings Pvt Ltd and further personal guarantee of Managing Director"
    },
    {
     "lender_or_type": "Citibank N.A. - Working Capital Facility (Overall/Umbrella Limit)",
-    "amount_cr": 90,
-    "note": "Sanctioned limit Rs. 9,000 Lakhs; Outstanding Rs. Nil; Renewable on or before 30th April 2027; Total Working Capital capped at Rs. 135 Crores"
+    "amount_cr": 90.0,
+    "note": "Sanctioned limit Rs. 9,000 Lakhs; Outstanding Rs. Nil as on 31.03.2026; Renewable on or before 30th April 2027"
+   },
+   {
+    "lender_or_type": "Citibank N.A. - Pre-Shipment Finance / Export Packing Credit (EPC)",
+    "amount_cr": 79.1649,
+    "note": "Sub-limit of Rs. 9,000 Lakhs; Outstanding Rs. 7,916.49 Lakhs as on 31.03.2026"
+   },
+   {
+    "lender_or_type": "Citibank N.A. - Cash Credit (CC) / Overdraft",
+    "amount_cr": 3.2638,
+    "note": "Sub-limit of Rs. 5,000 Lakhs; Outstanding Rs. 326.38 Lakhs as on 31.03.2026"
+   },
+   {
+    "lender_or_type": "Citibank N.A. - Bills Discounted",
+    "amount_cr": 8.9305,
+    "note": "Sub-limit of Rs. 5,000 Lakhs; Outstanding Rs. 893.05 Lakhs as on 31.03.2026"
+   },
+   {
+    "lender_or_type": "Citibank N.A. - Bank Guarantee",
+    "amount_cr": 0.0357,
+    "note": "Sub-limit of Rs. 400 Lakhs; Outstanding Rs. 3.57 Lakhs as on 31.03.2026"
+   },
+   {
+    "lender_or_type": "Standard Chartered Bank - Pre-shipment Financing Under Export Orders (Outer/Combined Limit)",
+    "amount_cr": 30.0,
+    "note": "Sanctioned limit Rs. 3,000 Lakhs; Outstanding Rs. Nil as on 31.03.2026"
+   },
+   {
+    "lender_or_type": "ICICI Bank Limited - Cash Credit",
+    "amount_cr": 30.0,
+    "note": "Sanctioned limit Rs. 3,000 Lakhs; Outstanding Rs. Nil as on 31.03.2026"
+   },
+   {
+    "lender_or_type": "ICICI Bank Limited - Export Packing Credit (EPC)/PCFC",
+    "amount_cr": 29.5655,
+    "note": "Sub-limit of Rs. 3,000 Lakhs; Outstanding Rs. 2,956.55 Lakhs as on 31.03.2026"
+   },
+   {
+    "lender_or_type": "ICICI Bank Limited - Bank Guarantee (Financial & Performance)",
+    "amount_cr": 0.066,
+    "note": "Sub-limit of Rs. 1,000 Lakhs; Outstanding Rs. 6.60 Lakhs as on 31.03.2026"
    },
    {
     "lender_or_type": "ICICI Bank Limited - Rupee Term Loan",
     "amount_cr": 4.8667,
-    "note": "Sanctioned limit Rs. 3,500 Lakhs; Outstanding Rs. 486.67 Lakhs; Repayable in 75 equal monthly instalments after 9-month moratorium"
+    "note": "Sanctioned limit Rs. 3,500 Lakhs; Outstanding Rs. 486.67 Lakhs as on 31.03.2026; Repayable in 75 equal monthly instalments after 9-month moratorium"
    },
    {
     "lender_or_type": "ICICI Bank Limited - FCNR B Term Loan",
-    "amount_cr": 0,
-    "note": "Sanctioned limit Rs. 3,500 Lakhs; Outstanding combined with Rupee Term Loan; Repayable in 75 equal monthly instalments after 9-month moratorium"
+    "amount_cr": 0.0,
+    "note": "Sanctioned limit Rs. 3,500 Lakhs; Outstanding combined with Rupee Term Loan above; Repayable in 75 equal monthly instalments after 9-month moratorium"
    },
    {
-    "lender_or_type": "Citibank N.A. (Apparel Park SEZ) - Working Capital Facility",
-    "amount_cr": 11,
-    "note": "Sanctioned limit Rs. 1,100 Lakhs; Outstanding Rs. Nil; Sanctioned vide letter dated 5th May 2026"
+    "lender_or_type": "Citibank N.A. - Working Capital Facility for Apparel Park SEZ (Overall/Umbrella Limit)",
+    "amount_cr": 11.0,
+    "note": "Sanctioned limit Rs. 1,100 Lakhs; Outstanding Rs. Nil as on 31.03.2026; Sanctioned vide letter dated 5th May 2026"
    },
    {
-    "lender_or_type": "Citibank N.A. (Apparel Park SEZ) - Sight LC / Usance LC / Cash Credit / WCDL / Export Finance",
+    "lender_or_type": "Citibank N.A. - Sight LC / Usance LC / Cash Credit / WCDL / Export Finance (combined sub-limit for Apparel Park SEZ)",
     "amount_cr": 4.8595,
-    "note": "Sanctioned limit Rs. 500 Lakhs; Outstanding Rs. 485.95 Lakhs (Export Finance - EPC)"
+    "note": "Sub-limit of Rs. 500 Lakhs; Outstanding Rs. 485.95 Lakhs as on 31.03.2026 (Export Finance - EPC)"
    },
    {
     "lender_or_type": "Citibank N.A.",
     "amount_cr": 11,
-    "note": "Sanctioned limit Rs. 1,100 Lakhs (Rs. 11 Crore) to Mallcom Safety Pvt Ltd, interchangeable across Sight LC, Usance LC, Cash Credit, WCDL, Export Finance (Pre & Post Shipment) and Bank Guarantee; combined SLC/ULC/CC/WCDL/Export Finance sub-limit restricted to Rs. 50 Million (Rs. 500 Lakhs) and Bank Guarantee restricted to Rs. 70 Million (Rs. 700 Lakhs); Citibank N.A. sole banker; facilities renewable on or before 30th April 2027"
+    "note": "Sanctioned limit Rs. 1,100 Lakhs to Mallcom Safety Pvt Ltd, interchangeable across Sight LC, Usance LC, Cash Credit, WCDL, Export Finance (Pre & Post Shipment) and Bank Guarantee; combined SLC/ULC/CC/WCDL/Export Finance sub-limit restricted to Rs. 50 Million (Rs. 500 Lakhs) and Bank Guarantee restricted to Rs. 70 Million (Rs. 700 Lakhs); Citibank N.A. sole banker; facilities renewable on or before 30th April 2027"
    }
   ],
-  "litigation": [
-   "The Company has not been penalized, nor have the stock exchanges, SEBI or any statutory authority imposed any strictures, during the last three years, on any matter relating to capital markets.",
-   "VAT Act 2017-18: Gross demand Rs 296.24 lakh, no amount paid under protest, net Rs 296.24 lakh pending before West Bengal Taxation Tribunal",
-   "GST Act 2017-19: Gross demand Rs 490.60 lakh, Rs 245.30 lakh paid under protest, net Rs 245.30 lakh pending before Appellate Authority, Uttarakhand",
-   "The Company is involved in various litigation, arbitration and regulatory investigations and proceedings in the ordinary course of the Company's business.",
-   "Sales Tax demand in respect of earlier years, Which has been disputed by the company",
-   "Income Tax Demand in respect of earlier years, which has been disputed by the company",
-   "GST Audit Demand for the period 2017-2019 including penalty imposed",
-   "No Proceedings has been initiated or pending against the company for holding any benami property under the Benami Transactions (Prohibition) Act, 1988",
-   "Pending litigations disclosed in consolidated financial position",
-   "The Group is involved in various litigation, arbitration and regulatory investigations and proceedings in the ordinary course of the Group's business.",
-   "Sales Tax demand in respect of earlier years, disputed by the company",
-   "Income Tax Demand in respect of earlier years, disputed by the company",
-   "GST Audit Demand for the period 2017-2019 including penalty imposed, disputed by the company"
+  "auditor": {
+   "name": "Agarwal Maheswari & Co., Chartered Accountants",
+   "opinion": "No qualification, reservation or adverse remark or disclaimer",
+   "key_audit_matters": [
+    "Compliance with Companies Act, 2013",
+    "SEBI Listing Regulations compliance",
+    "Secretarial Standards compliance",
+    "Related party transactions compliance",
+    "CSR expenditure compliance",
+    "Completeness, existence and accuracy of Revenue Recognition (Refer Note 3.01 and 23 to the standalone financial statements)",
+    "Existence and valuation of inventories",
+    "Completeness, existence and accuracy of Revenue Recognition",
+    "Existence and Valuation of Inventories",
+    "Revenue recognition - cut-off and accuracy of revenue recorded",
+    "Inventory valuation - existence and valuation of inventory",
+    "Impairment assessment of goodwill"
+   ],
+   "qualifications_or_emphasis": [
+    "Emphasis on pending litigations disclosed in note 35",
+    "Provision for material foreseeable losses on long-term derivative contracts",
+    "No delay in transferring amounts to Investor Education and Protection Fund",
+    "Management representations on no funds advanced/loaned/invested to intermediaries or received from funding parties for ultimate beneficiaries",
+    "Final dividend proposed subject to approval of members at ensuing AGM",
+    "Accounting software has audit trail (edit log) facility operating throughout the year, no tampering observed",
+    "No qualifications or adverse remarks in CARO reports for the Company and its subsidiaries"
+   ]
+  },
+  "subsidiaries": [
+   {
+    "name": "Mallcom VSFT Gloves Pvt. Ltd (MVSFT)",
+    "holding_pct": 100,
+    "business": ""
+   },
+   {
+    "name": "Mallcom Safety Pvt. Ltd (MSPL)",
+    "holding_pct": 100,
+    "business": ""
+   },
+   {
+    "name": "Mallcom Safety Pvt. Ltd.",
+    "holding_pct": 100,
+    "business": "Safety products manufacturing"
+   },
+   {
+    "name": "Mallcom VSFT Gloves Pvt. Ltd.",
+    "holding_pct": 100,
+    "business": "Gloves manufacturing"
+   },
+   {
+    "name": "Not explicitly named",
+    "holding_pct": null,
+    "business": "The Company does not have any material subsidiary as defined under Regulation 16 of the SEBI Listing Regulations."
+   },
+   {
+    "name": "Mallcom VSFT Gloves Pvt. Ltd.",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Mallcom Safety Pvt. Ltd.",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Mallcom VSFT Gloves Private Limited",
+    "holding_pct": null,
+    "business": "wholly-owned subsidiary"
+   },
+   {
+    "name": "Mallcom VSFT Gloves Pvt. Ltd",
+    "holding_pct": 100,
+    "business": "Manufacturer & Exporter of Nitrile Dipped & Other Synthetic Gloves"
+   },
+   {
+    "name": "Mallcom Safety Pvt. Ltd",
+    "holding_pct": 100,
+    "business": "Dealers in Personal Protective Equipment (PPE)"
+   },
+   {
+    "name": "Mallcom VSFT Gloves Private Limited",
+    "holding_pct": 100,
+    "business": "manufacturing of safety gloves"
+   },
+   {
+    "name": "MSPL",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "VSFT",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Mallcom VSFT Gloves Private Limited",
+    "holding_pct": null,
+    "business": ""
+   }
   ],
-  "dividend_per_share": 3.0,
+  "dividend_per_share": 3,
   "related_party": [
    {
+    "party": "Promoters, Directors, Key Managerial Personnel",
+    "nature": "No material related party transactions during the year",
+    "amount_cr": 0
+   },
+   {
+    "party": "Not specified in detail",
+    "nature": "All related party transactions entered into by the Company were in the ordinary course of business and conducted on an arm's length basis. No material related party transactions that could potentially conflict with the interests of the Company.",
+    "amount_cr": null
+   },
+   {
     "party": "Related parties",
-    "nature": "Transactions in compliance with Sections 177 and 188 of Companies Act, 2013",
+    "nature": "Transactions with related parties are in compliance with Sections 177 and 188 of the Companies Act, 2013",
     "amount_cr": null
    },
    {
@@ -655,93 +1367,23 @@
    },
    {
     "party": "Kadambini Securities Pvt. Ltd.",
-    "nature": "Promoter Group Entity",
+    "nature": "Promoter group entity",
     "amount_cr": 0.31
    },
    {
     "party": "Mallcom Holdings Pvt. Ltd.",
-    "nature": "Promoter Group Entity",
+    "nature": "Promoter group entity",
     "amount_cr": 5.88
    },
    {
     "party": "Movers Construction Pvt. Ltd.",
-    "nature": "Promoter Group Entity",
+    "nature": "Promoter group entity",
     "amount_cr": 1.62
    },
    {
     "party": "Key Managerial Personnel",
     "nature": "Remuneration",
     "amount_cr": 1.34
-   },
-   {
-    "party": "Relatives of Key Managerial Personnel",
-    "nature": "Remuneration and Consultancy",
-    "amount_cr": 0.75
-   },
-   {
-    "party": "Promoter Group Entities",
-    "nature": "Dividend Paid",
-    "amount_cr": 0.98
-   },
-   {
-    "party": "Key Managerial Personnel",
-    "nature": "Dividend Paid",
-    "amount_cr": 0.32
-   },
-   {
-    "party": "Relatives of Key Managerial Personnel",
-    "nature": "Dividend Paid",
-    "amount_cr": 0.08
-   },
-   {
-    "party": "Mallcom Safety Pvt. Ltd.",
-    "nature": "Corporate Guarantee Given",
-    "amount_cr": 11.0
-   },
-   {
-    "party": "Promoter Group Entities",
-    "nature": "Corporate Guarantee Given",
-    "amount_cr": 3.0
-   },
-   {
-    "party": "KD Mall Charitable Trust",
-    "nature": "CSR - Education of underprivileged children",
-    "amount_cr": 0.1012
-   },
-   {
-    "party": "Entities having significant influence over the Company / promoter group entities",
-    "nature": "Sale of goods & services",
-    "amount_cr": 0.31
-   },
-   {
-    "party": "Entities having significant influence over the Company / promoter group entities",
-    "nature": "Purchase of goods, Rent & services",
-    "amount_cr": 13.49
-   },
-   {
-    "party": "Entities having significant influence over the Company / promoter group entities",
-    "nature": "Job Work Changes",
-    "amount_cr": 0.04
-   },
-   {
-    "party": "Entities having significant influence over the Company / promoter group entities",
-    "nature": "Rent and Maintenance",
-    "amount_cr": 1.62
-   },
-   {
-    "party": "Entities having significant influence over the Company / promoter group entities",
-    "nature": "Dividend",
-    "amount_cr": 0.98
-   },
-   {
-    "party": "Key Managerial Personnel (KMP)",
-    "nature": "Remuneration",
-    "amount_cr": 1.34
-   },
-   {
-    "party": "Key Managerial Personnel (KMP)",
-    "nature": "Dividend",
-    "amount_cr": 0.32
    },
    {
     "party": "Relatives of Key Managerial Personnel",
@@ -754,39 +1396,96 @@
     "amount_cr": 0.13
    },
    {
+    "party": "Promoter group entities",
+    "nature": "Dividend",
+    "amount_cr": 0.98
+   },
+   {
+    "party": "Key Managerial Personnel",
+    "nature": "Dividend",
+    "amount_cr": 0.32
+   },
+   {
     "party": "Relatives of Key Managerial Personnel",
     "nature": "Dividend",
     "amount_cr": 0.08
    },
    {
-    "party": "Entities having significant influence over the Company / promoter group entities",
-    "nature": "Debtors Receivable (Closing Balance)",
-    "amount_cr": 0.16
+    "party": "Mallcom Safety Pvt. Ltd.",
+    "nature": "Corporate Guarantee given",
+    "amount_cr": 11.0
    },
    {
-    "party": "Entities having significant influence over the Company / promoter group entities",
-    "nature": "Creditors Payable (Closing Balance)",
-    "amount_cr": 5.16
-   },
-   {
-    "party": "Entities having significant influence over the Company / promoter group entities",
-    "nature": "Advance Given (Closing Balance)",
-    "amount_cr": 1.25
-   },
-   {
-    "party": "Entities having significant influence over the Company / promoter group entities",
-    "nature": "Corporate Guarantee given (Closing Balance)",
+    "party": "Promoter group entities",
+    "nature": "Corporate Guarantee given",
     "amount_cr": 3.0
+   },
+   {
+    "party": "KD Mall Charitable Trust",
+    "nature": "CSR - Education of underprivileged children",
+    "amount_cr": 0.1012
+   },
+   {
+    "party": "Entities having significant influence over the Company / promoter group entities (Kadambini Securities Pvt. Ltd., Mallcom Holdings Pvt. Ltd., Movers Construction Pvt. Ltd., Chaturbujh Impex Pvt. Ltd., DNB Exim Pvt. Ltd., Two Star Tannery Pvt. Ltd., SSR Enterprises Pvt Ltd, Mallcom Lexotic Exports Pvt. Limited, Anmol Components Pvt. Ltd., Sirius Technologies Pvt. Ltd., Trencher Online Services Pvt Ltd, Provia Enterprise Private Limited, Kshitij Udyog Private Limited, Ascend Udyog Private Limited, Mallcom Fashion Knitters Pvt. Ltd.)",
+    "nature": "Sale of goods & services, Purchase of goods, Rent & services, Job Work Changes, Rent and Maintenance, Dividend, Corporate Guarantee given",
+    "amount_cr": 13.49
+   },
+   {
+    "party": "Key Managerial Personnel (Mr. Ajay Kumar Mall, Mr. Giriraj Mall, Mr. Shyam Sundar Agrawal, Mr. Gaurav Raj)",
+    "nature": "Remuneration, Dividend",
+    "amount_cr": 1.34
+   },
+   {
+    "party": "Relatives of Key Managerial Personnel (Mr. Rohit Mall, Mr. Sanjay Kumar Mall, Mrs. Sunita Mall, Ms. Kiran Devi Mall, Ms. Preeti Mall, Ms. Surabhi Mall, Jyoti Prakash Lakhotia, Santosh Jhawar, Saroj Devi Rathi, Satyanarayan Lakhotia, Shalini Murarka)",
+    "nature": "Remuneration, Consultancy Charges, Dividend",
+    "amount_cr": 0.75
+   }
+  ],
+  "litigation": [
+   "No significant and material orders passed by Regulators, Courts or Tribunals impacting going concern status",
+   "The Company has not been penalized, nor have the stock exchanges, SEBI or any statutory authority imposed any strictures, during the last three years, on any matter relating to capital markets.",
+   "VAT Act 2017-18: Gross demand \u20b9296.24 lakh, no amount paid under protest, net amount \u20b9296.24 lakh, pending before West Bengal Taxation Tribunal (WBTT)",
+   "GST Act 2017-19: Gross demand \u20b9490.60 lakh, amount paid under protest \u20b9245.30 lakh, net amount \u20b9245.30 lakh, pending before Appellate Authority, Uttarakhand",
+   "The Company operates in a regulatory and legal environment that, by nature, has a heightened element of litigation risk inherent to its operations. As a result, it is involved in various litigation, arbitration and regulatory investigations and proceedings in the ordinary course of the Company's business.",
+   "Sales Tax demand in respect of earlier years, Which has been disputed by the company",
+   "Income Tax Demand in respect of earlier years, which has been disputed by the company",
+   "GST Audit Demand for the period 2017-2019 including penalty imposed",
+   "No Proceedings has been initiated or pending against the company for holding any benami property under the Benami Transactions (Prohibition) Act, 1988",
+   "The group has disclosed the impact of pending litigations on its financial position in its consolidated financial position",
+   "Sales Tax demand in respect of earlier years, disputed by the company",
+   "Income Tax Demand in respect of earlier years, disputed by the company",
+   "GST Audit Demand for the period 2017-2019 including penalty imposed, disputed by the company"
+  ],
+  "plants": [
+   {
+    "location": "Falta SEZ, Falta, 24 Parganas (South), W.B. India",
+    "capacity": "Safety Shoes, Knitted Gloves, Work Garments, MVSFT (Dipped Gloves)"
+   },
+   {
+    "location": "Kolkata Leather Complex, Bantala, 24 Parganas (South), W.B. India",
+    "capacity": "Leather Gloves, Safety Shoes & Shoe Uppers, Tannery"
+   },
+   {
+    "location": "Ghatakpukur, Chandipur, 24 Parganas(S), W.B. India",
+    "capacity": "Work Garments, Knitted Gloves, Helmets & Facemask"
+   },
+   {
+    "location": "Haridwar, Uttrakhand",
+    "capacity": "Safety Shoes"
+   },
+   {
+    "location": "Ahmedabad, Gujarat",
+    "capacity": "MSPL (Garments), Protec work wear"
    }
   ],
   "contingent_liabilities": [
    {
-    "nature": "VAT Act dispute for FY 2017-18",
+    "nature": "VAT Act 2017-18 demand",
     "amount_cr": 2.9624
    },
    {
-    "nature": "GST Act dispute for FY 2017-19",
-    "amount_cr": 4.906
+    "nature": "GST Act 2017-19 demand (net of amount paid under protest)",
+    "amount_cr": 2.453
    },
    {
     "nature": "Capital Commitments for ongoing project",
@@ -801,19 +1500,19 @@
     "amount_cr": 0.1
    },
    {
-    "nature": "Bond under customs for 100% EOU",
+    "nature": "Bond under customs issued in favour of Assistant Commissioner of Customs",
     "amount_cr": 5.5
    },
    {
-    "nature": "Bond Cum Legal Undertaking for 100% FSEZ unit",
+    "nature": "Bond Cum Legal Undertaking issued in favour of development Commissioner",
     "amount_cr": 5.9
    },
    {
-    "nature": "Sales Tax demand disputed",
+    "nature": "Sales Tax demand in respect of earlier years",
     "amount_cr": 2.96
    },
    {
-    "nature": "GST Audit Demand for 2017-2019 including penalty",
+    "nature": "GST Audit Demand for the period 2017-2019 including penalty",
     "amount_cr": 4.91
    },
    {
@@ -841,7 +1540,7 @@
     "amount_cr": 5.5
    },
    {
-    "nature": "B-17 Bond cum LUT issued in favor of Development Commissioner, FSEZ, Falta & Apparel Park SEZ",
+    "nature": "B-17 Bond cum LUT issued in favor of Development Commissioner, FSEZ, Falta & Apparel Park SEZ, Khokhra, Ahmedabad",
     "amount_cr": 11.51
    },
    {
@@ -850,7 +1549,7 @@
    },
    {
     "nature": "Income Tax Demand in respect of earlier years, disputed by the company (against which advance payment made is Rs 59.82 lakhs)",
-    "amount_cr": 0
+    "amount_cr": 0.0
    },
    {
     "nature": "GST Audit Demand for the period 2017-2019 including penalty imposed (against which advance payment made is Rs 245.30 lakhs)",
@@ -859,58 +1558,6 @@
    {
     "nature": "Corporate guarantee issued in favour of Group Companies",
     "amount_cr": 3.0
-   }
-  ],
-  "subsidiaries": [
-   {
-    "name": "Mallcom VSFT Gloves Pvt. Ltd.",
-    "holding_pct": null,
-    "business": ""
-   },
-   {
-    "name": "Mallcom Safety Pvt. Ltd.",
-    "holding_pct": null,
-    "business": ""
-   },
-   {
-    "name": "Mallcom VSFT Gloves Private Limited",
-    "holding_pct": null,
-    "business": "wholly-owned subsidiary"
-   },
-   {
-    "name": "Mallcom VSFT Gloves Pvt. Ltd",
-    "holding_pct": 100,
-    "business": "Manufacturer & Exporter of Nitrile Dipped & Other Synthetic Gloves"
-   },
-   {
-    "name": "Mallcom Safety Pvt. Ltd",
-    "holding_pct": 100,
-    "business": "Dealers in Personal Protective Equipment (PPE)"
-   },
-   {
-    "name": "MSPL",
-    "holding_pct": null,
-    "business": ""
-   },
-   {
-    "name": "VSFT",
-    "holding_pct": null,
-    "business": ""
-   },
-   {
-    "name": "Mallcom VSFT Gloves Private Limited",
-    "holding_pct": 100,
-    "business": ""
-   }
-  ],
-  "orders_or_contracts": [
-   {
-    "statement": "Export Receivables Forward contracts outstanding",
-    "value_cr": 73.26
-   },
-   {
-    "statement": "Outstanding export forward contracts against confirmed orders in hand",
-    "value_cr": 73.26
    }
   ]
  }
