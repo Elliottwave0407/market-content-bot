@@ -6,60 +6,61 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 427774,
  "chunks": 11,
- "chunks_ok": 9,
+ "chunks_ok": 10,
+ "reread": 1,
  "facts": {
   "business": {
-   "description": "Pune E-Stock Broking Limited is a financial services company providing stock broking services as a trading member of BSE, NSE, and MCX, along with depository participant services, merchant banking, mutual fund distribution, research analyst services, and wealth management solutions.",
+   "description": "Pune E-Stock Broking Limited is a financial services company providing broking services as a trading member of BSE, NSE, and MCX, and offers services including depository participant operations, mutual fund distribution, research analyst services, merchant banking, wealth management, investment management, alternative investments, capital markets, and insurance distribution.",
    "products": [
     {
-     "name": "Stock Broking",
+     "name": "Broking Services",
      "share_of_revenue_pct": null,
-     "note": "Trading member of BSE, NSE, MCX"
-    },
-    {
-     "name": "Depository Participant Services",
-     "share_of_revenue_pct": null,
-     "note": "CDSL member"
-    },
-    {
-     "name": "Merchant Banking",
-     "share_of_revenue_pct": null,
-     "note": "Category I Merchant Banker licence"
-    },
-    {
-     "name": "Mutual Fund Distribution",
-     "share_of_revenue_pct": null,
-     "note": "MF distribution"
-    },
-    {
-     "name": "Research Analyst Services",
-     "share_of_revenue_pct": null,
-     "note": "SEBI registered Research Analyst"
+     "note": "Core broking business as trading member of BSE, NSE, MCX"
     },
     {
      "name": "Wealth Management",
      "share_of_revenue_pct": null,
-     "note": "PESB Alpha Fund, PMS, alternative investments"
+     "note": "Part of diversified financial services platform"
+    },
+    {
+     "name": "Investment Management",
+     "share_of_revenue_pct": null,
+     "note": "Part of diversified financial services platform"
+    },
+    {
+     "name": "Alternative Investments",
+     "share_of_revenue_pct": null,
+     "note": "Part of diversified financial services platform"
+    },
+    {
+     "name": "Capital Markets / Merchant Banking",
+     "share_of_revenue_pct": null,
+     "note": "Part of diversified financial services platform"
     },
     {
      "name": "Insurance Distribution",
      "share_of_revenue_pct": null,
-     "note": "Mentioned in Chairman's message"
+     "note": "Part of diversified financial services platform"
     },
     {
-     "name": "Trading App & Web Platform",
+     "name": "Depository Participant Operations",
      "share_of_revenue_pct": null,
-     "note": "PESB Alpha trading app"
+     "note": "CDSL member"
     },
     {
-     "name": "Stock Broking Services",
+     "name": "Mutual Fund Distribution",
      "share_of_revenue_pct": null,
-     "note": "Core broking operations"
+     "note": "MF distribution services"
     },
     {
-     "name": "Trading Operations",
+     "name": "Research Analyst Services",
      "share_of_revenue_pct": null,
-     "note": "Proprietary trading activities"
+     "note": "Research analyst registered"
+    },
+    {
+     "name": "Trading App & Web Platform (PESB Alpha)",
+     "share_of_revenue_pct": null,
+     "note": "Launched trading app & web"
     },
     {
      "name": "Equities and derivatives broking",
@@ -78,6 +79,11 @@
     },
     {
      "name": "Depository services",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Merchant Banking",
      "share_of_revenue_pct": null,
      "note": ""
     },
@@ -107,24 +113,14 @@
      "note": "IRDAI approval received in July 2026"
     },
     {
-     "name": "Market Making",
-     "share_of_revenue_pct": null,
-     "note": "SEBI Registered Market Making licence"
-    },
-    {
-     "name": "Alternative Investment Fund (Category III)",
-     "share_of_revenue_pct": null,
-     "note": "SEBI Registered AIF licence"
-    },
-    {
      "name": "Brokerage services",
      "share_of_revenue_pct": null,
-     "note": "Revenue from operations declined on lower brokerage"
+     "note": "Lower brokerage revenue in FY2025-26"
     },
     {
      "name": "Proprietary and treasury income",
      "share_of_revenue_pct": null,
-     "note": "Higher-margin income mix contributing to profit margin expansion"
+     "note": "Higher-margin income mix"
     },
     {
      "name": "Distribution (Mutual Fund, Category-III AIF, Insurance)",
@@ -135,6 +131,11 @@
      "name": "Merchant Banking and Market Making",
      "share_of_revenue_pct": null,
      "note": "Recently licensed activities"
+    },
+    {
+     "name": "Stock Broking",
+     "share_of_revenue_pct": null,
+     "note": "Brokerage Income is recognized on settlement date basis and is exclusive of Goods, Services Tax, Securities Transaction Tax (STT), and Stamp Duty"
     },
     {
      "name": "Pro Trading",
@@ -155,24 +156,19 @@
      "name": "Margin Trading Funding",
      "share_of_revenue_pct": null,
      "note": "Interest Income from Debtors"
-    },
-    {
-     "name": "CDSL AMC and Demat Services",
-     "share_of_revenue_pct": null,
-     "note": ""
     }
    ],
    "customers": [
     "Retail investors",
-    "Institutional clients",
-    "SME companies (for IPO/merchant banking)",
+    "Clients seeking investment and capital-market solutions",
     "Institutional investors",
     "High net worth individuals",
     "NRI and global investors",
     "Retail clients",
     "Authorised Persons",
     "Sub-brokers",
-    "Clients in capital markets"
+    "Clients in capital markets",
+    "Sub-brokers/Authorised Partners"
    ],
    "geographies": [
     {
@@ -180,51 +176,56 @@
      "share_pct": null
     },
     {
+     "name": "India (multiple cities through proprietary and franchise branches)",
+     "share_pct": null
+    },
+    {
      "name": "GIFT City (IFSC)",
      "share_pct": null
     },
     {
-     "name": "India (multiple cities through proprietary and franchise branches)",
+     "name": "within India",
      "share_pct": null
     }
    ],
    "value_chain_position": "service",
    "end_markets": [
     "Capital markets",
-    "Wealth management",
-    "Investment banking",
     "Financial services",
-    "Commodity markets",
-    "Alternative investments",
+    "Wealth management",
     "Insurance distribution",
-    "Derivatives",
-    "Retail investment"
+    "retail investors",
+    "institutional clients",
+    "Alternative investments",
+    "Retail participation in equity and derivatives markets",
+    "Margin trading",
+    "Wealth management and distribution",
+    "Derivative market",
+    "Cash market"
    ],
    "brands_or_certifications": [
     "PESB Alpha (trading app)",
-    "PESB Alpha Fund",
-    "BSE SME IPO listed",
     "SEBI Registered Research Analyst",
-    "Category I Merchant Banker",
+    "Merchant Banking Licence (Category I)",
     "CDSL Member",
-    "NSE/BSE/MCX Trading Member",
-    "SEBI registered",
-    "IFSCA in-principal approval",
+    "BSE SME IPO Listing",
     "SEBI Registered Market Making licence",
     "SEBI Registered Alternative Investment Fund (Category III) licence",
     "IRDAI Corporate Agent approval",
     "ISO 27001-aligned security posture",
-    "CDSL Depository Participant",
-    "Corporate member of NSE, BSE, MCX",
     "ISO 27001-aligned information-security framework",
     "SEBI registered stock broker",
     "Category-III AIF distribution",
     "Merchant Banking license",
     "Market Making license",
-    "NSE",
-    "BSE",
-    "CDSL",
-    "MCX"
+    "BSE-SME listed",
+    "National Stock Exchange membership",
+    "Bombay Stock Exchange membership",
+    "Central Depository Services Limited",
+    "Multi Commodity Exchange",
+    "National Securities Clearing Corporation Limited",
+    "National Stock Depository Limited",
+    "Indian Clearing Corporation Limited"
    ],
    "competitors_named": [
     "Zero-brokerage and discount fintech platforms"
@@ -232,31 +233,15 @@
   },
   "outlook": [
    {
-    "statement": "Focus on expanding reach, developing new business verticals, strengthening technology, deepening client relationships and building a more comprehensive financial services platform. Significant opportunity from India's growing economy, increasing financialisation of savings and rising investor participation.",
+    "statement": "Focus for coming years will be to expand reach, develop new business verticals, strengthen technology, deepen client relationships and build a more comprehensive financial services platform.",
     "period": "Coming years"
    },
    {
-    "statement": "Strategy increasingly focused on building a diversified financial services platform across wealth management, investment management, alternative investments, capital markets, merchant banking and insurance distribution.",
-    "period": "Ongoing"
-   },
-   {
-    "statement": "Technology will remain a key pillar of growth strategy - investing in technology to improve client experience and make internal operations more efficient, scalable and data-driven.",
-    "period": "Ongoing"
+    "statement": "India's growing economy, increasing financialisation of savings and rising investor participation provide a strong foundation for long-term growth of the financial services industry.",
+    "period": "Long-term"
    },
    {
     "statement": "The management does not see any risks in the Company's ability to continue as a going concern and meeting its liabilities as and when they fall due.",
-    "period": "FY 2026-27"
-   },
-   {
-    "statement": "Pune E-Stock Broking IFSC Limited (GIFT-City) go-live Q2 FY 26",
-    "period": "Q2 FY 2026-27"
-   },
-   {
-    "statement": "Cat-III AIF application filed; seed corpus mobilisation under way",
-    "period": "FY 2026-27"
-   },
-   {
-    "statement": "IRDA application filed; seed corpus mobilised for PESB Insurance Broking Limited",
     "period": "FY 2026-27"
    },
    {
@@ -280,40 +265,41 @@
     "period": "Future"
    },
    {
-    "statement": "Regulatory intensity with further tightening of derivatives framework, margin harmonisation and rising compliance obligations could constrain transaction volumes and increase cost of operations.",
-    "period": "Ongoing"
-   },
-   {
-    "statement": "Sustained price competition from zero-brokerage and discount fintech platforms continues to pressure brokerage yields.",
-    "period": "Ongoing"
-   },
-   {
     "statement": "PESB enters FY 2026-27 with a more diversified and resilient earnings base. Structural deepening of retail participation, growth of the Margin Trading Facility book, and scaling of distribution, research, alternatives, Merchant Banking, Insurance and IFSC offerings position the Company to grow high-quality, recurring income.",
     "period": "FY 2026-27"
    },
    {
-    "statement": "Strategic priorities include scaling recently licensed market-making and merchant-banking activities; launching planned insurance products distribution and basket-investing verticals; growing the Category-III AIF and Mutual Fund distribution franchise; expanding the Authorised-Person and branch network into new geographies; and continued investment in technology, digital onboarding and cyber-resilience.",
+    "statement": "Strategic priorities include: Scaling the recently licensed market-making and merchant-banking activities; launching the planned insurance products distribution and basket-investing verticals; growing the Category-III AIF and Mutual Fund distribution franchise; expanding the Authorised-Person and branch network into new geographies; and continued investment in technology, digital onboarding and cyber-resilience.",
     "period": "FY 2026-27"
    }
   ],
   "risks": [
    "Financial markets can be unpredictable",
    "Regulatory developments",
+   "Technological advancements",
    "Changing investor preferences",
-   "Technological disruption",
-   "Regulatory upheaval causing top-line contraction",
-   "Finance cost increase due to borrowing against MTF book",
-   "Regulatory intensity: Further tightening of derivatives framework, margin harmonisation and rising compliance obligations could constrain transaction volumes and increase cost of operations",
-   "Yield and price competition: Sustained price competition from zero-brokerage and discount fintech platforms continues to pressure brokerage yields",
-   "Market and concentration risk: Turnover and transaction income remains sensitive to market-wide volatility, VAR spikes and concentration in option turnover",
-   "Technology and cyber risk: Increasing digital delivery and open-API proliferation elevate cyber and operational-resilience risk",
-   "Regulatory and compliance risk \u2013 Policy shifts in derivatives framework and margining, rising compliance obligations",
-   "Market risk \u2013 Volume and income sensitivity to market-wide volatility, VAR spikes and concentration in option turnover",
-   "Credit and counterparty risk \u2013 Exposure on the Margin Trading Facility and client receivables",
-   "Liquidity risk \u2013 Need to fund the MTF book and meet exchange margin obligations",
-   "Technology and cyber risk \u2013 System downtime and cyber threats amid open-API proliferation",
-   "Operational and reputational risk \u2013 Errors, fraud and conduct risk",
-   "Price risk associated with equities/commodities/currencies instruments"
+   "regulatory upheaval",
+   "top-line contraction",
+   "Regulatory intensity: Further tightening of derivatives framework, margin harmonisation and rising compliance obligations could constrain transaction volumes and increase cost of operations.",
+   "Yield and price competition: Sustained price competition from zero-brokerage and discount fintech platforms continues to pressure brokerage yields.",
+   "Market and concentration risk: Turnover and transaction income remains sensitive to market-wide volatility, VAR spikes and concentration in option turnover.",
+   "Technology and cyber risk: Increasing digital delivery and open-API proliferation elevate cyber and operational-resilience risk.",
+   "Regulatory and compliance risk \u2013 Policy shifts, particularly in the derivatives framework and margining, and rising compliance obligations.",
+   "Market risk \u2013 Volume and income sensitivity to market-wide volatility, VAR spikes and concentration in option turnover.",
+   "Credit and counterparty risk \u2013 Exposure on the Margin Trading Facility and client receivables.",
+   "Liquidity risk \u2013 Need to fund the MTF book and meet exchange margin obligations.",
+   "Technology and cyber risk \u2013 System downtime and cyber threats amid open-API proliferation.",
+   "Operational and reputational risk \u2013 Errors, fraud and conduct risk.",
+   "Inherent limitations of internal financial controls including possibility of collusion or improper management override of controls",
+   "Material misstatements due to error or fraud may occur and not be detected",
+   "Projections of internal financial controls to future periods subject to risk that controls may become inadequate because of changes in conditions or deterioration in compliance with policies or procedures",
+   "Price risk associated with equities/commodities/currencies instruments",
+   "Impairment of investments in subsidiaries and associates",
+   "Exchange differences on foreign currency transactions",
+   "Actuarial assumption risks for gratuity and compensated absences (discount rate, future salary increases, mortality rates)",
+   "The Group is exposed to the risk of actual experience turning out to be worse compared to the assumption.",
+   "Salary Escalation Risk: Deviation in the rate of increase of salary in future for plan participants from the rate of increase in salary used to determine the present value of obligation will have bearing on the plan's liability.",
+   "Regulatory Risk: There is a risk of change in regulations requiring higher gratuity payouts (e.g. Increase in the maximum limit on gratuity of Rs. 20,00,000 etc.)."
   ],
   "subsidiaries": [
    {
@@ -327,34 +313,34 @@
     "business": "NBFC"
    },
    {
-    "name": "Pune E-Stock Broking IFSC Limited",
+    "name": "Pune EStock Broking IFSC Limited",
     "holding_pct": 100,
-    "business": "IFSC Broking (pre-ops, GIFT City)"
+    "business": "IFSC broking (pre-ops), received SEBI/IFSCA in-principal approval; go-live Q2 FY26"
    },
    {
     "name": "PESB Asset Management LLP",
     "holding_pct": 99,
-    "business": "AIF Sponsor (Cat-III AIF application filed)"
+    "business": "AIF Sponsor (Cat-III AIF application filed; seed corpus mobilisation under way)"
    },
    {
     "name": "PESB Insurance Broking Limited",
     "holding_pct": 99.9,
-    "business": "Insurance Broking (Step-down subsidiary, IRDA application filed)"
+    "business": "Insurance broking (step-down subsidiary), IRDA application filed; seed corpus mobilised"
    },
    {
     "name": "Pune Finvest Limited",
     "holding_pct": 79.46,
-    "business": "Subsidiary with share capital of Rs. 5.65125 lakhs, reserves and surplus of Rs. 278.66961 lakhs, total assets of Rs. 62.48839 lakhs, investments of Rs. 537.00 lakhs, turnover of Rs. 28.26424 lakhs, profit after tax of Rs. 18.93788 lakhs (FY 2025-26)"
+    "business": "Subsidiary (acquired July 16, 2015)"
    },
    {
-    "name": "Pune E Stock Broking IFSC Limited",
+    "name": "Pune E - Stock Broking IFSC Limited",
     "holding_pct": 100,
-    "business": "Step-down subsidiary in GIFT City, yet to commence operations, share capital of Rs. 120 lakhs, reserves and surplus of Rs. -1.24 lakhs, total assets of Rs. 124.43 lakhs, loss after tax of Rs. 2.29 lakhs (FY 2025-26)"
+    "business": "Subsidiary in GIFT City (acquired September 19, 2022) - yet to commence operations"
    },
    {
     "name": "PESB Insurance Broking Limited",
     "holding_pct": 100,
-    "business": "Step-down subsidiary, yet to commence operations, share capital of Rs. 75 lakhs, reserves and surplus of Rs. 1.55 lakhs, total assets of Rs. 75.46 lakhs, profit after tax of Rs. 0.58 lakhs (FY 2025-26)"
+    "business": "Step-down subsidiary (acquired August 25, 2022) - yet to commence operations"
    },
    {
     "name": "Pune Finvest Limited",
@@ -364,7 +350,7 @@
    {
     "name": "Pune E Stock Broking IFSC Limited",
     "holding_pct": null,
-    "business": ""
+    "business": "IFSC entity"
    },
    {
     "name": "PUNE FINVEST LIMITED",
@@ -378,6 +364,26 @@
    },
    {
     "name": "PESB INSURANCE BROKING LIMITED",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Pune E Stock Broking IFSC Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Pune Finvest Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "PESB Capital Venture (Alternate Investment Fund)",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "PESB Asset Management LLP",
     "holding_pct": null,
     "business": ""
    }
@@ -396,17 +402,17 @@
    {
     "lender_or_type": "Piramal Enterprises",
     "amount_cr": 25,
-    "note": "Drawn against MTF book"
+    "note": "drawn against MTF book"
    },
    {
-    "lender_or_type": "Directors (unsecured loans)",
-    "amount_cr": 0.525,
-    "note": "Outstanding as on 31.03.2026: Mr. Sandip Sunderlal Shah - Rs. 525 lakhs; other director loans fully repaid during the year"
-   },
-   {
-    "lender_or_type": "Short-term borrowings (for MTF funding)",
+    "lender_or_type": "Short-term borrowings (to fund MTF receivables)",
     "amount_cr": 52.2141,
-    "note": "Total borrowings increased 13.3% to Rs. 5,221.41 lakhs as at 31-Mar-26 from Rs. 4,608.70 lakhs as at 31-Mar-25"
+    "note": "Total borrowings increased 13.3% to Rs. 5,221.41 Lakhs as at 31-Mar-26"
+   },
+   {
+    "lender_or_type": "Unsecured loans from Directors",
+    "amount_cr": 0.525,
+    "note": "Outstanding as on 31.03.2026: Mr. Sandip Sunderlal Shah - Rs. 525 Lakhs; others fully repaid during year"
    },
    {
     "lender_or_type": "Short-term borrowings",
@@ -414,9 +420,9 @@
     "note": "Higher short-term borrowings raised to fund the expanding Margin Trading Facility book"
    },
    {
-    "lender_or_type": "Banks",
-    "amount_cr": 46.9641,
-    "note": "Working capital limits in excess of five crore rupees obtained on the basis of security of MTF Loan and Trade Receivables"
+    "lender_or_type": "banks",
+    "amount_cr": null,
+    "note": "working capital limits in excess of five crore rupees on the basis of security of MTF Loan and Trade Receivables"
    },
    {
     "lender_or_type": "Long-Term Borrowings",
@@ -431,7 +437,7 @@
    {
     "lender_or_type": "Axis Bank - Overdraft facility",
     "amount_cr": 1.7852,
-    "note": "Interest @ 9% p.a., repayable in 12 months, secured against property and FDR"
+    "note": "Interest @ 9% p.a., repayable in 12 months, secured against property at Shukrwar Peth, Pune and FDR"
    },
    {
     "lender_or_type": "Yes Bank - Overdraft facility",
@@ -441,7 +447,7 @@
    {
     "lender_or_type": "Tata Capital - Working capital facility",
     "amount_cr": 8.0058,
-    "note": "Interest @ 9.50% p.a., repayable in 12 months, pledge against securities/shares"
+    "note": "Interest @ 9.50% p.a., repayable in 12 months, pledge against securities/shares held by company, director and relative of director"
    },
    {
     "lender_or_type": "Piramal Enterprises Limited",
@@ -451,22 +457,27 @@
    {
     "lender_or_type": "Anand Rathi Global Finance Limited - Term Loan",
     "amount_cr": 7.5,
-    "note": "Interest @ 10.70% p.a., repayable in 12 months, pledge against MTF Receivables and personal guarantee"
+    "note": "Interest @ 10.70% p.a., repayable in 12 months, pledge against hypothecation of MTF Receivables and personal guarantee of Mr. Vrajesh K Shah and Mr. Devendra Ghodnadikar"
    },
    {
-    "lender_or_type": "Directors - Unsecured Loan",
+    "lender_or_type": "Directors (Unsecured)",
     "amount_cr": 5.25,
     "note": "Interest @ 9% p.a., repayable on demand"
    },
    {
     "lender_or_type": "Axis Bank - Overdraft facility",
     "amount_cr": 1.7852,
-    "note": "Interest @ 9% p.a., repayable in 12 months, secured against property at Shukrwar Peth, Pune and FDR"
+    "note": "Interest @ 9% p.a., repayable in 12 months, secured by mortgage over property at Shukrwar Peth, Pune and FDR"
    },
    {
-    "lender_or_type": "Tata Capital - Working capital facility",
-    "amount_cr": 8.0058,
-    "note": "Interest @ 9.50% p.a., repayable in 12 months, pledge against securities/shares held by company, director and relative of director"
+    "lender_or_type": "Yes Bank - Overdraft facility",
+    "amount_cr": 12.4499,
+    "note": "Interest @ 8.20% p.a., secured against original FDR"
+   },
+   {
+    "lender_or_type": "Piramal Enterprises Limited - Working capital facility",
+    "amount_cr": 17.2232,
+    "note": "Exclusive charge over receivables from Margin Trading Funding"
    },
    {
     "lender_or_type": "Anand Rathi Global Finance Limited - Term Loan",
@@ -474,7 +485,7 @@
     "note": "Interest @ 10.70% p.a., repayable in 12 months, pledge against Hypothecation of MTF Receivables and personal guarantee of Mr. Vrajesh K Shah and Mr. Devendra Ghodnadikar"
    },
    {
-    "lender_or_type": "Directors (Unsecured)",
+    "lender_or_type": "Directors - Unsecured Long Term Borrowings",
     "amount_cr": 5.25,
     "note": "From Sandip Shah"
    }
@@ -484,43 +495,35 @@
    "opinion": "No qualifications, reservations or adverse remarks or disclaimer made by the Statutory Auditors in their Report on the financial statements.",
    "qualifications_or_emphasis": [
     "Secretarial Audit report qualification regarding Structural Digital Database - company states requisite software is in place and remedial actions taken during FY 2025-26",
-    "No pending litigations impacting standalone financial position except as disclosed under Note 2.21(b)",
-    "No long-term contracts including derivative contracts with material foreseeable losses",
-    "No amounts required to be transferred to Investor Education and Protection Fund",
-    "Management representations on fund advances/receipts with no material misstatement",
-    "No dividend proposed during previous financial year",
-    "Accounting software has audit trail feature preserved as per statutory requirements",
-    "Remuneration paid to directors in accordance with Section 197 of the Act",
-    "The consolidated financial results include the audited financial results of subsidiaries, whose financial results for the year ended on that date, as considered in the consolidated financial results. These financial statements have been audited by other auditor whose reports have been furnished to us by the Management and our opinion on the consolidated financial statements, in so far as it relates to the amounts and disclosures included in respect of the associate, and our report in terms of sub-section (3) of Section 143 of the Act, in so far as it relates to the associate is based solely on the reports of the other auditor. Our opinion on the consolidated financial statements, and our report on Other Legal and Regulatory Requirements below, is not modified in respect of this matter with respect to our reliance on the work done and the reports of the other auditor."
+    "Income Tax Act, 1961 - Income Tax Demand AY 2013-14 - CIT Appeals - Rs 29,66,126",
+    "Income Tax Act, 1961 - Income Tax Demand AY 2014-15 - CIT Appeals - Rs 59,22,860",
+    "Other Matters: The consolidated financial results include the audited financial results of subsidiaries, whose financial statements have been audited by other auditor whose reports have been furnished to us by the Management and our opinion on the consolidated financial statements, in so far as it relates to the amounts and disclosures included in respect of the associate, and our report in terms of sub-section (3) of Section 143 of the Act, in so far as it relates to the associate is based solely on the reports of the other auditor. Our opinion on the consolidated financial statements, and our report on Other Legal and Regulatory Requirements below, is not modified in respect of this matter with respect to our reliance on the work done and the reports of the other auditor."
    ],
    "key_audit_matters": [
-    "IT Systems and controls - Financial accounting and reporting systems fundamentally reliant on IT systems and IT controls to process significant transaction volumes"
+    "IT Systems and controls - The financial accounting and reporting systems are fundamentally reliant on IT systems and IT controls to process significant transaction volumes. Assessment of general IT controls and application controls specific to the accounting and preparation of financial information is a key audit matter."
    ]
   },
   "governance": {
    "director_changes": [
     "Mr. Ronak S Jhaveri appointed as Whole Time Director w.e.f 13.05.2026",
-    "Mr. Hemant Maniar appointed as Non-Executive Independent Director w.e.f 16.06.2026",
-    "Mr. Viral Patel appointed as Non-Executive Independent Director w.e.f 05.08.2026",
-    "Mr. Devendra Ramchandra Ghodnadikar retires by rotation at 19th AGM, offers himself for re-appointment",
-    "Mr. Saleem Yalagi retires by rotation at 19th AGM, offers himself for re-appointment",
-    "Continuation of Mr. Ashokkumar Venilal Suratwala as Independent Director approved (attaining age 75 on Nov 13, 2026)",
+    "Mr. Hemant Maniar appointed as Non-Executive Independent Director w.e.f 16-06-2026",
+    "Mr. Viral Patel appointed as Non-Executive Independent Director w.e.f 05-08-2026",
+    "Mr. Devendra Ramchandra Ghodnadikar retires by rotation and offers for re-appointment",
+    "Mr. Saleem Yalagi retires by rotation and offers for re-appointment",
+    "Continuation of Mr. Ashokkumar Venilal Suratwala as Independent Director beyond age 75 approved",
     "Mr. Ashokkumar Venilal Suratwala will be attaining the age of 75 years on 13 November 2026; continuation as Independent Director requires special resolution",
     "Mr. Hemant Maniar (DIN: 11764093) appointed as Additional Director and Independent Director for a term of five years from 16 June 2026 to 15 June 2031, subject to approval by Members",
-    "Mr. Ronak Subhash Jhaveri appointed as Additional Director and Whole-time Director w.e.f. 13 May 2026",
+    "Mr. Ronak Subhash Jhaveri appointed as Additional Director and Whole Time Director w.e.f. 13 May 2026",
     "Mr. Hemant Maniar appointed as Additional and Independent Director w.e.f. 16 June 2026",
     "Mr. Viral Rameshbhai Patel appointed as Additional and Independent Director w.e.f. 5 August 2026",
     "Mr. Madanlal Shantilal Jain ceased to be Director w.e.f. 5 August 2026 due to health reasons",
-    "Mr. Saleem Yalagi and Mr. Devendra Ghodnadikar retiring by rotation at AGM, eligible for re-appointment",
+    "Mr. Saleem Yalagi and Mr. Devendra Ramchandra Ghodnadikar retiring by rotation at ensuing AGM, eligible for re-appointment",
     "Mr. Hemant Maniar appointed as Chairman and Independent Director of CSR Committee w.e.f. 05-08-2026",
     "Mr. Madanlal Jain resigned as Chairman and Member of CSR Committee w.e.f. 05-08-2026",
-    "Mr. Madanlal Shantilal Jain resigned as Director and Chairman/Member of CSR Committee w.e.f. 05th August 2026"
+    "Mr. Madanlal Shantilal Jain resigned as Director and Chairman and Member of the CSR Committee w.e.f. 05th August 2026"
    ],
+   "auditor_change": "Statutory Auditors M/s. S. H. Sane & Co. appointed at AGM held on 31st August 2024 till conclusion of AGM in 2029-30. Secretarial Auditors M/s. Shailesh Indapurkar & Associates appointed at AGM held on September 18, 2025 for five consecutive financial years commencing FY 2025-26.",
    "top_shareholders": [
-    {
-     "name": "Devendra Ramchandra Ghodnadikar",
-     "pct": null
-    },
     {
      "name": "Vrajesh Krishnakumar Shah",
      "pct": 9.25
@@ -541,8 +544,7 @@
      "name": "Paresh Sunderlal Shah Jointly held with Sandip Shah",
      "pct": 3.81
     }
-   ],
-   "auditor_change": "M/s. S. H. Sane & Co. appointed as Statutory Auditors at AGM held on 31st August 2024 for term till AGM in 2029-30; M/s. Shailesh Indapurkar & Associates appointed as Secretarial Auditors at AGM held on September 18, 2025 for five consecutive financial years FY 2025-26 to FY 2029-30"
+   ]
   },
   "people": {
    "key_management": [
@@ -559,24 +561,8 @@
      "role": "Company Secretary & Compliance Officer"
     },
     {
-     "name": "Mr. Drumil Shah",
+     "name": "Drumil Shah",
      "role": "Vice President"
-    },
-    {
-     "name": "Mr. Daidipya Ghodnadikar",
-     "role": "Whole Time Director"
-    },
-    {
-     "name": "Mr. Saleem Chandsaheb Yalagi",
-     "role": "Whole Time Director"
-    },
-    {
-     "name": "Ms. Archana Vinayak Gorhe",
-     "role": "Whole Time Director"
-    },
-    {
-     "name": "Mr. Ronak Subhash Jhaveri",
-     "role": "Whole Time Director (w.e.f 13.05.2026)"
     },
     {
      "name": "Mr. Ashokkumar Venilal Suratwala",
@@ -604,15 +590,15 @@
     },
     {
      "name": "Ronak Subhash Jhaveri",
-     "role": "Additional Director & Whole-time Director (w.e.f. 13 May 2026)"
+     "role": "Additional Director and Whole Time Director (w.e.f. 13 May 2026)"
     },
     {
      "name": "Hemant Maniar",
-     "role": "Additional & Independent Director (w.e.f. 16 June 2026)"
+     "role": "Additional and Independent Director (w.e.f. 16 June 2026)"
     },
     {
      "name": "Viral Rameshbhai Patel",
-     "role": "Additional & Independent Director (w.e.f. 5 August 2026)"
+     "role": "Additional and Independent Director (w.e.f. 5 August 2026)"
     },
     {
      "name": "Mr. Vrajesh Krishnakumar Shah",
@@ -624,6 +610,10 @@
     },
     {
      "name": "Mr. Daidipya Devendra Ghodnadikar",
+     "role": "Whole Time Director"
+    },
+    {
+     "name": "Mr. Saleem Chandsaheb Yalagi",
      "role": "Whole Time Director"
     },
     {
@@ -643,8 +633,20 @@
      "role": "Director"
     },
     {
-     "name": "Hemant Maniar",
-     "role": "Independent Director (Chairman of CSR Committee)"
+     "name": "Daidipya Ghodnadikar",
+     "role": "Whole Time Director"
+    },
+    {
+     "name": "Arpit Shah",
+     "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Ronak Jhaveri",
+     "role": "Whole Time Director"
+    },
+    {
+     "name": "Salim Yalagi",
+     "role": "Whole Time Director"
     },
     {
      "name": "Vrajesh K Shah",
@@ -660,19 +662,23 @@
     },
     {
      "name": "Vrajesh Krishnakumar Shah",
-     "role": "Director"
+     "role": "Director/Promoter"
+    },
+    {
+     "name": "Devendra Ramchandra Ghodnadikar",
+     "role": "Director/Promoter"
     },
     {
      "name": "Vrajesh Navnitlal Shah",
-     "role": "Director"
+     "role": "Director/Promoter"
     },
     {
      "name": "Sandeep Sunderlal Shah",
-     "role": "Director"
+     "role": "Director/Promoter"
     },
     {
      "name": "Paresh Sunderlal Shah",
-     "role": "Director"
+     "role": "Director/Promoter"
     },
     {
      "name": "Vrajesh K Shah",
@@ -689,72 +695,104 @@
     {
      "name": "Sandip Shah",
      "role": "Director"
+    },
+    {
+     "name": "Sandip Sunderlal Shah",
+     "role": "Director"
+    },
+    {
+     "name": "Saleem Yalagi",
+     "role": "Whole Time Director"
+    },
+    {
+     "name": "Vrajesh Krishnakumar Shah",
+     "role": "Chairman and Managing Director"
+    },
+    {
+     "name": "Vrajesh Navnitlal Shah",
+     "role": "Director"
+    },
+    {
+     "name": "Devendra Ramchandra Ghodnadikar",
+     "role": "Whole Time Director"
+    },
+    {
+     "name": "Ashwini Kulkarni",
+     "role": "Company Secretary"
+    },
+    {
+     "name": "Daidipya Ghodnadikar",
+     "role": "Director"
+    },
+    {
+     "name": "Mangal Gawali",
+     "role": "Managing Director & CEO"
     }
    ],
    "employees": 92
   },
   "dividend_per_share": 1,
   "other_notable": [
-   "19th Annual General Meeting scheduled for September 10, 2026 at 12:00 PM via VC/OAVM",
    "CSR spend of Rs. 29.66 Lakhs in FY 2025-26 for Promotion of Education",
-   "BSE SME IPO listing completed in 2024",
+   "19th AGM scheduled for 10th September 2026 at 12:00 PM via VC/OAVM",
    "Company founded in 2007, registered as trading member of BSE & NSE in 2008",
    "Acquired Pune Stock Exchange in 2016",
    "Launched trading app & web in 2020",
-   "CDSL self-clearing member since 2021",
-   "Merchant Banking licence received in 2024",
+   "Became CDSL member in 2021",
+   "BSE SME IPO listing in 2024",
+   "SEBI Fund Analyst registered in 2025",
+   "Merchant Banking licence received in 2025",
    "Registered Office: 1198, Shukrawar Peth, Subhashnagar Lane No. 3, Near Hirabaug, Pune 411002",
    "CIN: L67120PN2007PLC130374",
-   "RTA: Bigshare Services Private Limited",
+   "RTA: Bigshare Services Private Limited, Saki naka, Andheri (East), Mumbai",
    "Corporate Advisor: Vishwas Bokil, Company Secretary, Pune",
    "19th AGM for FY 2025-26 to be held through VC/OAVM; deemed venue is Registered Office",
    "Remote e-voting period: 07-09-2026 09:00 AM to 09-09-2026 05:00 PM; cut-off date 03-09-2026",
-   "Record Date for final dividend: 03-09-2026; dividend payable on or after 10-09-2026 if approved",
+   "Record Date for final dividend: 03-09-2026; dividend payment on or after 10-09-2026 if approved",
+   "TDS on dividend per Income Tax Act, 2025; documents to be submitted by 03-09-2026",
    "Register of Members and Share Transfer Books closed from 04-09-2026 to 10-09-2026 (both days inclusive)",
-   "TDS on dividend as per Income Tax Act, 2025; documents to be submitted by 03-09-2026",
-   "SEBI mandates dividend to physical shareholders only through electronic mode after furnishing PAN, KYC, bank details, specimen signature, nomination (Forms ISR-1, ISR-2, ISR-3, SH-13)",
-   "Unclaimed dividends and shares liable to be transferred to IEPF after 7 years",
    "Scrutiniser: M/s. Shailesh Indapurkar & Associates, Practising Company Secretaries (ACS 17306, CP No. 5701)",
    "RTA: Bigshare Services Private Limited; e-voting platform: https://ivote.bigshareonline.com",
-   "Company website: www.pesb.co.in; listed on BSE Limited",
-   "Transcript of AGM to be made available on company website and BSE within statutory timelines",
-   "Special business items: Item 6 - Continuation of Mr. Ashokkumar Venilal Suratwala as Independent Director beyond age 75; Item 7 - Appointment of Mr. Hemant Maniar as Independent Director",
-   "Authorised share capital increased from Rs. 18.05 crore to Rs. 25 crore w.e.f. 13.03.2026",
-   "20,00,000 warrants allotted at Rs. 171 each (aggregating Rs. 34.2 crore) during FY 2025-26",
-   "1,00,000 warrants converted to equity shares; paid-up capital increased to Rs. 15.75 crore (1,57,50,858 shares)",
-   "18,00,000 warrants allotted at Rs. 171 each (aggregating Rs. 30.78 crore) in FY 2026-27",
-   "Cash & bank balances of Rs. 14,898.04 lakh (56% of balance sheet) as of 31 March 2026",
-   "Current ratio of 1.88x as of 31 March 2026",
+   "Company website: www.pesb.co.in; email: cs@pesb.co.in",
+   "SEBI mandated dematerialization for transfers, PAN submission, and KYC for physical shareholders",
+   "Unclaimed dividends and shares liable for transfer to IEPF after 7 years",
+   "AGM transcript to be uploaded on company website and BSE within statutory timelines",
+   "Authorised share capital increased from Rs. 18,05,00,000 to Rs. 25,00,00,000 w.e.f. 13.03.2026",
+   "Allotted 20,00,000 warrants at Rs. 171 each (aggregating Rs. 34.20 crore) to Promoters and Non-Promoters; 1,00,000 warrants converted to equity shares",
+   "Paid-up capital as on 31 March 2026: Rs. 15,75,08,580 (1,57,50,858 equity shares of Rs. 10 each)",
+   "In FY 2026-27, allotted 18,00,000 warrants at Rs. 171 each (aggregating Rs. 30.78 crore)",
+   "Cash & bank balances: Rs. 14,898.04 lakh (56% of balance sheet)",
+   "Current ratio: 1.88x",
    "Board met 11 times during FY 2025-26",
-   "CSR Committee met once, Audit Committee met 4 times, SRC met once, NRC met once during FY 2025-26",
+   "CSR Committee met once, Audit Committee met 4 times, SRC met once, NRC met once",
+   "Independent Directors met on March 30, 2026",
    "No investor complaints received during FY 2025-26",
-   "Independent Directors met on 30 March 2026",
-   "Company listed on BSE SME platform, exempt from certain corporate governance regulations under SEBI LODR",
-   "CSR obligation of Rs. 28.26 lakhs, spent Rs. 29.66 lakhs on CSR activities (education, healthcare, vocational skills, livelihood enhancement, eradicating hunger)",
-   "20,00,000 convertible warrants issued at Rs. 171 each (face value Rs. 10, premium Rs. 161), 25% received during year, 1,00,000 warrants converted to equity shares",
-   "Unclaimed Suspense Account: 17 shareholders, 65,366 shares outstanding at year end (voting rights frozen)",
-   "No deposits accepted from public; unsecured loans only from directors",
-   "Internal financial controls established and operating effectively",
-   "Vigil Mechanism Policy in place with direct access to Chairman of Audit Committee",
-   "Compliance with Secretarial Standards issued by ICSI",
-   "No revision of financial statements or board report in preceding 3 financial years",
-   "No sweat equity shares, differential voting rights shares, or ESOP shares issued during the year",
-   "Compliance with Maternity Benefit Act, 1961",
-   "No one-time settlement with banks/financial institutions; no loan defaults",
-   "CSR obligation for FY 2025-26: Rs. 28.26 lakhs; Amount spent: Rs. 29.66 lakhs; Excess spent: Rs. 1.40 lakhs",
-   "Convertible warrants issued: 20,00,000 warrants at Rs. 171 each (Rs. 34.20 crore) approved 23 July 2025; 1,00,000 warrants converted to equity on 20 January 2026",
-   "Authorised Share Capital increased from Rs. 1.805 crore to Rs. 25 crore approved 13 March 2026",
-   "Additional 16,00,000 convertible warrants at Rs. 234 each approved 13 March 2026",
-   "Secretarial audit observation: Company captured 0 of 3 required events in Structured Digital Database for quarter ended March 2026; remedial measures taken",
-   "Employee benefits expense increased 25.9% to Rs. 638.31 lakhs",
-   "Net profit margin expanded from 24.73% to 35.13% due to sharper fall in variable sub-brokerage costs and higher-margin income mix",
-   "Return on investment declined from 64.30% to 30.07% due to normalisation on larger average investment base",
-   "Company has not accepted any deposits from public",
-   "Company is not a Nidhi Company or Core Investment Company",
+   "Company listed on BSE SME platform, exempt from certain Corporate Governance regulations under SEBI LODR.",
+   "CSR obligation of Rs. 28.26 Lakhs for FY 2025-26; actual spend Rs. 29.66 Lakhs on education, school infrastructure, healthcare and preventive healthcare.",
+   "Unclaimed Suspense Account: 17 shareholders holding 65,366 shares at year-end with voting rights frozen.",
+   "No frauds reported by Statutory or Secretarial Auditors during the year.",
+   "Company complies with all applicable mandatory Secretarial Standards issued by ICSI.",
+   "Vigil Mechanism Policy in place with direct access to Chairman of Audit Committee.",
+   "No deposits accepted from public; only unsecured loans from Directors.",
+   "Cost Audit not applicable to the Company.",
+   "Internal Auditors: M/s Siddharth Anil Ostwal & Co. appointed for period 1st April 2025 to 31st March 2026.",
+   "CSR obligation for FY 2025-26: Rs. 28.26 lakhs; Amount spent: Rs. 29.66 lakhs; Excess spent: Rs. 1.40 lakhs available for set off.",
+   "Convertible warrants issued: 20,00,000 warrants at Rs. 171 each (Rs. 34.20 cr) approved 23 July 2025; 1,00,000 warrants converted to equity on 20 January 2026 increasing paid-up capital to Rs. 15.75 cr (1,57,50,858 shares).",
+   "Further 16,00,000 convertible warrants at Rs. 234 each approved 13 March 2026.",
+   "Authorised Share Capital increased from Rs. 1.805 cr to Rs. 25 cr approved 13 March 2026.",
+   "Secretarial Audit observation: Company captured 0 of 3 required events in Structured Digital Database for quarter ended March 2026; remedial measures taken.",
+   "Employee benefits expense increased 25.9% to Rs. 638.31 lakhs; headcount grew from 66 to 85 employees.",
+   "Return on Investment declined from 64.30% to 30.07% due to normalization on larger investment base.",
+   "Net profit margin expanded from 24.73% to 35.13% due to sharper fall in variable sub-brokerage costs and higher-margin income mix.",
+   "Company has used accounting software with audit trail (edit log) facility for FY ended March 31, 2026; audit trail preserved as per statutory requirements",
+   "Remuneration paid to directors during the year is in accordance with Section 197 of the Act and not in excess of limits",
+   "No funds advanced/loaned/invested to intermediaries for further lending/investing on behalf of company (Management representation)",
+   "No funds received from funding parties for lending/investing on behalf of ultimate beneficiaries (Management representation)",
    "No fraud noticed or reported during the year",
-   "No whistle blower complaints received",
-   "Internal audit system considered adequate",
-   "CSR provisions applicable and required contributions made with no unspent amounts"
+   "No whistle blower complaints received during the year",
+   "Company has not incurred cash losses during FY 2025-26 and immediately preceding financial year",
+   "Internal financial controls with reference to standalone financial statements: unmodified opinion on adequacy and operating effectiveness",
+   "Company has complied with CSR provisions under Section 135; required contributions made, no unspent amounts"
   ],
   "orders_or_contracts": [
    {
@@ -762,8 +800,12 @@
     "value_cr": 34.2
    },
    {
-    "statement": "Company utilized Rs. 10.26 crore towards working capital requirements till 31.3.2026 from warrant proceeds.",
+    "statement": "Company utilized Rs. 10.26 crore towards working capital requirements till 31.3.2026 from the warrant proceeds.",
     "value_cr": 10.26
+   },
+   {
+    "statement": "The Company has sold above mentioned properties on 21.05.2024 for the total consideration of Rs. 31,200 Thousand and booked profit of Rs.25,496.65 Thousand on sale of building.",
+    "value_cr": 3.12
    }
   ],
   "related_party": [
@@ -788,61 +830,289 @@
     "amount_cr": 0.525
    },
    {
-    "party": "Related parties",
-    "nature": "All transactions with related parties are in compliance with section 177 and 188 of the Act where applicable, and details have been disclosed in the notes to the standalone financial statements as required by applicable accounting standards",
-    "amount_cr": null
-   },
-   {
     "party": "Vrajesh K Shah",
-    "nature": "Unsecured Loan from Director",
+    "nature": "Director loan",
     "amount_cr": 4.5
    },
    {
     "party": "Vrajesh N Shah",
-    "nature": "Unsecured Loan from Director",
+    "nature": "Director loan",
     "amount_cr": 3.5
    },
    {
     "party": "Devendra Ghodnadikar",
-    "nature": "Unsecured Loan from Director",
+    "nature": "Director loan",
     "amount_cr": 2.25
    },
    {
     "party": "Sandip Shah",
-    "nature": "Unsecured Loan from Director",
+    "nature": "Director loan",
     "amount_cr": 5.25
    },
    {
     "party": "Pune E Stock Broking IFSC Limited",
     "nature": "Advance",
     "amount_cr": 0.0553
+   },
+   {
+    "party": "Pune Finvest Limited",
+    "nature": "Subsidiary",
+    "amount_cr": 0.012
+   },
+   {
+    "party": "Pune E Stock Broking IFSC Limited",
+    "nature": "Subsidiary",
+    "amount_cr": 0.0092
+   },
+   {
+    "party": "PESB Alpha Fund",
+    "nature": "Entity with significant influence",
+    "amount_cr": 15.0007
+   },
+   {
+    "party": "Sandip Sunderlal Shah",
+    "nature": "Key Management Personnel",
+    "amount_cr": 5.2564
+   },
+   {
+    "party": "Archana Vinayak Gorhe",
+    "nature": "Key Management Personnel",
+    "amount_cr": 0.1469
+   },
+   {
+    "party": "Saleem Yalagi",
+    "nature": "Key Management Personnel",
+    "amount_cr": 0.2145
+   },
+   {
+    "party": "Vrajesh Krishnakumar Shah",
+    "nature": "Key Management Personnel",
+    "amount_cr": 2.16404
+   },
+   {
+    "party": "Vrajesh Navnitlal Shah",
+    "nature": "Key Management Personnel",
+    "amount_cr": 0.43101
+   },
+   {
+    "party": "Devendra Ramchandra Ghodnadikar",
+    "nature": "Key Management Personnel",
+    "amount_cr": 0.17125
+   },
+   {
+    "party": "Daidipya Ghodnadikar",
+    "nature": "Key Management Personnel",
+    "amount_cr": 0.2015
+   },
+   {
+    "party": "Arpit S Shah",
+    "nature": "Key Management Personnel",
+    "amount_cr": 0.208
+   },
+   {
+    "party": "Madanlal Shantilal Jain",
+    "nature": "Independent Director",
+    "amount_cr": 0.0001
+   },
+   {
+    "party": "Suyog Mangesgh Bagul",
+    "nature": "Independent Director",
+    "amount_cr": 0.0008
+   },
+   {
+    "party": "Setiya Nikhil",
+    "nature": "Independent Director",
+    "amount_cr": 0.0008
+   },
+   {
+    "party": "Jitendra Uttamchand Lodha",
+    "nature": "Independent Director",
+    "amount_cr": 0.0002
+   },
+   {
+    "party": "Rajesh Hiralal Shah",
+    "nature": "Independent Director",
+    "amount_cr": 0.0004
+   },
+   {
+    "party": "Anujkumar Chandravadan Gandhi",
+    "nature": "Independent Director",
+    "amount_cr": 0.0084
+   },
+   {
+    "party": "Ashokkumar venilal Suratwala",
+    "nature": "Independent Director",
+    "amount_cr": 0.001
+   },
+   {
+    "party": "Pinki Vrajesh Shah",
+    "nature": "Relative of KMP",
+    "amount_cr": 0.0001
+   },
+   {
+    "party": "Nipa Sandip Shah",
+    "nature": "Relative of KMP",
+    "amount_cr": 0.0018
+   },
+   {
+    "party": "Paresh Sunderlal Shah",
+    "nature": "Relative of KMP",
+    "amount_cr": 0.0276
+   },
+   {
+    "party": "Nikunj Krishnakumar Shah",
+    "nature": "Relative of KMP",
+    "amount_cr": 0.0047
+   },
+   {
+    "party": "Drumil Vrajesh Shah",
+    "nature": "Relative of KMP",
+    "amount_cr": 0.01125
+   },
+   {
+    "party": "Shreya Vrajesh Shah",
+    "nature": "Relative of KMP",
+    "amount_cr": 0.052
+   },
+   {
+    "party": "Divya Devendra Ghodnadikar",
+    "nature": "Relative of KMP",
+    "amount_cr": 0.0001
+   },
+   {
+    "party": "Vinayak Vishnu Gorhe",
+    "nature": "Relative of KMP",
+    "amount_cr": 0.0003
+   },
+   {
+    "party": "Vaibhav Ramesh Upasani",
+    "nature": "Relative of KMP",
+    "amount_cr": 0.0012
+   },
+   {
+    "party": "Sagar Ramesh Upasani",
+    "nature": "Relative of KMP",
+    "amount_cr": 0.003
+   },
+   {
+    "party": "Shubhangi Ramesh Upasani",
+    "nature": "Relative of KMP",
+    "amount_cr": 0.0001
+   },
+   {
+    "party": "Yalagi Sabiha Saleem",
+    "nature": "Relative of KMP",
+    "amount_cr": 0.0003
+   },
+   {
+    "party": "Devadhree Daidipya Ghodnadikar",
+    "nature": "Relative of KMP",
+    "amount_cr": 0.0002
+   },
+   {
+    "party": "Payal Vrajesh Shah",
+    "nature": "Relative of KMP",
+    "amount_cr": 0.0005
+   },
+   {
+    "party": "Shah Shraddha Vrajesh",
+    "nature": "Relative of KMP",
+    "amount_cr": 0.00803
+   },
+   {
+    "party": "Rekha Anujkumar Gandhi",
+    "nature": "Relative of KMP",
+    "amount_cr": 0.0028
+   },
+   {
+    "party": "Jitmanyu Anujkumar Gandhi",
+    "nature": "Relative of KMP",
+    "amount_cr": 0.0007
+   },
+   {
+    "party": "Amaan Saleem Yalagi",
+    "nature": "Relative of KMP",
+    "amount_cr": 0
+   },
+   {
+    "party": "Sandip S Shah (HUF)",
+    "nature": "Entity with significant influence",
+    "amount_cr": 0.003
+   },
+   {
+    "party": "Vrajesh krishnakumar Shah HUF",
+    "nature": "Entity with significant influence",
+    "amount_cr": 0.0035
+   },
+   {
+    "party": "Devendra Ghodnadikar HUF",
+    "nature": "Entity with significant influence",
+    "amount_cr": 0.0012
+   },
+   {
+    "party": "Daidipya D Ghodnadikar HUF",
+    "nature": "Entity with significant influence",
+    "amount_cr": 0.0012
+   },
+   {
+    "party": "Tulsi Investment",
+    "nature": "Entity with significant influence",
+    "amount_cr": 0.0029
+   },
+   {
+    "party": "PESB Asset Management LLP",
+    "nature": "Entity with significant influence",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Vraj Enterprises",
+    "nature": "Entity with significant influence",
+    "amount_cr": 0.097
    }
   ],
   "litigation": [
-   "No significant orders passed by regulators, courts or tribunals impacting going concern status or operations",
-   "No application initiated, pending or concluded under Insolvency and Bankruptcy Code, 2016",
-   "No cases under Sexual Harassment of Women at Workplace Act, 2013 (NIL complaints received, disposed, pending)",
-   "No fine/compounding amount paid during the year",
-   "Income Tax Demand for AY 2013-14 pending at CIT Appeals - Rs 29,66,126",
-   "Income Tax Demand for AY 2014-15 pending at CIT Appeals - Rs 59,22,860",
-   "Income Tax Appeal Part Payment",
-   "Exchange penalty paid under protest",
-   "The Group does not have any pending litigations which would impact its standalone financial position except as disclosed under Note 2.21(b) in the notes to accounts",
-   "Exchange penalty paid under protest Rs. 28.54 lakhs",
-   "Income Tax Appeal Part Payment Rs. 13.76 lakhs"
+   "No significant orders passed by Regulators, Courts or Tribunals impacting going concern status or operations.",
+   "No application initiated, pending or concluded under Insolvency and Bankruptcy Code, 2016.",
+   "No cases under Sexual Harassment of Women at Workplace Act, 2013 (NIL complaints received, disposed, pending).",
+   "Income Tax Act, 1961 - Income Tax Demand AY 2013-14 - CIT Appeals - Rs 29,66,126",
+   "Income Tax Act, 1961 - Income Tax Demand AY 2014-15 - CIT Appeals - Rs 59,22,860",
+   "Income Tax Appeal Part Payment of Rs. 13.76 lakhs",
+   "Exchange penalty paid under protest of Rs. 28.54 lakhs",
+   "The Group does not have any pending litigations which would impact its standalone financial position except as disclosed under Note 2.21(b) in the notes to accounts.",
+   "No proceedings have been initiated or pending against the Group for holding any benami property under the Benami Transactions (Prohibition) Act, 1988 and rules there under.",
+   "The Group has not made any default in the repayment of any borrowing, as such the declaration as a wilful defaulter is not applicable.",
+   "The Group did not have any transactions with companies struck off under section 248 of the Companies Act, 2013, as such no declaration is required to be furnished.",
+   "There are no charges or satisfaction, which is yet to be registered as on March 31, 2026, with the Registrar of Companies beyond the Statutory period.",
+   "There were no previously unrecorded income that has been surrendered or disclosed as income during the year in the tax assessments under the Income Tax Act, 1961"
   ],
   "contingent_liabilities": [
    {
-    "nature": "Income Tax Demand for AY 2013-14",
+    "nature": "Income Tax Demand AY 2013-14",
     "amount_cr": 0.2966126
    },
    {
-    "nature": "Income Tax Demand for AY 2014-15",
+    "nature": "Income Tax Demand AY 2014-15",
     "amount_cr": 0.592286
    },
    {
-    "nature": "Bank guarantees for meeting Margin requirements",
+    "nature": "Bank guarantees for meeting margin requirements",
     "amount_cr": 100
+   },
+   {
+    "nature": "Bank guarantees for meeting Margin requirements",
+    "amount_cr": 100.0
+   },
+   {
+    "nature": "Bank Guarantees",
+    "amount_cr": 100
+   },
+   {
+    "nature": "Income Tax Demand AY 2013-14",
+    "amount_cr": 0.2966
+   },
+   {
+    "nature": "Income Tax Demand AY 2014-15",
+    "amount_cr": 0.5922
    }
   ]
  }

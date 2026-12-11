@@ -6,10 +6,11 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 613258,
  "chunks": 16,
- "chunks_ok": 14,
+ "chunks_ok": 16,
+ "reread": 1,
  "facts": {
   "business": {
-   "description": "Fratelli Vineyards Limited is an Indo-Italian winemaking company resulting from an alliance between the Sekhri family of India and the Secci family of Italy. It operates across five segments, 13 collections, and more than 50 labels, and is the largest distributor of wine in India with over 31,000 touch points and nearly a third of India's wine market.",
+   "description": "Fratelli Vineyards Limited is an Indo-Italian winemaking company resulting from an alliance between the Sekhri family of India and the Secci family of Italy. It operates across five segments with 13 collections and more than 50 labels, directly manages nearly 400 acres of vineyards, works with a 1,000-acre contract farming network, and has a winery capacity of 5.4 million litres.",
    "products": [
     {
      "name": "Luxury Range (J'Noon, Sette, Sette 15)",
@@ -19,10 +20,10 @@
     {
      "name": "Super Premium Range (Fratelli Brut, Master Selection)",
      "share_of_revenue_pct": null,
-     "note": "Includes Fratelli Brut (launched Nov 2025) and Master Selection Red, White, Ros\u00e9, Late Harvest"
+     "note": "Includes Fratelli Brut (Champagne M\u00e9thode traditionnelle) and Master Selection Red, White, Late Harvest, Ros\u00e9"
     },
     {
-     "name": "Premium Range (Varietals: Cabernet Franc, Shiraz, Sangiovese, Pinot Noir, Merlot, Cabernet Sauvignon, Chenin Blanc, Chardonnay, Sauvignon Blanc, Shiraz Ros\u00e9, Noi, Noi Ros\u00e9, Classic Shiraz, Classic Merlot, Classic Chenin)",
+     "name": "Premium Range (Varietals: Cabernet Franc, Shiraz, Sangiovese, Pinot Noir, Merlot, Cabernet Sauvignon, Chenin Blanc, Chardonnay, Sangiovese Bianco, Sauvignon Blanc, Shiraz Ros\u00e9, Noi, Noi Ros\u00e9, Classic Shiraz, Classic Merlot, Classic Chenin)",
      "share_of_revenue_pct": null,
      "note": "Core premium wine portfolio"
     },
@@ -32,7 +33,7 @@
      "note": "Entry-level wine portfolio"
     },
     {
-     "name": "Wine in a Can (TiLT White, TiLT Bubbly Ros\u00e9, TiLT Red, TiLT Bubbly Classico, Noi Spritzer)",
+     "name": "Wine in a Can (TiLT White, TiLT Bubbly Ros\u00e9, TiLT Red, Noi Spritzer, Noi Spritzer Classico)",
      "share_of_revenue_pct": null,
      "note": "Canned wine portfolio"
     },
@@ -67,24 +68,24 @@
      "note": ""
     },
     {
-     "name": "Traded goods",
+     "name": "Sale of products",
      "share_of_revenue_pct": null,
-     "note": "Sale of products revenue was Rs 59.22 lakhs in FY2026 and Rs 12,370.30 lakhs in FY2025"
+     "note": "Revenue of Rs 59.22 lakhs in FY2026 and Rs 12,370.30 lakhs in FY2025"
     },
     {
-     "name": "Services",
+     "name": "Sale of services",
      "share_of_revenue_pct": null,
-     "note": "Sale of services revenue was Rs 8.61 lakhs in FY2026 and Rs 101.29 lakhs in FY2025"
+     "note": "Revenue of Rs 8.61 lakhs in FY2026 and Rs 101.29 lakhs in FY2025"
     },
     {
-     "name": "agro commodities (wheat, yellow peas, chana, lentils, oilseeds, oil meals)",
+     "name": "Agro commodities (wheat, yellow peas, chana, lentils, oilseeds, oil meals)",
      "share_of_revenue_pct": null,
      "note": ""
     },
     {
-     "name": "wines",
+     "name": "Wines",
      "share_of_revenue_pct": null,
-     "note": "through subsidiary Fratelli Wines Private Limited"
+     "note": "Through subsidiary Fratelli Wines Private Limited"
     },
     {
      "name": "Wine",
@@ -92,22 +93,45 @@
      "note": ""
     },
     {
+     "name": "Manufactured goods",
+     "share_of_revenue_pct": null,
+     "note": "Revenue of Rs 17,367.06 lakhs in FY2026"
+    },
+    {
+     "name": "Traded Goods",
+     "share_of_revenue_pct": null,
+     "note": "Revenue of Rs 57.18 lakhs in FY2026"
+    },
+    {
+     "name": "Consultancy services",
+     "share_of_revenue_pct": null,
+     "note": "Revenue of Rs 8.61 lakhs in FY2026"
+    },
+    {
      "name": "Wine manufacturing and sales",
      "share_of_revenue_pct": null,
-     "note": "Revenue from operations: Rs 18,120.04 lakhs (FY2026), Rs 17,844.09 lakhs (FY2025)"
+     "note": "Revenue of Rs 18,120.04 lakhs in FY2026 vs Rs 17,844.09 lakhs in FY2025"
     }
    ],
    "customers": [
-    "Retail consumers",
-    "HoReCa (Hotels, Restaurants, Cafes)",
+    "HoReCa",
+    "Premium retail",
     "Canteen Stores Department (CSD)",
-    "International distributors",
-    "Duty-free channels",
-    "Customers contributing more than 10% of the Group's total revenue from one external customer: Rs 2,103.64 lakhs (FY2026), Rs 5,243.04 lakhs (FY2025)"
+    "General consumers across 29 Indian states/UTs",
+    "International markets (15 countries + duty-free)",
+    "Urban consumers",
+    "Young professionals",
+    "Women",
+    "Hospitality sector",
+    "Wine tourism visitors",
+    "E-commerce customers",
+    "Customers contributing more than 10% of total revenue: Rs 59.22 lakhs in FY2026 (Rs 5,243.04 lakhs in FY2025)",
+    "Government corporations",
+    "Private parties"
    ],
    "geographies": [
     {
-     "name": "India",
+     "name": "India (29 States/Union Territories)",
      "share_pct": null
     },
     {
@@ -115,7 +139,15 @@
      "share_pct": null
     },
     {
-     "name": "abroad",
+     "name": "India",
+     "share_pct": null
+    },
+    {
+     "name": "Established metros",
+     "share_pct": null
+    },
+    {
+     "name": "Emerging Tier 2 and Tier 3 cities",
      "share_pct": null
     },
     {
@@ -123,8 +155,24 @@
      "share_pct": null
     },
     {
+     "name": "Domestic Market",
+     "share_pct": 87.3
+    },
+    {
+     "name": "Overseas Market",
+     "share_pct": 12.7
+    },
+    {
      "name": "Maharashtra",
      "share_pct": null
+    },
+    {
+     "name": "India",
+     "share_pct": 98.2
+    },
+    {
+     "name": "Outside India",
+     "share_pct": 1.8
     },
     {
      "name": "Domestic Market",
@@ -137,16 +185,24 @@
    ],
    "plants": [
     {
-     "location": "Akluj, Maharashtra",
+     "location": "Akluj, Maharashtra (flagship vineyard and winery)",
      "capacity": "5.4 million litres"
     },
     {
      "location": "Jambhali, Maharashtra",
-     "capacity": ""
+     "capacity": "Vineyard (semi-arid climate, fertile alluvial soils)"
     },
     {
-     "location": "vineyards, wineries, bottling facilities, and hospitality properties",
-     "capacity": ""
+     "location": "Motewadi, Maharashtra",
+     "capacity": "Initial winery setup (historical)"
+    },
+    {
+     "location": "Not specified in text",
+     "capacity": "One of the country's largest actively farmed vineyard estates"
+    },
+    {
+     "location": "Various wineries, vineyards and agricultural land",
+     "capacity": "Lease terms range from 3 months to 14 years"
     },
     {
      "location": "Gat No 131, Zanjewadi Taluka: Malshiras, Distt. Solapur - 413107",
@@ -158,11 +214,13 @@
     }
    ],
    "raw_materials": [
-    "Grapes (12 varietals including Shiraz, Cabernet Franc, Cabernet Sauvignon, Sangiovese, Pinot Noir, Merlot, Chenin Blanc, Chardonnay, Sauvignon Blanc)",
+    "Grapes (12 varietals including Shiraz, Cabernet Franc, Cabernet Sauvignon, Sangiovese, Pinot Noir, Merlot, Chardonnay, Chenin Blanc, Sauvignon Blanc)",
     "Packaging materials (~95% sourced domestically)",
     "Grapes",
     "Packaging materials",
-    "Packing material"
+    "Imported equipment",
+    "Packing material",
+    "Packing materials"
    ],
    "value_chain_position": "manufacturer",
    "end_markets": [
@@ -171,10 +229,16 @@
     "Ready-to-drink (RTD) alcoholic beverages",
     "Canned wine",
     "Export markets",
+    "Domestic wine market",
     "Hospitality",
     "Wine tourism",
     "E-commerce",
-    "Retail"
+    "Retail",
+    "Agro Commodities",
+    "Steel Abrasives",
+    "Wine consumers in Maharashtra and India",
+    "Domestic",
+    "International"
    ],
    "brands_or_certifications": [
     "Fratelli",
@@ -189,8 +253,9 @@
     "Mosso",
     "Kyra Reserve",
     "Sidus",
-    "Decanter World Wine Awards recognition (5 Silver Medals 90+ points)",
-    "First Indian winery to earn five 90+ point wines at Decanter"
+    "Decanter World Wine Awards recognition (first Indian winery with five 90+ point wines)",
+    "Proprietary clones: Chardonnay, Cabernet Sauvignon, Chenin Blanc, Shiraz, Cabernet Franc, Mercolan, M\u00fcller Thurgau, Gew\u00fcrztraminer, Petit Verdot, Merlot, Sangiovese Grosso, and Sauvignon Blanc",
+    "WIPS (Wine Incentive Promotion Subsidy) scheme beneficiary"
    ]
   },
   "outlook": [
@@ -199,15 +264,23 @@
     "period": "2026-27"
    },
    {
-    "statement": "Shotgun RTD expected to drive growth in year ahead; expanding into more states and outlets",
+    "statement": "Shotgun RTD expected to drive growth in year ahead; expanding into Tier 2/3 cities and regions with low wine consumption",
     "period": "2026-27"
    },
    {
-    "statement": "Fratelli Brut launched in 4 states, with 14 more planned for the year ahead",
+    "statement": "F-7 Port expansion planned into Goa, Haryana, Karnataka, Uttar Pradesh, Kerala",
     "period": "2026-27"
    },
    {
-    "statement": "Shiraz Cabernet to follow in FY 2026-27",
+    "statement": "Fratelli Brut launched in 4 states, 14 more planned for the year ahead",
+    "period": "2026-27"
+   },
+   {
+    "statement": "Shiraz Cabernet launch planned for FY 2026-27",
+    "period": "2026-27"
+   },
+   {
+    "statement": "CSD channel: Shotgun expected to follow Merlot and Noi Sparkling approvals",
     "period": "2026-27"
    },
    {
@@ -215,32 +288,32 @@
     "period": "2026-27"
    },
    {
-    "statement": "F-7 set for expansion into Goa, Haryana, Karnataka, Uttar Pradesh, and Kerala",
-    "period": "2026-27"
-   },
-   {
-    "statement": "CSD channel: Merlot and Noi Sparkling approved, sales expected to commence FY 2026-27; Shotgun expected to follow",
-    "period": "2026-27"
-   },
-   {
-    "statement": "World Bank expects FY27 growth at around 6.6%, supported by strong domestic demand",
+    "statement": "World Bank expects FY27 growth at around 6.6% supported by strong domestic demand",
     "period": "FY27"
    },
    {
     "statement": "India's wine market is poised for strong growth through 2032, supported by rising affluence, premiumisation and evolving consumer preferences. Growing e-commerce accessibility, increasing recognition of Indian wines and a greater focus on sustainable production are broadening the market's growth potential.",
-    "period": "through 2032"
+    "period": "Through 2032"
    },
    {
-    "statement": "The wine industry expects a normalisation of the domestic macroeconomic environment to support growth in FY2025\u201326, following a setback in the previous year.",
-    "period": "FY2025\u201326"
+    "statement": "The Indian wine market was valued at USD 229 million in 2024 and is projected to reach USD 803 million by 2032. The premium wine market is expected to expand from USD 71.9 million in 2024 to USD 301.7 million by 2032.",
+    "period": "2024-2032"
+   },
+   {
+    "statement": "Companies that strengthen their premium portfolios, develop differentiated wine tourism experiences, and expand digital distribution are well positioned to benefit from the sector's evolving opportunities.",
+    "period": "Ongoing"
    },
    {
     "statement": "The Management of the Company is exploring and pursuing new business opportunities and contracts for revival of operations and augmentation of revenue.",
     "period": "foreseeable future"
    },
    {
-    "statement": "The Holding company is in the process of revenue-generating activities during the current year. The management of the Holding Company is exploring new business opportunities for revival of operations and augmentation of revenue.",
-    "period": "current year"
+    "statement": "The management is actively pursuing new business opportunities and contracts to revive operations and strengthen the Company's revenue base.",
+    "period": "foreseeable future"
+   },
+   {
+    "statement": "The Holding company is in the process of revenue-generating activities during the current year. The management of the Holding Company is exploring new business opportunities for revival of operations and augmentation of revenue. The Holding company has adequate surplus funds to meet its operational and financial obligations for the foreseeable future.",
+    "period": "foreseeable future"
    },
    {
     "statement": "The management is actively exploring and pursuing new business opportunities and contracts for revival of operations and augmentation of revenue streams.",
@@ -249,9 +322,9 @@
   ],
   "capex_plans": [
    {
-    "item": "Winery capacity expansion",
+    "item": "Major phase of capital expenditure cycle largely behind us; infrastructure and proprietary grape clones developed over 15 years create moat",
     "amount_cr": null,
-    "timeline": "Major phase of capital expenditure cycle largely behind us; capacity expanded to 5.4 million litres"
+    "timeline": "Current"
    },
    {
     "item": "developing Vineyard Tourism, own a Winery at Karnataka in substitution of existing leased winery at Bijapur and Investing in brands including new product development",
@@ -259,7 +332,7 @@
     "timeline": "medium-to-long term"
    },
    {
-    "item": "Capital Commitments - for purchase of plant & machinery",
+    "item": "Purchase of plant & machinery",
     "amount_cr": 0.0136,
     "timeline": "As at March 31, 2026"
    }
@@ -267,9 +340,9 @@
   "risks": [
    "Regulatory resets and excise-related disruptions across key markets",
    "Currency volatility (INR depreciated 9.88% in FY26)",
-   "Agricultural risks (unusually heavy rainfall during harvest 2026)",
-   "Consumer sentiment and regulatory landscape changes",
-   "Climate/weather impact on grape quality and yield",
+   "Agricultural risks (unusually heavy rainfall during Harvest 2026)",
+   "Category creation risk (Indian wine market still evolving)",
+   "Forward-looking statements may not prove accurate",
    "Seasonal and climatic dependence on grape harvests",
    "Supply chain disruptions affecting raw materials and packaging",
    "Regulatory changes in excise duties and state alcohol policies",
@@ -286,39 +359,42 @@
    "significant decline in revenue from operations during the year as compared to the previous year",
    "The Company has not undertaken any major revenue-generating activities during the current year",
    "Due to continued uncertainty regarding the availability of sufficient future taxable profits to recover accumulated losses and unused tax credits, no deferred tax asset has been recognised in the financial results.",
+   "Significant decline in revenue from operations due to absence of major revenue-generating activities",
+   "Operating losses and cash losses in consecutive years",
+   "High contingent liabilities primarily from GST demands (Rs 732.85 lakhs as at March 31, 2026)",
+   "Credit risk from trade receivables and loans to related parties",
+   "Interest rate risk on floating rate borrowings (though no borrowings as at March 31, 2026)",
    "Decline in revenue from operations of the Holding company during the year as compared to the previous year",
-   "Unfavourable remarks in CARO reports: Holding Company - Clause 3(xvii); Subsidiary (Fratelli Wines Private Limited) - Clause 3(xiv)(b), 3(xvii)",
+   "Unfavourable remarks in CARO reports: Holding Company - Clause 3(xvii); Subsidiary Fratelli Wines Private Limited - Clause 3(xiv)(b), 3(xvii)",
    "Audit trail feature not available at database level in Tally Prime accounting software",
-   "Market risk: currency rate risk, interest rate risk, equity price risk, commodity price risk",
-   "Liquidity risk: risk that the Group will not be able to settle or meet its obligations on time or at reasonable price",
-   "Credit risk: risk that counterparty will not meet its obligations under a financial instrument or customer contract, leading to a financial loss",
-   "Interest rate risk: exposure to floating interest rate borrowings (Variable rate borrowing Rs 10,702.53 lakhs as at March 31, 2026)",
-   "Foreign currency risk: exposure to USD, GBP, EUR (Net liabilities of Rs 2.34 lakhs as at March 31, 2026)",
-   "Commodity price risk: exposure to movement in price of items used in trading of goods in domestic and international markets",
+   "Interest rate risk on floating rate borrowings",
+   "Foreign currency risk on USD, GBP, EUR exposures",
+   "Commodity price risk on key items used in trading",
+   "Liquidity risk",
+   "Credit risk from trade receivables",
    "significant decline in revenue from operations as compared to the previous financial year, primarily due to non-undertaking of major revenue-generating activities during the current year"
   ],
   "auditor": {
    "name": "M/s S S Kothari Mehta & Co. LLP, Chartered Accountants (Firm Registration No. 000756N/N500441)",
    "opinion": "The Report given by the Statutory Auditors on the financial statements of the Company is part of this Integrated Annual Report and does not contain any qualification, reservation, adverse remark or disclaimer given by the Auditors in their Report.",
-   "qualifications_or_emphasis": [
-    "The Secretarial Audit Report is neither an assurance as to the future viability of the Company nor of the efficacy or effectiveness with which the Management has conducted the affairs of the Company.",
-    "Emphasis of Matter: significant decline in revenue from operations during the year as compared to the previous year. The Company has not undertaken any major revenue-generating activities during the current year. However, the Management of the Company is exploring and pursuing new business opportunities and contracts for revival of operations and augmentation of revenue. The Company has adequate surplus funds to meet its operational and financial obligations for the foreseeable future dues and, accordingly, the standalone financial statements have been prepared on a going concern basis.",
-    "Emphasis of Matter: Decline in revenue from operations of the Holding company during the year as compared to the previous year. The Holding company is in the process of revenue-generating activities during the current year. Management exploring new business opportunities for revival of operations and augmentation of revenue. Holding company has adequate surplus funds to meet operational and financial obligations for foreseeable future, accordingly standalone financial statements prepared on going concern basis.",
-    "CARO unfavourable remarks: Holding Company - Clause 3(xvii); Subsidiary (Fratelli Wines Private Limited) - Clause 3(xiv)(b), 3(xvii)",
-    "Audit trail (edit log) facility not available at database level in Tally Prime accounting software"
-   ],
    "key_audit_matters": [
-    "there are no key audit matters to be communicated in our report",
-    "Decline in revenue from operations of the Holding company during the year as compared to the previous year. The Holding company is in the process of revenue-generating activities during the current year. Management exploring new business opportunities for revival of operations and augmentation of revenue. Holding company has adequate surplus funds to meet operational and financial obligations for foreseeable future."
+    "We have determined that there are no key audit matters to be communicated in our report.",
+    "Decline in revenue from operations of the Holding company during the year as compared to the previous year. The Holding company is in the process of revenue-generating activities during the current year. The management is exploring new business opportunities for revival of operations and augmentation of revenue. The Holding company has adequate surplus funds to meet its operational and financial obligations for the foreseeable future and accordingly the standalone financial statements have been prepared on a going concern basis."
+   ],
+   "qualifications_or_emphasis": [
+    "Emphasis of Matter: We draw attention to note no. 39 to the standalone financial statements regarding the significant decline in revenue from operations during the year as compared to the previous year. The Company has not undertaken any major revenue-generating activities during the current year. However, the Management of the Company is exploring and pursuing new business opportunities and contracts for revival of operations and augmentation of revenue. The Company has adequate surplus funds to meet its operational and financial obligations for the foreseeable future dues and, accordingly, the standalone financial statements have been prepared on a going concern basis. Our opinion is not modified in respect of this matter.",
+    "The Company has incurred cash losses of INR 540.73 lakh and INR 504.09 lakh in the current financial year and in the immediately preceding financial year respectively.",
+    "Emphasis of matter regarding decline in revenue from operations of the Holding company and going concern assessment",
+    "CARO unfavourable remarks: Holding Company - Clause 3(xvii); Subsidiary Fratelli Wines Private Limited - Clause 3(xiv)(b), 3(xvii)",
+    "Audit trail (edit log) facility not available at database level in Tally Prime accounting software"
    ]
   },
   "governance": {
    "director_changes": [
-    "Mr. Aditya Brij Sekhri (DIN: 08712221) retires by rotation and offers himself for re-appointment",
+    "Mr. Aditya Brij Sekhri (DIN: 08712221) retires by rotation and offers himself for re-appointment at the 18th AGM on September 29, 2026",
     "Mr. Sanjay Jain (DIN: 01014176) appointed as Non-Executive Independent Director w.e.f. 12th February, 2026",
     "Mr. Sanjit Singh Randhawa (DIN: 03507409) resigned as Non-Executive Independent Director w.e.f. close of business hours on 13th November, 2025",
-    "Mr. Aditya Brij Sekhri (DIN: 08712221) liable to retire by rotation at ensuing AGM, eligible for reappointment",
-    "Mr. Mohit Kumar resigned as Company Secretary and Compliance Officer w.e.f. 3rd April, 2026",
+    "Mr. Aditya Brij Sekhri (DIN: 08712221) liable to retire by rotation at ensuing AGM and offered for reappointment",
     "Mr. Sanjit Singh Randhawa resigned w.e.f. 13/11/2025",
     "Mr. Sanjay Jain joined w.e.f. 12/02/2026",
     "Mr. Sanjit Singh Randhawa resigned as Independent Director w.e.f. 13th November, 2025",
@@ -338,6 +414,17 @@
     "Nakul Nitin Zaveri (Independent Director) w.e.f November 13, 2024",
     "Sanjit Singh Randhawa (Independent Director) w.e.f November 13, 2024 up to November 13, 2025",
     "Sanjay Jain (Independent Director) w.e.f February 12, 2026",
+    "Puja Sekhri appointed as Executive Director w.e.f July 03, 2024",
+    "Ashish Madan ceased as Independent Director up to August 06, 2024",
+    "Rahul Rama Narang appointed as Independent Director w.e.f August 13, 2024",
+    "Nakul Nitin Zaveri appointed as Independent Director w.e.f November 13, 2024",
+    "Sanjit Singh Randhawa appointed as Independent Director w.e.f November 13, 2024 up to November 13, 2025",
+    "Sanjay Kumar Jain appointed as Independent Director w.e.f February 12, 2026",
+    "Sanjeev Kumar Garg ceased as COO up to June 30, 2024",
+    "Shivesh Kumar ceased as CFO up to August 12, 2024",
+    "Rajesh Kumar Garg appointed as CFO w.e.f August 13, 2024",
+    "Mohit Kumar appointed as Company Secretary w.e.f April 22, 2024 up to April 03, 2026",
+    "Monika Gupta ceased as Company Secretary up to April 22, 2024 and reappointed w.e.f April 03, 2026",
     "Mr. Mohit Kumar- Resigned w.e.f. 03.04.2026",
     "Ms. Monika Gupta- appointed w.e.f.03.04.2026"
    ],
@@ -364,12 +451,16 @@
      "pct": 32.46
     },
     {
+     "name": "Body Corporate",
+     "pct": 3.95
+    },
+    {
      "name": "Foreign Nationals",
      "pct": 5.19
     },
     {
-     "name": "Body Corporate",
-     "pct": 3.95
+     "name": "FII/FPIs",
+     "pct": 0.48
     },
     {
      "name": "BGK Infratech Private Limited",
@@ -433,6 +524,10 @@
      "role": "Company Secretary cum Compliance Officer"
     },
     {
+     "name": "Monika Gupta",
+     "role": "Company Secretary"
+    },
+    {
      "name": "Mr. Gaurav Sekhri",
      "role": "Managing Director"
     },
@@ -445,15 +540,15 @@
      "role": "Company Secretary and Compliance Officer (Resigned w.e.f. 3rd April, 2026)"
     },
     {
+     "name": "Ms. Monika Gupta",
+     "role": "Company Secretary"
+    },
+    {
      "name": "Gaurav Sekhri",
      "role": "Managing Director"
     },
     {
      "name": "Rahul Rama Narang",
-     "role": "Independent Director"
-    },
-    {
-     "name": "Sanjit Singh Randhawa",
      "role": "Independent Director"
     },
     {
@@ -501,24 +596,44 @@
      "role": "Chief Financial Officer"
     },
     {
-     "name": "Monika Gupta",
-     "role": "Company Secretary"
-    },
-    {
-     "name": "Puja Sekhri",
-     "role": "Executive Director"
-    },
-    {
      "name": "Gaurav Sekhri",
-     "role": "Managing Director (DIN: 00090676)"
+     "role": "Managing Director (MD)"
     },
     {
-     "name": "Puja Sekhri",
-     "role": "Director (DIN: 00090855)"
+     "name": "Sanjeev Kumar Garg",
+     "role": "COO (up to June 30, 2024)"
     },
     {
      "name": "Monika Gupta",
-     "role": "Company Secretary (Membership No. FCS-8015)"
+     "role": "Company Secretary (w.e.f 03.04.26)"
+    },
+    {
+     "name": "Shivesh Kumar",
+     "role": "CFO (up to August 12, 2024)"
+    },
+    {
+     "name": "Rajesh Kumar Garg",
+     "role": "CFO (w.e.f August 13, 2024)"
+    },
+    {
+     "name": "Mohit Kumar",
+     "role": "Company Secretary (w.e.f April 22, 2024 up to April 03, 2026)"
+    },
+    {
+     "name": "Puja Sekhri",
+     "role": "Executive Director (ED) (w.e.f July 03, 2024)"
+    },
+    {
+     "name": "Ashish Madan",
+     "role": "Director"
+    },
+    {
+     "name": "Adhiraj Amar Sarin",
+     "role": "Director"
+    },
+    {
+     "name": "Sanvali Kaushik",
+     "role": "Director"
     },
     {
      "name": "Rahul Rama Narang",
@@ -529,12 +644,24 @@
      "role": "Director"
     },
     {
+     "name": "Sanjay Kumar Jain",
+     "role": "Director"
+    },
+    {
      "name": "Sanjit Singh Randhawa",
      "role": "Director"
     },
     {
+     "name": "Puja Sekhri",
+     "role": "Executive Director (ED)"
+    },
+    {
+     "name": "Aditya Brij Sekhri",
+     "role": "Executive Director (ED)"
+    },
+    {
      "name": "Alessio Secci",
-     "role": "Key Management Personnel (implied)"
+     "role": "Director"
     },
     {
      "name": "Mr. Aditya Sekhri",
@@ -560,66 +687,66 @@
    "employees": 494
   },
   "other_notable": [
-   "Listed via share swap in 2022, rebranded as Fratelli Vineyards Limited",
+   "Listed via share swap in 2022; rebranded as Fratelli Vineyards Limited",
    "CIN: L11020DL2009PLC186397",
    "Registered Office: No.6, Sultanpur, Mandi Road, Mehrauli, New Delhi-110030",
    "18th AGM scheduled for September 29, 2026 at 12:30 PM IST via VC/OAVM",
    "Annual Report available at: https://investor-relations.fratelliwines.in/uploads/media/1788766996_fratelli_vinneyards_annual_report_2026.pdf",
-   "~400 acres own farming, ~1,000 acres contract farming",
-   "12 grape varietals from France's 120-year-old Guillaume nursery",
-   "Collaborations: Piero Masi (Tuscan winemaker), Jean-Charles Boisset (Boisset Collection), Manish Malhotra (fashion designer)",
-   "Salesforce-based sales tracking with AI and predictive analytics",
-   "Digital marketing: 4 content pillars, 92 events in 15 cities, ~36,000 trials, ~91,000 brand impressions",
-   "250+ lifetime awards; 40+ awards in FY26",
-   "Decanter World Wine Awards: First Indian winery with 5 Silver Medals 90+ points (3 white, 2 red in June 2026)",
-   "J'NOON Red: Grand Gold at Spiritz Conclave & Gold at Mundus Vini Summer Tasting",
-   "CSR: 300+ rural families employed, 700+ individuals in workforce, 2,000+ villagers with safe drinking water via Water ATM, ~1,000 acres contract farming, ~95% domestic packaging, ~45% solar energy at Akluj winery (520 kW installed), 3 schools adopted/supported",
-   "India wine market: ~USD 266M in 2025, projected ~USD 986M by 2034 (~16% CAGR); Premium wine market: USD 71.9M (2024) to USD 301.7M (2032)",
-   "RTD segment: fastest-growing category with 25% YoY growth",
-   "Accounting policy changed from IGAAP to IND-AS in FY2024-25",
-   "Consolidated revenue FY26: ~\u20b9184 crore (broadly in line with previous year)",
-   "Gross margin FY26: ~79%",
-   "EBITDA breakeven achieved at current operating level for full year",
-   "Luxury portfolio (>\u20b92,000 MRP) grew ~15% YoY; J'NOON grew 44%",
-   "Shotgun RTD: ~\u20b918 crore revenue in debut year, entered ~18 states and ~9,000 outlets",
-   "Distribution: 31,000+ touch points across 29 States/UTs, 15 international markets + 2 duty-free gateways",
-   "Wines available in 29 CSD canteens (~50% channel share)",
-   "First wine company to introduce wine-in-a-can in CSD channel",
-   "Company formerly known as Tinna Trade Limited",
+   "Accounting policies changed from IGAAP to IND-AS in FY2024-25",
+   "~45% of Akluj Winery energy from solar (520 kW installed capacity)",
+   "~95% packaging materials sourced domestically",
+   "300+ rural families employed through vineyard development; 700+ individuals in workforce from local families",
+   "2,000+ villagers with safe drinking water via Water ATM at Garwad",
+   "~1,000 acres long-term contract farming",
+   "31,000+ national touch points; 50+ labels; ~1/3 Indian wine market share",
+   "250+ lifetime awards; 40+ awards in FY26; Decanter: 3 Silver (white 90+), 5 Silver (red 90+), 8 Silver (all 90+)",
+   "Digital marketing: 4 content pillars, 92 events in 15 cities, ~36,000 trials, ~91,000 impressions",
+   "Salesforce-based sales tracking with AI/predictive analytics",
+   "Indian wine market: ~USD 266M (2025) \u2192 ~USD 986M (2034), ~16% CAGR; Premium: ~USD 71.9M (2024) \u2192 ~USD 301.7M (2032)",
+   "Formerly known as Tinna Trade Limited",
+   "18th AGM scheduled for September 29, 2026 at 12:30 P.M. IST through VC/OAVM",
    "ESOP Scheme 2026 approved for up to 8,69,447 options (not exceeding 2% of paid-up share capital)",
    "ESOP benefits extended to employees of group companies including holding, subsidiary and associate companies",
-   "AGM scheduled for September 29, 2026 at 12:30 P.M. IST through VC/OAVM",
-   "Indian wine market valued at USD 229 million in 2024, projected to reach USD 803 million by 2032",
-   "Premium wine market expected to expand from USD 71.9 million in 2024 to USD 301.7 million by 2032",
-   "Proprietary grape clones: Chardonnay, Cabernet Sauvignon, Chenin Blanc, Shiraz, Cabernet Franc, Mercolan, M\u00fcller Thurgau, Gew\u00fcrztraminer, Petit Verdot, Merlot, Sangiovese Grosso, and Sauvignon Blanc",
-   "Key ratios FY26: EBITDA/Turnover 0.57%, EBITDA/Net interest 0.08, Debt/Equity 1.03, ROE -12.60%, Book Value per share Rs. 78.52, EPS -Rs. 10.92",
+   "Key financial ratios for FY26: EBITDA/Turnover 0.57%, EBITDA/Net interest 0.08, Debt/Equity 1.03, ROE -12.60%, Book Value per share Rs 78.52, EPS -Rs 10.92",
+   "Key financial ratios for FY25: EBITDA/Turnover 0.13%, EBITDA/Net interest 0.02, Debt/Equity 0.68, ROE -10.83%, Book Value per share Rs 92.51, EPS -Rs 9.15",
+   "Competitive moats: Excellence in viticulture and terroir with 12 imported grape varietals developed into indigenous clones adapted to Indian conditions, proprietary clones supporting differentiated wine portfolio, scale advantage and growth potential with significant lead over next-largest player",
+   "Risk mitigation strategies: Diversifying vineyard locations, climate-resilient varietals, advanced irrigation; long-term supplier contracts, buffer inventories, domestic sourcing; engaging with industry associations, monitoring policy developments; brand building, experiential marketing, portfolio diversification, market expansion; forward contracts and natural hedging for forex",
+   "Internal control framework supports efficient operations, asset protection, accurate financial reporting and regulatory compliance with periodic assessments and Audit Committee reviews",
+   "Workforce of 494 permanent employees across key functions as of FY2025-26 with focus on training, wellbeing, diversity, inclusion and retention",
    "Company changed name from Tinna Trade Limited to Fratelli Vineyards Limited",
-   "Strategic business transformation from agri-commodity trading to wine business during preceding financial year",
-   "ESOP Scheme 2026 approved by Board on September 1, 2026 for up to 8,69,447 options (not exceeding 2% of paid-up share capital)",
-   "Authorised Share Capital: INR 44,00,00,000 (4,40,00,000 equity shares of INR 10 each)",
-   "Paid-up Share Capital: INR 43,47,23,940 (4,34,72,394 equity shares of INR 10 each)",
-   "Allotted 1,50,000 equity shares on October 28, 2025 and 44,500 equity shares on November 11, 2025 pursuant to warrant conversion",
-   "Secretarial Auditor: M/s. Ajay Baroota & Associates appointed for 5 years w.e.f. 1st April 2025",
-   "Internal Auditor: Mr. Sourabh Gupta appointed for FY 2025-26",
-   "Cost Audit not applicable",
+   "Strategic business restructuring from agri-commodity trading to wine business",
+   "Paid-up share capital increased through conversion of warrants: 1,50,000 shares on Oct 28, 2025 and 44,500 shares on Nov 11, 2025",
+   "No dividend recommended for FY2026 to conserve resources",
    "CSR provisions not applicable as company did not meet prescribed thresholds",
    "No deposits accepted during the year",
-   "Board met 7 times during FY 2025-26",
-   "Standalone Revenue from Operations: Rs 67.83 lakhs (FY2026) vs Rs 12,471.59 lakhs (FY2025)",
-   "Consolidated Revenue from Operations: Rs 18,128.65 lakhs (FY2026) vs Rs 17,844.09 lakhs (FY2025)",
-   "Standalone Loss After Tax: Rs 907.64 lakhs (FY2026) vs Rs 422.45 lakhs (FY2025)",
-   "Consolidated Loss After Tax: Rs 2,491.19 lakhs (FY2026) vs Rs 1,283.82 lakhs (FY2025)",
+   "Secretarial Audit conducted by M/s. Ajay Baroota & Associates for 5 years w.e.f. 1st April 2025",
+   "Internal Auditor changed from M/s SCV & Co. LLP to Mr. Sourabh Gupta w.e.f. August 11, 2025",
+   "Board met 7 times during FY2025-26",
+   "Annual Return available at www.fratelliwines.in",
    "The Company sought voluntary delisting of its equity shares from the Calcutta Stock Exchange (CSE) & CSE vide its Order CSE/LD/DLL/18011/2026 dated Feb 23, 2026 conveyed its approval for delisting of equity shares of the Company with effect from 24th February, 2026.",
    "The Company issued/allotted 194500 equity shares of Rs.10/- per share fully paid up at a premium of Rs. 290/- per share by way of conversion share warrants.",
    "The Company had allotted 557650 warrants on 23rd August, 2024 on a preferential basis, entitling the warrant holders to apply for and be allotted equivalent number of equity shares of the Company within a period of 18 months from the date of allotment i.e. 22nd February, 2026. Out of these 363150 warrants holders have not exercised the option of conversion of warrants within the stipulated period, thereafter in terms of SEBI (Issue of Capital and Disclosure Requirement) Regulations, 2018, the Company forfeited the upfront amount of Rs. 2,72,36,250 i.e. 25% of the issue price received from 363150 warrants holders at the time of allotment of warrants.",
    "A few e-forms required to be filed under the various provisions of the Companies Act, 2013 & rules framed thereunder were filed late with additional fee(s).",
-   "The following e-form required to be filed during the previous audit period (2024-25), under the relevant provisions of the Companies Act, 2013 & rules framed thereunder, not yet been filed by the Company: (a) e-form MGT-14 in respect of Resolutions passed at the Annual General Meeting held on 25th September, 2024 through VC/OAVM.",
-   "Other pending filing mentioned in previous year secretarial audit report has been done prior to signing of this report.",
+   "The following e-form required to be filed during the previous audit period (2024-25), under the relevant provisions of the Companies Act, 2013 & rules framed thereunder, not yet been filed by the Company; (a) e-form MGT-14 in respect of Resolutions passed at the Annual General Meeting held on 25th September, 2024 through VC/OAVM.",
+   "Other pending filing mentioned in my previous year secretarial audit report has been done prior to signing of this report.",
    "The Company has zero tolerance towards sexual harassment at the workplace. The Company has adopted a policy on prevention, prohibition and redressal of sexual harassment at workplace in line with the provisions of the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 ('POSH Act') and the Rules made thereunder. The Company has complied with the provisions relating to the constitution of the Internal Complaints Committee as per the POSH Act.",
-   "Disclosure in relation to the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013: Number of complaints pending as on beginning of the financial year NIL; Number of complaints received during the financial year NIL; Number of complaints disposed of during the financial year NIL; Number of complaints pending as on end of the financial year NIL.",
+   "Number of complaints pending as on beginning of the financial year: NIL; Number of complaints received during the financial year: NIL; Number of complaints disposed of during the financial year: NIL; Number of complaints pending as on end of the financial year: NIL.",
    "There was no instance of fraud during the year FY2026 which was required to be reported by the Statutory Auditors to the Audit Committee or the Board under Section 143(12) of the Act and rules made thereunder.",
-   "The Company firmly believes that its people are its most valuable asset, and this principle continues to be at the core of all its Human Resource Management (HRM) practices. It emphasizes on the freedom to express views, competitive pay structure, performance-based reward system and growth opportunities.",
-   "The Company supports a competitive compensation structure, a performance-driven reward system, and ample growth opportunities. It has implemented well-documented, employee-friendly policies aimed at enhancing transparency, fostering a culture of teamwork and mutual trust, and aligning individual aspirations with the Company's strategic goals."
+   "The Company has established Vigil Mechanism (\"Whistle Blower Policy\") in accordance with the provisions Section 177 (9) & (10) of the Companies Act, 2013 and regulation 22 of Listing regulation, to report instance of unethical behavior and provide for direct access to the chairman of Audit Committee in exceptional case.",
+   "The Company classifies risks into the following major categories: Strategic Risks, Operational Risks, Financial Risks, Compliance and Regulatory Risks, Reputational Risks.",
+   "The Board holds the ultimate responsibility for overseeing the Company's risk management framework. It ensures that appropriate systems and policies are in place to manage material risks and align risk appetite with strategic objectives.",
+   "The Audit Committee, on behalf of the Board, plays a key role in reviewing the Company's risk profile and internal control systems.",
+   "Senior Management is responsible for establishing and maintaining a sound internal control environment.",
+   "Internal Audit provides independent assurance to the Audit Committee and the Board on the effectiveness of internal controls and risk management processes.",
+   "Company voluntarily delisted from Calcutta Stock Exchange w.e.f. 23rd February, 2026",
+   "Listing fees of BSE & CSE for FY 2025-26 duly paid",
+   "Scrip code at BSE: 541741, ISIN: INE401Z01019",
+   "Registrar and Share Transfer Agent: Alankit Assignments Limited",
+   "One investor complaint received and redressed during FY 2025-26, none pending as on March 31, 2026",
+   "No dividend declared during reporting period",
+   "AGM scheduled for 29th September, 2026 at 12:30 PM IST through VC/OAVM",
+   "Financial year: April 1 to March 31",
+   "Board met 7 times during FY26"
   ],
   "subsidiaries": [
    {
@@ -630,11 +757,11 @@
    {
     "name": "Fratelli Wines Private Limited",
     "holding_pct": null,
-    "business": null
+    "business": ""
    },
    {
-    "name": "Wholly owned subsidiary",
-    "holding_pct": 100,
+    "name": "Subsidiary",
+    "holding_pct": null,
     "business": ""
    },
    {
@@ -644,27 +771,56 @@
    },
    {
     "name": "Fratelli Wines Private Limited",
+    "holding_pct": 100,
+    "business": "Wholly-owned subsidiary acquired through share swap on April 22, 2024"
+   },
+   {
+    "name": "Fratelli Wines Private Limited",
     "holding_pct": null,
-    "business": "Subsidiary company with total assets of Rs. 34,559.60 lakhs, total revenues of Rs. 18,120.04 lakhs, net loss after tax of Rs. 1,583.47 lakhs for year ended March 31, 2026"
+    "business": "Subsidiary company included in consolidated financial statements; total assets Rs. 34,559.60 lakhs, total revenues Rs. 18,120.04 lakhs, total net loss after tax Rs. 1,583.47 lakhs for year ended March 31, 2026"
    },
    {
     "name": "Fratelli Wines Private Limited",
     "holding_pct": 100,
-    "business": "manufacturing, purchases & sales of wines with European technological expertise and is one of India's luxury winemaker"
+    "business": "Manufacturing, purchases & sales of wines with European technological expertise; one of India's luxury winemakers"
    },
    {
     "name": "Fratelli Wines Private Limited",
     "holding_pct": 100,
-    "business": "Wine manufacturing and sales (wholly-owned subsidiary acquired through share swap in FY2025)"
+    "business": "Wine manufacturing and sales"
+   },
+   {
+    "name": "Fratelli Wines Private Limited",
+    "holding_pct": 100,
+    "business": ""
    }
   ],
   "dividend_per_share": 0,
+  "litigation": [
+   "There were no significant and material orders passed by the regulators or courts or tribunals impacting the going concern status and the Company's operations in future.",
+   "The company has disclosed the impact of pending litigations as at March 31, 2026 on its financial position in its standalone financial statements. Refer note 35 to the standalone financial statements.",
+   "Central Goods & Service Tax \u2013 Gujarat (2020-21) \u2013 Amount Rs 86.11 lakh \u2013 Forum: Assistant Commissioner GST",
+   "Central Goods & Service Tax \u2013 West Bengal (2018-19) \u2013 Amount Rs 67.68 lakh \u2013 Forum: Appellate Authority GST",
+   "Central Goods & Service Tax \u2013 Tamil Nadu (2018-19) \u2013 Amount Rs 56.90 lakh \u2013 Forum: Appellate Authority GST",
+   "Central Goods & Service Tax \u2013 Tamil Nadu (2019-20) \u2013 Amount Rs 110.75 lakh \u2013 Forum: Assistant Commissioner GST",
+   "Central Goods & Service Tax \u2013 Tamil Nadu (2017-18) \u2013 Amount Rs 383.94 lakh \u2013 Forum: Assistant Commissioner GST",
+   "Central Goods & Service Tax \u2013 Panipat (2021-22) \u2013 Amount Rs 27.47 lakh \u2013 Forum: Assistant Commissioner CGST",
+   "Income Tax (2012-13) \u2013 Amount Rs 7.19 lakh \u2013 Forum: Commissioner of Income Tax",
+   "Income Tax (2020-21) \u2013 Amount Rs 2.80 lakh \u2013 Forum: Commissioner of Income Tax",
+   "Income Tax Cases: Additions of Rs 20.91 lakhs (A.Y. 2013-14) and Rs 77.77 lakhs (A.Y. 2021-22) contested before CIT (Appeals), Delhi",
+   "GST demand order dated April 17, 2025: Rs 86.11 lakhs (incl. tax, interest, penalty) for alleged ineligible ITC; appeal filed May 29, 2025",
+   "GST demand order dated April 3, 2024: Rs 67.68 lakhs for alleged short payment under RCM and excess/reversible ITC; appeal filed",
+   "GST order dated February 18, 2025 (Tuticorin): Rs 39.53 lakhs for FY 2018-19; appeal filed May 12, 2025",
+   "GST assessment order (Tamil Nadu, Order No. 220802220605837): Rs 17.37 lakhs for FY 2018-19; appeal filed May 29, 2025",
+   "GST demand order: Rs 110.75 lakhs for differences between GSTR-3B and GSTR-9C, non-reversal of ITC on credit notes, blocked credit; appeal filed August 26, 2025",
+   "GST audit (FY 2017-18) demand dated August 16, 2025: Rs 383.94 lakhs; rectification rejected February 6, 2026; appeal yet to be filed",
+   "GST demand order (CGST Panipat) dated December 24, 2025: Rs 27.47 lakhs for alleged short payment and excess ITC on imports; appeal filed March 23, 2026",
+   "Impact of pending litigations as at March 31, 2026 on consolidated financial position disclosed in Note 39 to consolidated financial statements",
+   "Income Tax Cases: Multiple appeals pending at CIT(Appeals) and ITAT for AY 2013-14, 2018-19, 2021-22, 2022-23",
+   "GST Cases: Multiple demands and appeals for FY 2017-18 to 2025-26 across various jurisdictions",
+   "VAT/CST Cases: Multiple demands and appeals for FY 2017-18 to 2021-22 in Maharashtra and Tamil Nadu"
+  ],
   "related_party": [
-   {
-    "party": "Related Parties as defined under the Companies Act, 2013 and Regulation 23 of the Listing regulation",
-    "nature": "transactions entered in the ordinary course of business and at Arm's Length; prior omnibus approval obtained for repetitive transactions",
-    "amount_cr": null
-   },
    {
     "party": "Related Parties as defined under the Companies Act, 2013 and Regulation 23 of the Listing Regulation",
     "nature": "transactions entered into with Related Parties during the financial year were in the ordinary course of business and on an arms length pricing basis",
@@ -707,32 +863,47 @@
    },
    {
     "party": "Fratelli Wines Private Limited",
+    "nature": "Interest expense on corporate guarantee (Ind AS adjustment)",
+    "amount_cr": 0.0001
+   },
+   {
+    "party": "Fratelli Wines Private Limited",
+    "nature": "Interest income on corporate guarantee (Ind AS adjustment)",
+    "amount_cr": 0.0814
+   },
+   {
+    "party": "Fratelli Wines Private Limited",
+    "nature": "Capital contribution (Ind AS adjustment)",
+    "amount_cr": 0.6953
+   },
+   {
+    "party": "Fratelli Wines Private Limited",
     "nature": "Reimbursement of expenses paid",
     "amount_cr": 0.3134
    },
    {
-    "party": "Gaurav Sekhri",
-    "nature": "Managing Director - Loan repaid",
+    "party": "Gaurav Sekhri (Managing Director)",
+    "nature": "Loan repaid",
     "amount_cr": 3.0
    },
    {
-    "party": "Gaurav Sekhri",
-    "nature": "Interest on loan taken",
-    "amount_cr": 0.1637
-   },
-   {
-    "party": "Gaurav Sekhri",
+    "party": "Gaurav Sekhri (Managing Director)",
     "nature": "Proceeds from conversion of share warrants",
     "amount_cr": 0.675
    },
    {
-    "party": "Aarti Sekhri",
-    "nature": "Relative of KMP - Proceeds from conversion of share warrants",
+    "party": "Gaurav Sekhri (Managing Director)",
+    "nature": "Interest on loan taken",
+    "amount_cr": 0.1637
+   },
+   {
+    "party": "Aarti Sekhri (Relative of KMP)",
+    "nature": "Proceeds from conversion of share warrants",
     "amount_cr": 0.675
    },
    {
     "party": "Puja Sekhri",
-    "nature": "Executive Director - Proceeds from conversion of share warrants",
+    "nature": "Proceeds from conversion of share warrants",
     "amount_cr": 0.675
    },
    {
@@ -741,9 +912,289 @@
     "amount_cr": 0.1628
    },
    {
+    "party": "Shobha Sekhri",
+    "nature": "Money received against share warrants / Proceeds from issue of share capital / Proceeds from conversion of share warrants",
+    "amount_cr": 4.4674
+   },
+   {
+    "party": "Chin Min Developers Private Limited",
+    "nature": "Money received against share warrants / Proceeds from issue of share capital / Proceeds from conversion of share warrants",
+    "amount_cr": 3.4661
+   },
+   {
+    "party": "Ashish Madan",
+    "nature": "Director Sitting Fees",
+    "amount_cr": 0.02
+   },
+   {
+    "party": "Adhiraj Amar Sarin",
+    "nature": "Director Sitting Fees",
+    "amount_cr": 0.0448
+   },
+   {
+    "party": "Sanvali Kaushik",
+    "nature": "Director Sitting Fees",
+    "amount_cr": 0.0012
+   },
+   {
+    "party": "Rahul Rama Narang",
+    "nature": "Director Sitting Fees",
+    "amount_cr": 0.033
+   },
+   {
+    "party": "Nakul Nitin Zaveri",
+    "nature": "Director Sitting Fees",
+    "amount_cr": 0.0448
+   },
+   {
+    "party": "Sanjay Kumar Jain",
+    "nature": "Director Sitting Fees",
+    "amount_cr": 0.0118
+   },
+   {
+    "party": "Sanjit Singh Randhawa",
+    "nature": "Director Sitting Fees",
+    "amount_cr": 0.0271
+   },
+   {
+    "party": "Mr. Sidhartha Kukreja",
+    "nature": "Proceeds from issue of share capital",
+    "amount_cr": 0.501
+   },
+   {
+    "party": "Mr. Madan Kukreja",
+    "nature": "Proceeds from issue of share capital",
+    "amount_cr": 0.501
+   },
+   {
+    "party": "Ms. Shree Mayor",
+    "nature": "Proceeds from issue of share capital",
+    "amount_cr": 0.2505
+   },
+   {
+    "party": "Fratelli Wines Private Limited",
+    "nature": "Trade receivables / Other receivables / Unsecured loan given / Deemed investment / Financial guarantee obligation",
+    "amount_cr": 10.7882
+   },
+   {
+    "party": "Tinna Tradefin Limited (Formerly Tripat Ventures Limited)",
+    "nature": "Trade receivables",
+    "amount_cr": 3.8604
+   },
+   {
+    "party": "Gaurav Sekhri",
+    "nature": "Unsecured borrowings outstanding",
+    "amount_cr": 0
+   },
+   {
     "party": "Related party",
     "nature": "Trade receivable",
     "amount_cr": 0
+   },
+   {
+    "party": "Directors",
+    "nature": "Unsecured loans repayable on demand",
+    "amount_cr": 7.335
+   },
+   {
+    "party": "Sanyuktarjun Agro Farms Pvt Ltd",
+    "nature": "Unsecured loans repayable on demand",
+    "amount_cr": 1.5
+   },
+   {
+    "party": "TCI India Limited",
+    "nature": "Unsecured loans repayable on demand",
+    "amount_cr": 1.0
+   },
+   {
+    "party": "Bhoruka Express Consolidated Limited",
+    "nature": "Unsecured loans repayable on demand",
+    "amount_cr": 1.0
+   },
+   {
+    "party": "Related party",
+    "nature": "Trade payables",
+    "amount_cr": 0.7679
+   },
+   {
+    "party": "Related party",
+    "nature": "Accrued salary and benefits payable",
+    "amount_cr": 0.1456
+   },
+   {
+    "party": "Related party",
+    "nature": "Interest payable",
+    "amount_cr": 0.212
+   },
+   {
+    "party": "Related party",
+    "nature": "Expenses creditors (includes schemes payable)",
+    "amount_cr": 3.3599
+   },
+   {
+    "party": "Related party",
+    "nature": "Capital advances",
+    "amount_cr": 1.2225
+   },
+   {
+    "party": "Tinna Tradefin Limited (Formerly known as Tripat Ventures Limited)",
+    "nature": "Reimbursement of expenses paid, Liabilities Transferred, Asset Transferred, Reimbursement against services/expenses received, Sales of Goods, Sales of Property, Plant and equipment",
+    "amount_cr": 0.42
+   },
+   {
+    "party": "BGK Shipping LLP",
+    "nature": "Reimbursement of expenses paid, Export Expense, Services received (Handling and C&F charges)",
+    "amount_cr": 0.04
+   },
+   {
+    "party": "Tinna Rubber and Infrastructure Limited",
+    "nature": "Reimbursement of expenses paid, Reimbursement against services/expenses received, Sales of Goods, Purchase of Goods (Included Freight on purchases), Advance paid against material, Refund received against advance paid for material",
+    "amount_cr": 1.35
+   },
+   {
+    "party": "Gaurav Sekhri (Managing Director)",
+    "nature": "Loan received, Loan repaid, Reimbursement of expenses paid, Remuneration paid, Interest On Loan, Lease payments, Money received against share warrants, Proceeds from issue of share capital",
+    "amount_cr": 14.83
+   },
+   {
+    "party": "Sanjeev Kumar Garg (COO)",
+    "nature": "Remuneration paid, Proceeds from issue of share capital",
+    "amount_cr": 0.23
+   },
+   {
+    "party": "Monika Gupta (Company Secretary)",
+    "nature": "Remuneration paid",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Rajesh Kumar Garg (CFO)",
+    "nature": "Remuneration paid",
+    "amount_cr": 0.74
+   },
+   {
+    "party": "Shivesh Kumar (CFO)",
+    "nature": "Remuneration paid",
+    "amount_cr": 0.04
+   },
+   {
+    "party": "Adhiraj Amar Sarin",
+    "nature": "Director Sitting Fees",
+    "amount_cr": 0.08
+   },
+   {
+    "party": "Sanvali Kaushik",
+    "nature": "Director Sitting Fees",
+    "amount_cr": 0.03
+   },
+   {
+    "party": "Rahul Rama Narang",
+    "nature": "Director Sitting Fees",
+    "amount_cr": 0.05
+   },
+   {
+    "party": "Nakul Nitin Zaveri",
+    "nature": "Director Sitting Fees",
+    "amount_cr": 0.06
+   },
+   {
+    "party": "Sanjit Singh Randhawa",
+    "nature": "Director Sitting Fees",
+    "amount_cr": 0.04
+   },
+   {
+    "party": "Sanjay Kumar Jain",
+    "nature": "Director Sitting Fees",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Charme Di Secci Alessio E Secci Andrea SNC",
+    "nature": "Consultancy services",
+    "amount_cr": 1.23
+   },
+   {
+    "party": "Ran Vijay Farms & Developers Pvt Ltd",
+    "nature": "Lease payments",
+    "amount_cr": 0.58
+   },
+   {
+    "party": "Shivratna Agro Products Pvt Ltd",
+    "nature": "Lease payments",
+    "amount_cr": 0.79
+   },
+   {
+    "party": "Sanyuktarjun Agro Farms Pvt Ltd",
+    "nature": "Interest paid on loan, Lease payments",
+    "amount_cr": 0.67
+   },
+   {
+    "party": "Shankarratna Agro Farms Pvt Ltd",
+    "nature": "Lease payments",
+    "amount_cr": 0.89
+   },
+   {
+    "party": "Chin Min Developers Private Limited",
+    "nature": "Money received against share warrants, Proceeds from issue of share capital",
+    "amount_cr": 2.79
+   },
+   {
+    "party": "Mrs. Puja Sekhri",
+    "nature": "Purchase of raw material, Issue of share capital, Reimbursement of expenses, Loan taken, Loan repaid, Interest paid on loan, Lease payments, Proceeds from issue of share capital, Money received against share warrants, Remuneration paid",
+    "amount_cr": 5.55
+   },
+   {
+    "party": "Alessio Secci",
+    "nature": "Consultancy services, Advance Given, Proceeds from issue of share capital, Reimbursement of expenses",
+    "amount_cr": 1.07
+   },
+   {
+    "party": "Mrs. Shobha Sekhri",
+    "nature": "Proceeds from issue of share capital, Money received against share warrants, Issue of share capital",
+    "amount_cr": 4.47
+   },
+   {
+    "party": "Mrs. Aarti Sekhri",
+    "nature": "Proceeds from issue of share capital, Money received against share warrants, Issue of share capital, Remuneration paid",
+    "amount_cr": 3.47
+   },
+   {
+    "party": "Mr. Aditya Brij Sekhri",
+    "nature": "Remuneration paid, Lease payments, Reimbursement of expenses",
+    "amount_cr": 1.81
+   },
+   {
+    "party": "Mr. Keshav Sekhri",
+    "nature": "Remuneration paid, Reimbursement of expenses",
+    "amount_cr": 0.08
+   },
+   {
+    "party": "Mr. Mohit Kumar (Company Secretary)",
+    "nature": "Remuneration paid, Reimbursement of expenses",
+    "amount_cr": 0.25
+   },
+   {
+    "party": "TP Buildtech Private Limited",
+    "nature": "Reimbursement of expenses",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Mr. Sidhartha Kukreja",
+    "nature": "Proceeds from issue of share capital",
+    "amount_cr": 0.5
+   },
+   {
+    "party": "Mr. Madan Kukreja",
+    "nature": "Proceeds from issue of share capital",
+    "amount_cr": 0.5
+   },
+   {
+    "party": "Ms. Shree Mayor",
+    "nature": "Proceeds from issue of share capital",
+    "amount_cr": 0.25
+   },
+   {
+    "party": "Sekhri Family Annuity Trust",
+    "nature": "Capital advance (Taken), Capital advance (Paid)",
+    "amount_cr": 1.28
    },
    {
     "party": "Rahul Rama Narang",
@@ -767,13 +1218,38 @@
    },
    {
     "party": "Mr. Aditya Sekhri",
-    "nature": "Expense payable / Amount payable-Remuneration / Unsecured Loan / Trade payable / Interest on Loan Payable",
-    "amount_cr": 3.3767
+    "nature": "Expense payable",
+    "amount_cr": 0.0999
+   },
+   {
+    "party": "Mr. Aditya Sekhri",
+    "nature": "Amount payable-Remuneration",
+    "amount_cr": 0.0061
    },
    {
     "party": "Mrs. Puja Sekhri",
     "nature": "Amount payable-Remuneration",
     "amount_cr": 0.1199
+   },
+   {
+    "party": "Mr. Aditya Sekhri",
+    "nature": "Unsecured Loan",
+    "amount_cr": 1.5
+   },
+   {
+    "party": "Mr. Aditya Sekhri",
+    "nature": "Trade payable",
+    "amount_cr": 0.7679
+   },
+   {
+    "party": "Mr. Aditya Sekhri",
+    "nature": "Interest on Loan Payable",
+    "amount_cr": 0.0026
+   },
+   {
+    "party": "Mr. Aditya Sekhri",
+    "nature": "Expense payable",
+    "amount_cr": 0.0634
    },
    {
     "party": "Mr. Keshav Sekhri",
@@ -787,8 +1263,18 @@
    },
    {
     "party": "Sanyuktarjun Agro Farms Pvt Ltd",
-    "nature": "Unsecured Loan / Interest on Loan Payable / Expense payable",
-    "amount_cr": 1.9873
+    "nature": "Unsecured Loan",
+    "amount_cr": 1.5
+   },
+   {
+    "party": "Sanyuktarjun Agro Farms Pvt Ltd",
+    "nature": "Interest on Loan Payable",
+    "amount_cr": 0.135
+   },
+   {
+    "party": "Sanyuktarjun Agro Farms Pvt Ltd",
+    "nature": "Expense payable",
+    "amount_cr": 0.3523
    },
    {
     "party": "Ran Vijay Farms & Developers Pvt Ltd",
@@ -812,24 +1298,14 @@
    },
    {
     "party": "Mr. Alessio Secci",
-    "nature": "advance in the nature of loan",
+    "nature": "Advance in the nature of loan",
     "amount_cr": 0
    },
    {
     "party": "Mr. Giovano Masi",
-    "nature": "advance in the nature of loan",
+    "nature": "Advance in the nature of loan",
     "amount_cr": 0
    }
-  ],
-  "litigation": [
-   "There were no significant and material orders passed by the regulators or courts or tribunals impacting the going concern status and the Company's operations in future.",
-   "The company has disclosed the impact of pending litigations as at March 31, 2026 on its financial position in its standalone financial statements. Refer note 35 to the standalone financial statements.",
-   "Central Goods & Service Tax disputes in Gujarat, West Bengal, Tamil Nadu, Panipat",
-   "Income Tax disputes for 2012-13 and 2020-21",
-   "Pending litigations as at March 31, 2026 disclosed in Note 39 to consolidated financial statements",
-   "Income Tax Cases: Multiple appeals pending at CIT (Appeals) and ITAT for AY 2013-14, 2018-19, 2021-22, 2022-23",
-   "GST Cases: Multiple demands and appeals for FY 2017-18 to 2025-26 across various jurisdictions",
-   "VAT/CST Cases: Multiple demands and appeals for FY 2017-18 to 2021-22 in Maharashtra and Tamil Nadu"
   ],
   "contingent_liabilities": [
    {
@@ -866,11 +1342,15 @@
    },
    {
     "nature": "Income Tax Cases",
-    "amount_cr": 11.4859
+    "amount_cr": 0.0999
    },
    {
     "nature": "Goods and Service Tax Cases",
     "amount_cr": 7.3285
+   },
+   {
+    "nature": "Income Tax Cases",
+    "amount_cr": 11.4859
    },
    {
     "nature": "VAT and CST Cases",
@@ -881,37 +1361,107 @@
    {
     "lender_or_type": "Long term borrowings",
     "amount_cr": 0,
-    "note": "Closing balance as at March 31, 2026"
+    "note": "Closing balance as at March 31, 2026 is nil; opening balance was Rs 124.78 lakh"
    },
    {
     "lender_or_type": "Short term borrowings",
     "amount_cr": 0,
-    "note": "Closing balance as at March 31, 2026"
+    "note": "Closing balance as at March 31, 2026 is nil; opening balance was Rs 486.67 lakh"
    },
    {
-    "lender_or_type": "State Bank of India (GECL Loan)",
+    "lender_or_type": "GECL Loan - State Bank of India (Consortium led by State Bank of India)",
     "amount_cr": 3.1145,
-    "note": "Interest @8.40%-9.5% p.a., repayable in sixty equal monthly installments, first pari-pasu charge over land, secured by personal and corporate guarantees. Outstanding as at March 31, 2025."
+    "note": "Interest @8.40%-9.5% p.a. Repayable in sixty equal monthly installments. First pari-pasu charge over land. Further secured by way of personal and corporate guarantees. Outstanding as at March 31, 2025."
    },
    {
-    "lender_or_type": "Directors",
+    "lender_or_type": "Directors (Unsecured)",
     "amount_cr": 3.0,
-    "note": "Unsecured loan, 10% interest, repayable on demand. Outstanding as at March 31, 2025."
+    "note": "Interest 10% Repayable on demand. Outstanding as at March 31, 2025."
    },
    {
-    "lender_or_type": "Non-current borrowings",
-    "amount_cr": 30.14,
-    "note": "As at March 31, 2026 (Rs. 3,013.65 lakhs)"
+    "lender_or_type": "Unsecured borrowings from Gaurav Sekhri",
+    "amount_cr": 0,
+    "note": "Outstanding as at March 31, 2025: Rs 300 lakhs; nil as at March 31, 2026"
    },
    {
-    "lender_or_type": "Current borrowings",
-    "amount_cr": 89.6,
-    "note": "As at March 31, 2026 (Rs. 8,959.92 lakhs)"
+    "lender_or_type": "SVC Co-operative Bank - Term Loan 1",
+    "amount_cr": 4.8859,
+    "note": "Interest @10.25% p.a., repayable in 84 equal monthly installments, secured by machinery and equipment"
    },
    {
-    "lender_or_type": "Total Borrowings (Current + Non-current)",
+    "lender_or_type": "SVC Co-operative Bank - Term Loan 2",
+    "amount_cr": 23.1169,
+    "note": "Interest @10.25% p.a., repayable in 84 equal monthly installments, secured by machinery and equipment"
+   },
+   {
+    "lender_or_type": "SVC Co-operative Bank - Term Loan 3",
+    "amount_cr": 6.2659,
+    "note": "Interest @10.25% p.a., repayable in 84 equal monthly installments, secured by machinery and equipment"
+   },
+   {
+    "lender_or_type": "GECL Loan - State Bank of India",
+    "amount_cr": 0.0,
+    "note": "Interest @8.40%-9.5% p.a., repayable in 60 equal monthly installments, secured by first pari-passu charge over land and personal/corporate guarantees; outstanding was Rs 311.45 lakhs in FY2025"
+   },
+   {
+    "lender_or_type": "Vehicle Loans (multiple financiers)",
+    "amount_cr": 1.8755,
+    "note": "Various interest rates (8%-11% p.a.), repayable in 60-84 monthly installments, secured by hypothecation of vehicles"
+   },
+   {
+    "lender_or_type": "SVC Co-operative Bank - Cash Credit",
+    "amount_cr": 32.8104,
+    "note": "Interest @9.75% to 10% p.a., repayable on demand, secured by hypothecation of current assets and corporate guarantee by Holding Company"
+   },
+   {
+    "lender_or_type": "State Bank of India - Cash Credit",
+    "amount_cr": 39.9461,
+    "note": "Interest @10.65% p.a., repayable on demand, secured by hypothecation of current assets"
+   },
+   {
+    "lender_or_type": "Directors - Unsecured Loans",
+    "amount_cr": 7.335,
+    "note": "Interest @10% p.a., repayable on demand"
+   },
+   {
+    "lender_or_type": "Sanyuktarjun Agro Farms Pvt Ltd - Unsecured Loans",
+    "amount_cr": 1.5,
+    "note": "Interest @10% p.a., repayable on demand"
+   },
+   {
+    "lender_or_type": "TCI India Limited - Unsecured Loans",
+    "amount_cr": 1.0,
+    "note": "Interest @10% p.a., repayable on demand"
+   },
+   {
+    "lender_or_type": "Bhoruka Express Consolidated Limited - Unsecured Loans",
+    "amount_cr": 1.0,
+    "note": "Interest @10% p.a., repayable on demand"
+   },
+   {
+    "lender_or_type": "Gaurav Sekhri (Managing Director)",
+    "amount_cr": 5.84,
+    "note": "Unsecured borrowings outstanding as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Sanyuktarjun Agro Farms Pvt Ltd",
+    "amount_cr": null,
+    "note": "Interest paid on loan of Rs 15.00 lakhs in both years; principal amount not disclosed"
+   },
+   {
+    "lender_or_type": "Total Borrowings",
     "amount_cr": 119.7357,
-    "note": "As at March 31, 2026: Current Rs 8,959.92 lakhs, Non-current Rs 3,013.65 lakhs; Fixed rate borrowing Rs 1,271.05 lakhs, Variable rate borrowing Rs 10,702.53 lakhs"
+    "note": "As at March 31, 2026; includes current Rs 89.5992 cr and non-current Rs 30.1365 cr"
+   },
+   {
+    "lender_or_type": "Fixed rate borrowing",
+    "amount_cr": 12.7105,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Variable rate borrowing",
+    "amount_cr": 107.0253,
+    "note": "As at March 31, 2026"
    }
   ]
  }

@@ -6,10 +6,11 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 553599,
  "chunks": 14,
- "chunks_ok": 13,
+ "chunks_ok": 14,
+ "reread": 1,
  "facts": {
   "business": {
-   "description": "Scoda Tubes Limited is a manufacturer of stainless steel seamless and welded pipes and tubes, including seamless pipes, seamless tubes, \"U\" tubes, instrumentation tubes, and welded tubes, serving oil and gas, chemicals, fertilizers, power, pharmaceuticals, automotive, and transportation sectors.",
+   "description": "Scoda Tubes Limited is a manufacturer of stainless steel seamless and welded pipes and tubes, including seamless pipes, seamless tubes, seamless U-tubes, instrumentation tubes, and welded tubes, serving oil and gas, chemicals, fertilizers, power, pharmaceuticals, automotive, and transportation sectors.",
    "products": [
     {
      "name": "SS Seamless Pipes",
@@ -29,7 +30,7 @@
     {
      "name": "SS Instrumentation Tubes",
      "share_of_revenue_pct": null,
-     "note": "OD Range: 6.00mm to 50.80mm; Thickness: 0.80mm to 6.00mm; Length: Up to 18.000 Mtr; Applications: Satellite Ground Stations, Pharmaceutical Grade Fluid Transfer, Semiconductor Manufacturing Lines, Petrochemical Analyser Loops"
+     "note": "OD Range: 6.00mm to 50.80mm; Thickness: 0.80mm to 6.00mm; Length: Up to 18.000 Mtr; Applications: Satellite Ground Stations, Pharmaceutical Grade Fluid Transfer, Semiconductor Manufacturing Lines, Petrochemical Analyser Loops, Industrial Air Dryers"
     },
     {
      "name": "SS Welded Tubes / \"U\" Tubes",
@@ -39,32 +40,32 @@
     {
      "name": "Seamless stainless steel tubes and pipes",
      "share_of_revenue_pct": 99.1,
-     "note": "FY26 revenue distribution: 99.1% seamless, 0.4% welded, 0.5% others (includes scrap)"
+     "note": "FY26 revenue distribution"
     },
     {
      "name": "Welded stainless steel tubes and pipes",
      "share_of_revenue_pct": 0.4,
-     "note": "FY26 revenue distribution: 99.1% seamless, 0.4% welded, 0.5% others (includes scrap)"
+     "note": "FY26 revenue distribution"
     },
     {
      "name": "Others (includes sale of scrap)",
      "share_of_revenue_pct": 0.5,
-     "note": "FY26 revenue distribution: 99.1% seamless, 0.4% welded, 0.5% others (includes scrap)"
+     "note": "FY26 revenue distribution"
     },
     {
      "name": "Stainless steel seamless and welded tubes and pipes",
      "share_of_revenue_pct": null,
-     "note": "Core product line; certified under PED 2014/68/EU, ADW/AD 2000 \u2013 Merkblatt \u2013 W0, DNV-CP-0252, DNV marine certificate, Indian Boiler Regulation, BIS licence"
+     "note": "Includes seamless carbon steel tubes, seamless alloy steel tubes, brazed double walled stainless steel pipes and tubes, brazed double walled copper coated tubes"
     },
     {
-     "name": "seamless and welded tubes and pipes",
+     "name": "Seamless and welded tubes and pipes",
      "share_of_revenue_pct": null,
      "note": ""
     },
     {
-     "name": "pipes, tubes etc.",
+     "name": "pipes, tubes",
      "share_of_revenue_pct": null,
-     "note": "Mentioned as area of Board expertise"
+     "note": "Core business area identified in Board skills/expertise"
     },
     {
      "name": "Seamless and welded stainless-steel tubes and pipes",
@@ -72,9 +73,24 @@
      "note": "Includes raw materials, packing materials, work-in-progress and finished goods"
     },
     {
-     "name": "Stainless steel pipes and tubes",
+     "name": "Stainless-Steel Pipes & Tubes",
      "share_of_revenue_pct": null,
      "note": ""
+    },
+    {
+     "name": "Goods",
+     "share_of_revenue_pct": null,
+     "note": "Revenue from sale of goods recognized when control transfers, generally on delivery to customers or carriers depending on terms (domestic, FOB, CIF)."
+    },
+    {
+     "name": "Services",
+     "share_of_revenue_pct": null,
+     "note": "Revenue from sale of services recognized when activity is performed as per service contract; includes after-sales maintenance services."
+    },
+    {
+     "name": "Stainless steel pipes and tubes",
+     "share_of_revenue_pct": null,
+     "note": "Primary segment reporting as per Ind AS 108 is not applicable as the company deals in only one product"
     },
     {
      "name": "Coated or uncoated tubes, pipes, casings, hollows, blanks",
@@ -110,24 +126,19 @@
      "name": "Tubes used in hydroelectric conduits",
      "share_of_revenue_pct": null,
      "note": ""
-    },
-    {
-     "name": "Parts, fittings and accessories made of iron and steel and other ferrous and non-ferrous materials",
-     "share_of_revenue_pct": null,
-     "note": ""
     }
    ],
    "customers": [
     "349 clients across 32 countries",
-    "Stockist in Maharashtra authorized to exclusively sell products in India",
-    "Stockists in international markets",
-    "Engineering, EPC and industrial companies in domestic market",
-    "Key entities under Indian Railways: Banaras Locomotive Works, Rail Coach Factory, Western Railway, Central Railway, Modern Coach Factory, Chittaranjan Locomotive Works",
-    "Laxmi Organics, IFFCO (Kandla and Kalol units), KRIBHCO, BHEL (Hyderabad, Bhopal, Haridwar, Jhansi facilities), HPCL, BEML, NTPC (Bilaspur), Triveni Turbine, Gujarat Narmada Valley Fertilizers and Chemicals Limited, Engineers India Limited, Department of Atomic Energy",
+    "Stockists, engineering, EPC and industrial companies",
+    "Key domestic clients: BHEL, GNFC, IFFCO, KRIBHCO, HPCL, EIL, Department of Atomic Energy, BEML, NTPC, Triveni Turbine, Indian Railways entities (Banaras Locomotive Works, Rail Coach Factory, Western Railway, Central Railway, Modern Coach Factory, Chittaranjan Locomotive Works)",
+    "International stockist in USA authorized to exclusively sell products",
     "Gujarat Narmada Valley Fertilizers & Chemicals Limited (GNFC)",
     "Krishak Bharati Cooperative Limited (KRIBHCO)",
     "Triveni Turbine",
     "Hindustan",
+    "Laxmi Organic Industries Limited",
+    "Gujarat Narmada Valley Fertilizers & Chemicals India Limited",
     "Hindustan Petroleum Corporation Ltd. (HPCL)",
     "Bharat Heavy Electricals Limited (BHEL)",
     "Western Railway",
@@ -137,20 +148,15 @@
     "Modern Coach Factory (MCF)",
     "Rail Coach Factory (RCF)",
     "Department of Atomic Energy",
-    "Laxmi Organic Industries Limited",
-    "Gujarat Narmada Valley Fertilizers & Chemicals India Limited",
-    "dealers",
-    "end customers",
-    "The company relies on revenues from transactions with a single customer and receives more than 10% of its revenues from transactions with such customers. The amount of revenue from such customers is \u20b9 667.10 Millions ( FY 2024-25 : 1,297.99 Millions)."
+    "Dealers (domestic sales)",
+    "End customers (for after-sales service)",
+    "Export buyers (FOB/CIF terms)",
+    "Single customer contributing more than 10% of revenue (\u20b9667.10 million in FY2026, \u20b91,297.99 million in FY2025)"
    ],
    "geographies": [
     {
      "name": "India",
-     "share_pct": null
-    },
-    {
-     "name": "Exports to 32 countries including USA, Estonia, Italy, UK, Denmark, UAE, Romania, Czech Republic, Brazil, Sweden, Australia, Saudi Arabia, Poland, Qatar",
-     "share_pct": 34.6
+     "share_pct": 65.4
     },
     {
      "name": "Germany",
@@ -173,11 +179,15 @@
      "share_pct": null
     },
     {
-     "name": "Domestic (India)",
+     "name": "Others (Estonia, UK, Denmark, UAE, Romania, Czech Republic, Brazil, Sweden, Australia, Saudi Arabia, Poland, Qatar)",
+     "share_pct": null
+    },
+    {
+     "name": "Domestic",
      "share_pct": 65.4
     },
     {
-     "name": "Exports (32 countries)",
+     "name": "Exports",
      "share_pct": 34.6
     },
     {
@@ -193,15 +203,15 @@
      "share_pct": 20
     },
     {
-     "name": "Within India",
+     "name": "Export",
+     "share_pct": null
+    },
+    {
+     "name": "India",
      "share_pct": null
     },
     {
      "name": "Outside India",
-     "share_pct": null
-    },
-    {
-     "name": "Canada",
      "share_pct": null
     },
     {
@@ -215,19 +225,23 @@
     {
      "name": "Europe",
      "share_pct": null
+    },
+    {
+     "name": "Canada",
+     "share_pct": null
     }
    ],
    "plants": [
     {
      "location": "Survey Nos.: 2437, 2442, 2443, 2446, Ahmedabad-Mehsana highway, Village: Rajpur, Tal. Kadi, Dist. Mehsana, Gujarat, India, 384440",
-     "capacity": "Seamless production capacity: 20,068 MTPA (25 Pilgers & 8 Draw Benches); Welded production capacity: 1,020 MTPA (2 production lines); Hot piercing mill for mother hollow: 20,000 MTPA; Combined capacity: 21,088 MTPA (FY26); Target: 21,150 MTPA by H1 FY28"
+     "capacity": "Seamless: 20,068 MTPA (25 Pilgers & 8 Draw Benches); Welded: 1,020 MTPA (2 production lines); Hot piercing mill for mother hollow: 20,000 MTPA; Total combined capacity: 21,088 MTPA; Plot size: 37,156 sq. mtrs"
     },
     {
-     "location": "Gujarat, India",
-     "capacity": "Seamless: 20,068 MTPA across 33 production lines; Welded: 1,020 MTPA (target 21,150 MTPA); Mother hollow (hot piercing mill): 20,000 MTPA; Facility area: 37,156 sq. m. on 74,699 sq. m. land parcel"
+     "location": "Gujarat",
+     "capacity": "Seamless: 20,068 MTPA across 33 production lines; Welded: 1,020 MTPA (target 21,150 MTPA); Hot piercing mill: 20,000 MTPA for mother hollows; Facility area: 37,156 sq m on 74,699 sq m land parcel"
     },
     {
-     "location": "Survey Nos. 2437, 2442, 2443, 2446, Ahmedabad-Mehsana Highway, Village. Rajpur, Tal. Kadi, Dist. Mehsana, Gujarat, 384440",
+     "location": "Survey Nos. 2437, 2442, 2443, 2446, Ahmedabad-Mehsana Highway, Village. Rajpur, Tal. Kadi, Dist. Mehsana, Gujarat, India, 384440",
      "capacity": ""
     },
     {
@@ -235,27 +249,27 @@
      "capacity": ""
     },
     {
-     "location": "Survey Nos. 2437, 2442, 2443, 2446, Ahmedabad-Mehsana Highway, Village. Rajpur, Tal. Kadi, Dist. Mehsana, Gujarat, India, 384440",
+     "location": "Survey No. 1566/1 Village Rajpur, Taluka- Kadi, Mehsana, Gujarat, India - 382740",
      "capacity": ""
     },
     {
-     "location": "Survey No. 1570, Village Raipur, Taluka - Kadi, Dist- Mehsana",
+     "location": "Survey No. 1570, Village Raipur, Taluka Kadi, Dist. Mehsana, Gujarat",
      "capacity": ""
     },
     {
-     "location": "Survey No. 2446 & 2443, Village Raipur, Taluka - Kadi, Dist- Mehsana",
+     "location": "Survey No. 2446 & 2443, Village Raipur, Taluka Kadi, Dist. Mehsana, Gujarat",
      "capacity": ""
     },
     {
-     "location": "Block Survey no 682 Old survey no 106, Paiki ward No NA 99 and City no NA 682 village Sarsaav Taluka Kadi District Mehsana, Gujarat, 384001",
+     "location": "Block Survey No. 682, Old Survey No. 106, Village Sarsaav, Taluka Kadi, Dist. Mehsana, Gujarat, 384001",
      "capacity": ""
     },
     {
-     "location": "Survey No. 2439, 2428, 2400 Village Rajpur, Talika Kadi, Dist. Mehsana, Gujarat",
+     "location": "Survey No. 2439, 2428, 2400, Village Rajpur, Taluka Kadi, Dist. Mehsana, Gujarat",
      "capacity": ""
     },
     {
-     "location": "R.S. No. 917/1, 918/1 &2, 1060, TPS No. 5, FP No 167/1, 168,& 242 New Panchvati are, B/h govardhan pal at Kalol, Dist Gandhinagar",
+     "location": "R.S. No. 917/1, 918/1 &2, 1060, TPS No. 5, FP No 167/1, 168,& 242 New Panchvati area, B/h govardhan pal at Kalol, Dist Gandhinagar",
      "capacity": ""
     },
     {
@@ -263,19 +277,15 @@
      "capacity": ""
     },
     {
+     "location": "Block Survey no 682 Old survey no 106, Paiki ward No NA 99 and City no NA 682 village Sarsaav Taluka Kadi District Mehsana, Gujarat, 384001",
+     "capacity": ""
+    },
+    {
      "location": "SR No. 857, Opp. Global Food Industries, Untva - Rajpur Road, Untava - 382715",
      "capacity": ""
     },
     {
-     "location": "New Survey/ Block No 2446 (Old Survey/Block No 1566/1) and New Survey/Block No 2443, (Old Survey/Block No 1568) at Rajpur Sim, Taluka: Kadi District: Mehsana Gujarat",
-     "capacity": ""
-    },
-    {
-     "location": "Old Survey no. 1570 , New Survey no. 2442 ,Village Rajpur, Ta:- Kadi, Dist. Mehsana, Gujarat",
-     "capacity": ""
-    },
-    {
-     "location": "New Survey No. 2426 , Vill :- Rajpur, Ta:- Kadi, Dist:- Mehsana",
+     "location": "Industrial Property Situated at New Survey/ Block No 2446 (Old Survey/Block No 1566/1) and New Survey/Block No 2443, (Old Survey/Block No 1568) at Rajpur Sim, Taluka: Kadi District: Mehsana Gujarat",
      "capacity": ""
     },
     {
@@ -285,10 +295,23 @@
     {
      "location": "Final Plot No: 242, TPS No. 5, Opp. Vihan Bungalows, Nr. Ananya college of Homoeopathy, Kalol, Gandhinagar \u2013 382721",
      "capacity": ""
+    },
+    {
+     "location": "Survey No. 2439, 2428, 2400 Village Rajpur, Talika Kadi, Dist. Mehsana, Gujarat",
+     "capacity": ""
+    },
+    {
+     "location": "Old Survey no. 1570 , New Survey no. 2442 ,Village Rajpur, Ta:- Kadi, Dist. Mehsana, Gujarat",
+     "capacity": ""
+    },
+    {
+     "location": "New Survey No. 2426 , Vill :- Rajpur, Ta:- Kadi, Dist:- Mehsana",
+     "capacity": ""
     }
    ],
    "raw_materials": [
     "Mother hollow (produced in-house via hot piercing mill)",
+    "Stainless steel raw materials for seamless and welded production",
     "Mother hollows (produced in-house via hot piercing mill)",
     "Iron ore (captive/low-cost domestic)",
     "Coking coal",
@@ -303,46 +326,45 @@
     "Industrial gas",
     "Stainless steel",
     "Iron and steel",
-    "Alloy steel",
-    "Copper"
+    "Ferrous and non-ferrous materials"
    ],
    "value_chain_position": "manufacturer",
    "end_markets": [
     "Oil & Gas",
     "Chemicals",
     "Fertilizers",
-    "Power",
+    "Power (Thermal & Nuclear)",
     "Pharmaceuticals",
     "Automotive",
-    "Railways",
-    "Transportation",
-    "Thermal & Nuclear Power",
-    "Marine Defence",
+    "Railways & Transportation",
+    "Marine & Defence",
     "Desalination",
     "Biofuel",
     "Geothermal Energy",
     "LNG Transfer",
     "Water Filtration",
-    "Cryogenic",
-    "Hydrogen",
+    "Hydrogen Plant",
     "Aerospace",
     "Food Processing",
+    "Carbon Capture",
     "Semiconductor",
-    "Petrochemical",
     "Architectural",
-    "Dairy & Beverage",
-    "Textile",
     "District Heating",
-    "Heat Exchangers",
-    "Process Industries",
-    "Power Generation",
+    "Heat exchangers",
     "Petrochemicals",
+    "Power generation",
+    "Natural gas infrastructure",
     "Refining",
-    "Natural Gas Infrastructure",
+    "Railways",
+    "Chemical & petrochemical",
+    "HVAC & refrigeration",
+    "Food & beverage",
+    "Pulp & paper",
     "Petroleum",
     "Fertilisers",
     "Defence & aerospace",
     "Pharmaceutical",
+    "Power",
     "Automobile industry",
     "Atomic energy",
     "Ship building and marine industry",
@@ -365,13 +387,13 @@
     "Indian Boiler Regulation (IBR)",
     "DNV-CP0252",
     "DNV Marine standards",
-    "Norsok M650",
-    "EIL (India)",
-    "BIS (India)",
+    "NORSOK M650",
+    "BIS",
+    "EIL",
     "Lloyd's Marine (UK)",
     "Applied for Bureau Veritas Marine (France) and RINA Marine (Italy)",
     "Trademark: 'Scoda Tubes Limited'",
-    "Scoda Tubes Limited (trademarked)",
+    "Scoda Tubes Limited (trademarked brand)",
     "DNV (Germany)",
     "Norsok M650 (Norway)",
     "AD 2000-Merkblatt-W0",
@@ -380,22 +402,25 @@
     "JSRS",
     "Lloyds Marine",
     "IBR (India)",
-    "TUV SUD South Asia Private Limited - Pressure equipment directive (PED)",
+    "TUV SUD South Asia Private Limited - Pressure equipment directive (PED), Norsok M650, DNV",
     "Norsok (Norway)",
     "ASTM (US) & ASME (US)",
     "EN (Europe)",
     "Lloyds Marine (UK)",
-    "Bureau Veritas Marine (France) - applied",
-    "Rina Marine (Italy) - applied",
     "Indian Boiler Regulation",
-    "BIS licence for stainless steel seamless pipes and tubes - applied for renewal"
+    "DNV-CP-0252 certification for steel pipes and steel pipe fitting",
+    "DNV marine certificate for application in ship building and marine industry",
+    "ADW/AD 2000 \u2013 Merkblatt \u2013 W0 from TUV Nord",
+    "BIS licence for stainless steel seamless pipes and tubes for general service (renewal applied)",
+    "Bureau Veritas Marine (France) - applied",
+    "Rina Marine (Italy) - applied"
    ],
    "competitors_named": [
     "Jindal SAW",
     "Maharashtra Seamless",
     "ISMT",
-    "Chinese imports (subject to anti-dumping and anti-subsidy duties)",
-    "Vietnam imports (subject to anti-subsidy duty)"
+    "Chinese manufacturers (subject to anti-dumping/anti-subsidy duties)",
+    "Vietnamese manufacturers (subject to anti-subsidy duties)"
    ]
   },
   "outlook": [
@@ -404,56 +429,48 @@
     "period": "CY2028"
    },
    {
-    "statement": "Focus for the coming year is to convert base into scale on three fronts: nearly double combined production capacity (seamless capacity already scaled to 20,000 MTPA, welded capacity being added to reach total of 21,150 MTPA by H1 FY28), widen accreditations (applications underway with Bureau Veritas Marine and RINA Marine), and strengthen brand through participation in international exhibitions (Tube & Wire in Dusseldorf, Stainless Steel World in Maastricht, Heat Exchanger World events in Rotterdam and Houston).",
-    "period": "FY27-H1 FY28"
+    "statement": "Focus for the coming year is to convert base into scale on three fronts: nearly double combined production capacity, widen accreditations (Bureau Veritas Marine, RINA Marine, BIS renewal), and strengthen brand through international exhibitions (Tube & Wire Dusseldorf, Stainless Steel World Maastricht, Heat Exchanger World Rotterdam and Houston).",
+    "period": "FY27"
    },
    {
-    "statement": "Welded facility going live in the second half of FY27, with inquiries and prospective customers already in discussion.",
+    "statement": "Welded facility expected to go live in second half of FY27, with inquiries and prospective customers already in discussion.",
     "period": "H2 FY27"
+   },
+   {
+    "statement": "Target total combined capacity of 21,150 MTPA by H1 FY28 (seamless 20,000 MTPA + welded on top).",
+    "period": "H1 FY28"
    },
    {
     "statement": "Expansion opens door to new end-use sectors, particularly data centres.",
     "period": "Future"
    },
    {
-    "statement": "Domestic demand for seamless stainless steel tubes projected to grow at 8-10% CAGR through FY2027, outpacing global seamless pipes growth of 7.0% CAGR, supported by infrastructure development, energy security mandates, manufacturing sector expansion, and strong domestic capex cycle.",
-    "period": "Medium-term (3-5 years), through FY2027"
+    "statement": "Domestic demand is projected to grow at 8-10% CAGR through FY2027, outpacing global seamless pipes expansion of 7.0% CAGR, supported by infrastructure development, energy security and industrial expansion.",
+    "period": "Medium-term (3-5 years)"
    },
    {
-    "statement": "Export opportunities in Asia-Pacific, MENA, and Africa expected to increase as global customers diversify sourcing away from concentrated European and Japanese supply bases; addressable export market ~9.6 million tonnes annually, India positioned to capture 12-18% share.",
-    "period": "Over 3-5 years"
+    "statement": "Over 3-5 years, India's seamless stainless steel tubes market is expected to grow at high single-digit rates (8-10% CAGR), supported by policy-backed demand visibility from infrastructure, energy security, and industrial expansion.",
+    "period": "3-5 years"
    },
    {
-    "statement": "Long-term structural tailwinds (per-capita consumption gap of 60 kg vs developed economies, urbanisation acceleration, manufacturing sector expansion) suggest sustained growth trajectory through 2030s.",
-    "period": "Through 2030s"
+    "statement": "Long-term structural tailwinds (per-capita consumption gap of 60 kg versus developed economies, urbanisation acceleration, manufacturing sector expansion) suggest sustained growth trajectory through 2030s.",
+    "period": "Long-term (through 2030s)"
    },
    {
-    "statement": "Increasing offshore exploration and pipeline network anticipated to rise on back of anticipated growth in worldwide LNG trade; demand for natural gas rising owing to eco-friendly nature and energy security needs in Middle East, Africa, Asia-Pacific; government push towards CNG and LNG as substitute fuels to support natural gas infrastructure industry.",
-    "period": "Medium to long term"
-   },
-   {
-    "statement": "Government policies including Make in India, Aatma Nirbhar Bharat, PLI, Jal Jeevan Mission, PM Jivan Yojana, high budgetary allocations towards railways, roads, civil aviation, gas pipelines for affordable housing expected to drive demand for steel products including stainless steel tubes and pipes.",
-    "period": "Ongoing"
-   },
-   {
-    "statement": "Anti-dumping duty on stainless steel seamless tubes and pipes imports from China for five years (since 2022) and extension of anti-subsidy duty on imports of welded steel tubes and pipes from China and Vietnam (29.88% duty) to support domestic industry growth.",
-    "period": "Ongoing"
-   },
-   {
-    "statement": "Big infrastructure development projects like Baltic Pipe Project and discovery of new natural gas sources expanding global market for natural gas, increasing demand for pipeline network growth.",
+    "statement": "Increasing offshore exploration and pipeline network is anticipated to rise on the back of anticipated growth in worldwide LNG trade; demand for natural gas rising due to eco-friendly nature and energy security needs in Middle East, Africa, Asia-Pacific; government push towards CNG and LNG as substitute fuels; private and public infrastructure development in transportation, water supply, energy, chemical, manufacturing, residential and commercial real estate; big infrastructure projects like Baltic Pipe Project and discovery of new natural gas sources expanding global market for natural gas and pipeline network growth; government policies like Make in India, Aatma Nirbhar Bharat, PLI, Jal Jeevan Mission, PM Jivan Yojana, high budgetary allocations towards railways, roads, civil aviation, gas pipelines for affordable housing expected to drive demand; anti-dumping duty on Chinese imports for 5 years and anti-subsidy duty extension on Chinese and Vietnamese imports (29.88% on goods under 7304) to support domestic industry.",
     "period": "Medium to long term"
    }
   ],
   "capex_plans": [
    {
-    "item": "8.79 MW (DC) / 6.9 MW (AC) captive rooftop solar power plant across seamless and welded manufacturing facilities",
+    "item": "Captive rooftop solar power plant (8.79 MW DC / 6.9 MW AC) across seamless and welded facilities",
     "amount_cr": 31.7,
-    "timeline": "Expected to save close to \u20b98.7 crores annually once operational"
+    "timeline": "Combined CapEx; expected to save close to \u20b98.7 crores annually once operational"
    },
    {
-    "item": "Capacity expansion to nearly double combined production capacity (seamless 20,000 MTPA + welded capacity addition to reach 21,150 MTPA total)",
+    "item": "Capacity expansion to nearly double combined production capacity (seamless scaled to 20,000 MTPA, welded capacity added to reach total 21,150 MTPA by H1 FY28)",
     "amount_cr": null,
-    "timeline": "By H1 FY28, funded through internal accruals and term loans"
+    "timeline": "Funded through internal accruals and term loans; welded facility going live in H2 FY27"
    },
    {
     "item": "Welded manufacturing capacity expansion",
@@ -463,20 +480,20 @@
    {
     "item": "Seamless division solar project",
     "amount_cr": 18.0,
-    "timeline": "Commissioned during the year (FY26)"
+    "timeline": "Commissioned during the year"
    },
    {
     "item": "Welded division solar project",
     "amount_cr": 13.7,
-    "timeline": "Commissioned during the year (FY26)"
+    "timeline": "Commissioned during the year"
    },
    {
     "item": "Rooftop solar integration (1 MW)",
     "amount_cr": null,
-    "timeline": "Activated during the year (FY26)"
+    "timeline": "Activated during the year"
    },
    {
-    "item": "Hot piercing mill (backward integration)",
+    "item": "Hot piercing mill for mother hollows",
     "amount_cr": null,
     "timeline": "Completed in FY23, capacity 20,000 MTPA"
    },
@@ -486,18 +503,13 @@
     "timeline": "IPO proceeds utilization"
    },
    {
-    "item": "expanding Production capacity of seamless and welded tubes and pipes machinery and civil work",
+    "item": "Capital expenditure towards expanding production capacity of seamless and welded tubes and pipes machinery and civil work",
     "amount_cr": 55.0,
     "timeline": "FY 2025-26"
    },
    {
-    "item": "expanding Production capacity of seamless and welded tubes and pipes",
+    "item": "Capital Expenditure towards expanding Production capacity of seamless and welded tubes and pipes",
     "amount_cr": 76.99,
-    "timeline": "FY 2025-26"
-   },
-   {
-    "item": "Funding the part incremental working capital requirements",
-    "amount_cr": 110.0,
     "timeline": "FY 2025-26"
    },
    {
@@ -508,11 +520,6 @@
    {
     "item": "Capital expenditure towards expanding production capacity of seamless and welded tubes and pipes machinery and civil work",
     "amount_cr": 5.5,
-    "timeline": "FY 2025-26"
-   },
-   {
-    "item": "Capital Expenditure towards expanding Production capacity of seamless and welded tubes and pipes",
-    "amount_cr": 7.699,
     "timeline": "FY 2025-26"
    },
    {
@@ -543,43 +550,51 @@
    {
     "item": "Capital expenditure towards expanding production capacity of seamless and welded tubes and pipes",
     "amount_cr": 76.99,
-    "timeline": "Amount to be utilised 31st march , 2026"
+    "timeline": "Amount to be utilised; Amount utilised upto 31st march, 2026; Amount unutilised upto 31st march, 2026"
    }
   ],
   "risks": [
    "Temporary gas-related production halt in March due to West Asia conflict weighed on revenue growth and EBITDA margins",
-   "Energy cost volatility",
-   "Dependence on external suppliers for raw materials (mitigated by hot piercing mill)",
-   "Sector-specific risks and geographical concentration risks (mitigated by diversified customer base)",
-   "Coking coal price volatility: 20% PHCC price increase elevates production energy costs by 5-8%",
+   "Dependence on external suppliers for raw materials (mitigated by hot piercing mill for backward integration)",
+   "Sector-specific risks and geographical concentration risks (mitigated by diversified customer base of 349 clients across 32 countries)",
+   "Energy cost volatility (mitigated by captive solar capacity)",
+   "Logistics and supply chain disruptions",
+   "Coking coal price volatility (20% PHCC price increase elevates production energy costs by 5-8%)",
    "Nickel price volatility due to geopolitical supply concentration (Indonesia, Philippines)",
    "Flux sourcing geopolitical risks from Middle East disruptions",
    "Energy cost volatility (heating to 1,200\u00b0C for piercing, hot rolling at 1,000-1,100\u00b0C, annealing at 900-1,100\u00b0C)",
-   "Geopolitical disruptions, energy price volatility, concentrated production of key alloying elements",
-   "Regulatory pressure, lifecycle cost optimisation, zero-tolerance failure standards in critical infrastructure",
-   "EU CBAM carbon costs on imported steel products",
-   "Import surge concerns addressed by 12% provisional safeguard duty",
+   "Concentrated production of key alloying elements in geopolitically sensitive regions",
+   "Seaborne iron ore price fluctuations (FY2025-26 averaged USD 102.37/DMT, range USD 92.75-109.50/DMT)",
+   "Regulatory changes in trade protection measures",
+   "CBAM compliance costs for EU exports",
    "Fluctuations in prices of key raw materials, particularly stainless-steel round bars and stainless-steel scrap, may adversely impact operating margins",
    "Geopolitical conflicts, supply chain disruptions, trade barriers, changes in import-export regulations and other international trade restrictions may adversely affect availability and pricing of raw materials, increase freight and logistics costs, disrupt export operations and limit access to new markets",
    "Lower-priced imports of stainless-steel tubes and pipes may pose a challenge to sales volumes and margins",
-   "Manufacturing is energy intensive and dependent on uninterrupted availability of industrial gas; any disruption in gas availability or sustained increase in energy prices may adversely impact production schedules, operating costs and profitability",
+   "Manufacturing is energy intensive and dependent on uninterrupted availability of industrial gas; disruption in gas availability or sustained increase in energy prices may adversely impact production schedules, operating costs and profitability",
    "Fluctuations in crude oil and natural gas prices may influence capital expenditure by customers in oil & gas industry and increase company's energy and logistics costs",
    "Changes in government policies, customs duties, environmental regulations and other statutory requirements may affect operating environment and cost structure",
    "The Company does not have any such risks and accordingly, no hedging has been carried out.",
    "Fluctuations in stainless-steel prices",
-   "Ageing and slow-moving or obsolete inventory",
+   "Ageing and slow-moving or obsolete inventory items",
    "Judgement involved in overhead absorption and net realisable value estimation",
    "Delayed filing of certain e-forms with Registrar of Companies (subsequently filed with additional fees)",
-   "Foreign exchange risk from transactions in several currencies",
+   "The company relies on revenues from transactions with a single customer and receives more than 10% of its revenues from transactions with such customers.",
+   "Market risk including currency risk and other price risk",
    "Interest rate risk from variable rate borrowings",
+   "Foreign exchange risk from transactions in several currencies",
    "Credit risk from counterparty default",
-   "Liquidity risk from inability to settle obligations on time"
+   "Liquidity risk"
   ],
   "borrowings": [
    {
     "lender_or_type": "Term loans",
     "amount_cr": null,
-    "note": "For capacity expansion, funded through internal accruals and term loans"
+    "note": "Used for capacity expansion funding alongside internal accruals"
+   },
+   {
+    "lender_or_type": "Public issue proceeds",
+    "amount_cr": 220,
+    "note": "Raised INR 220 crores through public issue in FY25; improved net debt to equity to 0.3x from 1.1x"
    },
    {
     "lender_or_type": "IPO proceeds and borrowings",
@@ -587,9 +602,14 @@
     "note": "Funded partly out of IPO proceeds and borrowings for capacity expansion"
    },
    {
-    "lender_or_type": "Bank",
+    "lender_or_type": "Banks (working capital limits)",
+    "amount_cr": 185.255,
+    "note": "Sanctioned working capital limits in excess of five crore rupees, in aggregate, from banks on the basis of security of current assets. Total borrowings (current + non-current) as at March 31, 2026: Rs 1,852.55 million."
+   },
+   {
+    "lender_or_type": "Bank (secured by mortgage of land and construction at multiple locations in Mehsana, Gujarat)",
     "amount_cr": null,
-    "note": "Land and construction mortgaged at multiple locations in Mehsana district, Gujarat against borrowings"
+    "note": "Mortgaged properties include Survey No. 1570, 2446 & 2443, Block Survey No. 682, and Survey No. 2439, 2428, 2400 in Raipur/Sarsaav, Taluka Kadi, Dist. Mehsana, Gujarat"
    },
    {
     "lender_or_type": "Term loan from banks (Secured)",
@@ -647,26 +667,36 @@
    "opinion": "The Auditors' Report does not contain any qualification, reservation or adverse remark.",
    "key_audit_matters": [
     "Existence and Valuation of Inventories (\u20b92,098.07 million as at March 31, 2026, ~30% of total assets)",
-    "Capitalisation of Property, Plant and Equipment and Capital Work-in-Progress (Additions to gross PPE aggregated \u20b91,119.21 million; net carrying amount of PPE increased to \u20b91,831.43 million with CWIP of \u20b988.10 million as at March 31, 2026)"
+    "Capitalisation of Property, Plant and Equipment and Capital Work-in-Progress (Additions of \u20b91,119.21 million, net carrying amount \u20b91,831.43 million, CWIP \u20b988.10 million as at March 31, 2026)"
    ],
    "qualifications_or_emphasis": [
     "No modified opinion given in the Governance as stipulated under Clause E of Auditors' Report on Financial Statements",
-    "Company was an unlisted public company as on March 31, 2025; equity shares listed on BSE and NSE on June 04, 2025",
-    "Delayed filing of certain e-forms with ROC (subsequently filed with additional fees)"
+    "Company was an unlisted public company as on March 31, 2025; listed on BSE and NSE effective June 04, 2025",
+    "The Company has disclosed the impact, wherever necessary, of pending litigations on its financial position in its financial statements \u2013 Refer Note 33 to the financial statements.",
+    "The Company did not have any long-term contracts including derivatives contracts for which there were any material foreseeable losses.",
+    "There has been no delay in transferring amounts, required to be transferred, to the Investor Education and Protection Fund by the Company.",
+    "The Company has not declared or paid dividend during the year covered by our audit.",
+    "The audit trail feature in the accounting software has operated throughout the year for all relevant transactions and was not tampered with.",
+    "The audit trail has been preserved by the company as per statutory requirements for record retention."
    ]
   },
   "governance": {
    "director_changes": [
+    "Ravi R Patel appointed as CFO on September 10, 2024",
+    "Vipulkumar Patel joined as President on September 10, 2024",
+    "Saurabh A Patel appointed as Executive Director on November 30, 2020",
+    "Jagrutkumar R Patel appointed as Managing Director on September 26, 2016",
+    "Samarth B Patel appointed as Chairman & Whole-Time Director on December 29, 2017",
     "Designation of Mr. Saurabh Amrutbhai Patel (DIN: 07627068) changed from Non-Executive Director to Executive Director for a period of five years w.e.f. (date not specified in text)",
-    "Mr. Samarth Bharatbhai Patel (DIN: 08036100), Whole-Time Director, retires by rotation at the ensuing Annual General Meeting and being eligible, has offered himself for re-appointment. The Board of Directors recommends his appointment.",
-    "Mr. Samarth Bharatbhai Patel (DIN: 08036100) appointed as Chairman & Whole Time Director for a period of five years w.e.f. September 01, 2025, approved in the previous Annual General Meeting held on September 29, 2025.",
-    "Change in designation of Mr. Saurabh Amrutbhai Patel (DIN: 07627068) from Non-Executive Director to Executive Director w.e.f. September 01, 2025, approved by shareholders at AGM held on September 29, 2025.",
+    "Mr. Samarth Bharatbhai Patel (DIN: 08036100), Whole-Time Director, retires by rotation at the ensuing Annual General Meeting and, being eligible, has offered himself for re-appointment. The Board recommends his appointment.",
+    "Mr. Samarth Bharatbhai Patel re-appointed as Independent Director for a period of five years w.e.f. September 01, 2025, approved in the previous Annual General Meeting held on September 29, 2025.",
+    "Change in designation of Mr. Saurabh Amrutbhai Patel (DIN: 07627068) from Non-Executive Director to Executive Director w.e.f. September 01, 2025, for a period of five years, liable to retire by rotation, approved at AGM held on September 29, 2025.",
     "Change in designation of Mr. Saurabh Amrutbhai Patel from Non-Executive Director to Executive Director for a period of five years w.e.f. September 01, 2025.",
-    "Appointment of Mr. Piyush Jashawantlal Shah (DIN: 06834051) as an independent director of the company for a period of five years w.e.f. September 10, 2024.",
-    "Appointment of Mr. Vipulkumar Vitthalbhai Patel (DIN: 03056403) as an (Independent) Director of the company.",
-    "Appointment of Ms. Neha Maulik Soni (DIN: 02882840) as an (Independent) Director of the company.",
+    "Appointment of Mr. Piyush Jashawantlal Shah as Independent Director for a period of five years w.e.f. September 10, 2024.",
+    "Appointment of Mr. Vipulkumar Vitthalbhai Patel as Independent Director.",
+    "Appointment of Ms. Neha Maulik Soni as Independent Director.",
     "Change in designation cum appointment of Mr. Samarth Bharatbhai Patel as Chairman and Whole-time Director.",
-    "Change in designation cum appointment of Mr. Jagrutkumar Rameshbhai Patel as Managing Director of the company for a period of five years.",
+    "Change in designation cum appointment of Mr. Jagrutkumar Rameshbhai Patel as Managing Director for a period of five years.",
     "Mr. Vipulkumar Vitthalbhai Patel appointed 10/09/2024",
     "Mr. Piyush Jashawantlal Shah appointed 10/09/2024",
     "Mrs. Neha Maulik Soni appointed 10/09/2024",
@@ -676,14 +706,12 @@
     "Nishita Sanghvi appointed as Company Secretary w.e.f 10/09/2024",
     "Vipul A. Patel ceased as Director and President upto 11/09/2024",
     "Payal J. Patel ceased as Director upto 11/09/2024",
-    "Mr. Jagrutkumar Rameshbhai Patel (DIN: 06785595) appointed as Managing Director for 5 years w.e.f. September 10, 2024",
-    "Mr. Samarth Bharatbhai Patel (DIN: 08036100) appointed as Chairman and Whole-Time Director for 5 years w.e.f. September 10, 2024",
-    "Mr. Saurabh Amrutbhai Patel (DIN: 07627068) appointed as Executive Director for 5 years w.e.f. September 01, 2025",
-    "Mr. Saurabh Amrutbhai Patel designation changed to Executive Director w.e.f. September 01, 2025",
-    "Mr. Jagrutkumar Rameshbhai Patel appointed as Managing Director w.e.f. September 10, 2024",
-    "Mr. Samarth Bharatbhai Patel appointed as Chairman and Whole-Time Director w.e.f. September 10, 2024"
+    "Mr. Jagrutkumar Rameshbhai Patel (DIN: 06785595) appointed as Managing Director w.e.f. September 10, 2024 for 5 years",
+    "Mr. Samarth Bharatbhai Patel (DIN: 08036100) appointed as Chairman and Whole-Time Director w.e.f. September 10, 2024 for 5 years",
+    "Mr. Saurabh Amrutbhai Patel (DIN: 07627068) appointed as Executive Director w.e.f. September 01, 2025 for 5 years",
+    "Mr. Saurabh Amrutbhai Patel (DIN: 07627068) designation changed to Executive Director of the company w.e.f. September 01, 2025."
    ],
-   "auditor_change": "M/s. ALAP & CO. LLP, Practicing Company Secretaries (FRN: L2023GJ013900), appointed as Secretarial Auditors for a period of five years commencing from FY2025-26 through FY2029-30, approved at AGM held on September 29, 2025.",
+   "auditor_change": "M/s. ALAP & CO. LLP, Practicing Company Secretaries (FRN: L2023GJ013900), appointed as Secretarial Auditors for a period of five years from FY2025-26 through FY2029-30, approved at AGM held on September 29, 2025.",
    "top_shareholders": [
     {
      "name": "Samarth Bharatbhai Patel",
@@ -759,7 +787,7 @@
      "role": "Chairman & Whole-Time Director"
     },
     {
-     "name": "Jagrutkumar Rameshbhai Patel",
+     "name": "Jagrutkumar R Patel",
      "role": "Managing Director"
     },
     {
@@ -771,7 +799,7 @@
      "role": "Chief Financial Officer"
     },
     {
-     "name": "Vipul A Patel",
+     "name": "Vipulkumar Patel",
      "role": "President"
     },
     {
@@ -831,6 +859,10 @@
      "role": "Chairman & Whole-time Director"
     },
     {
+     "name": "Jagrutkumar Rameshbhai Patel",
+     "role": "Managing Director"
+    },
+    {
      "name": "Saurabh Amrutbhai Patel",
      "role": "Executive Director"
     },
@@ -859,6 +891,10 @@
      "role": "Chairman & Whole-time Director"
     },
     {
+     "name": "Mrs. Neha Maulik Soni",
+     "role": "Independent Director (Chairperson of Nomination and Remuneration Committee)"
+    },
+    {
      "name": "Mr. Chiragkumar Patel",
      "role": "Marketing Manager - Export"
     },
@@ -884,27 +920,35 @@
     },
     {
      "name": "Samarth Bharatbhai Patel",
-     "role": "Chairman and Whole-time Director (DIN: 08036100)"
-    },
-    {
-     "name": "Jagrutkumar Rameshbhai Patel",
-     "role": "Managing Director (DIN: 06785595)"
+     "role": "Chairman and Whole-time Director"
     },
     {
      "name": "Saurabh Amrutbhai Patel",
-     "role": "Director (DIN: 07627068)"
+     "role": "Director"
     },
     {
      "name": "Vipulkumar Vitthalbhai Patel",
-     "role": "Director (DIN: 03056403)"
+     "role": "Director"
     },
     {
      "name": "Piyush Jashawantlal Shah",
-     "role": "Director (DIN: 06834051)"
+     "role": "Director"
     },
     {
      "name": "Neha Maulik Soni",
-     "role": "Director (DIN: 02882840)"
+     "role": "Director (Woman Director)"
+    },
+    {
+     "name": "Samarth Patel",
+     "role": "Chairman and Whole-time Director"
+    },
+    {
+     "name": "Jagrut Patel",
+     "role": "Managing Director"
+    },
+    {
+     "name": "Nishita Sanghvi",
+     "role": "Company Secretary"
     },
     {
      "name": "Jagrutkumar Rameshbhai Patel",
@@ -919,19 +963,11 @@
      "role": "Director"
     },
     {
-     "name": "Saurabh Amrutbhai Patel",
+     "name": "Vipulkumar Patel",
      "role": "Director"
     },
     {
-     "name": "Vipul kumar Patel",
-     "role": "Director"
-    },
-    {
-     "name": "Arvindbhai Punjiram Patel",
-     "role": "Director"
-    },
-    {
-     "name": "Kiritbhai Monghajibhai Chaudhari",
+     "name": "Bipinkumar Arvindbhai Patel",
      "role": "Director"
     },
     {
@@ -979,20 +1015,16 @@
      "role": "Independent Director"
     },
     {
-     "name": "Nishita Sanghvi",
-     "role": "Company Secretary"
-    },
-    {
      "name": "Mr. Jagrutkumar Rameshbhai Patel",
      "role": "Managing Director (DIN: 06785595)"
     },
     {
-     "name": "Mr. Saurabh Amrutbhai Patel",
-     "role": "Executive Director (DIN: 07627068)"
-    },
-    {
      "name": "Mr. Samarth Bharatbhai Patel",
      "role": "Chairman and Whole-Time Director (DIN: 08036100)"
+    },
+    {
+     "name": "Mr. Saurabh Amrutbhai Patel",
+     "role": "Executive Director (DIN: 07627068)"
     },
     {
      "name": "Mr. Ravi Patel",
@@ -1012,66 +1044,67 @@
     },
     {
      "name": "Mr. Saurabh Amrutbhai Patel",
-     "role": "Non-Executive Director (changed to Executive Director w.e.f. September 01, 2025), oversees project development processes"
-    },
-    {
-     "name": "Mr. Jagrutkumar Rameshbhai Patel",
-     "role": "Managing Director, oversees domestic sales and marketing"
-    },
-    {
-     "name": "Mr. Samarth Bharatbhai Patel",
-     "role": "Chairman and Whole-Time Director, oversees export sales and marketing"
-    },
-    {
-     "name": "Mr. Ravi Patel",
-     "role": "CFO, responsible for accounts, payments and banking operations"
+     "role": "Non-Executive Director (changed to Executive Director w.e.f. September 01, 2025)"
     },
     {
      "name": "Mr. Nisarg Rameshbhai Patel",
-     "role": "Vice President \u2013 Sales & Business Development / Marketing Head (International) w.e.f. October 01, 2026"
+     "role": "Vice President \u2013 Sales & Business Development / Marketing Head (International)"
     }
    ],
    "employees": 161
   },
   "other_notable": [
-   "Listed on NSE & BSE (Symbol: SCODATUBES, BSE SCRIP Code: 544411)",
+   "Listed on NSE (Symbol: SCODATUBES) and BSE (Scrip Code: 544411) in FY25",
    "CIN: U28110GJ2008PLC055392",
-   "Raised INR 220 crores through public issue",
-   "Net debt to equity improved to 0.3x from 1.1x, aided by proceeds raised at listing",
    "Quality control team of 20 dedicated personnel across every stage of manufacturing",
-   "Manufacturing facility ~360 km from Mundra port, Inland Container Depot 23 km away",
+   "Exported to 32 countries since inception",
+   "Export revenue grew 39.0% to \u20b9179.5 crores in FY26 (34.6% of total revenue)",
+   "Revenue from operations grew 7.0% YoY to \u20b9518.7 crores in FY26",
+   "EBITDA reached \u20b976.2 crores at 14.7% margin in FY26",
+   "PAT grew 22.4% to \u20b938.8 crores with PAT margin improving to 7.5% in FY26",
+   "3-year CAGR (FY23-FY26): Revenue 19%, EBITDA 30%, PAT 55%",
+   "Net debt to equity improved to 0.3x from 1.1x",
+   "Solar plant estimated annual generation: over 13.7 million kWh",
+   "Working towards 'Zero Waste to Landfill' objective",
    "Participation in international exhibitions: Tube & Wire (Dusseldorf), Stainless Steel World (Maastricht), Heat Exchanger World (Rotterdam and Houston)",
-   "Revenue from operations: \u20b9518.65 cr (FY26) vs \u20b9484.9 cr (FY25), +21%",
-   "Seamless revenue: \u20b9458.5 cr (FY25) to \u20b9513.88 cr (FY26), +24%",
-   "Welded revenue: \u20b91.95 cr (FY25) to \u20b92.82 cr (FY26), +99%",
-   "Others revenue: \u20b93.2 cr (FY25) to \u20b923.1 cr (FY26), -15% (note: text says -15% but values show increase)",
-   "Export revenue: \u20b9179.5 cr (FY26) vs \u20b9129.1 cr (FY25), exports 34.6% of revenue (FY26) vs 26.6% (FY25)",
-   "FDI inflows to Indian metallurgical industries: \u20b91.60 lakh crore (USD 18.67 billion) between April 2000 and June 2025",
-   "HSBC India Manufacturing PMI: 59.3 in August 2025 (strongest in 17 years)",
-   "Capital market debut: Listed on NSE and BSE in 2025, raised \u20b9220 crores",
-   "Renewable energy: 8.79 MW (DC) / 6.9 MW (AC) captive rooftop solar, generating >13.7 million kWh annually",
-   "Zero Waste to Landfill objective",
-   "PLI Scheme for specialty steel: Rs. 17,000 crore committed by 25 companies; PLI Scheme 1.1 outlay Rs. 6,322 crore",
-   "National Steel Policy 2017: 300 MT capacity and 160 kg per capita consumption by 2030-31",
-   "12% provisional safeguard duty on seamless pipe imports",
-   "Steel Import Monitoring System 2.0 (SIMS 2.0) launched July 25, 2024",
-   "EU CBAM opportunity for low-carbon producers",
-   "SRTMI (Steel Research and Technology Mission of India) with Rs. 200 crore corpus",
-   "Company completed IPO of 1,57,14,200 equity shares at \u20b9140 per share (face value \u20b910, premium \u20b9130), aggregating \u20b9220 crore; listed on BSE and NSE on June 04, 2025",
-   "IPO proceeds utilization: 1) Capital expenditure for expanding production capacity, 2) Funding part incremental working capital requirements, 3) General Corporate Purpose",
-   "Authorized share capital: \u20b965 crore (6.5 crore equity shares of \u20b910 each); Paid-up capital: \u20b959.91 crore (5.99 crore equity shares)",
+   "Successfully listed on NSE and BSE in 2025, raising \u20b9220 crores to fuel expansion",
+   "Export revenues increased significantly to \u20b9179.5 cr in FY26 from \u20b9129.1 cr in FY25",
+   "Exports contributing 34.6% of revenue from operations in FY26 vs 26.6% in FY25",
+   "Catering to 349 clients across 32 countries",
+   "HSBC India Manufacturing PMI rose to 59.3 in August 2025 (strongest improvement in 17 years)",
+   "FDI inflows to Indian metallurgical industries reached Rs. 1.60 lakh crore (USD 18.67 billion) between April 2000 and June 2025",
+   "PLI scheme for specialty steel mobilised 25 companies to commit Rs. 17,000 crore (USD 1.98 billion)",
+   "PLI Scheme 1.1 launched January 6, 2025 with Rs. 6,322 crore (USD 733.4 million) outlay covering five key product categories including seamless tube manufacturing",
+   "12% provisional safeguard duty on seamless pipe imports elevates landed cost of European and Japanese tubes by 12-15%",
+   "National Steel Policy 2017 envisions 300 MT production capacity and 160 kg per capita consumption by 2030-31",
+   "India's refining capacity reached 258.1 MMTPA in FY2025, targeting 309.5 MMTPA by 2028",
+   "Pradhan Mantri Urja Ganga pipeline programme expanding natural gas network by 10,805 km by 2027-28",
+   "India's heat exchanger market valued at USD 856.4 million in FY2024, expanding at 9.2% CAGR to USD 1,428.4 million by 2033",
+   "Global seamless pipes and tubes market projected at USD 137.5 billion by 2035 from USD 69.9 billion in FY2025-26 at 7.0% CAGR",
+   "India's seamless stainless steel tubes market positioned for accelerated growth with 8-10% CAGR through FY2027",
+   "Indian manufacturers possess 15-25% cost leadership versus European and Japanese competitors",
+   "Addressable export market for Indian seamless tubes stands at approximately 9.6 million tonnes annually",
+   "India positioned to capture 12-18% share across key export regions through differentiation in high-end applications",
+   "Commissioned 8.79 MW (DC) / 6.9 MW (AC) captive rooftop solar power plant generating over 13.7 million kWh annually",
+   "Renewable energy infrastructure reduces conventional energy dependence and supports 'Zero Waste to Landfill' objective",
+   "Participates in international exhibitions: Stainless Steel World Maastricht, Wire & Tube D\u00fcsseldorf, UK Metal Expo, Heat Exchanger World Rotterdam/Houston",
+   "Participates in domestic exhibitions: Global Stainless Steel Expo, Chemtech and Stainless Steel Expo",
+   "Quality team of 20 personnel in quality check and customer servicing",
+   "All products adhere to national and international standards",
+   "IPO completed in FY26: Fresh issue of 1,57,14,200 equity shares at \u20b9140 per share (face value \u20b910, premium \u20b9130), aggregating \u20b9220 crore; listed on BSE and NSE on June 4, 2025",
+   "IPO proceeds utilization: 1) Capex for expanding production capacity, 2) Incremental working capital, 3) General corporate purpose",
+   "Revenue from operations: \u20b9518.7 crore in FY26 (7% YoY growth); Gross profit margin: 31.9% (FY25: 30.6%); EBITDA: \u20b978.1 crore (margin 16.1%); PAT: \u20b938.8 crore (margin 7.5%, +22.4% YoY)",
+   "Export share remained over 20% of overall revenues for last three years; exported to over 32 countries in FY26",
+   "Quality control: Dedicated team, testing facilities include PMI, Hydrostatic, Chemical, Tensile, Mechanical, Micro, Hardness, Eddy current, Ultrasonic, IGC, Practice A/C/E, air under water, dye penetrant, impact, Boroscopic examination; average annual rejection rate ~3% (internal) and ~2% (customer)",
+   "Debt Equity Ratio improved significantly from 1.1x to 0.3x due to IPO equity infusion and reduction in borrowings",
+   "Current Ratio improved from 1.3x to 1.8x; Interest Coverage Ratio improved from 2.9x to 3.1x",
+   "Return on Net Worth declined from 21.1% to 9.9% due to substantial increase in equity base post-IPO",
    "No dividend declared for FY26 to conserve resources for future expansion",
-   "Financial highlights FY26 (\u20b9 crore): Revenue \u20b9518.7, Gross profit margin 31.9%, EBITDA \u20b978.1 (16.1% margin), PAT \u20b938.8 (7.5% margin)",
-   "Key ratios FY26: Debtors Turnover 4.3x, Inventory Turnover 2.0x, Interest Coverage 3.1x, Current Ratio 1.8x, Debt Equity 0.3x, Operating Profit Margin 14.7%, Net Profit Margin 7.5%, Return on Net Worth 9.9%",
-   "Quality testing facilities: PMI test, Hydrostatic test, Chemical test, Tensile test, Mechanical test, Micro test, Hardness test, Eddy current test, Ultrasonic test, IGC test, Practice A/C/E tests, air under water test, dye penetrant test, impact test, Boroscopic examination",
-   "Average annual rejection rate: ~3% by quality control systems, ~2% by customers",
-   "Backward integrated mother facility helps reduce dependence on external suppliers and provides flexibility in managing raw material requirements",
-   "Disciplined procurement strategy: booking raw materials on back-to-back basis and generally passing on changes in raw material prices to customers",
-   "Structured hedging mechanism for exchange rate volatility supported by natural offsets from balanced import and export activities",
-   "Investing heavily in renewable energy and resource-efficient manufacturing practices",
-   "Conservative approach to leverage and prudent cash flow management for expansion plans",
+   "Internal control framework supported by ERP system, documented policies, SOPs, segregation of duties, layered approvals, internal audits, management reviews",
+   "Risk management: Broad product portfolio, strategic booking, backward integration, hedging mechanism for exchange rate volatility supported by natural import-export offsets, diversification of end-use applications, conservative leverage, prudent cash flow management, R&D investment, employee development, regulatory compliance, renewable energy investment",
+   "Board met 20 times during FY 2025-26.",
    "Pre-IPO Placement of 44,00,000 Equity Shares at \u20b9125 per share aggregating \u20b955.00 Cr on October 21, 2024.",
-   "Initial Public Offering of 1,57,14,200 Equity Shares at \u20b9140 per share aggregating \u20b9220.00 Cr, allotted on June 02, 2025.",
+   "Initial Public Offering of 1,57,14,200 Equity Shares at \u20b9140 per share aggregating \u20b9220.00 Cr; allotted on June 02, 2025.",
    "Company has adopted Ind AS with transition date April 1, 2021.",
    "Cost records maintained for FY 2025-26; Mr. Manish B. Analkat appointed as Cost Auditor.",
    "Internal Auditors: M/s. HVG & Associates, Chartered Accountants, Ahmedabad (FRN: 135242W).",
@@ -1079,21 +1112,8 @@
    "Annual Return available at https://scodatubes.com/pdf/Financials/Annual%20Report/2025-26/Annual%20Return.pdf",
    "CSR obligation for FY 2025-26: \u20b95.10 Million; Amount spent: \u20b95.11 Million.",
    "No complaints of sexual harassment received during FY 2025-26.",
-   "Company has complied with Maternity Benefit Act, 1961.",
-   "Vigil Mechanism/Whistle Blower Policy in place.",
-   "Website: www.scodatubes.com",
-   "Median remuneration of employees increased by 4.62% in FY 2025-26 compared to FY 2024-25.",
-   "Average salaries of employees (other than managerial personnel) decreased by 6.85% over previous year.",
-   "Board met 20 times during FY 2025-26.",
-   "Audit Committee met 8 times during FY 2025-26.",
-   "Export Sales: Rs 1714.65 million in FY 2025-26 (Rs 1291.29 million in FY 2024-25).",
-   "Import Purchases: Rs 5.77 million in FY 2025-26 (Rs 13.62 million in FY 2024-25).",
-   "R&D Expenditure: Nil.",
-   "No major investments made on energy conservation equipment during the year.",
-   "No imported technology during last three years.",
-   "Mrs. Nishita Mayank Sanghvi appointed as Compliance Officer under Insider Trading Code w.e.f. September 10, 2024.",
-   "Pre-IPO Placement of 44,00,000 Equity Shares at an issue price of \u20b9 125.00 per Equity Share aggregating \u20b9 55.00 Cr. on October 21, 2024.",
-   "Initial public offering of 1,57,14,200 equity shares of \u20b9 10/- each at the issue price of \u20b9 140/- per equity share aggregating to \u20b9 220,00,00,000/-. Allotted on Monday, June 02, 2025."
+   "Company is not a Large Corporate entity per SEBI NCS Regulations.",
+   "Website: www.scodatubes.com"
   ],
   "subsidiaries": [
    {
@@ -1115,7 +1135,7 @@
   "related_party": [
    {
     "party": "Promoters, Directors, Key Managerial Personnel, etc.",
-    "nature": "All related party transactions are entered on arm's length basis, in the ordinary course of business and are in compliance with the applicable provisions of the Companies Act, 2013 and the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. There are no materially significant related party transactions which may have potential conflict with the interest of the Company at large or which warrants the approval of the shareholders.",
+    "nature": "Related Party Transactions entered on arm's length basis in ordinary course of business",
     "amount_cr": null
    },
    {
@@ -1310,7 +1330,7 @@
    },
    {
     "party": "Mr. Nisarg Rameshbhai Patel",
-    "nature": "Vice President \u2013 Sales & Business Development Position of the company, being the Cousin Brother of Mr. Samarth Bharatbhai Patel (Chairman and Whole-Time Director) holding an place of profit under applicable provisions of Companies Act, 2013",
+    "nature": "Vice President \u2013 Sales & Business Development Position of the company, Cousin Brother of Mr. Samarth Bharatbhai Patel (Chairman and Whole-Time Director) holding an place of profit under applicable provisions of Companies Act, 2013",
     "amount_cr": 1.2
    },
    {
@@ -1335,13 +1355,29 @@
    }
   ],
   "litigation": [
-   "There are no proceedings initiated/pending against the Company under the Insolvency and Bankruptcy Code, 2016 which materially impact Business of the Company.",
    "There are no significant and material orders passed by the regulators or courts or tribunals impacting the going concern status and Company's operations in future.",
+   "There are no proceedings initiated/pending against the Company under the Insolvency and Bankruptcy Code, 2016 which materially impact the Business of the Company.",
    "There were neither any instances of non-compliance by the Company nor there were any penalties or strictures imposed on the Company by the Stock Exchange/(s) or SEBI or any statutory authority, on any matter related to Capital Markets, during the last three years.",
-   "Goods and Services Tax under Appeal 13.35 13.35",
-   "TDS default demand 1.76 1.76"
+   "Pending litigations disclosed in Note 33 to the financial statements. Specific disputes: Central Goods and Service Tax Act, 2017 - Goods and Service Tax demands for periods 01/07/2017 to 31/03/2018 (Rs 2.48 million), 01/12/2018 to 31/12/2018 (Rs 4.34 million), and March 2018 (Rs 5.97 million), all pending at Appellate Authority.",
+   "Goods and Services Tax under Appeal: \u20b913.35 million",
+   "TDS default demand: \u20b91.76 million"
   ],
   "contingent_liabilities": [
+   {
+    "nature": "Central Goods and Service Tax Act, 2017 - Goods and Service Tax",
+    "amount_cr": 0.0248,
+    "note": "Period: 01/07/2017 to 31/03/2018, Forum: Appellate Authority"
+   },
+   {
+    "nature": "Central Goods and Service Tax Act, 2017 - Goods and Service Tax",
+    "amount_cr": 0.0434,
+    "note": "Period: 01/12/2018 to 31/12/2018, Forum: Appellate Authority"
+   },
+   {
+    "nature": "Central Goods and Service Tax Act, 2017 - Goods and Service Tax",
+    "amount_cr": 0.0597,
+    "note": "Period: March 2018, Forum: Appellate Authority"
+   },
    {
     "nature": "Bank Guarantee issued by Bank",
     "amount_cr": 3.12

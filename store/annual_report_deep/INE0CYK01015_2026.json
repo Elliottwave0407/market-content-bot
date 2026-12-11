@@ -6,7 +6,8 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 514773,
  "chunks": 13,
- "chunks_ok": 12,
+ "chunks_ok": 13,
+ "reread": 2,
  "facts": {
   "business": {
    "description": "Purple Finance Limited is an RBI-registered Non-Systemically Important Non-Deposit Taking NBFC (NBFC-ICC) providing secured loans to micro and small enterprises for business expansion, asset purchase, construction/renovation, and working capital needs, with a focus on financial inclusion in Tier 3 and Tier 4 markets.",
@@ -14,12 +15,12 @@
     {
      "name": "Secured loans to micro and small enterprises",
      "share_of_revenue_pct": null,
-     "note": "Loans backed by self-occupied residential or commercial properties; single well-defined product at market entry"
+     "note": "Single, well-defined product focused on small-ticket loans backed by self-occupied residential or commercial properties"
     },
     {
      "name": "Secured Business Loans / Loan Against Property (LAP)",
      "share_of_revenue_pct": null,
-     "note": "Ticket sizes ranging from \u20b94 lakh to \u20b930 lakh; focus on self-employed individuals, small businesses, and emerging entrepreneurs"
+     "note": "Ticket sizes ranging from \u20b94 lakh to \u20b930 lakh"
     },
     {
      "name": "Loans to corporate and non-corporate entities",
@@ -32,64 +33,69 @@
      "note": "Grouped into a single portfolio for ECL calculation"
     },
     {
-     "name": "Equity investments",
+     "name": "Fees & Commission",
      "share_of_revenue_pct": null,
-     "note": "Classified as FVOCI; dividends recognised as income"
+     "note": "Recognised at point in time when performance obligation is satisfied"
     },
     {
-     "name": "Trading assets",
+     "name": "Interest Income",
      "share_of_revenue_pct": null,
-     "note": "Measured at FVTPL; interest recognised as net gain on fair value changes"
+     "note": "Recognised using effective interest rate (EIR) on financial assets at amortised cost"
+    },
+    {
+     "name": "Dividend Income",
+     "share_of_revenue_pct": null,
+     "note": "Recognised when right to receive payment is established"
+    },
+    {
+     "name": "Net Gain on Fair Value Changes",
+     "share_of_revenue_pct": null,
+     "note": "On financial assets at FVTPL and realised gains on FVOCI instruments"
     },
     {
      "name": "Term Loans",
      "share_of_revenue_pct": null,
-     "note": "Secured by tangible assets; gross loan portfolio Rs 16,870.60 lakhs as at 31 March 2026"
-    },
-    {
-     "name": "Loan Assignment",
-     "share_of_revenue_pct": null,
-     "note": "Net gain on assignment of loan portfolio Rs 1,345.97 lakhs in FY2026"
-    },
-    {
-     "name": "Insurance Commission",
-     "share_of_revenue_pct": null,
-     "note": "Sale of services / insurance commission Rs 145.72 lakhs in FY2026"
-    },
-    {
-     "name": "Fees and Commission Income",
-     "share_of_revenue_pct": null,
-     "note": "Fees income relating to loans Rs 356.28 lakhs in FY2026"
+     "note": "Secured by tangible assets; granted to individuals or entities other than public sector"
     },
     {
      "name": "Residential Mortgages",
      "share_of_revenue_pct": null,
-     "note": "Direct exposure of Rs 16,844.69 lakhs as at 31 March 2026"
+     "note": "Lending fully secured by mortgages on residential property"
     },
     {
-     "name": "Services Sector Loans",
+     "name": "Retail & Other Trader Loans",
      "share_of_revenue_pct": null,
-     "note": "Includes Retail & Other Trader, Professional, Transport Operators, Others; total exposure Rs 13,771.47 lakhs as at 31 March 2026"
+     "note": "Services sector lending"
     },
     {
-     "name": "Personal Loans",
+     "name": "Professional Loans",
      "share_of_revenue_pct": null,
-     "note": "Exposure of Rs 18.88 lakhs as at 31 March 2026"
+     "note": "Services sector lending"
     },
     {
-     "name": "Consumer Durables Loans",
+     "name": "Transport Operators Loans",
      "share_of_revenue_pct": null,
-     "note": "Exposure of Rs 7.05 lakhs as at 31 March 2026"
+     "note": "Services sector lending"
     },
     {
      "name": "Agriculture and Allied Activities Loans",
      "share_of_revenue_pct": null,
-     "note": "Exposure of Rs 3,067.34 lakhs as at 31 March 2026"
+     "note": "Sectoral exposure"
     },
     {
-     "name": "Capital Market Exposure",
+     "name": "Consumer Durables Loans",
      "share_of_revenue_pct": null,
-     "note": "Direct investment in equity shares, convertible bonds, etc. of Rs 487.82 lakhs as at 31 March 2026"
+     "note": "Other sector exposure"
+    },
+    {
+     "name": "Direct Assignment of Loans",
+     "share_of_revenue_pct": null,
+     "note": "Transfer of financial assets by way of direct assignment"
+    },
+    {
+     "name": "Co-lending Arrangements",
+     "share_of_revenue_pct": null,
+     "note": "Co-lending arrangement with partners for AUM Rs. 14,30.32 lakhs as at 31 March 2026"
     }
    ],
    "customers": [
@@ -98,7 +104,7 @@
     "Self-employed individuals",
     "Small businesses",
     "Emerging entrepreneurs",
-    "MSME borrowers in Tier II, III, and IV cities",
+    "Micro and small entrepreneurs",
     "MSMEs",
     "Corporate entities",
     "Non-corporate entities",
@@ -106,13 +112,15 @@
     "Counterparties for trade receivables and other financial assets",
     "Individuals",
     "Entities other than public sector",
+    "Borrowers",
     "Individual borrowers",
     "HUF",
     "Retail traders",
     "Professionals",
     "Transport operators",
-    "Agriculture sector borrowers",
-    "Corporate borrowers for residential mortgages"
+    "Agriculture and allied activities",
+    "Companies in same group",
+    "Other related parties"
    ],
    "geographies": [
     {
@@ -144,7 +152,7 @@
      "share_pct": null
     },
     {
-     "name": "India (Tier II, Tier III, Tier IV cities across 7 states)",
+     "name": "Tier II, Tier III, and Tier IV cities across India",
      "share_pct": null
     },
     {
@@ -160,6 +168,9 @@
      "share_pct": 100
     },
     {
+     "name": "India"
+    },
+    {
      "name": "India (7 states)",
      "share_pct": null
     }
@@ -170,38 +181,33 @@
     "Self-employed individuals",
     "Underserved entrepreneurs in Tier 3 and Tier 4 markets",
     "MSME sector",
-    "Retail secured lending",
-    "MSME lending",
-    "Financial services",
     "Retail lending",
+    "MSME lending",
+    "financial services",
     "Retail borrowers",
-    "Small businesses",
+    "Non-public sector entities",
+    "Lending",
+    "Residential mortgage borrowers",
+    "Retail traders",
+    "Professionals",
+    "Transport operators",
     "Agriculture sector",
-    "Services sector",
-    "corporate lending",
-    "SME lending"
+    "Consumer durables"
    ],
    "brands_or_certifications": [
     "RBI registered NBFC-ICC",
     "Corporate Agent License from IRDAI",
     "BBB- (Stable) credit rating from India Ratings & Research",
-    "RBI Registration No. 13.01268 (NBFC-ND-ICC)",
-    "Listed on BSE (w.e.f. June 14, 2024)",
+    "RBI Registration No. 13.01268",
+    "Base Layer NBFC-ND-ICC",
     "Registered under section 45-IA of the Reserve Bank of India Act 1934 as NBFC - Investment & Credit Company (Non-Deposit)",
-    "RBI registered NBFC (Non-Systemically Important Non-Deposit taking)",
-    "Credit rating: BBB- stable from India Ratings and Research Pvt Ltd for bank lines and NCDs"
+    "Purple Finance Employee Stock Option Schemes, 2022"
    ],
    "competitors_named": [
     "Banks",
     "NBFCs",
     "Fintechs",
     "Digital lenders"
-   ],
-   "plants": [
-    {
-     "location": "None",
-     "capacity": "No plant locations."
-    }
    ]
   },
   "outlook": [
@@ -219,22 +225,30 @@
    },
    {
     "statement": "The Company intends to further strengthen its position as a new-age digital NBFC focused on secured MSME lending across India, leveraging technology, scalable operating infrastructure, and customer-centric product offerings to simplify mortgage lending and provide efficient, transparent, and timely funding solutions.",
-    "period": "Ongoing / Future"
+    "period": "Future"
    },
    {
-    "statement": "Strategic investments in branch expansion, technology, and talent are expected to continue driving growth in business volumes and pave the way toward sustained profitability in the coming periods.",
-    "period": "Coming periods"
-   },
-   {
-    "statement": "MSME credit gap in India estimated at approximately INR 20\u201325 trillion, creating significant long-term growth opportunities for specialized NBFCs.",
+    "statement": "MSME lending segment continues to represent one of the largest underpenetrated opportunities within the Indian financial services sector, with MSME credit gap estimated at approximately INR 20\u201325 trillion.",
     "period": "Long-term"
+   },
+   {
+    "statement": "Global growth projected at 3.3% in 2026 and 3.2% in 2027; India real GDP growth hit 7.4% for FY26, RBI projects 6.9% for FY27.",
+    "period": "FY26-FY27"
+   },
+   {
+    "statement": "NBFC sector credit growth projected to ease to 13\u201315% for FY25 and FY26; unsecured loan growth decelerated to 15\u201318%; secured asset classes gaining market share.",
+    "period": "FY25-FY26"
    },
    {
     "statement": "As the Company progresses toward profitability on the back of growing AUM, improving operating margins, and disciplined cost management, Return on Networth is expected to trend positively in subsequent periods.",
     "period": "subsequent periods"
    },
    {
-    "statement": "The Company is in its early growth phase and has just achieved quarter on quarter profitability. Investments in technology, talent, and customer acquisition are yielding results in stronger borrower retention, improved portfolio quality, and greater operational scalability. The Company hopes to increase revenue and profits in the next 3-4 years.",
+    "statement": "The establishment of these branches forms part of the Company's business expansion strategy aimed at strengthening its geographical reach, enhancing customer accessibility and extending its financial services network in the region.",
+    "period": "ongoing"
+   },
+   {
+    "statement": "Barring unforeseen circumstances, the Company hopes to increase the revenue and profits in next 3-4 years.",
     "period": "next 3-4 years"
    }
   ],
@@ -245,56 +259,52 @@
     "timeline": "In process"
    },
    {
-    "item": "Implementation of AI-enabled process documentation and recording systems",
-    "amount_cr": null,
-    "timeline": "Ongoing"
-   },
-   {
-    "item": "Proprietary in-house Loan Origination System (LOS) development and implementation",
+    "item": "Developing and implementing a proprietary and cutting-edge in-house loan origination system (LOS)",
     "amount_cr": null,
     "timeline": "In process"
    },
    {
-    "item": "Branch expansion (from 32 to 46 branches in FY26)",
-    "amount_cr": null,
-    "timeline": "FY 2025-26"
-   },
-   {
-    "item": "Technology infrastructure and digital capabilities",
+    "item": "Branch expansion",
     "amount_cr": null,
     "timeline": "Ongoing"
    },
    {
+    "item": "Technology and talent investment",
+    "amount_cr": null,
+    "timeline": "Ongoing"
+   },
+   {
+    "item": "Opening of 9 new branches across 7 states in India",
+    "amount_cr": null,
+    "timeline": "during the audit period"
+   },
+   {
     "item": "Software development (LOS)",
     "amount_cr": 0.425,
-    "timeline": "CWIP as at 31 March 2026"
+    "timeline": "As at 31st March 2026"
    }
   ],
   "risks": [
    "Credit Risk: Potential default or failure of borrowers to meet financial obligations",
-   "Liquidity and Interest Rate Risk: Maturity mismatch between lending and funding sources; re-pricing risk on short-tenure funds",
-   "Regulatory Risk: Stringent regulations by RBI and other authorities; changes in regulatory environment",
-   "Macro-economic Risk: Unfavorable economic environments, political instability, changes in government policies",
-   "Operational Risk: Human error, internal controls, processes, technology, infrastructure, and external influences",
-   "Market Risk: Limited exposure as Company does not invest in market instruments",
-   "Access to capital and funding (short and long term)",
-   "Managing asset-liability mismatches",
-   "Maintaining asset quality while managing growth",
-   "Credit Risk and Portfolio Quality: Borrower defaults, economic slowdown, or stress within the MSME sector",
-   "Operational and Technology Risk: Process gaps, system failures, fraud, cyber threats, human errors",
-   "Asset Quality and Collection Efficiency: Deterioration in borrower repayment capacity or collateral values",
-   "Funding, Liquidity and Capital Adequacy: Changes in liquidity conditions, borrowing costs, or funding availability",
-   "Interest Rate Risk: Movements in interest rates affecting borrowing costs, net interest margins, and customer repayment behavior",
-   "Fraud, Cybersecurity and Information Risk: Fraud, cybersecurity threats, data breaches, unauthorized transactions",
-   "Regulatory and Compliance Risk: Changes in RBI regulatory requirements on governance, provisioning, capital adequacy, digital lending, compliance standards",
-   "Macroeconomic and Competitive Environment: Economic growth, inflation, interest rates, business sentiment; increasing competition from banks, NBFCs, fintechs, digital lenders",
-   "Limited Funding Diversification: Dependence on wholesale credit markets, no access to low-cost retail deposits",
-   "Margin Sensitivity: Rising customer acquisition costs, technology investments, funding cost sensitivities pressuring net interest margins",
-   "Early Stage of Business Maturity: Commenced operations October 2022; smaller scale vs established peers",
-   "Intensifying Competition: Aggressive pricing, rising acquisition costs, competitive pressure on yields and spreads",
-   "Evolving Credit Quality Pressures in Select Retail Segments: Stress in unsecured lending (microfinance, small-ticket personal loans) indirectly impacting borrower sentiment and liquidity",
-   "Regulatory and Compliance Intensification: Enhanced governance standards, tighter compliance frameworks, increased supervisory oversight increasing operational costs",
-   "Global Macroeconomic and Geopolitical Uncertainties: West Asia conflict, Red Sea shipping disruptions, US-China trade fragmentation, Russia-Ukraine conflict impacting energy prices, supply chains, inflation, interest rates, capital flows, and MSME borrower repayment capacity",
+   "Liquidity and Interest Rate Risk: Maturity mismatch between lending and funding sources, re-pricing risk of short-term funds",
+   "Regulatory Risk: Stringent regulations by RBI and other authorities, changes in regulatory environment",
+   "Macro-economic Risk: Slowdown in Indian economy, political instability, policy changes",
+   "Operational Risk: Human error, internal controls, processes, technology, infrastructure failures",
+   "Credit Risk and Portfolio Quality",
+   "Operational and Technology Risk",
+   "Asset Quality and Collection Efficiency",
+   "Funding, Liquidity and Capital Adequacy",
+   "Interest Rate Risk",
+   "Fraud, Cybersecurity and Information Risk",
+   "Regulatory and Compliance Risk",
+   "Macroeconomic and Competitive Environment",
+   "Limited Funding Diversification",
+   "Margin Sensitivity in a Competitive Lending Environment",
+   "Stage of Business Maturity and Scale",
+   "Intensifying Competition",
+   "Evolving Credit Quality Pressures in Select Retail Segments",
+   "Regulatory and Compliance Intensification",
+   "Global Macroeconomic and Geopolitical Uncertainties",
    "changes in economic conditions",
    "government regulations",
    "taxation policies",
@@ -302,45 +312,48 @@
    "market dynamics",
    "competitive intensity",
    "geopolitical developments",
-   "other incidental factors beyond the Company's control",
-   "Foreign exchange risk and hedging activities form part of financial statements.",
-   "Company does not deal in any commodity and hence not directly exposed to commodity price risk.",
+   "Foreign exchange risk and hedging activities form part of financial statements",
+   "Company does not deal in any commodity and hence is not directly exposed to any commodity price risk",
    "Company incurred loss of Rs. 644.10 Lakhs during the financial year",
    "Negative cash flow from operating activities",
    "Increase in borrowings and debt securities requiring continuous compliance with Companies Act, SEBI Regulations and RBI directions applicable to NBFCs",
-   "NBFC regulatory compliance requirements under various RBI directions/prudential norms",
-   "Related party transactions during the year requiring compliance with approval and disclosure requirements",
-   "Cash losses incurred: Rs. 679.53 Lakhs in FY2026 and Rs. 1,875.70 Lakhs in FY2025",
-   "Four instances of fraud involving loans extended to customers aggregating to \u20b919.39 lakhs reported during the year",
-   "Loans overdue for more than ninety days as at March 31, 2026: Rs. 67.97 Lakhs",
+   "NBFC regulatory compliance requirements",
+   "Related party transactions during the year",
+   "Cash losses incurred in financial year (Rs. 679.53 Lacs) and immediately preceding financial year (Rs. 1,875.70 Lacs)",
+   "Four instances of fraud involving loans extended to customers aggregating to \u20b919.39 lakhs noticed/reported during the year",
+   "Loans overdue for more than ninety days as at March 31, 2026 amounting to Rs. 67.97 Lakhs",
    "Credit risk on loan portfolio",
    "Significant increase in credit risk since origination",
-   "Limited and relatively small loan portfolio with absence of adequate internal data for reliable PD and LGD computation",
-   "Macro-economic developments affecting operations and ECL model",
-   "Impairment of non-financial assets including goodwill",
-   "Foreign currency exchange rate fluctuations",
+   "Limited and relatively small loan portfolio with absence of adequate internal data for reliable PD/LGD computation",
+   "Dependence on RBI IRAC norms for provisioning due to data limitations",
+   "Impairment risk on PPE, intangible assets and goodwill",
+   "Foreign currency exchange risk on monetary assets and liabilities",
    "Contingent liabilities that may materialise",
-   "Business model assessment for financial assets classification",
-   "Defined benefit obligation sensitivity to actuarial assumptions (discount rate, salary increases, mortality)",
-   "Fair value measurement judgment for financial instruments (liquidity risk, credit risk, volatility)",
-   "Impairment of loans portfolio estimation (future cash flows, collateral values, credit risk)",
+   "Business model assessment for financial assets",
+   "Defined benefit obligation sensitivity to actuarial assumptions",
+   "Fair value measurement judgment for financial instruments",
+   "Impairment of loans portfolio estimation",
    "Provisions and litigation timing and quantification",
-   "Effective Interest Rate (EIR) method estimation of instrument behaviour and life-cycle",
-   "Lease term determination and incremental borrowing rate estimation",
-   "Income tax and deferred tax asset recoverability judgments",
-   "Performance based variable payments to Executive Chairman linked to share price milestones (Net Worth Rs 800 Crs, Advances Rs 2500 Crs, PBT Rs 100 Crs) with maximum installment of Rs 10 Crore per year",
-   "Writ petition filed by Canopy Finance Limited (merged with Purple Finance) against tax authorities for Assessment Year 2016-17 involving disputed amount of INR 29.15 Lakhs, stay order issued by High Court",
-   "Fraud accounts identified during year: 4 accounts involving Rs 18.99 lakhs, fully provided for, complaints filed with law enforcement agencies",
+   "Effective Interest Rate (EIR) method estimation",
+   "Right-of-Use Assets and Lease Liability determination",
+   "Income taxes and deferred tax assets judgment",
+   "Credit risk from failure of borrower or counter party to honour financial or contractual obligations",
+   "Liquidity risk involving inability to fund growth in assets, manage unplanned changes in funding sources and meet obligations when required",
+   "Market risk from changes in market prices and rates including interest rate risk and property rate risk",
+   "Interest rate risk from changes in interest rates affecting future cash flows of financial instruments",
+   "Performance based variable payments to Executive Chairman linked to share price and milestones (Net Worth Rs. 800 Crs, Advances Rs. 2500 Crs, PBT Rs. 100 Crs)",
+   "Writ petition filed by Canopy Finance Limited (merged with Purple Finance Limited) against tax authorities for Assessment Year 2016-17 involving disputed amount of INR 29.15 Lakhs",
+   "Fraud accounts identified during the year amounting to \u20b918.99 lakhs (4 accounts)",
    "Unhedged foreign currency exposure: Nil",
-   "Liquidity Coverage Ratio (LCR) not applicable as company does not meet criteria (asset size below Rs 5,000 crore)",
-   "absence or inadequacy of profits",
-   "early growth phase with current losses"
+   "Liquidity Coverage Ratio not applicable as company does not meet criteria (asset size below \u20b95,000 crore)",
+   "Company is in early growth phase and currently making loss",
+   "Remuneration payable to directors may exceed limits specified in Schedule V due to absence or inadequacy of profits"
   ],
   "borrowings": [
    {
     "lender_or_type": "Debt fundraising tie-ups",
     "amount_cr": 151,
-    "note": "Established debt fundraising tie-ups worth \u20b9151 crore"
+    "note": "Strengthening liquidity and lending capabilities"
    },
    {
     "lender_or_type": "Primary Bankers",
@@ -348,44 +361,44 @@
     "note": "IDFC First Bank Limited"
    },
    {
-    "lender_or_type": "Subordinated, Unsecured, Rated, Listed, Redeemable, Transferable, INR Denominated Non-Convertible Debentures",
-    "amount_cr": 5,
-    "note": "Issued and allotted 500 debentures having face value of INR 1,00,000 each on April 06, 2026"
-   },
-   {
-    "lender_or_type": "Senior, Secured, Rated, Listed, Redeemable, Transferrable, INR Denominated Non Convertible Debentures",
-    "amount_cr": 20,
-    "note": "Issued and allotted 20,000 debentures having face value of INR 10,000 each on April 28, 2026"
-   },
-   {
-    "lender_or_type": "Banks, financial institutions, and capital markets (wholesale borrowings)",
+    "lender_or_type": "Banks, financial institutions, and capital markets",
     "amount_cr": null,
-    "note": "No access to low-cost retail deposits; dependent on diversified lender relationships; finance costs increased from \u20b95.73 crore to \u20b912.17 crore in FY26"
+    "note": "Company does not have access to low-cost retail deposits; dependent on wholesale credit markets"
    },
    {
-    "lender_or_type": "NCD issuances",
-    "amount_cr": null,
-    "note": "Part of equity base strengthening during FY26"
-   },
-   {
-    "lender_or_type": "Senior, Secured, Rated, Listed, Redeemable, Transferable, INR Denominated Non-Convertible Debentures",
+    "lender_or_type": "Senior, Secured, Rated, Listed, Redeemable, INR Denominated, Transferable Non Convertible Debentures",
     "amount_cr": 25,
-    "note": "Allotted to Fourdegreewater Capital Private Limited (Rs. 10 crore) and Ambium Finserve Limited (Rs. 15 crore) on private placement basis, listed on BSE w.e.f. January 13, 2026"
+    "note": "25,000 NCDs of face value Rs 10,000 each listed on BSE on January 13, 2026"
    },
    {
-    "lender_or_type": "Subordinated, Unsecured, Unrated, Unlisted, Redeemable, Transferable, INR Denominated Non-Convertible Debentures",
+    "lender_or_type": "Subordinated, Unsecured, Unrated, Unlisted, Redeemable Non-Convertible Debentures",
     "amount_cr": 5,
-    "note": "Allotted to Mr. Anil Prithviraj Kumar on private placement basis, listed on BSE w.e.f. April 08, 2026"
+    "note": "500 NCDs of face value Rs 1,00,000 each"
    },
    {
-    "lender_or_type": "Subordinated, Unsecured, Rated, Listed, Redeemable, Transferable, INR Denominated Non-Convertible Debentures",
+    "lender_or_type": "Fourdegreewater Capital Private Limited",
+    "amount_cr": 10,
+    "note": "10,000 Senior, Secured, Rated, Listed, Redeemable, Transferable, INR Denominated NCDs of face value Rs. 10,000 each"
+   },
+   {
+    "lender_or_type": "Ambium Finserve Limited",
+    "amount_cr": 15,
+    "note": "15,000 Senior, Secured, Rated, Listed, Redeemable, Transferable, INR Denominated NCDs of face value Rs. 10,000 each"
+   },
+   {
+    "lender_or_type": "Mr. Anil Prithviraj Kumar",
     "amount_cr": 5,
-    "note": "Allotted to Mr. Sanjeev Prithviraj Kumar on April 06, 2026 (subsequent to financial year close)"
+    "note": "500 Subordinated, Unsecured, Unrated, Unlisted, Redeemable, Transferable, INR Denominated NCDs of face value Rs. 1,00,000 each"
    },
    {
-    "lender_or_type": "Senior, Secured, Rated, Listed, Redeemable, Transferable, INR Denominated Non-Convertible Debentures",
+    "lender_or_type": "Mr. Sanjeev Prithviraj Kumar",
+    "amount_cr": 5,
+    "note": "500 Subordinated, Unsecured, Rated, Listed, Redeemable, Transferable, INR Denominated NCDs of face value Rs. 1,00,000 each (allotted April 06, 2026)"
+   },
+   {
+    "lender_or_type": "Not specified",
     "amount_cr": 20,
-    "note": "Allotted on April 28, 2026 (subsequent to financial year close)"
+    "note": "20,000 Senior, Secured, Rated, Listed, Redeemable, Transferable, INR Denominated NCDs of face value Rs. 10,000 each (allotted April 28, 2026)"
    },
    {
     "lender_or_type": "Debt Securities",
@@ -403,49 +416,44 @@
     "note": "As at 31st March 2026"
    },
    {
-    "lender_or_type": "Banks/Financial Institutions (working capital limits)",
+    "lender_or_type": "Working capital limits from banks/financial institutions",
     "amount_cr": null,
     "note": "Sanctioned working capital limits in excess of five crore rupees on the basis of security of net current assets"
    },
    {
-    "lender_or_type": "Debt securities and borrowings",
-    "amount_cr": null,
-    "note": "Measured at amortised cost using Effective Interest Rate (EIR) method"
-   },
-   {
     "lender_or_type": "Lease liabilities",
     "amount_cr": null,
-    "note": "Recognised for lease arrangements (mainly land and buildings for offices) except short-term and low-value leases; measured at present value of lease payments discounted using incremental borrowing rate"
+    "note": "Recognised for lease arrangements (mainly land and buildings for offices) at present value of lease payments discounted using incremental borrowing rate; exemptions applied for short-term and low-value leases"
+   },
+   {
+    "lender_or_type": "Bank overdrafts",
+    "amount_cr": null,
+    "note": "Shown within borrowings in current liabilities"
    },
    {
     "lender_or_type": "12.25% Listed, Rated, Secured, Transferable, Redeemable Non-Convertible Debentures (Privately Placed)",
     "amount_cr": 25.1594,
-    "note": "Secured by first pari passu charge on book debts/loan receivables with 1.1x security cover; tenure 4-24 months; principal repayable yearly in 3 installments by face value reduction"
+    "note": "Secured by first charge on pari passu basis over book debts and loan receivables with security cover of 1.1x; tenure 4-24 months; principal repayable yearly in 3 installments by reduction in face value"
    },
    {
-    "lender_or_type": "12% Redeemable Non-Convertible Debentures (Privately placed, Unsecured)",
+    "lender_or_type": "12% Redeemable Non-Convertible Debentures (Privately placed)",
     "amount_cr": 5.0,
-    "note": "500 debentures of Rs 1,00,000 each; tenure 66 months; due 01 April 2029"
+    "note": "Unsecured; tenure 66 months; due 01 April 2029"
    },
    {
-    "lender_or_type": "12.5% Redeemable Non-Convertible Debentures (Privately placed, Unsecured)",
+    "lender_or_type": "12.5% Redeemable Non-Convertible Debentures (Privately placed)",
     "amount_cr": 5.0,
-    "note": "500 debentures of Rs 1,00,000 each; tenure 61 months; due 06 February 2031"
+    "note": "Unsecured; tenure 61 months; due 06 February 2031"
    },
    {
-    "lender_or_type": "Term loans from others (Secured)",
+    "lender_or_type": "Term loan from other than related parties (Secured)",
     "amount_cr": 58.6934,
-    "note": "Secured by first pari passu charge on receivables from loan portfolios with 1.1x cover; tenures 1-26 months; rates 13.00%-14.00%"
+    "note": "Secured by first charge on pari passu basis over receivables from loan portfolios with security cover of 1.1x"
    },
    {
-    "lender_or_type": "Term loan from Bank (Secured)",
-    "amount_cr": 23.2553,
-    "note": "Secured; tenures 15 months (13.75%) and 70 months (11.95%)"
-   },
-   {
-    "lender_or_type": "Term loan from Bank (Unsecured)",
+    "lender_or_type": "Term loan from bank (Unsecured)",
     "amount_cr": 10.0,
-    "note": "Moratorium of 6 years followed by 12 monthly installments; rate 14.35%"
+    "note": "Moratorium of 6 years followed by 12 monthly instalments; rate 14.35%"
    },
    {
     "lender_or_type": "ICD from others (Unsecured)",
@@ -455,115 +463,134 @@
    {
     "lender_or_type": "Overdraft (Secured)",
     "amount_cr": 1.226,
-    "note": "Secured by receivables"
+    "note": "Secured by first charge on pari passu basis over receivables from loan portfolios with security cover of 1.1x"
+   },
+   {
+    "lender_or_type": "Debt securities",
+    "amount_cr": 3515.94,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Borrowings (other than debt securities)",
+    "amount_cr": 7117.23,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Lease liabilities",
+    "amount_cr": 239.39,
+    "note": "As at March 31, 2026"
    },
    {
     "lender_or_type": "Debt Securities",
     "amount_cr": 35.16,
-    "note": "As at 31 March 2026: Secured Rs 2,515.94 lakhs, Unsecured Rs 1,000.00 lakhs"
+    "note": "As at 31st March 2026: Secured 25.16 Cr, Unsecured 10.00 Cr"
    },
    {
     "lender_or_type": "Borrowings (Term Loans)",
-    "amount_cr": 68.95,
-    "note": "As at 31 March 2026"
+    "amount_cr": 71.17,
+    "note": "As at 31st March 2026"
    },
    {
     "lender_or_type": "Inter-corporate loans and borrowing",
     "amount_cr": 1.0,
-    "note": "As at 31 March 2026"
+    "note": "As at 31st March 2026"
    },
    {
     "lender_or_type": "Overdraft",
     "amount_cr": 1.23,
-    "note": "As at 31 March 2026"
+    "note": "As at 31st March 2026"
    },
    {
     "lender_or_type": "Lease liabilities",
     "amount_cr": 2.39,
-    "note": "As at 31 March 2026"
+    "note": "As at 31st March 2026"
    },
    {
-    "lender_or_type": "Board authorized borrowing limit (Section 180(1)(c))",
+    "lender_or_type": "Banks and financial institutions",
+    "amount_cr": null,
+    "note": "Borrowed funds on basis of security of current assets, quarterly returns filed and in agreement with books"
+   },
+   {
+    "lender_or_type": "Board authorized borrowing limit (banks, financial institutions, bodies corporate, etc.)",
     "amount_cr": 750,
-    "note": "Aggregate outstanding borrowings not to exceed INR 750 crore, excluding temporary loans from bankers in ordinary course of business"
+    "note": "Aggregate outstanding borrowing limit approved under Section 180(1)(c) of the Companies Act, 2013"
    },
    {
-    "lender_or_type": "Non-Convertible Debentures (Private Placement)",
+    "lender_or_type": "Non-Convertible Debentures (NCDs) on private placement basis",
     "amount_cr": 350,
-    "note": "Aggregate amount of NCDs not to exceed INR 350 crore during one year from date of resolution"
+    "note": "Aggregate limit for NCD issuance approved for one year from date of resolution, within overall borrowing limit"
    },
    {
     "lender_or_type": "Banks and/or Financial Institutions and/or any other lending institutions and/or Bodies Corporate and/or such other persons/individuals",
     "amount_cr": 750,
-    "note": "Proposed maximum borrowing limit; includes cash credit, advance, deposits, loans, bill discounting, issue of debentures, commercial papers, long or short term loans, syndicated loans in rupees and/or foreign currencies"
+    "note": "Maximum borrowing limit proposed to be increased to INR 750 crore under Section 180(1)(c); borrowings to be secured by mortgage, hypothecation, pledge and/or charge on movable and/or immovable properties"
    },
    {
     "lender_or_type": "Non-Convertible Debentures (private placement)",
     "amount_cr": 350,
-    "note": "Secured/unsecured, rated/unrated, listed/unlisted, redeemable/irredeemable NCDs to be issued in one or more tranches"
+    "note": "Proposal to raise up to INR 350 crore by issue of secured/unsecured/rated/unrated/listed/unlisted/redeemable/irredeemable NCDs on private placement basis in one or more tranches"
    }
   ],
   "auditor": {
    "name": "Jogin Raval & Associates",
    "opinion": "unmodified",
    "qualifications_or_emphasis": [
+    "The Auditor report is self-explanatory and there is no observation, qualification or adverse remarks or disclaimer made by the Auditor in their report.",
     "Company incurred loss of Rs. 644.10 Lakhs during the financial year",
     "Negative cash flow from operating activities",
     "Increase in borrowings and debt securities",
     "NBFC regulatory compliance requirements",
     "Related party transactions during the year",
-    "No material discrepancies noticed on physical verification of PPE",
-    "No proceedings for benami property",
-    "No default in repayment of loans or borrowings",
-    "Not declared as willful defaulter",
-    "Term loans applied for intended purposes",
-    "No funds raised on short term basis used for long-term purposes",
-    "No funds taken to meet obligations of subsidiaries/associates/JVs",
-    "No loans raised on pledge of securities of subsidiaries/JVs/associates",
-    "Preferential allotment complied with Sections 42 and 62; funds utilized for intended purpose",
-    "Four instances of fraud involving loans to customers aggregating \u20b919.39 lakhs noticed/reported",
-    "No report filed under Section 143(12) in Form ADT-4",
-    "No whistle blower complaints received",
-    "Related party transactions in compliance with Sections 177 and 188",
-    "Adequate internal audit system commensurate with size and nature of business",
-    "No non-cash transactions with directors or connected persons",
-    "Registered under Section 45-IA of RBI Act 1934 as Investment & Credit Company (Non-Deposit) with valid COR",
-    "Not a Core Investment Company; no CIC in the Group",
-    "Cash losses incurred in current and preceding financial year",
-    "No resignation of statutory auditors",
-    "No material uncertainty on going concern basis for one year from balance sheet date",
-    "Section 135 (CSR) not applicable",
-    "Audit trail facility operational; no tampering observed; audit feature cannot be disabled; audit trail preserved per statutory requirements"
+    "No proceedings initiated or pending for benami property under Benami Transactions (Prohibition) Act, 1988",
+    "No default in repayment of loans or borrowings or payment of interest to any lender",
+    "Company not declared as willful defaulter by any bank or financial institution",
+    "No fraud by the Company noticed during the financial year; however, four instances of fraud involving the Company were noticed/reported during the year, pertaining to loans extended to customers, aggregating to \u20b919.39 lakhs",
+    "No report under sub-section (12) of section 143 filed in Form ADT-4",
+    "No whistle blower complaint received during the year",
+    "Company has incurred cash losses of Rs. 679.53 Lacs in the financial year and Rs. 1,875.70 Lacs in the immediately preceding financial year",
+    "No material uncertainty exists as on the date of the audit report indicating that company is not capable of meeting its liabilities within one year from balance sheet date"
    ]
   },
   "governance": {
    "director_changes": [
-    "Mr. Rajan Chandrakant Bhat (DIN: 02467868) was appointed as Independent Director with effect from [date not fully stated]",
+    "Mr. Rajan Chandrakant Bhat (DIN: 02467868) was appointed as Independent Director",
     "Mr. Sabyasachi Rath (DIN: 07899850) was appointed as the Executive Director of the Company with effect from July 21, 2025.",
     "Mr. Sandeep Jindal (DIN: 00402046) was appointed as the Non Executive Director of the Company with effect from November 17, 2025.",
     "Mr. Rajeev Deoras (DIN: 02879519) resigned from the post of the Executive Director with effect from November 17, 2025 and was re-designated as the President of the Company.",
     "Mrs. Minal Amitabh Chaturvedi, Non-Executive Director retires by rotation and being eligible has offered herself for re-appointment.",
     "Mr. Rajan Chandrakant Bhat (DIN: 02467868) was appointed as an Independent Director of the Company w.e.f. April 09, 2026.",
     "Mr. Sandeep Jindal (DIN: 00402046) was appointed as the Non-Executive Director of the Company with effect from November 17, 2025.",
-    "Mr. Sabyasachi Rath (DIN: 07899850) appointed as Executive Director designated as Executive Director and Chief Executive Officer of the Company w.e.f. July 21, 2025 (approval via postal ballot August 20, 2025).",
-    "Mr. Rajan Chandrakant Bhat (DIN: 02467868) appointed as Independent Director w.e.f. April 09, 2025 (approval via AGM June 12, 2025).",
-    "Mr. Sandeep Jindal (DIN: 00402046) appointed as Director w.e.f. November 17, 2025.",
+    "Mr. Sabyasachi Rath re-designated from Chief Business Officer to Deputy Chief Executive Officer w.e.f. April 21, 2026",
+    "Lalit Semwal appointed as Head- Collection w.e.f. April 21, 2026",
     "Mr. Rajan Bhat (DIN: 02467868) appointed as Additional Director (Independent) w.e.f. April 09, 2025, approved by members at AGM on June 12, 2025 for 3 years",
-    "Mr. Sabyasachi Rath (DIN: 07899850) appointed as Executive Director and CEO for 3 years from July 21, 2025 to July 20, 2028 via Postal Ballot approved August 21, 2025",
-    "Mr. Sandeep Jindal (DIN: 00402046) appointed as Additional Director (Non-Executive, Non-Independent) w.e.f. November 17, 2025, approved by members via Postal Ballot on January 02, 2026 for 3 years",
-    "Mr. Rajeev Deoras (DIN: 02879519) resigned as Executive Director and KMP w.e.f. November 17, 2025, re-designated as President (senior management, non-Board capacity)",
+    "Mr. Sabyasachi Rath (DIN: 07899850) appointed as Executive Director and CEO for 3 years from July 21, 2025 to July 20, 2028, approved via Postal Ballot on August 21, 2025",
+    "Mr. Sandeep Jindal (DIN: 00402046) appointed as Additional Director (Non-Executive, Non-Independent) w.e.f. November 17, 2025, approved via Postal Ballot on January 02, 2026 for 3 years",
+    "Mr. Rajeev Deoras (DIN: 02879519) resigned as Executive Director w.e.f. November 17, 2025, re-designated as President (senior management, non-Board capacity)",
+    "Mr. Rajan Bhat appointed as Director w.e.f 09.04.2025",
+    "Mr. Sandeep Jindal appointed as Director w.e.f 17.11.2025",
+    "Mr. Souvik Dasgupta reclassified from Promoter Group to Public w.e.f. October 25, 2025",
+    "Ms. Mrinalini Sahai LWD 15th June, 2025 and reclassified from Promoter Group to Public w.e.f. July 18, 2025",
+    "Mr. Anil Kumar reclassified from Promoter Group to Public w.e.f. October 25, 2025",
+    "Mr. Sabyasachi Rath appointed as Director & Chief Executive Officer w.e.f 21.07.2025",
+    "Mrs. Sonal Vira LWD 15th July, 2025 and reclassified from Promoter Group to Public w.e.f. October 25, 2025",
+    "Mrs. Mehek Anil Kumar reclassified from Promoter Group to Public w.e.f. October 25, 2025",
+    "Mrs. Kajal Sanjeev Kumar reclassified from Promoter Group to Public w.e.f. October 25, 2025",
+    "Mr. Sanjeev Kumar reclassified from Promoter Group to Public w.e.f. October 25, 2025",
+    "Mr. Yatish Ramakant Wadhivkar reclassified from Promoter Group to Public w.e.f. July 22, 2025",
+    "Mr. Ramesh Kumar Shukla reclassified from Promoter Group to Public w.e.f. July 22, 2025",
+    "M/s M K Investment Consultancy Pvt. Ltd. reclassified from Promoter Group to Public w.e.f. October 25, 2025",
     "Mrs. Minal Amitabh Chaturvedi (DIN: 05315800) retires by rotation and offers herself for re-appointment",
     "Mr. Sriram Kalyanaraman (DIN: 09773647) proposed to be appointed as Independent Director for 3 years from June 26, 2026 to June 25, 2029",
     "Ms. Sumeet Sandhu (DIN: 10119062) proposed for re-appointment as Independent Director",
-    "Re-appointment of Ms. Sumeet Sandhu (DIN: 10119062) as Independent Director for 3 years from June 28, 2026 to June 27, 2029",
+    "Re-appointment of Ms. Sumeet Sandhu (DIN: 10119062) as Independent Director for a term of 3 years from June 28, 2026 to June 27, 2029",
     "Appointment of Mr. Sriram Kalyanaraman as Non-Executive Independent Director w.e.f. June 26, 2026 for 3 years",
     "Re-appointment of Ms. Sumeet Sandhu as Non-Executive Independent Director w.e.f. June 28, 2026 for 3 years",
-    "Extension of remuneration for Mr. Amitabh Chaturvedi (Founder/Promoter/Executive Chairman) w.e.f. October 1, 2026",
-    "Extension of remuneration for Mr. Sabyasachi Rath (Co-founder/Executive Director & CEO) w.e.f. October 1, 2026"
+    "Remuneration increase for Mr. Amitabh Chaturvedi (Founder/Promoter) from Rs 2.60 crore to Rs 2.90 crore p.a. deferred to April 1, 2026, further extension approved w.e.f. October 1, 2026",
+    "Remuneration increase for Mr. Sabyasachi Rath (Co-founder/CEO) from Rs 95 lakh to Rs 1.10 crore p.a. deferred to April 1, 2026, further extension approved w.e.f. October 1, 2026 along with perquisites up to INR 1,57,500 per month under Staff Housing Rental Scheme"
    ],
    "top_shareholders": [
     {
-     "name": "Promoters (Individual + Bodies Corporate)",
+     "name": "Promoters (Indian Individuals and Bodies Corporate)",
      "pct": 24.46
     },
     {
@@ -601,14 +628,10 @@
     {
      "name": "Ranjana Pathak",
      "pct": 6.11
-    },
-    {
-     "name": "Mrs. Minal Amitabh Chaturvedi",
-     "pct": 1.85
     }
    ],
-   "promoter_holding_pct": 24.46,
-   "auditor_change": "No resignation of statutory auditors during the year"
+   "auditor_change": "No resignation of the statutory auditors during the year",
+   "promoter_holding_pct": 21.76
   },
   "people": {
    "employees": 462,
@@ -703,7 +726,7 @@
     },
     {
      "name": "Mr. Rajan Chandrakant Bhat",
-     "role": "Non-Executive Independent Director (appointed w.e.f. April 09, 2026)"
+     "role": "Non-Executive Independent Director"
     },
     {
      "name": "Amitabh Chaturvedi",
@@ -758,24 +781,72 @@
      "role": "Company Secretary (Membership No. A68260)"
     },
     {
+     "name": "Mr. Amitabh Chaturvedi",
+     "role": "Director"
+    },
+    {
+     "name": "Mr. Rajeev Deoras",
+     "role": "Promoter Group"
+    },
+    {
+     "name": "Mrs. Minal Chaturvedi",
+     "role": "Director"
+    },
+    {
+     "name": "Mr. Ajay Kumar Pandey",
+     "role": "Director"
+    },
+    {
+     "name": "Ms. Sumeet Sandhu",
+     "role": "Director"
+    },
+    {
+     "name": "Mr. Amit Sonawala",
+     "role": "Director"
+    },
+    {
+     "name": "Mr. Rajan Bhat",
+     "role": "Director (w.e.f 09.04.2025)"
+    },
+    {
+     "name": "Mr. Sandeep Jindal",
+     "role": "Director (w.e.f 17.11.2025)"
+    },
+    {
+     "name": "Mr. Sabyasachi Rath",
+     "role": "Director & Chief Executive Officer (w.e.f 21.07.2025)"
+    },
+    {
+     "name": "Mrs. Meghana Lale",
+     "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Ms. Ruchi Nishar",
+     "role": "Company Secretary"
+    },
+    {
      "name": "Amitabh Chaturvedi",
-     "role": "Executive Chairman and Executive Director (DIN: 00057441)"
+     "role": "Executive Chairman and Executive Director"
     },
     {
      "name": "Sabyasachi Rath",
-     "role": "Executive Director and Chief Executive Officer (DIN: 07899850)"
+     "role": "Executive Director and Chief Executive Officer"
     },
     {
-     "name": "Minal Amitabh Chaturvedi",
-     "role": "Director (DIN: 05315800)"
+     "name": "Ruchi Nishar",
+     "role": "Company Secretary"
     },
     {
-     "name": "Sriram Kalyanaraman",
-     "role": "Proposed Independent Director (DIN: 09773647)"
+     "name": "Mrs. Minal Amitabh Chaturvedi",
+     "role": "Director (retiring by rotation)"
     },
     {
-     "name": "Sumeet Sandhu",
-     "role": "Independent Director (DIN: 10119062)"
+     "name": "Mr. Sriram Kalyanaraman",
+     "role": "Proposed Independent Director"
+    },
+    {
+     "name": "Ms. Sumeet Sandhu",
+     "role": "Independent Director (proposed re-appointment)"
     },
     {
      "name": "Mr. Amitabh Chaturvedi",
@@ -783,75 +854,89 @@
     },
     {
      "name": "Mr. Sabyasachi Rath",
-     "role": "Co-founder, Executive Director & Chief Executive Officer (CEO)"
+     "role": "Co-founder, Executive Director and Chief Executive Officer (CEO)"
     },
     {
      "name": "Mr. Sriram Kalyanaraman",
-     "role": "Non-Executive Independent Director (proposed)"
+     "role": "Non-Executive Independent Director (proposed appointment w.e.f. June 26, 2026)"
+    },
+    {
+     "name": "Ms. Sumeet Sandhu",
+     "role": "Non-Executive Independent Director (proposed re-appointment w.e.f. June 28, 2026)"
     }
    ]
   },
   "other_notable": [
    "AUM of \u20b9249.01 crore as on March 31, 2026",
    "Cumulative disbursements of \u20b9262.10 crore from inception",
-   "4,200+ customers served, impacting 11,000+ lives",
    "46 branches across 7 states",
-   "450+ employees (462 as on March 31, 2026)",
-   "Gross NPA 1.48% as on March 31, 2026",
-   "Listed on BSE Wholesale Debt Segment in January 2026 with 4,600+ retail bond holders",
+   "4,200+ customers served, impacting 11,000+ lives",
+   "Gross NPA at 1.48% as on March 31, 2026",
+   "Listed on BSE Wholesale Debt Segment in January 2026",
    "Raised \u20b984 crore through two Rights Issues",
    "Equity fundraising tie-ups of \u20b9148 crore",
-   "Registered as Corporate Agent with IRDAI in June 2025",
-   "Implemented technology-driven process automation including Ticketing Helpdesk system and BI-based live dashboard",
-   "Customer onboarding fully digitalized with loan approval/rejection within 5 hours",
-   "Maker-checker rule implemented across all key processes",
-   "Risk Management Committee dissolved by Board on March 24, 2026",
-   "Company incorporated November 9, 1993; renamed Purple Finance Limited effective January 6, 2014",
-   "Merger of Canopy Finance Limited approved by NCLT Mumbai Bench on February 15, 2024",
-   "Listed on BSE effective June 14, 2024; delisted from CSE effective July 25, 2025",
-   "Categorized as Base Layer NBFC per RBI Master Directions",
-   "CSR provisions not applicable for FY 2025-26",
-   "No dividend recommended due to loss",
-   "No transfer to reserves due to loss",
-   "Authorised Share Capital increased multiple times during year to \u20b982.60 crore",
-   "Paid-up Share Capital increased from \u20b944.82 crore to \u20b958.92 crore via Rights Issue and warrant conversion",
-   "The Board of Directors met 10 (Ten) times during the Financial Year 2025-26, and the gap between meetings did not exceed 120 days.",
-   "The Company has constituted statutory committees: Audit Committee, Nomination and Remuneration Committee, Stakeholders Relationship Committee, and non-mandatory committees: Finance Committee and Those Charged with Governance Committee.",
-   "A separate meeting of the Independent Directors was held on March 24, 2026. A separate Meeting of Committee of Independent Directors was held on February 06, 2026 pursuant to Section 166A of SEBI (ICDR) Regulations, 2018.",
-   "The Company has adopted a 'Fit and Proper' Policy in accordance with the Reserve Bank of India (Non-Banking Financial Companies \u2013 Governance) Directions, 2025.",
-   "Performance-based variable payments authorized for Mr. Amitabh Chaturvedi upon achievement of milestones: Net Worth reaching Rs. 800 Crores, Gross Advances reaching Rs. 2,500 Crores, and Profit Before Tax (PBT) reaching Rs. 100 Crores.",
+   "Implemented AI-enabled process documentation and recording systems",
+   "Implemented Ticketing Helpdesk system and BI-based live dashboard",
+   "Customer onboarding fully digitalized with go/no-go decision within 5 hours",
+   "Risk Management Committee dissolved on March 24, 2026",
+   "The Company had allotted 1,00,00,000 (One Crore) Equity Share Warrants of INR 39/- each on December 12, 2025, out of which 45,00,000 Warrants were converted into Equity Shares upon the request by the investor on February 25, 2026.",
+   "The Company had received the Letter of Intent from allottees with an intent to subscribe to the 1,26,00,000 Convertible Equity Share Warrants. The Board of Directors of the Company on February 06, 2026 had approved issuance of 1,26,00,000 Equity Shares Warrants to the identified investors which shall be allotted upon receipt of regulatory approvals.",
+   "The Company had received a Public Announcement for Open Offer of 1,76,48,152 Equity Shares on February 06, 2026 from Mark Corporate Advisors Private Limited on behalf of Acquirers viz. Allied Commodities Private Limited (Acquirer 1), Sandeep Jindal (Acquirer 2) and Intellect Stock Broking Limited (PAC1), Intellect Money Finvest Private Limited (PAC2), Amitabh Chaturvedi (PAC3), AC Enterprises Private Limited (PAC4). The Statutory Approvals for the same are in process.",
+   "Voluntary delisting of Equity Shares from Calcutta Stock Exchange Limited approved by Board on October 25, 2024 and approved by CSE with effect from July 25, 2025.",
+   "Performance based variable payments authorized for Mr. Amitabh Chaturvedi upon achievement of milestones: Net Worth reaching Rs. 800 Crores; Gross Advances reaching Rs. 2,500 Crores; Profit Before Tax (PBT) reaching Rs. 100 Crores.",
    "Incentive of Rs. 25,00,000 paid to Mr. Amitabh Chaturvedi on July 31, 2025 upon successful completion of fund raising of Rs. 80 crore.",
-   "ESOPs granted to Mr. Rajeev Deoras and Mr. Sabyasachi Rath (1,00,000 each) were cancelled due to reclassification under Promoter Group post NCLT order dated February 15, 2024. Cash compensation of Rs. 48,73,000 each approved and first installment of Rs. 16,24,000 each paid on July 31, 2025.",
-   "During FY 2025-26, the Internal Complaints Committee received 1 complaint under POSH Act on January 16, 2026, which was disposed off as allegations were not substantiated.",
-   "BSE Limited imposed SOP fines of Rs. 11,800 each for delay in submission of record date (Regulation 60(2)) and non-compliance with Regulation 44(3) of SEBI LODR Regulations. Both fines paid and systems implemented to prevent recurrence.",
-   "Voluntary delisting of Equity Shares from Calcutta Stock Exchange Limited approved by Board on October 25, 2024 and by CSE with effect from July 25, 2025.",
-   "Company allotted 1,00,00,000 Equity Share Warrants of INR 39/- each on December 12, 2025, of which 45,00,000 Warrants converted into Equity Shares on February 25, 2026.",
-   "Board approved issuance of 1,26,00,000 Equity Share Warrants on February 06, 2026, subject to regulatory approvals.",
-   "Public Announcement for Open Offer of 1,76,48,152 Equity Shares received on February 06, 2026 from Mark Corporate Advisors Private Limited on behalf of Acquirers and PACs. Statutory approvals in process.",
-   "Purple Finance ESOP Scheme 2022: Options Granted 4,86,000; Options Vested 8,00,250; Options Exercised -; Options Lapsed 4,01,000; Total options in force 30,89,000; Options granted to KMP: 5,000; Options granted to other employees (5% or more): 3,05,000.",
-   "Ratio of remuneration of each director to median remuneration of employees: Amitabh Chaturvedi: 1:65; Sabyasachi Rath: 1:24.",
-   "Percentage increase in remuneration: Amitabh Chaturvedi - 0%; Meghana Lale - 0%; Sabyasachi Rath - 0%; Ruchi Nishar - 35%.",
-   "Percentage increase in median remuneration of employees: -5.95%.",
-   "Average percentile increase in salaries of employees other than managerial personnel: 4.5% compared to 1.63% increase in managerial remuneration.",
-   "Originally incorporated as Devipura Balaji Securities & Investments Private Limited on November 9, 1993; converted to Public Limited July 20, 1998; renamed Purple Finance Limited November 26, 2013",
-   "RBI registration as NBFC-ND-ICC (Base Layer) dated July 20, 1999 (Reg. No. 13.01268)",
-   "Equity shares listed on BSE w.e.f. June 14, 2024; delisted from CSE (was listed w.e.f. June 18, 2024)",
-   "Merger of Canopy Finance Limited approved by NCLT Mumbai Bench February 15, 2024",
-   "Retail MSME lending operations commenced October 2022",
-   "Operates through 46 branches across 7 states as of March 31, 2026 (up from 32 as of March 31, 2025)",
+   "Cash compensation of Rs. 48,73,000 each approved for Mr. Rajeev Deoras and Mr. Sabyasachi Rath in lieu of cancelled ESOPs, payable in three equal annual instalments. First instalment of Rs. 16,24,000 each paid on July 31, 2025.",
+   "ESOP Scheme 2022: Options Granted 4,86,000; Options Vested 8,00,250; Options Exercised -; Options Lapsed 4,01,000; Total options in force 30,89,000.",
+   "POSH complaint received on January 16, 2026 - allegations not substantiated, complaint disposed off.",
+   "BSE imposed SOP fine of Rs. 11,800 for delay in submission of record date for interest payment on Secured Debentures (Regulation 60(2)). Fine paid on March 05, 2026.",
+   "BSE imposed SOP fine of Rs. 11,800 for non-compliance with Regulation 44(3). Fine paid on July 16, 2025.",
+   "Board met 10 times during FY 2025-26 with gap not exceeding 120 days.",
+   "Independent Directors meeting held on March 24, 2026 and Committee of Independent Directors meeting held on February 06, 2026.",
+   "Company originally incorporated as Devipura Balaji Securities & Investments Private Limited on November 09, 1993",
+   "Converted to Public Limited Company on July 20, 1998",
+   "Name changed to Purple Finance Limited on November 26, 2013",
+   "Equity shares listed on BSE w.e.f. June 14, 2024 and on CSE w.e.f. June 18, 2024; currently delisted from CSE and only listed on BSE",
+   "Operates through 46 branches in seven states as of March 31, 2026 (up from 32 branches as of March 31, 2025)",
    "Positively impacted more than 4,200 customers",
-   "Technology-led 'phy-gital' operating model with proprietary platform for onboarding, paperless credit assessment, faster underwriting, efficient disbursement",
-   "Digital KYC, automated workflows, data-driven underwriting mechanisms",
-   "Gross Income grew ~222% from \u20b914.85 crore (FY25) to \u20b947.84 crore (FY26)",
-   "AUM grew ~142% from \u20b9103.05 crore (Mar 31, 2025) to \u20b9249.01 crore (Mar 31, 2026)",
-   "Net loss reduced ~59% from \u20b915.55 crore (FY25) to \u20b96.44 crore (FY26)",
-   "Positive EBIT of ~\u20b93.04 crore in FY26 vs negative EBIT in FY25",
+   "Technology-led 'phy-gital' operating model with proprietary technology platform",
    "Gross Stage III and Loss Assets at 1.48% of AUM; Net Stage III at 1.13% as of March 31, 2026",
-   "Shareholders' funds increased from \u20b977.13 crore (Mar 31, 2025) to \u20b9131.56 crore (Mar 31, 2026) driven by equity capital raises, share warrant conversions, and NCD issuances",
-   "Employee base grew from 334/335 to 462",
-   "Risk Management Committee (RMC) oversees Credit, Operational, Liquidity, Interest Rate, Cybersecurity risks",
-   "Structured Risk Management Framework with periodic reviews, portfolio analytics, loan review mechanisms, Key Risk Indicators (KRIs), incidence management reporting",
-   "Asset Liability Management (ALM) committee reviews liquidity and interest rate risk"
+   "Achieved positive EBIT of approximately \u20b93.04 crore in FY 2025-26",
+   "Shareholders' funds increased to Rs. 1,31,56,34,000 as of March 31, 2026 from Rs. 77,12,92,000 as of March 31, 2025",
+   "Risk Management Committee (RMC) oversees Credit Risk, Operational Risk, Liquidity Risk, Interest Rate Risk, Cybersecurity Risk",
+   "Asset Liability Management (ALM) committee reviews liquidity and interest rate risk",
+   "Compliance management software implemented for regulatory tracking",
+   "Multiple executive committees: Finance Committee, Management Committee, HR, IT, Ops committees",
+   "Intends to strengthen internal audit, risk, compliance mechanisms to meet Middle Layer NBFC guidelines in next two financial years",
+   "The Company has established structured recruitment, onboarding, and induction processes to ensure seamless integration of employees into the organization.",
+   "Regular training and capability enhancement initiatives are undertaken to strengthen operational efficiency, customer servicing, compliance awareness, and professional development across functions.",
+   "PFL has also implemented a digitally integrated Human Resource Management System (HRMS) to automate and streamline key HR processes and controls.",
+   "The Board met ten (10) times during the Financial Year 2025\u201326.",
+   "The Audit Committee met five (5) times during the financial year 2025\u201326.",
+   "The Nomination and Remuneration Committee met five (5) times during the financial year 2025\u201326.",
+   "The Stakeholders Relationship Committee met once, on March 24, 2026.",
+   "Risk Management Committee was dissolved with effect from March 24, 2026 by the Board of Directors.",
+   "The Company has an Internal Committee, namely Executive Risk Management Committee (RMCE) constituted in accordance with the Reserve Bank of India (Non-Banking Financial Companies \u2013 Governance) Directions, 2025.",
+   "Status of Shareholders' Complaints: Complaints pending as on April 01, 2025 NIL; received during the year 1; resolved during the year 1; pending as on March 31, 2026 NIL.",
+   "Finance Committee met 11 times during FY 2025-26",
+   "Finance Committee composition: Mr. Amitabh Chaturvedi (Chairman, Executive Chairman), Mr. Sabyasachi Rath (Member, Executive Director), Mrs. Minal Amitabh Chaturvedi (Member, Non-Executive Director), Mr. Amit Sonawala (Member, Non-Executive Independent Director)",
+   "Mr. Rajeev Deoras resigned as Executive Director w.e.f. November 17, 2025; committee reconstituted",
+   "Finance Committee Terms of Reference include: reviewing investment strategy, financial analysis and budget oversight, fund raising decisions, capital structure maintenance, ESOP allotment approval, loan exposure policy transactions, listing applications, operational matters review",
+   "Non-Executive Directors receive only sitting fees (no other remuneration)",
+   "Sitting fees paid to Non-Executive Directors in FY 2025-26: Mrs. Minal Amitabh Chaturvedi Rs 9.05 lakhs, Mr. Sandeep Jindal Rs 3.00 lakhs, Mr. Ajay Kumar Pandey Rs 10.05 lakhs, Ms. Sumeet Sandhu Rs 10.05 lakhs, Mr. Amit Sonawala Rs 10.90 lakhs, Mr. Rajan Chandrakant Bhat Rs 8.25 lakhs",
+   "Executive Directors remuneration FY 2025-26: Mr. Amitabh Chaturvedi Rs 267.34 lakhs, Mr. Sabyasachi Rath Rs 74.96 lakhs, Mr. Rajeev Deoras Rs 109.38 lakhs (upto November 17, 2025)",
+   "Last three AGMs held via audio-visual means deemed at Corporate Office",
+   "AGM 2023 (May 15): Special resolution for adopting new Articles of Association",
+   "AGM 2024 (August 2): Special resolutions for creation of charge under Section 180(1)(a), borrowing powers under Section 180(1)(c)"
+  ],
+  "orders_or_contracts": [
+   {
+    "statement": "The Company has issued and allotted 500 Subordinated, Unsecured, Rated, Listed, Redeemable, Transferable, INR Denominated Non-Convertible Debentures having face value of INR 1,00,000 each aggregating to INR 5 Crores on April 06, 2026.",
+    "value_cr": 5
+   },
+   {
+    "statement": "The Company has issued and allotted 20,000 Senior, Secured, Rated, Listed, Redeemable, Transferrable, INR Denominated Non Convertible Debentures having face value of INR 10,000 each aggregating to INR 20 Crores on April 28, 2026.",
+    "value_cr": 20
+   }
   ],
   "subsidiaries": [
    {
@@ -883,7 +968,7 @@
    },
    {
     "party": "Not specified in this part",
-    "nature": "Details of all related party transactions set out in Annual Accounts; no potential conflict with interests of Company at large.",
+    "nature": "Details of all related party transactions during the year have been set out in the Annual Accounts",
     "amount_cr": null
    },
    {
@@ -897,35 +982,243 @@
     "amount_cr": null
    },
    {
-    "party": "Related parties (term loans)",
+    "party": "Related parties",
     "nature": "Term loans to related parties",
     "amount_cr": 0.1902
    },
    {
-    "party": "Related parties (KMPs, Directors, Promoters)",
+    "party": "Mrs. Minal Chaturvedi",
+    "nature": "Director sitting fees paid",
+    "amount_cr": 0.09
+   },
+   {
+    "party": "Mr. Ajay Kumar Pandey",
+    "nature": "Director sitting fees paid",
+    "amount_cr": 0.1
+   },
+   {
+    "party": "Ms. Sumeet Sandhu",
+    "nature": "Director sitting fees paid",
+    "amount_cr": 0.1
+   },
+   {
+    "party": "Mr. Amit Sonawala",
+    "nature": "Director sitting fees paid",
+    "amount_cr": 0.11
+   },
+   {
+    "party": "Mr. Rajan Bhat",
+    "nature": "Director sitting fees paid",
+    "amount_cr": 0.08
+   },
+   {
+    "party": "Mr Sandeep Jindal",
+    "nature": "Director sitting fees paid",
+    "amount_cr": 0.03
+   },
+   {
+    "party": "Mr. Amitabh Chaturvedi",
+    "nature": "Remuneration",
+    "amount_cr": 2.42
+   },
+   {
+    "party": "Mr. Rajeev Deoras",
+    "nature": "Remuneration",
+    "amount_cr": 0.95
+   },
+   {
+    "party": "Mr. Sabyasachi Rath",
+    "nature": "Remuneration",
+    "amount_cr": 0.88
+   },
+   {
+    "party": "Mrs. Sonal Vira",
+    "nature": "Remuneration",
+    "amount_cr": 0.14
+   },
+   {
+    "party": "Mrs. Meghana Lale",
+    "nature": "Remuneration",
+    "amount_cr": 0.66
+   },
+   {
+    "party": "Ms. Ruchi Nishar",
+    "nature": "Remuneration",
+    "amount_cr": 0.11
+   },
+   {
+    "party": "Mr. Souvik DasGupta",
+    "nature": "Remuneration",
+    "amount_cr": 0.33
+   },
+   {
+    "party": "Ms. Mrinalini Sahai",
+    "nature": "Remuneration",
+    "amount_cr": 0.03
+   },
+   {
+    "party": "Mr. Yatish Ramakant Wadhivkar",
+    "nature": "Remuneration",
+    "amount_cr": 0.02
+   },
+   {
+    "party": "Mr. Ramesh Kumar Shukla",
+    "nature": "Remuneration",
+    "amount_cr": 0.05
+   },
+   {
+    "party": "Mr. Amitabh Chaturvedi",
+    "nature": "Incentive & Bonus",
+    "amount_cr": 0.25
+   },
+   {
+    "party": "Mr. Rajeev Deoras",
+    "nature": "Incentive & Bonus",
+    "amount_cr": 0.16
+   },
+   {
+    "party": "Mr. Sabyasachi Rath",
+    "nature": "Incentive & Bonus",
+    "amount_cr": 0.16
+   },
+   {
+    "party": "Mrs. Meghana Lale",
+    "nature": "Incentive & Bonus",
+    "amount_cr": 0.03
+   },
+   {
+    "party": "Ms. Ruchi Nishar",
+    "nature": "Incentive & Bonus",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Mr. Yatish Ramakant Wadhivkar",
+    "nature": "Incentive & Bonus",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Mr. Ramesh Kumar Shukla",
+    "nature": "Incentive & Bonus",
+    "amount_cr": 0.02
+   },
+   {
+    "party": "Mrs.Mehek Anil Kumar",
+    "nature": "Interest Paid on Non Convertible Debenture",
+    "amount_cr": 0.07
+   },
+   {
+    "party": "Mr. Sanjeev Kumar",
+    "nature": "Interest Paid on Non Convertible Debenture",
+    "amount_cr": 0.14
+   },
+   {
+    "party": "Mrs. Kajal Sanjeev Kumar",
+    "nature": "Interest Paid on Non Convertible Debenture",
+    "amount_cr": 0.14
+   },
+   {
+    "party": "Mr. Anil Prithviraj Kumar",
+    "nature": "Interest Paid on Non Convertible Debenture",
+    "amount_cr": 0.36
+   },
+   {
+    "party": "M K Investment Consultancy Pvt Ltd.",
+    "nature": "Interest Paid on Non Convertible Debenture",
+    "amount_cr": 0.44
+   },
+   {
+    "party": "Abhidev Consultancy Services Pvt Ltd",
+    "nature": "Interest paid of loans",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Asher Foods Pvt. Ltd.",
+    "nature": "Interest paid of loans",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Mr. Anurag Chaturvedi",
+    "nature": "Interest received on loan",
+    "amount_cr": 0.02
+   },
+   {
+    "party": "Mr Ramesh Kumar Shukla",
+    "nature": "Interest received on loan",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Abhidev Consultancy Services Pvt Ltd",
+    "nature": "Loan taken",
+    "amount_cr": 1.68
+   },
+   {
+    "party": "Asher Foods Pvt. Ltd.",
+    "nature": "Loan taken",
+    "amount_cr": 2.14
+   },
+   {
+    "party": "Abhidev Consultancy Services Pvt Ltd",
+    "nature": "Loan repaid",
+    "amount_cr": 1.68
+   },
+   {
+    "party": "Asher Foods Pvt. Ltd.",
+    "nature": "Loan repaid",
+    "amount_cr": 2.14
+   },
+   {
+    "party": "Mr Ramesh Kumar Shukla",
+    "nature": "Loan given",
+    "amount_cr": 0.03
+   },
+   {
+    "party": "Mr. Anurag Chaturvedi",
+    "nature": "Loan repaid",
+    "amount_cr": 0.03
+   },
+   {
+    "party": "Mr Ramesh Kumar Shukla",
+    "nature": "Loan repaid",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Mr. Anil Prithviraj Kumar",
+    "nature": "Issue of Non Convertible Debenture",
+    "amount_cr": 5.0
+   },
+   {
+    "party": "M K Investment Consultancy Pvt Ltd.",
+    "nature": "Issue of Non Convertible Debenture",
+    "amount_cr": 5.0
+   },
+   {
+    "party": "Related parties (KMPs/Directors/Others)",
     "nature": "Advances",
     "amount_cr": 0.19
    },
    {
-    "party": "Related parties",
+    "party": "Related parties (KMPs/Directors/Others)",
+    "nature": "Maximum balance of Advances",
+    "amount_cr": 0.22
+   },
+   {
+    "party": "Related parties (KMPs/Directors/Others)",
     "nature": "Interest received",
     "amount_cr": 0.02
    },
    {
     "party": "Related parties",
-    "nature": "Maximum balance of advances",
-    "amount_cr": 0.22
+    "nature": "Loans or Advances outstanding",
+    "amount_cr": 0.19
    }
   ],
   "litigation": [
-   "During the year, no application were made or any proceeding were pending under the Insolvency and Bankruptcy Code, 2016",
    "During the year under review, there were no significant and material orders passed by the Regulators or Courts or Tribunals impacting the going concern status and the Company's operations in future.",
-   "No penalties or strictures by stock exchanges/SEBI/statutory authority for capital market non-compliance during last three years except two fines by BSE: Rs 11,800 each for delay in filing voting results (July 14, 2025) and delay in intimation of record date for NCDs (February 27, 2026).",
-   "The company does not have any pending litigations which would impact its financial position in its financial statements (per Independent Auditor's Report)",
-   "No proceedings initiated or pending for holding benami property under Benami Transactions (Prohibition) Act, 1988",
-   "No report under Section 143(12) filed in Form ADT-4",
-   "No whistle blower complaints received",
-   "Writ petition filed by Canopy Finance Limited (now merged with Purple Finance Limited) against Union of India, CBDT, Income Tax Officer, Principal Commissioner of Income Tax-1 Kolkata, Principal Chief Commissioner of Income Tax West Bengal and Sikkim at High Court of Calcutta regarding notice under section 148 of Income Tax Act for Assessment Year 2016-17, disputed amount INR 29.15 Lakhs, stay order issued on March 22, 2023"
+   "During the year, no application were made or any proceeding were pending under the Insolvency and Bankruptcy Code, 2016",
+   "BSE Limited imposed SOP fine of Rs. 11,800 for delay in submission/intimation of record date for interest payment on listed Secured Debentures (Regulation 60(2) of SEBI LODR)",
+   "BSE Limited imposed SOP fine of Rs. 11,800 (including GST) for non-compliance with Regulation 44(3) of SEBI LODR Regulations",
+   "No proceedings have been initiated during the year or are pending against the Company as at March 31st, 2026 for holding any benami property under the Benami Transactions (Prohibition) Act, 1988",
+   "Writ petition filed by Canopy Finance Limited (now merged with Purple Finance Limited) against Union of India, CBDT, Income Tax Officer, Principal Commissioner of Income Tax-1 Kolkata, Principal Chief Commissioner of Income Tax West Bengal and Sikkim at High Court of Calcutta regarding notice under section 148 of Income Tax Act for Assessment Year 2016-17, disputed amount INR 29.15 Lakhs, stay order issued March 22, 2023"
   ],
   "contingent_liabilities": [
    {
@@ -933,24 +1226,13 @@
     "amount_cr": null
    },
    {
-    "nature": "Performance based variable payments to Mr. Amitabh Chaturvedi, Executive Director and Executive Chairman linked to milestones (Net Worth Rs 800 Crs, Advances Rs 2500 Crs, PBT Rs 100 Crs) and share price, payable in 3 equal annual installments not exceeding Rs 10 Crore per installment",
+    "nature": "Performance based variable payments to Mr. Amitabh Chaturvedi, Executive Director and Executive Chairman on achieving milestones (Net Worth Rs. 800 Crs, Advances Rs. 2500 Crs, PBT Rs. 100 Crs), linked to last traded share price over base price of Rs. 33/- multiplied by 8,00,000 shares, payable in 3 equal annual instalments not exceeding Rs. 10 Crore per instalment",
     "amount_cr": null
    },
    {
-    "nature": "Writ petition by Canopy Finance Limited (merged with Purple Finance) against tax authorities for Assessment Year 2016-17, disputed amount INR 29.15 Lakhs, stay order by High Court",
+    "nature": "Writ petition by Canopy Finance Limited (merged with Purple Finance Limited) against tax authorities for Assessment Year 2016-17, disputed amount INR 29.15 Lakhs, stay order issued by Hon'ble High Court on March 22, 2023",
     "amount_cr": 0.29
    }
-  ],
-  "orders_or_contracts": [
-   {
-    "statement": "Direct assignment transactions: 5 transactions in current year (1 in previous year), aggregate amount Rs 7,378.16 lakhs (previous year Rs 826.59 lakhs), sale consideration Rs 6,640.34 lakhs (previous year Rs 743.93 lakhs), 1,303 loan accounts assigned (previous year 173), weighted average maturity 77 months (previous year 72.19 months), retention of beneficial economic interest 10%",
-    "value_cr": 66.4
-   },
-   {
-    "statement": "Co-lending arrangement with partners for AUM Rs 14,30.32 lakhs as at 31 March 2026, company's share Rs 313.59 lakhs, of which Rs 9.16 lakhs are Stage III loans",
-    "value_cr": 14.3
-   }
   ]
- },
- "reread": 1
+ }
 }

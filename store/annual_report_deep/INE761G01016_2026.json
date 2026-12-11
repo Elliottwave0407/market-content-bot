@@ -6,7 +6,8 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 529561,
  "chunks": 14,
- "chunks_ok": 13,
+ "chunks_ok": 14,
+ "reread": 1,
  "facts": {
   "business": {
    "description": "Black Rose Industries Limited is a specialty chemicals company with an integrated platform combining chemical distribution and manufacturing, built on deep expertise in acrylamide chemistry and downstream product development.",
@@ -22,29 +23,24 @@
      "note": "Capacity 3,600 MTPA"
     },
     {
+     "name": "Polyacrylamide Solid",
+     "share_of_revenue_pct": null,
+     "note": "Capacity 10,000 MTPA (under development, advanced to pilot stage)"
+    },
+    {
      "name": "N-Methylol Acrylamide (NMA)",
      "share_of_revenue_pct": null,
      "note": "Capacity 2,000 MTPA"
     },
     {
-     "name": "Polyacrylamide Solid",
-     "share_of_revenue_pct": null,
-     "note": "Capacity 10,000 MTPA (under development)"
-    },
-    {
-     "name": "Acrylamide Liquid and Solid",
-     "share_of_revenue_pct": null,
-     "note": "South Asia's first bio-catalytic acrylamide manufacturing facility; only manufacturer of acrylamide solid outside China; REACH and KKDIK registrations"
-    },
-    {
      "name": "Specialty and performance chemicals (distribution)",
      "share_of_revenue_pct": null,
-     "note": "Broad portfolio including acrylonitrile; stock-and-sale model"
+     "note": "Broad portfolio including acrylonitrile; stock-and-sale business model"
     },
     {
      "name": "acrylamide powder",
      "share_of_revenue_pct": null,
-     "note": "downstream product"
+     "note": ""
     },
     {
      "name": "Traded goods",
@@ -69,28 +65,30 @@
     {
      "name": "Manufacturing",
      "share_of_revenue_pct": 64.7,
-     "note": "Revenue from manufacturing was Rs 20,869.77 lakhs out of total revenue from operations of Rs 32,242.42 lakhs for year ended 31st March 2026"
+     "note": "Revenue from manufacturing was Rs 20,869.77 lakhs in FY2026"
     },
     {
      "name": "Distribution",
      "share_of_revenue_pct": 34.9,
-     "note": "Revenue from distribution was Rs 11,269.85 lakhs out of total revenue from operations of Rs 32,242.42 lakhs for year ended 31st March 2026"
+     "note": "Revenue from distribution was Rs 11,269.85 lakhs in FY2026"
     },
     {
      "name": "Others",
      "share_of_revenue_pct": 0.3,
-     "note": "Revenue from others was Rs 102.79 lakhs out of total revenue from operations of Rs 32,242.42 lakhs for year ended 31st March 2026"
+     "note": "Revenue from others was Rs 102.79 lakhs in FY2026"
     },
     {
      "name": "Sale of renewable energy",
      "share_of_revenue_pct": 0.3,
-     "note": "Revenue from sale of renewable energy was Rs 83.14 lakhs for year ended 31st March 2026"
+     "note": "Revenue from renewable energy was Rs 83.14 lakhs in FY2026"
     }
    ],
    "customers": [
     "diverse customer base in domestic and international markets",
     "leading global chemical manufacturers",
     "customers across diverse end-use industries",
+    "diverse industries",
+    "global principals",
     "Pharmaceuticals",
     "Agrochemicals",
     "Polymers",
@@ -110,15 +108,23 @@
      "share_pct": 64
     },
     {
+     "name": "domestic",
+     "share_pct": null
+    },
+    {
+     "name": "export markets",
+     "share_pct": null
+    },
+    {
+     "name": "Japan",
+     "share_pct": null
+    },
+    {
      "name": "Domestic (India)",
      "share_pct": null
     },
     {
      "name": "International (Europe, Turkey, US, Japan, Germany, Thailand, etc.)",
-     "share_pct": null
-    },
-    {
-     "name": "Japan",
      "share_pct": null
     },
     {
@@ -136,8 +142,12 @@
      "capacity": ""
     },
     {
-     "location": "Jhagadia facility (Gujarat)",
-     "capacity": "Acrylamide Liquid 32,000 MTPA, Acrylamide Solid 3,600 MTPA, NMA 2,000 MTPA, Polyacrylamide Solid 10,000 MTPA (under development)"
+     "location": "Jhagadia, Gujarat",
+     "capacity": "Acrylamide Liquid 32,000 MTPA, Acrylamide Solid 3,600 MTPA, Polyacrylamide Solid 10,000 MTPA (under development), N-Methylol Acrylamide (NMA) 2,000 MTPA"
+    },
+    {
+     "location": "Jhagadia, Gujarat",
+     "capacity": "Acrylamide Liquid, Acrylamide Solid, N-Methylol Acrylamide (NMA) manufacturing; rooftop Solar Module 511 KW"
     },
     {
      "location": "Jhagadia, Gujarat",
@@ -153,6 +163,10 @@
     },
     {
      "location": "Factory building (location not specified)",
+     "capacity": "Not specified"
+    },
+    {
+     "location": "Windmills (location not specified)",
      "capacity": "Not specified"
     },
     {
@@ -175,6 +189,9 @@
    "value_chain_position": "manufacturer",
    "end_markets": [
     "diverse range of end-use industries",
+    "specialty chemicals",
+    "performance chemicals",
+    "acrylamide value chain",
     "Pharmaceuticals",
     "Agrochemicals",
     "Polymers",
@@ -189,7 +206,9 @@
     "Construction",
     "Aerospace",
     "Defence",
-    "Advanced manufacturing"
+    "Advanced manufacturing",
+    "domestic",
+    "export"
    ],
    "brands_or_certifications": [
     "ISO 14001-certified environmental management systems",
@@ -199,7 +218,14 @@
     "KKDIK registration (Turkey)",
     "ISO 9001",
     "ISO 14001:2015",
-    "ISO 45001:2018"
+    "ISO 45001:2018",
+    "Atma Van",
+    "Chiranjilal P. Vyas Memorial Scholarship",
+    "Patang Scholars Program",
+    "Vidya Sahyog Program",
+    "Aviral Gyan Program",
+    "SHIELD Program",
+    "Edu-Med"
    ],
    "raw_materials": [
     "Acrylonitrile",
@@ -216,8 +242,8 @@
     "period": "2026-27"
    },
    {
-    "statement": "Geopolitical developments, trade policy changes, freight disruptions, and commodity price movements continue to influence the chemical industry and may create periodic uncertainty.",
-    "period": "2026-27"
+    "statement": "The Company remains focused on improving operational efficiencies, expanding applications and strengthening customer relationships across the acrylamide product portfolio. Management believes that NMA will remain an important contributor to the Company's specialty chemicals portfolio and future growth strategy. The Company continues to explore opportunities for expanding market penetration, increasing exports and developing new applications. The Company also continued to align its product portfolio with long-term strategic priorities by increasing its focus on opportunities within the acrylamide value chain and other specialty chemical segments offering sustainable growth potential.",
+    "period": "ongoing"
    },
    {
     "statement": "The manufacturing business is expected to benefit from continued growth in domestic demand, increasing export opportunities, and ongoing global supply chain diversification. Acrylamide liquid, acrylamide solid, and NMA are expected to remain the principal growth drivers.",
@@ -225,15 +251,15 @@
    },
    {
     "statement": "The outlook for the distribution business remains positive, supported by stable industrial demand, improving export opportunities, and the potential to deepen relationships with existing customers while expanding into new applications and markets.",
-    "period": "Not specified"
-   },
-   {
-    "statement": "The Company remains committed to building a broader specialty chemicals platform through innovation, technology development, and selective investments in attractive niche segments. The new R&D Centre, ongoing product development programmes, and evaluation of specialty amines and other downstream opportunities are expected to support portfolio diversification and create new avenues for sustainable long-term growth.",
-    "period": "Long-term"
+    "period": "Ongoing"
    },
    {
     "statement": "A relatively stable raw material environment, combined with the Company's focus on operational excellence, product quality, innovation, and customer service, is expected to support sustainable growth and healthy profitability over the medium term.",
     "period": "Medium term"
+   },
+   {
+    "statement": "The Company remains committed to building a broader specialty chemicals platform through innovation, technology development, and selective investments in attractive niche segments. The new R&D Centre, ongoing product development programmes, and evaluation of specialty amines and other downstream opportunities are expected to support portfolio diversification and create new avenues for sustainable long-term growth.",
+    "period": "Long-term"
    },
    {
     "statement": "The management expects the sale of B R Chemicals Co. Ltd. to be completed in the next twelve months from the end of the financial year.",
@@ -249,17 +275,17 @@
    {
     "item": "Polyacrylamide (PAM) project",
     "amount_cr": null,
-    "timeline": "advanced to piloting stage during 2025-26"
-   },
-   {
-    "item": "Development of additional downstream products based on acrylamide chemistry",
-    "amount_cr": null,
-    "timeline": "ongoing during 2025-26"
+    "timeline": "advanced to pilot stage during 2025-26"
    },
    {
     "item": "Atma Van green belt project",
     "amount_cr": null,
     "timeline": "proposed plantation of 1,200 trees on 8,000 sq. metre area allocated by GIDC"
+   },
+   {
+    "item": "capital commitments",
+    "amount_cr": 1.4068,
+    "timeline": "incurred during the year"
    },
    {
     "item": "New R&D Centre in Navi Mumbai",
@@ -279,13 +305,16 @@
   ],
   "risks": [
    "geopolitical developments",
-   "evolving global trade dynamics",
    "trade policy changes",
    "freight disruptions",
    "commodity price movements",
-   "volatility in raw material prices",
    "global uncertainty affecting export demand",
-   "temporary operational challenges at manufacturing facility",
+   "volatility in raw material prices",
+   "geopolitical uncertainties",
+   "logistics disruptions",
+   "fluctuating demand patterns",
+   "environmental compliance-related developments",
+   "tensions in the Middle East creating uncertainty in global logistics and energy markets",
    "Strategic Risk \u2013 Key Management Succession",
    "Supply Chain Risk \u2013 Supplier Disruption",
    "Compliance Risk",
@@ -300,62 +329,63 @@
    "Credit risk on trade receivables with allowance for expected credit loss of Rs 106.28 lakhs as at 31st March 2026",
    "Inventory write-down risk with Rs 86.35 lakhs charged to P&L in 2025-26",
    "Foreign currency exchange rate risk managed through derivative financial instruments",
-   "Estimation uncertainty in useful lives of property, plant & equipment",
-   "Estimation uncertainty in lease term of right-to-use assets",
-   "Fair value measurement uncertainty for financial instruments",
-   "Defined benefit plan assumption risks (discount rate, salary increases, mortality rates)",
-   "Impairment risk for non-financial and financial assets",
-   "Interest rate risk on short term borrowings subject to floating interest rate",
-   "Foreign currency risk managed through forward exchange contracts",
-   "Price risk from volatility in exchange and commodity prices",
-   "Credit risk from trade receivables and financial instruments",
-   "Liquidity risk managed through adequate surplus and banking facilities",
-   "Implementation of new Labour Codes (Code on Wages, 2019 and Code on Social Security, 2020) effective 21st November 2025, leading to increased Defined Benefit Obligation for Gratuity",
+   "Supplier finance arrangement disclosure requirements under amended Ind AS 7 and Ind AS 107",
+   "Interest rate risk on floating rate borrowings",
+   "Foreign currency risk on US Dollar, Euro, JPY exposures",
+   "Price risk on imported raw materials and traded goods",
+   "Credit risk from trade receivables (1.19% overdue >180 days in FY2026)",
+   "Liquidity risk managed through banking facilities and cash flow forecasting",
+   "Implementation of new Labour Codes (Code on Wages, 2019 and Code on Social Security, 2020) effective 21st November, 2025, leading to increased Defined Benefit Obligation for Gratuity",
    "Disputed Income Tax Demands (Pending at CIT(A)/ITAT)",
    "Disputed Indirect Tax Demands (GST/Service Tax/Excise/VAT)",
-   "Dependence on imported raw materials (84.13% of total consumption in FY2026)",
+   "Dependence on imported raw materials (84.13% of total consumption in 2025-26)",
    "Foreign currency exposure on imports and exports",
-   "Interest rate risk on floating rate borrowings",
-   "Foreign currency risk on imports/exports",
-   "Credit risk from trade receivables",
-   "Liquidity risk",
-   "Price risk from commodity and exchange rate volatility"
+   "Uncertainty about assumptions and estimates could result in outcomes that require a material adjustment to the carrying amount of assets or liabilities affected in future periods",
+   "Business obsolescence/discontinuance that may change the lease term for certain right-to-use assets",
+   "Fair value measurement of financial instruments involves judgements including considerations of inputs such as liquidity risk, credit risk and volatility",
+   "Defined benefit obligation is highly sensitive to changes in assumptions such as discount rate, future salary increases and mortality rates",
+   "Allowance for credit losses based on historical loss experience adjusted to reflect current and estimated future economic conditions",
+   "Provisions and liabilities recognition requires judgement to existing facts and circumstances, which can be subject to change",
+   "Impairment of non-financial assets requires estimation of value-in-use and fair value less costs to disposal",
+   "Impairment of financial assets based on assumptions about risk of default and expected cash loss rates",
+   "Share-based payment expenses require significant management judgement to determine number of options that will be exercised or lapse",
+   "Credit risk from trade receivables (1.19% overdue >180 days)",
+   "Liquidity risk managed via working capital lines and cash flow forecasting",
+   "Price risk from volatility in exchange and commodity prices"
   ],
   "auditor": {
-   "name": "M/s. Shiv Hari Jalan & Co., Practicing Company Secretary",
-   "opinion": "The company has complied with the statutory provisions listed and has proper Board-processes and compliance-mechanism in place.",
+   "name": "M/s. Shiv Hari Jalan & Co., Practicing Company Secretary in Whole-time Practice (Membership No. 5703, COP: 4226)",
+   "opinion": "The Reports given by M/s. M M Nissim & Co LLP, Chartered Accountants on the standalone and consolidated financial statements of the Company for financial year 2025-26 do not contain any qualification, reservation or adverse remarks.",
    "qualifications_or_emphasis": [
-    "Audit trail feature at database level not enabled throughout the year for one accounting software; no instance of tampering noticed; audit trail preserved as per statutory requirements (Note 60)",
-    "Reliance on other auditors for subsidiary B.R. Chemicals Co., Ltd. (total assets Rs 31.80 Lakhs, total revenues Rs 1.39 Lakhs, net loss Rs 7.19 Lakhs)",
-    "CARO 2020 not applicable to the Group as the Holding Company has only one subsidiary which is not incorporated in India",
+    "The Company Secretary and Compliance Officer of the Company resigned with effect from close of business hours on 31st December, 2025. As per the applicable provisions, the Company was required to fill the vacancy within three months, i.e., on or before 31st March, 2026. However, the Company appointed the Company Secretary and Compliance Officer with effect from 13th May, 2026. Accordingly, there was a delay in compliance with the aforesaid requirement.",
+    "Audit trail feature at database level not enabled throughout the year for one accounting software; prior years also not enabled. No instance of tampering noticed. Audit trail preserved as per statutory requirements.",
+    "Audit trail feature not enabled for databases during the year",
+    "Reliance on other auditors for subsidiary financial statements (B.R. Chemicals Co., Ltd.)",
     "The modification relating to the maintenance of accounts and other matters connected therewith in relation to audit trail are as stated in paragraph 20(b) above on reporting under Section 143(3)(b) of the Act and paragraph 20(B)vi below on reporting under Rule 11(g) of the Companies (Audit and Auditors) Rules, 2014 (as amended).",
-    "The Holding Company has used various accounting software for maintaining its books of account which have a feature of recording audit trail (edit log) facility, which have operated throughout the year for all relevant transactions recorded in the software, except in respect of one accounting software where the audit trail feature at the database level was not enabled throughout the year and prior years to log any direct data changes.",
-    "Based on our procedures performed, we did not notice any instance of the audit trail feature being tampered with.",
-    "In respect of the aforesaid database, in the absence of audit trail for the said period, the question of our commenting on whether the audit trail was tampered with, does not arise.",
-    "Additionally, the audit trail has been preserved by the Holding Company as per the statutory requirements for record retention apart from the exceptions mentioned above.",
-    "The only subsidiary of the Holding Company is incorporated outside India hence audit trail requirement is not applicable on the subsidiary company."
-   ],
-   "key_audit_matters": [
-    "No key audit matters communicated"
+    "One accounting software where the audit trail feature at the database level was not enabled throughout the year and prior years to log any direct data changes."
    ]
   },
   "governance": {
    "director_changes": [
-    "Mr. Anup Jatia (DIN: 00351425), Non-Executive Director, retires by rotation and being eligible, offers himself for re-appointment at the 36th AGM",
+    "Mr. Anup Jatia (DIN: 00351425), Non-Executive Director, retires by rotation and offers himself for re-appointment",
+    "Mr. Mayur Desai appointed as Additional Director (Non-Executive Independent Director) on 11th November, 2025; approved by Members through Postal Ballot on 15th January, 2026",
+    "Mr. Ankit Kumar Jain, Company Secretary & Compliance Officer, resigned with effect from 31st December, 2025",
+    "Ms. Darshana Sawant appointed as Company Secretary & Compliance Officer on 13th May, 2026",
+    "Mr. Ambarish Daga stepped down from the position of Joint Chief Financial Officer on 13th May, 2026",
+    "Board recommended re-appointment of Mr. Ambarish Daga and Mrs. Shruti Jatia as Whole-time Directors subject to shareholder approval through Postal Ballot",
+    "Mr. Anup Jatia (DIN: 00351425), Non-Executive Director, liable to retire by rotation at the ensuing AGM and being eligible offers himself for re-appointment",
     "Mr. Mayur Desai appointed as Independent Director w.e.f. 11th November, 2025",
     "Mr. Bhavesh Shah stepped down as Key Managerial Personnel w.e.f. 14th August, 2025",
     "Mr. Ankit Kumar Jain resigned as Company Secretary & Compliance Officer w.e.f. 31st December, 2025",
-    "Mr. Mayur Desai appointed as Non-Executive Independent Director with effect from 11th November, 2025",
-    "Mr. Ankit Kumar Jain, Company Secretary and Compliance Officer resigned with effect from close of business hours on 31st December 2025",
-    "Ms. Darshana Sawant appointed as Company Secretary and Compliance Officer with effect from 13th May, 2026",
-    "Mr. Ambarish Daga stepped down from the position of Joint Chief Financial Officer with effect from 13th May, 2026",
-    "Mr. Bhavesh Shah, General Manager \u2013 Sales and Dr. Pavankumar Aduri, Vice President \u2013 Innovation designated as Senior Management Personnel on 14th August, 2025",
+    "Mr. Mayur Desai appointed as Non-Executive Independent Director with effect from 11th November, 2025.",
+    "Mr. Ankit Kumar Jain, Company Secretary and Compliance Officer, tendered his resignation with effect from the close of business hours on 31st December 2025.",
+    "Ms. Darshana Sawant appointed as Company Secretary and Compliance Officer with effect from 13th May, 2026.",
+    "Mr. Ambarish Daga stepped down from the position of Joint Chief Financial Officer with effect from 13th May, 2026.",
+    "Mr. Bhavesh Shah, General Manager \u2013 Sales and Dr. Pavankumar Aduri, Vice President \u2013 Innovation, were designated as Senior Management Personnel of the Company on 14th August, 2025.",
     "Mr. Mayur Desai appointed on 11th November, 2025",
-    "Ankit Kumar Jain ceased as Company Secretary w.e.f. 31st December 2025",
-    "Bhavesh Shah ceased as Company Secretary w.e.f. 14th August 2025",
-    "Darshana Sawant appointed as Company Secretary (implied from signatory)",
     "Ankit Kumar Jain ceased as Company Secretary w.e.f. 31st December, 2025",
-    "Bhavesh Shah ceased as Company Secretary w.e.f. 14th August, 2025"
+    "Bhavesh Shah ceased as Company Secretary w.e.f. 14th August, 2025",
+    "Darshana Sawant appointed as Company Secretary (implied from signatory)"
    ],
    "auditor_change": "There has been no resignation of the statutory auditors of the Company during the year.",
    "promoter_holding_pct": 75.0,
@@ -395,6 +425,26 @@
     {
      "name": "Darshana Sawant",
      "role": "Company Secretary & Compliance Officer"
+    },
+    {
+     "name": "Mr. Anup Jatia",
+     "role": "Non-Executive Director"
+    },
+    {
+     "name": "Mrs. Shruti Jatia",
+     "role": "Whole-time Director (re-appointment recommended)"
+    },
+    {
+     "name": "Mr. Ambarish Daga",
+     "role": "Joint Chief Financial Officer (stepped down on 13th May, 2026); Whole-time Director (re-appointment recommended)"
+    },
+    {
+     "name": "Ms. Darshana Sawant",
+     "role": "Company Secretary & Compliance Officer (appointed on 13th May, 2026)"
+    },
+    {
+     "name": "Mr. Mayur Desai",
+     "role": "Independent Director"
     },
     {
      "name": "Mr. Anup Jatia",
@@ -510,19 +560,11 @@
     },
     {
      "name": "Ambarish Daga",
+     "role": "Joint CFO & Whole Time Director"
+    },
+    {
+     "name": "Ambarish Daga",
      "role": "Joint CFO & Whole time Director"
-    },
-    {
-     "name": "Ankit Kumar Jain",
-     "role": "Company Secretary (Uptil 31st December, 2025)"
-    },
-    {
-     "name": "Bhavesh Shah",
-     "role": "Company Secretary (Uptil 14th August, 2025)"
-    },
-    {
-     "name": "Darshana Sawant",
-     "role": "Company Secretary (as of 13th May 2026)"
     },
     {
      "name": "Ankit Kumar Jain",
@@ -553,155 +595,73 @@
   },
   "dividend_per_share": 1.25,
   "other_notable": [
-   "Revenue from Operations (Standalone) for 2025-26: \u20b9323.01 crores",
-   "EBITDA (Standalone) for 2025-26: \u20b935.44 crores",
-   "EBITDA Margin (Standalone) for 2025-26: 10.97%",
-   "Net Profit (Standalone) for 2025-26: \u20b922.50 crores",
-   "Net Profit Margin (Standalone) for 2025-26: 6.97%",
-   "EPS (Standalone) for 2025-26: \u20b94.41",
-   "Current Ratio (Standalone) as of 2025-26: 4.65x",
-   "Net Worth (Standalone) as of 2025-26: \u20b9169.28 crores",
-   "Reserves (Standalone) as of 2025-26: \u20b9164.18 crores",
-   "ROCE (Standalone) for 2025-26: 18.15%",
-   "Consolidated Revenue for 2025-26: \u20b9323.01 crores (4.3% YoY)",
-   "Consolidated EBITDA for 2025-26: \u20b935.44 crores (9.1% YoY)",
-   "Consolidated PAT for 2025-26: \u20b922.42 crores (7.1% YoY)",
-   "Market Cap as on 31st March 2026: \u20b9324.72 crores",
-   "36th AGM scheduled for 9th September 2026 at 02:00 PM IST through VC/OAVM",
-   "Final dividend declared: \u20b91.25 per equity share for FY 2025-26",
-   "Cost Auditor remuneration ratified: \u20b91,25,000 plus applicable taxes and reimbursement of actual travel and out-of-pocket expenses for FY 2026-27",
    "Discontinued polyacrylamide liquid business and exited ceramic binder segment in Morbi during 2025-26",
-   "Commissioned South Asia's first liquid acrylamide plant in technical collaboration with Mitsui Chemicals, Inc., Japan",
-   "State-of-the-art R&D centre inaugurated in Navi Mumbai during 2025-26",
-   "Zero Liquid Discharge (ZLD) facility at Jhagadia manufacturing plant",
-   "CSR initiatives: Atma Van (green belt), EduMed, Chiranjilal P. Vyas Memorial Scholarship, Patang Scholars Program (179 students, \u20b943+ lakhs), SHIELD Program (35+ participants), Vidya Sahyog Program (49 students, \u20b920+ lakhs), Aviral Gyan Program (1,200+ students)",
-   "AGM scheduled for 03rd September 2026 to 09th September 2026 via VC/OAVM",
+   "Temporary operational challenges at Jhagadia facility addressed promptly ensuring continuity of customer supplies",
+   "Market Cap (as on 31st March, 2026) \u20b9 324.72 crores",
+   "AGM Date: 9th September, 2026 through VC/OAVM",
+   "Cost Auditor remuneration ratified at \u20b9 1,25,000 plus applicable taxes and reimbursement of actual travel and out-of-pocket expenses for FY 2026-27",
+   "AGM scheduled for 03rd September 2026 to 09th September 2026 through VC/OAVM",
    "Record date for final dividend: 02nd September 2026",
    "Final dividend recommended: \u20b91.25 per equity share for FY 2025-26",
-   "Mandatory electronic payment of dividends effective 18th November 2025",
-   "TDS on dividend per Income-tax Act, 2025 effective 1st April 2026",
-   "Unclaimed dividend for FY 2018-19 transferable to IEPF by 24th October 2026",
+   "Mandatory electronic payment of dividends effective from 18th November 2025",
+   "TDS on dividend as per Income-tax Act, 2025 effective 1st April 2026",
+   "Unclaimed dividend for FY 2018-19 transfer to IEPF by 24th October 2026",
    "Special window for physical share transfer requests till 4th February 2027",
-   "SEBI mandated dematerialisation for service requests",
    "Remote e-voting period: 06th September 2026 (09:00 AM) to 08th September 2026 (05:00 PM)",
    "Cut-off date for voting: 02nd September 2026",
-   "Scrutinizer: M/s. Shiv Hari Jalan & Co., Practicing Company Secretary (Membership No. 5703, COP: 4226)",
+   "Scrutinizer: M/s. Shiv Hari Jalan & Co., Practicing Company Secretary",
    "RTA: Satellite Corporate Services Pvt. Ltd.",
-   "NSDL and CDSL as depositories",
    "Company website: https://www.blackrosechemicals.com",
-   "BSE website: https://www.bseindia.com",
    "NSDL e-voting website: https://www.evoting.nsdl.com",
+   "BSE website: https://www.bseindia.com",
+   "Paid-up Share Capital as on 31st March, 2026: \u20b95,10,00,000 comprising 5,10,00,000 Equity Shares of \u20b91 each",
+   "Final dividend of \u20b91.25 per equity share (125%) recommended for FY 2025-26",
+   "Retained earnings closing balance as of 31st March, 2026: \u20b915,680.92 Lakhs",
+   "Consolidated Revenue from Operations and Other Income: \u20b932,585.22 Lakhs (FY 2025-26) vs \u20b939,471.45 Lakhs (FY 2024-25)",
+   "Consolidated Profit After Tax: \u20b92,242.42 Lakhs (FY 2025-26) vs \u20b92,094.47 Lakhs (FY 2024-25)",
+   "Standalone Revenue from Operations and Other Income: \u20b932,583.83 Lakhs (FY 2025-26) vs \u20b934,631.71 Lakhs (FY 2024-25)",
+   "Standalone Profit After Tax: \u20b92,249.61 Lakhs (FY 2025-26) vs \u20b92,658.96 Lakhs (FY 2024-25)",
+   "Foreign exchange outgo: \u20b917,726.98 Lakhs; Foreign exchange earned: \u20b94,429.50 Lakhs",
+   "R&D expenditure: \u20b9224.90 Lakhs",
+   "Cost Auditor for FY 2025-26: M/s. Poddar & Co., Cost Accountants; remuneration \u20b91,25,000 plus taxes and out-of-pocket expenses",
+   "Cost Auditor proposed for FY 2026-27: M/s. Poddar & Co., Cost Accountants; remuneration \u20b91,25,000 plus taxes and out-of-pocket expenses",
+   "Secretarial Auditor for FY 2025-26: M/s. Shiv Hari Jalan & Co., Company Secretaries",
+   "BRIL Employee Stock Option Scheme 2020 implemented; amended to align with SEBI SBEB & SE Regulations, 2021",
+   "52,750 equity shares transferred to IEPF during FY 2025-26",
+   "No deposits accepted from public",
+   "No fraud instances reported",
+   "No material orders passed by regulators/courts/tribunals affecting going concern status",
+   "Shares listed on BSE Limited; listing fees paid",
+   "Internal Complaints Committee constituted under Sexual Harassment of Women at Workplace Act, 2013; no complaints received during the year",
+   "All properties adequately insured",
+   "No application made or proceeding pending under Insolvency and Bankruptcy Code, 2016",
+   "No one-time settlement with banks or financial institutions",
    "CSR obligation for FY 2025-26: Rs 15.11 Lakhs; Amount spent: Rs 57.92 Lakhs; Excess amount available for set-off in succeeding years: Rs 42.81 Lakhs",
    "Manufacturing facility at Jhagadia received closure directions from GPCB on 5th December 2025; order revoked on 26th December 2025 after corrective measures; no material impact on customer commitments or financial performance",
-   "Acrylamide business achieved highest-ever sales volume during 2025-26",
-   "NMA sales volumes nearly doubled over previous year",
-   "Median remuneration of employees increased by 3.94% compared to previous financial year",
-   "Average percentile increase in salaries of employees other than managerial personnel: 8.26%; managerial remuneration increase: 7.12%",
+   "Median remuneration of employees increased by 3.94% in FY 2025-26",
+   "Average percentile increase in salaries of non-managerial employees: 8.26%; managerial remuneration increase: 7.12%",
    "Internal Financial Controls assessed as adequate and operating effectively as of 31st March 2026",
-   "Zero person-days lost due to strikes or industrial disputes during the year",
+   "No person-days lost due to strikes or industrial disputes during the year",
    "Equity share capital: 51,000,000 equity shares of Rs 1 each, unchanged during the year",
-   "Return on Capital Employed (ROCE): 18.15% in 2025-26 vs 21.76% in 2024-25",
-   "Net worth increased by 10.90% from Rs 152.65 crores to Rs 169.28 crores",
-   "Current ratio improved from 2.94 to 4.65; Quick ratio improved from 1.34 to 3.03",
-   "Inventory holding period increased from 74.84 days to 86.32 days",
-   "Average collection period maintained at 77.07 days vs 71.37 days previous year",
    "Finance costs increased by 48.98% from Rs 0.98 crores to Rs 1.46 crores",
-   "Interest coverage ratio: 21.66 times in 2025-26 vs 35.73 times in 2024-25",
-   "EBITDA margin: 10.97% in 2025-26 vs 11.29% in 2024-25",
-   "Net profit margin: 6.98% in 2025-26 vs 7.88% in 2024-25",
-   "Debt-equity ratio: 0.00 in 2025-26 vs 0.06 in 2024-25",
+   "Interest coverage ratio: 21.66 times in 2025-26",
+   "Current ratio: 4.65; Quick ratio: 3.03 in 2025-26",
+   "Inventory holding period increased from 74.84 days to 86.32 days",
+   "Average collection period: 77.07 days in 2025-26 vs 71.37 days in 2024-25",
+   "More than 99.55% of receivables considered good",
+   "Cash and bank balances increased by 29.38% to Rs 9.73 crores",
+   "Fixed assets (gross) increased by 12.67% to Rs 77.62 crores",
+   "Depreciation increased by 14.44% to Rs 3.25 crores",
+   "Return on Capital Employed (ROCE): 18.15% in 2025-26 vs 21.76% in 2024-25",
    "Return on Equity: 13.29% in 2025-26 vs 17.58% in 2024-25",
-   "Book Value per Share: Rs 33.19 in 2025-26 vs Rs 29.93 in 2024-25",
-   "Earnings per Share: Rs 4.41 in 2025-26 vs Rs 5.21 in 2024-25"
-  ],
-  "borrowings": [
-   {
-    "lender_or_type": "Long-term debt",
-    "amount_cr": 0,
-    "note": "Long-term debt declined from Rs 0.07 crores to Nil as of 31st March, 2026, owing to repayment of outstanding long-term borrowings"
-   },
-   {
-    "lender_or_type": "Banks (working capital limits)",
-    "amount_cr": null,
-    "note": "Sanctioned working capital limits in excess of five crore rupees in aggregate, on the basis of security of current assets"
-   },
-   {
-    "lender_or_type": "Short Term Borrowings From Banks",
-    "amount_cr": 8.7837,
-    "note": "Repayment during the year"
-   },
-   {
-    "lender_or_type": "Long Term Borrowings",
-    "amount_cr": 0.0678,
-    "note": "Repayment during the year"
-   },
-   {
-    "lender_or_type": "Bank (working capital facilities)",
-    "amount_cr": null,
-    "note": "Inventories and trade receivables offered as security against working capital facilities"
-   },
-   {
-    "lender_or_type": "Kotak Bank - Vehicle Loan",
-    "amount_cr": 0.0632,
-    "note": "Interest: 7.32% p.a., Security: Hypothecation of vehicle, Repayment: EMI of Rs 128,710 from 09 Sep 2021 to 01 Aug 2026"
-   },
-   {
-    "lender_or_type": "Working capital loan from banks (Axis Bank, HDFC Bank & Kotak Bank)",
-    "amount_cr": 0.0859,
-    "note": "Secured by first pari-passu charge on current assets & tangible PPE (other than vehicles), collateral security of factory land and building at Jhagadia, Gujarat and Hatkanangale, Maharashtra. Interest rate 8.00% to 9.10%"
-   },
-   {
-    "lender_or_type": "Trade credit",
-    "amount_cr": 0,
-    "note": "Nil as at 31st March 2026 (Rs 359.02 lakhs as at 31st March 2025)"
-   },
-   {
-    "lender_or_type": "Non-current borrowings",
-    "amount_cr": 0.1491,
-    "note": "Closing balance as at 31st March 2026; opening balance was Rs 900.07 Lakhs"
-   },
-   {
-    "lender_or_type": "Current borrowings",
-    "amount_cr": 0,
-    "note": "Closing balance as at 31st March 2026; cash outflow of Rs 878.37 Lakhs during the year"
-   },
-   {
-    "lender_or_type": "Lease Liabilities",
-    "amount_cr": 1.287,
-    "note": "Closing balance as at 31st March 2026; additions of Rs 160.52 Lakhs during the year"
-   },
-   {
-    "lender_or_type": "Kotak Bank - Vehicle Loan",
-    "amount_cr": 0.0632,
-    "note": "Interest: 7.32% p.a., Security: Hypothecation of vehicle, Repayment: EMI of Rs 128,710 from Sep 2021 to Aug 2026"
-   },
-   {
-    "lender_or_type": "Kansai Mirai Bank, Japan - Term Loan",
-    "amount_cr": 0,
-    "note": "Interest: 1.2% p.a., Security: Nil, Repaid during the year"
-   },
-   {
-    "lender_or_type": "Working Capital Loans (Axis Bank, HDFC Bank, Kotak Bank)",
-    "amount_cr": 0.0859,
-    "note": "Secured by first pari-passu charge on current assets & PPE (excl. vehicles), collateral of factory land & building at Jhagadia & Hatkanangale. Interest 8.00%-9.10%"
-   },
-   {
-    "lender_or_type": "Axis Bank Limited",
-    "amount_cr": null,
-    "note": "Listed as banker"
-   },
-   {
-    "lender_or_type": "HDFC Bank Limited",
-    "amount_cr": null,
-    "note": "Listed as banker"
-   },
-   {
-    "lender_or_type": "Kotak Mahindra Bank Limited",
-    "amount_cr": null,
-    "note": "Listed as banker"
-   }
+   "Book Value per Share: Rs 33.19 in 2025-26 vs Rs 29.93 in 2024-25"
   ],
   "subsidiaries": [
+   {
+    "name": "B.R. Chemicals Co., Ltd., Japan",
+    "holding_pct": 100,
+    "business": "wholly owned subsidiary; approved closure of business operations due to minimal profit margins, high operational costs, and successful achievement of main object of establishing relationships with suppliers/principals in Japan; turnover during financial year was \u20b90 (Nil)"
+   },
    {
     "name": "M/s. B.R. Chemicals Co., Ltd., Japan",
     "holding_pct": null,
@@ -710,12 +670,12 @@
    {
     "name": "B.R. Chemicals Company Limited",
     "holding_pct": 100,
-    "business": "Wholly owned foreign subsidiary in Osaka, Japan (discontinued operations as per Board resolution dated 30th January 2025)"
+    "business": "Wholly owned foreign subsidiary in Osaka, Japan (discontinued business operations as per Board resolution dated 30th January 2025)"
    },
    {
     "name": "B.R. Chemicals Co., Limited",
     "holding_pct": 100,
-    "business": "Wholly-owned foreign subsidiary in Osaka, Japan; reported total assets of Rs 31.81 Lakhs, turnover of Rs 1.39 Lakhs, and net loss of Rs 7.19 Lakhs for FY2026"
+    "business": "Wholly-owned foreign subsidiary in Osaka, Japan; reported total assets of Rs 31.81 lakhs, turnover of Rs 1.39 lakhs, and net loss of Rs 7.19 lakhs for year ended 31st March, 2026"
    },
    {
     "name": "B.R. Chemicals Co., Limited",
@@ -733,35 +693,21 @@
     "business": "Chemical business (classified as discontinued operations)"
    }
   ],
-  "litigation": [
-   "Pending litigations disclosed in Note 49 to Standalone Financial Statements",
-   "No proceedings have been initiated during the year or are pending against the Company as at March 31, 2026 for holding any benami property under the Benami Transactions (Prohibition) Act, 1988 (as amended in 2016) and rules made there under.",
-   "The dues outstanding as at March 31, 2026 with respect to Income Tax and Goods and Service Tax on account of any dispute, are as follows: Goods and Services Tax Act, 2017 - Input Tax Credit - 14.13 Lakhs - 2020-21 - Deputy Commissioner of State tax",
-   "Disputed Income Tax Demands pending at CIT(A)/ITAT",
-   "Disputed Indirect Tax Demands (GST/Service Tax/Excise/VAT) amounting to Rs 14.13 Lakhs",
-   "The Consolidated Financial Statements disclose the impact of pending litigations on the Consolidated financial position of the Group \u2013 Refer Note 52 to the Consolidated Financial Statements",
-   "No proceedings initiated or pending against the Holding Company for holding any benami property under the Benami Transactions (Prohibition) Act, 1988.",
-   "There is no transaction with the Struck off Companies under Section 248 or 560 of the Companies Act, 2013."
-  ],
-  "contingent_liabilities": [
-   {
-    "nature": "Income Tax and Goods and Service Tax dispute",
-    "amount_cr": 0.1413
-   },
-   {
-    "nature": "Disputed Income Tax Demands (Pending at CIT(A)/ITAT)",
-    "amount_cr": 0
-   },
-   {
-    "nature": "Disputed Indirect Tax Demands (GST/Service Tax/Excise/VAT)",
-    "amount_cr": 0.1413
-   }
-  ],
   "related_party": [
    {
-    "party": "Related parties (not individually named)",
+    "party": "related parties",
+    "nature": "contracts, arrangements and transactions in the ordinary course of business and on arm's length basis",
+    "amount_cr": null
+   },
+   {
+    "party": "Related parties",
     "nature": "Trade receivables",
     "amount_cr": null
+   },
+   {
+    "party": "Subsidiary Company",
+    "nature": "Dividend income",
+    "amount_cr": 5.63
    },
    {
     "party": "Wedgewood Holdings Limited, Mauritius",
@@ -795,12 +741,12 @@
    },
    {
     "party": "Ankit Kumar Jain",
-    "nature": "Company Secretary (Uptil 31st December, 2025) (KMP)",
+    "nature": "Company Secretary (Upto 31st December, 2025) (KMP)",
     "amount_cr": null
    },
    {
     "party": "Bhavesh Shah",
-    "nature": "Company Secretary (Uptil 14th August, 2025) (KMP)",
+    "nature": "Company Secretary (Upto 14th August, 2025) (KMP)",
     "amount_cr": null
    },
    {
@@ -849,11 +795,6 @@
     "amount_cr": null
    },
    {
-    "party": "B.R.Chemicals Co., Limited, Osaka, Japan",
-    "nature": "Wholly-Owned Foreign Subsidiary Company",
-    "amount_cr": null
-   },
-   {
     "party": "Ankit Kumar Jain",
     "nature": "Company Secretary (Uptill 31st December, 2025) (KMP)",
     "amount_cr": null
@@ -869,9 +810,136 @@
     "amount_cr": null
    },
    {
+    "party": "FAI Corporate Services Private Limited",
+    "nature": "Enterprises owned or significantly influenced by management personnel or their relatives",
+    "amount_cr": null
+   },
+   {
     "party": "Atmasantosh Foundation",
     "nature": "Enterprises owned or significantly influenced by management personnel or their relatives",
     "amount_cr": null
+   }
+  ],
+  "borrowings": [
+   {
+    "lender_or_type": "short-term borrowings",
+    "amount_cr": null,
+    "note": "CRISIL A2 (Reaffirmed)"
+   },
+   {
+    "lender_or_type": "long-term borrowings",
+    "amount_cr": null,
+    "note": "CRISIL BBB+/Stable (Reaffirmed)"
+   },
+   {
+    "lender_or_type": "Long-term borrowings",
+    "amount_cr": 0,
+    "note": "Long-term debt declined from Rs 0.07 crores to Nil as of 31st March, 2026, owing to repayment of outstanding long-term borrowings"
+   },
+   {
+    "lender_or_type": "Short term borrowings from banks",
+    "amount_cr": 0.1491,
+    "note": "Current borrowings as at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Long term borrowings",
+    "amount_cr": 0,
+    "note": "Non-current borrowings as at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Bank working capital facilities",
+    "amount_cr": null,
+    "note": "Inventories and trade receivables offered as security"
+   },
+   {
+    "lender_or_type": "Foreign currency borrowings",
+    "amount_cr": null,
+    "note": "Exchange differences on foreign currency borrowings relating to assets under construction included in cost of those assets"
+   },
+   {
+    "lender_or_type": "Kotak Bank - Vehicle loan",
+    "amount_cr": 0.06,
+    "note": "Interest 7.32% p.a., secured by hypothecation of vehicle, EMI Rs 128,710 from Sep 2021 to Aug 2026"
+   },
+   {
+    "lender_or_type": "Axis Bank, HDFC Bank & Kotak Bank - Working capital",
+    "amount_cr": 0.09,
+    "note": "Secured by first pari-passu charge on current assets & PPE (excl. vehicles), collateral of factory land & building at Jhagadia & Hatkanangale, interest 8.00%-9.10%"
+   },
+   {
+    "lender_or_type": "Trade credit",
+    "amount_cr": 0.0,
+    "note": "Nil as at 31 March 2026 (Rs 3.59 cr in PY)"
+   },
+   {
+    "lender_or_type": "Borrowings (non-current and current)",
+    "amount_cr": 0.1491,
+    "note": "Closing balance as at 31st March, 2026; Opening balance was Rs 900.07 lakhs; Cash outflow of non-current borrowings Rs 6.78 lakhs; Cash outflow of current borrowings Rs 878.37 lakhs"
+   },
+   {
+    "lender_or_type": "Lease Liabilities",
+    "amount_cr": 1.287,
+    "note": "Closing balance as at 31st March, 2026; Additions during year Rs 160.52 lakhs; Finance cost Rs 14.02 lakhs; Deletions Rs 21.98 lakhs; Payments Rs 46.61 lakhs"
+   },
+   {
+    "lender_or_type": "Kotak Bank - Vehicle Loan",
+    "amount_cr": 0.0632,
+    "note": "Interest 7.32% p.a., secured by hypothecation of vehicle, EMI Rs 128,710 from Sep 2021 to Aug 2026"
+   },
+   {
+    "lender_or_type": "Kansai Mirai Bank, Japan - Term Loan",
+    "amount_cr": 0,
+    "note": "Interest 1.2% p.a., unsecured, repaid during FY2026"
+   },
+   {
+    "lender_or_type": "Axis Bank, HDFC Bank & Kotak Bank - Working Capital",
+    "amount_cr": 0.0859,
+    "note": "Secured by first pari-passu charge on current assets & tangible PPE (excl. vehicles), collateral of factory land & building at Jhagadia & Hatkanangale, interest 8.00%-9.10%"
+   },
+   {
+    "lender_or_type": "Trade Credit",
+    "amount_cr": 0,
+    "note": "Nil as at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Axis Bank Limited",
+    "amount_cr": null,
+    "note": "Listed as banker"
+   },
+   {
+    "lender_or_type": "HDFC Bank Limited",
+    "amount_cr": null,
+    "note": "Listed as banker"
+   },
+   {
+    "lender_or_type": "Kotak Mahindra Bank Limited",
+    "amount_cr": null,
+    "note": "Listed as banker"
+   }
+  ],
+  "litigation": [
+   "BSE Limited imposed a fine on the Company for delay in compliance with Regulation 6 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015, as on 31st March, 2026. The said matter is not considered material to the Company's operations or going concern status.",
+   "Fine imposed by BSE Limited for non-compliance under Regulation 6 of SEBI (LODR), Regulations 2015 during the financial year 2025-26",
+   "No proceedings have been initiated during the year or are pending against the Company as at March 31, 2026 for holding any benami property under the Benami Transactions (Prohibition) Act, 1988.",
+   "On the basis of our examination and according to the information and explanations given to us, no fraud by the Company or any material fraud on the Company has been noticed or reported during the year.",
+   "Disputed Income Tax Demands pending at CIT(A)/ITAT",
+   "Disputed Indirect Tax Demands (GST/Service Tax/Excise/VAT) amounting to Rs 14.13 lakhs",
+   "The Consolidated Financial Statements disclose the impact of pending litigations on the Consolidated financial position of the Group \u2013 Refer Note 52 to the Consolidated Financial Statements.",
+   "No proceedings initiated or pending against the Holding Company for holding any benami property under the Benami Transactions (Prohibition) Act, 1988.",
+   "There is no transaction with the Struck off Companies under Section 248 or 560 of the Companies, Act 2013."
+  ],
+  "contingent_liabilities": [
+   {
+    "nature": "Income Tax and Goods and Service Tax dispute",
+    "amount_cr": 0.1413
+   },
+   {
+    "nature": "Disputed Income Tax Demands (Pending at CIT(A)/ITAT)",
+    "amount_cr": 0
+   },
+   {
+    "nature": "Disputed Indirect Tax Demands (GST/Service Tax/Excise/VAT)",
+    "amount_cr": 0.1413
    }
   ]
  }

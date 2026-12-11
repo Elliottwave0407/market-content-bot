@@ -6,30 +6,26 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 456996,
  "chunks": 12,
- "chunks_ok": 11,
+ "chunks_ok": 12,
+ "reread": 1,
  "facts": {
   "business": {
    "description": "KSE Limited is an integral part of India's agricultural and livestock ecosystem, contributing to the advancement of animal nutrition through quality, innovation and enduring relationships. The company has interests spanning animal nutrition, edible oils and dairy products.",
    "products": [
     {
-     "name": "Cattle Feed",
+     "name": "Animal Feed (Cattle Feed, Poultry Feed)",
      "share_of_revenue_pct": null,
-     "note": "Includes KS Deluxe Plus, KS Supreme, KS Pushtima Pellet, KS Pushtima Mash, Lamibuff, Milk Boost"
+     "note": "Includes KS Deluxe Plus, KS Supreme, KS Layer Grower Crumble, KS Layer Chick Crumble, KS Pushtima Pellet, KS Layer Mash, Lamibuff, Milk Boost"
     },
     {
-     "name": "Poultry Feed",
+     "name": "Edible Oils (Refined Coconut Oil, Coconut Oil Cake)",
      "share_of_revenue_pct": null,
-     "note": "Includes KS Layer Grower Crumble, KS Layer Chick Crumble"
+     "note": "Leadership position in coconut oil cake processing with national recognition for quality and export excellence"
     },
     {
-     "name": "Edible Oils",
+     "name": "Dairy Products (Vesta brand)",
      "share_of_revenue_pct": null,
-     "note": "Refined coconut oil, coconut oil cake processing"
-    },
-    {
-     "name": "Dairy Products",
-     "share_of_revenue_pct": null,
-     "note": "Vesta brand - Vesta Ghee, Vesta Paneer, Curd, Milk Range, Ice Crush Ball, Conevita Vegan - CocoPalm Fruitae, Tub Milk Lolly Ice Cream Bar, Sundae Fundae"
+     "note": "Includes Vesta Ghee, Vesta Paneer, Vesta Curd, Milk Range, Ice Crush Ball, Conevita Vegan - CocoPalm Fruitae, Tub Milk Lolly Ice Cream Bar, Bulk Pack Paper Cup, Sundae Fundae"
     },
     {
      "name": "Compound cattle feed",
@@ -42,7 +38,7 @@
      "note": ""
     },
     {
-     "name": "Milk products and ice cream",
+     "name": "Dairy products including ice cream",
      "share_of_revenue_pct": null,
      "note": ""
     },
@@ -59,32 +55,42 @@
     {
      "name": "Dairy",
      "share_of_revenue_pct": null,
-     "note": "Continued efforts towards operational stabilisation and strengthening market presence in Kerala and neighbouring regions; challenging market environment impacted performance against planned targets despite improvements in selling prices and cost optimisation measures"
+     "note": "Continued efforts towards operational stabilisation and strengthening market presence in Kerala and neighbouring regions; improvements in selling prices and cost optimisation measures implemented; challenging market environment impacted performance against planned targets"
     },
     {
      "name": "Ice Cream (Vesta brand)",
      "share_of_revenue_pct": null,
-     "note": "Strengthened presence in Kerala market through expansion of distribution network, dealer base enhancement, product innovation and sustained brand-building initiatives; new product variants and premium offerings received encouraging response"
+     "note": "Strengthened presence in Kerala market through expansion of distribution network, dealer base enhancement, product innovation and sustained brand-building initiatives; invested in visibility campaigns, freezer placements and consumer engagement programmes; new product variants and premium offerings received encouraging response"
+    },
+    {
+     "name": "Cattle Feed",
+     "share_of_revenue_pct": null,
+     "note": ""
     },
     {
      "name": "Edible Oil",
      "share_of_revenue_pct": null,
-     "note": "Cost records maintained under Section 148"
+     "note": ""
     },
     {
      "name": "Power Generation",
      "share_of_revenue_pct": null,
-     "note": "Cost records maintained under Section 148"
+     "note": ""
+    },
+    {
+     "name": "Poultry Feed",
+     "share_of_revenue_pct": null,
+     "note": "Flagship brand: KS Poultry Feed; part of Animal Feed Division"
     },
     {
      "name": "Coconut Oil Cake Processing / Solvent Extraction",
      "share_of_revenue_pct": 15.36,
-     "note": "Includes coconut oil refining; flagship brand: Vesta"
+     "note": "Includes coconut oil refining; flagship brand not explicitly named for oil"
     },
     {
      "name": "Milk and Milk Products",
      "share_of_revenue_pct": 3.62,
-     "note": "Includes ghee, paneer, curd; flagship brands: Vesta Dairy Products"
+     "note": "Includes ghee, paneer, curd under Vesta Dairy Products"
     },
     {
      "name": "Ice Cream",
@@ -92,12 +98,22 @@
      "note": "Flagship brand: Vesta Ice Cream; part of Dairy Division"
     },
     {
-     "name": "ready mixed cattle feed",
+     "name": "Oil Cake Processing (Copra Cake, De-oiled Cake)",
      "share_of_revenue_pct": null,
      "note": ""
     },
     {
-     "name": "oil from oil cakes (solvent extraction)",
+     "name": "Dairy Products (Milk, Vesta Ice Cream)",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Ready mixed cattle feed",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Oil extracted from oil cakes (solvent extraction)",
      "share_of_revenue_pct": null,
      "note": ""
     },
@@ -134,7 +150,7 @@
     {
      "name": "Solvent Extracted Coconut oil",
      "share_of_revenue_pct": null,
-     "note": "Sales value not separately disclosed for 2025-26"
+     "note": "Sales value not disclosed for 2025-26"
     },
     {
      "name": "Milk",
@@ -142,7 +158,7 @@
      "note": "Sales value Rs 3,469.37 lakhs in 2025-26"
     },
     {
-     "name": "Raw Materials",
+     "name": "Raw Materials (trading)",
      "share_of_revenue_pct": null,
      "note": "Sales value Rs 214.66 lakhs in 2025-26"
     },
@@ -154,14 +170,17 @@
    ],
    "customers": [
     "Farmers",
-    "Dairy farmers",
-    "Co-operative milk societies",
-    "Dealers and distributors",
     "Dealers",
-    "Consumers in Kerala and neighbouring regions",
-    "Dealers/Distributors",
+    "Distributors",
+    "Co-operative milk societies",
+    "consumers in Kerala and neighbouring regions",
+    "Farmers (cattle and poultry)",
+    "Dealers and distributors",
     "Modern trade channels",
-    "Government and cooperative institutions"
+    "Government and cooperative institutions",
+    "Dairy farmers",
+    "Commercial dairy farms",
+    "Poultry farmers"
    ],
    "geographies": [
     {
@@ -185,7 +204,11 @@
      "share_pct": null
     },
     {
-     "name": "Neighbouring regions",
+     "name": "neighbouring regions",
+     "share_pct": null
+    },
+    {
+     "name": "India",
      "share_pct": null
     },
     {
@@ -193,92 +216,99 @@
      "share_pct": null
     },
     {
-     "name": "India",
+     "name": "Asia-Pacific region (for copra cake sourcing)",
+     "share_pct": null
+    },
+    {
+     "name": "Foreign (exports)",
      "share_pct": null
     }
    ],
+   "value_chain_position": "manufacturer",
+   "end_markets": [
+    "Animal nutrition",
+    "Edible oils",
+    "Dairy products",
+    "Livestock farming",
+    "Poultry farming",
+    "agri-business",
+    "commodities",
+    "FMCG",
+    "animal feed market",
+    "edible oil market",
+    "dairy products market",
+    "ice cream market",
+    "Cattle Feed",
+    "Dairy",
+    "feed industry",
+    "oil extraction",
+    "Dairy farming",
+    "Consumer dairy and ice cream",
+    "Animal nutrition (cattle, poultry)",
+    "Ice cream and dairy products",
+    "animal feed",
+    "oil cake processing"
+   ],
+   "brands_or_certifications": [
+    "KS Deluxe Plus",
+    "KS Supreme",
+    "KS Layer",
+    "KS Pushtima",
+    "Lamibuff",
+    "Milk Boost",
+    "Vesta",
+    "Conevita",
+    "Vesta (ice cream brand)",
+    "KS Cattle Feed",
+    "KS Poultry Feed",
+    "Vesta Ice Cream",
+    "Vesta Dairy Products (Ghee, Paneer & Curd)",
+    "SEA Award for highest processor of coconut oil cake (35+ consecutive years)",
+    "Vesta ice cream",
+    "KSE Limited"
+   ],
    "raw_materials": [
-    "Agricultural commodities",
-    "Coconut oil cake",
     "copra cake",
-    "Coconut oil",
-    "Raw materials for cattle feed",
-    "Milk for dairy products",
+    "coconut oil cake",
+    "raw materials for cattle feed",
     "Molasses",
     "Maize",
     "Soybean meal",
     "De-oiled Rice Bran",
     "Cottonseed cake",
     "Cattle feed ingredients",
-    "Rice Bran",
+    "Rice bran",
+    "Groundnut cake",
+    "Cottonseed de-oiled cake",
+    "Coconut oil",
+    "Acid buff",
+    "raw materials for animal feed",
     "Cotton Seed Cake",
     "Groundnut cake extraction",
     "Gingelly cake",
     "Rapeseed extraction",
-    "Milk",
-    "Others"
-   ],
-   "competitors_named": [
-    "National brands",
-    "Government feed agencies",
-    "Cooperative feed producers"
-   ],
-   "value_chain_position": "manufacturer",
-   "end_markets": [
-    "Animal nutrition",
-    "Livestock farming",
-    "Dairy farming",
-    "Poultry farming",
-    "Edible oils",
-    "Dairy products",
-    "agri-business",
-    "commodities",
-    "FMCG",
-    "Animal husbandry",
-    "Edible oil",
-    "Ice cream",
-    "feed industry",
-    "oil extraction",
-    "Consumer dairy products",
-    "animal feed",
-    "dairy"
-   ],
-   "brands_or_certifications": [
-    "KS Deluxe Plus",
-    "KS Supreme",
-    "KS Pushtima",
-    "Lamibuff",
-    "Milk Boost",
-    "KS Layer",
-    "Vesta",
-    "Conevita Vegan",
-    "Vesta (ice cream)",
-    "KS Cattle Feed",
-    "KS Poultry Feed",
-    "Vesta Ice Cream",
-    "Vesta Dairy Products (Ghee, Paneer & Curd)",
-    "SEA Award for highest processor of coconut oil cake (35+ consecutive years)"
+    "Milk"
    ],
    "plants": [
     {
      "location": "Swaminathapuram, Tamil Nadu",
-     "capacity": "Cattle Feed Plant"
+     "capacity": ""
     },
     {
      "location": "Vedagiri, Kerala",
-     "capacity": "Cattle Feed Plant"
+     "capacity": ""
     },
     {
      "location": "Irinjalakuda, Kerala",
-     "capacity": "Cattle Feed Unit"
+     "capacity": ""
     },
     {
      "location": "Konikkara, Kerala",
-     "capacity": "Dairy Unit"
+     "capacity": ""
     },
     {
      "location": "Thalayuth, Tamil Nadu",
-     "capacity": "Dairy Unit"
+     "capacity": ""
     },
     {
      "location": "Swaminathapuram",
@@ -293,19 +323,7 @@
      "capacity": ""
     },
     {
-     "location": "Irinjalakuda, Kerala",
-     "capacity": ""
-    },
-    {
      "location": "Vedagiri",
-     "capacity": ""
-    },
-    {
-     "location": "Konikkara, Kerala",
-     "capacity": ""
-    },
-    {
-     "location": "Thalayuth, Tamil Nadu",
      "capacity": ""
     },
     {
@@ -313,7 +331,31 @@
      "capacity": ""
     },
     {
-     "location": "Irinjalakuda and Konikkara Units",
+     "location": "Swaminathapuram, Tamil Nadu",
+     "capacity": "Cattle Feed Plant"
+    },
+    {
+     "location": "Vedagiri, Kerala",
+     "capacity": "Cattle Feed Plant"
+    },
+    {
+     "location": "Irinjalakuda, Kerala",
+     "capacity": "Cattle Feed Unit, Oil Cake Processing"
+    },
+    {
+     "location": "KINFRA Kakkachery",
+     "capacity": "Ice Cream Facility"
+    },
+    {
+     "location": "Tuticorin",
+     "capacity": "Warehouse"
+    },
+    {
+     "location": "Irinjalakuda",
+     "capacity": ""
+    },
+    {
+     "location": "Konikkara",
      "capacity": ""
     },
     {
@@ -324,20 +366,26 @@
      "location": "Swaminathapuram Unit, Tamil Nadu",
      "capacity": ""
     }
+   ],
+   "competitors_named": [
+    "Government feed producers",
+    "Cooperative feed producers",
+    "Government feed brands",
+    "Cooperative feed brands"
    ]
   },
   "outlook": [
    {
     "statement": "While global uncertainties may continue to create near-term volatility, we remain optimistic about long-term prospects of India's livestock, dairy and food processing sectors. Rising demand for quality animal nutrition, increasing awareness regarding scientific feeding practices, expanding organised dairy markets and favourable demographic trends provide significant opportunities for sustainable growth.",
-    "period": "Long-term"
+    "period": "long-term"
    },
    {
     "statement": "The Company is actively exploring opportunities to diversify its business portfolio into complementary sectors that offer sustainable and scalable growth. One such area under evaluation is the bio-waste management sector, which is expected to witness significant and sustained demand, driven by increasing environmental awareness, evolving regulatory frameworks and the growing emphasis on sustainable waste management practices.",
-    "period": "Evaluation stage"
+    "period": "evaluation stage"
    },
    {
     "statement": "Building on this momentum, we are now preparing to expand our footprint beyond our traditional markets, with Maharashtra identified as the first step in our strategy to establish a pan-India presence.",
-    "period": "Future"
+    "period": "future"
    },
    {
     "statement": "With the induction of Mr. Dony Akkarakaran George as Managing Director, the Company expects stronger leadership in marketing and commercial strategy, which is anticipated to lead to better market positioning and improved profitability over the medium term.",
@@ -345,7 +393,7 @@
    },
    {
     "statement": "The Company expects improvement in operational efficiencies, business performance and profitability through continued leadership and management support from Mr. Paul Francis.",
-    "period": "not specified"
+    "period": "tenure of re-appointment"
    },
    {
     "statement": "The Company has undertaken a redefined strategic approach for the Dairy Division, and the benefits of these initiatives are expected to be realised progressively over the coming years.",
@@ -356,20 +404,48 @@
     "period": "long-term"
    },
    {
-    "statement": "Animal Feed Division: Focus on geographic diversification, product innovation, dealer network expansion, and strengthening poultry feed business to offset structural demand challenges in traditional markets; shift towards premium and higher-margin products.",
-    "period": "FY 2026-27 and medium term"
-   },
-   {
-    "statement": "Oil Cake Processing Division: Continue to benefit from favourable market conditions for coconut oil cake; capital expenditure on Tuticorin Warehouse Project to enhance logistics efficiency, raw material handling, and inventory management; construction of 30,000 sq. ft. warehouse at Irinjalakuda Cattle Feed Facility to augment storage capacity.",
+    "statement": "The Company is also constructing a 30,000 sq. ft. warehouse at its Irinjalakuda Cattle Feed Facility in Kerala. As of March 31, 2026, expenditure amounting to Rs.240.55 lakhs had been incurred on the project, which is expected to be completed and capitalised during the next financial year.",
     "period": "FY 2026-27"
    },
    {
-    "statement": "Dairy Division: Focus on expanding value-added dairy product portfolio, enhancing operational efficiency, increasing market penetration, and implementing cost optimisation measures; anticipated increase in milk prices expected to support turnaround in Milk Division's performance.",
-    "period": "FY 2026-27 and years ahead"
+    "statement": "The Animal Feed Division will focus on geographic diversification, product innovation, dealer network expansion, and strengthening poultry feed business to offset structural demand challenges in traditional markets.",
+    "period": "FY 2026-27 and beyond"
    },
    {
-    "statement": "Ice Cream Business (Vesta Brand): Continue focus on expanding portfolio of value-added products, enhancing operational efficiency, increasing market penetration, and implementing cost optimisation measures; investments in brand development, capacity enhancement, premiumisation, and geographic expansion to support sustained growth.",
-    "period": "Years ahead"
+    "statement": "The Oil Cake Processing Division will continue to focus on improving operational efficiency, optimizing costs, and sustaining margin growth, supported by favourable market conditions and the commissioned Tuticorin warehouse.",
+    "period": "FY 2026-27 and beyond"
+   },
+   {
+    "statement": "The Dairy Division will focus on expanding value-added product portfolio, enhancing operational efficiency, increasing market penetration, and implementing cost optimisation measures; anticipated increase in milk prices expected to support turnaround in Milk Division.",
+    "period": "FY 2026-27 and beyond"
+   },
+   {
+    "statement": "Ongoing investments in brand development, capacity enhancement, premiumisation, and geographic expansion will support sustained growth.",
+    "period": "Coming years"
+   },
+   {
+    "statement": "Cattle Feed Division demand anticipated to gradually stabilise supported by growing awareness of balanced animal nutrition, continued growth of commercial dairy farming, and expected recovery in livestock populations across Tamil Nadu and parts of Kerala.",
+    "period": "FY 2026-27"
+   },
+   {
+    "statement": "Poultry feed sub-segment continues to offer significant growth potential with healthy demand outlook and favourable margin profiles; Company will continue investing in this business line.",
+    "period": "FY 2026-27"
+   },
+   {
+    "statement": "Dairy segment expected to gradually strengthen financial performance though profitability constrained by persistent mismatch between milk procurement costs and retail selling prices; upward revision of milk prices by Government critical for margin improvement.",
+    "period": "FY 2026-27"
+   },
+   {
+    "statement": "Ice cream business outlook remains positive with demand for Vesta ice cream set to grow further supported by brand investments, increased advertising, portfolio premiumisation, and new production facilities at KINFRA Kakkachery.",
+    "period": "FY 2026-27"
+   },
+   {
+    "statement": "Oil Cake Processing Division may face raw material constraints due to lower coconut yield; expected to rely more heavily on copra cake sourced from domestic and overseas suppliers; refined coconut oil prices expected to remain elevated supporting realisations but forex volatility complicates procurement.",
+    "period": "FY 2026-27"
+   },
+   {
+    "statement": "Overall cautiously optimistic outlook for FY 2026-27; Company well-positioned to navigate near-term headwinds and establish solid foundation for sustainable growth leveraging brand equity, technical expertise, customer relationships, and financial prudence.",
+    "period": "FY 2026-27"
    }
   ],
   "capex_plans": [
@@ -379,52 +455,22 @@
     "timeline": "FY 2025-26"
    },
    {
-    "item": "Automatic Batching System at Swaminathapuram Cattle Feed Plant",
+    "item": "Automatic Batching System at Swaminathapuram Cattle Feed Plant, Tamil Nadu",
     "amount_cr": 5.4848,
     "timeline": "FY 2025-26"
    },
    {
-    "item": "Hammer Mill at Vedagiri Cattle Feed Plant",
+    "item": "Hammer Mill at Vedagiri Cattle Feed Plant, Kerala",
     "amount_cr": 0.9578,
     "timeline": "FY 2025-26"
    },
    {
-    "item": "Molasses Storage Tank at Irinjalakuda Cattle Feed Unit",
+    "item": "Molasses Storage Tank at Irinjalakuda Cattle Feed Unit, Kerala",
     "amount_cr": 0.4713,
     "timeline": "FY 2025-26"
    },
    {
-    "item": "Ice Cream Cup and Cone Filling Machine at Konikkara Unit",
-    "amount_cr": 0.2723,
-    "timeline": "FY 2025-26"
-   },
-   {
-    "item": "Cold Room Container at Thalayuth Unit",
-    "amount_cr": 0.1621,
-    "timeline": "FY 2025-26"
-   },
-   {
-    "item": "30,000 sq. ft. warehouse at Irinjalakuda Cattle Feed Facility",
-    "amount_cr": 2.4055,
-    "timeline": "Expected completion next financial year"
-   },
-   {
-    "item": "energy conservation equipment or alternate energy projects",
-    "amount_cr": 0,
-    "timeline": "2025-2026"
-   },
-   {
-    "item": "Tuticorin Warehouse Project",
-    "amount_cr": 10.39,
-    "timeline": "Incurred in previous year (FY 2024-25); expected to be completed and capitalised during FY 2026-27"
-   },
-   {
-    "item": "Blast Freezers at Vedagiri and Konikkara facilities",
-    "amount_cr": null,
-    "timeline": "Commissioned during previous year (FY 2024-25)"
-   },
-   {
-    "item": "Ice Cream Candy Machine at Konikkara Unit, Kerala",
+    "item": "Ice Cream Cup and Cone Filling Machine at Konikkara Unit, Kerala",
     "amount_cr": 0.2723,
     "timeline": "FY 2025-26"
    },
@@ -436,22 +482,97 @@
    {
     "item": "30,000 sq. ft. warehouse at Irinjalakuda Cattle Feed Facility, Kerala",
     "amount_cr": 2.4055,
-    "timeline": "Capital expenditure incurred as on March 31, 2026; expected to be completed in FY 2026-27"
+    "timeline": "Expected completion in FY 2026-27"
    },
    {
-    "item": "Construction of molasses tanks at Irinjalakuda Unit, Kerala",
+    "item": "Blast Freezers at Vedagiri and Konikkara facilities",
     "amount_cr": null,
-    "timeline": "Completed and capitalised during current year"
+    "timeline": "Commissioned during previous year (FY 2024-25); benefits evident in FY 2025-26"
    },
    {
-    "item": "Installation of Automatic Batching System at Swaminathapuram Unit, Tamil Nadu",
-    "amount_cr": null,
-    "timeline": "Completed and capitalised during current year"
+    "item": "Tuticorin Warehouse Project",
+    "amount_cr": 10.39,
+    "timeline": "Capital expenditure incurred in previous year (FY 2024-25); facility expected to enhance logistics efficiency"
    },
    {
-    "item": "Construction of new godown at Irinjalakuda Unit, Kerala",
+    "item": "Continuous CIP Machine at Konikkara Unit, Kerala",
+    "amount_cr": 0.2723,
+    "timeline": "Commissioned during FY 2025-26"
+   },
+   {
+    "item": "Cold Room Container at Thalayuth Unit, Tamil Nadu",
+    "amount_cr": 0.1621,
+    "timeline": "Capitalised during FY 2025-26"
+   },
+   {
+    "item": "30,000 sq. ft. warehouse at Irinjalakuda Cattle Feed Facility, Kerala",
+    "amount_cr": 2.4055,
+    "timeline": "Under construction as on March 31, 2026; expected to be completed and capitalised during FY 2026-27"
+   },
+   {
+    "item": "Automatic Batching System at Swaminathapuram Cattle Feed Plant, Tamil Nadu",
+    "amount_cr": 5.4848,
+    "timeline": "Commissioned and capitalised in FY 2025-26"
+   },
+   {
+    "item": "New Hammer Mill at Vedagiri Cattle Feed Plant, Kerala",
+    "amount_cr": 0.9578,
+    "timeline": "Commissioned in FY 2025-26"
+   },
+   {
+    "item": "Molasses Storage Tank at Irinjalakuda Cattle Feed Unit, Kerala",
+    "amount_cr": 0.4713,
+    "timeline": "Capitalised in FY 2025-26"
+   },
+   {
+    "item": "New Irinjalakuda Cattle Feed warehouse",
     "amount_cr": null,
-    "timeline": "Additional expenditure incurred during current year"
+    "timeline": "Planned for FY 2026-27"
+   },
+   {
+    "item": "KINFRA Ice Cream Facility and Blast Freezers at KINFRA Kakkachery",
+    "amount_cr": null,
+    "timeline": "Completed (leveraging completed capital investments)"
+   },
+   {
+    "item": "Tuticorin warehouse",
+    "amount_cr": null,
+    "timeline": "Completed (leveraging completed capital investments)"
+   },
+   {
+    "item": "Animal Feed segment capital expenditure",
+    "amount_cr": 6.42,
+    "timeline": "2025-26"
+   },
+   {
+    "item": "Oil cake processing segment capital expenditure",
+    "amount_cr": 0.08,
+    "timeline": "2025-26"
+   },
+   {
+    "item": "Dairy segment capital expenditure",
+    "amount_cr": 0.9,
+    "timeline": "2025-26"
+   },
+   {
+    "item": "Unallocated capital expenditure",
+    "amount_cr": 1.4,
+    "timeline": "2025-26"
+   },
+   {
+    "item": "construction of molasses tanks at the Irinjalakuda Unit, Kerala",
+    "amount_cr": null,
+    "timeline": "completed and capitalised during the current year"
+   },
+   {
+    "item": "installation of an Automatic Batching System at the Swaminathapuram Unit, Tamil Nadu",
+    "amount_cr": null,
+    "timeline": "completed and capitalised during the current year"
+   },
+   {
+    "item": "construction of a new godown at the Irinjalakuda Unit, Kerala",
+    "amount_cr": null,
+    "timeline": "additional expenditure incurred during the year"
    }
   ],
   "risks": [
@@ -460,50 +581,88 @@
    "Volatility in agricultural commodity prices",
    "Currency movements",
    "Intense market competition",
-   "Distribution challenges in dairy business",
    "Fluctuations in raw material prices",
+   "Distribution challenges in dairy business",
+   "Global economic uncertainties",
    "Geopolitical tensions",
    "Supply chain disruptions",
    "Inflationary pressures",
-   "Volatility in commodity prices",
-   "Lower cattle population in Kerala",
-   "Competitive market conditions in Kerala",
-   "Changing market dynamics and margin pressures in oil cake processing",
-   "Challenging market environment in dairy industry",
-   "Market dynamics impacting performance against planned targets",
-   "Some risks which may pose challenges are set out in the Management Discussion and Analysis",
+   "inadequacy or absence of profits during any financial year of the tenure",
+   "lower cattle population and competitive market conditions in Kerala affecting Animal Feed Division",
+   "changing market dynamics and margin pressures in Oil Cake Processing Division",
+   "challenging market environment in dairy industry impacting Dairy Division performance",
+   "flood-related damages (insurance claim of Rs.2.51 crores received)",
+   "There are no risks which in the opinion of the Board threaten the existence of your Company. However, some of the risks which may pose challenges are set out in the Management Discussion and Analysis which forms part of this report.",
    "financial risks",
    "operational risks",
    "sectoral risks",
-   "sustainability (ESG related) risks",
+   "sustainability risks (particularly ESG related risks)",
    "information risks",
    "cyber security risks",
    "Volatility in raw material prices (maize, soybean meal, de-oiled rice bran, copra cake, cottonseed cake)",
-   "Subsidised competition from Government and cooperative feed producers in Kerala",
-   "Exchange rate risk due to significant copra cake imports from Philippines, Indonesia, and Sri Lanka",
+   "Subsidised competition from Government and cooperative feed producers, particularly in Kerala",
+   "Exchange rate risk due to significant copra cake imports from Philippines, Indonesia, Sri Lanka",
    "Coconut oil price volatility and copra cake availability challenges",
    "Labour dependency and rising wage costs in Kerala",
    "Weather and agricultural shifts (monsoon failures, erratic rainfall, cropping pattern changes)",
-   "Decline in cattle population in Kerala leading to pressure on animal feed demand",
+   "Declining cattle population in Kerala leading to reduced feed demand",
    "Geopolitical instability disrupting commodity and energy markets",
-   "Market sensitivity to price adjustments in price-sensitive markets",
+   "Market sensitivity to price adjustments risking volume contraction",
    "Irregular monsoons and climate variability affecting crop yields",
    "Infrastructure and logistics constraints increasing wastage and operational costs",
    "Limited awareness among smallholder farmers about compound feed benefits",
    "Disease outbreaks (avian flu, foot-and-mouth disease) reducing feed demand",
-   "Uncertainty from government policy on export restrictions on key raw materials",
+   "Government policy uncertainty regarding export restrictions on key raw materials",
    "Declining participation in cattle rearing due to inadequate income generation",
-   "Liquidity risk",
-   "Market risk",
-   "Credit risk",
-   "Foreign currency risk",
-   "Actuarial risk",
-   "Investment risk",
-   "Legislative risk"
+   "Raw Material Price Volatility: High and unpredictable prices for essential feed ingredients (soybean meal, rice bran, maize, copra cake) driven by supply chain disruptions, irregular weather, government interventions, geopolitical factors, and competing demand from food and biofuel industries",
+   "Competitive Landscape \u2014 Subsidised Players: Government and Cooperative feed players in Kerala create uneven competitive landscape; Government control over milk prices limits dairy farmers' capacity to absorb feed cost increases",
+   "Exchange Rate Fluctuations: Significant portion of copra cake imported from Sri Lanka and Philippines; volatility in INR/USD and INR/PHP poses material risks to procurement costs",
+   "Coconut Oil Price Volatility and Copra Cake Availability: Rising coconut oil prices support Oil Cake Processing profitability but scarcity of de-oiled copra cake challenges feed production; increased Asia-Pacific demand raises supply constraints and pricing pressure",
+   "Weather and Agricultural Shifts: Monsoon failures, erratic rainfall, and shifts in cropping patterns towards higher-value cash crops reduce availability of essential oilseeds and grains",
+   "Labour Dependency and Escalating Costs: Labour-intensive operations in Kerala face ongoing shortages, resulting in rising wage costs and operational strain, especially in margin-sensitive segments",
+   "Working Capital and Credit Exposure: Growth in Ice Cream and Dairy Divisions increases dealer and distributor credit exposure; delays in receivables or distributor defaults may create liquidity pressures",
+   "Liquidity risk - difficulty in raising funds to meet commitments",
+   "Market risk - interest rate risk from financial liabilities, price risk from mutual fund investments",
+   "Credit risk - counterparty default on contractual obligations",
+   "Foreign currency risk - exchange rate fluctuations on USD denominated transactions",
+   "Actuarial risk - benefits cost more than expected",
+   "Investment risk - reductions in market value of underlying investments",
+   "Legislative risk - changes to regulation/legislation governing employee benefit plans",
+   "The Company has not traded or invested in crypto currency or virtual currency during the year.",
+   "The Company has not been declared wilful defaulter by any bank or financial institution or other lender or government or any government authority.",
+   "The Company does not have any benami property held in its name. No proceedings have been initiated on or are pending against the Company for holding benami property under the Benami Transactions (Prohibition) Act, 1988 (45 of 1988) and Rules made thereunder.",
+   "The Company does not have any holding or subsidiary company.",
+   "The Company does not have any transactions with companies struck off.",
+   "The Company does not have any charges or satisfaction which is yet to be registered with ROC (Registrar of Companies) beyond the statutory period.",
+   "The Company has not received any fund from any person(s) or entity(ies), including foreign entities (Funding Party) with the understanding (whether recorded in writing or otherwise) that the Company shall directly or indirectly lend or invest in other persons or entities identified in any manner whatsoever by or on behalf of the Funding Party (Ultimate Beneficiaries) or provide any guarantee, security or the like on behalf of the Ultimate Beneficiaries.",
+   "The Company has not advanced or loaned or invested funds to any other person(s) or entity(ies), including foreign entities (Intermediaries) with the understanding that the Intermediary shall directly or indirectly lend or invest in other persons or entities identified in any manner whatsoever by or on behalf of the company (Ultimate Beneficiaries) or provide any guarantee, security or the like to or on behalf of the Ultimate Beneficiaries.",
+   "The Company has not surrendered or disclosed any transaction, previously unrecorded in the books of account, in the tax assessments under the Income Tax Act, 1961 as income during the year."
   ],
   "auditor": {
    "name": "M/s. BBS & Associates, Cost Accountants, Ernakulam (Firm Registration No. 101421)",
-   "opinion": "No qualification, reservation, adverse remark or disclaimer"
+   "opinion": "The Statutory Auditors' Report for the financial year ended 31st March, 2026 does not contain any qualification, reservation, adverse remark or disclaimer.",
+   "key_audit_matters": [
+    "Key Information technology (IT) systems used in financial reporting process - Company's key financial accounting and reporting processes highly dependent on information systems including automated controls; using in-house developed ERP solution not yet evolved into full fledged end-to-end solution while handling large transaction volumes at multiple locations"
+   ],
+   "qualifications_or_emphasis": [
+    "Note No.23.2: Classification of trade payables under MSMED Act 2006 based on information available with company",
+    "Note No.36.9: Balances in accounts (except banks and few trade receivables) subject to confirmation",
+    "Note No.17.5: Amendment of capital clause in Articles of Association in ensuing AGM",
+    "Note No.18.1(c): Proposed payment of commission/remuneration to non-executive directors",
+    "Note No.20.1: Assessment on impact of New Labour Code",
+    "The software in respect of register of fixed assets is under upgradation.",
+    "There was a delay of 7 days in transferring amount of Rs 11.85 Lakhs related to unpaid dividend for FY 2017-18 required to be transferred to the Investor Education and Protection Fund by the Company during the year.",
+    "No material discrepancies in physical verification of PPE and inventory.",
+    "Title deeds of immovable properties held in the name of the Company.",
+    "No revaluation of PPE and intangible assets during the year.",
+    "No proceedings for benami property.",
+    "No default in repayment of loans/borrowings to banks/financial institutions.",
+    "No fraud noticed or reported during the year.",
+    "No whistle blower complaints received.",
+    "Company has not incurred cash losses in current and immediately preceding financial year.",
+    "No resignation of statutory auditors during the year.",
+    "No material uncertainty exists regarding company's capability to meet liabilities falling due within one year from balance sheet date."
+   ]
   },
   "governance": {
    "director_changes": [
@@ -516,52 +675,31 @@
     "Appointment of Mrs. Suja Davis as Director liable to retire by rotation",
     "Appointment of Mr. Mampilly Paul Giji (DIN 01688499) as Director liable to retire by rotation",
     "Appointment of Mr. Paul Francis as Director not liable to retire by rotation",
-    "Mr. M.P. Jackson ceased as Managing Director w.e.f. 31st March 2026, continues as Non-Executive Director",
+    "Mr. M.P. Jackson ceased to be Managing Director w.e.f. 31st March 2026 and continues as Non-Executive Director",
     "Appointment of Mr. Dony Akkarakaran George (DIN: 09211623) as Managing Director for 3 years from 01 June 2026 to 31 May 2029",
-    "Re-appointment of Mr. Paul Francis (DIN: 00382797) as Executive Director for 5 years from 01 October 2026",
+    "Re-appointment of Mr. Paul Francis (DIN: 00382797) as Executive Director for 5 years from 1st October 2026",
     "Appointment of Mr. Mampilly Paul Giji (DIN: 01688499) as Non-Executive, Non-Independent Director",
     "Appointment of Mrs. Suja Davis (DIN: 11213213) as Non-Executive, Non-Independent Director",
     "Retirement of Mr. M.P. Jackson, Non-Executive Director and former Managing Director",
-    "Mr. M.P. Jackson ceased as Managing Director w.e.f. 1st April 2026, continues as Non-Executive Director",
-    "Mr. Dony Akkarakaran George appointed as Managing Director for 3 years w.e.f. 1st June 2026",
-    "Mr. Paul Francis to complete term as Executive Director on 30th September 2026, recommended for re-appointment for 3 years w.e.f. 1st October 2026",
-    "Mr. Mampilly Paul Giji appointed as Non-Executive Non-Independent Director w.e.f. 29th August 2026",
-    "Mrs. Suja Davis appointed as Non-Executive Non-Independent Director w.e.f. 29th August 2026",
+    "Mr. M.P. Jackson ceased as Managing Director effective 1st April 2026, continues as Non-Executive Director",
+    "Mr. Dony Akkarakaran George appointed as Managing Director for three years effective 1st June 2026",
+    "Mr. Paul Francis (Executive Director) unwilling to seek re-appointment, will cease upon conclusion of AGM",
+    "Mr. Mampilly Paul Giji appointed as Non-Executive Non-Independent Director effective 29th August 2026",
+    "Mrs. Suja Davis appointed as Non-Executive Non-Independent Director effective 29th August 2026",
     "Dr. Jose Paul Thaliyath, Mrs. Nina Paul, Mr. Jose John, Mr. K. Hari Kumar, Mr. Paul Jose continue as Independent Directors",
+    "Dr. Pyarelal K.C. and Ms. Danesa Raghulal retire by rotation and offer themselves for re-appointment",
     "Mr. Shaji P. Jacob voluntarily retired from office of Director",
-    "Sub-division of equity shares from Rs.10 each into 10 equity shares of Re.1 each approved at AGM on September 20, 2025",
+    "The Company had obtained shareholders' approval by way of Ordinary Resolution at the Annual General Meeting held on September 20, 2025, for sub-division of its equity shares from Rs.10 each into 10 equity shares of Re.1 each pursuant to Section 61 of the Companies Act, 2013. The sub-division was subsequently implemented and the corresponding corporate actions were completed. However, it was observed that the Articles of Association of the Company were not amended prior to giving effect to the said sub-division.",
     "Mr. M P Jackson resigned as Managing Director w.e.f. 01.04.2026",
     "Mr. Dony Akkarakaran George assumed charge as Whole Time Director w.e.f. 01.07.2025",
-    "Mrs. Seena Sabu appointed as Non-Executive Director w.e.f. 20.09.2025 in place of Mrs. Seema Davis who ceased to be a Director w.e.f. same date",
+    "Mrs. Seena Sabu appointed as Non-Executive Director w.e.f. 20th September 2025 in place of Mrs. Seema Davis who ceased to be a Director on the same date",
     "Mr. Krishnan Harikumar (DIN: 00388466) appointed on 25/09/2024",
     "Mr. Shaji Puthenpurayil Jacob (DIN: 10647012) appointed on 03/09/2024",
-    "Mrs. Seena Sabu Kalaparambath Pathadan (DIN: 11142271) appointed on 20/09/2025"
+    "Mrs. Seena Sabu Kalaparambath Pathadan (DIN: 11142271) appointed on 20/09/2025",
+    "On the basis of written representations received from the directors as on 31st March,2026 taken on record by the Board of Directors, none of the directors is disqualified as on 31st March,2026 from being appointed as a director in terms of Section 164(2) of the Act"
    ],
+   "auditor_change": "M/s. Sridhar & Co. were re-appointed as the Statutory Auditors of the Company at the 61st Annual General Meeting held in the year 2025, for a second term of five consecutive years commencing from the conclusion of the 61st AGM until the conclusion of the 66th AGM, to conduct the audit of the financial statements of the Company for the financial years 2025\u201326 to 2029\u201330.",
    "top_shareholders": [
-    {
-     "name": "Mr. Paul Francis",
-     "pct": null
-    },
-    {
-     "name": "Mr. Mampilly Paul Giji",
-     "pct": null
-    },
-    {
-     "name": "Mrs. Suja Davis",
-     "pct": null
-    },
-    {
-     "name": "Mr. Dony Akkarakaran George",
-     "pct": null
-    },
-    {
-     "name": "Ms. Danesa Raghulal",
-     "pct": null
-    },
-    {
-     "name": "Dr. Pyarelal K.C.",
-     "pct": null
-    },
     {
      "name": "PJD Properties and Investments P. Ltd.",
      "pct": 19.52
@@ -583,6 +721,34 @@
      "pct": 0.85
     },
     {
+     "name": "T.R. Ragulal",
+     "pct": 0.73
+    },
+    {
+     "name": "Reena Gigi",
+     "pct": 0.46
+    },
+    {
+     "name": "Thandassery Raghavan Vijayakumar",
+     "pct": 0.16
+    },
+    {
+     "name": "Danesa Raghulal Thandassery",
+     "pct": 0.16
+    },
+    {
+     "name": "Hemjith Vasudevan",
+     "pct": 0.16
+    },
+    {
+     "name": "Ebin Paulson",
+     "pct": 0.18
+    },
+    {
+     "name": "Kollara Chathunny Pyarelal",
+     "pct": 0.7
+    },
+    {
      "name": "Paul Francis",
      "pct": 0.84
     },
@@ -591,12 +757,16 @@
      "pct": 0.7
     },
     {
-     "name": "Kollara Chathunny Pyarelal",
-     "pct": 0.7
-    },
-    {
      "name": "Lathika C M",
      "pct": 0.69
+    },
+    {
+     "name": "Gayathri Vijayaraghavan",
+     "pct": 0.66
+    },
+    {
+     "name": "Siddharth Vijayaraghavan",
+     "pct": 0.63
     },
     {
      "name": "Sunny Francis",
@@ -605,9 +775,64 @@
     {
      "name": "John Francis",
      "pct": 0.68
+    },
+    {
+     "name": "Mercy Bastian",
+     "pct": 0.56
+    },
+    {
+     "name": "Suja Johnson",
+     "pct": 0.53
+    },
+    {
+     "name": "Sonia Sunny",
+     "pct": 0.47
+    },
+    {
+     "name": "Beena Kailashnathan",
+     "pct": 0.43
+    },
+    {
+     "name": "Sheela Rajiven",
+     "pct": 0.43
+    },
+    {
+     "name": "Sini R. Santosh",
+     "pct": 0.43
+    },
+    {
+     "name": "Johnson P D",
+     "pct": 0.4
+    },
+    {
+     "name": "Prakasan K C",
+     "pct": 0.4
+    },
+    {
+     "name": "Beena John",
+     "pct": 0.38
+    },
+    {
+     "name": "Dony A G",
+     "pct": 0.37
+    },
+    {
+     "name": "Antony A G",
+     "pct": 0.36
+    },
+    {
+     "name": "Anto P D",
+     "pct": 0.35
+    },
+    {
+     "name": "Daisy Jose",
+     "pct": 0.33
+    },
+    {
+     "name": "Mariamma Anto",
+     "pct": 0.33
     }
    ],
-   "auditor_change": "M/s. Sridhar & Co. re-appointed as Statutory Auditors for second term of five years (2025-26 to 2029-30)",
    "promoter_holding_pct": 22.99
   },
   "people": {
@@ -646,19 +871,19 @@
     },
     {
      "name": "Mr. Paul Francis",
-     "role": "Director (appointment proposed)"
+     "role": "Director"
     },
     {
-     "name": "Mr. Mampilly Paul Giji",
-     "role": "Director (appointment proposed)"
+     "name": "Mr. M.P. Jackson (DIN: 01889504)",
+     "role": "Non-Executive Director (former Managing Director)"
     },
     {
      "name": "Mrs. Suja Davis",
-     "role": "Director (appointment proposed)"
+     "role": "Director"
     },
     {
-     "name": "Mr. M.P. Jackson",
-     "role": "Non-Executive Director (former Managing Director)"
+     "name": "Mr. Mampilly Paul Giji (DIN 01688499)",
+     "role": "Director"
     },
     {
      "name": "Mr. Dony Akkarakaran George",
@@ -666,7 +891,7 @@
     },
     {
      "name": "Mr. Paul Francis",
-     "role": "Executive Director (re-appointed w.e.f. 01 October 2026)"
+     "role": "Executive Director (re-appointed w.e.f. 1st October 2026)"
     },
     {
      "name": "Mr. Mampilly Paul Giji",
@@ -682,7 +907,7 @@
     },
     {
      "name": "Mr. Dony Akkarakaran George",
-     "role": "Managing Director (w.e.f. 1st June 2026)"
+     "role": "Managing Director (effective 1st June 2026)"
     },
     {
      "name": "Mr. Senthil Kumar Nallamuthu",
@@ -693,16 +918,20 @@
      "role": "Company Secretary"
     },
     {
-     "name": "Mr. Paul Francis",
-     "role": "Executive Director"
-    },
-    {
      "name": "Mr. M.P. Jackson",
      "role": "Non-Executive Director (former Managing Director until 31st March 2026)"
     },
     {
+     "name": "Mr. Paul Francis",
+     "role": "Executive Director (until conclusion of AGM)"
+    },
+    {
      "name": "Mr. M.P. Jackson",
      "role": "Managing Director"
+    },
+    {
+     "name": "Mr. Paul Francis",
+     "role": "Executive Director"
     },
     {
      "name": "Mr. Tom Jose",
@@ -829,10 +1058,6 @@
      "role": "Whole Time Director (DIN: 09211623)"
     },
     {
-     "name": "Senthil Kumar Nallamuthu",
-     "role": "Chief Financial Officer"
-    },
-    {
      "name": "Paul Francis",
      "role": "Executive Director (DIN: 00382797)"
     },
@@ -841,12 +1066,20 @@
      "role": "Director (DIN: 01889504)"
     },
     {
+     "name": "Senthil Kumar Nallamuthu",
+     "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Managing Director",
+     "role": "Managing Director"
+    },
+    {
      "name": "Mr. Dony Akkarakaran George",
      "role": "Whole Time Director"
     },
     {
      "name": "Mr. Tom Jose",
-     "role": "Chairman (Non-Executive Director)"
+     "role": "Non-Executive Director"
     },
     {
      "name": "Ms. Marykutty Varghese",
@@ -891,6 +1124,22 @@
     {
      "name": "Ms. Seena Sabu",
      "role": "Non-Executive Director"
+    },
+    {
+     "name": "Tom Jose",
+     "role": "Chairman (DIN : 01971467)"
+    },
+    {
+     "name": "Dony A.G.",
+     "role": "Whole Time Director (DIN : 09211623)"
+    },
+    {
+     "name": "Paul Francis",
+     "role": "Executive Director (DIN : 00382797)"
+    },
+    {
+     "name": "M.P. Jackson",
+     "role": "Director (DIN : 01889504)"
     }
    ],
    "employees": 832
@@ -900,46 +1149,47 @@
    "Revenue from Operations: Rs 1,680.48 crore (FY 2025-26) vs Rs 1,649.53 crore (previous year)",
    "Profit Before Tax: Rs 114.07 crore",
    "Profit After Tax: Rs 84.04 crore",
-   "Earnings per share: Rs 26.26 (on post sub-division equity capital)",
+   "Earnings per share: Rs 26.26 (post sub-division equity capital)",
    "Net worth: Rs 349.50 crore as on 31st March 2026",
    "Final dividend recommended: Rs 7.50 per equity share (face value Rs 1 each)",
    "Interim dividend paid: Rs 5.00 per equity share",
    "Total dividend for FY 2025-26: Rs 12.50 per equity share",
    "Aggregate dividend amount: Rs 40 crores",
    "CSR spend: Approximately Rs 91 lakh across Kerala and Tamil Nadu",
-   "Market share: 52% in Kerala cattle feed, #1 in Kerala retail touch points (20,000+), #2 in Tamil Nadu cattle feed, 1,400+ co-operative milk societies, 740+ cattle feed dealers",
-   "Leadership position in coconut oil cake processing with national recognition for quality and export excellence",
+   "Market position: #1 in cattle feed in Kerala (52% market share), #2 in Tamil Nadu",
+   "Distribution network: 20,000+ retail touch points, 1,400+ co-operative milk societies, 740+ cattle feed dealers",
    "Strategic priorities: Expanding into new markets (Maharashtra), advancing animal nutrition, strengthening market reach, driving product diversification, creating lasting farmer value, prepared for tomorrow",
-   "In Memoriam: Late Mr. A.P. George, Former Managing Director",
+   "In memoriam: Late Mr. A.P. George, Former Managing Director",
    "Authorised Share Capital increased from Rs.10 Crore to Rs.20 Crore by creation of additional 10 Crore equity shares of Re.1 each",
-   "Cancellation of 28,200 equity shares of Re.1 each (issued but unsubscribed from 1987 Rights Issue)",
-   "Approval for acceptance of deposits from public/members under Companies Act, 2013",
-   "Remuneration to Non-Executive Directors up to 1% of net profits per year from FY 2025-26",
-   "Cost Auditor remuneration: Rs.2,25,000 plus GST and out-of-pocket expenses for FY ending 31st March 2027",
    "Adoption of new Articles of Association aligned with Companies Act, 2013",
-   "AGM scheduled with remote e-voting from 26th Aug 2026 (9:00 AM) to 28th Aug 2026 (5:00 PM)",
-   "Register of Members closed from 23rd Aug 2026 to 29th Aug 2026",
-   "Final dividend of Rs.7.50 per share recommended (interim Rs.5.00 paid Feb 2026, total Rs.12.50)",
-   "Dividend record date: 21st August 2026",
+   "Cancellation of 28,200 equity shares of Re.1 each forming part of issued but unsubscribed share capital from 1987 Rights Issue",
+   "Approval for acceptance of deposits from public/members within limits under Companies Act, 2013 and Companies (Acceptance of Deposits) Rules, 2014",
+   "Cost Auditor M/s. BBS & Associates appointed for FY 2026-27 at remuneration of Rs.2,25,000 plus GST and out of pocket expenses",
+   "Payment of commission to Non-Executive Directors not exceeding 1% of net profits per financial year from FY ending 31st March 2026",
+   "Register of Members and Share Transfer Books closed from 23rd August 2026 to 29th August 2026",
+   "Remote e-voting period: 26th August 2026 (9:00 a.m.) to 28th August 2026 (5:00 p.m.)",
+   "Cut-off date for e-voting: 21st August 2026",
+   "AGM Notice and Annual Report 2025-26 sent electronically to registered email addresses",
    "ISIN: INE953E01022",
-   "Registrar: MUFG Intime India Private Limited, Coimbatore",
-   "AGM scheduled for 29th August 2026; remote e-voting period 26th August 2026 (9:00 a.m.) to 28th August 2026 (5:00 p.m.); cut-off date 22nd August 2026",
-   "Proposed increase in Authorised Share Capital from Rs. 10 crore to Rs. 20 crore by creation of additional 10 crore equity shares of Re.1 each",
-   "Proposed adoption of new Articles of Association aligned with Companies Act, 2013",
-   "Proposed cancellation of historical issued but unsubscribed share capital (28,200 equity shares of Re.1 each originating from 1987 rights issue)",
-   "Approval sought for acceptance/renewal of deposits from public/members under Sections 73 and 76 of Companies Act, 2013",
-   "Approval sought for transfer of motor car to retiring Managing Director Mr. M.P. Jackson as a one-time retirement benefit without monetary consideration",
-   "Cost Auditor M/s. BBS & Associates appointed for FY ending 31st March 2026 at remuneration of Rs. 2,25,000 plus GST and out-of-pocket expenses",
-   "Introduction of SWAYAM web-based application by RTA MUFG Intime India Private Limited for shareholder services",
-   "Scrutinizer for AGM voting: CS Nikhil George Pinto or CS Tracy Caesar of M/s. CaesarPintoJohn & Associates LLP",
+   "Registrar & Share Transfer Agent: M/s. MUFG Intime India Private Limited, Coimbatore",
+   "Introduction of SWAYAM \u2013 a secure, user-friendly web-based application developed by MUFG Intime India Private Limited (RTA) for shareholders to access services electronically",
+   "Increase in Authorised Share Capital from Rs.10 crore to Rs.20 crore by creation of additional 10 crore Equity Shares of Re.1 each",
+   "Regularization of historical issued but unsubscribed share capital (28,200 Equity Shares of Re.1 each originating from 1987 rights issue)",
+   "Approval for acceptance of deposits from public/members under Sections 73 and 76 of Companies Act, 2013",
+   "Approval for transfer of motor car to retiring Managing Director Mr. M.P. Jackson as one-time retirement benefit without monetary consideration",
+   "Cost Auditor remuneration approved at Rs. 2,25,000 plus GST and out-of-pocket expenses for FY ending 31st March 2026",
+   "Remote e-voting period: 26th August 2026 (9.00 a.m.) to 28th August 2026 (5.00 p.m.)",
+   "Cut-off date for e-voting: 22nd August 2026",
+   "62nd AGM date: 29th August 2026",
+   "Scrutinizer: CS Nikhil George Pinto or CS Tracy Caesar of M/s. CaesarPintoJohn & Associates LLP",
    "Revenue from Operations: Rs.1,68,048.33 lakhs (Rs.1,680.48 crores) for FY 2025-26, growth of 1.88%",
-   "Profit After Tax: Rs.8,404.03 lakhs (Rs.84.04 crores) for FY 2025-26 vs Rs.9,130.73 lakhs (Rs.91.31 crores) in FY 2024-25",
-   "Profit Before Tax: Rs.11,406.83 lakhs (Rs.114.07 crores) for FY 2025-26 vs Rs.12,271.61 lakhs (Rs.122.72 crores) in FY 2024-25",
+   "Profit After Tax: Rs.8,404.03 lakhs (Rs.84.04 crores) for FY 2025-26 vs Rs.9,130.73 lakhs (Rs.91.30 crores) in FY 2024-25",
+   "Profit Before Tax: Rs.11,406.83 lakhs (Rs.114.07 crores) for FY 2025-26 vs Rs.12,271.61 lakhs (Rs.122.72 crores) in FY 2024-25 (previous year included exceptional gain of Rs.250.75 lakhs)",
    "Interim dividend of 500% (Rs.5.0 per share) paid during FY 2025-26",
    "Final dividend of 750% (Rs.7.50 per share) recommended for FY 2025-26",
    "Total dividend for FY 2025-26 aggregates to Rs.12.50 per share (1250%)",
    "Seven board meetings held during FY 2025-26",
-   "Cost Auditor remuneration for FY ending 31st March 2026 to be ratified by shareholders",
+   "Cost Auditor remuneration ratification sought for FY ending 31st March 2026",
    "Approval sought for payment of remuneration by way of commission to Non-Executive Directors not exceeding 1% of net profits per financial year from FY 2025-26 onwards",
    "Sitting fees: Rs.60,000 per Board meeting, Rs.25,000 per committee meeting for Non-Executive Directors",
    "Unpaid dividends transferred to IEPF as per Section 124 and 125 of Companies Act, 2013",
@@ -947,21 +1197,20 @@
    "Company did not receive any new awards or recognitions during FY 2025-26",
    "Registered Office: Solvent Road, Irinjalakuda \u2013 680121, Thrissur, Kerala",
    "CIN: L15331KL1963PLC002028",
-   "CSR obligation for FY 2025-26: Rs. 92.44 lakhs; amount spent: Rs. 91 lakhs",
-   "Deposits accepted during FY 2025-26: Rs. 649.95 lakhs",
-   "Cost Auditor: M/s. BBS & Associates, remuneration Rs. 2,25,000 plus GST for FY 2026-27",
-   "Secretarial Auditor: M/s. CaesarPintoJohn & Associates LLP",
-   "Annual Return available at https://www.kselimited.com/investors/financeinfo",
-   "Whistle Blower Policy available at https://www.kselimited.com/investors/policies",
-   "Internal financial controls adequate and operating effectively",
-   "No material weakness in internal financial controls observed",
-   "No frauds reported by auditors under Section 143(12)",
-   "No significant orders by regulators/courts impacting going concern"
+   "The Company is accepting deposits as per the provisions of Sections 73 and 76 of the Companies Act, 2013 read together with the Companies (Acceptance of Deposits) Rules, 2014. Deposits accepted during the year: Rs. 649.95 lakhs. Deposits remained unpaid or unclaimed as at the end of the year: Nil. No default in repayment of deposits or payment of interest thereon during the year.",
+   "CSR obligation for FY 2025-26: Rs. 92.44 lakhs (2% of average net profit of Rs. 4,621.84 lakhs). Amount spent: Rs. 91 lakhs. Surplus from previous years: Rs. 1.44 lakhs. No unspent amount.",
+   "Cost Auditors: M/s. BBS & Associates, Cost Accountants, Ernakulam (Firm registration number 000273) appointed for FY 2025-26 and reappointed for FY 2026-27. Remuneration: Rs. 2,25,000 plus GST and out of pocket expenses.",
+   "Secretarial Auditors: M/s. CaesarPintoJohn & Associates LLP, Company Secretaries, continue to act for the remaining period of their five-year term commencing from April 1, 2025, and ending on March 31, 2030.",
+   "The Company has zero tolerance for sexual harassment at workplace. During FY 2025-26, no complaints were received and none pending as on 31st March 2026.",
+   "No issue of equity shares with differential rights, no issue of shares (including sweat equity shares and ESOP) to employees, no subsidiary/associate/joint venture/holding company, no significant/material orders by regulators/courts/tribunals impacting going concern, no frauds reported by auditors, no material changes/commitments affecting financial position between end of financial year and date of report, no application/proceeding under Insolvency and Bankruptcy Code, 2016, no one-time settlement with banks/financial institutions.",
+   "Board met 7 times during 2025-2026",
+   "Audit Committee met 4 times during 2025-2026",
+   "Nomination and Remuneration Committee met 4 times during 2025-2026"
   ],
   "related_party": [
    {
-    "party": "Mr. M.P. Jackson",
-    "nature": "Transfer of motor vehicle (Toyota Innova Hycross, Reg. No. KL 45 Y 5225) as retirement benefit without monetary consideration",
+    "party": "Mr. M.P. Jackson (DIN: 01889504)",
+    "nature": "Transfer of Company's motor vehicle (Toyota Innova Hycross, Registration No. KL 45 Y 5225) as retirement benefit without monetary consideration",
     "amount_cr": 0.2503778
    },
    {
@@ -970,8 +1219,8 @@
     "amount_cr": 0.2503778
    },
    {
-    "party": "Related parties",
-    "nature": "Contracts/arrangements/transactions in ordinary course of business and on arm's length basis",
+    "party": "Nil",
+    "nature": "No material contracts/arrangements/transactions with related parties",
     "amount_cr": null
    },
    {
@@ -980,13 +1229,13 @@
     "amount_cr": null
    },
    {
-    "party": "Concerns in which certain directors/relatives of directors have interest as distributors",
+    "party": "Concerns appointed as distributors of the Company in which certain directors/relatives of directors have interest",
     "nature": "Sale of products of the company",
     "amount_cr": null
    },
    {
-    "party": "",
-    "nature": "all transactions with the related parties are in compliance with Sections 177 and 188 of the Companies Act, 2013, where applicable, and the details as required by the applicable Ind AS have been disclosed by the management in Note No. 34.24",
+    "party": "Related parties",
+    "nature": "All transactions with the related parties are in compliance with Sections 177 and 188 of the Companies Act, 2013, where applicable, and the details as required by the applicable Ind AS have been disclosed by the management in Note No. 34.24 of the Notes forming part the Ind AS financial statements.",
     "amount_cr": null
    },
    {
@@ -997,151 +1246,163 @@
    {
     "party": "Directors",
     "nature": "Interest on public deposits",
-    "amount_cr": 0.1706
+    "amount_cr": 0.17
    },
    {
     "party": "Directors",
     "nature": "Interest accrued but not due on public deposits",
-    "amount_cr": 0.2847
+    "amount_cr": 0.28
    },
    {
     "party": "Emceepee Traders",
-    "nature": "Entities controlled by directors/close family members",
+    "nature": "Entities controlled by KMP/relatives",
     "amount_cr": null
    },
    {
     "party": "Surya Agencies",
-    "nature": "Entities controlled by directors/close family members",
+    "nature": "Entities controlled by KMP/relatives",
     "amount_cr": null
    },
    {
     "party": "KLF Nirmal Industries P Ltd",
-    "nature": "Entities controlled by directors/close family members",
+    "nature": "Entities controlled by KMP/relatives",
     "amount_cr": null
    },
    {
     "party": "M.C. Paul and Sons",
-    "nature": "Entities controlled by directors/close family members",
+    "nature": "Entities controlled by KMP/relatives",
     "amount_cr": null
    },
    {
     "party": "POLJO Vyapar Kendra P. Ltd",
-    "nature": "Entities controlled by directors/close family members",
+    "nature": "Entities controlled by KMP/relatives",
     "amount_cr": null
    },
    {
     "party": "KPL Oil Mills P. Ltd.",
-    "nature": "Entities controlled by directors/close family members",
+    "nature": "Entities controlled by KMP/relatives",
     "amount_cr": null
    },
    {
     "party": "Emceepee Agencies",
-    "nature": "Entities controlled by directors/close family members",
+    "nature": "Entities controlled by KMP/relatives",
     "amount_cr": null
    },
    {
     "party": "K.L. Francis & Sons",
-    "nature": "Entities controlled by directors/close family members",
+    "nature": "Entities controlled by KMP/relatives",
     "amount_cr": null
    },
    {
     "party": "Delicious Cashew India P. Ltd.",
-    "nature": "Entities controlled by directors/close family members",
+    "nature": "Entities controlled by KMP/relatives",
     "amount_cr": null
    },
    {
     "party": "MCP Rose Supermarket P. Ltd.",
-    "nature": "Entities controlled by directors/close family members",
+    "nature": "Entities controlled by KMP/relatives",
     "amount_cr": null
    },
    {
     "party": "K.L. Francis & Co",
-    "nature": "Entities controlled by directors/close family members",
+    "nature": "Entities controlled by KMP/relatives",
     "amount_cr": null
    },
    {
     "party": "Yamuna Roller Flour Mills P. Ltd",
-    "nature": "Entities controlled by directors/close family members",
+    "nature": "Entities controlled by KMP/relatives",
     "amount_cr": null
    },
    {
     "party": "MCP Properties P. Ltd.",
-    "nature": "Entities controlled by directors/close family members",
+    "nature": "Entities controlled by KMP/relatives",
     "amount_cr": null
    },
    {
     "party": "KLF Oil Mills, Trichy",
-    "nature": "Entities controlled by directors/close family members",
+    "nature": "Entities controlled by KMP/relatives",
     "amount_cr": null
    },
    {
     "party": "KSE Employees' Group Gratuity Fund Trust",
     "nature": "Defined Benefit Gratuity Plan",
-    "amount_cr": 1.6634
+    "amount_cr": 1.66
    },
    {
     "party": "Key Managerial Personnel",
     "nature": "Revenue from sale of products",
-    "amount_cr": 4.3243
+    "amount_cr": 4.32
    },
    {
     "party": "Key Managerial Personnel",
     "nature": "Purchase of goods",
-    "amount_cr": 20.2232
+    "amount_cr": 20.22
    },
    {
     "party": "Key Managerial Personnel",
     "nature": "Remuneration to MD, ED and WTD",
-    "amount_cr": 1.5605
+    "amount_cr": 1.56
    },
    {
     "party": "Key Managerial Personnel",
     "nature": "Sitting Fees Paid to Non-executive Directors",
-    "amount_cr": 0.6416
+    "amount_cr": 0.64
    },
    {
     "party": "Key Managerial Personnel",
     "nature": "Reimbursement of Expenses - paid",
-    "amount_cr": 0.0977
+    "amount_cr": 0.1
    },
    {
     "party": "Key Managerial Personnel",
     "nature": "Interest on Public Deposit",
-    "amount_cr": 0.1706
+    "amount_cr": 0.17
    },
    {
     "party": "Key Managerial Personnel",
     "nature": "Others",
-    "amount_cr": 0.018
+    "amount_cr": 0.02
    },
    {
-    "party": "Key Managerial Personnel",
+    "party": "Close Family Members of KMP",
+    "nature": "Interest on Public Deposit",
+    "amount_cr": 0.32
+   },
+   {
+    "party": "Close Family Members of KMP",
     "nature": "Public Deposits outstanding",
-    "amount_cr": 1.7828
+    "amount_cr": 3.26
    },
    {
-    "party": "Key Managerial Personnel",
-    "nature": "Trade and other payables outstanding",
-    "amount_cr": 0.108
+    "party": "Entities Controlled by Directors",
+    "nature": "Public Deposits outstanding",
+    "amount_cr": 1.78
    },
    {
-    "party": "Key Managerial Personnel",
+    "party": "Entities Controlled by Directors",
+    "nature": "Trade and other payables",
+    "amount_cr": 0.11
+   },
+   {
+    "party": "Entities Controlled by Directors",
     "nature": "Bonus and gratuity payable",
-    "amount_cr": 0.1896
+    "amount_cr": 0.19
    }
   ],
   "litigation": [
-   "Fines levied by BSE Limited for historical non-compliances under SEBI (LODR) Regulations, 2015 settled; fines aggregating Rs.2,10,000 waived and balance Rs.2,59,600 paid on 18 November 2025",
+   "During the year under review, the Company settled the outstanding fines levied by BSE Limited in respect of certain historical non-compliances under the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015. Pursuant to the communication received from BSE Limited, fines aggregating to Rs.2,10,000 were waived and the Company paid the balance amount of Rs.2,59,600 (inclusive of applicable Goods and Services Tax) on 18 November 2025 towards full and final settlement of the outstanding dues. Consequently, no fines or penalties remained outstanding against the Company as on 31 March 2026.",
    "Company settled outstanding fines levied by BSE Limited for historical non-compliances under SEBI LODR Regulations; fines aggregating Rs. 2,10,000 waived, balance Rs. 2,59,600 (including GST) paid on November 18, 2025; no pending fines or penalties as on March 31, 2026",
-   "Kerala General Sales Tax Act,1963 - Financial year 2000-01 - Rs 25.40 Lakhs - Deputy Commissioner (Appeals)-remanded to Asst. Commissioner (Assessment)",
-   "ESI Act,1948 - Contribution on 01.04.1996 to 31.03.2002 - Rs 1.76 Lakhs - Hon. High Court of Kerala",
-   "Kerala State Goods And Service Tax Act,2017 - Financial year 2017-18 - Rs 2.13 Lakhs - First Appellate Authority, GST",
-   "Assistant Commissioner of State Tax, SGST Department demand of Rs 2.13 Lakhs for FY 2017-18 - appeal filed",
-   "Assistant Commissioner (Assessment), Department of Commercial taxes, Thrissur demand of Rs 25.40 lakhs for FY 2000-01 - railway appealed to High Court",
-   "Southern Railway demands of Rs 57.11 lakhs for undercharge - Division Bench ruled in company's favour, Railway filed Writ Appeal",
-   "ESI Corporation interest demand of Rs 1.57 lakhs - appeal pending in High Court",
-   "ESI Corporation demand of Rs 1.63 lakhs interest and Rs 0.60 lakh damages - ESI Court set aside, ESI Corporation appealed to High Court",
-   "BSE Limited fine of Rs 2.48 lakhs for non-compliance - waived by BSE"
+   "The Company has disclosed the impact of pending litigations on its financial position in its Ind AS financial statements- Refer Note 36.3 to the Ind AS financial statements.",
+   "Kerala General Sales Tax Act,1963 - Financial year 2000-01 - Amount Rs.25.40 lakhs - Pending at Deputy Commissioner (Appeals)-remanded to Asst. Commissioner (Assessment). The case was disposed in company's favour by ESI Court and the Appeal by ESI Corporation is pending before the Hon. High Court of Kerala.",
+   "ESI Act,1948 - Contribution on 01.04.1996 to 31.03.2002 - Amount Rs.1.76 lakhs - Pending before the Hon. High Court of Kerala.",
+   "Kerala State Goods And Service Tax Act,2017 - Financial year 2017-18 - Amount Rs.2.13 lakhs - Pending at First Appellate Authority, GST.",
+   "GST demand of Rs.2.13 lakhs for FY 2017-18 - appeal filed",
+   "Kerala General Sales Tax demand of Rs.25.40 lakhs for FY 2000-01 - railway appealed against favourable order",
+   "Southern Railway demands of Rs.57.11 lakhs for undercharge on de-oiled rice bran classification - writ appeal pending",
+   "ESI Corporation interest demand of Rs.1.57 lakhs - appeal pending before High Court of Kerala",
+   "ESI Corporation demand of Rs.1.63 lakhs interest and Rs.0.60 lakh damages - appeal pending before High Court of Kerala",
+   "BSE Limited fine of Rs.2.48 lakhs for non-compliance - waived by BSE",
+   "Customs assessment of Acid buff at 5% IGST - Rs.46.81 lakhs paid under protest, matter disposed in company's favour"
   ],
   "subsidiaries": [
    {
@@ -1153,38 +1414,43 @@
     "name": "",
     "holding_pct": null,
     "business": "The Company does not have any subsidiaries, joint ventures, or associate companies"
+   },
+   {
+    "name": "",
+    "holding_pct": null,
+    "business": "The Company does not have any holding or subsidiary company."
    }
   ],
   "borrowings": [
    {
-    "lender_or_type": "Bank Loan Facilities (Long Term)",
+    "lender_or_type": "Bank Loan Facilities",
     "amount_cr": 96,
-    "note": "Rated CRISIL A-/Stable (Reaffirmed)"
-   },
-   {
-    "lender_or_type": "Bank Loan Facilities (Short Term)",
-    "amount_cr": null,
-    "note": "Rated CRISIL A2+ (Reaffirmed)"
+    "note": "Rated CRISIL A-/Stable (Long Term), CRISIL A2+ (Short Term); Reaffirmed"
    },
    {
     "lender_or_type": "Fixed Deposits",
     "amount_cr": 25,
-    "note": "Rated CRISIL A-/Stable (Reaffirmed)"
+    "note": "Rated CRISIL A-/Stable; Reaffirmed"
    },
    {
-    "lender_or_type": "banks (working capital limits secured by current assets)",
+    "lender_or_type": "Banks (working capital limits)",
     "amount_cr": null,
-    "note": "sanctioned working capital limits in excess of Rs.5 crores, in aggregate, during the year"
+    "note": "The Company has been sanctioned working capital limits in excess of Rs.5 crores, in aggregate, during the year, from banks on the basis of security of current assets."
    },
    {
-    "lender_or_type": "public deposits",
-    "amount_cr": null,
-    "note": "Acceptance of public deposits 183.50 Lakhs; Repayment of public deposits 90.22 Lakhs (FY2026)"
+    "lender_or_type": "Non-current borrowings",
+    "amount_cr": 17.5514,
+    "note": "As per Balance Sheet as at 31.03.2026"
    },
    {
-    "lender_or_type": "short-term bank borrowings",
+    "lender_or_type": "Current borrowings",
+    "amount_cr": 7.3202,
+    "note": "As per Balance Sheet as at 31.03.2026"
+   },
+   {
+    "lender_or_type": "Public deposits (non-current)",
     "amount_cr": null,
-    "note": "Proceeds/(repayment) of short-term bank borrowings (12.20) Lakhs (FY2026)"
+    "note": "Acceptance of public deposits Rs.183.50 lakhs during the year; Repayment of public deposits Rs.90.22 lakhs during the year"
    },
    {
     "lender_or_type": "Public Deposits \u2013 Unsecured",
@@ -1193,38 +1459,48 @@
    },
    {
     "lender_or_type": "Cash credit from Banks - Secured",
-    "amount_cr": 0.0047,
-    "note": "Secured by first charge on current assets and plant & machinery of Irinjalakuda and Konikkara units; equitable mortgage of immovable properties"
+    "amount_cr": 0.0,
+    "note": "Facility of Rs.9500 lakhs secured by hypothecation of current assets and plant & machinery of Irinjalakuda and Konikkara units, and equitable mortgage of immovable properties"
    },
    {
-    "lender_or_type": "Public Deposits - Unsecured (Current Maturities)",
-    "amount_cr": 7.1756,
-    "note": ""
+    "lender_or_type": "Public Deposits - Unsecured (Current maturities of long-term deposits)",
+    "amount_cr": 7.18,
+    "note": "No fresh public deposits accepted from Directors during the year"
    },
    {
-    "lender_or_type": "Short-term Deposits - Unsecured",
-    "amount_cr": 0.1352,
+    "lender_or_type": "Public Deposits - Unsecured (Short-term deposits)",
+    "amount_cr": 0.14,
     "note": ""
    },
    {
     "lender_or_type": "Corporate Credit Card - Unsecured",
-    "amount_cr": 0.0047,
+    "amount_cr": 0.0,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Non-current borrowings",
+    "amount_cr": 17.55,
     "note": ""
    },
    {
     "lender_or_type": "Long Term Borrowings",
-    "amount_cr": 17.5514,
+    "amount_cr": 1755.14,
     "note": "As at 31 March 2026"
    },
    {
     "lender_or_type": "Short Term Borrowings",
-    "amount_cr": 7.3202,
+    "amount_cr": 732.02,
     "note": "As at 31 March 2026"
    },
    {
-    "lender_or_type": "Public Deposits",
-    "amount_cr": 1.7828,
-    "note": "Outstanding from Key Managerial Personnel as at 31 March 2026"
+    "lender_or_type": "Public Deposits (from KMP and relatives)",
+    "amount_cr": 5.05,
+    "note": "Outstanding at year end 2025-26"
+   },
+   {
+    "lender_or_type": "Secured and unsecured loans",
+    "amount_cr": 24.8716,
+    "note": "As at 2025-26 (Rs. in Lakhs: 2487.16)"
    }
   ],
   "contingent_liabilities": [
@@ -1242,23 +1518,23 @@
    },
    {
     "nature": "Goods and Service Tax (GST)",
-    "amount_cr": 0.0213
+    "amount_cr": 0.02
    },
    {
     "nature": "Kerala General Sales Tax",
-    "amount_cr": 0.254
+    "amount_cr": 0.25
    },
    {
     "nature": "Freight/demurrage demanded by Indian Railways",
-    "amount_cr": 0.5711
+    "amount_cr": 0.57
    },
    {
     "nature": "ESI",
-    "amount_cr": 0.0176
+    "amount_cr": 0.02
    },
    {
     "nature": "Bank Guarantees in favour of KSEB",
-    "amount_cr": 0.9913
+    "amount_cr": 0.99
    }
   ]
  }

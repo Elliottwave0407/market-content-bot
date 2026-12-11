@@ -6,10 +6,11 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 462944,
  "chunks": 12,
- "chunks_ok": 9,
+ "chunks_ok": 10,
+ "reread": 1,
  "facts": {
   "business": {
-   "description": "Jagatjit Industries Limited is engaged in the manufacturing of Indian Made Foreign Liquor (IMFL) and Country Liquor in the states of Punjab and Rajasthan. The company has commenced commercial production at its 200 KLPD grain-based ethanol plant and is preparing for the launch of single-malt whisky.",
+   "description": "Jagatjit Industries Limited is engaged in the manufacturing of Indian Made Foreign Liquor (IMFL) and Country Liquor in the states of Punjab and Rajasthan. The company has commenced commercial production at its 200 KLPD grain-based ethanol plant and is preparing to launch single-malt whisky.",
    "products": [
     {
      "name": "Indian Made Foreign Liquor (IMFL)",
@@ -19,7 +20,7 @@
     {
      "name": "Country Liquor",
      "share_of_revenue_pct": null,
-     "note": "Recorded gross volume of 1.85 million cases in Punjab & Rajasthan in FY 2025-26"
+     "note": "Sold 1.85 million cases in Punjab & Rajasthan in FY 2025-26"
     },
     {
      "name": "Ethanol",
@@ -54,12 +55,22 @@
     {
      "name": "Cereal Extract (MEX)",
      "share_of_revenue_pct": null,
-     "note": "Produced for own requirements and for sale in open market."
+     "note": "Produced for own requirements and sale in open market"
+    },
+    {
+     "name": "SMP & Ghee",
+     "share_of_revenue_pct": null,
+     "note": "Mentioned in service tax dispute regarding conversion charge"
+    },
+    {
+     "name": "Rice Husk",
+     "share_of_revenue_pct": null,
+     "note": "Mentioned in VAT input credit disallowance disputes"
     },
     {
      "name": "Liquor products",
      "share_of_revenue_pct": null,
-     "note": "Includes Indian Made Foreign Liquor (IMFL) and Country Liquor (CL) produced from ENA"
+     "note": "Main raw material is broken rice used to produce ENA. ENA is sold in market as such along with internal usage in Indian Made Foreign Liquor (IMFL) and Country Liquor (CL)."
     },
     {
      "name": "Job work for food products",
@@ -67,24 +78,24 @@
      "note": ""
     },
     {
-     "name": "ENA (Extra Neutral Alcohol)",
-     "share_of_revenue_pct": null,
-     "note": "Produced from broken rice; sold in market and used internally for IMFL and CL"
-    },
-    {
      "name": "Liquor",
      "share_of_revenue_pct": null,
-     "note": "Operating segment per Ind AS-108"
+     "note": "Segment per Ind AS-108"
     },
     {
      "name": "Food",
      "share_of_revenue_pct": null,
-     "note": "Operating segment per Ind AS-108"
+     "note": "Segment per Ind AS-108"
     },
     {
      "name": "Distillery (Ethanol)",
      "share_of_revenue_pct": null,
-     "note": "Operating segment per Ind AS-108"
+     "note": "Segment per Ind AS-108; 200 KLPD Grain Based Ethanol Project financed by IREDA"
+    },
+    {
+     "name": "ENA (Extra Neutral Alcohol)",
+     "share_of_revenue_pct": null,
+     "note": "Produced from broken rice; sold in market and used internally for IMFL and CL"
     },
     {
      "name": "Others",
@@ -92,19 +103,19 @@
      "note": "Operating segment per Ind AS-108"
     },
     {
-     "name": "Spirit alcohol/Liquor/Ethanol",
+     "name": "spirit alcohol/Liquor/ethanol",
      "share_of_revenue_pct": null,
      "note": ""
     },
     {
-     "name": "Malted food products",
+     "name": "malted food products",
      "share_of_revenue_pct": null,
      "note": ""
     }
    ],
    "geographies": [
     {
-     "name": "India (Punjab, Rajasthan, other domestic states)",
+     "name": "India (Domestic)",
      "share_pct": null
     },
     {
@@ -112,7 +123,7 @@
      "share_pct": null
     },
     {
-     "name": "India (Domestic)",
+     "name": "India (various states)",
      "share_pct": null
     },
     {
@@ -154,6 +165,30 @@
      "capacity": ""
     },
     {
+     "location": "Telangana (Contractual Manufacturing Unit)",
+     "capacity": ""
+    },
+    {
+     "location": "Pondicherry (Contractual Manufacturing Unit)",
+     "capacity": ""
+    },
+    {
+     "location": "Hamira, Punjab",
+     "capacity": ""
+    },
+    {
+     "location": "Jagatjit Nagar, Dist. Kapurthala, Punjab",
+     "capacity": "200 KLPD Grain Based Ethanol Project"
+    },
+    {
+     "location": "Sahibabad",
+     "capacity": "Glass division (discontinued operations)"
+    },
+    {
+     "location": "Behror",
+     "capacity": ""
+    },
+    {
      "location": "",
      "capacity": "200 KL per day Ethanol Plant"
     },
@@ -166,6 +201,10 @@
      "location": "Pondicherry",
      "capacity": "",
      "note": "Contractual manufacturing unit (CMU)"
+    },
+    {
+     "location": "Sahibabad",
+     "capacity": "Glass division (leasehold land held for sale)"
     }
    ],
    "value_chain_position": "manufacturer",
@@ -173,14 +212,15 @@
     "alcobev",
     "liquor",
     "Alcoholic beverages (IMFL, Country Liquor)",
-    "Fuel blending (Ethanol for EBP)",
-    "Pharmaceutical and flavour-fragrance (ENA)",
-    "Industrial applications (Synthetic ethanol)",
-    "International spirits market",
-    "Indian alcoholic spirit market",
-    "Indian alcoholic beverage market",
+    "Fuel ethanol blending",
+    "Pharmaceutical and industrial applications",
+    "Flavour and fragrance industry",
+    "Indian Made Foreign Liquor (IMFL)",
+    "Country Liquor (CL)",
     "Food",
-    "Ethanol"
+    "Ethanol",
+    "Alcoholic beverage industry",
+    "Franchisee retail"
    ],
    "raw_materials": [
     "Rice husk",
@@ -189,29 +229,32 @@
     "Surplus sugar",
     "Damaged grains",
     "Maize",
-    "Grains (for ethanol plant)",
-    "Broken rice (used to produce ENA)",
+    "Grains for ethanol production",
     "Broken rice",
+    "Grain (for ethanol)",
+    "Packaging materials",
     "Raw materials",
-    "Packing materials",
     "Store & spares",
     "Barley",
     "Nakku",
     "Husk"
    ],
    "customers": [
-    "Oil Marketing Companies (OMCs) for ethanol",
+    "Oil Marketing Companies (OMCs)",
     "Third-party customers for ENA",
     "Open market for Cereal Extract",
-    "Consumers for IMFL and Country Liquor",
+    "Consumers of IMFL and Country Liquor",
     "International markets for IMFL portfolio",
     "State Corporations",
     "Contract manufacturers",
+    "Franchisee party",
+    "Retailers/Licensees",
+    "Contract manufacturers (CMU)",
     "Franchisees",
-    "Retailers"
+    "Retailers/corporation (Licensees)"
    ],
    "brands_or_certifications": [
-    "Heritage IMFL brands (Whiskies blended with Scotch, Gin, Rum, Brandy, Vodka)",
+    "Heritage IMFL brands including Whiskies (Blended with Scotch), Gin, Rum, Brandy and Vodka",
     "International IMFL portfolio"
    ],
    "competitors_named": [
@@ -224,7 +267,7 @@
   },
   "outlook": [
    {
-    "statement": "To harness India's ongoing premiumisation boom, the Company is preparing for the launch of its single-malt whisky. On the global front, Jagatjit has widened its export footprint, targeting a stronger volume share and brand presence in international markets. The commencement of commercial production at the Company's 200 KLPD grain-based ethanol plant is poised to deliver meaningful enhancements in both revenue and profitability. The Company remains fully committed to its core portfolio Indian Made Foreign Liquor and Country Liquor while strategically expanding into new domestic states and overseas geographies to unlock fresh growth streams.",
+    "statement": "The Company is confident in its ability to strengthen profitability and capture emerging opportunities across domestic and international markets. Preparing for launch of single-malt whisky to harness India's premiumisation boom. Widened export footprint targeting stronger volume share and brand presence internationally. Ethanol plant poised to deliver meaningful enhancements in both revenue and profitability. Committed to core portfolio IMFL and Country Liquor while strategically expanding into new domestic states and overseas geographies.",
     "period": "FY 2026-27 and beyond"
    },
    {
@@ -232,7 +275,7 @@
     "period": "Long-term"
    },
    {
-    "statement": "The Company is on the path of focusing on increased productivity, upgradation of manufacturing facilities, optimisation of cost for providing value to its customers and stakeholders. It is a multifaceted endeavour to take care of long term interest of all stakeholders including society. The Company is working hard to streamline and invest in high contribution brands, develop international markets, and optimize its workings for long term benefit of all.",
+    "statement": "The Company is on the path of focusing on increased productivity, upgradation of manufacturing facilities, optimisation of cost for providing value to its customers and stakeholders. It is working hard to streamline and invest in high contribution brands, develop international markets, and optimize its workings for long term benefit of all.",
     "period": "Ongoing"
    },
    {
@@ -245,34 +288,52 @@
    }
   ],
   "risks": [
-   "volatile raw material costs",
-   "evolving regulatory frameworks",
-   "transition from legacy supply agreements",
+   "Volatile raw material costs",
+   "Evolving regulatory frameworks",
+   "Transition from legacy supply agreements",
+   "Risks inherent to liquor manufacturing company in India",
    "Regulatory risk: Highly exposed to changing regulations in the alcohol sector",
    "Inflation and cost of production risk: Facing risk of inflation and high fluctuation in commodity prices",
-   "Innovation risk: Restrictions on advertisement of alcohol limit innovation-driven growth",
-   "Economic risk: Performance dependent on robust consumption, rising income levels, economic growth, cost of inputs, labour costs and disposable income",
-   "Credit risk: Risk of loss on outstanding financial instruments if counterparty defaults",
+   "Innovation risk: Restrictions on advertisement of alcohol",
+   "Economic risk: Dependent on robust consumption led by rising income levels",
+   "Credit risk: Risk of loss from outstanding financial instruments if counterparty defaults",
    "Liquidity risk: Risk of facing difficulty in meeting obligations associated with financial liabilities",
+   "Provisions and contingent liabilities relating to taxation, litigation and claims",
+   "Revenue recognition from sale of products/royalty and franchise agreements",
+   "Going concern uncertainty (Note 41(xii))",
+   "Negative equity due to operational losses in earlier years and during the year",
+   "Long term sources of funds falling short by Rs 12,858 Lakhs vis-a-vis long term application of funds",
+   "Current ratio less than one indicating utilisation of short term fund for long term purposes",
+   "Pending litigations under Service Tax, Sales Tax/VAT, CGST across multiple states",
+   "Write back of earlier year security deposit (Note 22(iii))",
+   "Item of exceptional nature (Note 22(ii))",
    "State policies with respect to import & export from one state to the other",
-   "Production constraints with respect to pack sizes and type of packaging",
+   "Production constraints with respect to the pack sizes and type of packaging",
    "Price control",
    "Increasing state levies & duties",
-   "Liquidity risk: risk that the Company will face in meeting its obligations associated with its financial liabilities",
-   "Credit risk: expected credit loss on sales made to other than state government corporations on expiry of three years or at the time of initiation of legal proceeding whichever is earlier",
-   "Going concern risk: continued losses from operations and negative net worth, sustainability dependent on Ethanol Plant operations and improvement in operational performance",
-   "Regulatory risk: impact of increase in employee benefits by Rs 123 Lakhs due to change in definition of wages under new Labour Codes",
+   "Litigation outcomes uncertain",
+   "Contingent liabilities not recognized but disclosed",
+   "Credit impaired trade receivables of Rs 3,731 Lakhs",
+   "Doubtful loans and advances provided for",
+   "Liquidity risk - risk that the Company will face in meeting its obligations associated with its financial liabilities",
+   "Credit risk - expected credit loss on sales made to other than state government corporations on expiry of three years or at the time of initiation of legal proceeding whichever is earlier",
+   "Going concern risk - continued losses from operations and negative net worth",
+   "Regulatory risk - impact of new Labour Codes increasing employee benefits by Rs 123 Lakhs",
+   "Litigation risk - provisions and contingent liabilities relating to taxation, litigation and claims",
+   "Production constraints with respect to pack sizes and type of packaging",
    "Highly regulated manufacturing policy of the Indian alcoholic spirit market by States",
-   "Contingent liabilities related to litigation",
-   "Provisions for litigations require interpretation of laws and past legal rulings",
+   "Contingent liabilities - outcome of uncertain future events",
+   "Provisions for litigations - potential exposure and likelihood/timing of cash outflows",
    "Credit impaired trade receivables",
-   "Obsolete and slow-moving inventories",
+   "Obsolete and slow moving inventories",
+   "Foreign currency exchange fluctuation risk",
+   "Interest rate risk on borrowings",
    "Interest rate risk on floating rate borrowings",
-   "Commodity price risk for barley, nakku, husk",
+   "Commodity price risk for Barley, Nakku, Husk",
    "Credit risk from trade receivables and advances",
    "Liquidity risk in meeting financial obligations",
    "Going concern risk due to continued losses and negative net worth",
-   "Regulatory risk from new Labour Codes increasing employee benefits by Rs 123 Lakhs"
+   "Regulatory risk from new Labour Codes increasing employee benefits"
   ],
   "subsidiaries": [
    {
@@ -301,12 +362,32 @@
     "business": ""
    },
    {
+    "name": "S.R.K. Investments Pvt. Ltd.",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Sea Bird Securities Pvt. Ltd.",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "JIL Trading Pvt. Ltd.",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "L.P. Investments Ltd.",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
     "name": "Five subsidiaries (not individually named)",
     "holding_pct": null,
     "business": "Total assets of Rs 92 Lakhs as at March 31, 2026, total revenues of Rs. Nil, total net loss of Rs 17 Lakhs"
    },
    {
-    "name": "Five subsidiaries (names not specified in this part)",
+    "name": "Five subsidiary companies",
     "holding_pct": null,
     "business": "Activities of subsidiary companies are not significant"
    },
@@ -338,9 +419,9 @@
   ],
   "borrowings": [
    {
-    "lender_or_type": "IndusInd Bank (Term Loan)",
+    "lender_or_type": "IndusInd Bank - Term Loan",
     "amount_cr": 49.63,
-    "note": "Outstanding loan amount significantly reduced from Rs 158.68 crore to Rs 49.63 crore through part prepayment using proceeds from sale of Gurugram property"
+    "note": "Outstanding reduced from Rs 158.68 crore to Rs 49.63 crore through part prepayment using proceeds from sale of Gurugram property"
    },
    {
     "lender_or_type": "IndusInd Bank",
@@ -349,17 +430,78 @@
    },
    {
     "lender_or_type": "Indus Ind Bank",
-    "note": "No default in repayment of loans and interest; not declared wilful defaulter; term loans applied for intended purposes"
+    "amount_cr": null,
+    "note": "No default in repayment of loans and interest; certificate of Indus Ind Bank examined"
+   },
+   {
+    "lender_or_type": "Banks (working capital)",
+    "amount_cr": null,
+    "note": "Sanctioned working capital limits in excess of Rs 5 crores on security of current assets; quarterly returns prima facie in agreement with books"
+   },
+   {
+    "lender_or_type": "Term loans",
+    "amount_cr": null,
+    "note": "Applied for purposes for which obtained"
    },
    {
     "lender_or_type": "Non-current borrowings",
     "amount_cr": 311.41,
-    "note": "As at March 31, 2026 (Rs 31,141 Lakhs)"
+    "note": "As at March 31, 2026"
    },
    {
     "lender_or_type": "Current borrowings",
     "amount_cr": 44.77,
-    "note": "As at March 31, 2026 (Rs 4,477 Lakhs)"
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "IndusInd Bank",
+    "amount_cr": 47.08,
+    "note": "Secured against office space at Ashoka Estate, lien on FD of Rs 253 Lakhs, equitable mortgage over House No. 82 Sundar Nagar; maturity Jun 2034, 9.75% p.a."
+   },
+   {
+    "lender_or_type": "SVC Co-Op Bank Ltd",
+    "amount_cr": 12.77,
+    "note": "Secured by mortgage over Flat No. 5C Prithvi Raj Road and corporate guarantee of Anjani Estates Ltd; maturity Mar 2034, 10.80% p.a."
+   },
+   {
+    "lender_or_type": "Kotak Mahindra Bank",
+    "amount_cr": 8.48,
+    "note": "WCTL for liquor creditors at 11.5% p.a.; secured by charge on current assets and movable fixed assets of Hamira Plant, collateral mortgage on Plot 389 New Friends Colony, personal guarantee of promoters"
+   },
+   {
+    "lender_or_type": "IREDA",
+    "amount_cr": 170.1,
+    "note": "For 200 KLPD Ethanol Project; secured by equitable mortgage of 25 acres project land and hypothecation of movable assets; 24 quarterly installments after 1 year from COD, maturity Sep 2032, 11.60% p.a. with 6% interest subvention for 5 years on up to Rs 16,438 Lakhs"
+   },
+   {
+    "lender_or_type": "Vehicle loans - ICICI Bank, HDFC Bank, Kotak Mahindra Bank, SVC Co-operative Bank",
+    "amount_cr": 1.33,
+    "note": "Secured by endorsement on registration certificates; maturity Feb 2030, 8.75-9.95% p.a."
+   },
+   {
+    "lender_or_type": "Kotak Mahindra Prime Ltd",
+    "amount_cr": 0.16,
+    "note": "Vehicle loan secured by endorsement on registration certificates; maturity Oct 2027, 8.75% p.a."
+   },
+   {
+    "lender_or_type": "Kotak Mahindra Bank - Cash Credit",
+    "amount_cr": 13.08,
+    "note": "Floating rate, secured by first and exclusive charge on present and future current assets and movable fixed assets of Hamira Plant"
+   },
+   {
+    "lender_or_type": "Inter corporate loans from related parties (non-current)",
+    "amount_cr": 65.33,
+    "note": "Unsecured"
+   },
+   {
+    "lender_or_type": "Inter corporate loans from related parties (current)",
+    "amount_cr": 3.37,
+    "note": "Unsecured"
+   },
+   {
+    "lender_or_type": "Loan from promoter/director",
+    "amount_cr": 34.5,
+    "note": "Unsecured"
    },
    {
     "lender_or_type": "Kotak Mahindra Bank",
@@ -388,8 +530,8 @@
    },
    {
     "lender_or_type": "IndusInd Bank",
-    "amount_cr": 2.53,
-    "note": "Fixed deposit for security against borrowings"
+    "amount_cr": null,
+    "note": "Fixed deposit of Rs 253 Lakhs held as security against borrowings"
    },
    {
     "lender_or_type": "Non-current borrowings",
@@ -410,17 +552,18 @@
     "We have followed the audit practices and processes as were appropriate to obtain reasonable assurance about the correctness of the contents of the Secretarial records. The verification was done on test basis to ensure that correct facts are reflected in Secretarial records.",
     "We have not verified the correctness and appropriateness of the financial statements of the company.",
     "Where ever required, I have obtained the Management representation about the compliances of laws, rules and regulations and happening of events etc.",
-    "Emphasis of Matter: Note No 22(iii) towards Write back of earlier year security deposit",
-    "Emphasis of Matter: Note 22(ii) regarding item of exceptional nature",
-    "Emphasis of Matter: Note no 31 towards contingent liability",
-    "Emphasis of Matter: Note no 41(xii) towards Going concern",
-    "Internal audit system needs to be further strengthened in terms of scope, timely completion and compliance of the observations by the management",
+    "Emphasis of Matter: Note 22(iii) - Write back of earlier year security deposit",
+    "Emphasis of Matter: Note 22(ii) - Item of exceptional nature",
+    "Emphasis of Matter: Note 31 - Contingent liability",
+    "Emphasis of Matter: Note 41(xii) - Going concern",
+    "Opinion not qualified on above matters",
+    "Internal audit system needs to be further strengthened in terms of scope, timely completion and compliance of the observations by the management.",
     "Emphasis of Matters: Note No 22(iii) towards Write back of earlier year security deposit, Note 22(ii) regarding item of exceptional nature, Note no 31 towards contingent liability, Note no 41(xii) towards Going concern",
-    "CARO report qualifications for Jagatjit Industries Ltd (holding company) as mentioned in clause i(c) of the CARO report vide 'Annexure B'",
-    "Audit trail feature enabled and operated throughout the year for all relevant transactions; no instance of tampering found; audit trail preserved per statutory requirements"
+    "Audit trail feature enabled and operated throughout the year for all relevant transactions; no instance of tampering found; audit trail preserved as per statutory requirements"
    ],
    "key_audit_matters": [
     "Provision and contingent liabilities relating to taxation, litigation and claims (Note 31)",
+    "Revenue recognition from sale of products/royalty and franchise agreements (Note 21)",
     "Revenue recognition from sale of products/ Royalty and Franchise agreements (Note 21)"
    ]
   },
@@ -480,16 +623,16 @@
      "pct": 2.42
     },
     {
-     "name": "Fast Buck Investments & Trading Pvt. Ltd.",
-     "pct": 2.11
-    },
-    {
      "name": "Orissa Holdings Ltd. (OCB)",
      "pct": 2.15
     },
     {
      "name": "Hyderabad Distilleries and Wineries Pvt. Ltd.",
      "pct": 1.37
+    },
+    {
+     "name": "Fast Buck Investments & Trading Pvt. Ltd.",
+     "pct": 2.11
     },
     {
      "name": "County Investments Pvt. Ltd.",
@@ -504,10 +647,6 @@
      "pct": 0.42
     },
     {
-     "name": "Ms. Roshini Sanah Jaiswal",
-     "pct": 0.16
-    },
-    {
      "name": "Quick Return Investment Company Ltd.",
      "pct": 0.25
     },
@@ -518,21 +657,25 @@
     {
      "name": "Snowhite Holdings Pvt. Ltd.",
      "pct": 0.0
+    },
+    {
+     "name": "Ms. Roshini Sanah Jaiswal",
+     "pct": 0.16
     }
    ],
    "director_changes": [
-    "Mr. Ravi Manchanda re-appointed as Managing Director for 2 years w.e.f. 1st October 2026 (subject to shareholder approval)",
-    "Ms. Roshini Sanah Jaiswal re-appointed as Executive Director for 3 years w.e.f. 1st September 2026 (subject to shareholder approval)",
-    "Mr. Anil Vanjani resigned as CEO & CFO w.e.f. 9th July 2025",
-    "Mr. Anil Singal appointed as CFO on 25th September 2025, resigned w.e.f. 20th August 2026",
-    "Mr. Roopak Chaturvedi appointed as CEO w.e.f. 27th April 2026",
-    "Appointment of Mr. Nagendra Kumar Chauhan (DIN: 10731530) as an Independent Director.",
-    "Re-appointment of Mr. Ravi Manchanda (DIN: 00152760) as Managing Director of the Company who has attained the age of Seventy years, for a further period of two years.",
-    "Reappointment of Ms. Vidhi Goel (DIN: 09031993) as an Independent Director of the Company, to hold office for the second term of 5 (five) consecutive years.",
-    "Mr. Nagendra Kumar Chauhan appointed as Director w.e.f. 09/08/2024 (DIN: 10731530)",
-    "None of the directors is disqualified as on 31 March 2026 from being appointed as a director in terms of Section 164(2) of the Act"
+    "Mr. Anil Vanjani, Chief Executive Officer & CFO (KMP) resigned w.e.f. 9th July, 2025",
+    "Mr. Anil Singal appointed as Chief Financial Officer (KMP) w.e.f. 25th September 2025",
+    "Mr. Anil Singal resigned as Chief Financial Officer (KMP) w.e.f. 20th August 2026",
+    "Mr. Roopak Chaturvedi appointed as Chief Executive Officer (KMP) w.e.f. 27th April, 2026",
+    "Mr. Ravi Manchanda re-appointed as Managing Director for 2 years w.e.f. 1st October, 2026 (subject to shareholder approval)",
+    "Ms. Roshini Sanah Jaiswal re-appointed as Executive Director for 3 years w.e.f. 1st September, 2026 (subject to shareholder approval)",
+    "Ms. Roshini Sanah Jaiswal liable to retire by rotation at ensuing AGM",
+    "Mr. Anil Vanjani, Chief Executive Officer & CFO, Resigned w.e.f. 09.07.2025",
+    "Mr. Anil Singal, Appointed as Executive Vice President \u2013 F&A & CFO w.e.f. 25.09.2025 (Resigned w.e.f. 20.08.2026)",
+    "Mr. Nagendra Kumar Chauhan appointed as Director w.e.f. 09/08/2024"
    ],
-   "auditor_change": "M/s. V. P. Jain & Associates proposed for re-appointment as Statutory Auditors for second term of 5 years (81st AGM to 86th AGM)"
+   "auditor_change": "M/s. V. P. Jain & Associates proposed to be re-appointed as Statutory Auditors for a second term of five years from conclusion of 81st AGM till conclusion of 86th AGM (subject to shareholder approval)"
   },
   "people": {
    "key_management": [
@@ -545,28 +688,28 @@
      "role": "Executive Director"
     },
     {
-     "name": "Mr. Roopesh Kumar",
-     "role": "Company Secretary"
+     "name": "Mr. Roopak Chaturvedi",
+     "role": "Chief Executive Officer (KMP)"
     },
     {
-     "name": "Mr. Roopak Chaturvedi",
-     "role": "Chief Executive Officer"
+     "name": "Mr. Roopesh Kumar",
+     "role": "Company Secretary (KMP)"
     },
     {
      "name": "Ms. Roshini Sanah Jaiswal",
      "role": "Whole Time Director / Executive Director"
     },
     {
-     "name": "Mr. Anil Vanjani",
-     "role": "Chief Executive Officer & CFO (Resigned w.e.f. 09.07.2025)"
-    },
-    {
      "name": "Mr. Anil Singal",
-     "role": "Executive Vice President \u2013 F&A / CFO (Appointed w.e.f. 25.09.2025, Resigned w.e.f. 20.08.2026)"
+     "role": "Executive Vice President \u2013 F&A & CFO"
     },
     {
      "name": "Mr. Devender Gulia",
      "role": "Director - Sales and Marketing"
+    },
+    {
+     "name": "Mr. Roopesh Kumar",
+     "role": "Company Secretary"
     },
     {
      "name": "Ravi Manchanda",
@@ -597,6 +740,10 @@
      "role": "Director (DIN: 09031993)"
     },
     {
+     "name": "Sarthak Madaan",
+     "role": "Partner, V. P. Jain & Associates (Auditor)"
+    },
+    {
      "name": "Ravi Manchanda",
      "role": "Managing Director"
     },
@@ -612,66 +759,66 @@
    "employees": 1014
   },
   "other_notable": [
+   "Gross Turnover (including income from Services & Other Sources) was Rs 47,585 Lacs in FY 2025-26 vs Rs 67,034 Lacs in FY 2024-25",
+   "Total Comprehensive Income of Rs 1,048 Lacs in FY 2025-26 vs loss of Rs 2,320 Lacs in FY 2024-25",
+   "Sold Gurugram property and utilized proceeds towards reduction of debt obligations through part prepayment of Term Loan from IndusInd Bank",
    "No dividend recommended for FY 2025-26",
-   "No amount transferred to General Reserve",
-   "No fixed deposits accepted during the year",
-   "Authorized Share Capital: Rs 75 crore (7.5 crore equity shares of Rs 10 each)",
-   "Issued, Subscribed and Paid-up Share Capital: Rs 46.78 crore (4.678 crore equity shares of Rs 10 each)",
-   "Stock Incentive Plan 2021: 46 lakh options approved, 3.105 lakh options outstanding as on 31st March 2026",
-   "Cost Auditor: M/s P. K. Verma & Co., Cost Accountants, Chandigarh",
-   "Secretarial Auditor: M/s. Saqib & Associates, Company Secretaries",
-   "Shares listed on BSE Limited",
-   "Listing fees for FY 2026-27 paid to BSE",
+   "No material changes affecting financial position between end of financial year and date of report",
+   "No change in nature of business except commencement of commercial production at ethanol plant",
+   "Authorized Share Capital: Rs 75,00,00,000 (7,50,00,000 equity shares of Rs 10 each)",
+   "Issued, Subscribed and Paid-up Share Capital: Rs 46,78,25,280 (4,67,82,528 fully paid-up equity shares of Rs 10 each)",
+   "Stock Incentive Plan 2021: 46,00,000 options approved; 3,10,500 options outstanding at year end; no options granted during year",
+   "Cost Auditors: M/s P. K. Verma & Co., Cost Accountants, Chandigarh (Firm Registration No. 0005111) re-appointed for FY 2026-27",
+   "Secretarial Auditors: M/s. Saqib & Associates, Company Secretaries appointed for 5 years from FY 2025-26 to FY 2029-30",
+   "Secretarial Audit Report and Secretarial Compliance Report contain no qualifications",
+   "Internal Financial Controls generally adequate and operating effectively, some areas need further strengthening",
+   "All related party transactions at arm's length and in ordinary course of business; no material related party transactions",
+   "CSR Committee comprises Mr. Nagendra Kumar Chauhan (Independent Director), Mrs. Asha Saxena (Non-Executive Non-Independent Director), Mr. Ravi Manchanda (Managing Director)",
+   "Risk Management Policy adopted and available on website",
+   "Shares listed on BSE Limited; listing fees for FY 2026-27 paid",
+   "No disclosure required for: differential voting rights shares, MD remuneration from subsidiaries, significant orders by regulators/courts, sweat equity shares, IBC proceedings, one-time loan settlements",
+   "Company in regular compliance with applicable Secretarial Standards",
    "No options were granted in FY 2025-26 under the employee stock option scheme.",
    "CSR obligation for FY 2025-26 was Nil due to average net profit of Rs (251) Lacs.",
-   "Foreign Exchange Earnings: Rs 1,741 Lacs (FY 2025-26) vs Rs 2,566 Lacs (FY 2024-25).",
-   "Foreign Exchange Expenditure: Rs 334 Lacs (FY 2025-26) vs Rs 737 Lacs (FY 2024-25).",
-   "Equity shares listed on BSE Limited (Stock code: 507155).",
-   "Annual Listing Fees for FY 2026-27 paid to BSE Limited.",
-   "Share registry work done in-house.",
-   "No investor complaints received during FY 2025-26.",
-   "Independent Directors met on 27th February, 2026.",
-   "Board comprised of six Directors as on 31st March 2026: two executive and four non-executive (including three independent directors).",
-   "No inter-se relationship among Directors.",
-   "Non-Executive Directors paid only sitting fees: Mrs. Sushma Sagar Rs 1,20,000; Ms. Vidhi Goel Rs 1,20,000; Mrs. Asha Saxena Rs 80,000; Mr. Nagendra Kumar Chauhan Rs 2,80,000.",
-   "Executive Director remuneration: Ms. Roshini Sanah Jaiswal Rs 2,69,32,634; Mr. Ravi Manchanda Rs 61,11,060.",
-   "No dividend recommended for FY 2025-26.",
-   "AGM scheduled for 30th September 2026 via VC/OAVM.",
-   "Book Closure: 25th September 2026 to 30th September 2026.",
-   "Company has issued 12,60,500 GDRs representing 2,52,10,000 underlying equity shares; GDRs not converted into equity shares and do not carry voting rights.",
-   "As on 31st March 2026, 4,53,15,600 equity shares (96.86% of total paid-up capital) have been dematerialised.",
-   "Credit Rating: CRISIL B+ / Outlook: Stable.",
-   "No complaints received under Whistle Blower Policy or Sexual Harassment of Women at Workplace Act during FY 2025-26.",
-   "Company sold Gurugram property (~200,000 sq. ft. built-up area across 4 acres) during FY 2025-26; proceeds used for partial prepayment of IndusInd Bank term loan.",
-   "Company owns prime commercial property at Ashoka Estate, Connaught Place, New Delhi (~23,000 sq. ft.) leased on long-term basis.",
-   "SEBI revised framework for share transfers effective 2nd April 2026: RTA to directly credit securities to demat account, reducing timeline from ~150 days to 30 days.",
-   "Share Transfer Committee delegated authority for approving transfer, transmission, transposition, dematerialisation of shares.",
-   "Company has not accepted any deposits during the year; Rs 700 Lakhs received in earlier years claimed as exempt deposits, no outstanding deposits on reporting date",
-   "Company has not raised moneys by way of initial public offer or further public offer (including debt instruments) during the year",
-   "Company has not made any preferential allotment or private placement of shares or convertible debentures during the year",
-   "Company has not incurred cash losses during the year",
-   "Five core investment companies within the Group (as defined in the Core Investment Companies (Reserve Bank) Directions, 2016)",
-   "Current ratio less than one; long term sources of funds falling short by Rs 12,858 Lakhs vis a vis long term application of funds, attributed to operational losses in earlier years and during the year resulting in negative equity",
-   "Management asserts no utilisation of short term bank borrowings for long term purposes during the year",
-   "Accounting software with audit trail (edit log) facility operated throughout the year for all relevant transactions; audit trail preserved as per statutory requirements; daily back-up maintained on servers physically located in India",
-   "Contractual manufacturing units (CMU) in Telangana and Pondicherry",
-   "Leasehold land granted for 99 years treated as part of property, plant and equipment",
-   "No impairment identified in FY 2025-26 and previous FY 2024-25",
-   "Company is not a nidhi company",
-   "No fraud by the Company or material fraud on the Company noticed or reported during the period",
-   "No whistle blower complaints received during the year",
-   "No non-cash transactions with directors or persons connected with directors",
-   "Provisions of section 135 (CSR) not applicable",
-   "Reporting under clause 3(xxi) of the Order not applicable for standalone financial statements",
-   "CSR expenditure: Amount required to be spent during FY2025 was Rs 10 Lakhs, amount spent was Rs 10 Lakhs (contribution to Prime Minister's National Relief Fund). For FY2026, amount required to be spent is NA.",
-   "ESOP Scheme 2021: 13,20,584 equity options granted up to March 31, 2026. No options granted during current year. Exercise price Rs 10 per share. Options outstanding as on March 31, 2026: 3,10,500.",
-   "No provision for Income Tax made during the year due to current year/brought forward losses/unabsorbed depreciation/book losses.",
-   "Sale proceeds from disposal of non-core assets utilized to repay high-cost bank borrowings aggregating Rs 10,700 Lakhs.",
-   "Impact of new Labour Codes: increase in employee benefits by Rs 123 Lakhs in gratuity and compensated absences liability as at 31.03.2026.",
-   "Accounting software has audit trail (edit log) facility operated throughout the year, not tampered with. Daily back-up maintained on servers physically located in India.",
-   "No transactions with companies struck off under section 248 of Companies Act 2013.",
-   "No benami property proceedings initiated or pending.",
-   "No crypto currency or virtual currency trading/investment during the financial year."
+   "Foreign Exchange Earnings for FY 2025-26: Rs 1,741 Lacs; Expenditure in Foreign Currency: Rs 334 Lacs.",
+   "The Company has not received any complaint from shareholders during the Financial Year ended 31st March, 2026.",
+   "The Board of Directors has not recommended any dividend for the year under review.",
+   "The equity shares of the Company are listed on BSE Limited (Stock code: 507155).",
+   "The Company is doing all the share registry related work in-house.",
+   "Company has 12,60,500 GDRs representing 2,52,10,000 underlying equity shares; GDRs not converted into equity shares and do not carry voting rights",
+   "As on 31st March 2026, 96.86% of total paid-up capital (4,53,15,600 equity shares) dematerialised",
+   "Credit Rating: CRISIL B+ / Outlook: Stable",
+   "Sold Gurugram property (~200,000 sq. ft. built-up area across 4 acres) during FY 2025-26; proceeds used for partial prepayment of IndusInd Bank term loan",
+   "Owns prime commercial property at Ashoka Estate, Connaught Place, New Delhi (~23,000 sq. ft.) leased on long-term basis",
+   "Whistle Blower Policy / Vigil Mechanism in place; no complaints received during the year",
+   "No complaints filed/disposed/pending under Sexual Harassment of Women at Workplace Act during FY 2025-26",
+   "Certificate of Non-Disqualification of Directors issued by Saqib & Associates confirming none of the directors debarred/disqualified as on 31st March 2026",
+   "CEO/CFO certification confirms financial statements present true and fair view; no fraudulent/illegal transactions; internal control deficiencies disclosed to auditors and audit committee",
+   "No dividend declared/paid during the year nor proposed for the year",
+   "Company has not raised moneys by way of initial public offer or further public offer",
+   "No preferential allotment or private placement of shares or convertible debentures",
+   "Not required to be registered under section 45-IA of RBI Act, 1934",
+   "Five core investment companies within the Group (as per management certification)",
+   "No cash losses incurred during the financial year",
+   "Audit trail (edit log) facility enabled and operated throughout the year for all relevant transactions in accounting software",
+   "Daily back-up of audit trail maintained on servers physically located in India",
+   "Title deeds of Asoka estate 9th and 10th floor, New Delhi deposited as security with banks under loan agreement",
+   "Cost records maintained as required under Section 148(1) - prima facie prescribed records maintained",
+   "No benami property proceedings initiated or pending",
+   "No transactions surrendered or disclosed as income in tax assessments under Income Tax Act",
+   "Not declared wilful defaulter by any bank or financial institution",
+   "No funds advanced/loaned/invested to intermediaries for ultimate beneficiaries (management representation)",
+   "No funds received from funding parties for ultimate beneficiaries (management representation)",
+   "No fraud by the Company and no material fraud on the Company has been noticed or reported during the period covered by audit.",
+   "No report under sub-section (12) of section 143 of the Companies Act has been filed in Form ADT-4.",
+   "No whistle blower complaints received by the Company during the year.",
+   "Company is not a nidhi company.",
+   "Transactions with related parties are in compliance with Sections 177 and 188 of the Act.",
+   "Company has not entered into any non-cash transactions with its Directors or persons connected with its directors.",
+   "Provisions of section 135 (CSR) are not applicable.",
+   "Reporting under clause 3(xxi) of the Order is not applicable in respect of audit of standalone financial statements.",
+   "No impairment was identified in FY 2025-26 and in previous FY 2024-25.",
+   "The Company has been granted leasehold land for the period of 99 years which has been treated as part of the properties plant and equipment."
   ],
   "capex_plans": [
    {
@@ -685,21 +832,74 @@
     "timeline": "Commercial production started during FY 2025-26"
    },
    {
+    "item": "200 KLPD Grain Based Ethanol Project",
+    "amount_cr": 180,
+    "timeline": "COD + 1 year moratorium, then 24 quarterly installments till Sep 2032"
+   },
+   {
+    "item": "Capital contracts remaining to be executed",
+    "amount_cr": 1.23,
+    "timeline": "As at March 31, 2026"
+   },
+   {
     "item": "Estimated amount of capital contracts remaining to be executed",
     "amount_cr": 1.23,
     "timeline": "As at March 31, 2026"
    }
   ],
   "litigation": [
-   "There has not been any non-compliance, penalty or stricture imposed on the Company by any Stock Exchange or SEBI or any statutory authority on any matter related to capital markets, during the last three years.",
+   "No non-compliance, penalty or stricture imposed on the Company by any Stock Exchange or SEBI or any statutory authority on any matter related to capital markets during the last three years",
+   "Service Tax disputes pending at CESTAT, Chandigarh (3 matters)",
+   "Sales Tax/VAT disputes pending at various appellate authorities in Telangana, Punjab, Haryana, Jharkhand, Uttarakhand (6 matters)",
+   "CGST disputes pending at commissioner appeals, Jalandhar (2 matters)",
+   "Company does not recognize contingent liability but discloses existence in standalone Ind AS financial statements",
+   "Judgements involved in provision for litigations regarding potential exposure, likelihood and timing of cash outflows, interpretation of laws and past legal rulings",
+   "Party dues of Rs 223 Lakhs where company hopes to recover through settlement via acquisition of immovable property, provided as abundant caution",
    "Direct and indirect tax proceedings",
    "Legal proceedings including regulatory and other government/department proceedings",
    "Investigations by authorities",
    "Commercial claims",
-   "Contingent liabilities related to litigation requiring interpretation of laws and past legal rulings",
+   "Provisions for litigations - judgements involved with respect to potential exposure of each litigation and likelihood/timing of cash outflows",
    "No proceedings have been initiated or pending against the Group for holding any benami property under the Benami Transactions (Prohibition) Act, 1988",
    "The Group has not carried out any transactions with companies struck off under section 248 of the Companies Act 2013 or under section 560 of the erstwhile Companies Act 1956",
    "There is no charge or satisfaction of any charge which is not registered with ROC beyond the statutory period"
+  ],
+  "related_party": [
+   {
+    "party": "Related parties",
+    "nature": "Loans outstanding",
+    "amount_cr": 0.41
+   },
+   {
+    "party": "Subsidiary Company",
+    "nature": "Loan to related parties",
+    "amount_cr": 0.42
+   },
+   {
+    "party": "Promoter/Director",
+    "nature": "Loan from promoter/director",
+    "amount_cr": 34.5
+   },
+   {
+    "party": "Related parties",
+    "nature": "Inter corporate loan from related parties (non-current)",
+    "amount_cr": 65.33
+   },
+   {
+    "party": "Related parties",
+    "nature": "Inter corporate loan from related parties (current)",
+    "amount_cr": 3.37
+   },
+   {
+    "party": "Anjani Estates Ltd",
+    "nature": "Corporate guarantee for SVC Co-Op Bank loan",
+    "amount_cr": null
+   },
+   {
+    "party": "Loan to related parties",
+    "nature": "Unsecured, considered good",
+    "amount_cr": 0.3
+   }
   ],
   "contingent_liabilities": [
    {
@@ -711,7 +911,7 @@
     "amount_cr": 0.62
    },
    {
-    "nature": "Service Tax - Penalty in the above matter",
+    "nature": "Service Tax - Penalty in the above matter (SMP & Ghee)",
     "amount_cr": 0.62
    },
    {
@@ -743,31 +943,21 @@
     "amount_cr": 0.52
    },
    {
-    "nature": "Taxation, litigation and claims including direct and indirect tax proceedings, legal proceedings, regulatory and government/department proceedings, investigations by authorities and commercial claims",
+    "nature": "Deposit with authorities against contingent liability as precondition for filing appeal",
+    "amount_cr": null
+   },
+   {
+    "nature": "Litigations - potential exposure and likelihood/timing of cash outflows",
+    "amount_cr": null
+   },
+   {
+    "nature": "Taxation, litigation and claims including direct and indirect tax proceedings, legal proceedings including regulatory and other government/department proceedings, investigations by authorities and commercial claims",
     "amount_cr": null
    },
    {
     "nature": "Deposit with authorities against contingent liability as a precondition for filing appeal",
     "amount_cr": null
    }
-  ],
-  "related_party": [
-   {
-    "party": "Related parties",
-    "nature": "Loans outstanding",
-    "amount_cr": 0.41
-   },
-   {
-    "party": "Promoters, directors, Key Managerial Person and related parties",
-    "nature": "Loans or advances in the nature of loans",
-    "amount_cr": null
-   },
-   {
-    "party": "Loan to related parties",
-    "nature": "Unsecured, considered good",
-    "amount_cr": 0.3
-   }
-  ],
-  "dividend_per_share": 0
+  ]
  }
 }
