@@ -6,41 +6,37 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 596018,
  "chunks": 15,
- "chunks_ok": 14,
+ "chunks_ok": 15,
+ "reread": 1,
  "facts": {
   "business": {
-   "description": "Asian Star Company Limited is a listed company holding its 32nd Annual General Meeting for FY 2025-26.",
+   "description": "Asian Star Company Limited is a listed company holding its 32nd Annual General Meeting. The notice includes ordinary business items such as adoption of audited standalone and consolidated financial statements for FY 2025-26, declaration of dividend, and re-appointment of directors retiring by rotation.",
    "value_chain_position": "other",
    "products": [
     {
      "name": "Cut and Polished Diamonds",
      "share_of_revenue_pct": 66.5,
-     "note": "Includes certified and non-certified loose diamonds up to 5 carats, Asian Star cut, EX-EX-EX Hearts & Arrows cut, and custom cuts. Strategic alliances with De Beers Forevermark and Canadamark."
+     "note": "Consolidated segment revenue Rs 191,656 lakhs out of total Rs 288,201 lakhs in FY 2025-26"
     },
     {
      "name": "Diamond Jewellery",
      "share_of_revenue_pct": 33.5,
-     "note": "Bridal, fashion, classic, ceramic fine jewellery, and men's jewellery with Cuban designs. Custom jewellery and private label manufacturing for leading brands and retail chains."
+     "note": "Consolidated segment revenue Rs 96,545 lakhs out of total Rs 288,201 lakhs in FY 2025-26"
     },
     {
      "name": "Polished Diamonds",
      "share_of_revenue_pct": null,
-     "note": "Includes certified diamonds, specialised cuts, programme-based cutting and proprietary creations including EX-EX-EX Hearts and Arrows and custom-designed fancy shapes up to 5 carats"
+     "note": "Includes certified diamonds, specialised cuts, programme-based cutting, proprietary creations (EX-EX-EX Hearts and Arrows, custom-designed fancy shapes), mine-origin programmes and exclusive cut offerings up to 5 carats"
     },
     {
      "name": "Diamond-studded Jewellery",
      "share_of_revenue_pct": null,
-     "note": "Comprehensive range across classic, contemporary and fusion aesthetics, catering to broad spectrum of consumer preferences and regional market requirements"
+     "note": "Comprehensive range across classic, contemporary and fusion aesthetics; handmade and machine-made segments; bespoke collections and private label programmes"
     },
     {
-     "name": "Pr\u00eat Diamond Jewellery (Retail)",
+     "name": "Retail Jewellery (Tryyst brand & boutique)",
      "share_of_revenue_pct": null,
-     "note": "Curated selection of versatile, investment-worthy jewellery alongside bespoke order service through dedicated boutique"
-    },
-    {
-     "name": "Tryyst Fine Jewellery Label",
-     "share_of_revenue_pct": null,
-     "note": "Proprietary fine jewellery label rooted in heritage craftsmanship and contemporary design, offering youthful, design-forward collections on ethically sourced natural diamonds"
+     "note": "Proprietary fine jewellery label Tryyst and dedicated boutique offering curated pr\u00eat diamond jewellery and bespoke order service"
     },
     {
      "name": "Diamonds",
@@ -55,17 +51,12 @@
     {
      "name": "Diamonds and jewellery",
      "share_of_revenue_pct": null,
-     "note": "B2B manufacturing and trading of natural rough diamonds, gold, and precious metals"
-    },
-    {
-     "name": "Jewellery",
-     "share_of_revenue_pct": null,
-     "note": "Export promotion through Gem & Jewellery Export Promotion Council membership"
+     "note": "B2B manufacturing and trading of natural rough diamonds, gold, precious metals, and finished jewellery"
     },
     {
      "name": "Rough Diamonds",
      "share_of_revenue_pct": null,
-     "note": "Part of inventory"
+     "note": ""
     },
     {
      "name": "Cut & Polished Diamonds",
@@ -73,29 +64,29 @@
      "note": "Valued using Specific Identification method or Retail Method"
     },
     {
+     "name": "Jewellery",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
      "name": "Gold and other precious metal",
      "share_of_revenue_pct": null,
-     "note": "Part of inventory"
+     "note": ""
     },
     {
      "name": "Precious and semi-precious stones",
      "share_of_revenue_pct": null,
-     "note": "Part of inventory"
+     "note": ""
     },
     {
      "name": "Gold",
      "share_of_revenue_pct": null,
-     "note": "Part of inventory; commodity risk exposure"
-    },
-    {
-     "name": "Other precious metals and precious and semi-precious stones",
-     "share_of_revenue_pct": null,
-     "note": "Part of inventory"
+     "note": "Raw material stated at weighted average cost or net realizable value whichever is lower"
     },
     {
      "name": "Power - Windmill",
      "share_of_revenue_pct": 0.0,
-     "note": "No revenue in 2025-26, Rs 54.56 lakhs in 2024-25"
+     "note": "No revenue from windmill in FY 2025-26; Rs 54.56 lakhs in FY 2024-25"
     },
     {
      "name": "Others (Wind Energy)",
@@ -104,14 +95,13 @@
     }
    ],
    "customers": [
-    "Prestigious jewellery brands",
-    "Retailers worldwide",
-    "Leading jewellery brands and retail chains",
+    "Prestigious jewellery brands and retailers worldwide",
+    "Leading jewellery brands and retail chains worldwide",
     "Renowned international brands",
     "Retail chains",
     "Trade partners",
-    "High net worth individuals",
-    "Leading jewellery brands and retail chains globally",
+    "High net worth individuals (boutique/Tryyst)",
+    "Leading global jewellery brands (manufacturer status)",
     "Wholesalers",
     "Jewellery Manufacturers",
     "E-Commerce Businesses",
@@ -153,27 +143,15 @@
      "share_pct": null
     },
     {
-     "name": "United Kingdom",
-     "share_pct": null
+     "name": "Export Markets",
+     "share_pct": 66.4
     },
     {
-     "name": "Antwerp",
-     "share_pct": null
+     "name": "Domestic (India)",
+     "share_pct": 33.6
     },
     {
-     "name": "Shanghai",
-     "share_pct": null
-    },
-    {
-     "name": "Bangkok",
-     "share_pct": null
-    },
-    {
-     "name": "Singapore",
-     "share_pct": null
-    },
-    {
-     "name": "India (domestic)",
+     "name": "Key International Offices",
      "share_pct": null
     },
     {
@@ -191,6 +169,14 @@
     {
      "name": "domestic and international markets",
      "share_pct": null
+    },
+    {
+     "name": "International (Export)",
+     "share_pct": null
+    },
+    {
+     "name": "Exports (FOB value)",
+     "share_pct": 55.6
     }
    ],
    "plants": [
@@ -200,38 +186,38 @@
     },
     {
      "location": "Mumbai, Maharashtra",
-     "capacity": "60,000 sq. ft. jewellery manufacturing facility"
+     "capacity": "Jewellery manufacturing facility (part of 60,000 sq. ft. total)"
     },
     {
      "location": "Hosur, Tamil Nadu",
-     "capacity": "60,000 sq. ft. jewellery manufacturing facility"
+     "capacity": "Jewellery manufacturing facility (part of 60,000 sq. ft. total)"
     },
     {
      "location": "Surat, Gujarat",
-     "capacity": "100,000 square feet facility with over 1,000 skilled artisans; specialises in cutting and polishing diamonds across wide range of shapes, sizes, colours and clarities up to 5 carats"
+     "capacity": "100,000 sq ft facility with 1,000+ skilled artisans; cutting and polishing up to 5 carats"
     },
     {
      "location": "Mumbai and Hosur",
-     "capacity": "Combined 60,000+ square feet with annual production capacity of 750,000 pieces for diamond-studded jewellery"
+     "capacity": "Combined 60,000+ sq ft; annual production capacity of 750,000 pieces of jewellery"
     },
     {
      "location": "F.P.no. 138 / 151, Plot no.1, Near Sandesh Paper Press, Purushottam Ginning Mill Compound, A.K. Road, Surat, Gujarat \u2013395 008",
      "capacity": ""
     },
     {
-     "location": "Plot No.5, F- 11/12, WICEL, Opp. SEEPZ, MIDC Estate, Andheri (East), Mumbai - 400093",
+     "location": "Plot No.5, F- 11/12, WICEL, New SIDCO, Industrial Estate, Srinagar, Hosur, Tamil Nadu - 6350109",
      "capacity": ""
     },
     {
-     "location": "New SIDCO, G & J Complex SDF-VII, Seepz SEZ Andheri (East), Mumbai - 400096",
+     "location": "Plot No. 21, Unit no. G-23, G & J Complex 3, Seepz, SEZ Andheri (East), Mumbai - 400096",
      "capacity": ""
     },
     {
-     "location": "Unit no. G-23, Unit No. GJ-16, Seepz SEZ, Central Srinagar, Hosur, Tamil Nadu - 6350109",
+     "location": "Unit No. GJ-16, SDF-VII, Seepz SEZ Andheri (East), Mumbai - 400096",
      "capacity": ""
     },
     {
-     "location": "Plot No. 21, Seepz SEZ, Andheri (East), Mumbai - 400096",
+     "location": "114-C Mittal Court, Nariman Point, Mumbai \u2013 400021",
      "capacity": ""
     },
     {
@@ -244,33 +230,41 @@
     }
    ],
    "raw_materials": [
-    "Rough diamonds",
+    "Rough diamonds procured exclusively from mining companies adhering to ethical practices",
+    "Rough diamonds (sourced directly from leading mining operations worldwide)",
     "Gold",
-    "Precious metals",
     "Silver",
     "Platinum",
     "natural rough diamonds",
     "other precious metals",
-    "Precious and semi-precious stones"
+    "Rough diamonds",
+    "Precious and semi-precious stones",
+    "Alloy",
+    "Lab grown diamonds",
+    "Colour stones",
+    "Ceramics",
+    "Gold findings",
+    "CZ",
+    "Wax",
+    "Consumables"
    ],
    "end_markets": [
     "Bridal jewellery",
     "Fashion jewellery",
     "Classic diamond jewellery",
     "Ceramic fine jewellery",
-    "Men's jewellery",
-    "Investment diamonds",
+    "Men's jewellery featuring Cuban designs",
+    "Custom jewellery and private labels",
     "Global diamond and jewellery trade",
-    "Luxury jewellery retail",
-    "Bridal and occasion jewellery",
+    "Luxury retail",
+    "Bridal/occasion jewellery",
     "Everyday wear jewellery",
     "Investment-worthy jewellery",
     "B2B",
     "B2B jewellery",
     "diamond trading",
-    "Gem & Jewellery export",
-    "Jewellery",
-    "Diamonds"
+    "Gem & Jewellery Export",
+    "Jewellery"
    ],
    "brands_or_certifications": [
     "Responsible Jewellery Council Code of Practices",
@@ -280,61 +274,54 @@
     "Asian Star cut",
     "EX-EX-EX Hearts & Arrows cut",
     "Asian Star Make (benchmark for polished diamonds)",
-    "ISO 9001:2015 certified by TUV NORD",
-    "Responsible Jewellery Council Code of Practices compliant",
     "Tryyst (proprietary fine jewellery label)",
+    "ISO 9001:2015 (certified by TUV NORD)",
+    "Responsible Jewellery Council Code of Practices compliance",
     "ISO 9001:2015",
     "Responsible Jewellery Council (RJC) Certification",
     "De Beers Best Practice Principles (BPP)",
     "World Diamond Council (WDC) System of Warranties",
     "Forevermark Standards",
     "Pipeline Integrity (PI) Framework",
-    "Responsible Jewellery Council certified",
-    "Kimberley Process compliant (implied by World Diamond Council membership)",
-    "Government approved valuer for diamond valuation",
-    "Government approved valuer for inventory valuation"
+    "Responsible Jewellery Council",
+    "Kimberley Process (implied)",
+    "government approved valuer",
+    "Government Approved Valuer for diamond valuation",
+    "Government approved valuer for inventory valuation",
+    "Government approved valuer"
    ]
   },
   "auditor": {
    "name": "V. A. Parikh & Associates LLP, Chartered Accountant",
    "opinion": "The Auditors' Report does not contain any qualification, reservation or adverse remark.",
-   "qualifications_or_emphasis": [
-    "I have not verified the correctness and appropriateness of financial records and Books of Accounts of the company",
-    "The Secretarial Audit report is neither an assurance as to the future viability of the company nor of the efficacy or effectiveness with which the management has conducted the affairs of the company",
-    "No material uncertainty exists regarding going concern as on audit report date",
-    "No fraud noticed or reported during the year",
-    "No whistle blower complaints received",
-    "No resignation of statutory auditors during the year",
-    "Company has not incurred cash losses in current and immediately preceding financial year"
-   ],
    "key_audit_matters": [
-    "Valuation of inventories in Gems & Jewellery industry - highly working capital-intensive with inventory consisting of Rough Diamonds, Cut & Polished diamonds, Jewellery, Gold and other precious metal and precious and semi-precious stones. Cut & Polished Diamonds not being standardized requires specialized skill for valuation. Net Realisable Value based on management assessment and government approved valuer.",
-    "Gems & Jewellery is highly working capital-intensive industry and Inventory is a major component. Inventory mainly consists of Rough Diamonds, Cut & Polished diamonds, Jewellery, Gold and other precious metal and precious and semi-precious stones. Cut & Polished Diamonds not being a standardized product requires specialized skill and knowledge for valuation. The assessment of its Net Realisable value is based on the assessment by the management and valuation done by the government approved valuer based on various parameters of diamonds and marketable conditions."
+    "Valuation of inventories, particularly Cut & Polished Diamonds, due to non-standardized product requiring specialized skill and knowledge for valuation, and assessment of Net Realisable Value based on management assessment and government approved valuer",
+    "Gems & Jewellery is highly working capital-intensive industry and Inventory is a major component. Inventory mainly consists of Rough Diamonds, Cut & Polished diamonds, Jewellery, Gold and other precious metal and precious and semi-precious stones. Cut & Polished Diamonds not being a standardized product requires specialized skill and knowledge for valuation. Assessment of Net Realisable value based on management assessment and valuation by government approved valuer."
+   ],
+   "qualifications_or_emphasis": [
+    "Did not audit financial statements of 3 subsidiaries (total assets Rs. 75,076 lakhs, revenue Rs. 108,447 lakhs) - relied on other auditors' reports",
+    "Group's share of net profit/(loss) of Rs. (20.81) lakhs for year ended 31.03.2026 in respect of 1 joint venture whose financial statements are unaudited - considered not material"
    ]
   },
   "governance": {
    "director_changes": [
-    "Mr. Priyanshu A. Shah (DIN: 00004759) retires by rotation and offers himself for re-appointment.",
-    "Mr. Dharmesh D. Shah (DIN: 00004704) retires by rotation and offers himself for re-appointment.",
-    "Mr. Arvind T. Shah re-appointed as Chairman, CFO & Whole-time Director for 5 years w.e.f January 01, 2026 till December 31, 2030",
-    "Mr. Vipul P. Shah re-appointed as CEO and Managing Director for 5 years w.e.f January 01, 2026 till December 31, 2030",
-    "Mr. Rahil V. Shah re-appointed as Whole-time Director for 5 years w.e.f January 01, 2026 till December 31, 2030",
-    "Mrs. Trapti J. Mehta appointed as Non-Executive Independent Director w.e.f March 29, 2025 for 5 years till March 28, 2030 (approved by special resolution June 05, 2025)",
+    "Mr. Priyanshu A. Shah (DIN: 00004759) retires by rotation and offers himself for re-appointment",
+    "Mr. Dharmesh D. Shah (DIN: 00004704) retires by rotation and offers himself for re-appointment",
+    "Mrs. Trapti J. Mehta appointed as Non-Executive Independent Director w.e.f March 29, 2025 (approved by members via special resolution dated June 05, 2025 through postal ballot)",
+    "Mr. Arvind T. Shah re-appointed as Chairman, CFO & Whole-time Director for 5 years w.e.f January 01, 2026",
+    "Mr. Vipul P. Shah re-appointed as CEO & Managing Director for 5 years w.e.f January 01, 2026",
+    "Mr. Rahil V. Shah re-appointed as Whole-time Director for 5 years w.e.f January 01, 2026",
     "Mr. Priyanshu A. Shah and Mr. Dharmesh D. Shah retire by rotation at 32nd AGM and offered for re-appointment",
     "During the Financial Year 2025\u201326, there was no appointment of any Director or Key Managerial Personnel. Further, no Director or Key Managerial Personnel resigned during the Financial Year 2025\u201326.",
     "The changes in the composition of the Board of Directors that took place during the period under review were carried out in compliance with the provisions of the Act and LODR Regulations.",
-    "Appointment of Mrs. Trapti J. Mehta (DIN: 06441209) as Non-Executive Independent Director of the Company (Postal Ballot, June 06, 2025)",
-    "Re-appointment of Mr. Vipul P. Shah (DIN: 00004746) as Chief Executive Officer & Managing Director for further period of 5 years (AGM, September 29, 2025)",
-    "Re-appointment of Mr. Arvind T. Shah (DIN: 00004720) as a Whole-time Director from January 1, 2026 to December 31, 2030 (AGM, September 29, 2025)",
-    "Re-appointment of Mr. Rahil V. Shah (DIN: 06811700) as a Whole time director from January 1, 2026 to December 31, 2030 (AGM, September 29, 2025)",
-    "Appointment of M/s. Yogesh D. Dabholkar & Co., Practicing Company Secretaries as Secretarial Auditors (AGM, September 29, 2025)",
-    "Appointment of Mr. Bijayananda Pattanayak (DIN:10715427) as an Independent Director (AGM, September 23, 2024)",
-    "Re-appointment of Mr. Jayantilal Parmar (07440353) as an Independent Director (AGM, September 23, 2024)",
-    "Appointment of Mr. Kartikeya G. Desai (06676124) as an Independent Director (06/02/2024)",
-    "Appointment of Mr. Kunal S. Todarwal (08355866) as an Independent Director (17/05/2024)",
-    "Appointment of Mr. Navtej H. Singh (07666197) as an Independent Director (17/05/2024)",
-    "Appointment of Mr. Pattanayak Bijayananda (10715427) as an Independent Director (13/08/2024)",
-    "Appointment of Mrs. Trapti J. Mehta (06441209) as an Independent Director (29/03/2025)"
+    "Appointment of Mrs. Trapti J. Mehta (DIN: 06441209) as Non-Executive Independent Director of the Company (February 14, 2025)",
+    "Appointment of Mr. Kartikeya G. Desai (DIN: 06676124) as Independent Director (06/02/2024)",
+    "Appointment of Mr. Kunal S. Todarwal (DIN: 08355866) as Independent Director (17/05/2024)",
+    "Appointment of Mr. Navtej H. Singh (DIN: 07666197) as Independent Director (17/05/2024)",
+    "Appointment of Mr. Pattanayak Bijayananda (DIN: 10715427) as Independent Director (13/08/2024)",
+    "Re-appointment of Mr. Vipul P. Shah (DIN: 00004746) as Chief Executive Officer & Managing Director for further period of 5 years (September 29, 2025)",
+    "Re-appointment of Mr. Arvind T. Shah (DIN: 00004720) as a Whole-time Director from January 1, 2026 to December 31, 2030 (September 29, 2025)",
+    "Re-appointment of Mr. Rahil V. Shah (DIN: 06811700) as a Whole time director from January 1, 2026 to December 31, 2030 (September 29, 2025)"
    ],
    "top_shareholders": [
     {
@@ -391,7 +378,7 @@
     }
    ],
    "promoter_holding_pct": 74.66,
-   "auditor_change": "No resignation of statutory auditors during the year"
+   "auditor_change": "Appointment of M/s. Yogesh D. Dabholkar & Co., Practicing Company Secretaries as Secretarial Auditors (September 29, 2025)"
   },
   "people": {
    "key_management": [
@@ -597,7 +584,7 @@
     },
     {
      "name": "Not individually named in provided text",
-     "role": "Key Managerial Personnel (3 total, including Managing Director who is part of Board)"
+     "role": "Key Managerial Personnel (3 total, including Managing Director who is part of BoD)"
     },
     {
      "name": "Arvind T. Shah",
@@ -612,20 +599,12 @@
      "role": "Company Secretary"
     },
     {
-     "name": "Arvind T. Shah",
+     "name": "ARVIND T. SHAH",
      "role": "Chairman, CFO & CEO & Managing Director"
     },
     {
-     "name": "Vipul P. Shah",
-     "role": "Whole Time Director"
-    },
-    {
-     "name": "ARVIND T. SHAH",
-     "role": "Chairman, CFO & Whole Time Director"
-    },
-    {
      "name": "VIPUL P. SHAH",
-     "role": "CEO & Managing Director"
+     "role": "Whole Time Director"
     },
     {
      "name": "PUJADEVI R. CHAURASIA",
@@ -646,6 +625,26 @@
     {
      "name": "Rahil V. Shah",
      "role": "Whole Time Director"
+    },
+    {
+     "name": "ARVIND T. SHAH",
+     "role": "Chairman"
+    },
+    {
+     "name": "VIPUL P. SHAH",
+     "role": "CFO & CEO & Managing Director"
+    },
+    {
+     "name": "NIRAV R. PARIKH",
+     "role": "Partner, V. A. PARIKH & ASSOCIATES LLP (Auditor)"
+    },
+    {
+     "name": "Arvind T. Shah",
+     "role": "Chairman, CFO & CEO"
+    },
+    {
+     "name": "Vipul P. Shah",
+     "role": "Managing Director"
     },
     {
      "name": "Dharmesh D. Shah",
@@ -684,44 +683,50 @@
   },
   "dividend_per_share": 1.5,
   "other_notable": [
-   "32nd AGM scheduled for September 28, 2026 at 2:00 PM through VC/OAVM.",
-   "Record date for dividend: September 21, 2026.",
-   "Remote e-voting period: September 25, 2026 (9:00 AM) to September 27, 2026 (5:00 PM).",
-   "Scrutinizer for e-voting: Yogesh D. Dabholkar, Practicing Company Secretary (CP No.: 6752).",
-   "Registrar and Share Transfer Agent: Bigshare Services Private Limited.",
-   "During FY 2025-26, Rs. 2869.50 of unclaimed dividend and 12 shares transferred to IEPF.",
-   "Dividend recommended by Board: Rs. 1.50 per equity share for year ended March 31, 2026.",
-   "Company listed on BSE Limited (script code: 531847) since 1996",
+   "32nd AGM scheduled for September 28, 2026 at 2:00 PM through VC/OAVM",
+   "Record date for dividend: September 21, 2026",
+   "Remote e-voting period: September 25, 2026 (9:00 AM) to September 27, 2026 (5:00 PM)",
+   "Cut-off date for e-voting: September 21, 2026",
+   "Scrutinizer for e-voting: Yogesh D. Dabholkar, Practicing Company Secretary (CP No.: 6752)",
+   "RTA: Bigshare Services Private Limited",
+   "Unclaimed dividend of Rs. 2869.50 and 12 shares transferred to IEPF during FY 2025-26",
+   "Dividend recommended by Board: Rs. 1.50 per equity share for FY ended March 31, 2026",
+   "AGM deemed venue: Registered Office at 114-C, Mittal Court, Nariman Point, Mumbai 400021",
+   "NSDL is the e-voting service provider",
+   "TDS applicable on dividend as per Finance Act, 2020 and Income Tax Act 2025",
+   "Company listed on BSE Limited (script code: 531847)",
    "CIN: L36910MH1995PLC086017",
    "Registered Office: 114-C, Mittal Court, Nariman Point, Mumbai - 400021",
    "32nd Annual Report for FY 2025-26",
    "AGM scheduled for September 28, 2026 (speaker registration deadline: September 24, 2026, 5:00 PM IST)",
-   "Global marketing arms in Antwerp, Dubai, New York, Chicago, Shanghai, Hong Kong, Singapore, Bangkok, Chennai, Ahmedabad, Bangalore",
-   "Consolidated turnover FY 2025-26: Rs. 2,882.01 crore (vs Rs. 2,955.75 crore prior year, -2.5%)",
+   "India processes nine out of every ten diamonds globally",
+   "India's gems and jewellery exports declined 3.32% to US$ 27.72 billion in FY 2025-26",
+   "Cut and polished diamond exports fell 8.52% to US$ 12.16 billion",
+   "Studded gold jewellery exports grew 6.3%",
+   "Silver and platinum jewellery recorded notable growth",
+   "Luanda Accord commits 1% of annual diamond sales revenue from participating producers towards promotion of natural diamonds",
+   "Consolidated turnover Rs. 2,882.01 crore (FY 2025-26) vs Rs. 2,955.75 crore (FY 2024-25), decline of 2.5%",
    "Export sales grew 8.9% to Rs. 1,914.30 crore (66.4% of total sales vs 59.5% prior year)",
-   "Diamond segment revenue declined 10.1% to Rs. 1,916.56 crore",
-   "Jewellery segment revenue grew 17.4% to Rs. 965.45 crore",
-   "Consolidated EBITDA: Rs. 63.81 crore (vs Rs. 80.91 crore prior year)",
-   "Consolidated PAT: Rs. 40.42 crore (vs Rs. 43.19 crore prior year)",
-   "EPS: Rs. 25 (vs Rs. 27 prior year)",
-   "Board recommended final dividend of 15% (Rs. 1.50 per equity share of Rs. 10 each) totalling Rs. 240.10 lakhs",
+   "Diamond segment revenue declined 10.1% to Rs. 1,916.56 crore; Jewellery segment revenue grew 17.4% to Rs. 965.45 crore",
+   "Consolidated EBITDA Rs. 63.81 crore vs Rs. 80.91 crore; Profit after tax Rs. 40.42 crore vs Rs. 43.19 crore",
+   "EPS Rs. 25 vs Rs. 27 prior year",
+   "Board recommended final dividend 15% (Rs. 1.50 per equity share of Rs. 10) = Rs. 240.10 lakhs",
    "No transfer to reserves; entire profit retained in P&L account",
-   "No public deposits accepted",
-   "No loans/advances requiring disclosure under SEBI LODR",
-   "Authorized share capital unchanged; paid-up capital Rs. 16,00,68,000 (1,60,06,800 shares of Rs. 10 each)",
+   "No public deposits accepted; no loans/advances requiring disclosure under SEBI LODR",
+   "Authorized share capital unchanged; Issued/Subscribed/Paid-up capital Rs. 16,00,68,000 (1,60,06,800 shares of Rs. 10 each)",
    "Secretarial Standards SS-1 and SS-2 duly followed",
    "BRSR prepared voluntarily though outside top 1000 listed entities by market cap",
-   "Four Board meetings held during FY 2025-26",
+   "Shah Manufacturers (associate) converted to Shah Manufacturers LLP w.e.f March 18, 2026",
+   "No material changes between March 31, 2026 and report date",
+   "Internal control systems functioned effectively; no material weaknesses identified",
+   "Four Board Meetings held during FY 2025-26",
    "Independent Directors: Mr. Kartikeya G. Desai, Mr. Navtej H. Singh, Mr. Kunal S. Todarwal, Mr. Jayantilal D. Parmar, Mr. Pattanayak Bijayananda, Mrs. Trapti J. Mehta",
-   "Shah Manufacturers converted to Shah Manufacturers LLP w.e.f March 18, 2026",
-   "No material changes affecting financial position between March 31, 2026 and report date",
-   "Unclaimed dividend for FY 2017-18 (Rs. 2,869.50, 12 shares) transferred to IEPF",
    "The Equity Shares of the Company are listed on BSE Limited. The Company has paid listing fees for the year 2025-26.",
-   "The Company has earned Rs. 1,22,901 lakhs in foreign exchange by way of exports, dividend and commission has spent Rs. 1,00,040 lakhs in foreign exchange, for the import of raw materials, machinery & consumables, foreign travel, repairs and maintenance.",
-   "CSR amount spent for the Financial Year: Rs. 136.39 Lakhs",
+   "The Company has earned Rs. 1,22,901 lakhs in foreign exchange by way of exports, dividend and commission and has spent Rs. 1,00,040 lakhs in foreign exchange for import of raw materials, machinery & consumables, foreign travel, repairs and maintenance.",
+   "CSR amount spent for the Financial Year 2025-26: Rs. 136.39 Lakhs",
    "Average net profit of the company as per section 135(5): Rs. 6,934.36 Lakhs",
-   "Two percent of average net profit: Rs. 138.69 Lakhs",
-   "Total CSR obligation for the financial year: Rs. 136.39 Lakhs",
+   "Two percent of average net profit as per section 135(5): Rs. 138.69 Lakhs",
+   "The number of permanent Employees on the rolls of the Company is 1395 as on 31st March, 2026.",
    "The percentage increase in the median remuneration of the employees in the financial year 2025-26 was 0.55%.",
    "The average percentage increase made in the salaries of total eligible employees other than the Key Managerial Personnel for FY 2025-26 was 0.55%. There was no increment given to any Key managerial personnel.",
    "Internal Auditors: M/s V. L. Tikmani and Associates (Firm Registration No. 132583W) appointed for the year ended March 31, 2026.",
@@ -729,21 +734,15 @@
    "The Company is not required to maintain cost records as per sub-section (1) of Section 148 of the Act.",
    "None of the Auditors of the Company have identified and reported any fraud as specified under the second proviso of Section 143(12) of the Act.",
    "All Related Party Transactions entered into during the financial year were on an arm's length basis and in the ordinary course of business. There is no material significant related party transaction made by the Company with Promoters, Directors, Key Managerial Personnel or other designated persons and their relatives which may have a potential conflict with the interest of the Company at large.",
-   "During the financial year, 2025-26, the Company has not received any complaint on sexual harassment.",
+   "The Company has zero tolerance for sexual harassment at workplace and has adopted a policy on prevention, prohibition and redressal of sexual harassment at workplace in line with the provisions of Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013. During the financial year 2025-26, the Company has not received any complaint on sexual harassment.",
    "Properties and assets of the Company are adequately insured.",
-   "Foreign Exchange earned: Rs. 1,22,901 lakhs (Rs. 1,229.01 crore) by way of exports, dividend and commission",
-   "Foreign Exchange outgo: Rs. 1,00,040 lakhs (Rs. 1,000.40 crore) for import of raw materials, machinery & consumables, foreign travel, repairs and maintenance",
-   "Capital investment on energy conservation equipments: NIL during the year",
-   "Expenditure incurred on Research and Development: NIL",
-   "No imported technology during the last three years",
-   "Board composition: 11 directors (3 Executive, 6 Independent Non-Executive including 1 woman, 2 Non-Executive Non-Independent)",
-   "4 Board Meetings held during the year: May 30, 2025, August 12, 2025, November 12, 2025, February 11, 2026",
-   "Independent Directors meeting held on March 27, 2026",
-   "Audit Committee: 4 meetings held (May 30, 2025, August 12, 2025, November 12, 2025, February 11, 2026)",
-   "Nomination & Remuneration Committee: 2 meetings held (May 29, 2025, August 11, 2025)",
-   "Stakeholders Relationship Committee: 1 meeting held (February 11, 2026)",
-   "Risk Management Committee: 2 meetings held",
-   "No shareholder complaints received during the year"
+   "The Company has adopted a Whistle Blower Policy, wherein the employees can approach the Chairman of Audit Committee and make protective disclosure about unethical behavior, actual or suspected fraud or violation of the Company's Code of Conduct or ethics policy. It is affirmed that no personnel of the Company have been denied access to the Audit Committee.",
+   "Foreign Exchange earned: Rs. 1,22,901 lakhs (Rs. 1,229.01 crore) by way of exports, dividend and commission.",
+   "Foreign Exchange outgo: Rs. 1,00,040 lakhs (Rs. 1,000.40 crore) for import of raw materials, machinery & consumables, foreign travel, repairs and maintenance.",
+   "Capital investment on energy conservation equipments: NIL during the year.",
+   "Expenditure incurred on Research and Development: NIL.",
+   "No imported technology during the last three years.",
+   "Board composition: 11 directors (3 Executive, 6 Independent Non-Executive including one woman, 2 Non-Executive Non-Independent)."
   ],
   "outlook": [
    {
@@ -763,39 +762,35 @@
     "period": "Medium term"
    },
    {
-    "statement": "Restoring confidence in diamonds remains critical priority - stable polished prices, balanced rough procurement and disciplined inventory management essential",
+    "statement": "Restoring confidence in diamonds remains critical priority; stable polished prices, balanced rough procurement and disciplined inventory management essential",
     "period": "Near term"
    },
    {
     "statement": "Natural diamonds will require more compelling positioning around rarity, provenance, responsible sourcing and traceability as buyers place increasing weight on assurance and long-term value",
-    "period": "Medium term"
+    "period": "Ongoing"
    },
    {
     "statement": "India's standing as global manufacturing hub strengthening with evolving trade access, improving infrastructure and shift in international buyer sourcing approaches",
     "period": "Medium to long term"
    },
    {
-    "statement": "Emerging and underpenetrated markets offer considerable scope for deeper engagement as retail infrastructure matures and luxury consumption expands",
-    "period": "Medium to long term"
+    "statement": "Broadening market reach across geographies imperative after US market disruption exposed concentration vulnerability; growth seen in UAE, Hong Kong, Australia, Canada",
+    "period": "Ongoing"
    },
    {
-    "statement": "Diversification across precious metals (silver, platinum) and material categories creating tangible opportunity for differentiated collections",
-    "period": "Near to medium term"
+    "statement": "Diversification across precious metals (silver, platinum) and material categories creating opportunities for differentiated collections serving accessible and premium segments",
+    "period": "Ongoing"
    },
    {
-    "statement": "Technology-led transformation including AI-enabled tools for design development, production visibility, inventory management and customer responsiveness becoming defining competitive lever",
-    "period": "Medium term"
+    "statement": "Technology-led transformation (AI, digital workflows, data-led planning) becoming defining competitive lever for design development, production visibility, inventory management and customer responsiveness",
+    "period": "Ongoing"
    },
    {
-    "statement": "Global jewellery consumption undergoing structural shift towards everyday wearability, personal expression and enduring design relevance",
-    "period": "Medium to long term"
+    "statement": "Evolving consumer preferences toward everyday wearability, personal expression, design relevance, responsible sourcing and value transparency creating opportunity for manufacturers with strong design interpretation capability",
+    "period": "Structural shift"
    },
    {
-    "statement": "The Company continues to evaluate gradual expansion of electric vehicles based on operational feasibility and infrastructure readiness. These initiatives reflect the Company's continued focus on efficiency improvement, environmental responsibility, and structured operational sustainability.",
-    "period": "ongoing"
-   },
-   {
-    "statement": "The Company continues to strengthen its Risk Management Framework to identify and monitor ESG-related risks and integrate them into strategic decision-making.",
+    "statement": "The Company continues to evaluate gradual expansion of electric vehicles based on operational feasibility and infrastructure readiness. The Company continues to strengthen its Risk Management Framework to identify and monitor ESG-related risks and integrate them into strategic decision-making. ASCL recognises ESG as an important aspect of long-term business sustainability and remains committed to continuous improvement.",
     "period": "ongoing"
    },
    {
@@ -811,19 +806,17 @@
    "Tariff-related uncertainty, particularly from the United States",
    "Geopolitical tensions in West Asia affecting trade sentiment and logistics",
    "Elevated gold prices constraining jewellery consumption",
-   "Continued pressure in diamond segment with soft polished prices",
-   "Lab-grown diamond price compression affecting consumer comparison",
+   "Continued pressure in diamond segment with soft polished diamond prices",
+   "Lab-grown diamond price compression influencing consumer comparison",
    "Concentration risk in single export markets or logistics corridors",
-   "Disruption in shipping routes (Red Sea corridor) affecting freight, insurance and delivery timelines",
-   "Commodity price volatility (oil, gold) influencing inflation and consumer behaviour",
+   "Disruption in shipping routes (Red Sea corridor) affecting freight movement, insurance costs and delivery timelines",
+   "Commodity price volatility (oil, gold) influencing inflation expectations and consumer behaviour",
    "Trade policy disruption and geopolitical pressure affecting shipment planning, buyer confidence, cargo movement, insurance costs and delivery timelines",
-   "Commodity price volatility across gold, silver, platinum and polished diamonds affecting inventory valuations, margin structures and order visibility",
-   "Evolving consumption patterns and generational shifts - younger consumers prioritising everyday wearability, personal expression, design relevance, responsible sourcing and value transparency",
-   "Competitive intensity and margin pressure from price-led competition, cautious retailer procurement, evolving product preferences and rising operational expectations",
-   "Steep price correction in lab-grown diamonds complicating consumer comparison within broader diamond category",
-   "Tariff uncertainty and geopolitical disruptions",
-   "Elevated precious metal prices",
-   "Logistics risks",
+   "Commodity price volatility across gold, silver, platinum and polished diamonds affecting inventory valuations, margin structures, order visibility and consumer demand",
+   "Evolving consumption patterns and generational shifts risking product misalignment with how consumers discover, evaluate and acquire jewellery",
+   "Intense competition and margin pressure from price-led competition, cautious retailer procurement, evolving product preferences and rising operational expectations",
+   "Lab-grown diamond price correction complicating consumer comparison and value communication in broader diamond category",
+   "Tariff uncertainty, geopolitical disruptions, elevated precious metal prices and logistics risks affecting business continuity and trade confidence",
    "The Company operates in conditions where economic, financial and other risks are inherent to its businesses.",
    "commodity price risks due to fluctuations in the prices of gold",
    "foreign currency risk as it is involved in import and export of goods",
@@ -838,37 +831,37 @@
    "Environmental compliance risks",
    "Human rights compliance in supply chain",
    "Cyber security and data privacy risks",
-   "Regulatory compliance across multiple jurisdictions",
-   "High working capital intensity in Gems & Jewellery industry",
-   "Inventory valuation complexity for Cut & Polished Diamonds due to non-standardized product requiring specialized skill and knowledge",
-   "Dependence on management assessment and government approved valuer for Net Realisable Value of inventory",
+   "Regulatory compliance risks",
+   "Inventory valuation risk for Cut & Polished Diamonds due to non-standardized product requiring specialized skill and knowledge",
+   "Working capital intensity in Gems & Jewellery industry",
+   "Disputed income tax liability of Rs 0.75 crore for AY 2015-16",
+   "Appeal filed in Bombay High Court by Income Tax Department against ITAT order in favour of company including tax demand of Rs 9.53 crore for AY 2012-13",
    "Credit risk from receivables, loans, advances, deposits, and financial instruments",
    "Liquidity risk from borrowings, interest, trade and other payables",
    "Market risk - Interest rate risk from variable and fixed rate borrowings",
    "Market risk - Foreign currency risk from transactional exposure (sales/receivables, cost of goods sold/payables, foreign currency working capital loans)",
    "Commodity risk from volatility in prices of Gold for jewellery operations",
    "Inherent Limitations of Internal Financial Controls over Financial Reporting, including the possibility of collusion or improper management override controls, material misstatements due to error or fraud may occur and not be detected.",
-   "Projections of any evaluation of the internal financial controls over financial reporting to future periods are subject to the risk that the internal financial control over financial reporting may become inadequate because of changes in conditions, or that the degree of compliance with the policies or procedures may deteriorate.",
    "Credit risk from receivables and investments",
    "Liquidity risk from borrowings and payables",
-   "Market risk - Foreign currency risk from USD transactions",
+   "Market risk - Foreign currency risk from USD transactions and borrowings",
    "Market risk - Commodity price risk from Gold price volatility"
   ],
   "subsidiaries": [
    {
-    "name": "Asian Star FZCO (Formerly Asian Star DMCC)",
+    "name": "Asian Star FZCO (formerly Asian Star DMCC)",
     "holding_pct": 100,
-    "business": "Trading in diamonds catering mainly to UAE market"
+    "business": "Trading in diamonds catering mainly to UAE market; Gross Revenue US$ 107,071,831 (FY 2025-26); Profit US$ 683,632"
    },
    {
     "name": "Asian Star Company Limited (USA)",
     "holding_pct": 100,
-    "business": "Diamond trading catering to USA market"
+    "business": "Diamond trading catering to USA market; Gross Revenue US$ 13,879,008 (FY 2025-26); Net Profit after tax US$ 52,918"
    },
    {
     "name": "Asian Star Trading (Hong Kong) Limited",
     "holding_pct": 100,
-    "business": "Trading of diamonds"
+    "business": "Trading of diamonds; Gross Revenue US$ 995,480 (FY 2025-26); Profit after tax US$ 57,814"
    },
    {
     "name": "Ratnanjali Infra LLP",
@@ -878,17 +871,17 @@
    {
     "name": "Asian Star Co. Ltd. (USA)",
     "holding_pct": 100,
-    "business": "Diamond and jewellery business"
+    "business": "Subsidiary in USA"
    },
    {
     "name": "Asian Star Trading (Hong Kong) Ltd.",
     "holding_pct": 100,
-    "business": "Diamond and jewellery business"
+    "business": "Subsidiary in Hong Kong"
    },
    {
-    "name": "Asian Star FZCO (Formerly known as Asian Star DMCC)",
+    "name": "Asian Star FZCO (formerly Asian Star DMCC)",
     "holding_pct": 100,
-    "business": "Diamond and jewellery business"
+    "business": "Subsidiary in UAE"
    },
    {
     "name": "Asian Star Co. Ltd - New York",
@@ -908,42 +901,52 @@
    {
     "name": "Asian Star Co.Ltd., USA",
     "holding_pct": null,
-    "business": ""
+    "business": "Wholly Owned Subsidiary"
    },
    {
     "name": "Asian Star FZCO (formerly known as Asian Star DMCC)",
     "holding_pct": null,
-    "business": ""
+    "business": "Wholly Owned Subsidiary"
    },
    {
     "name": "Asian Star Trading (Hongkong) Ltd",
     "holding_pct": null,
-    "business": ""
+    "business": "Wholly Owned Subsidiary"
    },
    {
-    "name": "3 subsidiaries (unnamed in this extract)",
+    "name": "Asian Star Company Ltd. - (U.S.A.)",
+    "holding_pct": 100,
+    "business": "Wholly owned subsidiary"
+   },
+   {
+    "name": "Asian Star FZCO (Formerly known as Asian Star DMCC)",
+    "holding_pct": 100,
+    "business": "Wholly owned subsidiary"
+   },
+   {
+    "name": "Asian Star Trading (Hong Kong) Ltd.",
+    "holding_pct": 100,
+    "business": "Wholly owned subsidiary"
+   },
+   {
+    "name": "3 subsidiaries (unnamed)",
     "holding_pct": null,
     "business": "Group's share of total assets of Rs. 75,076 lakhs as at March 31, 2026, total revenue of Rs. 108,447 lakhs for the period 1.4.2025 to 31.03.2026"
    },
    {
     "name": "Asian Star FZCO (formerly known as Asian Star DMCC)",
     "holding_pct": null,
-    "business": "Diamond cutting and polishing and jewellery manufacturing"
+    "business": "diamond cutting and polishing and jewellery manufacturing"
    },
    {
     "name": "Asian Star Co. Ltd (USA)",
     "holding_pct": null,
-    "business": "Diamond cutting and polishing and jewellery manufacturing"
+    "business": "diamond cutting and polishing and jewellery manufacturing"
    },
    {
     "name": "Asian Star Trading (Hong Kong) Ltd.",
     "holding_pct": null,
-    "business": "Diamond cutting and polishing and jewellery manufacturing"
-   },
-   {
-    "name": "Shah Manufacturers LLP (formerly known as Shah Manufacturers)",
-    "holding_pct": null,
-    "business": "Diamond cutting and polishing and jewellery manufacturing"
+    "business": "diamond cutting and polishing and jewellery manufacturing"
    },
    {
     "name": "Asian Star Co. Ltd.",
@@ -990,12 +993,22 @@
    {
     "lender_or_type": "Long-term/Short-term Bank Facilities",
     "amount_cr": null,
-    "note": "Rated CARE A-; Negative/CARE A2+ by CARE Ratings Limited (Reaffirmed)"
+    "note": "Rated CARE A-; Negative / CARE A2+ by CARE Ratings Limited (Reaffirmed)"
    },
    {
     "lender_or_type": "consortium of bankers",
     "amount_cr": null,
     "note": "The Company is availing working capital requirements from consortium of bankers."
+   },
+   {
+    "lender_or_type": "Long Term / Short Term facilities",
+    "amount_cr": 980,
+    "note": "CARE Ratings: CARE A-; Negative/ CARE A2+"
+   },
+   {
+    "lender_or_type": "Banks (working capital limits)",
+    "amount_cr": null,
+    "note": "Working capital limits in excess of Five Crore Rupees in aggregate from Bank on the basis of security of assets"
    },
    {
     "lender_or_type": "Long-Term Borrowings",
@@ -1008,19 +1021,29 @@
     "note": "As at March 31, 2026 (Rs. 44,092.03 lakhs)"
    },
    {
-    "lender_or_type": "Working capital limits from Bank",
-    "amount_cr": null,
-    "note": "In excess of Five Crore Rupees on the basis of security of assets"
+    "lender_or_type": "Working Capital Loan from Banks (Secured)",
+    "amount_cr": 352.43,
+    "note": "Secured by fixed deposits, hypothecation of stock in trade and book debts, mortgage of premises at Mumbai & Surat, guaranteed by some directors in personal capacity"
    },
    {
-    "lender_or_type": "Banks (working capital loans)",
+    "lender_or_type": "Loan from Related Party - Directors (Unsecured, Current)",
+    "amount_cr": 88.49,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Loan from Related Party - Directors (Unsecured, Non-Current)",
+    "amount_cr": 51.39,
+    "note": "Measured at amortised cost as per IndAS 109; difference of Rs 5.61 crore recognised as equity contribution/deferred benefit"
+   },
+   {
+    "lender_or_type": "Banks - Working capital loans",
     "amount_cr": null,
     "note": "Secured by fixed deposits (Rs. 20,115 lakhs), hypothecation of stock in trade and trade receivables (Rs. 1,22,290 lakhs), mortgage of premises at Mumbai & Surat (market value Rs. 17,671 lakhs)"
    },
    {
     "lender_or_type": "Foreign currency loans",
     "amount_cr": 37.1,
-    "note": "USD million as at March 31, 2026"
+    "note": "$ in million as at March 31, 2026"
    },
    {
     "lender_or_type": "Rs. Loan from bank",
@@ -1039,12 +1062,12 @@
    },
    {
     "lender_or_type": "Working Capital Loan from Banks (Secured)",
-    "amount_cr": 352.43,
+    "amount_cr": 352.4257,
     "note": "Secured by Fixed Deposit, Hypothecation of Stock in Trade and Book Debts, Mortgage of Premises at Mumbai & Surat, Guaranteed by some Directors in personal capacity"
    },
    {
-    "lender_or_type": "Loan from Related Party- Directors (Unsecured)",
-    "amount_cr": 88.49,
+    "lender_or_type": "Loan from Related Party - Directors (Unsecured)",
+    "amount_cr": 88.4946,
     "note": "Short term borrowing"
    },
    {
@@ -1053,8 +1076,8 @@
     "note": "Short term borrowing"
    },
    {
-    "lender_or_type": "Loan from Related Party- Directors (Unsecured)",
-    "amount_cr": 51.39,
+    "lender_or_type": "Loan from Related Party - Directors (Unsecured)",
+    "amount_cr": 51.3881,
     "note": "Long term borrowing"
    },
    {
@@ -1063,44 +1086,43 @@
     "note": "Long term borrowing"
    },
    {
-    "lender_or_type": "Loan from related parties-directors",
+    "lender_or_type": "Loan from related parties-directors (Non-current)",
     "amount_cr": 51.39,
-    "note": "Non-current borrowings at amortised cost"
+    "note": "At amortised cost"
    },
    {
-    "lender_or_type": "Loan from Others",
+    "lender_or_type": "Loan from Others (Non-current)",
     "amount_cr": 1.0,
-    "note": "Non-current borrowings at amortised cost"
+    "note": "At amortised cost"
    },
    {
-    "lender_or_type": "Secured working Capital Loan from Banks",
+    "lender_or_type": "Secured working Capital Loan from Banks (Current)",
     "amount_cr": 352.43,
-    "note": "Current borrowings at amortised cost"
+    "note": "At amortised cost"
    },
    {
-    "lender_or_type": "Loans from related parties-directors & others",
+    "lender_or_type": "Loans from related parties-directors & others (Current)",
     "amount_cr": 88.49,
-    "note": "Current borrowings at amortised cost"
+    "note": "At amortised cost"
    },
    {
-    "lender_or_type": "Foreign currency Loan",
-    "amount_cr": 307.0,
-    "note": "$37.10 million variable rate borrowings as at March 31, 2026"
+    "lender_or_type": "Foreign currency Loan ($ in million)",
+    "amount_cr": null,
+    "note": "37.10 million USD as at March 31, 2026"
    }
   ],
   "litigation": [
-   "No significant material order has been passed by the Regulators or Courts or Tribunals which would impact the going concern status of the Company and its future operations.",
    "The Company has not initiated any proceedings nor any proceeding pending against the Company under the Insolvency and Bankruptcy Code, 2016.",
-   "During the year under review, there were no proceedings that were filed by the Company or against the Company, which are pending under the Insolvency and Bankruptcy Code, 2016, as amended, before National Company Law Tribunal or other Courts.",
+   "No significant material order has been passed by the Regulators or Courts or Tribunals which would impact the going concern status of the Company and its future operations.",
    "During the financial year, there were no monetary or non-monetary penalties, fines, settlements, compounding fees, imprisonment, or disciplinary actions involving the Company or its Directors, Key Managerial Personnel, employees, or workers under applicable regulatory or legal proceedings.",
    "No adverse orders from regulatory authorities relating to anti-competitive conduct during reporting period",
-   "No instances of product recalls on account of safety issues",
-   "No Rehabilitation and Resettlement activities undertaken",
-   "Income Tax dispute for A.Y. 2015-16 pending at Bombay High Court - Rs. 0.75 crore (Rectification filed for Rs. 0.75 cr)",
-   "Income Tax dispute for A.Y. 2012-13 pending at Bombay High Court - Rs. 9.53 crore (Appeal filed by Income Tax Department against ITAT orders in favour of Company)",
-   "Pending litigations impact on consolidated financial position - Refer Note 35 to the consolidated financial statements",
+   "Income Tax dispute for A.Y. 2015-16 pending at Bombay High Court (Rs. 0.75 crore)",
+   "Income Tax dispute for A.Y. 2012-13 pending at Bombay High Court (Rs. 9.53 crore) - appeal filed by Income Tax Department against ITAT orders in favour of the Company",
+   "Disputed income tax liability of Rs 0.75 crore for AY 2015-16",
+   "Appeal filed in Bombay High Court by Income Tax Department against ITAT order in favour of company including tax demand of Rs 9.53 crore for AY 2012-13",
+   "Pending litigations impact on consolidated financial position - Refer Note 35 to consolidated financial statements",
    "Disputed Income tax liability of Rs. 0.75 crores for A.Y. 2015-16",
-   "Appeal filed in Bombay High Court by Income Tax Department against ITAT order for AY 12-13 with tax demand of Rs. 9.53 crore"
+   "Appeal filed in Bombay High Court by Income Tax Department against ITAT order including tax demand of Rs. 9.53 crore for AY 12-13"
   ],
   "capex_plans": [
    {
@@ -1119,37 +1141,17 @@
     "timeline": "ongoing"
    },
    {
-    "item": "Energy-efficient LED lighting",
-    "amount_cr": null,
-    "timeline": "Phased implementation across operations"
-   },
-   {
-    "item": "Sensor-based systems for lighting and water usage",
-    "amount_cr": null,
-    "timeline": "At identified locations"
-   },
-   {
-    "item": "4P machines in diamond manufacturing operations",
-    "amount_cr": null,
-    "timeline": "Deployment ongoing"
-   },
-   {
-    "item": "Electric vehicles for transportation",
-    "amount_cr": null,
-    "timeline": "Gradual adoption as replacement/procurement undertaken"
-   },
-   {
-    "item": "Replacement of older equipment with energy-efficient alternatives",
+    "item": "Replacement of older equipment with more energy-efficient alternatives",
     "amount_cr": null,
     "timeline": "Based on operational requirements and lifecycle considerations"
    },
    {
-    "item": "Rainwater harvesting systems",
+    "item": "Process optimisation through deployment of 4P machines in diamond manufacturing operations",
     "amount_cr": null,
-    "timeline": "Implemented at suitable locations"
+    "timeline": "Ongoing"
    },
    {
-    "item": "Capital commitments for purchase of capital asset or any investment",
+    "item": "Capital commitments for purchase of Capital asset or any Investment",
     "amount_cr": 0,
     "timeline": "As at March 31, 2026 and March 31, 2025"
    },
@@ -1166,34 +1168,194 @@
     "amount_cr": 85.5814
    },
    {
+    "party": "Asian Star Co. Ltd. - (U.S.A.)",
+    "nature": "Sale of polished diamonds",
+    "amount_cr": 30.68
+   },
+   {
+    "party": "Asian Star FZCO (Formerly known as Asian Star DMCC)",
+    "nature": "Purchase of rough diamonds",
+    "amount_cr": 375.96
+   },
+   {
+    "party": "Asian Star FZCO (Formerly known as Asian Star DMCC)",
+    "nature": "Dividend received",
+    "amount_cr": 2.43
+   },
+   {
+    "party": "Asian Star FZCO (Formerly known as Asian Star DMCC)",
+    "nature": "Corporate guarantee commission received",
+    "amount_cr": 0.47
+   },
+   {
     "party": "Jewel Art",
-    "nature": "Sale of Polished Diamonds",
+    "nature": "Sale of polished diamonds",
     "amount_cr": 4.36
    },
    {
+    "party": "Jewel Art",
+    "nature": "Purchase of polished diamonds",
+    "amount_cr": 14.16
+   },
+   {
+    "party": "Jewel Art",
+    "nature": "Sale of jewellery/diamonds/rubber moulds/colour stones/alloy/platinum/jewellery findings/gold/silver/RPT",
+    "amount_cr": 0.65
+   },
+   {
+    "party": "Jewel Art",
+    "nature": "Purchase of lab grown diamonds, gold, silver, alloy, ceramics, gold findings, platinum, CZ, colour stone, wax, consumables and other materials",
+    "amount_cr": 17.28
+   },
+   {
     "party": "Gemasia B.V.",
-    "nature": "Sale of Polished Diamonds",
+    "nature": "Sale of polished diamonds",
     "amount_cr": 66.44
    },
    {
     "party": "A' Star Exports",
-    "nature": "Sale of Polished Diamonds",
+    "nature": "Sale of polished diamonds",
     "amount_cr": 1.15
+   },
+   {
+    "party": "A' Star Exports",
+    "nature": "Labour charges paid for manufacturing of jewellery",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "A' Star Exports",
+    "nature": "Purchase of assets",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Asian Star Diamonds Intl. Pvt. Ltd.",
+    "nature": "Sale of polished diamonds",
+    "amount_cr": 1.35
+   },
+   {
+    "party": "Asian Star Diamonds Intl. Pvt. Ltd.",
+    "nature": "Purchase of polished diamonds",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Rare Element Trading LLP",
+    "nature": "Sale of jewellery/diamonds/rubber moulds/colour stones/alloy/platinum/jewellery findings/gold/silver/RPT",
+    "amount_cr": 0.1
+   },
+   {
+    "party": "Rare Element Trading LLP",
+    "nature": "Purchase of lab grown diamonds, gold, silver, alloy, ceramics, gold findings, platinum, CZ, colour stone, wax, consumables and other materials",
+    "amount_cr": 0.73
+   },
+   {
+    "party": "Shah Manufacturers LLP (formerly known as Shah Manufacturers)",
+    "nature": "Contract for processing of diamonds",
+    "amount_cr": 37.74
+   },
+   {
+    "party": "Arvind T. Shah",
+    "nature": "Directors' remuneration",
+    "amount_cr": 1.25
+   },
+   {
+    "party": "Arvind T. Shah",
+    "nature": "Rent paid",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Arvind T. Shah",
+    "nature": "Unsecured loans taken/(repaid) net",
+    "amount_cr": 4.55
+   },
+   {
+    "party": "Dharmesh D. Shah",
+    "nature": "Rent paid",
+    "amount_cr": 0.02
+   },
+   {
+    "party": "Dharmesh D. Shah",
+    "nature": "Unsecured loans taken/(repaid) net",
+    "amount_cr": -7.21
+   },
+   {
+    "party": "Vipul P. Shah",
+    "nature": "Directors' remuneration",
+    "amount_cr": 1.75
+   },
+   {
+    "party": "Vipul P. Shah",
+    "nature": "Rent paid",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Vipul P. Shah",
+    "nature": "Unsecured loans taken/(repaid) net",
+    "amount_cr": 16.3
+   },
+   {
+    "party": "Priyanshu A. Shah",
+    "nature": "Unsecured loans taken/(repaid) net",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Rahil V. Shah",
+    "nature": "Directors' remuneration",
+    "amount_cr": 0.75
+   },
+   {
+    "party": "Rahil V. Shah",
+    "nature": "Unsecured loans taken/(repaid) net",
+    "amount_cr": 1.35
+   },
+   {
+    "party": "Nishant D. Shah",
+    "nature": "Salary",
+    "amount_cr": 0.24
+   },
+   {
+    "party": "Mihir Kothari",
+    "nature": "Commission on sales",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Sujata V. Shah",
+    "nature": "Sale of jewellery/diamonds/rubber moulds/colour stones/alloy/platinum/jewellery findings/gold/silver/RPT",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Sweta D. Shah",
+    "nature": "Sale of jewellery/diamonds/rubber moulds/colour stones/alloy/platinum/jewellery findings/gold/silver/RPT",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Jewel Art",
+    "nature": "Sale of Polished Diamonds",
+    "amount_cr": 4.3553
+   },
+   {
+    "party": "Gemasia B.V.",
+    "nature": "Sale of Polished Diamonds",
+    "amount_cr": 66.437
+   },
+   {
+    "party": "A' Star Exports",
+    "nature": "Sale of Polished Diamonds",
+    "amount_cr": 1.1456
    },
    {
     "party": "Asian Star Diamonds Intl. Pvt. Ltd.",
     "nature": "Sale of Polished Diamonds",
-    "amount_cr": 1.35
+    "amount_cr": 1.3501
    },
    {
     "party": "A. M. Exports",
     "nature": "Purchase of Polished Diamonds",
-    "amount_cr": 22.48
+    "amount_cr": 22.479
    },
    {
     "party": "Jewel Art",
     "nature": "Purchase of Polished Diamonds",
-    "amount_cr": 14.16
+    "amount_cr": 14.1572
    },
    {
     "party": "Arvind T. Shah",
@@ -1213,112 +1375,92 @@
    {
     "party": "Arvind T. Shah",
     "nature": "Rent Paid",
-    "amount_cr": 0.01
+    "amount_cr": 0.0096
    },
    {
     "party": "Dharmesh D. Shah",
     "nature": "Rent Paid",
-    "amount_cr": 0.02
+    "amount_cr": 0.0168
    },
    {
     "party": "Vipul P. Shah",
     "nature": "Rent Paid",
-    "amount_cr": 0.01
+    "amount_cr": 0.0096
    },
    {
     "party": "Arvind T. Shah",
-    "nature": "Amount Outstanding Shown under Deposits for Office Premises",
-    "amount_cr": 0.3
-   },
-   {
-    "party": "Dharmesh D. Shah",
-    "nature": "Amount Outstanding Shown under Deposits for Office Premises",
-    "amount_cr": 0.5
-   },
-   {
-    "party": "Vipul P. Shah",
-    "nature": "Amount Outstanding Shown under Deposits for Office Premises",
-    "amount_cr": 0.3
-   },
-   {
-    "party": "Arvind T. Shah",
-    "nature": "Unsecured Loans Taken/(Repaid) -(Net)",
+    "nature": "Unsecured Loans Taken/(Repaid) Net",
     "amount_cr": 4.55
    },
    {
     "party": "Dharmesh D. Shah",
-    "nature": "Unsecured Loans Taken/(Repaid) -(Net)",
-    "amount_cr": -7.21
+    "nature": "Unsecured Loans Taken/(Repaid) Net",
+    "amount_cr": -7.2083
    },
    {
     "party": "Vipul P. Shah",
-    "nature": "Unsecured Loans Taken/(Repaid) -(Net)",
-    "amount_cr": 16.3
+    "nature": "Unsecured Loans Taken/(Repaid) Net",
+    "amount_cr": 16.2964
    },
    {
     "party": "Priyanshu A. Shah",
-    "nature": "Unsecured Loans Taken/(Repaid) -(Net)",
-    "amount_cr": 0.0
+    "nature": "Unsecured Loans Taken/(Repaid) Net",
+    "amount_cr": 0
    },
    {
     "party": "Rahil V. Shah",
-    "nature": "Unsecured Loans Taken/(Repaid) -(Net)",
+    "nature": "Unsecured Loans Taken/(Repaid) Net",
     "amount_cr": 1.35
    },
    {
-    "party": "Shah Manufacturers LLP (formerly known as Shah Manufacturers)",
+    "party": "Shah Manufacturers LLP",
     "nature": "Contract for Processing of Diamonds",
-    "amount_cr": 37.74
+    "amount_cr": 37.7418
    },
    {
     "party": "Sujata V. Shah",
-    "nature": "Sale of Jewellery / Diamonds /Rubber Moulds/ Colour Stones/ Alloy/ Platinum/ Silver / RPT/ Findings/ Gold/ Gold Mountings/ Sale of Services, Etc.",
-    "amount_cr": 0.0
+    "nature": "Sale of Jewellery/Diamonds etc.",
+    "amount_cr": 0
    },
    {
     "party": "Sweta D. Shah",
-    "nature": "Sale of Jewellery / Diamonds /Rubber Moulds/ Colour Stones/ Alloy/ Platinum/ Silver / RPT/ Findings/ Gold/ Gold Mountings/ Sale of Services, Etc.",
-    "amount_cr": 0.0
+    "nature": "Sale of Jewellery/Diamonds etc.",
+    "amount_cr": 0
    },
    {
     "party": "Jewel Art",
-    "nature": "Sale of Jewellery / Diamonds /Rubber Moulds/ Colour Stones/ Alloy/ Platinum/ Silver / RPT/ Findings/ Gold/ Gold Mountings/ Sale of Services, Etc.",
-    "amount_cr": 0.65
+    "nature": "Sale of Jewellery/Diamonds etc.",
+    "amount_cr": 0.6497
    },
    {
     "party": "Rare Element Trading LLP",
-    "nature": "Sale of Jewellery / Diamonds /Rubber Moulds/ Colour Stones/ Alloy/ Platinum/ Silver / RPT/ Findings/ Gold/ Gold Mountings/ Sale of Services, Etc.",
-    "amount_cr": 0.1
+    "nature": "Sale of Jewellery/Diamonds etc.",
+    "amount_cr": 0.0953
    },
    {
     "party": "Jewel Art",
-    "nature": "Purchase of Lab Grown Diamonds, Gold, Silver, Alloy & Ceramics, Gold Findings, Platinum, CZ, Colour stone, Wax, Consumables and Other Materials",
-    "amount_cr": 17.28
+    "nature": "Purchase of Lab Grown Diamonds, Gold, Silver, Alloy & Ceramics, etc.",
+    "amount_cr": 17.2835
    },
    {
     "party": "Rare Element Trading LLP",
-    "nature": "Purchase of Lab Grown Diamonds, Gold, Silver, Alloy & Ceramics, Gold Findings, Platinum, CZ, Colour stone, Wax, Consumables and Other Materials",
-    "amount_cr": 0.73
+    "nature": "Purchase of Lab Grown Diamonds, Gold, Silver, Alloy & Ceramics, etc.",
+    "amount_cr": 0.731
    },
    {
     "party": "A'Star Exports",
     "nature": "Labour Charges paid for manufacturing of jewellery & Certification Charges",
-    "amount_cr": 0.0
-   },
-   {
-    "party": "Nishant D. Shah",
-    "nature": "Salary",
-    "amount_cr": 0.24
+    "amount_cr": 0
    },
    {
     "party": "Mihir Kothari",
     "nature": "Commission on Sales",
-    "amount_cr": 0.0
+    "amount_cr": 0.0049
    },
    {
     "party": "A'Star Exports",
     "nature": "Purchase of Assets",
-    "amount_cr": 0.0
+    "amount_cr": 0
    },
    {
     "party": "Loan from related parties-directors",
@@ -1333,11 +1475,19 @@
   ],
   "contingent_liabilities": [
    {
-    "nature": "Income Tax dispute for A.Y. 2015-16",
+    "nature": "Income Tax dispute for A.Y. 2015-16 pending at Bombay High Court",
     "amount_cr": 0.75
    },
    {
-    "nature": "Income Tax dispute for A.Y. 2012-13",
+    "nature": "Income Tax dispute for A.Y. 2012-13 pending at Bombay High Court (appeal filed by Income Tax Department)",
+    "amount_cr": 9.53
+   },
+   {
+    "nature": "Disputed income tax liability for AY 2015-16",
+    "amount_cr": 0.75
+   },
+   {
+    "nature": "Appeal filed in Bombay High Court by Income Tax Department against ITAT order in favour of company including tax demand for AY 2012-13",
     "amount_cr": 9.53
    },
    {
@@ -1359,7 +1509,7 @@
     "value_cr": null
    },
    {
-    "statement": "Derivative financial instruments in the form of Foreign exchange Forwards & Options contracts with Banks as counterparties.",
+    "statement": "Derivative financial instruments in the form of Foreign exchange Forwards & Options contracts. Counterparties are Banks. Derivatives constitute hedge from an economic perspective.",
     "value_cr": null
    },
    {

@@ -6,10 +6,11 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 783044,
  "chunks": 20,
- "chunks_ok": 19,
+ "chunks_ok": 20,
+ "reread": 1,
  "facts": {
   "business": {
-   "description": "Rupa & Company Limited is one of India's leading knitwear brands, manufacturing and marketing a diversified portfolio of innerwear, athleisure wear, thermal wear, casual outerwear, and children's apparel across domestic and international markets.",
+   "description": "Rupa & Company Limited is one of India's leading knitwear brands with a diversified portfolio spanning daily innerwear, athleisure wear, thermal wear, casual outerwear, and children's apparel. The company operates integrated manufacturing facilities and an extensive distribution network across domestic and international markets.",
    "products": [
     {
      "name": "Innerwear",
@@ -39,7 +40,7 @@
     {
      "name": "Innerwear and apparel",
      "share_of_revenue_pct": null,
-     "note": "Brands include Rupa Frontline, Rupa Jon, Macroman M Series, Softline"
+     "note": "Includes brands: Rupa Frontline, Rupa Jon, Macroman M Series, Softline"
     },
     {
      "name": "Active wear",
@@ -62,9 +63,9 @@
      "note": "NIC Code 14309"
     },
     {
-     "name": "Textile and hosiery products",
+     "name": "Textile and hosiery products (innerwear, thermal wear, casual wear)",
      "share_of_revenue_pct": null,
-     "note": "Includes innerwear, thermal wear, and casual wear"
+     "note": "Product categories inferred from business description; no explicit revenue share provided."
     },
     {
      "name": "hosiery products in knitted undergarments, casual wears and thermal wears",
@@ -74,7 +75,7 @@
     {
      "name": "Hosiery",
      "share_of_revenue_pct": null,
-     "note": ""
+     "note": "Predominantly engaged in a single segment of Hosiery and related services"
     },
     {
      "name": "Finished Goods",
@@ -95,6 +96,16 @@
      "name": "Service Income",
      "share_of_revenue_pct": null,
      "note": "Revenue of Rs 2,591.70 lakhs for year ended March 31, 2026"
+    },
+    {
+     "name": "Innerwear and fashion garments",
+     "share_of_revenue_pct": null,
+     "note": "Includes finished goods, work-in-progress, raw materials, packing materials, accessories, dyes and chemicals, and traded goods"
+    },
+    {
+     "name": "Power",
+     "share_of_revenue_pct": null,
+     "note": "Revenue from sale of energy (power) recognized on basis of electrical units generated net of transmission loss"
     }
    ],
    "customers": [
@@ -113,18 +124,21 @@
     "Women",
     "Children",
     "Infants",
-    "Individual consumers across urban and rural markets",
+    "individual consumers across urban and rural markets",
     "General Trade",
     "Modern Trade",
     "Exclusive Brand Outlets",
     "Multi-brand Outlets",
-    "Contract manufacturing customers",
-    "International markets through exports",
-    "Dealers / distributors (1,609 in FY 2025-26)",
+    "contract manufacturing customers",
+    "international markets through exports",
+    "Dealers / Distributors (1,609 in FY 2025-26)",
     "Trading houses",
+    "End consumers",
     "dealers",
     "distributors",
-    "retailers"
+    "retailers",
+    "Retail customers",
+    "Export customers"
    ],
    "geographies": [
     {
@@ -136,7 +150,7 @@
      "share_pct": 3
     },
     {
-     "name": "Domestic",
+     "name": "Domestic (India)",
      "share_pct": 92
     },
     {
@@ -150,10 +164,6 @@
     {
      "name": "E-Commerce",
      "share_pct": 2
-    },
-    {
-     "name": "Domestic (India)",
-     "share_pct": 92
     },
     {
      "name": "Export",
@@ -181,6 +191,10 @@
     },
     {
      "name": "Outside India",
+     "share_pct": null
+    },
+    {
+     "name": "Bangladesh",
      "share_pct": null
     },
     {
@@ -218,10 +232,6 @@
      "capacity": ""
     },
     {
-     "location": "Dedicated export unit",
-     "capacity": ""
-    },
-    {
      "location": "Domjur",
      "capacity": "1.8 MWp (DC) captive solar power plant"
     },
@@ -231,7 +241,7 @@
     },
     {
      "location": "Domjur, West Bengal",
-     "capacity": "1.8 MWp solar power plant installed"
+     "capacity": "1.8 MWp solar power plant"
     },
     {
      "location": "Howrah (Domjur), West Bengal",
@@ -246,7 +256,7 @@
      "capacity": ""
     },
     {
-     "location": "Thekallur, Tamil Nadu",
+     "location": "Tiruppur, Tamil Nadu (NH 47, Kovai Main Road)",
      "capacity": ""
     },
     {
@@ -260,12 +270,16 @@
     {
      "location": "",
      "capacity": "Power Generation Unit operated on Windmill process"
+    },
+    {
+     "location": "Domjur Unit, West Bengal",
+     "capacity": ""
     }
    ],
    "raw_materials": [
     "Yarn",
     "Fabric",
-    "Cotton-based materials",
+    "Finest-quality yarn (mentioned)",
     "Cotton",
     "GOTS certified materials",
     "OEKO-TEX certified materials",
@@ -274,28 +288,32 @@
     "accessories and dyes and chemicals",
     "Yarn/Than",
     "Packing Materials, Accessories and other Materials",
+    "Raw materials",
+    "Packing materials",
+    "Accessories",
+    "Dyes and chemicals",
     "Yarn / Than"
    ],
    "value_chain_position": "manufacturer",
    "end_markets": [
     "Innerwear and apparel industry",
-    "Daily wear",
-    "Athleisure",
+    "Daily innerwear",
+    "Athleisure wear",
     "Thermal wear",
     "Casual outerwear",
     "Children's apparel",
     "Men's innerwear",
-    "Women's innerwear",
+    "Women's innerwear (lingerie)",
     "Kids apparel",
+    "Athleisure",
     "Innerwear",
     "Apparel",
-    "Hosiery and innerwear",
-    "Textile products",
-    "Consumer apparel",
-    "Hosiery"
+    "hosiery goods",
+    "textile",
+    "Apparel / Hosiery",
+    "Consumer apparel"
    ],
    "brands_or_certifications": [
-    "Rupa",
     "Frontline",
     "Macroman M-Series",
     "Macrowoman W-Series",
@@ -304,13 +322,14 @@
     "Thermocot",
     "Colors",
     "Bumchums",
+    "Macroman Original",
+    "Footline",
+    "Rupa Rainsuit",
+    "Peek-A-Boo",
     "Jon",
     "Softline",
     "Euro",
     "Zenzi",
-    "Peek-A-Boo",
-    "Footline",
-    "Rupa Rainsuit",
     "MW-Signature Collection by Rohit Bahl",
     "ISO 9001:2015",
     "ISO 14001:2015",
@@ -329,7 +348,9 @@
     "OEKO-TEX certification suppliers",
     "ISO 45001:2018 certified manufacturing units and offices",
     "GOTS",
-    "OEKO-TEX"
+    "OEKO-TEX",
+    "Rupa",
+    "Imoogi"
    ]
   },
   "outlook": [
@@ -338,11 +359,11 @@
     "period": "FY2026 and beyond"
    },
    {
-    "statement": "The premium and mid-premium segments continue to gain traction and remain an important focus area for the Company as customers increasingly seek superior quality, comfort and contemporary designs. Athleisure has also emerged as a promising growth category, reflecting the growing convergence of comfort, functionality and fashion.",
+    "statement": "We remain committed to strengthening our brands, expanding our capabilities and creating meaningful value for all our stakeholders.",
     "period": "FY2026 and beyond"
    },
    {
-    "statement": "We remain committed to strengthening our market leadership through innovation, product excellence and consumer-centricity. Our endeavour is not merely to create products, but to deliver trusted experiences that creates value for customers.",
+    "statement": "Premium and mid-premium segments continue to gain traction and remain an important focus area. Athleisure has emerged as a promising growth category.",
     "period": "FY2026 and beyond"
    },
    {
@@ -350,24 +371,16 @@
     "period": "FY 2026-27"
    },
    {
-    "statement": "The Indian innerwear market is projected to reach US$19.8 billion by 2034, registering a CAGR of 6.49% during 2026\u20132034.",
-    "period": "2026\u20132034"
+    "statement": "The textile and apparel industry continues to be a vital pillar of India's economy. Government initiatives including PLI Scheme and PM MITRA parks programme are aimed at enhancing infrastructure, attracting investments and improving India's global competitiveness.",
+    "period": "Medium term"
    },
    {
-    "statement": "India's online lingerie market is projected to expand by US$ 717.4 million between 2026 and 2030, registering a CAGR of 11.7%.",
-    "period": "2026\u20132030"
+    "statement": "The Indian innerwear market is projected to reach US$19.8 billion by 2034, registering a CAGR of 6.49% during 2026-2034. The premium lingerie segment is expected to grow at a CAGR of 9.50% through 2034 to reach US$4.3 billion.",
+    "period": "2026-2034"
    },
    {
-    "statement": "The premium lingerie segment, valued at US$ 1.9 billion in 2025, is expected to grow at a CAGR of 9.50% through 2034 to reach US$ 4.3 billion.",
-    "period": "2026\u20132034"
-   },
-   {
-    "statement": "The Indian kids' apparel market was valued at US$ 22.57 billion in 2025 and is projected to reach US$ 27.17 billion by 2034, growing at a CAGR of 2.08% from 2026 to 2034.",
-    "period": "2026\u20132034"
-   },
-   {
-    "statement": "India's technical textiles market is projected to reach US$45 billion by 2026 and US$123 billion by 2035.",
-    "period": "2026\u20132035"
+    "statement": "India's online lingerie market is projected to expand by US$717.4 million between 2026 and 2030, registering a CAGR of 11.7%, driven by rising digital penetration across Tier II and Tier III cities.",
+    "period": "2026-2030"
    },
    {
     "statement": "The Indian innerwear and knitwear market is expected to remain supported by evolving consumer preferences, increasing brand awareness, premiumisation, rising disposable incomes and the growing adoption of organised and digital retail channels. The Company remains focused on strengthening its market position through continued investments in brands, product innovation, quality and an expanded product portfolio across price segments.",
@@ -387,22 +400,18 @@
    },
    {
     "statement": "The Company continues to explore opportunities to improve energy efficiency, optimise resource consumption and increase the use of renewable energy across its operations, supporting its long-term commitment to sustainable and environmentally responsible manufacturing.",
-    "period": "ongoing"
+    "period": "Long-term"
    },
    {
     "statement": "The Company is currently evaluating the implementation of a Zero Liquid Discharge (ZLD) mechanism in the near future.",
-    "period": "near future"
-   },
-   {
-    "statement": "The Group continues to monitor developments relating to the implementation of the New Labour Codes and will review its estimates and assumptions on an ongoing basis.",
-    "period": "ongoing"
+    "period": "Near future"
    }
   ],
   "capex_plans": [
    {
     "item": "Manufacturing and warehousing infrastructure",
     "amount_cr": null,
-    "timeline": "Future investments planned"
+    "timeline": "Planned investments to reinforce commitment to building future-ready capabilities"
    },
    {
     "item": "ERP upgrade from SAP S/4HANA 2020 to SAP S/4HANA 2023",
@@ -417,28 +426,28 @@
    {
     "item": "Zero Liquid Discharge (ZLD) mechanism evaluation",
     "amount_cr": null,
-    "timeline": "near future"
+    "timeline": "Near future"
    },
    {
     "item": "Estimated amount of contracts remaining to be executed and not provided for (Net of Advances)",
-    "amount_cr": 0.45,
+    "amount_cr": 0.452,
     "timeline": "As at March 31, 2026"
    }
   ],
   "risks": [
    "Geopolitical uncertainties and economic challenges in global environment",
    "Evolving market dynamics and shifting consumer aspirations",
-   "Forward-looking statements dependent on assumptions that may not materialize",
+   "Moderation in margins and earnings amid evolving market conditions",
    "Higher energy and food prices contributing to near-term inflation increase",
-   "Prolonged geopolitical conflict",
-   "Deeper geopolitical fragmentation",
-   "Renewed trade tensions",
-   "Reassessment of expectations surrounding AI-driven productivity gains",
-   "Energy-price volatility",
-   "Geopolitical developments",
-   "Food-price pressures",
+   "Geopolitical developments including conflict in West Asia creating headwinds",
+   "Supply chain disruptions",
+   "Elevated trade barriers and policy uncertainty",
+   "Commodity price volatility",
+   "Exchange rate movements",
+   "Temporary reversal of global disinflationary trend",
+   "Energy price volatility",
+   "Food price pressures",
    "Potential currency-related imported inflation",
-   "Outbreak of conflict in West Asia creating headwinds: higher energy costs, supply chain disruptions, elevated uncertainty",
    "Macroeconomic volatility including inflation, interest rate movements and raw material price movements may affect margins and consumer demand",
    "Operational risks related to manufacturing continuity and efficiency",
    "Supply chain risks",
@@ -451,14 +460,14 @@
    "Sustainability-related considerations including environmental and social expectations",
    "Shifting consumer preferences, digital disruption and premiumisation trends in innerwear and apparel market",
    "In the opinion of the Board, there are no material risks which, in its assessment, may threaten the existence of the Company.",
-   "Energy and Climate Change Management: Energy-intensive operations, rising energy costs, evolving climate regulations, extreme weather events disrupting operations",
-   "Water and Effluent Management: Dependence on adequate water resources, disruptions due to scarcity/changing rainfall, regulatory non-compliance risk",
+   "Energy and Climate Change: Rising energy costs, evolving climate-related regulations, transition towards low-carbon economy, extreme weather events disrupting operations",
+   "Water and Effluent Management: Disruptions in water supply due to scarcity, changing rainfall patterns, regulatory non-compliance risk",
    "Waste Management and Circular Economy: Inadequate waste management affecting worker health, environmental contamination, regulatory non-compliance",
-   "Chemicals Management: Environmental and occupational health risks from chemical usage, evolving regulatory requirements",
-   "Human Rights: Legal/regulatory actions, reputational damage, loss of stakeholder confidence, adverse effect on employee morale",
-   "Occupational Health and Safety: Workplace accidents, unsafe conditions, regulatory non-compliance, injuries, operational disruptions",
-   "Responsible Supply Chain Procurement: Supplier non-compliance, geopolitical developments, natural disasters, logistical constraints affecting supply continuity",
-   "Community Upliftment: Not identified as risk",
+   "Chemicals Management: Environmental and occupational health risks from chemical handling, evolving regulatory requirements",
+   "Human Rights: Legal/regulatory actions, financial penalties, reputational damage from failure to uphold human rights and labour standards",
+   "Occupational Health and Safety: Workplace accidents, unsafe conditions, regulatory non-compliance leading to injuries, operational disruptions, penalties",
+   "Responsible Supply Chain Procurement: Supplier non-compliance with legal/environmental/labour/ethical standards, geopolitical developments, natural disasters, logistical constraints affecting supply continuity",
+   "Community upliftment: Not identified as risk",
    "Evolving environmental, social and governance expectations present both challenges and opportunities",
    "Cybersecurity risks",
    "Regulatory compliance risks",
@@ -466,29 +475,36 @@
    "Environmental compliance risks",
    "Water scarcity and wastewater management",
    "Greenhouse gas emissions",
+   "Waste management and hazardous material handling",
+   "The Company did not have any exposure to derivative or commodity instruments during the financial year 2025-26.",
    "The foreign exchange risk arising from import and export transactions is limited and does not have any material impact on the Company's financial position or performance.",
    "Impairment assessment requires management to estimate future cash flows, discount rates and long-term growth rates which are subject to estimation uncertainty and may differ from actual results",
    "Defined Benefit Obligation assumptions include mortality and withdrawal rates, discount rates, medical cost trends, future salary increases and inflation rate; changes may have material impact",
    "Deferred tax asset recognition based on assessment of probability of future taxable income; significant judgement required in assessing impact of legal or economic limits",
    "Useful lives of depreciable/amortisable assets reviewed at each reporting date; uncertainties relate to actual normal wear and tear that may change utility of property, plant and equipment",
    "Extension and termination options in leases require management to consider all facts and circumstances creating economic incentive; assessment reviewed if significant event or change in circumstances occurs",
-   "Fair value measurement of financial instruments involves judgements including considerations of inputs such as liquidity risk, credit risk and volatility",
-   "Expected credit loss allowance based on provision matrix using historical credit loss experience adjusted for forward-looking information",
    "Credit risk from counter party failing to discharge an obligation",
    "Liquidity risk in meeting financial obligations",
-   "Interest rate risk on long term borrowings and surplus funds in fixed deposits",
+   "Market risk including interest rate risk and foreign currency risk",
+   "Interest rate risk on long term borrowings and surplus funds parked in fixed deposits",
    "Foreign currency risk (though not significant)",
    "Inventory obsolescence risk",
-   "Revenue estimation risk due to rebates, discounts and incentives",
+   "Revenue recognition estimation risk for rebates, discounts and incentives",
    "Trade receivables recoverability risk",
-   "Uncertainties dependent on outcome of different legal processes for contingent liabilities",
-   "Implementation of New Labour Codes may affect employee benefit obligations",
-   "Impairment indicators identified for Wind Turbine Generator",
-   "Entry tax liability settlement under West Bengal Sales Tax (Settlement of Dispute) Act, 2025",
-   "Credit risk: risk of financial loss arising from counter party failing to discharge an obligation",
-   "Liquidity risk: risk of not meeting financial obligations without significant delay or stress",
-   "Interest rate risk: risk that fair value or future cash flows of financial instruments will fluctuate due to changes in market interest rates",
-   "Foreign currency risk: risk that fair value or future cash flows of an exposure will fluctuate because of changes in foreign exchange rates"
+   "Supplier finance arrangements may cause concentration of liquidity risk",
+   "Foreign currency exchangeability risk when currency is not exchangeable",
+   "Impairment of non-financial assets if carrying cost exceeds recoverable value",
+   "Onerous contracts where unavoidable costs exceed economic benefits",
+   "Entry Tax liability under West Bengal Sales Tax (Settlement of Dispute) Act, 2025",
+   "Goods & Services Tax disputes",
+   "Employees State Insurance dispute (FY 2007-08 under Appeal)",
+   "Impairment of Wind Turbine Generator due to theft incident",
+   "Implementation of New Labour Codes (effective 21 November 2025) leading to incremental employee benefit liability",
+   "Settlement with creditor of erstwhile licensed brand undertaking",
+   "Credit risk controlled by analysing credit limits and credit worthiness of customers on continuous basis",
+   "Liquidity risk managed through ensuring operational cash flow while maintaining adequate cash and cash equivalent position",
+   "Interest rate risk on borrowings based on fixed as well as floating interest rate",
+   "Foreign currency risk - Group does not have significant foreign currency exposure"
   ],
   "borrowings": [
    {
@@ -537,44 +553,64 @@
     "note": "Commercial Paper issued on 11th September 2025, matured 10th December 2025, fully redeemed"
    },
    {
-    "lender_or_type": "Commercial Paper",
-    "amount_cr": 50,
-    "note": "Issued 1,000 units of Commercial Paper of Rs 5,00,000/- each, aggregating to Rs 50,00,00,000/- on September 11, 2025 for meeting short-term funding requirements; listed on BSE and redeemed in full on December 10, 2025."
+    "lender_or_type": "Lenders / Consortium",
+    "amount_cr": null,
+    "note": "The Company engages with lenders to maintain healthy banking relationships and address matters relating to financial performance, borrowing requirements, repayment obligations, covenant compliance and other financing requirements."
    },
    {
-    "lender_or_type": "banks",
+    "lender_or_type": "Commercial Paper",
+    "amount_cr": 50,
+    "note": "Issued 1,000 units of Commercial Paper of Rs 5,00,000/- each, aggregating to Rs 50,00,00,000/- on September 11, 2025 for meeting short-term funding requirements. Listed on BSE and redeemed in full on maturity date December 10, 2025."
+   },
+   {
+    "lender_or_type": "Banks (working capital)",
     "amount_cr": 247.6926,
     "note": "Current borrowings as at March 31, 2026"
    },
    {
-    "lender_or_type": "banks",
-    "amount_cr": 223.3282,
-    "note": "Current borrowings as at March 31, 2025"
+    "lender_or_type": "Lease Liabilities",
+    "amount_cr": 10.5636,
+    "note": "Non-current and current lease liabilities as at March 31, 2026"
    },
    {
-    "lender_or_type": "Non-current borrowings",
-    "amount_cr": 2.1973,
-    "note": "As at March 31, 2025"
-   },
-   {
-    "lender_or_type": "Secured Term Loan from Banks (Rupee loan)",
+    "lender_or_type": "Rupee loan from Banks (Secured Term Loan)",
     "amount_cr": 1.6701,
-    "note": "Non-current portion Rs 167.01 lakhs; current portion Rs 167.01 lakhs; various term loans with interest rates 7.35% to 9% p.a., secured by hypothecation of specific plant and machinery"
+    "note": "Non-current portion as at March 31, 2026; current portion of Rs 167.01 lakhs disclosed under Current Borrowings"
    },
    {
     "lender_or_type": "Cash Credit from Banks",
     "amount_cr": 6.0273,
-    "note": "Secured by hypothecation of inventories/book debts and second charge on movable/immovable fixed assets of Domjur Unit; interest 6.45% to 10.65% p.a."
+    "note": "As at March 31, 2026; secured by hypothecation of inventories/book debts and second charge on movable/immovable fixed assets of Domjur Unit"
    },
    {
     "lender_or_type": "Working Capital Demand Loans from Banks",
     "amount_cr": 239.9952,
-    "note": "Secured by hypothecation of inventories/book debts and second charge on movable/immovable fixed assets of Domjur Unit; interest 6.45% to 10.65% p.a."
+    "note": "As at March 31, 2026; secured by hypothecation of inventories/book debts and second charge on movable/immovable fixed assets of Domjur Unit"
    },
    {
     "lender_or_type": "Kotak Mahindra Bank Ltd",
     "amount_cr": 10.0,
     "note": "Satisfaction of charge pending"
+   },
+   {
+    "lender_or_type": "Non-Current Borrowings",
+    "amount_cr": 0,
+    "note": "Non-current borrowings as at March 31, 2026: Rs 0 lakh (Rs 219.73 lakh as at March 31, 2025)"
+   },
+   {
+    "lender_or_type": "Current Borrowings",
+    "amount_cr": 247.69,
+    "note": "Current borrowings as at March 31, 2026: Rs 24,769.26 lakh (Rs 22,332.82 lakh as at March 31, 2025)"
+   },
+   {
+    "lender_or_type": "Lease Liabilities (Non-Current)",
+    "amount_cr": 8.53,
+    "note": "Non-current lease liabilities as at March 31, 2026: Rs 853.43 lakh (Rs 1,056.36 lakh as at March 31, 2025)"
+   },
+   {
+    "lender_or_type": "Lease Liabilities (Current)",
+    "amount_cr": 2.03,
+    "note": "Current lease liabilities as at March 31, 2026: Rs 202.93 lakh (Rs 183.10 lakh as at March 31, 2025)"
    },
    {
     "lender_or_type": "Rupee loan from a Bank (Secured Term Loan)",
@@ -597,11 +633,6 @@
     "note": "Current borrowing as at March 31, 2026"
    },
    {
-    "lender_or_type": "Lease Liabilities",
-    "amount_cr": 10.56,
-    "note": "Balance at end of year March 31, 2026"
-   },
-   {
     "lender_or_type": "Fixed Rate Instruments",
     "amount_cr": 55.619,
     "note": "Financial Liabilities as at March 31, 2026"
@@ -613,8 +644,8 @@
    }
   ],
   "auditor": {
-   "name": "CRISIL",
-   "opinion": "AA-/Stable long-term credit rating",
+   "name": "M/s. Singhi & Co., Chartered Accountants",
+   "opinion": "The Auditor's Report on the Standalone and Consolidated Financial Statements of the Company for the year ended March 31, 2026 forms part of this Annual Report and there are no qualifications, reservation, adverse remark or disclaimer made by the Statutory Auditors in their report.",
    "key_audit_matters": [
     "Valuation & existence of inventories (Refer Note 10 to the Standalone Financial Statements)",
     "Revenue recognition including estimation of rebates & discounts (Refer Note 26 to the Standalone Financial Statements)",
@@ -629,7 +660,7 @@
     "The feature of recording audit trail (edit log) facility was not enabled at the database level to log any direct data changes for the accounting software \"SAP S/4 HANA\" and \"Pragati\" application used for maintaining the books of accounts.",
     "Audit trail feature not enabled at application layer for 'Pragati' accounting software",
     "Audit trail feature not enabled at database level for 'SAP S/4 HANA' and 'Pragati' accounting software",
-    "unable to comment whether the backup of the books of account is maintained for an accounting software managed by a third-party service provider to capture incentive point of the dealers by the Parent Company, due to the absence of an independent auditor's report (SOC report) regarding the backup of books of account maintained by the third-party service provider",
+    "Unable to comment whether the backup of the books of account is maintained for an accounting software managed by a third-party service provider to capture incentive point of the dealers by the Parent Company, due to the absence of an independent auditor's report (SOC report) regarding the backup of books of account maintained by the third-party service provider.",
     "In respect of Parent Company, the feature of recording audit trail (edit log) w.r.t what has changed is not enabled at the application layer of the accounting software \u201cPragati\u201d application for maintaining the books of accounts.",
     "In respect of Parent Company, the feature of recording audit trail (edit log) facility was not enabled at the database level to log any direct data changes for the accounting software \u201cSAP S/4 HANA\u201d and \u201cPragati\u201d application used for maintaining the books of accounts.",
     "The feature of recording audit trail (edit log) w.r.t what has been changed is not enabled at the application layer of the accounting software \"Pragati\" Application for maintaining the books of accounts.",
@@ -692,37 +723,26 @@
      "pct": 27.2
     },
     {
-     "name": "Prahalad Rai Agarwala",
+     "name": "Prahalad Rai Agarwala*",
      "pct": 21.08
-    },
-    {
-     "name": "Prahalad Rai Agarwala (Promoter)",
-     "pct": 2.71
-    },
-    {
-     "name": "Ghanshyam Prasad Agarwala",
-     "pct": 1.66
-    },
-    {
-     "name": "Kunj Bihari Agarwal",
-     "pct": 1.61
     },
     {
      "name": "Sidhant Credit Capital Limited",
      "pct": 2.13
+    },
+    {
+     "name": "Prahalad Rai Agarwala",
+     "pct": 21.08
     }
    ],
    "director_changes": [
     "Late Mr. Ashok Bhandari ceased to be an Independent Director upon his demise on August 03, 2026",
     "Mr. Sumit Jaiswal resigned from the position of Company Secretary and Compliance Officer (KMP) with effect from the close of business hours on February 28, 2026",
-    "Mr. Sumit Khowala, Chief Financial Officer, designated as the Compliance Officer of the Company with immediate effect from May 26, 2026",
-    "Re-appointment of Mr. Ghanshyam Prasad Agarwala (DIN: 00224805) as Whole-time Director and Mr. Kunj Bihari Agarwal (DIN: 00224857) as Managing Director for a further period of 5 years effective from April 01, 2026, approved by shareholders at 40th AGM held on September 01, 2025",
-    "Re-appointment of Mr. Vikash Agarwal (DIN: 00230728) as Whole-time Director for a further period of 5 years w.e.f. May 23, 2027, subject to shareholder approval",
-    "Re-appointment of Mr. Sunil Rewachand Chandiramani (DIN: 00524035) as Independent Director for a second term of 5 consecutive years w.e.f. May 23, 2027, subject to shareholder approval",
-    "Mr. Prahalad Rai Agarwala (DIN: 00847452), Whole-time Director, and Mr. Niraj Kabra (DIN: 08067989), Executive Director, liable to retire by rotation at the ensuing 41st AGM and being eligible, have offered themselves for re-appointment",
+    "Mr. Sumit Khowala, Chief Financial Officer, designated as the Compliance Officer of the Company with immediate effect subsequent to the close of the financial year (May 26, 2026)",
+    "Reappointment of Mr. Ghanshyam Prasad Agarwala (DIN: 00224805) as Whole-time Director and Mr. Kunj Bihari Agarwal (DIN: 00224857) as Managing Director for a further period of 5 (five) years effective from April 01, 2026, approved by shareholders at 40th AGM held on September 01, 2025",
+    "Reappointment of Mr. Vikash Agarwal (DIN: 00230728) as Whole-time Director for a further period of 5 (five) years w.e.f. May 23, 2027 and Mr. Sunil Rewachand Chandiramani (DIN: 00524035) as Independent Director for a second term of 5 (five) consecutive years, w.e.f. May 23, 2027, subject to approval of shareholders by way of special resolutions at the ensuing AGM",
+    "Mr. Prahalad Rai Agarwala (DIN: 00847452), Whole-time Director, and Mr. Niraj Kabra (DIN: 08067989), Executive Director, are liable to retire by rotation at the ensuing 41st AGM and being eligible, have offered themselves for re-appointment",
     "Mr. Sumit Jaiswal, Company Secretary and Compliance Officer of the Company, resigned from his position with effect from close of business hours on 28th February, 2026.",
-    "Re-appointment of Mr. Ghanshyam Prasad Agarwala (DIN: 00224805), as Whole-time Director of the Company, liable to retire by rotation, for a further period of 5 (five) years with effect from 01st April, 2026.",
-    "Re-appointment of Mr. Kunj Bihari Agarwal (DIN: 00224857), as Managing Director of the Company, not liable to retire by rotation, for a further period of 5 (five) years with effect from 01st April, 2026.",
     "Mr. Sumit Jaiswal was appointed as the Company Secretary & Compliance Officer with effect from August 10, 2024 and resigned from the position with effect from February 28, 2026.",
     "Mr. Sumit Jaiswal, Company Secretary & Compliance Officer (KMP) resigned w.e.f. February 28, 2026",
     "Re-appointment of Mr. Ghanshyam Prasad Agarwala as Whole-time Director for 5 years effective April 01, 2026",
@@ -739,8 +759,7 @@
     "Mr. Sushil Patwari Independent Director (upto 05-09-2024)",
     "Mrs. Alka Devi Bangur Independent Director (upto 13-11-2024)",
     "Mr. Manish Agarwal Company Secretary (upto 10-06-2024)",
-    "Mr. Sumit Jaiswal Company Secretary (upto 28-02-2026)",
-    "The Company Secretary of the Parent Company resigned from the service w.e.f. 28.02.2026. As on the date of signing of this Consolidated Financial Statements, no Company Secretary has been appointed."
+    "Mr. Sumit Jaiswal Company Secretary (upto 28-02-2026)"
    ],
    "auditor_change": "M/s. MKB & Associates (FRN: P2010WB042700), Practicing Company Secretaries, were appointed as the Secretarial Auditor of the Company for a term of 5 (five) consecutive years commencing from financial year 2025-26 till financial year 2029-30."
   },
@@ -789,7 +808,7 @@
     },
     {
      "name": "Mr. Prahalad Rai Agarwala",
-     "role": "Whole-time Director (Chairman)"
+     "role": "Whole-time Director"
     },
     {
      "name": "Mr. Ghanshyam Prasad Agarwala",
@@ -800,19 +819,7 @@
      "role": "Independent Director"
     },
     {
-     "name": "Prahalad Rai Agarwala",
-     "role": "Chairman"
-    },
-    {
-     "name": "Ghanshyam Prasad Agarwala",
-     "role": "Whole-time Director"
-    },
-    {
-     "name": "Kunj Bihari Agarwal",
-     "role": "Managing Director"
-    },
-    {
-     "name": "Sumit Malhotra",
+     "name": "Mr. Sumit Malhotra",
      "role": "Independent, Non-Executive Director"
     },
     {
@@ -829,7 +836,7 @@
     },
     {
      "name": "Mr. Sumit Jaiswal",
-     "role": "Company Secretary and Compliance Officer (resigned effective February 28, 2026)"
+     "role": "Company Secretary and Compliance Officer (resigned Feb 28, 2026)"
     },
     {
      "name": "Mr. Prahlad Rai Agarwala",
@@ -964,12 +971,20 @@
      "role": "Non-Executive and Independent Director"
     },
     {
-     "name": "Sumit Khowala",
-     "role": "CFO & Compliance Officer"
+     "name": "Prahalad Rai Agarwala",
+     "role": "Chairman"
     },
     {
      "name": "Ghanshyam Prasad Agarwala",
      "role": "Vice Chairman"
+    },
+    {
+     "name": "Kunj Bihari Agarwal",
+     "role": "Managing Director"
+    },
+    {
+     "name": "Sumit Khowala",
+     "role": "CFO & Compliance Officer"
     },
     {
      "name": "Mr. Manish Agarwal",
@@ -978,92 +993,116 @@
     {
      "name": "Mr. Sumit Jaiswal",
      "role": "Company Secretary (upto 28-02-2026)"
+    },
+    {
+     "name": "Mr. Ashok Bhandari",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Mrs. Mamta Binani",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Mr. Joginder Pal Dua",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Mr. Arvind Baheti",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Mr. Sumit Malhotra",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Mr. Vijay Chhibber",
+     "role": "Independent Director"
     }
    ]
   },
   "dividend_per_share": 3,
   "other_notable": [
    "Revenue from operations: Rs 1,259.1 crore (consolidated)",
-   "EBITDA: Rs 115.3 crore (9.2% margin)",
-   "PAT: Rs 72.5 crore (5.8% margin)",
-   "Net Worth: Rs 1,066.1 crore",
-   "Total Assets: Rs 1,614 crore",
-   "EPS: Rs 9.1 per share (face value Rs 1)",
+   "EBITDA: Rs 115.3 crore (consolidated)",
+   "PAT: Rs 72.5 crore (consolidated)",
+   "EBITDA margin: 9.2%",
+   "PAT margin: 5.8%",
    "Operating cash flow: Rs 45 crore",
-   "CSR expenditure: Rs 3.7 crore (excess spending of Rs 1.9 crore available for set-off)",
+   "Net worth: Rs 1,066 crore",
+   "Total assets: Rs 1,614 crore",
+   "EPS: Rs 9.1 per share (face value Rs 1)",
+   "Dividend per share: Rs 3 per share (face value Rs 1)",
+   "ROE: 7.0%",
+   "RoCE: 12.2%",
+   "CSR expenditure: Rs 3.7 crore (excess CSR spending of Rs 1.9 crore available for set-off)",
    "480+ water kiosks installed in Kolkata and nearby areas",
    "1.8 MWp solar power capacity installed",
-   "1,500+ dealers and 2,00,000+ retail outlets",
-   "9,000+ SKUs across product categories",
+   "CRISIL AA-/Stable long-term credit rating",
+   "ESG score: 52",
+   "~5.5% of revenue invested in advertising and promotional activities",
    "Export revenue grew 19% YoY, contributing ~3% of total revenue",
-   "Advertising and promotional spend: ~5.5% of revenue",
+   "Over 1,500 dealers and 2,00,000+ retail outlets",
+   "9,000+ SKUs across product categories",
    "Digital ecosystem includes MAssist (SFA), Rupa DMS, Pragati (retailer loyalty), Rupa Connect (distributor self-service), 24x7 WhatsApp Chatbot",
-   "Supply chain priorities: Customer satisfaction, supply chain resilience, optimal resource utilization, resilient supplier relationships",
-   "Zero fatalities reported",
-   "Employee benefit expenses: Rs 65.38 crore",
-   "Total CSR expenditure during FY 2025-26: Rs 3.71 crore (Excess CSR spending of Rs 1.9 Cr will be set-off in succeeding years)",
-   "CSR focus areas: Hunger and Poverty (Rs 0.09 crore), Environmental Sustainability and Animal welfare (Rs 1.54 crore), Water (Rs 0.82 crore), Education (Rs 0.18 crore), Healthcare (Rs 1.08 crore)",
-   "480+ Water Kiosks installed across Kolkata and surrounding areas",
-   "Awards: ICC Corporate Governance and Sustainability Vision Awards 2024 (Ranked 1st in CSR category), Most Trusted Award 2022 - Brand Edge Award for Best Fashion Category, The Iconic Platinum Award, National Achievers Awards",
-   "Digital compliance management platform implemented for automated compliance tracking, real-time monitoring and enhanced reporting",
-   "Solar power plant at Domjur manufacturing facility increased utilisation of clean energy",
-   "Progressing towards Zero Liquid Discharge (ZLD) at Domjur dyeing unit following successful completion of pilot trials",
-   "SAMARTH scheme: Around 5.41 lakh persons trained, ~88% women, ~75% placed in employment",
-   "National Technical Textiles Mission (NTTM): Outlay of \u20b91,480 crore, approved 168 R&D projects, extended support to 45 educational institutions",
-   "PLI Scheme for Textiles continues to support investments in identified textile segments, manufacturing capacity, product diversification and technology adoption",
+   "Supply chain priorities: Customer satisfaction, supply chain resilience and agility, optimal resource utilisation and cost minimisation, resilient supplier relationships, improved data visibility and real-time decision-making",
+   "Total CSR expenditure during FY 2025-26: Rs 3.71 crore (Excess CSR spending of Rs 1.9 cr will be set-off in succeeding years)",
+   "CSR focus areas: Hunger and Poverty (Rs 0.09 cr), Environmental Sustainability and Animal welfare (Rs 1.54 cr), Water (Rs 0.82 cr), Education (Rs 0.18 cr), Healthcare (Rs 1.08 cr)",
+   "480+ water kiosks installed across Kolkata and surrounding areas",
+   "Solar power plant at Domjur manufacturing facility",
+   "Progressing towards Zero Liquid Discharge (ZLD) at Domjur dyeing unit",
+   "Digital compliance management platform implemented for automated compliance tracking",
+   "Awards: ICC Corporate Governance and Sustainability Vision Awards 2024 (Ranked 1st in CSR category), Most Trusted Award 2022, Brand Edge Award for Best Fashion Category, The Iconic Platinum Award, National Achievers Awards",
+   "Celebrity brand ambassadors: Ranveer Singh (Rupa Frontline), Ranbir Kapoor (Rupa Jon), Naveen Kumar Gowda/Yash (Macroman M Series), Wamiqa Gabbi (Softline)",
+   "ISO 45001 certified occupational health and safety framework",
+   "SAMARTH scheme: 5.41 lakh persons trained, ~88% women, ~75% placed in employment",
+   "National Technical Textiles Mission (NTTM): 168 R&D projects approved, support to 45 educational institutions",
    "Revenue from Operations (Standalone) for FY 2025-26: Rs 1,25,947.61 lakhs (Rs 1,259.48 crore), growth of 2.6% YoY",
-   "Net Profit after Tax (Standalone) for FY 2025-26: Rs 7,192.84 lakhs (Rs 71.93 crore), decline of 13% YoY",
-   "EBITDA (Standalone) for FY 2025-26: Rs 13,740.15 lakhs (Rs 137.40 crore), EBITDA margin 9.2%",
+   "Net Profit after Tax (Standalone) for FY 2025-26: Rs 7,192.84 lakhs (Rs 71.93 crore), declined by 13% YoY",
+   "EBITDA (Standalone) for FY 2025-26: Rs 115.3 crore with EBITDA margin of 9.2%",
    "PAT margin (Standalone) for FY 2025-26: 5.8%",
-   "Sales volume growth: 4% led by strong demand across economy and athleisure segments",
-   "Operating cash flow: Rs 45 crore, net cash surplus: Rs 33 crore",
-   "Advertising and promotional expenditure: Rs 69 crore (~5.5% of revenue)",
-   "Pan-India distribution network: 4 central warehouses, over 1,500 dealers, access to more than 2,00,000 retailers",
-   "Modern Trade and e-commerce channels contributed 5.1% to revenue",
-   "Export markets witnessed encouraging traction, particularly in Middle East, South Korea and Italy, contributing ~3% to overall revenue",
-   "Gender-wise Revenue Contribution: Men 85%, Women 11%, Kids 4%",
-   "Trade Segment-wise: Domestic 92%, Modern Trade 3%, Export 3%, E-Commerce 2%",
-   "Key Financial Ratios (Standalone) FY 2025-26: Debtors Turnover 2.32, Inventory Turnover 2.84, Interest Coverage Ratio 6.17, Current Ratio 2.58, Debt Equity Ratio 0.01, Operating Profit Margin 9.12%, Net Profit Margin 5.71%, Return on Net Worth 6.96%",
-   "Final dividend recommended: 300% i.e. Rs 3/- per equity share of face value Rs 1/- each, resulting in outflow of Rs 2,385.74 lakhs",
-   "No amount proposed to be transferred to General Reserve",
-   "No change in share capital during the year",
-   "No material changes and commitments affecting financial position between end of financial year and date of report",
-   "No significant and material orders passed by regulators, courts or tribunals impacting going concern status",
-   "Rupa Fashions Private Limited ceased to be a subsidiary during the financial year under review",
-   "None of the subsidiaries qualifies as a 'Material Subsidiary' per Regulation 16(1)(c) of SEBI Listing Regulations",
-   "Board comprises 14 Directors: 7 Executive Directors and 7 Non-Executive Independent Directors (including 1 Woman Independent Director)",
-   "Chairman of the Board and Managing Director positions held by separate individuals",
-   "Independent Directors confirmed compliance with independence criteria and registration in Independent Directors' Databank",
-   "Risk Management Committee oversees risk management strategies per SEBI Listing Regulations",
-   "Internal control framework commensurate with size and complexity of operations",
+   "Sales volume registered a growth of 4%, led by strong demand across the economy and athleisure segments",
+   "Operating cash flow amounted to Rs 45 crore, while net cash surplus stood at Rs 33 crore",
+   "Advertising and promotional expenditure of Rs 69 crore, representing ~5.5% of revenue",
+   "Pan-India distribution network comprising four central warehouses, over 1,500 dealers and access to more than 2,00,000 retailers",
+   "Modern Trade and e-commerce channels contributed 5.1% to the Company's revenue during the year",
+   "Export markets witnessed encouraging traction, particularly in the Middle East, South Korea and Italy, contributing approximately 3% to the Company's overall revenue",
+   "Rupa Fashions Private Limited ceased to be a subsidiary of the Company during the financial year under review",
+   "No amount is proposed to be transferred to the General Reserve for the year ended March 31, 2026",
+   "The Board recommended a final dividend of 300% i.e. Rs 3/- per equity share of face value of Rs 1/- each, fully paid-up, for the financial year ended March 31, 2026, resulting in an outflow of Rs 2,385.74 lakhs",
+   "The Company maintains a robust and well-structured internal control framework commensurate with the size and complexity of its operations",
    "Industrial relations remained stable and harmonious during the year",
-   "Workplace health and safety receives due attention with appropriate training and guidance on safety practices",
-   "Company committed to workplace founded on fairness, respect, equal opportunity and non-discrimination",
-   "Employee capability building, performance management and engagement remain important focus areas",
-   "Cautionary statement regarding forward-looking statements included",
-   "The Company spent an aggregate amount of Rs 370.51 lakhs towards CSR activities during the FY 2025-26 in accordance with the approved Annual Action Plan.",
-   "The Company has incurred an excess CSR expenditure of Rs 189.67 lakhs over and above its statutory CSR obligation during the financial year 2025-26."
+   "The Company operates a comprehensive internal audit programme, findings of which are periodically reviewed by Management and the Audit Committee",
+   "The Company spent an aggregate amount of Rs 370.51 lakhs towards CSR activities during FY 2025-26 against a statutory obligation of Rs 180.84 lakhs, incurring an excess CSR expenditure of Rs 189.67 lakhs which shall be carried forward and set-off against CSR obligations of the immediately succeeding three financial years.",
+   "The Company has divested its entire shareholding comprising of 50,000 Equity Shares of Rs 10/- each in Rupa Fashions Private Limited (RFPL), a wholly owned subsidiary. Consequently, RFPL ceased to be a subsidiary of the Company.",
+   "The Company serviced all the debts & financial commitments as and when they became due and no settlements were entered into with the bankers.",
+   "The Company does not have any Employee Stock Option Plan.",
+   "Neither the Managing Director nor the Whole-time Directors of the Company receive any remuneration or Commission from any of its subsidiaries.",
+   "During the year under review, none of the auditors have reported any instances of fraud committed against the Company by its officers or employees under Section 143(12) of the Act.",
+   "The Company has complied with the applicable Secretarial Standards on Meetings of the Board of Directors (SS-1) and General Meetings (SS-2).",
+   "CRISIL Ratings Limited reaffirmed the Company's credit ratings as CRISIL AA-/Stable for its long-term bank facilities and CRISIL A1+ for its short-term bank facilities and Commercial Paper.",
+   "The Company has not accepted any deposits from the public within the meaning of Section 73 of the Act.",
+   "The provisions of Section 148 of the Companies Act, 2013, with respect to maintenance of Cost records and Cost Audit are not applicable on the Company."
   ],
   "subsidiaries": [
    {
     "name": "Euro Fashion Inners International Private Limited",
     "holding_pct": 100,
-    "business": "Earlier engaged in selling premium hosiery products under the brand name \"EURO\"; transferred Business Operations to the Company pursuant to a Business Collaboration Agreement with effect from April 01, 2014; presently earns royalty from the Company for permitting the use of the \"EURO\" brand"
+    "business": "Earns royalty from the Company for permitting the use of the \"EURO\" brand in its business. Earlier engaged in selling premium hosiery products under the brand name \"EURO\", transferred its Business Operations to the Company pursuant to a Business Collaboration Agreement with effect from April 01, 2014."
    },
    {
     "name": "Imoogi Fashions Private Limited",
     "holding_pct": 100,
-    "business": "Engaged in the business of manufacturing, processing and sale of premium category hosiery and casual wear products for women under the brand name \"Femmora\""
+    "business": "Engaged in the business of manufacturing, processing and sale of premium category hosiery and casual wear products for women under the brand name \"Femmora\"."
    },
    {
     "name": "Oban Fashions Private Limited",
     "holding_pct": 100,
-    "business": "Engaged in the business of trading of Yarn"
+    "business": "Engaged in the business of trading of Yarn."
    },
    {
     "name": "Rupa Bangladesh Private Limited",
     "holding_pct": 100,
-    "business": "Incorporated as Wholly-owned Subsidiary in Dhaka, Bangladesh, with the principal object of undertaking manufacturing activities in Bangladesh; did not generate any Revenue from Operations during the financial year under review"
+    "business": "Incorporated as Wholly-owned Subsidiary in Dhaka, Bangladesh, with the principal object of undertaking manufacturing activities in Bangladesh. Did not generate any Revenue from Operations during the financial year under review."
    },
    {
     "name": "Rupa Fashions Private Limited",
@@ -1113,7 +1152,7 @@
    {
     "name": "Rupa Fashions Pvt. Ltd.",
     "holding_pct": null,
-    "business": "Divested entire stake during FY 2025-26"
+    "business": ""
    },
    {
     "name": "Rupa Bangladesh Pvt. Ltd.",
@@ -1134,6 +1173,32 @@
     "name": "Rupa Bangladesh Pvt Ltd",
     "holding_pct": null,
     "business": "Investment in Subsidiary"
+   },
+   {
+    "name": "Imoogi Fashions Private Limited",
+    "holding_pct": 100,
+    "business": "Fashion garments"
+   },
+   {
+    "name": "Euro Fashion Inners International Private Limited",
+    "holding_pct": 100,
+    "business": "Innerwear"
+   },
+   {
+    "name": "Oban Fashions Private Limited",
+    "holding_pct": 100,
+    "business": "Fashion garments"
+   },
+   {
+    "name": "Rupa Fashions Private Limited",
+    "holding_pct": 0,
+    "business": "Fashion garments",
+    "note": "Ceased to be a subsidiary from 27-06-2025"
+   },
+   {
+    "name": "RUPA Bangladesh Private Limited",
+    "holding_pct": 100,
+    "business": "Fashion garments"
    },
    {
     "name": "West Bengal Hosiery Park Infrastructure Limited",
@@ -1176,7 +1241,7 @@
    {
     "party": "Mr. Manish Agarwal, President in the Company and relative of Director",
     "nature": "Appointed as President/Vice-President in the Company, being office or place of profit within the meaning of Section 188(1)(f)",
-    "amount_cr": 1.1405
+    "amount_cr": 0.7603
    },
    {
     "party": "Mr. Ravi Agarwal, President in the Company and relative of Director",
@@ -1191,12 +1256,12 @@
    {
     "party": "Mr. Siddhant Agarwal, Vice-President in the Company and relative of Director",
     "nature": "Appointed as President/Vice-President in the Company, being office or place of profit within the meaning of Section 188(1)(f)",
-    "amount_cr": 0.5544
+    "amount_cr": 1.1405
    },
    {
     "party": "Mr. Suresh Agarwal, President in the Company and relative of Director",
     "nature": "Appointed as President/Vice-President in the Company, being office or place of profit within the meaning of Section 188(1)(f)",
-    "amount_cr": 0.7603
+    "amount_cr": 0.5544
    },
    {
     "party": "Related parties",
@@ -1235,7 +1300,7 @@
    },
    {
     "party": "Rupa Fashions Pvt. Ltd.",
-    "nature": "Investment in Equity Shares (divested during FY 2025-26)",
+    "nature": "Investment in Equity Shares (divested entire stake during FY 2025-26)",
     "amount_cr": null
    },
    {
@@ -1244,14 +1309,9 @@
     "amount_cr": null
    },
    {
-    "party": "West Bengal Hosiery Park Infrastructure Limited",
-    "nature": "Investment in Equity Shares and Bonds / Advance for land allotment",
+    "party": "West Bengal Housing Infrastructure Development Corporation (WB HIDCO)",
+    "nature": "Advance for allotment of land (challenged in court)",
     "amount_cr": null
-   },
-   {
-    "party": "Private companies in which any director is a director",
-    "nature": "Security deposits / Advances against supply of goods & services",
-    "amount_cr": 0.969
    },
    {
     "party": "Euro Fashion Inners International Pvt. Ltd.",
@@ -1349,57 +1409,52 @@
     "amount_cr": 0.009
    },
    {
-    "party": "Related Parties",
-    "nature": "Trade receivables",
-    "amount_cr": 0.6995
+    "party": "Key Management Personnel and Close Family Members",
+    "nature": "Salary & Perquisites, Rent, Dividend Paid, Sitting Fees & Commission",
+    "amount_cr": null
    },
    {
-    "party": "Key Management Personnel (14 directors/executives)",
-    "nature": "Salary & Perquisites",
-    "amount_cr": 10.66
-   },
-   {
-    "party": "Close family member of Key Management Personnel (22 relatives)",
-    "nature": "Salary & Perquisites",
-    "amount_cr": 8.57
-   },
-   {
-    "party": "Entity jointly controlled by Key Management Personnel or close family member (20 entities)",
-    "nature": "Various transactions including Rent, Sales, Sub-contracting, Advertisement, CSR, Royalty, Consultancy, Rental Income",
-    "amount_cr": 10.23
+    "party": "Entities jointly controlled by Key Management Personnel or close family members",
+    "nature": "Sales of Goods, Sub-contracting Expenses, Advertisement Expense, Royalty, Consultancy Fees, Rental Income, CSR Expenditure, Lease Liability, Trade Payables, Trade Receivables, Advances, Security Deposits",
+    "amount_cr": null
    },
    {
     "party": "",
-    "nature": "CSR expenditure",
+    "nature": "CSR",
     "amount_cr": 0.477
    }
   ],
   "litigation": [
    "No proceedings are pending against the Company under the Insolvency and Bankruptcy Code, 2016.",
+   "No fines/penalties/punishment/award/compounding fees/settlement amount paid in proceedings with regulators/law enforcement agencies/judicial institutions in FY 2025-26",
+   "No disciplinary action taken against Directors/KMPs/employees/workers for bribery/corruption charges",
+   "No complaints received in relation to conflict of interest of Directors or KMPs",
+   "No complaints filed under Sexual Harassment of Women at Workplace Act, 2013 (POSH) in FY 2025-26 or FY 2024-25",
+   "No complaints on working conditions, health & safety, sexual harassment, discrimination, child labour, forced labour, wages or other human rights issues",
    "The Company has not engaged in any anti-competitive conduct.",
    "Excise duty dispute of Rs 42.76 lakhs for FY 2010-11 and FY 2012-13 pending at Hon'ble Madras High Court",
    "Goods and Services Tax dispute of Rs 25.30 lakhs for FY 2020-21 pending at Commissioner (Appeals), Bengaluru",
    "Goods and Services Tax dispute of Rs 13.07 lakhs for FY 2021-22 pending at Commissioner (Appeals), Bengaluru",
-   "Land allotment dispute with West Bengal Housing Infrastructure Development Corporation (WB HIDCO) - Special Leave Petition filed in Supreme Court, contempt proceedings before Calcutta High Court",
+   "Company has challenged WB HIDCO's decision to allot land on leasehold basis; Hon'ble Calcutta High Court decided writ petition in favour of Company; WB HIDCO filed Special Leave Petition in Supreme Court which was dismissed; Company filed contempt proceedings; Hon'ble Calcutta High Court appointed retired High Court Judge for allotment of new land; Company filed special leave petition in Supreme Court which stayed appointment; Supreme Court directed WB HIDCO to execute Deed of Conveyance; Deed registered on April 16, 2025 and possession handed over on May 27, 2025",
    "Provision for Litigation, claims & contingencies of Rs 70.55 lakhs as at March 31, 2025, utilized during FY 2025-26",
    "Settlement of Entry Tax Liability under the West Bengal Sales Tax (Settlement of Dispute) Act, 2025",
    "CIRP proceedings pursuant to an application filed by a corporate creditor of Oban Fashions Pvt. Ltd. under Insolvency and Bankruptcy Code 2016",
+   "No proceedings initiated or pending for holding any benami property under the Prohibition of Benami Property Transactions Act, 1988",
    "No transactions with struck off companies",
-   "No undisclosed income",
-   "No Benami property held",
-   "No charges pending registration with ROC beyond statutory period except Kotak Mahindra Bank satisfaction pending",
-   "No crypto currency trading or investment",
-   "No wilful default declared by any bank or financial institution",
-   "Compliance with number of layers of companies",
-   "No loans or advances to specified persons repayable on demand",
-   "The Group has disclosed the impact of pending litigations on its consolidated financial position in its Consolidated Financial Statements \u2013 Note 41 to the Consolidated Financial Statements",
-   "WB HIDCO land allotment dispute - Special Leave Petition filed in Hon'ble Supreme Court against order of Hon'ble High Court at Calcutta. Hon'ble Supreme Court dismissed petition. Contempt proceedings filed before Hon'ble Calcutta High Court. Hon'ble Calcutta High Court appointed retired High Court Judge. Company filed special leave petition before Hon'ble Supreme Court which stayed appointment. Hon'ble Supreme Court directed WB HIDCO to execute Deed of Conveyance. Deed registered April 16, 2025, possession handed over May 27, 2025.",
+   "No undisclosed income surrendered or disclosed during tax assessments",
+   "Not declared as wilful defaulter by any bank or financial institution",
+   "No charges or satisfaction pending registration with ROC beyond statutory period except Kotak Mahindra Bank Ltd charge satisfaction pending",
+   "The Group has disclosed the impact of pending litigations on its consolidated financial position in its Consolidated Financial Statements \u2013 Note 41 to the Consolidated Financial Statements.",
+   "WB HIDCO land allotment dispute - Special Leave Petition filed in Hon'ble Supreme Court against order of Hon'ble High Court at Calcutta. Hon'ble Supreme Court dismissed petition. Contempt proceedings filed before Hon'ble Calcutta High Court. Hon'ble Calcutta High Court appointed retired High Court Judge. Special leave petition filed before Hon'ble Supreme Court. Hon'ble Supreme Court stayed appointment and later directed WB HIDCO to execute Deed of Conveyance. Deed registered April 16, 2025, possession handed over May 27, 2025.",
    "Provision for Litigation, claims & contingencies",
-   "Entry Tax liability under West Bengal Sales Tax (Settlement of Dispute) Act, 2025 - settled during year",
-   "Entry tax challenge before Joint Commissioner (Appeal)- South Circle for period April 2017 to June 2017 - sub judice",
-   "Employees State Insurance (Financial Year -2007-08 under Appeal)",
-   "Goods & Services Tax matters",
-   "Duty Drawback matters"
+   "Entry Tax dispute under West Bengal Sales Tax (Settlement of Dispute) Act, 2025",
+   "GST dispute challenged before Joint Commissioner (Appeal)- South Circle for period April 2017 to June 2017",
+   "Employees State Insurance dispute (FY 2007-08 under Appeal)",
+   "Duty Drawback dispute",
+   "Goods & Services Tax dispute",
+   "The entities included in the Group, covered under the Act, does not have any Benami property. Further, there are no proceedings initiated or are pending against the Group for holding any benami property under the Prohibition of Benami Property Transactions Act, 1988 and rules made thereunder.",
+   "The entities included in the Group, covered under the Act, does not have any charges or satisfaction, which are yet to be registered with ROC beyond the statutory period as at 31st March, 2026 except one charge of the Parent Company which is as follows: Charge ID 100285102, Kotak Mahindra Bank Ltd, Date of Creation 03-09-2019, Amount 1,000.00 lakhs, Satisfaction of charge pending",
+   "The entities included in the Group, covered under the Act, has not been declared as a wilful defaulter by any bank or financial institution or any other lender."
   ],
   "contingent_liabilities": [
    {
@@ -1415,12 +1470,8 @@
     "amount_cr": 0.1307
    },
    {
-    "nature": "Land allotment dispute with West Bengal Housing Infrastructure Development Corporation (WB HIDCO) - Special Leave Petition filed in Supreme Court, contempt proceedings before Calcutta High Court",
-    "amount_cr": null
-   },
-   {
     "nature": "Provision for Litigation, claims & contingencies",
-    "amount_cr": 0.7055
+    "amount_cr": null
    },
    {
     "nature": "Duty Drawback",
@@ -1447,24 +1498,24 @@
     "amount_cr": 0.3578
    },
    {
-    "nature": "Duty Drawback",
-    "amount_cr": 0.68
+    "nature": "Provision for Litigation, claims & contingencies",
+    "amount_cr": 0.7055
    },
    {
-    "nature": "Entry Tax (including interest thereon)",
-    "amount_cr": 0.17
+    "nature": "Duty Drawback [Related payments Rs 25 Lakhs (PY Rs 25 Lakhs)]",
+    "amount_cr": 0.6776
+   },
+   {
+    "nature": "Entry Tax (including interest thereon)*",
+    "amount_cr": 0.1684
    },
    {
     "nature": "Employees State Insurance (Financial Year -2007-08 under Appeal)",
-    "amount_cr": 0.0
+    "amount_cr": 0.004
    },
    {
-    "nature": "Goods & Services Tax (including interest thereon)",
-    "amount_cr": 0.43
-   },
-   {
-    "nature": "Bank Guarantees outstanding",
-    "amount_cr": 2.25
+    "nature": "Goods & Services Tax (including interest thereon) [Related payments Rs 4.79 Lakhs (PY Rs Nil)]",
+    "amount_cr": 0.4314
    }
   ]
  }

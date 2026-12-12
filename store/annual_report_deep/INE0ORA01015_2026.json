@@ -6,7 +6,8 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 495794,
  "chunks": 13,
- "chunks_ok": 11,
+ "chunks_ok": 13,
+ "reread": 1,
  "facts": {
   "business": {
    "description": "Cosmic CRF Limited manufactures precision cold-rolled formed (CRF) steel sections and engineered products for railways, infrastructure and industrial applications, delivering reliable, quality-focused solutions for critical projects.",
@@ -27,7 +28,7 @@
      "note": "Application-specific CRF profiles developed and manufactured to meet precise customer requirements, including customised dimensions, specifications and performance parameters."
     },
     {
-     "name": "CRF Sections / Structural Profiles",
+     "name": "CRF Sections",
      "share_of_revenue_pct": null,
      "note": "Precision-formed sections for structural and infrastructure applications"
     },
@@ -47,24 +48,29 @@
      "note": "Profiles developed around customer specifications, dimensions and performance requirements"
     },
     {
-     "name": "High Mast / Octagonal Poles / Crash Barriers",
+     "name": "High Mast & Octagonal Poles",
      "share_of_revenue_pct": null,
-     "note": "Infrastructure-focused engineering products"
+     "note": "Manufactured by subsidiary NSEPPL"
     },
     {
-     "name": "Helical Springs / CASNUB Springs",
+     "name": "Crash Barriers",
      "share_of_revenue_pct": null,
-     "note": "Railway spring products"
+     "note": "Manufactured by subsidiary NSEPPL"
+    },
+    {
+     "name": "Helical Springs & CASNUB Springs",
+     "share_of_revenue_pct": null,
+     "note": "Manufactured by subsidiary CSEL Spring & Fabrication Division"
     },
     {
      "name": "Forged Components",
      "share_of_revenue_pct": null,
-     "note": "Forged products for railway and industrial applications"
+     "note": "Manufactured by subsidiary CSEL Forging Division"
     },
     {
      "name": "Cold Rolled Forming (CRF) products",
      "share_of_revenue_pct": null,
-     "note": "Including Railway Wagon Parts and Components, Sheet Piles, and Structures used in infrastructure"
+     "note": "Includes Railway Wagon Parts and Components, Sheet Piles, and Structures used in infrastructure"
     },
     {
      "name": "Cold Rolled Form Sections",
@@ -73,11 +79,6 @@
     },
     {
      "name": "Railway Wagon Components",
-     "share_of_revenue_pct": null,
-     "note": ""
-    },
-    {
-     "name": "Crash Barriers",
      "share_of_revenue_pct": null,
      "note": ""
     },
@@ -117,44 +118,24 @@
      "note": ""
     },
     {
-     "name": "Octagonal & Highmast Poles",
+     "name": "Cold Rolled Forming part of Railway Wagons",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Infrastructure Products (Octagonal & Highmast Poles, Steel Tubular Poles, Galvanisation)",
      "share_of_revenue_pct": null,
      "note": "Subsidiary N S Engineering Projects Pvt Ltd"
     },
     {
-     "name": "Galvanisation",
-     "share_of_revenue_pct": null,
-     "note": "Subsidiary N S Engineering Projects Pvt Ltd"
-    },
-    {
-     "name": "Spring Planks",
-     "share_of_revenue_pct": null,
-     "note": "Subsidiary Cosmic Springs & Engineers Ltd"
-    },
-    {
-     "name": "Brake Beams",
-     "share_of_revenue_pct": null,
-     "note": "Subsidiary Cosmic Springs & Engineers Ltd"
-    },
-    {
-     "name": "Air Brake Pipes & Helical Springs",
-     "share_of_revenue_pct": null,
-     "note": "Subsidiary Cosmic Springs & Engineers Ltd"
-    },
-    {
-     "name": "Coach Couplers",
-     "share_of_revenue_pct": null,
-     "note": "Subsidiary Cosmic Springs & Engineers Ltd"
-    },
-    {
-     "name": "Railway Wagon Body Parts and Components",
+     "name": "Spring Planks, Brake Beams, Air Brake Pipes & Helical Springs, Coach Couplers and other Railway Wagon Body Parts and Components",
      "share_of_revenue_pct": null,
      "note": "Subsidiary Cosmic Springs & Engineers Ltd"
     },
     {
      "name": "Forging products",
      "share_of_revenue_pct": null,
-     "note": "Expansion project for forging plant at Jalan Complex, Janagalpur, Howrah, WB"
+     "note": "Inferred from expansion project for forging plant"
     }
    ],
    "customers": [
@@ -162,8 +143,8 @@
     "EPC contractors",
     "Infrastructure developers",
     "Heavy engineering applications",
-    "Railway sector customers",
-    "Industrial sector customers",
+    "Railway sector",
+    "Industrial sector",
     "railway wagon manufacturers",
     "rolling stock producers",
     "defence suppliers",
@@ -209,12 +190,20 @@
      "capacity": ""
     },
     {
-     "location": "Jalan Complex, Janagalpur, Howrah, WB",
+     "location": "Mouza Ajabnagar, Singur, Dist - Hooghly, West Bengal",
+     "capacity": ""
+    },
+    {
+     "location": "Jalan Complex, Jangalpur, Howrah, West Bengal",
      "capacity": "Expansion project under implementation"
     },
     {
-     "location": "Singur Unit",
-     "capacity": "Power connected unit with bank guarantee for security deposit"
+     "location": "Singur Unit, West Bengal",
+     "capacity": "Power connected, security deposit for WBSEDCL"
+    },
+    {
+     "location": "Mouza Dakshin Jhapordah, ONGC Road, Domjur, Howrah (Subsidiary N S Engineering Projects Pvt Ltd)",
+     "capacity": ""
     }
    ],
    "raw_materials": [
@@ -228,12 +217,15 @@
     "EPC",
     "Industrial",
     "Railway",
-    "Infrastructure (roads, railways, logistics, urban infrastructure, industrial projects)",
-    "EPC (Engineering, Procurement, Construction)",
+    "Roads & Highways",
+    "Urban Infrastructure",
+    "Logistics",
+    "Industrial Projects",
+    "Defence",
     "construction",
-    "defence",
     "heavy engineering",
-    "industrial applications"
+    "industrial applications",
+    "Railway Wagons"
    ],
    "brands_or_certifications": [
     "RDSO approvals"
@@ -241,24 +233,28 @@
   },
   "outlook": [
    {
-    "statement": "Railways will remain one of the key areas of focus. The continued expansion and modernisation of India's railway network provides a long-term market opportunity for specialised components and engineered steel products. The Company intends to build on this experience by expanding its product applications and strengthening its ability to serve evolving requirements.",
+    "statement": "We enter FY2026\u201327 with a stronger financial foundation, increased manufacturing investment and a broader set of market opportunities. Our priorities are clear: strengthen capacity, improve productivity, deepen customer relationships, expand applications, enhance engineering capabilities and maintain high standards of quality and safety.",
     "period": "FY2026-27"
    },
    {
-    "statement": "While railway remains an important market, the Company is also pursuing opportunities in infrastructure, EPC and industrial applications. These markets can provide additional avenues for specialised profiles, fabricated products and engineered solutions. The Company will remain selective in pursuing these opportunities, prioritising applications where its capabilities, quality standards and engineering expertise can provide a clear advantage and support sustainable commercial returns.",
-    "period": "FY2026-27"
+    "statement": "Railways will remain one of the key areas of focus for Cosmic CRF. The continued expansion and modernisation of India's railway network provides a long-term market opportunity for specialised components and engineered steel products.",
+    "period": "Long-term"
    },
    {
-    "statement": "The Company enters FY2026-27 with a stronger financial foundation, increased manufacturing investment and a broader set of market opportunities. Priorities are to strengthen capacity, improve productivity, deepen customer relationships, expand applications, enhance engineering capabilities and maintain high standards of quality and safety.",
-    "period": "FY2026-27"
+    "statement": "We are also pursuing opportunities in infrastructure, EPC and industrial applications. These markets can provide additional avenues for our specialised profiles, fabricated products and engineered solutions.",
+    "period": "Ongoing"
    },
    {
-    "statement": "India's infrastructure investment continues to create strong demand for engineered steel. The company aims to expand application coverage, strengthen manufacturing capabilities, and deliver CRF solutions that integrate seamlessly into customers' production processes. The company is positioned to capture opportunities across railway, infrastructure, EPC and engineered-steel markets.",
+    "statement": "India's infrastructure investment continues to create strong demand environment for engineered steel. The company is positioned to expand across infrastructure, EPC and engineered-steel markets by strengthening manufacturing capabilities, expanding product portfolio and building deeper customer relationships.",
     "period": "FY2026 and beyond"
    },
    {
-    "statement": "With planned capacity reaching 174,600 MT by FY28, the Group is building a larger and more diversified platform for future growth.",
+    "statement": "Planned capacity reaching 174,600 MT by FY28, building a larger and more diversified platform for future growth across railway, infrastructure and industrial markets.",
     "period": "By FY28"
+   },
+   {
+    "statement": "Company remains focused on expanding manufacturing capabilities, improving productivity and investing in technology and infrastructure to support growing demand.",
+    "period": "Ongoing"
    },
    {
     "statement": "The Company remains confident in its long-term growth trajectory, supported by sustained public and private sector investments in railway modernization, multimodal logistics, urban infrastructure, defence manufacturing, renewable energy, and industrial expansion.",
@@ -281,9 +277,14 @@
     "timeline": "FY2025-26"
    },
    {
+    "item": "Expanding manufacturing capabilities to support growing customer requirements, strengthening equipment/processes/precision, developing physical/operational foundation, building technical/manufacturing capabilities for specialised applications",
+    "amount_cr": null,
+    "timeline": "Looking ahead (FY28 target)"
+   },
+   {
     "item": "Capex and investment in subsidiaries",
     "amount_cr": 74.3224,
-    "timeline": "During the year under review (FY 2025-26)"
+    "timeline": "FY 2025-26 (utilized from Preferential Issue-II proceeds)"
    },
    {
     "item": "expansion and capital expenditure (Capex) initiatives aimed at augmenting manufacturing capacity, modernizing infrastructure, improving operational efficiency, and supporting future business growth",
@@ -291,19 +292,45 @@
     "timeline": ""
    },
    {
-    "item": "Expansion Project of Forging Plant at Jalan Complex, Janagalpur, Howrah, WB",
-    "amount_cr": 2.85,
-    "timeline": "Under implementation"
+    "item": "Expansion Project of Forging Plant at Jalan Complex, Jangalpur, Howrah, WB",
+    "amount_cr": null,
+    "timeline": "Under implementation as of 31st March 2026"
+   },
+   {
+    "item": "Acquisition of unit at Jalan Complex, Jangalpur, Dist Howrah from M/s Prilika Enterprises Pvt Ltd under BTA dated 18th February 2025",
+    "amount_cr": 9.75,
+    "timeline": "Advance made by subsidiary"
+   },
+   {
+    "item": "Acquisition of M/s Amzen Transportation Industries Pvt Ltd under CIRP",
+    "amount_cr": 1.75,
+    "timeline": "EMD/Security paid"
+   },
+   {
+    "item": "Participation for acquisition of new units through CIRP via Sagacious Capital Private Limited",
+    "amount_cr": 20.0,
+    "timeline": "Paid by subsidiary company"
+   },
+   {
+    "item": "Estimated amount of contracts remaining to be executed on capitalisation of Assets (Subsidiary Companies)",
+    "amount_cr": 18.3667,
+    "timeline": ""
+   },
+   {
+    "item": "Estimate amount of BTA remaining to be executed (Subsidiary Companies)",
+    "amount_cr": 9.75,
+    "timeline": ""
+   },
+   {
+    "item": "Capital commitment (Subsidiary Companies)",
+    "amount_cr": 10.25,
+    "timeline": ""
    }
   ],
   "orders_or_contracts": [
    {
-    "statement": "Order book increased from Rs 550 crore to Rs 760 crore, indicating a stronger execution pipeline and improved future business visibility.",
+    "statement": "Order visibility increased from Rs 550 crore to Rs 760 crore, indicating a stronger execution pipeline and improved future business visibility.",
     "value_cr": 760
-   },
-   {
-    "statement": "The Company had submitted a Resolution Plan on 28 June 2024 for the acquisition of M/s. Amzen Transportation Industries Private Limited under the Corporate Insolvency Resolution Process (CIRP) in accordance with the provisions of the Insolvency and Bankruptcy Code, 2016.",
-    "value_cr": null
    },
    {
     "statement": "The Company has submitted Resolution Plan under CIRP for Acquisition of M/s Amzen Transportation Industries Pvt Ltd in June 2024 along with other bidders.",
@@ -323,8 +350,8 @@
    "People and safety risk: Manufacturing operations require skilled employees and safe working practices",
    "Financial risk: Working-capital requirements may affect financial flexibility",
    "Compliance risk: Changes in regulations and customer requirements may impact operations",
-   "Arbitration proceedings with Cosmic Ferro Alloys Limited regarding claim of Rs 1,033.34 lakhs under Business Transfer Agreement dated 19 January 2022",
-   "Legal proceedings related to resolution plan for Amzen Transportation Industries Private Limited including petition before NCLT and appeal before Supreme Court",
+   "Arbitration claim of Rs 1,033.34 lakhs by Cosmic Ferro Alloys Limited under Business Transfer Agreement",
+   "Legal proceedings related to resolution plan for Amzen Transportation Industries Private Limited under CIRP",
    "Fluctuation in steel and other raw material prices",
    "Changes in Government policies and public capital expenditure",
    "Competitive pricing pressures within the engineering and steel industries",
@@ -336,24 +363,24 @@
    "Market risk - Foreign exchange",
    "Market risk - Interest rate",
    "Market risk - Price risk",
-   "Trade receivables over 3 years from takeover of M/S N S Engineering Projects Pvt Ltd through CIRP - management taking care for recovery",
+   "Trade receivables over 3 years from takeover of M/S N S Engineering Projects Pvt Ltd through CIRP; management taking steps for recovery",
    "Legal disputes regarding eligibility for participation in CIRP by the promoter of Cosmic CRF Ltd u/s 29A of IBC, 2016"
   ],
   "subsidiaries": [
    {
     "name": "NS Engineering",
     "holding_pct": null,
-    "business": "Manufacturing of CRF sections; capacity increased to 65,000 tonnes following NCLT takeover and planned capex completion"
+    "business": "Manufacturing of CRF sections; capacity increased to 65,000 tonnes following NCLT takeover"
    },
    {
     "name": "N. S. Engineering Projects Private Limited (NSEPPL)",
     "holding_pct": null,
-    "business": "Cold-rolled forming, CRF sections, sheet piles, high masts, octagonal poles, crash barriers, other engineering products. Present capacity 65,000 MTPA, target 85,000 MTPA by FY28."
+    "business": "Cold-rolled forming, CRF sections, sheet piles, high masts, octagonal poles, crash barriers, other engineering products. 6.13 acres land, 65,000 MTPA present capacity, 85,000 MTPA target by FY28."
    },
    {
     "name": "Cosmic Springs & Engineers Limited (CSEL)",
     "holding_pct": null,
-    "business": "Springs (helical springs, CASNUB springs), fabrication, forged products. Present combined capacity 13,600 MTPA, target 24,600 MTPA by FY28."
+    "business": "Springs, fabrication and forging. Operates through dedicated facilities: Forging Division at Jangalpur (forged components), Spring & Fabrication Division at Jangalpur (helical springs, CASNUB springs, fabricated products). Combined present capacity 13,600 MT, target 24,600 MT by FY28."
    },
    {
     "name": "N. S. Engineering Projects Private Limited",
@@ -373,15 +400,25 @@
    {
     "name": "Cosmic Springs & Engineers Limited",
     "holding_pct": 91.7,
-    "business": "Springs and engineering"
+    "business": "Springs manufacturing"
    },
    {
-    "name": "M/s. N. S. Engineering Projects Private Limited",
+    "name": "Cosmic Springs And Engineers Limited",
     "holding_pct": null,
     "business": ""
    },
    {
-    "name": "M/s. Cosmic Springs And Engineers Limited",
+    "name": "",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "N. S. Engineering Projects Private Limited",
+    "holding_pct": 74,
+    "business": ""
+   },
+   {
+    "name": "Cosmic Springs & Engineers Ltd",
     "holding_pct": null,
     "business": ""
    },
@@ -396,76 +433,103 @@
     "business": ""
    },
    {
-    "name": "M/S N S Engineering Projects Pvt Ltd",
-    "holding_pct": 74.0,
-    "business": "manufacturing of Sheet Piles and other Infrastructure Products i.e Octagonal & Highmast Poles, Steel Tubular Poles, Galvanisation etc."
-   },
-   {
-    "name": "M/S Cosmic Springs & Engineers Ltd",
+    "name": "M/s Cosmic Springs & Engineers Limited",
     "holding_pct": 91.7,
     "business": "manufacturing of Spring Planks, Brake Beams, Air Brake Pipes & Helical Springs, Coach Couplers and other Railway Wagon Body Parts and Components etc."
    },
    {
-    "name": "M/S N S Engineering Projects Pvt Ltd",
-    "holding_pct": null,
-    "business": "Taken over through CIRP"
+    "name": "M/s N S Engineering Projects Private Limited",
+    "holding_pct": 74.0,
+    "business": "manufacturing of Sheet Piles and other Infrastructure Products i.e Octagonal & Highmast Poles, Steel Tubular Poles, Galvanisation etc."
    },
    {
-    "name": "M/s Amzen Transportation Industries Pvt Ltd",
+    "name": "M/S N S Engineering Projects Pvt Ltd",
     "holding_pct": null,
-    "business": "Under CIRP acquisition process"
+    "business": "Taken over through CIRP; trade receivables over 3 years relate to this subsidiary"
+   },
+   {
+    "name": "Amzen Transportation Industries Pvt Ltd",
+    "holding_pct": null,
+    "business": "Under CIRP acquisition process; EMD/Security paid"
    },
    {
     "name": "Prilika Enterprises Pvt Ltd",
     "holding_pct": null,
     "business": "Unit acquisition under Business Transfer Agreement dated 18th February 2025"
+   },
+   {
+    "name": "N S Engineering Projects Pvt Ltd",
+    "holding_pct": null,
+    "business": ""
    }
   ],
   "auditor": {
    "name": "M/s. G A R V & Associates, Chartered Accountants",
-   "opinion": "Unqualified - no qualification, reservation, adverse remark or disclaimer",
+   "opinion": "Unqualified",
    "key_audit_matters": [
+    "Significant advances to a related party for procurement of raw materials and capital assets outstanding at balance sheet date; assessed recoverability, commercial substance, and disclosures under IND AS 24",
     "During the year, the Company, which operates in the manufacturing sector, advanced significant amounts to a related party for the procurement of raw materials and capital assets. These advances were outstanding as at the balance sheet date. Given the materiality of the outstanding balances, the involvement of a related party, and the complexity and judgment involved in assessing the purpose, recoverability, and commercial substance of these advances, we considered this a key audit matter."
    ],
    "qualifications_or_emphasis": [
-    "The company, has used accounting software for maintaining its books of account which has a feature of recording audit trail facility except in respect of maintaining property, plant & equipment, Inventory records, & cost record wherein the accounting software did not have the audit trail feature.",
-    "The quarterly returns filed by the Company with such banks are not in agreement with the books of accounts of the Company",
-    "We did not audit the financial statements and other financial information, in respect of 1 (One) subsidiary whose financial statements include total assets of Rs. 25,856.96 Lakhs as at March 31, 2026 and total revenues of Rs. 32,771.52 Lakhs and net cash Inflow of Rs. 359.11 Lakhs for the year ended on that date. These financial statements and other financial information have been audited by other auditors, whose financial statements, other financial information and auditor's reports have been furnished to us by the management. Our opinion on the Consolidated Financial Statements, in so far as it relates to the amounts and disclosures included in respect of these subsidiaries, in so far as it relates to the aforesaid subsidiaries is based solely on the report(s) of such other auditors.",
-    "Based on our examination which included test checks, performed by us on the Company and its subsidiary incorporated in India, except for subsidiary viz. N.S Engineering Projects Private Limited, have used accounting software for maintaining their respective books of account for the financial year ended March 31, 2026 which has a feature of recording audit trail (edit log) facility and the same has operated throughout the year for all relevant transactions recorded in the software."
+    "Accounting software for maintaining books of account has audit trail feature except in respect of maintaining property, plant & equipment, Inventory records, & cost record wherein the accounting software did not have the audit trail feature. Audit trail facility has been operating throughout the year for all relevant transactions recorded in software and preserved as per statutory requirement; no instance of tampering noted.",
+    "Quarterly returns/statements filed by the Company with banks for working capital limits are not in agreement with the books of accounts; differences due to inventory valuation on provisional basis for stock statements submitted to banks.",
+    "We did not audit the financial statements and other financial information, in respect of 1 (One) subsidiary whose financial statements include total assets of Rs. 25,856.96 Lakhs as at March 31, 2026 and total revenues of Rs. 32,771.52 Lakhs and net cash Inflow of Rs. 359.11 Lakhs for the year ended on that date. These financial statements have been audited by other auditors, whose reports have been furnished to us by the management. Our opinion on the Consolidated Financial Statements, in so far as it relates to the amounts and disclosures included in respect of these subsidiaries, is based solely on the report(s) of such other auditors.",
+    "Except for subsidiary viz. N.S Engineering Projects Private Limited, have used accounting software for maintaining their respective books of account for the financial year ended March 31, 2026 which has a feature of recording audit trail (edit log) facility and the same has operated throughout the year for all relevant transactions recorded in the software."
    ]
   },
   "governance": {
    "director_changes": [
     "Appointment of Mr. Pranab Kumar Chatterjee (DIN: 11898028) as Additional Director (Non-Executive Non-Independent) w.e.f. 27th August 2026, proposed for appointment at AGM",
     "Mrs. Purvi Birla (DIN: 02488423) retires by rotation and seeks re-appointment at AGM",
-    "Mr. Pranab Kumar Chatterjee (DIN: 11898028) appointed as Additional Director (Non-Executive Non-Independent) w.e.f. 27th August 2026",
+    "Mr. Pranab Kumar Chatterjee (DIN: 11898028) appointed as Additional Director (Non-Executive Non-Independent) w.e.f. August 27, 2026",
     "Mrs. Purvi Birla (DIN: 02488423) re-appointed as Non-Executive Director (liable to retire by rotation) w.e.f. December 23, 2025",
-    "Mr Aditya Vikram Birla (DIN: 06613927) appointed as Managing Director for 5 years from 01/12/2025 to 30/11/2030",
-    "Mrs Purvi Birla (DIN: 02488423) appointed as Whole-Time Director for 5 years from 23/12/2025 to 22/12/2030",
-    "Mr Pawan Kumar Tibrewalla (DIN: 01056704) re-appointed at AGM on 22/09/2025",
-    "Ms Trupti Upadhyay (Mem No. A53166) resigned as Company Secretary & Compliance Officer w.e.f. 26/12/2025",
-    "Mrs Priya Sayani (Mem No. A62964) appointed as Company Secretary & Compliance Officer w.e.f. 01/01/2026",
-    "Re-appointment of Mr. Aditya Vikram Birla as Managing Director for another term of five years commencing from December 1, 2025 to November 30, 2030",
-    "Re-appointment of Mrs. Purvi Birla as Whole Time Director for another term of five years commencing from December 23, 2025 to December 22, 2030",
+    "Mr Aditya Vikram Birla appointed as Managing Director for 5 years from 01/12/2025",
+    "Mrs Purvi Birla appointed as Whole-Time Director for 5 years from 23/12/2025",
+    "Mr Pawan Kumar Tibrewalla re-appointed as per Section 152(6) at AGM on 22/09/2025",
+    "Ms Trupti Upadhyay resigned as Company Secretary w.e.f. 26/12/2025",
+    "Mrs Priya Sayani appointed as Company Secretary w.e.f. 01/01/2026",
+    "Re-appointment of Mr. Aditya Vikram Birla as Managing Director for five years from December 1, 2025 to November 30, 2030",
+    "Re-appointment of Mrs. Purvi Birla as Whole Time Director for five years from December 23, 2025 to December 22, 2030",
     "Ms. Trupti Upadhyay resigned as Company Secretary w.e.f. 26.12.2025",
     "Ms. Priya Sayani appointed as Company Secretary w.e.f. 01.01.2026",
     "Mrs. Priya Sayani appointed as Company Secretary w.e.f. 01.01.2026",
-    "Ms. Trupti Upadhyay ceased as Company Secretary w.e.f. 26.12.2025"
+    "Ms. Trupti Upadhyay ceased as Company Secretary w.e.f. 26.12.2025",
+    "Mrs. Priya Sayani appointed as Company Secretary w.e.f 01.01.2026",
+    "Ms. Trupti Upadhyay ceased as Company Secretary w.e.f 26.12.2025"
    ],
-   "auditor_change": "M/s. M Shahnawaz & Associates appointed as Secretarial Auditor for 5 years from FY 2025-26 to 2029-30"
+   "auditor_change": "No change; M/s. GARV & Associates continue as statutory auditors until AGM 2027",
+   "promoter_holding_pct": 55.09,
+   "top_shareholders": [
+    {
+     "name": "Mr Aditya Vikram Birla",
+     "pct": 35.47
+    },
+    {
+     "name": "M/s. Prilika Enterprises Pvt Ltd",
+     "pct": 10.13
+    },
+    {
+     "name": "Mrs Purvi Birla",
+     "pct": 8.22
+    },
+    {
+     "name": "M/s . Everest Finance & Investment Co .",
+     "pct": 5.83
+    },
+    {
+     "name": "M/s. Dar's Business Fiance Pvt Ltd",
+     "pct": 5.62
+    },
+    {
+     "name": "M/s.Prilika Enterprises Pvt Ltd",
+     "pct": 10.13
+    },
+    {
+     "name": "M/s Dar's Business Fiance Pvt Ltd",
+     "pct": 5.62
+    }
+   ]
   },
-  "litigation": [
-   "NCLT takeover of NS Engineering",
-   "Arbitration with Cosmic Ferro Alloys Limited for claim of Rs 1,033.34 lakhs under BTA dated 19/01/2022 - Sole Arbitrator appointed, proceedings underway",
-   "Legal proceedings regarding resolution plan for Amzen Transportation Industries Private Limited - petition before NCLT New Delhi, appeal to NCLAT, challenge before Supreme Court",
-   "The Company has disclosed the impact of pending litigations on its financial position in its Standalone Financial Statements \u2013 Refer Note 31 to the Standalone Financial Statements",
-   "Legal disputes in regards to the eligibility for participation in the CIRP by the promoter of Cosmic Crf Ltd u/s 29A of The Insolvency and Bankruptcy Code (IBC), 2016 for which the company has to move to The Hon'ble NCLAT, New Delhi and the Hon'ble Supreme Court of India. On 14th May 2026, the Hon'ble Supreme Court of India has pronounced the verdict in favour of the company to be eligible to participate in the CIRP of the Corporate Debtor M/s Amzen Transportation Industries Pvt Ltd and set aside the impunged orders passed by the Hon'ble NCLAT.",
-   "The Consolidated Financial Statements disclose the impact of pending litigations on the consolidated financial position of the Group. Refer Note 31 to the Consolidated Financial Statements.",
-   "Acquisition of M/s Amzen Transportation Industries Pvt Ltd under CIRP",
-   "Acquisition of unit from M/s Prilika Enterprises Pvt Ltd under Business Transfer Agreement dated 18th February 2025",
-   "Takeover of M/S N S Engineering Projects Pvt Ltd through CIRP",
-   "Legal disputes in regards to the eligibility for participation in the CIRP by the promoter of Cosmic CRF Ltd u/s 29A of The Insolvency and Bankruptcy Code (IBC), 2016 for which the company has to move to The Hon'ble NCLAT, New Delhi and the Hon'ble Supreme Court of India. On 14th May 2026, the Hon'ble Supreme Court of India has pronounced the verdict in favour of the company to be eligible to participate in the CIRP of the Corporate Debtor M/s Amzen Transportation Industries Pvt Ltd and set aside the impunged orders passed by the Hon'ble NCLAT."
-  ],
   "people": {
    "key_management": [
     {
@@ -509,16 +573,16 @@
      "role": "Company Secretary & Compliance Officer"
     },
     {
-     "name": "Mr. Aditya Vikram Birla",
+     "name": "Aditya Vikram Birla",
      "role": "Managing Director (DIN: 06613927)"
     },
     {
-     "name": "Mrs. Purvi Birla",
+     "name": "Purvi Birla",
      "role": "Whole-Time Director (DIN: 02488423)"
     },
     {
-     "name": "Mr. Pranab Kumar Chatterjee",
-     "role": "Additional Director (Non-Executive Non-Independent) (DIN: 11898028)"
+     "name": "Pranab Kumar Chatterjee",
+     "role": "Additional Director (Non-Executive Non-Independent) (DIN: 11898028) w.e.f. August 27, 2026"
     },
     {
      "name": "Purvi Birla",
@@ -545,16 +609,12 @@
      "role": "Chief Financial Officer"
     },
     {
-     "name": "Mrs. Purvi Birla",
-     "role": "Whole-Time Director"
+     "name": "Priya Sayani",
+     "role": "Company Secretary (appointed w.e.f. 01.01.2026)"
     },
     {
-     "name": "Mr. Ram Pada Mandal",
-     "role": "Chief Financial Officer"
-    },
-    {
-     "name": "Ms. Priya Sayani",
-     "role": "Company Secretary"
+     "name": "Aditya Vikram Birla",
+     "role": "Chairman & Managing Director"
     },
     {
      "name": "Purvi Birla",
@@ -565,8 +625,16 @@
      "role": "Company Secretary"
     },
     {
+     "name": "Mrs. Purvi Birla",
+     "role": "Whole-Time Director"
+    },
+    {
      "name": "Mr. Pawan Kumar Tibrewalla",
      "role": "Non Executive Director"
+    },
+    {
+     "name": "Mr. Ram Pada Mandal",
+     "role": "Chief Financial Officer"
     },
     {
      "name": "Mrs. Priya Sayani",
@@ -575,71 +643,75 @@
     {
      "name": "Ms. Trupti Upadhyay",
      "role": "Company Secretary (Cessation w.e.f. 26.12.2025)"
+    },
+    {
+     "name": "Mrs. Priya Sayani",
+     "role": "Company Secretary (Appointed w.e.f 01.01.2026)"
     }
    ],
    "employees": 37
   },
   "other_notable": [
    "Listed on BSE SME platform (Scrip Code: 543928)",
-   "CIN: L27100WB2021PLC250447",
-   "Registered Office: Cosmic Tower, 19 Monohar Pukur Road, 2nd Floor, Kolkata, West Bengal, PIN: 700029",
-   "5th AGM scheduled for September 28, 2026 at 03:00 P.M. (IST) through VC/OAVM",
-   "Register of Members and Share Transfer Books closed from September 21, 2026 to September 28, 2026 (both days inclusive)",
-   "Remote e-voting period: September 25, 2026 (9:00 A.M.) to September 27, 2026 (5:00 P.M.)",
-   "Cut-off date for e-voting: September 21, 2026",
+   "5th AGM scheduled for September 28, 2026 via VC/OAVM",
+   "Register of Members and Share Transfer Books closed from September 21 to September 28, 2026",
+   "Remote e-voting period: September 25, 2026 (9:00 AM) to September 27, 2026 (5:00 PM)",
    "Scrutinizer for e-voting: Mr. Md. Shahnawaz, Proprietor of M/s M Shahnawaz & Associates, Practising Company Secretary (CP No. 15076)",
-   "CSR priorities include education, healthcare, community development and environmental responsibility",
-   "Indian Railways recorded cumulative freight loading of 1,670 MT in FY2025-26 (3.25% increase); approximately 29.18 million wagons handled (4.56% increase)",
-   "Indian Railways expected to procure approximately 40,000-46,000 wagons annually between FY2025-26 and FY2029-30",
-   "Steel CPSEs FY26 CapEx target: Rs 17,479.86 crore; FY27 target: Rs 25,125 crore",
-   "India's real GDP growth for FY26: 7.7% (up from 7.1% in FY25)",
-   "Finished steel consumption increased ~7-8% in FY26 to ~164 Million tonnes",
-   "Crude steel production FY26: 169.2 Million tonnes; Finished steel production FY26: 161.7 Million tonnes",
-   "Railway allocation in FY2026-27: Rs 2,78,030 crore (including Rs 79,072 crore for new track construction)",
-   "Total group present capacity: 133,600 MT; Target capacity by FY28: 174,600 MT",
-   "FY26 capital deployment: Rs 133 Cr CAPEX investment; Total assets: Rs 813 Cr; Total equity: Rs 466 Cr",
-   "Central capex allocated to roads, railways and defence: Rs 1,46,572 Lakh Cr (62.8% of total central capital expenditure for FY2026)",
-   "National Highway network: 5,313 km constructed during FY2025-26",
+   "Registered Office: Cosmic Tower, 19 Monohar Pukur Road, 2nd Floor, Kolkata, West Bengal, PIN: 700029",
+   "CIN: L27100WB2021PLC250447",
+   "Company listed on SME Platform of BSE Limited",
    "5th AGM scheduled for 28th September 2026 at 3:00 PM IST through VC/OAVM",
-   "Cost auditor: M/s. Mandal Biswas Das Lodh & Co. re-appointed for FY2026-27",
-   "Registered office: Cosmic Tower, 2nd Floor, 19 Monohar Pukur Road, Kolkata-700029",
-   "Listed on SME Platform of BSE Limited",
+   "Registered Office: Cosmic Tower, 2nd Floor, 19 Monohar Pukur Road, Kolkata-700029",
+   "Works: Village Ajabnagar, PO Molla Simla, PS Singur, District Hooghly, West Bengal - 712223",
+   "CSR focus areas: Education, Healthcare, Community Development, Environment",
+   "Total assets: Rs 813 Cr, Total equity: Rs 466 Cr (as of FY26)",
+   "Central capex allocated to roads, railways and defence: Rs 1,46,572 Lakh Cr (62.8% of total central capital expenditure for FY2026)",
+   "5,313 km National Highways constructed during FY2025-26",
    "Company adopted Ind AS for first time for financial year ended March 31, 2026 with transition date April 1, 2024",
-   "Credit Rating: IVR BBB+ with stable Outlook by Infomerics Credit Rating Limited (December 2025)",
-   "Preferential Issue-II: 9,89,643 Equity Shares and 3,15,000 Share Warrants issued March 10, 2025; 18,600 warrants converted to equity shares March 26, 2026",
-   "Unutilized Preferential Issue proceeds: Rs 10,000 lakhs in Fixed Deposit, Rs 37.78 lakhs in Current Account",
-   "All equity shares dematerialized except 18,600 shares pending BSE listing approval",
-   "49,00,000 Preference Shares held in physical form as on March 31, 2026; dematerialized in FY 2026-27",
-   "Registrar and Share Transfer Agent: M/s. MAS Services Limited, New Delhi",
-   "Company ISIN (Equity): INE0ORA01015; Preference: INE0ORA04019, INE0ORA04027, INE0ORA04035",
-   "Annual Return available at https://cosmiccrf.com",
+   "Credit Rating: IVR BBB+ with Stable Outlook by Infomerics Credit Rating Limited (December 2025)",
+   "Preferential Issue-II: Raised Rs 15,972.84 lakhs via 9,89,643 equity shares and Rs 1,271.02 lakhs (25%) via 3,15,000 share warrants on March 10, 2025; further Rs 225.15 lakhs received on conversion of 18,600 warrants during FY 2025-26",
+   "Unutilized Preferential Issue-II proceeds: Rs 10,000 lakhs in Fixed Deposit, Rs 37.78 lakhs in Current Account",
+   "18,600 equity shares issued on conversion of warrants (March 26, 2026) pending BSE listing/trading approval",
+   "All equity shares dematerialized except 18,600 new shares; 49,00,000 preference shares held in physical form as on March 31, 2026 (dematerialized in FY 2026-27)",
+   "Annual General Meeting scheduled with speaker registration deadline September 21, 2026",
    "Cost Auditors: M/S MANDAL BISWAS DAS LODH & Co. (Firm Registration No: 000484) re-appointed for FY ending March 31, 2027",
    "CSR expenditure: Rs 35.67 lakhs spent against obligation of Rs 35.66 lakhs for FY 2025-26",
-   "No foreign exchange transactions during FY 2025-26",
-   "No R&D expenditure incurred; planning R&D unit in near future",
-   "Company listed on BSE SME Platform - Corporate Governance provisions not applicable per Regulation 15(2) of SEBI LODR",
-   "6 Board meetings held during FY 2025-26 with maximum gap less than 120 days",
+   "No foreign exchange earnings or outgo during FY 2025-26",
+   "Company listed on BSE SME Platform; Corporate Governance Report not applicable per Regulation 15(2) of SEBI LODR",
+   "Awards: CIO Prime Man of the Year 2025, Dr. APJ Abdul Kalam Inspiration Award 2025, Youth Icon of the Year Award (2023-24), Forbes 40 Under 40 India Leaders, Influential Business Leader of 2026 - all to Aditya Vikram Birla or Cosmic Birla Group",
+   "Internal audit by M/s. B. Nath & CO.; Cost audit by M/s. Mandal Biswas Das Lodh & Co. for FY 2026-27",
+   "Secretarial audit by M/s. M Shahnawaz & Associates for FY 2025-26 to 2029-30",
+   "Vigil mechanism/Whistle Blower Policy in place per Section 177(9) of Companies Act, 2013",
+   "Compliance with Secretarial Standards SS-1 and SS-2, Maternity Benefit Act, 1961, and Prevention of Sexual Harassment Act, 2013 (zero complaints)",
    "Audit trail feature in accounting software operated throughout FY 2025-26 without tampering",
-   "No fraud reported by auditors under Section 143(12)",
-   "No complaints received under Sexual Harassment of Women at Workplace Act",
-   "Awards: CIO Prime Man of the Year 2025, Dr. APJ Abdul Kalam Inspiration Award 2025, Youth Icon of the Year Award (2023-24), Forbes 40 Under 40 India Leaders, Influential Business Leader of 2026 - all to Aditya Vikram Birla/Cosmic Birla Group",
-   "Average Net Profit for last three Financial Years: Rs 1783 Lakhs",
-   "CSR obligation for FY 2025-26: Rs 35.66 Lakhs",
-   "CSR amount spent for FY 2025-26: Rs 35.67 Lakhs",
-   "Excess CSR amount for set off: Rs 0.01 Lakhs",
-   "Total installed capacity after acquisitions: 1,33,600 MTPA",
-   "Preferential Issue II: Raised Rs 15,972.84 lakhs through allotment of 9,89,643 Equity Shares and Rs 1,271.02 Lakhs (25% of issue price) for warrants",
-   "Additional Rs 225.15 lakhs received (balance 75%) for 18,600 Convertible Share Warrants on March 23, 2026",
-   "Allotment of 18,600 Equity Shares upon conversion of Convertible Warrants on March 26, 2026 at Rs 1,614 per share",
-   "Return on Net Worth: 6.50% for 2025-26 vs 4.88% for 2024-25",
-   "Reserves and Surplus: Rs 39,539.80 Lakhs as on March 31, 2026",
-   "Total Income: Rs 33,886.61 Lakhs for year ended March 31, 2026",
-   "Company incorporated on 21.12.2021",
-   "Listed on SME Platform of BSE",
-   "Exempted from certain Corporate Governance provisions under SEBI LODR Regulations",
-   "The Company has not declared or paid any dividend during the year ended 31st March 2026.",
-   "The Company has made preferential allotment of shares during the year. The funds raised have not been utilised till date and kept in separate bank account.",
-   "The Company has not defaulted in repayment of loans and borrowing or in the payment of interest thereon to banks or financial institutions during the year."
+   "Resolution plan submitted for Amzen Transportation Industries Private Limited under IBC on 28/06/2024",
+   "Average Net Profit for last three financial years: Rs 1,783 Lakhs",
+   "CSR obligation for FY 2025-26: Rs 35.66 Lakhs; CSR spent: Rs 35.67 Lakhs (excess Rs 0.01 Lakhs available for set-off)",
+   "CSR projects: Jivan Jyot Foundation (Gujarat, Ahmedabad) Rs 30.67 Lakhs; Tollygunge Mahanayak Uttam Kumar Cultural & Welfare Society (West Bengal, Hooghly) Rs 5.00 Lakhs",
+   "Total Income FY 2025-26: Rs 33,886.61 Lakhs (vs Rs 30,180.85 Lakhs in FY 2024-25)",
+   "Reserves and Surplus FY 2025-26: Rs 39,539.80 Lakhs (vs Rs 36,612.62 Lakhs in FY 2024-25)",
+   "Return on Net Worth FY 2025-26: 6.50% (vs 4.88% in FY 2024-25)",
+   "Preferential Issue II: raised Rs 15,972.84 Lakhs via 9,89,643 equity shares to non-promoters; Rs 1,271.02 Lakhs (25% of issue price) on 9,89,643 warrants at Rs 1,614 each; additional Rs 225.15 Lakhs received on 18,600 warrants (balance 75%) in March 2026",
+   "Allotment of 18,600 equity shares on March 26, 2026 upon conversion of convertible warrants at Rs 1,614 per share",
+   "Paid-up capital post allotment: 92,06,243 shares of Rs 10 each (Rs 9,20,62,430)",
+   "Company incorporated on 21.12.2021; listed on SME Platform of BSE; exempted from certain Corporate Governance regulations under SEBI LODR",
+   "Secretarial Audit confirms compliance with Companies Act, SEBI regulations, and other applicable laws; no material non-compliance reported",
+   "Internal control system commensurate with size and operations; internal audit reports reviewed by Audit Committee",
+   "Median employee remuneration increase: 8.13%; average employee salary increase: 47.04%; average managerial remuneration increase: 10.15%",
+   "Director remuneration ratios to median employee: Managing Director 39.10x; Whole-Time Director 9.12x",
+   "Preferential allotment of shares made during the year; funds raised not utilised till date and kept in separate bank account.",
+   "Company has not declared or paid any dividend during the year ended 31st March 2026.",
+   "Company has not defaulted in repayment of loans and borrowing or in the payment of interest thereon to banks or financial institutions during the year.",
+   "Company has not been declared willful defaulter by any bank or financial institution or government authority.",
+   "No fraud by the Company or on the Company noticed or reported during the period covered by audit.",
+   "No whistle-blower complaints received by the Company during the year.",
+   "All transactions with related parties are in compliance with sections 177 and 188 of Companies Act where applicable and details disclosed in Standalone Financial Statements.",
+   "Company has an internal audit system commensurate with the size and nature of its business.",
+   "Company has not incurred any cash losses in the current financial year as well as the immediately preceding financial year.",
+   "No material uncertainty exists as on the date of audit report that the company is not capable of meeting its liabilities existing at the date of balance sheet as and when they fall due within a period of one year from the balance sheet date.",
+   "Company has not entered into any long term contracts including derivative contracts.",
+   "No requirement of transferring amounts to the investor's education and protection fund.",
+   "Management represented that no funds have been advanced/loaned/invested to intermediaries for ultimate beneficiaries, and no funds received from funding parties for ultimate beneficiaries; audit procedures found no material misstatement in these representations."
   ],
   "borrowings": [
    {
@@ -648,14 +720,34 @@
     "note": "49,00,000 Preference Shares classified under Borrowings \u2013 Unsecured Loans in Note No. 14 to Standalone financial statements for year ended March 31, 2026"
    },
    {
-    "lender_or_type": "Non-Current Borrowings",
-    "amount_cr": 5.19,
-    "note": "As at 31.03.2026"
+    "lender_or_type": "Banks",
+    "amount_cr": 66.76,
+    "note": "Current borrowings as at 31.03.2026 (Rs 6,675.91 lakhs)"
    },
    {
-    "lender_or_type": "Current Borrowings",
-    "amount_cr": 66.76,
-    "note": "As at 31.03.2026"
+    "lender_or_type": "Banks/Financial Institutions",
+    "amount_cr": 5.19,
+    "note": "Non-current borrowings as at 31.03.2026 (Rs 519.45 lakhs)"
+   },
+   {
+    "lender_or_type": "ICICI Bank - Deferred Payment Liabilities (Vehicle Loan)",
+    "amount_cr": 0.047,
+    "note": "Secured against Hypothecation of motor vehicle, repayable in 60 equal instalments, last instalment due on 1st March 2028"
+   },
+   {
+    "lender_or_type": "Bank of India - Rupee Term Loan",
+    "amount_cr": 7.649,
+    "note": "Secured by exclusive hypothecation charge on all present and future fixed assets, registered mortgage of Factory Land & Building at Mouza Ajabnagar, Singur, and personal guarantees of some Directors and M/s Prilika Enterprises Pvt Ltd"
+   },
+   {
+    "lender_or_type": "Bank of India and State Bank of India - Working Capital Facilities (Cash Credit)",
+    "amount_cr": 62.5324,
+    "note": "Secured by First pari-passu charge on current assets, Second pari-passu charge on Factory Land & Building at Singur, hypothecation of fixed assets, and personal guarantees of some directors and M/s Prilika Enterprises Pvt Ltd"
+   },
+   {
+    "lender_or_type": "1% Non-Convertible Redeemable Preference Shares",
+    "amount_cr": 3.4924,
+    "note": "Redeemable after 10 years, unsecured"
    },
    {
     "lender_or_type": "Current Borrowings",
@@ -668,9 +760,44 @@
     "note": "As at 31 March 2026"
    },
    {
-    "lender_or_type": "Bank borrowings",
+    "lender_or_type": "Lease Liabilities",
+    "amount_cr": 3.9051,
+    "note": "As at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Banks",
     "amount_cr": null,
     "note": "Inventories pledged as security against certain bank borrowings (details in Note 14)"
+   },
+   {
+    "lender_or_type": "ICICI Bank (Deferred Payment Liabilities - Secured against Hypothecation of motor vehicle)",
+    "amount_cr": 0.0318,
+    "note": "Repayable in 60 equal instalments, last instalment due on 1st March 2028"
+   },
+   {
+    "lender_or_type": "Bank of India & State Bank of India (Term Loan)",
+    "amount_cr": 35.4087,
+    "note": "Secured by exclusive hypothecation charge on fixed assets, registered mortgage of factory land & building, personal guarantees of directors, corporate guarantee of group company. Includes loan for subsidiary N S Engineering Projects Pvt Ltd from SBI."
+   },
+   {
+    "lender_or_type": "Bank of India and State Bank of India (Cash Credit Facilities - Consortium)",
+    "amount_cr": 79.9956,
+    "note": "Secured by first pari-passu charge on current assets, second pari-passu charge on factory land & building, hypothecation of fixed assets, personal guarantees, corporate guarantee."
+   },
+   {
+    "lender_or_type": "State Bank of India (Working Capital Loan for Subsidiary N S Engineering Projects Pvt Ltd)",
+    "amount_cr": 0,
+    "note": "Secured by first charge on current assets, plant & machinery, personal guarantees, corporate guarantees."
+   },
+   {
+    "lender_or_type": "Loans from Body Corporates (Unsecured)",
+    "amount_cr": 0.5806,
+    "note": ""
+   },
+   {
+    "lender_or_type": "1% Non-Convertible Redeemable Preference Shares (Redeemable after 10 years)",
+    "amount_cr": 3.4924,
+    "note": ""
    }
   ],
   "related_party": [
@@ -680,19 +807,19 @@
     "amount_cr": null
    },
    {
-    "party": "related party",
+    "party": "related party (unnamed)",
     "nature": "advances for procurement of raw materials and capital assets",
     "amount_cr": null
    },
    {
-    "party": "Subsidiaries",
-    "nature": "Advance in the nature of Loan (including receivables)",
-    "amount_cr": 81.39
+    "party": "M/s Prilika Enterprises Pvt Ltd",
+    "nature": "KMP have Significant influence",
+    "amount_cr": null
    },
    {
-    "party": "Subsidiaries",
-    "nature": "Guarantees",
-    "amount_cr": 49.0
+    "party": "M/s AVB Entech Pvt Ltd",
+    "nature": "KMP have Significant influence",
+    "amount_cr": null
    },
    {
     "party": "M/s N S Engineering Projects Private Ltd",
@@ -726,55 +853,212 @@
    },
    {
     "party": "Mr. Aditya Vikram Birla",
-    "nature": "Managing Director (KMP)",
+    "nature": "Managing Director",
     "amount_cr": 0.9
    },
    {
     "party": "Mrs. Purvi Birla",
-    "nature": "Whole-Time Director (KMP)",
+    "nature": "Whole-Time Director",
     "amount_cr": 0.21
    },
    {
     "party": "Mr. Ashok Barnwal",
-    "nature": "Independent Director (KMP)",
+    "nature": "Independent Director",
     "amount_cr": 0.012
    },
    {
     "party": "Mr. Binod Kumar Khaitan",
-    "nature": "Independent Director (KMP)",
+    "nature": "Independent Director",
     "amount_cr": 0.012
    },
    {
     "party": "Mrs. Venus Kedia",
-    "nature": "Independent Director (KMP)",
+    "nature": "Independent Director",
     "amount_cr": 0.012
    },
    {
     "party": "Mr. Ram Pada Mandal",
-    "nature": "Chief Financial Officer (KMP)",
+    "nature": "Chief Financial Officer",
     "amount_cr": 0.2802
    },
    {
     "party": "Ms. Trupti Upadhyay",
-    "nature": "Company Secretary (KMP)",
+    "nature": "Company Secretary (Cessation w.e.f. 26.12.2025)",
     "amount_cr": 0.053
    },
    {
     "party": "Mrs. Priya Sayani",
-    "nature": "Company Secretary (KMP)",
+    "nature": "Company Secretary (Appointed w.e.f. 01.01.2026)",
     "amount_cr": 0.0193
    },
    {
     "party": "Related parties",
     "nature": "Trade receivables",
     "amount_cr": null
+   },
+   {
+    "party": "Mr. Aditya Vikram Birla",
+    "nature": "Directors' Remuneration",
+    "amount_cr": 1.38
+   },
+   {
+    "party": "Mrs. Purvi Birla",
+    "nature": "Directors' Remuneration",
+    "amount_cr": 0.45
+   },
+   {
+    "party": "Mrs. Suranjana Birla",
+    "nature": "Directors' Remuneration",
+    "amount_cr": 0.08
+   },
+   {
+    "party": "Mr. Ashok Barnwal",
+    "nature": "Directors' Sitting Fees",
+    "amount_cr": 0.015
+   },
+   {
+    "party": "Mr. Binod Kumar Khaitan",
+    "nature": "Directors' Sitting Fees",
+    "amount_cr": 0.012
+   },
+   {
+    "party": "Mrs. Venus Kedia",
+    "nature": "Directors' Sitting Fees",
+    "amount_cr": 0.015
+   },
+   {
+    "party": "Mr. Ram Pada Mandal",
+    "nature": "Salary Paid",
+    "amount_cr": 0.38
+   },
+   {
+    "party": "Ms. Trupti Upadhyay",
+    "nature": "Salary Paid",
+    "amount_cr": 0.053
+   },
+   {
+    "party": "Mrs. Priya Sayani",
+    "nature": "Salary Paid",
+    "amount_cr": 0.032
+   },
+   {
+    "party": "M/s Prilika Enterprises Pvt Ltd",
+    "nature": "Purchases",
+    "amount_cr": 3.4401
+   },
+   {
+    "party": "M/s Raft Motors Ltd",
+    "nature": "Purchases",
+    "amount_cr": 0
+   },
+   {
+    "party": "M/s Prilika Enterprises Pvt Ltd",
+    "nature": "Sales",
+    "amount_cr": 1.1554
+   },
+   {
+    "party": "M/s AVB Entech Pvt Ltd",
+    "nature": "Sales",
+    "amount_cr": 0.5777
+   },
+   {
+    "party": "M/s Raft Motors Ltd",
+    "nature": "Sales",
+    "amount_cr": 0.6398
+   },
+   {
+    "party": "M/s Asansol Steel Castings Pvt Ltd",
+    "nature": "Sales",
+    "amount_cr": 0
+   },
+   {
+    "party": "M/s Prilika Enterprises Pvt Ltd",
+    "nature": "Rent Paid",
+    "amount_cr": 2.369
+   },
+   {
+    "party": "M/s Prilika Enterprises Pvt Ltd",
+    "nature": "Job Work Charges (Paid)",
+    "amount_cr": 2.6661
+   },
+   {
+    "party": "M/s Raft Motors Ltd",
+    "nature": "Job Work Charges (Received)",
+    "amount_cr": 2.4742
+   },
+   {
+    "party": "M/s Prilika Enterprises Pvt Ltd",
+    "nature": "Rent Received",
+    "amount_cr": 0.096
+   },
+   {
+    "party": "M/s Raft Motors Ltd",
+    "nature": "Rent Received",
+    "amount_cr": 0.275
+   },
+   {
+    "party": "M/s Cosmic EV Limited",
+    "nature": "Rent Received",
+    "amount_cr": 0.252
+   },
+   {
+    "party": "M/s Prilika Enterprises Pvt Ltd",
+    "nature": "Payment Under BTA",
+    "amount_cr": 0
+   },
+   {
+    "party": "M/s Prilika Enterprises Pvt Ltd",
+    "nature": "Security Deposits",
+    "amount_cr": 0.12
    }
   ],
   "contingent_liabilities": [
    {
-    "nature": "Claim of Rs 1,033.34 lakhs by M/s. Cosmic Ferro Alloys Limited under Business Transfer Agreement dated 19 January 2022 - arbitration proceedings pending",
+    "nature": "Claim of Rs 1,033.34 lakhs by Cosmic Ferro Alloys Limited under Business Transfer Agreement dated 19 January 2022, under arbitration",
     "amount_cr": 10.3334
+   },
+   {
+    "nature": "Bank Guarantee Issued by State Bank of India on behalf of the company in favour of WBSEDCL for Rs.21.45 Lakhs for Security deposit for connection of power at Singur Unit (Pledged margin of Rs.5.36 Lakhs)",
+    "amount_cr": 0.2145
+   },
+   {
+    "nature": "Arbitration pertaining to business transfer Agreement dated January 19,2022 involving contingent liability amounting to Rs.1033.34 lakhs",
+    "amount_cr": 10.3334
+   },
+   {
+    "nature": "Corporate guarantee to banks in respect of credit facilities granted to subsidiary company N S Engineering Projects Private Ltd",
+    "amount_cr": 49.0
+   },
+   {
+    "nature": "Bank Guarantee Issued by State Bank of India on behalf of the company in favour of WBSEDCL for Security deposit for connection of power at Singur Unit (Pledged margin of Rs.5.36 Lakhs)",
+    "amount_cr": 0.2145
+   },
+   {
+    "nature": "Arbitration pertaining to Business Transfer Agreement dated January 19, 2022",
+    "amount_cr": 10.3334
+   },
+   {
+    "nature": "Corporate guarantee in respect of credit facilities granted to subsidiary M/S N S Engineering Projects Private Ltd",
+    "amount_cr": 49
+   },
+   {
+    "nature": "Bank Guarantee issued by SBI on behalf of the company in favour of WBEDCL for Security Deposit for connection of Power (100% margin in form of FDR)",
+    "amount_cr": 0.0038
    }
+  ],
+  "litigation": [
+   "Arbitration proceedings with Cosmic Ferro Alloys Limited over claim of Rs 1,033.34 lakhs under BTA dated 19/01/2022",
+   "Legal proceedings regarding resolution plan for Amzen Transportation Industries Private Limited under CIRP, including NCLT and NCLAT orders, currently before Supreme Court",
+   "The Company has disclosed the impact of pending litigations on its financial position in its Standalone Financial Statements \u2013 Refer Note 31 to the Standalone Financial Statements.",
+   "Arbitration pertaining to business transfer Agreement dated January 19,2022 involving contingent liability amounting to Rs.1033.34 lakhs, appointed Ex-Supreme Court Judge as Sole Arbitrator by Hon'ble High Court at Calcutta (Division Bench) dated 30th August 2003, matter pending for adjudication",
+   "Legal disputes in regards to the eligibility for participation in the CIRP by the promoter of Cosmic Crf Ltd u/s 29A of The Insolvency and Bankruptcy Code (IBC), 2016 for which the company has to move to The Hon'ble NCLAT, New Delhi and the Hon'ble Supreme Court of India. On 14th May 2026, the Hon'ble Supreme Court of India has pronounced the verdict in favour of the company to be eligible to participate in the CIRP of the Corporate Debtor M/s Amzen Transportation Industries Pvt Ltd and set aside the impunged orders passed by the Hon'ble NCLAT.",
+   "The Consolidated Financial Statements disclose the impact of pending litigations on the consolidated financial position of the Group. Refer Note 31 to the Consolidated Financial Statements.",
+   "Acquisition of M/s Amzen Transportation Industries Pvt Ltd under CIRP",
+   "Acquisition of unit from M/s Prilika Enterprises Pvt Ltd under Business Transfer Agreement",
+   "Participation for acquisition of new units through CIRP via Sagacious Capital Private Limited",
+   "Takeover of M/S N S Engineering Projects Pvt Ltd through CIRP",
+   "Pursuant to an order by Hon'ble High Court at Calcutta (Division Bench) dated 30th August, 2003 an Ex-Supreme Court Judge has been appointed as the Sole Arbitrator to adjudicate the issues and difference between the parties pertaining to the Business Transfer Agreement dated January 19, 2022 involving the contingent liability amounting to Rs.1033.34 lakhs. The instant matter is pending for adjudication.",
+   "Legal disputes in regards to the eligibility for participation in the CIRP by the promoter of Cosmic CRF Ltd u/s 29A of The Insolvency and Bankruptcy Code (IBC), 2016 for which the company has to move to The Hon'ble NCLAT, New Delhi and the Hon'ble Supreme Court of India."
   ],
   "dividend_per_share": 0
  }

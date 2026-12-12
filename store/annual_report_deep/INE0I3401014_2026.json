@@ -6,7 +6,8 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 771845,
  "chunks": 20,
- "chunks_ok": 18,
+ "chunks_ok": 19,
+ "reread": 1,
  "facts": {
   "business": {
    "description": "Dhampur Bio Organics Limited is an integrated circular agro-business company with a crushing capacity of 29,500 TCD, converting sugarcane into refined sugar, co-generated power, and spirits across three manufacturing plants in Uttar Pradesh.",
@@ -14,47 +15,42 @@
     {
      "name": "Sugar (raw, LQW, refined and pharma-grade)",
      "share_of_revenue_pct": 54.53,
-     "note": "Segment revenue \u20b91,843.22 crore; 69.84% traditional bulk sugar, 17.10% institutional sales, 13.07% consumer packaged sugar"
+     "note": "Segment revenue \u20b91,843.22 crore, EBIT \u20b9131.29 crore"
     },
     {
      "name": "Bio-fuels and spirits (ethanol from molasses and grain)",
      "share_of_revenue_pct": 11.44,
-     "note": "Ethanol revenue share; production 68.09 million bulk litres, sales 52.67 million bulk litres"
+     "note": "Segment revenue \u20b9400.63 crore, production 68.09 million bulk litres"
     },
     {
      "name": "Country liquor (IMIL)",
      "share_of_revenue_pct": 34.03,
-     "note": "Country liquor revenue \u20b91,136.41 crore; sales 44.13 lakh cases"
+     "note": "Segment revenue \u20b91,136.41 crore, sales 44.13 lakh cases"
     },
     {
      "name": "Renewable power / co-generation (from bagasse)",
      "share_of_revenue_pct": null,
-     "note": "95.5 MW capacity; 23.84 crore units generated, 9.06 crore units sold to UPPCL"
-    },
-    {
-     "name": "Carbon dioxide (CO2)",
-     "share_of_revenue_pct": null,
-     "note": "80 TPD recovery capacity at Asmoli"
+     "note": "95.5 MW capacity, 23.84 crore units generated, 9.06 crore units sold to UPPCL"
     },
     {
      "name": "Sugar (refined, sulphitation, raw sugar and renewable energy)",
      "share_of_revenue_pct": 54,
-     "note": "Sugar contributed 54% to total revenue in FY 2025-26"
+     "note": "Sugar contributed 54% to total revenue in FY 2025-26, marginally lower than 58% in FY 2024-25"
     },
     {
      "name": "Ethanol",
      "share_of_revenue_pct": null,
-     "note": "Produced using syrup, B heavy and C heavy molasses and grain (maize/rice) as feedstock"
+     "note": "Ethanol production during FY 2025-26 stood at 680.9 Lakh bulk litres; ethanol sales aggregated to 581.8 Lakh bulk litre at an average realisation of Rs 59.3 per bulk litre"
     },
     {
      "name": "Country liquor",
      "share_of_revenue_pct": null,
-     "note": "Sales of 44.13 Lakh cases in FY 2025-26"
+     "note": "Country liquor sales during the year were 44.13 Lakh cases against 37.64 Lakh cases in last fiscal year"
     },
     {
      "name": "Power (co-generation)",
      "share_of_revenue_pct": null,
-     "note": "Energy sales of 9.06 Crore units in FY 2025-26"
+     "note": "Energy sales were 9.06 Crore units; co-generation power output amounted to 23.84 Crore units; average tariff realised Rs 4.43 per unit"
     },
     {
      "name": "Sugar",
@@ -69,27 +65,27 @@
     {
      "name": "Biofuels",
      "share_of_revenue_pct": 10.65,
-     "note": "NIC Code 1101; includes SDS, ENA, Ethanol, sanitizer"
+     "note": "NIC Code 1101"
     },
     {
      "name": "Renewable Energy",
      "share_of_revenue_pct": 1.32,
-     "note": "NIC Code 3510; co-generation and sale of power"
+     "note": "NIC Code 3510"
     },
     {
-     "name": "Alcohol",
+     "name": "Alcohol/Ethanol",
      "share_of_revenue_pct": null,
-     "note": ""
+     "note": "Produced in distillery division using molasses"
     },
     {
      "name": "Molasses",
      "share_of_revenue_pct": null,
-     "note": "By-product valued at net realizable value"
+     "note": "by-product"
     },
     {
      "name": "Bagasse",
      "share_of_revenue_pct": null,
-     "note": "By-product valued at net realizable value"
+     "note": "by-product"
     },
     {
      "name": "Bio fuels & spirits",
@@ -102,14 +98,14 @@
      "note": ""
     },
     {
-     "name": "'C' Heavy molasses",
-     "share_of_revenue_pct": null,
-     "note": "Referenced in valuation of 'B' Heavy molasses by-product"
-    },
-    {
      "name": "'B' Heavy molasses",
      "share_of_revenue_pct": null,
      "note": "By-product measured at derived value based on yield/recovery of ethanol reckoned with respect to NRV of 'C' Heavy molasses/Ethanol"
+    },
+    {
+     "name": "'C' Heavy molasses",
+     "share_of_revenue_pct": null,
+     "note": "Referenced in valuation of 'B' Heavy molasses"
     },
     {
      "name": "Bio Fuels",
@@ -122,49 +118,63 @@
      "note": "Manufactured goods revenue Rs 4.48 crore in FY2026"
     },
     {
+     "name": "Traded Goods (Sugar, Ethanol, etc.)",
+     "share_of_revenue_pct": null,
+     "note": "Traded goods revenue Rs 36.03 crore in FY2026"
+    },
+    {
+     "name": "Sugar and byproducts",
+     "share_of_revenue_pct": null,
+     "note": "Includes co-generation and sale of power"
+    },
+    {
+     "name": "SDS, ENA, Ethanol, sanitizer",
+     "share_of_revenue_pct": null,
+     "note": "Bio Fuels & Spirits segment"
+    },
+    {
+     "name": "Alcohol",
+     "share_of_revenue_pct": null,
+     "note": "Product; hypothecated for working capital"
+    },
+    {
      "name": "Sugar syrup",
      "share_of_revenue_pct": null,
-     "note": "Intermediate product measured at derived value based on yield/recovery of ethanol reckoned with respect to NRV of 'C' Heavy molasses/Ethanol"
+     "note": "Intermediate product"
     },
     {
-     "name": "By-products",
+     "name": "Bio Fuels (Ethanol, SDS, ENA, sanitizer)",
      "share_of_revenue_pct": null,
-     "note": "Included in finished goods inventory"
-    },
-    {
-     "name": "ENA, SDS",
-     "share_of_revenue_pct": null,
-     "note": "Other products in Bio Fuels & Spirits segment"
+     "note": "Sold under contracts with OMCs and institutional buyers"
     }
    ],
    "customers": [
-    "Institutional and industrial customers",
-    "Oil Marketing Companies (OMCs) for ethanol",
-    "Uttar Pradesh Power Corporation Limited (UPPCL) for power",
-    "Consumer packaged sugar buyers",
-    "Country liquor consumers",
+    "Institutional and OMC customers for ethanol",
+    "Industrial and consumer segments for sugar",
+    "Oil marketing companies for ethanol supply",
     "Oil Marketing Companies (OMCs)",
     "Institutional clients",
-    "State grid (for power)",
     "Farming communities",
-    "UPPCL",
+    "State grid (for power supply)",
+    "UPPCL (Uttar Pradesh Power Corporation Limited)",
     "Branded Consumers \u2013 Reached through an extensive network of dealers and distributors",
     "Sugar Agents \u2013 Responsible for managing bulk sales of manufactured sugar in the open market",
     "Institutional Buyers \u2013 Comprising FMCG companies, pharmaceutical firms, and other large-scale consumers",
     "Public and Private Oil Marketing Companies (OMCs) for ethanol",
-    "Institutional buyers for other biofuels & spirits products",
+    "Other institutional buyers for biofuels & spirits products",
     "Dealers/distributors (1,907 in FY2025-26)",
-    "Farmers (value chain partners)",
-    "Local farmers for sugarcane procurement",
-    "Consumers for sugar and alcohol products",
+    "Farmers (sugarcane suppliers)",
+    "Consumers (sugar packaging includes website for product info)",
+    "Industrial buyers (alcohol/ethanol)",
+    "Power grid (co-generation)",
     "State Electricity Board",
-    "Wholesale/institutional buyers/merchant exporters for sugar",
-    "Institutional buyers for other bio-fuel products",
-    "CL2 Licence holders in Uttar Pradesh for country liquor",
     "Wholesale/institutional buyers/merchant exporters",
     "Public and Private Oil Marketing Companies (OMCs)",
+    "CL2 Licence holders in Uttar Pradesh",
+    "Institutional buyers of sugar",
+    "Country Liquor buyers",
+    "Domestic non-institutional buyers (mostly advance payments)",
     "Institutional buyers",
-    "CL2 Licence holders within Uttar Pradesh",
     "Distribution companies (for power)"
    ],
    "geographies": [
@@ -177,11 +187,11 @@
      "share_pct": null
     },
     {
-     "name": "Singapore",
+     "name": "Singapore (Subsidiary - Dhampur International Pte Ltd)",
      "share_pct": null
     },
     {
-     "name": "United Arab Emirates",
+     "name": "Dubai, UAE (Subsidiary - DBOL International Food and Beverages Trading FZE)",
      "share_pct": null
     },
     {
@@ -197,45 +207,57 @@
      "share_pct": 100
     },
     {
-     "name": "India (Domestic)",
+     "name": "Domestic (India)",
      "share_pct": null
     },
     {
-     "name": "Export (via merchant exporters for sugar)",
+     "name": "Export (merchant exporters)",
      "share_pct": null
     },
     {
-     "name": "India (primarily within the country)",
+     "name": "Outside India",
+     "share_pct": null
+    },
+    {
+     "name": "Singapore",
+     "share_pct": null
+    },
+    {
+     "name": "India (primarily domestic)",
      "share_pct": null
     }
    ],
    "plants": [
     {
-     "location": "Asmoli, District Sambhal, Uttar Pradesh",
-     "capacity": "Sugarcane crushing 12,500 TCD; Sugar refinery 1,100 TPD; Pharma grade sugar 700 TPD; Bio-fuels & spirits 312,500 LPD on B-Heavy molasses; Country liquor 8.0 million cases/year; Renewable energy 43.5 MW; CO2 80 TPD"
+     "location": "Asmoli plant, District Sambhal, Uttar Pradesh",
+     "capacity": "Sugarcane crushing 12,500 TCD, Sugar refinery 1,100 TPD, Pharma grade sugar 700 TPD, Bio-fuels & spirits 312,500 LPD on B-Heavy molasses, Country liquor 8.0 million cases/year, Renewable energy 43.5 MW, CO2 80 TPD"
     },
     {
-     "location": "Mansurpur, District Muzaffarnagar, Uttar Pradesh",
-     "capacity": "Sugarcane crushing 8,000 TCD; Sugar refinery 900 TPD; Renewable energy 33 MW"
+     "location": "Mansurpur plant, District Muzaffarnagar, Uttar Pradesh",
+     "capacity": "Sugarcane crushing 8,000 TPD, Sugar refinery 900 TPD, Renewable energy 33 MW"
     },
     {
-     "location": "Meerganj, District Bareilly, Uttar Pradesh",
-     "capacity": "Sugarcane crushing 9,000 TCD; LQW sugar 800 TPD; Renewable energy 19 MW"
+     "location": "Meerganj plant, District Bareilly, Uttar Pradesh",
+     "capacity": "Sugarcane crushing 9,000 TCD, LQW sugar 800 TPD, Renewable energy 19 MW"
     },
     {
      "location": "Asmoli, Uttar Pradesh",
-     "capacity": "Sugarcane crushing capacity part of 29,500 TCD aggregate; Distillery capacity 312.5 KLPD (includes 100 KLPD dual feed molasses and grain based distillery)"
+     "capacity": "Cane crushing capacity part of aggregate 29,500 TCD; Distillery capacity 100 KLPD converted to dual feed (molasses and grain); Bonsucro certified"
     },
     {
      "location": "Mansurpur, Uttar Pradesh",
-     "capacity": "Sugarcane crushing capacity part of 29,500 TCD aggregate"
+     "capacity": "Cane crushing capacity part of aggregate 29,500 TCD"
     },
     {
      "location": "Meerganj, Uttar Pradesh",
-     "capacity": "Sugarcane crushing capacity part of 29,500 TCD aggregate"
+     "capacity": "Cane crushing capacity part of aggregate 29,500 TCD"
     },
     {
-     "location": "Meerganj",
+     "location": "Meerganj unit",
+     "capacity": ""
+    },
+    {
+     "location": "Asmoli, Sambhal, Moradabad, Uttar Pradesh",
      "capacity": ""
     },
     {
@@ -243,24 +265,28 @@
      "capacity": ""
     },
     {
+     "location": "Meerganj",
+     "capacity": "Not specified"
+    },
+    {
      "location": "Asmoli",
-     "capacity": ""
+     "capacity": "Not specified"
     },
     {
      "location": "Mansurpur",
-     "capacity": ""
+     "capacity": "Not specified"
     },
     {
      "location": "Asmoli, Dist. Sambhal (U.P.)",
-     "capacity": "Sugar, Renewable Energy and Bio Fuels & Spirits"
+     "capacity": ""
     },
     {
      "location": "Mansurpur, Dist. Muzaffarnagar (U.P.)",
-     "capacity": "Sugar and Renewable Energy"
+     "capacity": ""
     },
     {
      "location": "Meerganj, Dist. Bareilly (U.P.)",
-     "capacity": "Sugar and Renewable Energy"
+     "capacity": ""
     },
     {
      "location": "Asmoli, District Sambhal, Uttar Pradesh",
@@ -300,7 +326,7 @@
     },
     {
      "location": "Tehsil Meerganj, District Bareilly, Uttar Pradesh",
-     "capacity": "Not specified"
+     "capacity": "Leasehold land of 2.53 hectare; plant & machinery gross block Rs 1,423.70 crore as at March 31, 2026"
     },
     {
      "location": "Asmoli, District Sambhal (UP)",
@@ -321,153 +347,146 @@
     "B-heavy molasses",
     "C-heavy molasses",
     "Grain (maize/rice)",
-    "Bagasse",
+    "Bagasse (for cogeneration)",
     "Molasses",
     "Sugarcane (100% sourced directly from local farmers)",
-    "Raw material",
-    "Process chemicals",
-    "Stores",
-    "Packing material",
+    "Sugarcane (100% directly sourced from local farmers)",
+    "Bagasse (by-product used as fuel)",
+    "Molasses (by-product used for alcohol production)",
+    "raw material",
+    "process chemicals",
+    "stores",
+    "packing material",
     "Sugar Cane",
     "Grain",
-    "Maize"
+    "Maize",
+    "cereals (rice, wheat, barley, corn & sorghum)",
+    "sugar beet",
+    "Sugarcane (implied)"
    ],
    "value_chain_position": "manufacturer",
    "end_markets": [
-    "Sugar (industrial, institutional, consumer)",
+    "Sugar (industrial, consumer, pharma)",
+    "Ethanol (fuel blending)",
+    "Country liquor (potable alcohol)",
+    "Renewable power (grid)",
+    "Sugar domestic market",
     "Ethanol blending programme (OMCs)",
-    "Power (UPPCL)",
-    "Country liquor (IMIL)",
-    "Pharmaceutical grade sugar",
-    "Carbon dioxide",
-    "Sugar domestic consumption",
-    "Ethanol blending programme (E20)",
-    "Country liquor",
-    "Power grid",
-    "Pharma grade sugar",
-    "Sugar",
-    "Power",
-    "Ethanol",
-    "FMCG",
-    "Pharmaceutical",
-    "Oil Marketing Companies",
-    "General consumers",
+    "Country liquor market",
+    "Power grid (state)",
     "Sugar market",
-    "Consumers",
-    "Alcohol market",
-    "Power market",
-    "Renewable energy",
-    "Bio Fuels & Spirits",
-    "Sugar industry",
-    "Ethanol/Bio-fuels (OMCs)",
-    "Power distribution companies",
-    "Country liquor market in Uttar Pradesh"
+    "Power distribution (UPPCL)",
+    "Ethanol/Biofuels",
+    "Country liquor",
+    "Sugar",
+    "Biofuels & Spirits",
+    "Renewable Energy",
+    "Dealers/distributors network",
+    "Food & Beverage (sugar)",
+    "Alcohol/Biofuel (ethanol)",
+    "Power/Energy",
+    "Power",
+    "Alcohol/Country Liquor market",
+    "Industrial/institutional buyers",
+    "Ethanol market",
+    "Domestic sugar market",
+    "Power distribution",
+    "Bio-organics",
+    "Ethanol/biofuels market",
+    "Country liquor market (Uttar Pradesh)"
    ],
    "brands_or_certifications": [
-    "ISO 9001:2015 (Asmoli, Mansurpur)",
+    "ISO 9001:2015 (Asmoli and Mansurpur)",
     "ISO 14001:2015 (Mansurpur)",
-    "FSSC 22000 (Asmoli, Mansurpur)",
+    "FSSC 22000 (Asmoli and Mansurpur)",
     "Drug formulation approval (Asmoli)",
-    "Supplier guiding principles \u2013 Green category recognition (Mansurpur, Asmoli)",
-    "Bonsucro Certification V6.0 & Production Standard for Smallholder Farmers V1.01 (Asmoli)",
-    "Bonsucro Production Standard V5.2 & Mass Balance Chain of Custody Standard V5.1 (Asmoli)",
+    "Supplier guiding principles \u2013 Green category recognition (Mansurpur and Asmoli)",
+    "Bonsucro Certification - Asmoli (V6.0, Smallholder Farmers V1.01, Mass Balance Chain of Custody V5.1)",
+    "Bonsucro Certification - Mansurpur (V5.2)",
     "Bonsucro certification at Asmoli unit",
-    "Food Safety and Standards Authority of India (FSSAI) approvals",
-    "Krishak Mitra platform",
-    "Cane Development App",
+    "FSSAI approvals for pharma grade sugar",
+    "Zero Liquid Discharge systems",
     "ISO 9000",
     "ISO 14000",
     "ISO 45001",
-    "UN Global Compact",
-    "ILO standards",
-    "UN SDGs",
-    "GRI standards",
+    "UN Global Compact (UNGC) principles",
+    "International Labour Organization (ILO) standards",
+    "United Nations Sustainable Development Goals (SDGs)",
+    "Global Reporting Initiative (GRI) standards",
     "ISO 45001:2018 (OHSMS)",
     "Registered as Brand Owner under Plastic Waste Management Rules with CPCB",
+    "Dhampure (sugar brand)",
     "ISO 22000",
     "ISO 9001",
     "ISO 14001",
-    "Supplier Guiding Principle (SGP) audit"
+    "EPR compliance for plastic waste (Karma Ecotech Limited)"
    ]
   },
   "outlook": [
    {
-    "statement": "The sugar Balance Sheet of India should ensure stable realisations. El-Nino could be the key factor that could result in policy level interventions. The increase in volumes of Spirits business should result in better capacity utilization and improved profitability. Gradual liquidation of inventory is expected to enhance margins and enable financial performance to better reflect current operating conditions. Early indications of improved recovery, continued growth in ethanol volumes, and scaling of country liquor and other value-added businesses provide grounds for cautious optimism.",
+    "statement": "The sugar Balance Sheet of India should ensure stable realisations. El-Nino could be the key factor that could result in policy level interventions. The increase in volumes of Spirits business should result in better capacity utilization and improved profitability. Early indications of improved recovery, continued growth in ethanol volumes, and scaling of country liquor and other value-added businesses provide grounds for cautious optimism.",
     "period": "FY 2026-27"
    },
    {
-    "statement": "Near-term capital allocation will remain measured, with limited incremental capex and a focus on efficiency-led investments, ensuring resilience in a policy-driven sector. The proposed Meerganj divestment will further strengthen capital management.",
+    "statement": "Near-term capital allocation will remain measured, with limited incremental capex and a focus on efficiency-led investments, ensuring resilience in a policy-driven sector. The proposed Meerganj divestment will further strengthen this position.",
     "period": "Near-term"
    },
    {
-    "statement": "The Company will continue to focus on cane development and premiumisation, along with a conservative approach towards any major capex. It intends to further encourage scientific farming practices, technology adoption and capability development within its field teams to support sustainable cane availability.",
-    "period": "Ongoing"
-   },
-   {
-    "statement": "Dhampur Bio Organics Limited will continue to prioritise operational efficiency and cost optimisation across its operations. A key focus area remains strengthening the sugarcane development programme through the introduction of high yielding varieties within its command areas to enhance productivity and recovery. Another focus area is premiumization and development of institutional clients to achieve positive growth in both volumes and margins.",
-    "period": "FY 2026-27"
-   },
-   {
-    "statement": "The Company will sustain its contribution to renewable energy by supplying surplus power to the state grid through its cogeneration facilities, reinforcing its commitment to sustainability and sound environmental governance. In parallel, it will optimise the utilisation of resources and by products by marketing surplus bagasse in the open market, thereby unlocking additional value while supporting a more efficient and sustainable operating model.",
-    "period": "FY 2026-27"
+    "statement": "Dhampur Bio Organics Limited will continue to prioritise operational efficiency and cost optimisation across its operations. A key focus area remains strengthening the sugarcane development programme through the introduction of high yielding varieties within its command areas to enhance productivity and recovery. Another focus area is premiumization and development of institutional clients to achieve positive growth in both volumes and margins. The Company will sustain its contribution to renewable energy by supplying surplus power to the state grid through its cogeneration facilities. In parallel, it will optimise the utilisation of resources and by products by marketing surplus bagasse in the open market.",
+    "period": "FY 2026-27 onwards"
    },
    {
     "statement": "Going forward, the Company aims to further optimise its biofuels and spirits operations through a calibrated approach to feedstock selection and product mix. It also plans to evaluate alternative raw materials for ethanol production to broaden its portfolio and enhance capacity utilisation. These measures are intended to strengthen margins while sustaining growth and competitive positioning in the evolving bio energy landscape.",
-    "period": "FY 2026-27"
+    "period": "FY 2026-27 onwards"
    },
    {
     "statement": "Global growth is projected at 3.1% in 2026 and 3.2% in 2027. Global inflation is expected to rise to 4.4% in 2026 before easing to 3.7% in 2027.",
     "period": "2026-2027"
    },
    {
-    "statement": "India is expected to retain its position as the fastest-growing major economy. The World Bank has revised its FY 27 growth estimate upward to approximately 6.6%, reflecting resilient domestic momentum even as growth moderates from the previous year.",
-    "period": "FY 2026-27"
+    "statement": "The World Bank has revised its FY 27 growth estimate upward to approximately 6.6%, reflecting resilient domestic momentum even as growth moderates from the previous year. India is expected to retain its position as the fastest-growing major economy.",
+    "period": "FY 2027"
    },
    {
-    "statement": "The outlook for the Indian sugar sector remains closely tied to domestic supply dynamics, ethanol diversion and government policy interventions. The Government of India banned sugar exports with immediate effect until September 30, or until further orders, citing domestic supply considerations.",
-    "period": "SS 2025-26"
+    "statement": "The outlook for the Indian sugar sector remains closely tied to domestic supply dynamics, ethanol diversion and government policy interventions. Government of India banned sugar exports with immediate effect until September 30, or until further orders. ISMA expected India's gross sugar production at 31 Million Tonnes for the season ending September 30, 2026 revised downward from its earlier estimate of 32.4 Million Tonnes.",
+    "period": "Sugar Season 2025-26 and 2026-27"
    },
    {
     "statement": "Aligned with our vision of being a sustainability-driven organization, we are integrating ESG principles into our core strategy, governance framework, and operational practices. As we define our sustainability vision and establish measurable goals, we continue to make significant progress on key ESG initiatives. These include targeted measures to reduce emissions, strengthen waste management practices, improve resource efficiency, and implement Zero Liquid Discharge (ZLD) systems across our facilities. On the social front, we are furthering our commitment to employee well-being through talent development programs, human rights risk assessments, and enhanced compliance mechanisms. We also remain committed to community development initiatives that promote inclusive growth and create shared value for all stakeholders.",
-    "period": "FY 2025-26 and forward"
+    "period": "FY 2025-26 and going forward"
    },
    {
     "statement": "The Company remains committed to upholding human rights across the organisation and adheres to applicable laws and internal policies that promote ethical and responsible business practices.",
-    "period": "FY 2025-26"
+    "period": "Ongoing"
    },
    {
-    "statement": "The entity actively promotes sustainable farming practices among its supply chain partners.",
-    "period": "FY 2025-26"
+    "statement": "The entity actively promotes sustainable farming practices among its supply chain partners, particularly in sugarcane cultivation, to reduce environmental footprint.",
+    "period": "Ongoing"
    },
    {
     "statement": "The Company does not expect this amendment to have an impact on its operations or financial statements.",
     "period": "reporting periods beginning on or after April 1, 2026"
    },
    {
-    "statement": "The sale of Meerganj Unit is expected to be completed within 60 days from the date of execution of the BTA which may be extended as per mutual agreement between the Holding Company and the Buyer in accordance with the terms of the BTA.",
-    "period": "within 60 days from April 20, 2026"
+    "statement": "The Company continues to monitor the finalisation of Central/State Rules and clarifications from the Government of India on several aspects of the New Labour Codes and would provide appropriate accounting effects based on such developments and consequent management decisions in this regard.",
+    "period": "Ongoing"
    }
   ],
   "capex_plans": [
    {
-    "item": "Limited incremental capex; focus on efficiency-led investments",
+    "item": "Limited incremental capex, focus on efficiency-led investments",
     "amount_cr": null,
     "timeline": "Near-term"
    },
    {
-    "item": "Proposed divestment of Meerganj unit",
-    "amount_cr": null,
-    "timeline": "Business transfer agreement entered on April 20, 2026"
-   },
-   {
     "item": "Incorporation of wholly owned subsidiary in Dubai (DBOL International Food and Beverages Trading FZE)",
     "amount_cr": null,
-    "timeline": "Incorporated on May 12, 2026"
+    "timeline": "Incorporated May 12, 2026"
    },
    {
-    "item": "Acquisition of up to 100% equity stake in Sonitron Chemicals Private Limited",
+    "item": "Acquisition of up to 100% equity stake in Sonitron Chemicals Private Limited (proposed to be renamed DBION Private Limited)",
     "amount_cr": null,
-    "timeline": "Approved on May 30, 2026"
+    "timeline": "Approved May 30, 2026, subject to formalities and approvals"
    },
    {
     "item": "Energy conservation equipment",
@@ -480,33 +499,36 @@
     "timeline": "FY 2025-26"
    },
    {
-    "item": "Property, Plant and Equipment additions",
+    "item": "Plant and equipment/Civil Work-in-progress",
     "amount_cr": 115.7,
     "timeline": "FY 2025-26"
    },
    {
-    "item": "Capital Work-in-progress additions",
-    "amount_cr": 31.35,
-    "timeline": "FY 2025-26"
-   },
-   {
-    "item": "Estimated amount of contracts remaining to be executed on capital account and not provided for",
+    "item": "Capital commitments",
     "amount_cr": 20.23,
     "timeline": "As at March 31, 2026"
    },
    {
-    "item": "Property, Plant and Equipment additions",
+    "item": "Plant and equipment / Civil work-in-progress",
     "amount_cr": 115.73,
-    "timeline": "FY 2025-26"
+    "timeline": "FY 2025-26 (additions during the year)"
+   },
+   {
+    "item": "Capital work-in-progress closing balance",
+    "amount_cr": 0.98,
+    "timeline": "As at March 31, 2026"
+   },
+   {
+    "item": "Estimated amount of contracts remaining to be executed on capital account",
+    "amount_cr": 20.23,
+    "timeline": "As at March 31, 2026"
    }
   ],
   "risks": [
+   "El-Nino could result in policy level interventions",
    "Policy-driven sector risks",
-   "El-Nino impact leading to policy interventions",
    "Cane price increases without commensurate sugar price increases",
-   "Lower-than-expected cane yields",
-   "Inventory carry-forward impacting profitability",
-   "Dependence on single commodity (sugar) cycles",
+   "Lower-than-expected yields affecting sugar production",
    "Demand risk: Oversupply",
    "Raw material risk: Raw material shortages",
    "Climate risk: Unpredictable weather and pest issues",
@@ -516,48 +538,58 @@
    "Operational risk: Inefficient operations",
    "IT risk: Data theft and technology obsolescence",
    "Financial risk: Capital intensive operations and leverage",
-   "No risks which, in the opinion of the Board, threaten the very existence of the Company",
+   "Forward-looking statements based on published/unpublished reports whose accuracy, completeness, and reliability cannot be guaranteed",
    "IT & Cybersecurity Risk: Cybersecurity is crucial to prevent any data breach, operational disruptions, data loss, legal liabilities, and reputational damage.",
    "Compliance Risk Management: Non compliance of regulations could result in legal consequences, reputational damage and shareholder value erosion.",
    "Human Rights & Labor Standards Risk: Upholding labour rights is essential to ensure regulatory compliance and maintain the Company's social licence to operate.",
    "Health & Safety Risk: Workplace incidents and unsafe conditions may lead to injuries, operational disruptions, and legal liabilities.",
    "Water Risk: Water scarcity and limited availability may adversely affect business operations.",
-   "Human rights violations (child labour, forced labour, wage practices, sexual harassment, discrimination)",
-   "Environmental non-compliance",
-   "Cybersecurity breaches",
-   "Data privacy violations",
-   "Product recalls",
-   "Regulatory actions on safety of products/services",
+   "Human rights violations (child labour, forced labour, discrimination, sexual harassment, wage practices)",
+   "Environmental non-compliance (Water Act, Air Act, Environment Protection Act)",
+   "Cybersecurity and data privacy breaches",
+   "Water stress in operational areas",
+   "Adverse environmental impact from value chain (sugarcane cultivation)",
+   "Regulatory penalties on product safety",
    "Sugar price risk",
    "Commodity price risk",
    "Foreign exchange risk",
    "Government regulation on sugar sale and export",
-   "Minimum Sale Price (MSP) dependency",
-   "Ethanol price fixation by Central Government",
-   "Power purchase agreement price fixation every five years",
+   "Minimum Sale Price (MSP) for sugar",
+   "Ethanol prices fixed by Central Government",
+   "Power sale price fixed every five years under PPAs",
    "Impairment of trade receivables due to delinquency risks from adverse changes in business, financial or economic conditions",
    "Uncertainty in net realisable value of inventory, especially items not actively traded",
    "Judgement in lease term assessment and discount rates under Ind AS 116",
-   "Taxation judgements including current and deferred taxes, MAT credit utilization",
-   "Provisions and contingent liabilities subject to change based on actual occurrence",
-   "Fair value measurement of financial instruments using unobservable inputs (Level 3)",
+   "Taxability of certain income and deductibility of expenses affecting current and deferred taxes",
+   "Provisions and contingent liabilities subject to change based on actual occurrence of events",
    "Income Tax Department search conducted from October 29, 2025 to November 04, 2023 under Section 132; outcome uncertain but no adjustments identified as of date",
-   "Contingent liabilities: GST/Trade Tax/Purchase Tax/Entry Tax demands Rs 6.93 crore, Stamp Duty demands Rs 18.26 crore, NGT demands Rs 15.05 crore, Other demands Rs 2.34 crore",
-   "Legal cases pending before Supreme Court regarding cane price interest waiver and society commission waiver",
-   "Export fees on denatured alcohol disputed (Rs 14.17 crore calculated), interim stay granted by Lucknow Bench of Allahabad High Court",
+   "Contingent liabilities: Income Tax Demand (Rs 1.11 crore in FY2025), GST/Trade Tax/Purchase Tax/Entry Tax demands (Rs 6.93 crore), Stamp Duty demands (Rs 18.26 crore), National Green Tribunal demands (Rs 15.05 crore), Other demands (Rs 2.34 crore)",
+   "Legal cases pending before Supreme Court regarding sugarcane interest waiver and society commission waiver",
+   "Export fees on denatured alcohol contested (Rs 14.17 crore calculated); interim stay granted by Lucknow Bench of Allahabad High Court",
+   "Interest Rate risk: The plan exposes the Company to the risk of fall in interest rates. A fall in interest rates will result in an increase in the ultimate cost of providing the above benefit and will thus result in an increase in the value of the liability.",
+   "Salary escalation risk: The present value of the defined benefit plan is calculated with the assumption of salary increase 0.50% per annum of plan participants in future. Deviation in the rate of increase of salary in future for plan participants from the rate of increase in salary used to determine the present value of obligation will have a bearing on the plan's liability.",
+   "Actual mortality & disability: Deaths & disability cases proving lower or higher than assumed in the valuation can impact the liabilities.",
+   "Credit risk on trade receivables",
+   "Liquidity risk in meeting obligations",
+   "Market risk including interest rate risk, currency risk, regulatory risk, and commodity price risk",
+   "Uncertainty from implementation of New Labour Codes (effective November 21, 2025) pending notification of Rules",
    "Foreign currency risk",
    "Regulatory risk (Central and State Government policies affecting sugar industry and distillery business)",
    "Commodity price risk (sugar industry cyclical nature, higher cane price or production affecting profitability)",
-   "Interest rate risk (exposure to floating interest rate borrowings)",
+   "Interest rate risk (floating rate borrowings exposure)",
    "Price risk (equity securities price risk from investments)",
-   "Credit risk on trade receivables due to material adverse changes in business, financial or economic conditions",
-   "Impairment risk on inventory not actively traded in market",
-   "Lease term and discount rate estimation uncertainty",
-   "Fair value measurement uncertainty for financial instruments due to liquidity risk, credit risk and volatility",
-   "Taxation uncertainty including MAT credit utilization and future taxable profits",
-   "Income Tax Department search under Section 132 conducted from October 29, 2025 to November 04, 2025; outcome uncertain",
+   "Impairment of trade receivables due to material adverse changes in business, financial or economic conditions",
+   "Net realisable value of inventory dependent on market conditions at time of sale",
+   "Fair value measurement of financial instruments involves judgement on liquidity risk, credit risk and volatility",
+   "Lease term and discount rate assessment involves significant judgement",
+   "Taxability of income and deductibility of expenses require significant judgement",
+   "Defined benefit obligations sensitive to actuarial assumptions (discount rate, salary escalation, attrition)",
+   "Provisions and contingent liabilities subject to change on actual occurrence",
+   "Useful life and residual value of PPE sensitive to actual future usage",
+   "Income Tax Department search under Section 132 conducted from October 29, 2025 to November 04, 2025 - outcome uncertain",
    "Disputed demands: Income Tax, GST/Trade Tax/Purchase Tax/Entry Tax, Stamp Duty, National Green Tribunal, Other demands",
-   "Legal cases: Interest waiver on delayed sugarcane payment (Supreme Court), Society commission waiver dispute (Supreme Court), Export fees on denatured alcohol (Allahabad High Court interim stay, amount calculated Rs 14.17 crore)"
+   "Pending legal cases: Sugarcane interest waiver (Supreme Court), Society commission waiver (Supreme Court), Export fees on denatured alcohol (Allahabad High Court stay granted)",
+   "Claims against company not acknowledged as debts (amount not ascertainable)"
   ],
   "borrowings": [
    {
@@ -583,7 +615,7 @@
    {
     "lender_or_type": "Commercial Paper",
     "amount_cr": 49.0668,
-    "note": "ISIN INE0I3414017; 1000 units; Allotment May 15, 2025; Maturity August 12, 2025; Tenure 89 days; Rate 7.80%; Issue Value Rs 49,06,68,000; Redemption Value Rs 50,00,00,000; Credit Rating CARE A2+; IPA ICICI Bank Limited; Investor Punjab National Bank"
+    "note": "ISIN INE0I3414017, 1000 CPs, Allotment Date May 15, 2025, Maturity Date August 12, 2025, Tenure 89 days, Rate of Interest 7.80%, Issue Value Rs 49,06,68,000, Redemption Value Rs 50,00,00,000, Credit Rating CARE A2+, IPA ICICI Bank Limited, Investor Punjab National Bank"
    },
    {
     "lender_or_type": "Banks (Non-current borrowings)",
@@ -606,39 +638,89 @@
     "note": "As at March 31, 2026"
    },
    {
-    "lender_or_type": "Specific borrowings for capitalization",
+    "lender_or_type": "Specific borrowings for capitalisation",
     "amount_cr": 0.93,
-    "note": "Finance costs on specific borrowings capitalized during FY 2025-26 at 8.77% effective interest rate"
+    "note": "Finance costs on specific borrowings capitalized during the year at 8.77% per annum"
    },
    {
-    "lender_or_type": "Rupee Loan From banks (Secured Term Loans, Non-Current)",
+    "lender_or_type": "Secured Term Loans - Rupee Loan From banks (Non-Current)",
     "amount_cr": 206.98,
-    "note": "Net of Ind AS adjustment Rs 0.27 crore; as at March 31, 2026"
+    "note": "Net of Ind AS adjustment Rs 0.27 crore"
    },
    {
-    "lender_or_type": "Working Capital Loans from Banks (Cash credit, Secured, Current)",
+    "lender_or_type": "Working Capital Loans from Banks (Cash credit) - Current",
     "amount_cr": 12.76,
-    "note": "As at March 31, 2026"
+    "note": ""
    },
    {
-    "lender_or_type": "Working Capital Demand Loan (Secured, Current)",
+    "lender_or_type": "Working Capital Demand Loan - Current",
     "amount_cr": 745.32,
-    "note": "As at March 31, 2026"
+    "note": ""
    },
    {
-    "lender_or_type": "Current maturities of long term borrowings (Secured, Current)",
+    "lender_or_type": "Current maturities of long term borrowings",
     "amount_cr": 82.68,
-    "note": "Net of Ind AS adjustment Rs 0.28 crore; as at March 31, 2026"
+    "note": "Net of Ind AS adjustment Rs 0.28 crore"
    },
    {
     "lender_or_type": "Unsecured borrowings from HDFC/ICICI Bank (Credit Card)",
     "amount_cr": 6.71,
-    "note": "As at March 31, 2026"
+    "note": ""
    },
    {
-    "lender_or_type": "Lease Liabilities (Non-Current)",
-    "amount_cr": 2.73,
-    "note": "As at March 31, 2026"
+    "lender_or_type": "Punjab National Bank (PNB) - Term Loan 1",
+    "amount_cr": 8.43,
+    "note": "Sanctioned \u20b984.25 Cr; ROI 9.10%; secured by first pari passu charge on fixed assets and personal guarantee of MD & CEO; current maturity \u20b98.43 Cr; eligible for 50% interest subvention from Central Govt."
+   },
+   {
+    "lender_or_type": "Punjab National Bank (PNB) - Term Loan 2",
+    "amount_cr": 42.32,
+    "note": "Sanctioned \u20b975.00 Cr; ROI 8.60%; current maturity \u20b911.25 Cr, non-current \u20b931.07 Cr; repayment FY27\u2013FY30"
+   },
+   {
+    "lender_or_type": "Punjab National Bank (PNB) - Term Loan 3",
+    "amount_cr": 33.68,
+    "note": "Sanctioned \u20b942.00 Cr; ROI 8.60%; current maturity \u20b910.50 Cr, non-current \u20b923.18 Cr; repayment FY27\u2013FY30"
+   },
+   {
+    "lender_or_type": "Punjab National Bank (PNB) - Term Loan 4",
+    "amount_cr": 36.0,
+    "note": "Sanctioned \u20b940.00 Cr; ROI 8.60%; current maturity \u20b96.00 Cr, non-current \u20b930.00 Cr; repayment FY27\u2013FY31"
+   },
+   {
+    "lender_or_type": "HDFC Bank - Term Loan 1",
+    "amount_cr": 35.0,
+    "note": "Sanctioned \u20b975.00 Cr; ROI 6.77%; current maturity \u20b914.00 Cr, non-current \u20b921.00 Cr; covenants: FACR >1.5, DSCR >1.2, TOL/ANW <1.75, Term Debt/EBITDA <2.5x; repayment FY27\u2013FY29"
+   },
+   {
+    "lender_or_type": "HDFC Bank - Term Loan 2",
+    "amount_cr": 60.0,
+    "note": "Sanctioned \u20b960.00 Cr; ROI 7.95%; current maturity \u20b910.00 Cr, non-current \u20b950.00 Cr; same covenants as above; repayment FY27\u2013FY32"
+   },
+   {
+    "lender_or_type": "ICICI Bank - Term Loan 1",
+    "amount_cr": 50.0,
+    "note": "Sanctioned \u20b950.00 Cr; ROI 8.10%; current maturity \u20b912.00 Cr, non-current \u20b938.00 Cr; covenants: DSCR >1.2, TD/ATNW <1.6x; repayment FY27\u2013FY29"
+   },
+   {
+    "lender_or_type": "ICICI Bank - Term Loan 2",
+    "amount_cr": 24.5,
+    "note": "Sanctioned \u20b975.00 Cr; ROI 8.10%; current maturity \u20b910.50 Cr, non-current \u20b914.00 Cr; covenant: TD/ATNW <1.6x; repayment FY27\u2013FY28"
+   },
+   {
+    "lender_or_type": "Total Long-term Borrowings from Banks (Secured)",
+    "amount_cr": 289.93,
+    "note": "Total outstanding as on March 31, 2026; current maturities \u20b982.68 Cr, non-current \u20b9207.25 Cr"
+   },
+   {
+    "lender_or_type": "Short-term Borrowings (Working Capital)",
+    "amount_cr": null,
+    "note": "From PNB, ICICI, HDFC, Prathma UP Gramin Bank (secured by pledge of sugar stocks, hypothecation of molasses/bagasse/alcohol/stores, second charge on fixed assets, personal guarantee of MD & CEO); District Co-operative Banks (secured by pledge of sugar stocks and personal guarantee of MD & CEO)"
+   },
+   {
+    "lender_or_type": "Total Borrowings (Financial Liabilities at Amortised Cost)",
+    "amount_cr": 1054.17,
+    "note": "As at March 31, 2026 (Note 49)"
    },
    {
     "lender_or_type": "Variable rate borrowings",
@@ -653,7 +735,7 @@
    {
     "lender_or_type": "Total borrowings",
     "amount_cr": 1054.17,
-    "note": "As at March 31, 2026 (Debt as defined in Note 51)"
+    "note": "As at March 31, 2026 (includes current maturities of non-current borrowings)"
    },
    {
     "lender_or_type": "Non-current borrowings from banks",
@@ -676,34 +758,29 @@
     "note": "As at March 31, 2026"
    },
    {
-    "lender_or_type": "Banks",
-    "amount_cr": 992.55,
-    "note": "Inventory (except raw material sugar cane) pledged/hypothecated to banks for securing working capital facilities as at March 31, 2026"
-   },
-   {
-    "lender_or_type": "Specific borrowings",
+    "lender_or_type": "Specific borrowings for capitalisation",
     "amount_cr": 0.93,
-    "note": "Finance costs on specific borrowings capitalized during FY 2025-26 at capitalization rate of 8.77% per annum"
+    "note": "Finance costs capitalised during FY 2025-26 at 8.77% effective interest rate; no borrowing costs capitalised on general borrowings"
    },
    {
     "lender_or_type": "Secured Term Loans - Rupee Loan From banks (Non-Current)",
     "amount_cr": 206.98,
-    "note": "Net of Ind AS Adjustment of Rs 0.27 crore; refer Note 49 for security and repayment terms"
+    "note": "Net of Ind AS adjustment of 0.27 crore"
+   },
+   {
+    "lender_or_type": "Working Capital Loans from Banks (Cash credit) - Current",
+    "amount_cr": 12.76,
+    "note": "Secured"
+   },
+   {
+    "lender_or_type": "Working Capital Demand Loan - Current",
+    "amount_cr": 745.32,
+    "note": "Secured"
    },
    {
     "lender_or_type": "Current maturities of long term borrowings",
     "amount_cr": 82.68,
-    "note": "Net of Ind AS Adjustment of Rs 0.28 crore; refer Note 49 for security and repayment terms"
-   },
-   {
-    "lender_or_type": "Working Capital Loans from Banks (Cash credit)",
-    "amount_cr": 12.76,
-    "note": "Secured, Loan Payable on demands"
-   },
-   {
-    "lender_or_type": "Working Capital Demand Loan",
-    "amount_cr": 745.32,
-    "note": "Secured, Loan Payable on demands"
+    "note": "Net of Ind AS adjustment of 0.28 crore"
    },
    {
     "lender_or_type": "Unsecured borrowings from HDFC/ICICI Bank (Credit Card)",
@@ -711,12 +788,12 @@
     "note": "Unsecured"
    },
    {
-    "lender_or_type": "Lease Liabilities (Non-Current)",
+    "lender_or_type": "Lease Liabilities - Non-Current",
     "amount_cr": 2.73,
     "note": ""
    },
    {
-    "lender_or_type": "Lease Liabilities (Current)",
+    "lender_or_type": "Lease Liabilities - Current",
     "amount_cr": 3.56,
     "note": ""
    },
@@ -728,17 +805,20 @@
   ],
   "auditor": {
    "name": "M/s. Mittal Gupta & Co., Chartered Accountants (ICAI Firm Registration number 001874C)",
-   "opinion": "The Auditor's comments on the Company's account are self-explanatory in nature and do not require any explanation. Further, there is no qualification, reservation, adverse remark or disclaimer given by the Auditors in their reports.",
-   "key_audit_matters": [
-    "Determination of Cost of Production (COP) and Net Realizable Value (NRV) of Finished Goods and By-Products for valuation of inventory"
-   ],
+   "opinion": "Auditor's comments are self-explanatory; no qualification, reservation, adverse remark or disclaimer",
    "qualifications_or_emphasis": [
+    "Delay in submission of secretarial compliance report in pdf format under Regulation 24A of SEBI (LODR) Regulations, 2015 for year ended March 31, 2025 to BSE Limited (BSE), fine of Rs 59,000 (including GST) imposed by BSE, duly paid on July 04, 2025.",
+    "Warning letter from BSE Ltd on July 24, 2025 for delay in filing of disclosure under Regulation 31A(8)(c) of SEBI (LODR) Regulations, 2015.",
+    "Income Tax Department conducted a search at the corporate office and manufacturing units of the Company on October 29, 2025, search operations completed in early hours of November 04, 2025.",
     "Mutation of properties situated at Village- Mohra, District Bijnor, Uttar Pradesh having carrying amount of Rs 0.05 crores are yet to be registered in the name of the company",
     "Lease hold rights of the land admeasuring 2.53 hectare situated at Tehsil, Meerganj Distt. Bareilly, which was acquired on demerger are yet to be renovated in the name of the Company",
     "CARO report qualification in clause 3(i)(c) for holding company",
-    "Based on our audit procedure conducted that are considered reasonable and appropriate in the circumstances, nothing has come to our attention that cause us to believe that the representation under sub-clause (i) and (ii) of Rule 11 (e) as provided under paragraph (2) (h) (iv) (a) & (b) above, contain any material misstatement.",
+    "Based on our audit procedure conducted that are considered reasonable and appropriate in the circumstances, nothing has come to our attention that cause us to believe that the representation under sub-clause (i) and (ii) of Rule 11(e) as provided under paragraph (2)(h)(iv)(a) & (b) above, contain any material misstatement.",
     "The audit trail feature has been preserved by the Company as per the statutory requirements for record retention.",
     "During the course of our audit we did not come across any instance of audit trail feature being tampered with."
+   ],
+   "key_audit_matters": [
+    "Determination of Cost of Production (COP) and Net Realizable Value (NRV) of Finished Goods and By-Products for valuation of inventory"
    ]
   },
   "governance": {
@@ -794,47 +874,47 @@
     "Re-appointment of Mr. Ashwani Kumar Gupta, Mr. Kishor Shah, Mrs. Ruchika Amrish Mehra Kothari, Mr. Vishal Saluja, Mr. Samir Thukral as Independent Directors for second term of five years w.e.f. April 18, 2026",
     "Re-appointment of Late Mr. Vijay Kumar Goel as Chairman and Executive Director w.e.f. May 5, 2025 for three years",
     "Re-appointment of Mr. Gautam Goel as Managing Director and CEO w.e.f. May 5, 2025 for three years",
-    "Appointment of Mr. Sandeep Kumar as Whole time Director w.e.f. May 5, 2025 for one year",
+    "Appointment of Mr. Sandeep Kumar as Whole Time Director w.e.f. May 5, 2025 for one year",
     "Change in designation of Mr. Sandeep Kumar from Executive Director to Non-Executive Director w.e.f. May 5, 2026",
-    "Appointment of Mr. Nalin Kumar Gupta as Wholetime Director (Additional) for three years w.e.f. May 5, 2026",
-    "Re-designation of Mr. Gautam Goel as Chairman and Chief Executive Officer w.e.f. May 31, 2026 (subject to shareholder approval)",
-    "Board approved reappointment of Mr. Vijay Kumar Goel (DIN: 00075317) as Chairman and Executive Director and Mr. Gautam Goel (DIN: 00076326) as Managing Director and CEO for three years w.e.f May 05, 2025, subject to shareholder approval obtained in AGM on July 11, 2025.",
+    "Appointment of Mr. Nalin Kumar Gupta as Whole Time Director (Additional) w.e.f. May 5, 2026 for three years",
+    "Re-designation of Mr. Gautam Goel as Chairman and CEO w.e.f. May 31, 2026 (subject to shareholder approval)",
+    "Mr. Gautam Goel to retire by rotation at ensuing AGM",
+    "Board approved reappointment of Mr. Vijay Kumar Goel (DIN: 00075317) as Chairman and Executive Director and Mr. Gautam Goel (DIN: 00076326) as Managing Director and CEO for three years w.e.f May 05, 2025, subject to shareholder approval obtained in AGM held on July 11, 2025.",
     "Mr. Vijay Kumar Goel ceased to hold office as Director due to his sudden demise on May 10, 2026.",
-    "Board approved reappointment of Mr. Sandeep Kumar (DIN: 06506910) as Whole Time Director for one year w.e.f May 05, 2025, subject to shareholder approval obtained in AGM on July 11, 2025.",
-    "Shareholders approved reappointment of Independent Directors: Mr. Ashwani Kumar Gupta, Mrs. Ruchika Amrish Mehra Kothari, Mr. Samir Thukral, Mr. Vishal Saluja, Mr. Kishor Shah via postal ballot on May 04, 2025.",
-    "Board appointed Ms. Meerashree Goel (relative of Mr. Gautam Goel and Mrs. Bindu Vashist Goel) as Management Trainee on November 13, 2025.",
+    "Board approved reappointment of Mr. Sandeep Kumar (DIN: 06506910) as Whole Time Director for one year w.e.f May 05, 2025, subject to shareholders' approval obtained in AGM held on July 11, 2025.",
+    "Shareholders through Postal Ballot on May 04, 2025 approved reappointment of Independent Directors: Mr. Ashwani Kumar Gupta (DIN: 00108678) as Vice Chairman and Non-Executive Independent Director; Mrs. Ruchika Amrish Mehra Kothari (DIN: 09151323) as Non-Executive Independent Woman Director; Mr. Samir Thukral (DIN: 00203124) as Non-Executive Independent Director; Mr. Vishal Saluja (DIN: 07145715) as Non-Executive Independent Director; Mr. Kishor Shah (DIN: 00193288) as Non-Executive Independent Director.",
+    "Board approved appointment of M/s GSK & Associates, Company Secretaries as Secretarial Auditor for five years commencing FY 2025-26 to FY 2029-30, subject to shareholders' approval obtained in AGM held on July 11, 2025.",
     "Board approved appointment of M/s Grant Thornton Bharat LLP as Internal Auditors for FY 2025-26 on July 28, 2025.",
-    "Board approved appointment of M/s GSK & Associates as Secretarial Auditor for five years (FY 2025-26 to FY 2029-30) on May 02, 2025, subject to shareholder approval obtained in AGM on July 11, 2025.",
-    "Mr. Sandeep Kumar ceased to be the member of CSR Committee w.e.f. May 05, 2026",
-    "Mrs. Bindu Vashist Goel was appointed as Chairperson of the CSR Committee w.e.f. May 05, 2026",
-    "Mr. Nalin Kumar Gupta was appointed as Member of the CSR Committee w.e.f. May 05, 2026",
+    "Board approved appointment of Ms. Meerashree Goel (relative of Mr. Gautam Goel, MD & CEO, and Mrs. Bindu Vashist Goel, Non-Executive Director) as Management Trainee on November 13, 2025.",
+    "NSE and BSE approved reclassification of Mrs. Ritu Sanghi, Mrs. Aparna Jalan and Mrs. Shefali Poddar from Promoter and Promoter Group to Public on July 24, 2025.",
+    "Mr. Sandeep Kumar ceased to be member of CSR Committee w.e.f. May 05, 2026",
+    "Mrs. Bindu Vashist Goel appointed as Chairperson of CSR Committee w.e.f. May 05, 2026",
+    "Mr. Nalin Kumar Gupta appointed as Member of CSR Committee w.e.f. May 05, 2026",
     "Mr. Vijay Kumar Goel ceased to be Chairman and Executive Director w.e.f. May 10, 2026 due to sudden demise.",
-    "Mr. Ashwani Kumar Gupta, Mr. Kishor Shah, Mrs. Ruchika Amrish Mehra Kothari, Mr. Vishal Saluja, and Mr. Samir Thukral were reappointed as Independent Directors for a second term of five years with effect from April 18, 2026.",
-    "Late Mr. Vijay Kumar Goel and Mr. Gautam Goel were re-appointed as Chairman and Executive Director and Managing Director & CEO with effect from May 5, 2025 for a period of three years.",
-    "Mr. Sandeep Kumar was appointed as Whole-time Director with effect from May 5, 2025 for a period of one year.",
-    "Mr. Sandeep Kumar was re-designated as Non-Executive Director with effect from May 5, 2026 on completion of his tenure as Whole-time Director.",
-    "Mr. Nalin Kumar Gupta was appointed as Whole-time Director for a term of three years with effect from May 5, 2026.",
-    "Mr. Vijay Kumar Goel ceased to hold office due to demise on 10/05/2026",
-    "Mr. Sandeep Kumar redesignated from Whole Time Director to Non-Executive Non-Independent Director w.e.f 05/05/2026",
-    "Mr. Nalin Kumar Gupta appointed as Additional Director designated as Whole Time Director for 3 years w.e.f 05/05/2026",
+    "Mr. Ashwani Kumar Gupta, Mr. Kishor Shah, Mrs. Ruchika Amrish Mehra Kothari, Mr. Vishal Saluja, and Mr. Samir Thukral were reappointed as Independent Directors for a second term of five years w.e.f. April 18, 2026.",
+    "Late Mr. Vijay Kumar Goel and Mr. Gautam Goel were re-appointed as Chairman and Executive Director and Managing Director & CEO w.e.f. May 5, 2025 for three years.",
+    "Mr. Sandeep Kumar was appointed as Whole-time Director w.e.f. May 5, 2025 for one year.",
+    "Mr. Sandeep Kumar re-designated as Non-Executive Director w.e.f. May 5, 2026 on completion of tenure as Whole-time Director.",
+    "Mr. Nalin Kumar Gupta appointed as Whole-time Director (Additional) w.e.f. May 5, 2026, regularised by shareholders in EGM held on May 18, 2026.",
+    "Mr. Vijay Kumar Goel ceased to hold office as Director due to demise on 10/05/2026",
+    "Mr. Sandeep Kumar redesignated from Whole Time Director (Executive) to Non-Executive Non-Independent Director w.e.f 05/05/2026",
+    "Mr. Nalin Kumar Gupta appointed as Additional Director designated as Whole Time Director for 3 years w.e.f 05/05/2026, approved by shareholders at EGM on 18/05/2026",
+    "Redesignation of Mr. Gautam Goel as Chairman and CEO proposed in ensuing AGM",
+    "Subsequent to the year ended March 31, 2026, Board of Directors of the Company in its meeting held on April 20, 2026, has approved Change in designation and category of Mr. Sandeep Kumar, from Whole Time Director to Non \u2013 Executive Director of w.e.f. May 05, 2026, on completion of his tenure as Whole-time Director and Appointment of Mr. Nalin Kumar Gupta (CFO), as Additional and Whole Time Director of the Company w.e.f. May 05, 2026. He will be serving as Whole-time Director & CFO of the Company w.e.f. May 05, 2026.",
     "Mr. Gautam Goel appointed as Chairman & CEO with effect from May 31, 2026"
    ],
-   "auditor_change": "Mittal Gupta & Co. first term expires at conclusion of 6th AGM; recommended for re-appointment for second term of five years (6th AGM to 11th AGM)"
+   "auditor_change": "Mittal Gupta & Co. first term expires at 6th AGM; recommended for re-appointment for second term of five years (6th AGM to 11th AGM)"
   },
   "people": {
    "employees": 1692,
    "key_management": [
     {
      "name": "Gautam Goel",
-     "role": "Not explicitly stated, but signed management letter"
+     "role": "Not explicitly stated, signed management letter"
     },
     {
      "name": "Ashu Rawat",
      "role": "Company Secretary and Compliance Officer"
-    },
-    {
-     "name": "Vijay Kumar Goel",
-     "role": "Chairman (deceased 2026)"
     },
     {
      "name": "Gautam Goel",
@@ -846,11 +926,15 @@
     },
     {
      "name": "Sandeep Kumar",
-     "role": "Non-Executive Director (formerly Whole time Director)"
+     "role": "Non-Executive Director (formerly Whole Time Director)"
     },
     {
      "name": "Nalin Kumar Gupta",
-     "role": "Wholetime Director and CFO (w.e.f. May 5, 2026)"
+     "role": "Whole Time Director & CFO (w.e.f. May 5, 2026)"
+    },
+    {
+     "name": "Vijay Kumar Goel",
+     "role": "Chairman (demised May 10, 2026)"
     },
     {
      "name": "Mr. Gautam Goel",
@@ -858,7 +942,7 @@
     },
     {
      "name": "Mr. Vijay Kumar Goel",
-     "role": "Chairman and Executive Director (deceased May 10, 2026)"
+     "role": "Chairman and Executive Director (ceased due to demise on May 10, 2026)"
     },
     {
      "name": "Mr. Sandeep Kumar",
@@ -897,6 +981,26 @@
      "role": "5 members (4 male, 1 female)"
     },
     {
+     "name": "Gautam Goel",
+     "role": "Managing Director & CEO"
+    },
+    {
+     "name": "Bindu Vashist Goel",
+     "role": "Chairperson of CSR Committee / Non Executive Non Independent Director"
+    },
+    {
+     "name": "Ruchika Amrish Mehra Kothari",
+     "role": "Member of CSR Committee / Non Executive Independent Director"
+    },
+    {
+     "name": "Nalin Kumar Gupta",
+     "role": "Member of CSR Committee / Whole Time Director (w.e.f. May 05, 2026)"
+    },
+    {
+     "name": "Sandeep Kumar",
+     "role": "Whole Time Director (ceased as CSR Committee member w.e.f. May 05, 2026)"
+    },
+    {
      "name": "Late Mr. Vijay Kumar Goel",
      "role": "Chairman and Executive Director"
     },
@@ -905,32 +1009,12 @@
      "role": "Managing Director & CEO"
     },
     {
-     "name": "Mrs. Bindu Vashist Goel",
-     "role": "Non Executive Non Independent Director"
-    },
-    {
-     "name": "Mrs. Ruchika Amrish Mehra Kothari",
-     "role": "Non Executive Independent Director"
-    },
-    {
-     "name": "Mr. Nalin Kumar Gupta",
-     "role": "Whole Time Director"
-    },
-    {
-     "name": "Mr. Ashwani Kumar Gupta",
-     "role": "Vice Chairman"
-    },
-    {
      "name": "Mr. Nalin Kumar Gupta",
      "role": "Chief Financial Officer"
     },
     {
      "name": "Mrs. Ashu Rawat",
      "role": "Company Secretary"
-    },
-    {
-     "name": "Gautam Goel",
-     "role": "Managing Director & CEO"
     },
     {
      "name": "Nalin Kumar Gupta",
@@ -945,19 +1029,23 @@
      "role": "Whole Time Director & CFO"
     },
     {
-     "name": "Mr. Gautam Goel",
-     "role": "Chairman & CEO (with effect from May 31, 2026)"
+     "name": "Mr. Vijay Kumar Goel",
+     "role": "Chairman (upto May 10, 2026)"
+    },
+    {
+     "name": "Mr. Ashwani Kumar Gupta",
+     "role": "Vice Chairman"
     },
     {
      "name": "Mr. Sandeep Kumar",
-     "role": "Non-Executive Director"
+     "role": "Non Executive Director"
+    },
+    {
+     "name": "Mrs. Bindu Vashist Goel",
+     "role": "Non Executive Director"
     },
     {
      "name": "Mrs. Ruchika Amrish Mehra Kothari",
-     "role": "Independent Director"
-    },
-    {
-     "name": "Mr. Vishal Saluja",
      "role": "Independent Director"
     },
     {
@@ -965,8 +1053,28 @@
      "role": "Independent Director"
     },
     {
+     "name": "Mr. Vishal Saluja",
+     "role": "Independent Director"
+    },
+    {
      "name": "Mr. Kishor Shah",
      "role": "Independent Director"
+    },
+    {
+     "name": "Mr. Nalin Kumar Gupta",
+     "role": "Chief Financial Officer cum Whole Time Director"
+    },
+    {
+     "name": "Managing Director & CEO",
+     "role": "Provides personal guarantee for borrowings"
+    },
+    {
+     "name": "Mr. Gautam Goel",
+     "role": "Managing Director & CEO (Chairman & CEO w.e.f. May 31, 2026)"
+    },
+    {
+     "name": "Mr. Sandeep Kumar",
+     "role": "Non-Executive Director"
     },
     {
      "name": "Mr. Nalin Kumar Gupta",
@@ -976,66 +1084,80 @@
   },
   "dividend_per_share": 1.5,
   "other_notable": [
-   "Market capitalization \u20b9770.76 crore as on March 31, 2026",
-   "Credit rating: CARE BBB+; Stable (long-term), CARE A2 (short-term) from CareEdge",
+   "Meerganj unit sale agreement entered on April 20, 2026",
    "6th AGM scheduled for July 24, 2026 via VC/OAVM",
-   "CIN: L15100UP2020PLC136939",
-   "Registered Office: Sugar Mill Compound, Village & Post \u2013 Asmoli, Distt. Sambhal, Uttar Pradesh \u2013 244304",
-   "Corporate Office: Second Floor, Plot No. 201, Okhla Industrial Estate, Phase III, New Delhi \u2013 110 020",
-   "Revenue from operations: \u20b93,133.41 crore (FY 2025-26)",
-   "EBITDA (excl. exceptional items): \u20b9162.69 crore",
-   "Net profit: \u20b925.18 crore",
-   "EBITDA margin: 5.19%",
-   "RoCE (PBIT) of core business: 4.88%",
-   "Net worth: \u20b91,026.64 crore",
-   "Gearing: 1.03x",
-   "Interest cover: 2.58x",
-   "Earnings per share (basic): \u20b93.81",
-   "Cane crushed: 32.92 lakh tonnes",
-   "Sugar produced: 3.54 lakh tonnes",
-   "Net sugar recovery: 10.74%",
-   "Ethanol produced: 680.90 lakh bulk litres",
-   "Renewable power generated: 23.84 crore units",
-   "Power sold to UPPCL: 9.06 crore units",
-   "Cost of production reduced to \u20b93,778 per quintal from \u20b93,807 per quintal",
-   "Gross recovery improved to 10.98% from 10.56%",
-   "Co-generation tariff revised from \u20b93.44 to \u20b94.43 per unit",
-   "Cane price increased by \u20b930 per quintal",
-   "Ethanol price remained unchanged",
-   "No cane diverted for direct ethanol production; limited diversion of 36 lakh quintals for B-Heavy production",
-   "Ethanol inventory at year-end: 6.59 million bulk litres",
-   "Country liquor sales increased to 44.13 lakh cases from 37.64 lakh cases",
-   "Average ethanol realisation: \u20b959.34 per bulk litre",
-   "Average country liquor realisation: \u20b9281.58 per case (net of excise)",
-   "Average sugar realisation: \u20b941,021 per tonne",
-   "Sugar sales: 3.99 lakh tonnes",
-   "Farmer base: 1,50,000+",
-   "Employee expenses: \u20b9113.42 crore",
-   "Vendor purchases: \u20b91,842.90 crore",
-   "Tax payments: \u20b91,318.44 crore",
-   "Dividend declared: \u20b91.50 per equity share (15%) for FY 2025-26",
-   "Total employees: 1,692",
-   "Gender ratio (men: women): 1.06",
-   "Rs 0.55 Crore spent on employee welfare",
-   "Rs H Crore spent on CSR activities (amount not fully specified)",
-   "Sugarcane crushed: 32.92 Lakh Tonnes in FY 2025-26",
-   "Sugar production: 3.54 Lakh Tonnes in FY 2025-26",
-   "Net recovery after diversion to B heavy ethanol: 10.74% in FY 2025-26",
-   "Inventory levels: 2.20 Lakh Tonnes at average carrying value of Rs 37.76 per Kg as on March 31, 2026",
-   "Co-generation power output: 23.84 Crore units in FY 2025-26",
-   "Ethanol production: 680.9 Lakh bulk litres in FY 2025-26",
-   "Ethanol sales: 581.8 Lakh bulk litres at average realisation of Rs 59.3 per bulk litre",
-   "Country liquor sales: 44.13 Lakh cases in FY 2025-26",
+   "Tribute to late Chairman Mr. Vijay Kumar Goel (1945-2026)",
+   "Credit rating: CARE BBB+; Stable (long-term), CARE A2 (short-term) from CareEdge",
+   "Market capitalization \u20b9770.76 crore as on March 31, 2026",
+   "Net worth \u20b91,026.64 crore, Gearing 0.28x, Interest cover 2.58x, RoCE 4.88% (FY 2025-26 consolidated)",
+   "Cane crushed 32.92 lakh tonnes, Sugar produced 3.54 lakh tonnes, Net recovery 10.74%",
+   "Ethanol produced 680.90 lakh bulk litres, Renewable power generated 23.84 crore units",
+   "Cost of production reduced to \u20b93,778 per quintal from \u20b93,807 per quintal despite \u20b930/quintal cane price increase",
+   "No cane diverted for direct ethanol production, limited diversion of 36 lakh quintals for B-Heavy production",
+   "Pharma-grade sugar capacity 700 TPD at Asmoli approved by Food Safety & Drug Administration",
+   "Carbon dioxide recovery capacity 80 TPD at Asmoli",
+   "Farmer base: 1,50,000+ partner farmers",
+   "Employee expenses \u20b9113.42 crore, Vendor purchases \u20b91,842.90 crore, Tax payments \u20b91,318.44 crore (FY 2025-26)",
+   "Total employees: 1,692; Gender ratio (men:women): 1.06; Rs 0.55 Crore spent on employee welfare; Rs H Crore spent on CSR activities (amount not fully legible)",
+   "Krishak Mitra platform developed to provide farmers with agricultural information and practical guidance",
+   "Cane Development App supports field teams through digital data capture, monitoring and reporting",
+   "Zero Liquid Discharge systems for water treatment and recycling",
+   "Cybersecurity preparedness strengthened through regular assessments, system upgrades and risk management measures",
+   "Sugarcane crushed during FY 2025-26: 32.92 Lakh Tonnes (vs 34.98 Lakh Tonnes in previous fiscal)",
+   "No diversion of sugarcane towards syrup-based ethanol in FY 2025-26 (down from 3.37 Lakh Tonnes in FY 2024-25)",
+   "Sugar production for FY 2025-26: 3.54 Lakh Tonnes",
+   "Net recovery after diversion to B heavy ethanol: 10.74% in FY 2025-26 (vs 9.8% in preceding year)",
+   "Inventory levels as on March 31, 2026: 2.20 Lakh Tonnes at average carrying value of Rs 37.76 per Kg",
    "Revenue from operations: Rs 3,106.17 Crore in FY 2025-26 (YoY growth 14.43%)",
-   "Profit after tax: Rs 24.97 Crore in FY 2025-26 (YoY increase 107%)",
-   "Net worth: Rs 1,029.68 Crore as on March 31, 2026",
-   "Long-term debt: Rs 289.93 Crore as on March 31, 2026",
+   "Profit after tax: Rs 24.97 Crore in FY 2025-26 (vs Rs 12.09 Crore in FY 2024-25, YoY increase 107%)",
+   "EBITDA margin: 5.22%; Net profit margin: 0.80%",
+   "Long-term debt decreased by 6.11% to Rs 289.93 Crore as on March 31, 2026",
+   "Long-term debt-equity ratio: 0.28 in FY 2025-26 (vs 0.30 in FY 2024-25)",
    "Gross debt: Rs 1,048.01 Crore as on March 31, 2026",
-   "Finance costs: Rs 62.96 Crore in FY 2025-26",
-   "Interest cover: 2.57 times in FY 2025-26",
-   "EBITDA margin: 5.22% in FY 2025-26",
-   "Net profit margin: 0.80% in FY 2025-26",
-   "Return on equity: 2.44% in FY 2025-26"
+   "Finance costs: Rs 62.96 Crore in FY 2025-26; Interest cover: 2.57 times",
+   "Gross fixed assets increased by 6.78% to Rs 1,733.27 Crore as on March 31, 2026",
+   "Current ratio: 1.14; Quick ratio: 0.15 in FY 2025-26",
+   "Inventory turnover: 120 days in FY 2025-26 (vs 143 days in FY 2024-25)",
+   "Debtor turnover: 11 days in FY 2025-26 (vs 12 days in FY 2024-25)",
+   "Return on equity: 2.44% in FY 2025-26 (vs 1.19% in FY 2024-25)",
+   "Book value per share: Rs 155.10; Basic EPS: Rs 3.78 in FY 2025-26",
+   "FRP for sugarcane for 2025-26 season fixed at Rs 3,550 per tonne (4% increase over previous year); FRP for Sugar Season 2026-27 set at Rs 3,650 per tonne",
+   "SAP for early maturing sugarcane varieties fixed at Rs 4,000 per tonne; common varieties at Rs 3,900 per tonne for 2025-26 crushing season in Uttar Pradesh",
+   "Ethanol blending in petrol achieved 20% target in November 2025; cumulative average blending remained at 20% through December 2025",
+   "Total ethanol demand for ESY 2025-26 estimated at around 1,350 Crore Litres",
+   "India's total ethanol production capacity stood at approximately 1,990 Crore Litres as of November 2025",
+   "India added record 55.3 GW of non-fossil fuel capacity in FY 2025-26; total non-fossil fuel installed capacity stood at 283.46 GW as of March 31, 2026",
+   "Solar energy additions: 44 GW in 2025; total installed solar capacity: 150 GW",
+   "Wind energy additions: 6.05 GW in FY 2025-26 (highest ever)",
+   "India emerged as world's third-largest renewable energy market in terms of installed capacity (IRENA 2026)",
+   "CSR expenditure: Rs 55.15 lakhs focused on education and healthcare",
+   "ESOS 2025 launched and implemented via Trust with interest-free loan",
+   "Transfer of Meerganj unit as going concern by way of slump sale approved by shareholders on May 18, 2026",
+   "Amendment of Articles of Association (insertion of Article 125A) approved by shareholders on May 30, 2026",
+   "Reclassification of promoters Mrs. Ritu Sanghi, Mrs. Aparna Jalan, Mrs. Shefali Poddar from Promoter to Public Category approved by BSE and NSE on July 24, 2025",
+   "No deposits accepted from public under Sections 73/76 of Companies Act, 2013",
+   "Cost Auditor appointed: Mr. S.R. Kapur for FY ending March 31, 2027",
+   "Secretarial Auditor: M/s. GSK & Associates, Company Secretaries",
+   "Board meetings held: 6 times during FY 2025-26",
+   "Compliance with Secretarial Standards, POSH Act, Maternity Benefits Act",
+   "Unpaid/unclaimed dividend of Rs 2,23,595 transferred to IEPF",
+   "Board approved proposal to change name from \"Dhampur Bio Organics Limited\" to \"Divija Bio Organics Limited\" on April 02, 2025, but shareholders did not approve through postal ballot on May 04, 2025; name remains unchanged.",
+   "Board approved Employee Stock Option Scheme for 33,19,350 equity shares of Rs 10 each through secondary acquisition on April 02, 2025, shareholders' approval obtained through postal ballot on May 04, 2025. Nomination and Remuneration Committee granted 3,57,881 equity shares under the Scheme to eligible employees on July 25, 2025.",
+   "Board approved incorporation of a wholly owned subsidiary in Jebel Ali Free Zone, Dubai, UAE on February 26, 2026, to engage in trading, distribution, packaging of Sugar and other FMCG products, futures in sugar and allied products."
+  ],
+  "orders_or_contracts": [
+   {
+    "statement": "Under Cycle 1, OMCs allocated nearly 1,048 Crore Litres against manufacturer offers of 1,776 Crore Litres for ESY 2025-26",
+    "value_cr": null
+   },
+   {
+    "statement": "Business Transfer Agreement for transfer of sugar manufacturing undertaking comprising sugar and co-generation plant located at Meerganj, Bareilly, Uttar Pradesh on slump sale basis",
+    "value_cr": 305
+   },
+   {
+    "statement": "Business Transfer Agreement for transfer of sugar manufacturing undertaking comprising sugar and co-generation plant located at Meerganj, Bareilly, Uttar Pradesh on slump sale basis for an aggregate consideration of Rs 305 crores",
+    "value_cr": 305
+   }
   ],
   "subsidiaries": [
    {
@@ -1046,12 +1168,12 @@
    {
     "name": "Sonitron Bio Organics Private Limited",
     "holding_pct": 100,
-    "business": "Not explicitly stated; revenue of Rs 149.47 Crore in FY 2025-26"
+    "business": ""
    },
    {
     "name": "DBOL International Food and Beverages Trading FZE",
     "holding_pct": 100,
-    "business": "Food and Beverages Trading, incorporated in Jebel Ali Free Zone, Dubai, UAE"
+    "business": "Incorporated in Jebel Ali Free Zone, Dubai, UAE"
    },
    {
     "name": "Dhampur International PTE limited",
@@ -1059,29 +1181,34 @@
     "business": ""
    },
    {
-    "name": "Sonitron Bio Organics Private Limited",
-    "holding_pct": 100,
-    "business": ""
-   },
-   {
-    "name": "None",
+    "name": "",
     "holding_pct": null,
-    "business": "The Company does not have any material subsidiary as defined under Regulation 16 1(c) of Listing Regulations"
+    "business": "The Company does not have any material subsidiary as defined under Regulation 16 1(c) of Listing Regulations."
    },
    {
     "name": "Dhampur International Pte Ltd.",
     "holding_pct": 100,
-    "business": "Wholly owned subsidiary; equity investment of 80,10,000 shares (10,000 shares of SGD 1 and 80,00,000 shares of USD 1); carried at deemed cost of Rs 53.59 crore with impairment provision of Rs 29.58 crore"
+    "business": "Wholly Owned Subsidiary Company"
    },
    {
     "name": "Sonitron Bio Organics Private Limited",
     "holding_pct": 100,
-    "business": "Wholly owned subsidiary; 10,000 equity shares of Rs 10 per share; carried at cost of Rs 0.01 crore"
+    "business": "Wholly Owned Subsidiary Company"
    },
    {
     "name": "Sonitrion Bio Organics Private Limited",
     "holding_pct": null,
-    "business": ""
+    "business": "Outstanding receivables Rs 21.16 crore as at March 31, 2026; maximum outstanding during year Rs 76.73 crore"
+   },
+   {
+    "name": "Dhampur International Pte Limited",
+    "holding_pct": null,
+    "business": "Wholly Owned Subsidiary"
+   },
+   {
+    "name": "Sonitron Bio Organics Private Limited",
+    "holding_pct": null,
+    "business": "Wholly Owned Subsidiary (w.e.f. 27 November 2024)"
    },
    {
     "name": "Dhampur International Pte Ltd",
@@ -1094,9 +1221,9 @@
     "business": ""
    },
    {
-    "name": "Not specified",
+    "name": "DBO Employees Welfare Trust",
     "holding_pct": null,
-    "business": "Acquisition of subsidiary added Rs 0.12 crore to Plant & Machinery in FY 2024-25"
+    "business": "Manages employee share-based payment schemes; treated as extension of Holding Company; shares held considered as treasury shares"
    },
    {
     "name": "Dhampur International Pte. Ltd.",
@@ -1111,8 +1238,8 @@
   ],
   "related_party": [
    {
-    "party": "Promoters, Directors or Key Managerial Personnel",
-    "nature": "All transactions entered with Related Parties were on arm's length basis and in the ordinary course of business",
+    "party": "Promoters, Directors, Key Managerial Personnel",
+    "nature": "All transactions on arm's length basis and in ordinary course of business; no materially significant transactions with potential conflict",
     "amount_cr": null
    },
    {
@@ -1132,23 +1259,213 @@
    },
    {
     "party": "DBO Employees Welfare Trust",
-    "nature": "Employee share based payment trust; shares held by trust considered as treasury shares",
-    "amount_cr": null
-   },
-   {
-    "party": "Related parties (security deposits)",
     "nature": "Security deposits to related parties",
     "amount_cr": 1.15
    },
    {
     "party": "Sonitrion Bio Organics Private Limited",
-    "nature": "Outstanding receivables due from subsidiary",
+    "nature": "Subsidiary - outstanding receivables",
     "amount_cr": 21.16
    },
    {
-    "party": "Related parties",
-    "nature": "Security deposits",
-    "amount_cr": 1.15
+    "party": "Shudh Edible Products Private Limited",
+    "nature": "Rent Paid",
+    "amount_cr": 3.31
+   },
+   {
+    "party": "Intellecta Infotech Private limited",
+    "nature": "Rent Paid",
+    "amount_cr": 0.12
+   },
+   {
+    "party": "Dhampur International Pte Limited",
+    "nature": "Investment in Equity share capital and Other (on Financial Guarantee of H46.61 Crore)",
+    "amount_cr": 0
+   },
+   {
+    "party": "Sonitron Bio Organics Private Limited",
+    "nature": "Purchase of shares of Subsidiary",
+    "amount_cr": 0
+   },
+   {
+    "party": "Mr. Nalin Kumar Gupta",
+    "nature": "Purchase of shares of Subsidiary",
+    "amount_cr": 0
+   },
+   {
+    "party": "Mr. Vijay Kumar Goel",
+    "nature": "Remuneration to Directors, KMP and their Relatives",
+    "amount_cr": 1.76
+   },
+   {
+    "party": "Mr. Gautam Goel",
+    "nature": "Remuneration to Directors, KMP and their Relatives",
+    "amount_cr": 3.26
+   },
+   {
+    "party": "Mr. Sandeep Kumar",
+    "nature": "Remuneration to Directors, KMP and their Relatives",
+    "amount_cr": 2.58
+   },
+   {
+    "party": "Mr. Nalin Kumar Gupta",
+    "nature": "Remuneration to Directors, KMP and their Relatives",
+    "amount_cr": 1.04
+   },
+   {
+    "party": "Mrs. Ashu Rawat",
+    "nature": "Remuneration to Directors, KMP and their Relatives",
+    "amount_cr": 0.39
+   },
+   {
+    "party": "Mr. Sanjay Gupta",
+    "nature": "Remuneration to Directors, KMP and their Relatives",
+    "amount_cr": 0.08
+   },
+   {
+    "party": "Ms. Maayashree Goel",
+    "nature": "Remuneration to Directors, KMP and their Relatives",
+    "amount_cr": 0.12
+   },
+   {
+    "party": "Ms. Meerashree Goel",
+    "nature": "Remuneration to Directors, KMP and their Relatives",
+    "amount_cr": 0.05
+   },
+   {
+    "party": "Mr. Vijay Kumar Goel",
+    "nature": "Dividend paid",
+    "amount_cr": 0
+   },
+   {
+    "party": "Mr. Gautam Goel",
+    "nature": "Dividend paid",
+    "amount_cr": 0.98
+   },
+   {
+    "party": "Mr. Sandeep Kumar",
+    "nature": "Dividend paid",
+    "amount_cr": 0
+   },
+   {
+    "party": "Mrs. Bindu Vashist Goel",
+    "nature": "Dividend paid",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Mr. Nalin Kumar Gupta",
+    "nature": "Dividend paid",
+    "amount_cr": 0
+   },
+   {
+    "party": "Shudh Edible Products Private Limited",
+    "nature": "Dividend paid",
+    "amount_cr": 1.4
+   },
+   {
+    "party": "Sonitron Limited",
+    "nature": "Dividend paid",
+    "amount_cr": 1.43
+   },
+   {
+    "party": "Mrs. Deepa Goel",
+    "nature": "Dividend paid",
+    "amount_cr": 0.38
+   },
+   {
+    "party": "Mrs. Aparna Jalan",
+    "nature": "Dividend paid",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Mrs. Ritu Sanghi",
+    "nature": "Dividend paid",
+    "amount_cr": 0
+   },
+   {
+    "party": "Mrs. Shefali Poddar",
+    "nature": "Dividend paid",
+    "amount_cr": 0
+   },
+   {
+    "party": "Academy of Modern Learning Trust",
+    "nature": "Expenses paid for CSR Expenses",
+    "amount_cr": 0
+   },
+   {
+    "party": "Mr. Kuldeep Sharma",
+    "nature": "Expenses paid",
+    "amount_cr": 0
+   },
+   {
+    "party": "Sonitron Bio Organics Private Limited",
+    "nature": "Sale of Goods (net of discount)",
+    "amount_cr": 119.01
+   },
+   {
+    "party": "Sonitron Bio Organics Private Limited",
+    "nature": "Purchase of Goods",
+    "amount_cr": 1.14
+   },
+   {
+    "party": "Sonitron Bio Organics Private Limited",
+    "nature": "Rent Received",
+    "amount_cr": 0.11
+   },
+   {
+    "party": "Sonitron Bio Organics Private Limited",
+    "nature": "Interest Received",
+    "amount_cr": 2.09
+   },
+   {
+    "party": "Sonitron Bio Organics Private Limited",
+    "nature": "Expenses Recovered",
+    "amount_cr": 0.04
+   },
+   {
+    "party": "Intellecta Infotech Private limited",
+    "nature": "Security Deposit paid",
+    "amount_cr": 0.03
+   },
+   {
+    "party": "Mr. Ashwani Kumar Gupta",
+    "nature": "Sitting fees to Directors including commission",
+    "amount_cr": 0.03
+   },
+   {
+    "party": "Mrs. Bindu Vashist Goel",
+    "nature": "Sitting fees to Directors including commission",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Mr. Samir Thukral",
+    "nature": "Sitting fees to Directors including commission",
+    "amount_cr": 0.06
+   },
+   {
+    "party": "Mr. Vishal Saluja",
+    "nature": "Sitting fees to Directors including commission",
+    "amount_cr": 0.04
+   },
+   {
+    "party": "Mr. Kishor Shah",
+    "nature": "Sitting fees to Directors including commission",
+    "amount_cr": 0.06
+   },
+   {
+    "party": "Mrs. Ruchika Amrish Mehra Kothari",
+    "nature": "Sitting fees to Directors including commission",
+    "amount_cr": 0.03
+   },
+   {
+    "party": "Dhampur International Pte Limited",
+    "nature": "Guarantee Given to Bank during the year on credit facilities taken",
+    "amount_cr": 0
+   },
+   {
+    "party": "Managing Director & CEO",
+    "nature": "Personal guarantee for secured borrowings (term loans and working capital)",
+    "amount_cr": null
    },
    {
     "party": "DBO Employees Welfare Trust",
@@ -1157,69 +1474,69 @@
    }
   ],
   "litigation": [
-   "No application or any proceeding filed against the Company under the Insolvency and Bankruptcy Code, 2016",
-   "No significant and material orders passed by regulators or courts or tribunals impacting going concern status and Company's operations in future",
-   "Income Tax Department conducted a search at the corporate office and manufacturing units on October 29, 2025, completed in early hours of November 04, 2025.",
-   "Company delayed submission of secretarial compliance report in PDF format under Regulation 24A of SEBI LODR for year ended March 31, 2025 to BSE; fine of Rs 59,000 (including GST) imposed by BSE and paid on July 04, 2025.",
-   "Company received warning letter from BSE Ltd on July 24, 2025 for delay in filing disclosure under Regulation 31A(8)(c) of SEBI LODR.",
-   "Previous non-compliance: Delay in submission of related party transaction disclosures under Regulation 23(9) for half year ended September 30, 2024; fines of Rs 5,000 each levied by NSE and BSE, duly paid by December 16, 2024.",
-   "Pending litigation as at March 31, 2026 disclosed in financial statements",
-   "Trade Tax dispute of Rs 0.05 crore for 1996-97 pending at Hon'ble High Court of Allahabad",
-   "Entry Tax dispute of Rs 0.88 crore for 2001-02 pending at Hon'ble High Court of Allahabad",
-   "Entry Tax dispute of Rs 1.77 crore for 2005-06 pending at Hon'ble High Court of Allahabad",
-   "Entry Tax dispute of Rs 1.35 crore for 2006-07 pending at Hon'ble High Court of Allahabad",
-   "Cane Purchase Tax dispute of Rs 2.88 crore for 2016-17 and 2017-18 pending at Hon'ble High Court of Allahabad",
-   "Stamp Duty dispute of Rs 18.01 crore for 2012-13 pending at Chief Controlling Revenue Authority, Allahabad",
-   "Stamp Duty dispute of Rs 0.25 crore for 2003-04 pending at Hon'ble High Court of Allahabad",
-   "No proceedings initiated or pending for holding benami property under Benami Transactions (Prohibition) Act, 1988",
-   "Mutation of immovable property at Village Mohra, District Bijnor, Uttar Pradesh pending in local authority records",
-   "Lease agreements for 2.53 hectare land at Tehsil Meerganj, District Bareilly, Uttar Pradesh yet to be executed in company's name",
-   "Honorable Allahabad High Court PIL case (Rashtriya Kisan Mazdoor Sangathan VS State of U.P.) regarding waiver of interest on delayed sugarcane payment for seasons 2012-13, 2013-14, 2014-15; pending before Supreme Court",
-   "Cane societies dispute with UP State Government regarding retrospective partial waiver of society commission for crushing seasons 2012-13, 2014-15, 2015-16; pending before Supreme Court",
-   "Supreme Court upheld State's authority to regulate industrial alcohol; Assistant Excise Commissioner asked Company to calculate and deposit export fees on denatured alcohol for 2018-19 to 2024-25 (Rs 14.17 crore); contested via Industry Association, interim stay granted by Lucknow Bench of Allahabad High Court",
+   "No significant and material orders passed by regulators/courts/tribunals impacting going concern status",
+   "No application or proceeding filed under Insolvency and Bankruptcy Code, 2016",
+   "Income Tax Department conducted a search at the corporate office and manufacturing units of the Company on October 29, 2025, search operations completed in early hours of November 04, 2025.",
+   "No corrective actions related to anti-competitive conduct were required, as there were no such cases reported during the reporting period.",
+   "No instances of product recalls were recorded.",
+   "No incidents of cybersecurity breaches, data privacy violations, or regulatory actions during the reporting period.",
+   "No adverse orders in intellectual property related disputes involving traditional knowledge.",
+   "The Company has disclosed the impact of pending litigation as at March 31, 2026 on its financial position",
+   "UP Trade Tax 1948 - Trade Tax Rs 0.05 Crore (1996-97) pending at Hon'ble High Court of Allahabad",
+   "U.P. Tax on Entry of Goods into Local Area Act, 2007 - Entry Tax Rs 0.88 Crore (2001-02) pending at Hon'ble High Court of Allahabad",
+   "U.P. Tax on Entry of Goods into Local Area Act, 2007 - Entry Tax Rs 1.77 Crore (2005-06) pending at Hon'ble High Court of Allahabad",
+   "U.P. Tax on Entry of Goods into Local Area Act, 2007 - Entry Tax Rs 1.35 Crore (2006-07) pending at Hon'ble High Court of Allahabad",
+   "U.P. Sugarcane (Purchase Tax) Act,1961 - Cane Purchase Tax Rs 2.88 Crore (2016-17 and 2017-18) pending at Hon'ble High Court of Allahabad",
+   "The Indian Stamp Act, 1899 - Stamp Duty Rs 18.01 Crore (2012-13) pending at Chief Controlling Revenue Authority, Allahabad",
+   "The Indian Stamp Act, 1899 - Stamp Duty Rs 0.25 Crore (2003-04) pending at Hon'ble High Court of Allahabad",
+   "No proceedings initiated or pending for holding any benami property under the Benami Transactions (Prohibition) Act, 1988",
+   "PIL Rashtriya Kisan Mazdoor Sangathan VS State of U.P. pending before Supreme Court regarding waiver of interest on delayed sugarcane payment for seasons 2012-13, 2013-14, 2014-15",
+   "Cane societies dispute with UP State Government regarding retrospective partial waiver of society commission for seasons 2012-13, 2014-15, 2015-16 pending before Supreme Court",
+   "Export fees on denatured alcohol for 2018-19 to 2024-25 contested; interim stay granted by Lucknow Bench of Allahabad High Court",
    "Pending litigation as at March 31, 2026 disclosed in consolidated financial statements (Refer Note 42)",
-   "Supreme Court Order dated October 23, 2024 upholding State's authority to regulate industrial alcohol; Assistant Excise Commissioner asked to calculate and deposit export fees on denatured alcohol for 2018-19 to 2024-25; contested through Industry Association, Lucknow Bench of Allahabad High Court granted interim stay; aggregate amount calculated Rs 14.17 crore"
+   "No proceedings initiated or pending for holding benami property under Benami Transactions (Prohibition) Act, 1988",
+   "Lease agreements for 2.53 hectare land at Tehsil Meerganj, Bareilly, UP not yet executed in company's name",
+   "PIL Rashtriya Kisan Mazdoor Sangathan VS State of U.P. - sugarcane interest waiver for seasons 2012-13, 2013-14, 2014-15 pending before Supreme Court",
+   "Cane societies dispute with UP Government on retrospective partial waiver of society commission for seasons 2012-13, 2014-15, 2015-16 pending before Supreme Court",
+   "Export fees on denatured alcohol for 2018-19 to 2024-25 contested, interim stay granted by Lucknow Bench of Allahabad High Court, amount calculated at Rs 14.17 crore",
+   "Income Tax Department search under Section 132 conducted October 29, 2025 to November 04, 2025"
   ],
   "contingent_liabilities": [
    {
-    "nature": "Pending litigation as at March 31, 2026",
-    "amount_cr": null
-   },
-   {
-    "nature": "Trade Tax under UP Trade Tax 1948",
+    "nature": "UP Trade Tax 1948 - Trade Tax",
     "amount_cr": 0.05
    },
    {
-    "nature": "Entry Tax under U.P. Tax on Entry of Goods into Local Area Act, 2007",
+    "nature": "U.P. Tax on Entry of Goods into Local Area Act, 2007 - Entry Tax",
     "amount_cr": 0.88
    },
    {
-    "nature": "Entry Tax under U.P. Tax on Entry of Goods into Local Area Act, 2007",
+    "nature": "U.P. Tax on Entry of Goods into Local Area Act, 2007 - Entry Tax",
     "amount_cr": 1.77
    },
    {
-    "nature": "Entry Tax under U.P. Tax on Entry of Goods into Local Area Act, 2007",
+    "nature": "U.P. Tax on Entry of Goods into Local Area Act, 2007 - Entry Tax",
     "amount_cr": 1.35
    },
    {
-    "nature": "Cane Purchase Tax under U.P. Sugarcane (Purchase Tax) Act, 1961",
+    "nature": "U.P. Sugarcane (Purchase Tax) Act,1961 - Cane Purchase Tax",
     "amount_cr": 2.88
    },
    {
-    "nature": "Stamp Duty under The Indian Stamp Act, 1899",
+    "nature": "The Indian Stamp Act, 1899 - Stamp Duty",
     "amount_cr": 18.01
    },
    {
-    "nature": "Stamp Duty under The Indian Stamp Act, 1899",
+    "nature": "The Indian Stamp Act, 1899 - Stamp Duty",
     "amount_cr": 0.25
    },
    {
-    "nature": "Statutory dues paid under protest",
+    "nature": "Statutory Dues Paid under Protest",
     "amount_cr": 0.61
    },
    {
     "nature": "Income Tax Demand",
-    "amount_cr": 0
+    "amount_cr": 1.11
    },
    {
     "nature": "GST, Trade Tax, Purchase tax and Entry Tax demands",
@@ -1239,21 +1556,27 @@
    },
    {
     "nature": "Income tax demand on processing of TDS return",
-    "amount_cr": 0
+    "amount_cr": 0.03
    },
    {
     "nature": "Pending cases of employees and others",
     "amount_cr": null
-   }
-  ],
-  "orders_or_contracts": [
-   {
-    "statement": "Business Transfer Agreement for transfer of sugar manufacturing undertaking comprising sugar and co-generation plant located at Meerganj, Bareilly, Uttar Pradesh on slump sale basis",
-    "value_cr": 305
    },
    {
-    "statement": "Business Transfer Agreement (BTA) on April 20, 2026 for transfer of one of its sugar manufacturing undertaking comprising sugar and co-generation plant located at Meerganj, Bareilly, Uttar Pradesh, on slump sale basis for an aggregate consideration of Rs 305 crores.",
-    "value_cr": 305
+    "nature": "Export fees on denatured alcohol (contested)",
+    "amount_cr": 14.17
+   },
+   {
+    "nature": "Statutory dues paid under protest",
+    "amount_cr": 0.61
+   },
+   {
+    "nature": "Income Tax Demand",
+    "amount_cr": 0
+   },
+   {
+    "nature": "Income tax demand on processing of TDS return",
+    "amount_cr": 0
    }
   ]
  }
