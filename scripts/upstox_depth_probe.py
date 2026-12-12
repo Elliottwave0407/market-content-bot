@@ -40,17 +40,33 @@ def jump(c):
         ch = abs(cl[i][1] / cl[i - 1][1] - 1) if cl[i - 1][1] else 0
         if ch > w[0]: w = (ch, cl[i][0])
     return round(w[0], 3), w[1]
-k = key_for("INE002A01018"); p("test key", k)
-froms = ["2000-01-01", "2005-01-01", "2010-01-01", "2015-01-01", "2020-01-01", "2022-01-01", "2023-01-01", "2024-01-01", "2025-01-01"]
-for tag, mk in (("v2", lambda f: f"{B}/v2/historical-candle/{k}/day/{to}/{f}"), ("v3", lambda f: f"{B}/v3/historical-candle/{k}/days/1/{to}/{f}")):
-    for f in froms:
-        try:
-            r, dt_ = get(mk(f)); j = r.json(); c = (j.get("data") or {}).get("candles") or []
-            first = min(x[0][:10] for x in c) if c else None
-            err = (j.get("errors") or [{}])[0].get("message") if j.get("errors") else ""
-            p(tag, "from", f, r.status_code, "rows", len(c), "first", first, str(err)[:150])
-            out[tag + "|" + f] = {"status": r.status_code, "rows": len(c), "first": first, "err": str(err)[:150]}
-        except Exception as e: p(tag, f, "ERR", repr(e)[:100])
+def jump(c):
+    cl = [(x[0][:10], x[4]) for x in sorted(c, key=lambda x: x[0])]; w = (0, None)
+    for i in range(1, len(cl)):
+        ch = abs(cl[i][1] / cl[i - 1][1] - 1) if cl[i - 1][1] else 0
+        if ch > w[0]: w = (ch, cl[i][0])
+    return round(w[0], 3), w[1]
+F10 = (dt.date.today() - dt.timedelta(days=3650)).isoformat()
+for nm, isin in {"Reliance (bonus 1:1 Oct 2024)": "INE002A01018", "Bajaj Finance (split+bonus Jun 2025)": "INE296A01032", "Netweb (listed 2023)": "INE0NT901020", "TCS": "INE467B01029", "HDFC Bank (bonus 2019, merger 2023)": "INE040A01034"}.items():
+    k = key_for(isin)
+    if not k: p(nm, "not in master"); continue
+    for ff in (F10, "2018-01-01"):
+        r, dt_ = get(f"{B}/v2/historical-candle/{k}/day/{to}/{ff}"); j = r.json(); c = (j.get("data") or {}).get("candles") or []
+        err = (j.get("errors") or [{}])[0].get("message") if j.get("errors") else ""
+        p(nm, "from", ff, r.status_code, "rows", len(c), "first", min(x[0][:10] for x in c) if c else None, "biggest 1-day move", jump(c) if c else None, str(err)[:80])
+        if c: out[nm + "|" + ff] = {"rows": len(c), "jump": jump(c)}
         time.sleep(0.3)
+ks = [key_for(r_["isin"]) for r_ in L[:800:10]]; ks = [k for k in ks if k][:60]
+t0 = time.time(); ok = 0; rowsn = 0; lim = {}
+for k in ks:
+    try:
+        r = requests.get(f"{B}/v2/historical-candle/{k}/day/{to}/{F10}", headers=H, timeout=60)
+        if r.status_code == 200: ok += 1; rowsn += len((r.json().get("data") or {}).get("candles") or [])
+        else: lim[r.status_code] = lim.get(r.status_code, 0) + 1
+        for h in ("x-ratelimit-limit-second", "x-ratelimit-remaining-second", "retry-after"):
+            if h in r.headers: lim[h] = r.headers[h]
+    except Exception as e: lim["err"] = repr(e)[:60]
+p("throughput", len(ks), "calls", ok, "ok", rowsn, "rows", round(time.time() - t0, 1), "s", lim)
+out["throughput"] = {"calls": len(ks), "ok": ok, "rows": rowsn, "secs": round(time.time() - t0, 1), "lim": lim}
 os.makedirs("store/coverage", exist_ok=True); json.dump(out, open("store/coverage/upstox_depth_probe.json", "w"), indent=0)
 publish()
