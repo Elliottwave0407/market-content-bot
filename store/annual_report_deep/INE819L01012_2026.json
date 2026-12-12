@@ -6,61 +6,11 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 614423,
  "chunks": 16,
- "chunks_ok": 14,
- "reread": 1,
+ "chunks_ok": 15,
+ "reread": 2,
  "facts": {
   "business": {
-   "description": "Elgi Rubber Company Limited is a listed company with plants in India, Sri Lanka, Brazil, and the USA. The company operates in the rubber and allied industry.",
-   "geographies": [
-    {
-     "name": "India",
-     "share_pct": null
-    },
-    {
-     "name": "Sri Lanka",
-     "share_pct": null
-    },
-    {
-     "name": "Brazil",
-     "share_pct": null
-    },
-    {
-     "name": "USA",
-     "share_pct": null
-    },
-    {
-     "name": "Domestic and international markets",
-     "share_pct": null
-    },
-    {
-     "name": "Africa",
-     "share_pct": null
-    },
-    {
-     "name": "Southeast Asia",
-     "share_pct": null
-    },
-    {
-     "name": "Latin America",
-     "share_pct": null
-    },
-    {
-     "name": "Australia",
-     "share_pct": null
-    },
-    {
-     "name": "Kenya",
-     "share_pct": null
-    },
-    {
-     "name": "Bangladesh",
-     "share_pct": null
-    },
-    {
-     "name": "Netherlands",
-     "share_pct": null
-    }
-   ],
+   "description": "Elgi Rubber Company Limited is engaged in the rubber and allied industry, including machine building.",
    "plants": [
     {
      "location": "Kanjikode, Palakkad",
@@ -132,6 +82,10 @@
     },
     {
      "location": "USA"
+    },
+    {
+     "location": "India",
+     "capacity": "Not specified"
     }
    ],
    "value_chain_position": "manufacturer",
@@ -164,17 +118,17 @@
     {
      "name": "Tyre retreading",
      "share_of_revenue_pct": null,
-     "note": "Precured retreading technology"
+     "note": "Precured retreading technology, end-to-end solutions including machinery, consumables, and repair products"
+    },
+    {
+     "name": "Retreaded Tyres and other technical products",
+     "share_of_revenue_pct": null,
+     "note": ""
     },
     {
      "name": "Retreading machinery",
      "share_of_revenue_pct": null,
-     "note": "End-to-end solutions including machinery, consumables, and repair products"
-    },
-    {
-     "name": "Retreaded Tyres",
-     "share_of_revenue_pct": null,
-     "note": "Core product mentioned in industry skills"
+     "note": ""
     },
     {
      "name": "Retread rubber",
@@ -183,74 +137,149 @@
     },
     {
      "name": "Finished goods",
-     "share_of_revenue_pct": null,
-     "note": "Sale of finished goods: Rs 3,452.66 million (2026), Rs 3,574.73 million (2025)"
+     "share_of_revenue_pct": 95.5,
+     "note": "Sale of finished goods constitutes the majority of product revenue"
     },
     {
      "name": "Traded goods",
-     "share_of_revenue_pct": null,
-     "note": "Sale of traded goods: Rs 74.51 million (2026), Rs 182.92 million (2025)"
+     "share_of_revenue_pct": 1.4,
+     "note": "Includes curing bags and other traded items"
+    },
+    {
+     "name": "Services",
+     "share_of_revenue_pct": 1.4,
+     "note": "Sale of services revenue"
+    },
+    {
+     "name": "Scrap sales",
+     "share_of_revenue_pct": 1.7,
+     "note": "Other operating revenue from scrap sales"
     },
     {
      "name": "Sale of service",
      "share_of_revenue_pct": null,
      "note": "Rs 38.54 million (2026), Rs 57.42 million (2025)"
+    }
+   ],
+   "geographies": [
+    {
+     "name": "United States of America",
+     "share_pct": null
     },
     {
-     "name": "Scrap sales",
-     "share_of_revenue_pct": null,
-     "note": "Rs 39.43 million (2026), Rs 20.33 million (2025)"
+     "name": "Brazil",
+     "share_pct": null
+    },
+    {
+     "name": "Sri Lanka",
+     "share_pct": null
+    },
+    {
+     "name": "Netherlands",
+     "share_pct": null
+    },
+    {
+     "name": "Kenya",
+     "share_pct": null
+    },
+    {
+     "name": "India",
+     "share_pct": null
+    },
+    {
+     "name": "Export markets (Africa, Southeast Asia, Latin America)",
+     "share_pct": null
+    },
+    {
+     "name": "India",
+     "share_pct": 73.7
+    },
+    {
+     "name": "Other Countries",
+     "share_pct": 26.3
+    },
+    {
+     "name": "Australia",
+     "share_pct": null
+    },
+    {
+     "name": "Bangladesh",
+     "share_pct": null
+    },
+    {
+     "name": "USA",
+     "share_pct": null
     }
    ],
    "brands_or_certifications": [
-    "IATF 16949:2015 certification"
+    "IATF 16949:2015"
    ],
    "customers": [
     "Fleet operators",
-    "Commercial transportation sector"
+    "Commercial transportation sector",
+    "Elgi Rubber Company LLC, USA",
+    "Elgi Rubber Company Limited, Sri Lanka",
+    "Borrachas e Equipamentos Elgi Ltda, Brasil",
+    "Rubber Resources B.V., The Netherlands",
+    "LRG Technologies Limited",
+    "Elgi Equipments Limited",
+    "ATS Elgi Limited"
    ],
    "raw_materials": [
-    "Rubber"
+    "Rubber",
+    "Raw materials (imported and indigenous)",
+    "Packing materials",
+    "Stores and spare parts"
    ],
    "end_markets": [
     "Automobile ancillary",
     "Commercial transportation",
     "Logistics networks",
-    "tyre industry",
     "Rubber Industry"
    ]
   },
   "auditor": {
-   "name": "Arun & Co, Chartered Accountants",
+   "name": "Arun & Co",
    "opinion": "The report of the Statutory Auditor for the year ended March 31, 2026 does not contain any qualifications, reservations, adverse remarks or disclaimers.",
    "qualifications_or_emphasis": [
     "Company has not included the agenda relating to consideration of dividend, if any, for the financial year ended March 31, 2025 in the prior intimation for the Board meeting held on May 29, 2025. NSE imposed a fine of Rs. 11,800/- which was paid on June 16, 2025.",
-    "Accounting software for retreading division did not have audit trail feature throughout the year; audit trail feature not operating for that division.",
-    "The Company has not enabled the audit trail (edit log) functionality in its accounting software, for its retreading division, as required by Rule 3(1) of the Companies (Accounts) Rules, 2014 (as amended). Our opinion is not modified in respect of this matter.",
-    "Three foreign subsidiaries have incurred significant losses and have negative net worth as at March 31, 2026. Management assessed going concern based on continued financial support from Holding Company.",
-    "Did not audit financial information of 7 foreign subsidiaries (including Rubber Resources B.V. upto 26 January 2026) - total assets Rs.1,234.30 million, total revenue Rs.1,543.80 million, total net loss Rs.2,021.73 million. Opinion based on reports of other auditors.",
-    "Holding Company has not enabled audit trail (edit log) functionality in its accounting software for its retreading division as required by Rule 3(1) of Companies (Accounts) Rules, 2014 (as amended). Opinion not modified in respect of this matter."
+    "Accounting software for retreading division did not have audit trail feature throughout the year",
+    "The Company has not enabled the audit trail (edit log) functionality in its accounting software, for its retreading division, as required by Rule 3(1) of the Companies (Accounts) Rules, 2014 (as amended).",
+    "Three foreign subsidiaries have incurred significant losses and have negative net worth as at March 31, 2026. Management assessed no material uncertainty on going concern basis due to continued financial support from Holding Company.",
+    "Did not audit financial information of 7 foreign subsidiaries (including Rubber Resources B.V. upto 26 January 2026) - total assets Rs 1,234.30 million, total revenue Rs 1,543.80 million, total net loss Rs 2,021.73 million. Opinion based on reports of other auditors.",
+    "Holding Company has not enabled audit trail (edit log) functionality in its accounting software for retreading division as required by Rule 3(1) of Companies (Accounts) Rules, 2014 (as amended). Opinion not modified in respect of this matter."
    ],
    "key_audit_matters": [
-    "Impairment of Investment, Loans and Receivables relating to the Step-down Foreign Subsidiary (Rubber Resources B.V., Netherlands entered liquidation on 26th January 2026; full impairment provision recognised: investment Rs. 363.84 million, loans Rs. 544.16 million, receivables Rs. 253.61 million)",
-    "Evaluation of uncertain tax positions (matters under dispute involving significant judgment)",
-    "Accounting for Loss of Control and Deconsolidation of the Step-down Foreign Subsidiary (Rubber Resources B.V., Netherlands) - liquidation proceedings commenced 26 January 2026, deconsolidation per Ind AS 110"
+    "Impairment of Investment, Loans and Receivables relating to the Step-down Foreign Subsidiary (Rubber Resources B.V., Netherlands) - full impairment provision recognised: investment Rs. 363.84 million, loans Rs. 544.16 million, receivables Rs. 253.61 million",
+    "Evaluation of uncertain tax positions",
+    "Accounting for Loss of Control and Deconsolidation of the Step-down Foreign Subsidiary (Rubber Resources B.V., Netherlands) - liquidation proceedings commenced 26 January 2026, deconsolidation per Ind AS 110",
+    "Audit trail (edit log) functionality not enabled in accounting software for retreading division of holding company",
+    "Impairment of receivables from subsidiary under liquidation",
+    "Loss on disposal of subsidiary",
+    "Statutory impact of new labour code"
    ]
   },
   "governance": {
    "director_changes": [
-    "R Vidhya Shankar ceased as Company Secretary effective 04-06-2025",
-    "Ashty David appointed as Company Secretary effective 29-05-2025",
-    "Ashty David (DIN: 01813998) appointed as Additional Director (Non-Executive Independent) effective May 29, 2025, approved by members at 19th AGM on August 11, 2025",
-    "R Vidhya Shankar (DIN: 00002498) resigned as Non-Executive Independent Director effective June 4, 2025",
+    "R Vidhya Shankar (upto 04-06-2025)",
+    "Ashty David (from 29-05-2025)",
+    "Ashty David (DIN: 01813998) appointed as Independent Director for 5 years effective May 29, 2025, approved by members at 19th AGM on August 11, 2025",
+    "R Vidhya Shankar (DIN: 00002498) resigned as Non-Executive Independent Director effective June 4, 2025 due to potential conflict of interest",
     "Sudarsan Varadaraj (DIN: 00133533) re-appointment as Chairman and Managing Director for 5 years effective January 1, 2027, subject to member approval",
     "Harsha Varadaraj (DIN: 06856957) re-appointment as Whole-time Director (Executive Director) for 5 years effective November 6, 2026, subject to member approval",
     "Changes in the composition of the Board of Directors that took place during the period under review were carried out in compliance with the provisions of the Act.",
-    "R. Vidhya Shankar resigned as Non-Executive Independent Director effective 04th June 2025 due to potential conflict of interest with Karur Vysya Bank Limited",
-    "Ashty David appointed as Non-Executive Independent Director for first term of 5 consecutive years effective from May 29, 2025",
+    "R. Vidhya Shankar (DIN: 00002498) resigned as Non-Executive Independent Director with effect from 04th June 2025 due to potential conflict of interest arising from his continued position as an Independent Director on the Board of Karur Vysya Bank Limited",
+    "Ashty David (DIN: 01813998) appointed as Non-Executive Independent Director for a first term of 5 consecutive years effective from May 29, 2025",
     "Mr. Sarathraj Selvakumar appointed as Independent Director for first term of 5 years effective 14-08-2024",
     "Mrs. Parvathi Srinivasan appointed as Independent Director for first term of 5 years effective 01-09-2024",
-    "Mr. Ashty David appointed as Independent Director for first term of 5 years effective 29-05-2025"
+    "Mr. Ashty David appointed as Independent Director for first term of 5 years effective 29-05-2025",
+    "MD Selvaraj (upto 26.09.2024) Non Executive Director",
+    "Vijayraghunath (upto 26.09.2024) Non Executive Director",
+    "V Bhuvaneshwari (upto 26.09.2024) Non Executive Director",
+    "Sarathraj Selvakumar (from 14.08.2024) Non Executive Director",
+    "Parvathi Srinivasan (from 01.09.2024) Non Executive Director",
+    "R. Vidhya Shankar (upto 04.06.2025) Non Executive Director",
+    "Ashty David (from 29.05.2025) Non Executive Director"
    ],
    "top_shareholders": [
     {
@@ -294,10 +323,6 @@
      "pct": 0.04
     },
     {
-     "name": "Key Managerial Personnel",
-     "pct": 0.0
-    },
-    {
      "name": "Mutual Funds",
      "pct": 0.0
     },
@@ -306,8 +331,16 @@
      "pct": 0.0
     },
     {
+     "name": "Key Managerial Personnel",
+     "pct": 0.0
+    },
+    {
      "name": "LRG Technologies Limited",
      "pct": 7.08
+    },
+    {
+     "name": "Elgi Equipments Limited",
+     "pct": null
     },
     {
      "name": "Varshini Varadaraj",
@@ -318,7 +351,7 @@
      "pct": 0.28
     }
    ],
-   "auditor_change": "M/s. Arun & Co. converted from sole proprietorship to partnership firm; casual vacancy filled and re-appointed for 5 years from conclusion of 19th AGM till conclusion of 24th AGM (2030)",
+   "auditor_change": "M/s. Arun & Co. converted from sole proprietorship to partnership firm, causing casual vacancy. Members approved appointment of partnership firm as Statutory Auditor at 19th AGM on August 11, 2025 for period till conclusion of 24th AGM in 2030.",
    "promoter_holding_pct": 65.03
   },
   "people": {
@@ -344,14 +377,6 @@
      "role": "Non Executive Director"
     },
     {
-     "name": "R Vidhya Shankar",
-     "role": "Company Secretary (upto 04-06-2025)"
-    },
-    {
-     "name": "Ashty David",
-     "role": "Company Secretary (from 29-05-2025)"
-    },
-    {
      "name": "SR Venkatachalam",
      "role": "Chief Financial Officer"
     },
@@ -370,10 +395,6 @@
     {
      "name": "Sudarsan Varadaraj",
      "role": "Chairman and Managing Director"
-    },
-    {
-     "name": "Harsha Varadaraj",
-     "role": "Whole-time Director (Designated as Executive Director)"
     },
     {
      "name": "Faizur Rehman Allaudeen",
@@ -417,64 +438,64 @@
   "other_notable": [
    "20th AGM scheduled for August 27, 2026 at 10:00 AM IST through VC/OAVM",
    "Register of members and share transfer books closed from August 21, 2026 to August 27, 2026",
-   "Cost Auditor re-appointment: M/s. P. Mohan Kumar & Co., Cost Accountants for FY 2026-27 at remuneration of Rs 90,000 plus taxes and expenses",
-   "Registrar & Share Transfer Agent: MUFG Intime India Private Limited (formerly Link Intime India Private Limited)",
+   "Special resolution for re-appointment of Sudarsan Varadaraj as Chairman & Managing Director for 5 years from January 1, 2027",
+   "Special resolution for re-appointment of Harsha Varadaraj as Whole-time Director (Executive Director) for 5 years from November 6, 2026",
+   "Ordinary resolution for ratification of Cost Auditor remuneration of Rs 90,000 plus taxes for FY 2026-27",
+   "Sudarsan Varadaraj will attain age of 70 years on January 22, 2027",
+   "Salary of INR 500,000 per month for 3 years for both Sudarsan Varadaraj and Harsha Varadaraj",
+   "Commission on net profits at Board's discretion subject to statutory limits",
+   "Perquisites restricted to amount equal to salary drawn per annum",
+   "Minimum remuneration payable in case of loss or inadequacy of profits per Schedule V",
+   "Directors liable to retire by rotation",
+   "No sitting fees for attending Board/Committee meetings",
+   "MUFG Intime India Private Limited (formerly Link Intime India Private Limited) is Registrar & Share Transfer Agent",
    "Statutory Auditors: Arun & Co, Chartered Accountants, Tirunelveli",
+   "Cost Auditor: P. Mohan Kumar & Co., Cost Accountants, Coimbatore",
    "Internal Auditor: Reddy, Goud & Janardhan, Chartered Accountants, Bengaluru",
    "Secretarial Auditor: C N Paramasivam, Company Secretary in Practice, Coimbatore",
    "Bankers: HDFC Bank Limited, Axis Bank Limited, The Federal Bank Limited, CSB Bank Limited, RBL Bank Limited",
-   "20th AGM scheduled through VC/OAVM on August 20, 2026",
-   "Remote e-voting period: August 24, 2026 (09:00 AM IST) to August 26, 2026 (05:00 PM IST)",
-   "Cut-off date for e-voting: August 20, 2026",
+   "20th AGM scheduled through VC/OAVM on cut-off date Thursday, August 20, 2026",
+   "Remote e-voting period: Monday, 24th August, 2026 at 09:00 AM (IST) to Wednesday, 26th August, 2026 at 05:00 PM (IST)",
    "Scrutinizer: Mr. M D Selvaraj, Managing Partner of M/s. MDS & Associates LLP",
    "RTA: MUFG Intime India Private Limited (formerly Link Intime India Private Limited)",
    "Company website: www.elgirubber.com",
-   "Financial performance FY 2025-26: Turnover Rs 2,362.71 million, Loss before tax Rs 240.63 million, Loss after tax Rs 1,149.44 million",
-   "Financial performance FY 2024-25: Turnover Rs 2,272.28 million, Loss before tax Rs 48.99 million, Loss after tax Rs 42.57 million",
-   "Paid-up Capital: Rs 50.05 million (both years)",
-   "Reserves & Surplus: Rs 1,897.91 million (FY26) vs Rs 3,044.13 million (FY25)",
-   "Basic EPS: Rs -22.97 (FY26) vs Rs -0.85 (FY25)",
-   "Sudarsan Varadaraj past remuneration: Rs 7.75 million (FY26), Rs 7.89 million (FY25), Rs 8.30 million (FY24)",
-   "Harsha Varadaraj past remuneration: Rs 2.77 million (FY26), Rs 2.86 million (FY25), Rs 3.43 million (FY24)",
-   "Special resolution proposed for Sudarsan Varadaraj remuneration for 3 years from January 1, 2027",
-   "Special resolution proposed for Harsha Varadaraj remuneration for 3 years from November 6, 2026",
+   "Email for queries: info@in.elgirubber.com",
+   "Registered Office: Coimbatore, Tamil Nadu, India",
+   "Special resolution for payment of remuneration to Sudarsan Varadaraj in excess of limits for 3 years w.e.f. January 01, 2027",
+   "Special resolution for payment of remuneration to Harsha Varadaraj in excess of limits for 3 years w.e.f. November 06, 2026",
+   "Financial performance (Rs. in million): FY 31.03.2026 Turnover 2,362.71, Profit before tax (240.63), Profit after tax (1,149.44), Paid-up Capital 50.05, Reserves & Surplus 1,897.91, Basic EPS (22.97); FY 31.03.2025 Turnover 2,272.28, Profit before tax (48.99), Profit after tax (42.57), Paid-up Capital 50.05, Reserves & Surplus 3,044.13, Basic EPS (0.85)",
+   "Past remuneration Sudarsan Varadaraj: FY26 Rs.7.75 Million, FY25 Rs.7.89 Million, FY24 Rs.8.30 Million",
+   "Past remuneration Harsha Varadaraj: FY26 Rs.2.77 Million, FY25 Rs.2.86 Million, FY24 Rs.3.43 Million",
    "Company incorporated on October 16, 2006",
-   "CSR Committee dissolved effective November 10, 2021; CSR functions discharged by Board of Directors",
-   "Company has 7 wholly-owned subsidiaries and 2 step-down subsidiaries (including Rubber Resources B.V. up to January 26, 2026)",
-   "Authorized Share Capital: INR 380.30 million (380,300,000 equity shares of Re.1/- each)",
-   "Issued, subscribed and paid-up share capital: INR 50.05 million (50,050,000 equity shares of Re.1/- each)",
-   "No fresh issue of shares during the year",
-   "Secretarial Auditor: C N Paramasivam (FCS 4654, COP 3687) appointed for 5 years from FY 2025-26 to FY 2029-30",
-   "Cost Auditor: M/s. P Mohan Kumar & Co (Firm Registration No. 100490) re-appointed for FY 2026-27",
-   "Statutory Auditor holds valid Peer Review Certificate from ICAI",
-   "Secretarial Auditor holds valid Peer Review Certificate from ICSI",
-   "Company has obtained Credit Rating on fixed deposits: IVR BB+/Stable from Infomerics Valuation and Rating Limited",
-   "No unclaimed dividend transferred to IEPF during the year",
-   "No frauds reported by Statutory Auditors under Section 143(12)",
-   "Internal financial controls confirmed as adequate by Board of Directors",
-   "CSR Committee dissolved with effect from 10th November, 2021; roles discharged by Board of Directors",
-   "CSR obligation for the financial year: Nil after set-off of excess amount spent of Rs 1.08 million in previous financial year",
-   "Foreign exchange earned: Rs 630.55 million; Foreign exchange outgo: Rs 203.36 million",
-   "No complaints received under Sexual Harassment of Women at Workplace Act during the year",
-   "Company has a Whistle Blower Policy available on website www.elgirubber.com",
-   "Company is in compliance with Maternity Benefit Act, 1961 and Amendment Act, 2017",
-   "Secretarial Audit conducted by C N PARAMASIVAM, FCS No.: 4654, C P No.: 3687",
-   "Ratio of remuneration of each director to employee's median remuneration: Sudarsan Varadaraj 17:1, Harsha Varadaraj 17:1",
+   "Foreign investments or collaborations: Refer to note 8 of the Standalone Financial Statements",
+   "No dividend recommended for FY 2025-26 due to loss",
+   "CSR Committee dissolved effective November 10, 2021; Board now discharges CSR functions",
+   "Company has 7 wholly-owned subsidiaries and 2 step-down subsidiaries (including Rubber Resources B.V. until January 26, 2026)",
+   "No material changes affecting financial position between end of financial year and date of report",
+   "No frauds reported by auditors under Section 143(12)",
+   "No significant orders by regulators/courts/tribunals impacting going concern",
+   "No applications/proceedings under Insolvency and Bankruptcy Code, 2016",
+   "No one-time settlement with banks/financial institutions",
+   "Internal financial controls deemed adequate by Board",
+   "Cost Auditor M/s. P Mohan Kumar & Co re-appointed for FY 2026-27",
+   "Secretarial Auditor C N Paramasivam appointed for 5 years from FY 2025-26 to FY 2029-30",
+   "CSR Committee dissolved with effect from 10th November, 2021; roles discharged by Board of Directors.",
+   "Total CSR obligation for the financial year: Nil (after set-off of excess amount spent of Rs 1.08 million in previous financial year).",
+   "Foreign exchange earned: Rs 630.55 million; Foreign exchange outgo: Rs 203.36 million.",
+   "Expenditure incurred on research and development: Nil.",
+   "No complaints received under Sexual Harassment of Women at Workplace Act during the year.",
+   "Company complied with Maternity Benefit Act, 1961 and Amendment Act, 2017.",
+   "Whistle Blower Policy available on company website www.elgirubber.com.",
+   "Secretarial Audit conducted by C N PARAMASIVAM, FCS No.: 4654, C P No.: 3687.",
+   "Ratio of remuneration of each director to employee's median remuneration: Sudarsan Varadaraj 17:1, Harsha Varadaraj 17:1.",
+   "Sitting fees paid to non-executive directors not considered as remuneration",
+   "Percentage increase in remuneration: Sudarsan Varadaraj (Chairman & Managing Director): Nil; Harsha Varadaraj (Executive Director): 5.05%; SR Venkatachalam (CFO): 5.02%; Faizur Rehman Allaudeen (Company Secretary): 17.62%",
+   "Percentage increase in median remuneration of employees: 3.37%",
+   "Average percentile increase in remuneration for employees other than managerial personnel: 3.37%",
+   "No persons employed drawing remuneration in excess of limits under Rule 5(2) of Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014",
    "Board comprises 6 directors: Executive Chairman & Managing Director, Whole-time Director (Executive Director), and 4 Non-Executive Directors (3 Independent including 1 Woman Independent Director)",
    "7 board meetings held during FY 2025-26",
-   "Audit Committee met 7 times, Nomination and Remuneration Committee met 2 times, Stakeholders Relationship Committee met 11 times",
-   "2 shareholder complaints received and resolved during FY 2025-26",
-   "Postal ballot conducted June 26 - July 31, 2025 for special resolution to sell/lease/transfer/dispose shareholding in material wholly owned subsidiary in Netherlands and/or its step-down subsidiary/assets",
-   "Special resolution passed with 100% votes in favour (3,28,80,721 votes) and negligible against (1,523 votes)",
-   "Risk Management Committee not applicable to the company",
-   "CSR Committee not required per Section 135(9) effective 22nd January 2021; functions discharged by Board",
-   "No employee stock option scheme",
-   "No commission paid to Non-Executive Directors",
-   "Remuneration policy affirmed; no persons employed drawing remuneration in excess of Rule 5(2) limits",
-   "K Thangamuthu, Vice President - Finance, resigned effective close of business hours April 04, 2025",
-   "Jayasree NV appointed as General Manager \u2013 Finance effective March 17, 2025",
-   "Financial results published in Business Standard (English) and Malai Murasu (Tamil)",
-   "Shares listed on NSE (Scrip: ELGIRUBCO, ISIN: INE819L01012)"
+   "Audit Committee met 7 times during FY 2025-26"
   ],
   "outlook": [
    {
@@ -486,19 +507,11 @@
     "period": "ongoing"
    },
    {
-    "statement": "The Company is taking initiatives aimed at improving operational performance, optimizing costs, and sustainable long-term business growth. The Company continues to focus on strengthening exports and enhancing customer relationships across domestic and international markets and remains committed to improving operational efficiencies, maintaining prudent financial discipline, and enhancing stakeholder value over the long term.",
+    "statement": "The Company is taking initiatives aimed at improving operational performance, optimizing costs, and sustainable long-term business growth. The West Asia crisis continues to intensify operational concerns during the current year. The Company continues to focus on strengthening exports and enhancing customer relationships across domestic and international markets and remains committed to improving operational efficiencies, maintaining prudent financial discipline, and enhancing stakeholder value over the long term. As part of the Company's ongoing efforts to strengthen its financial position and improve liquidity, it is evaluating opportunities to reduce debt through the monetization of non-operational assets.",
     "period": "current year"
    },
    {
-    "statement": "The operations at the Company's manufacturing facility at Sriperumbudur improved significantly during the year. The process improvement initiatives and environmental control modifications have been substantially completed, and the factory is presently operating satisfactorily with better performance expected during the current year.",
-    "period": "current year"
-   },
-   {
-    "statement": "The West Asia crisis continues to intensify operational concerns during the current year.",
-    "period": "current year"
-   },
-   {
-    "statement": "The company is positive outlook for FY 2026-27, supported by favorable industry trends and strategic initiatives. The Indian economy is projected to maintain its growth trajectory, creating a conducive environment for sectors that drive demand for our products. The retreading industry is expected to strengthen further as sustainability and cost efficiency become increasingly important for fleet operators. The commercial vehicle segment, a key driver for our retreading business, is projected to grow steadily, supported by infrastructure development and expansion of logistics networks.",
+    "statement": "The company is positive outlook for FY 2026-27, supported by favorable industry trends and strategic initiatives. The Indian economy is projected to maintain its growth trajectory. The retreading industry is expected to strengthen further as sustainability and cost efficiency become increasingly important for fleet operators. The commercial vehicle segment, a key driver for our retreading business, is projected to grow steadily, supported by infrastructure development and expansion of logistics networks.",
     "period": "FY 2026-27"
    }
   ],
@@ -510,20 +523,30 @@
    "uncertainty in key overseas markets",
    "volatility in raw material prices",
    "West Asia crisis intensifying operational concerns",
-   "high finance cost on account of borrowings",
-   "pressure on margins due to market not fully absorbing raw material cost increases",
    "Fluctuations in raw material prices",
    "Supply chain disruptions",
    "Regulatory changes",
    "Rubber prices susceptible to fluctuations driven by global supply-demand dynamics and environmental factors",
    "Ongoing vulnerabilities in global supply chains may impact availability of raw materials and disrupt export logistics",
    "Commodity price risk or foreign exchange risk and foreign exchange hedging activities: Not Applicable",
-   "Company has not enabled the audit trail (edit log) functionality in its accounting software, for its retreading division, as required by Rule 3(1) of the Companies (Accounts) Rules, 2014 (as amended).",
-   "Step-down foreign subsidiary Rubber Resources B.V., Netherlands entered liquidation proceedings on 26th January 2026",
+   "The Company has not enabled the audit trail (edit log) functionality in its accounting software, for its retreading division, as required by Rule 3(1) of the Companies (Accounts) Rules, 2014 (as amended).",
+   "Foreign currency exchange rate fluctuations",
+   "Interest rate risk on borrowings",
+   "Credit risk from trade receivables and financial instruments",
+   "Liquidity risk in meeting financial obligations",
+   "Impairment of investments in subsidiaries",
+   "Provision for loan receivables from wholly owned subsidiary",
+   "Dependence on key management personnel",
+   "Concentration of revenue from limited customers",
+   "Step-down foreign subsidiary Rubber Resources B.V. entered liquidation proceedings on 26th January 2026",
    "Three foreign subsidiaries have incurred significant losses and have negative net worth as at March 31, 2026",
-   "Impairment loss of Rs. 252.80 million recognised on receivables from subsidiary under liquidation",
-   "Going concern assessment dependent on continued financial support from Holding Company",
+   "Impairment loss of Rs 252.80 million recognised on receivables from subsidiary under liquidation",
+   "Uncertainty regarding timing and quantum of recoveries from liquidation proceedings",
    "Audit trail (edit log) functionality not enabled in accounting software for retreading division as required by Rule 3(1) of Companies (Accounts) Rules, 2014",
+   "Impairment of receivables from subsidiary under liquidation",
+   "Loss on disposal of subsidiary",
+   "Significant decline in total equity from Rs 1,790.91 million to Rs 756.93 million",
+   "Profit before tax from continuing operations negative at Rs (2,410.62) million",
    "investment risk",
    "interest rate risk",
    "salary risk",
@@ -536,34 +559,39 @@
     "business": ""
    },
    {
-    "name": "Rubber Resources B.V., Netherlands",
+    "name": "Rubber Resources B.V.",
     "holding_pct": null,
-    "business": "wholly owned material step-down subsidiary (voluntarily liquidated on 26th January, 2026)"
+    "business": "wholly owned material step-down subsidiary in Netherlands, voluntarily liquidated on 26th January 2026"
    },
    {
-    "name": "Elgi Rubber Company Limited, Kenya",
+    "name": "Elgi Rubber Company Limited (Kenya)",
     "holding_pct": null,
-    "business": "wholly owned subsidiary, inoperative for past four financial years, maintained as dormant"
+    "business": "wholly owned subsidiary in Kenya, inoperative for past four financial years, maintained as dormant"
    },
    {
-    "name": "Wholly owned operating subsidiaries in United States of America, Brazil, and Sri Lanka",
+    "name": "Wholly owned operating subsidiaries in USA, Brazil, Sri Lanka",
     "holding_pct": null,
     "business": "continue to deliver satisfactory performance and contribute positively to international operations"
    },
    {
     "name": "Elgi Rubber Company Holding B.V.",
     "holding_pct": null,
-    "business": "Wholly owned material subsidiary, Netherlands"
+    "business": "Wholly owned material subsidiary, The Netherlands"
    },
    {
     "name": "Rubber Resources B.V.",
     "holding_pct": null,
-    "business": "Wholly-owned material step down subsidiary, Netherlands"
+    "business": "Wholly-owned material step down subsidiary of the Company, The Netherlands"
    },
    {
     "name": "material wholly owned subsidiary in Netherlands",
     "holding_pct": null,
-    "business": "material wholly owned subsidiary"
+    "business": ""
+   },
+   {
+    "name": "Step Down Subsidiary",
+    "holding_pct": null,
+    "business": ""
    },
    {
     "name": "Elgi Rubber Company Holdings B.V.",
@@ -574,9 +602,54 @@
     "business": "Material subsidiary incorporated in USA on 08.04.2009"
    },
    {
-    "name": "Investment in Subsidiaries",
-    "holding_pct": null,
-    "business": ""
+    "name": "Elgi Rubber Company LLC, USA",
+    "holding_pct": 100,
+    "business": "Rubber industry subsidiary"
+   },
+   {
+    "name": "Elgi Rubber Company Limited, Kenya",
+    "holding_pct": 99.99,
+    "business": "Rubber industry subsidiary"
+   },
+   {
+    "name": "Elgi Rubber Company Limited, Sri Lanka",
+    "holding_pct": 99.99,
+    "business": "Rubber industry subsidiary"
+   },
+   {
+    "name": "Treadsdirect Limited, Bangladesh",
+    "holding_pct": 100,
+    "business": "Rubber industry subsidiary"
+   },
+   {
+    "name": "Borrachas e Equipamentos Elgi Ltda, Brasil",
+    "holding_pct": 99.99,
+    "business": "Rubber industry subsidiary"
+   },
+   {
+    "name": "Elgi Rubber Company Holdings B.V., The Netherlands",
+    "holding_pct": 100,
+    "business": "Holding company for European operations"
+   },
+   {
+    "name": "Rubber Resources B.V., The Netherlands",
+    "holding_pct": 100,
+    "business": "Step-down subsidiary (wholly owned)"
+   },
+   {
+    "name": "Elgi Rubber Company B.V., The Netherlands",
+    "holding_pct": 100,
+    "business": "Step-down subsidiary"
+   },
+   {
+    "name": "Pincott International Pty Limited, Australia",
+    "holding_pct": 100,
+    "business": "Rubber industry subsidiary"
+   },
+   {
+    "name": "Titan Tyrecare Products LLP",
+    "holding_pct": 100,
+    "business": "Limited Liability Partnership"
    },
    {
     "name": "Borrachas e Equipamentos Elgi Ltda, Brazil",
@@ -611,7 +684,12 @@
    {
     "name": "Elgi Rubber Company Holdings B.V, The Netherlands",
     "holding_pct": 100.0,
-    "business": "Rubber business (includes wholly owned subsidiaries Elgi Rubber Company B.V and Rubber Resources B.V)"
+    "business": "Holding company with wholly owned subsidiaries Elgi Rubber Company B.V and Rubber Resources B.V"
+   },
+   {
+    "name": "Subsidiary under liquidation",
+    "holding_pct": null,
+    "business": ""
    },
    {
     "name": "Pincott International Pty Limited",
@@ -649,37 +727,15 @@
     "business": ""
    }
   ],
-  "capex_plans": [
-   {
-    "item": "monetization of non-operational assets to reduce debt",
-    "amount_cr": null,
-    "timeline": "ongoing"
-   },
-   {
-    "item": "44KVA Solar Panel",
-    "amount_cr": 0.256,
-    "timeline": "Installed during the year"
-   },
-   {
-    "item": "G4X Mill Panel",
-    "amount_cr": 1.275,
-    "timeline": "Installed during the year"
-   },
-   {
-    "item": "Refiner Mill Panel",
-    "amount_cr": 0.219,
-    "timeline": "Installed during the year"
-   }
-  ],
   "related_party": [
    {
     "party": "LRG Technologies Limited",
-    "nature": "material related party transactions approved by members at 19th AGM held on 11th August, 2025",
+    "nature": "material related party transactions approved by members at 19th AGM held on 11th August 2025",
     "amount_cr": null
    },
    {
     "party": "LRG Technologies Limited",
-    "nature": "Purchase of goods or materials of any kind, Sale of goods or materials of any kind, Availing of services of any kind, Rendering of services of any kind, Leasing of property of any kind, Purchases or sale of asset of any kind",
+    "nature": "A public limited company belonging to Promoter Group in which Sudarsan Varadaraj, Dr. Jairam Varadaraj, Harsha Varadaraj are interested as Directors/Relative of Director and holding more than 2% of its paid-up capital along with their relatives. Transactions: Purchase of goods or materials of any kind, Sale of goods or materials of any kind, Availing of services of any kind, Rendering of services of any kind, Leasing of property of any kind, Purchases or sale of asset of any kind",
     "amount_cr": 50
    },
    {
@@ -719,23 +775,88 @@
    },
    {
     "party": "Related Parties",
-    "nature": "Loan from related parties",
-    "amount_cr": 8.88
-   },
-   {
-    "party": "Related Parties",
-    "nature": "Deposit From Member (including related party)",
-    "amount_cr": 7.05
-   },
-   {
-    "party": "Related Parties",
-    "nature": "Current Maturities of Deposit from Members (including related party)",
-    "amount_cr": 1.58
+    "nature": "Loans and Advances (Provision for impairment)",
+    "amount_cr": 60.83
    },
    {
     "party": "Related Parties",
     "nature": "Due from related parties",
     "amount_cr": 16.08
+   },
+   {
+    "party": "Related Parties",
+    "nature": "Due from related parties (Provision for Credit Impairment)",
+    "amount_cr": 12.11
+   },
+   {
+    "party": "Related Parties",
+    "nature": "Deposit From Member (including related party) - Non-current",
+    "amount_cr": 7.05
+   },
+   {
+    "party": "Related Parties",
+    "nature": "Deposit From Member (including related party) - Current Maturities",
+    "amount_cr": 1.58
+   },
+   {
+    "party": "Related Parties",
+    "nature": "Loan from related parties - Current",
+    "amount_cr": 8.88
+   },
+   {
+    "party": "Elgi Rubber Company LLC, USA",
+    "nature": "Subsidiary - Sale of goods, rendering of services, commission paid, loan repaid, guarantees extended, interest reversal, trade receivables, other receivables, amount receivable",
+    "amount_cr": 43.96
+   },
+   {
+    "party": "Elgi Rubber Company Limited, Sri Lanka",
+    "nature": "Subsidiary - Sale of goods, dividend received, trade receivables",
+    "amount_cr": 3.74
+   },
+   {
+    "party": "Borrachas e Equipamentos Elgi Ltda, Brasil",
+    "nature": "Subsidiary - Sale of goods, interest reversal, trade receivables, amount receivable",
+    "amount_cr": 40.91
+   },
+   {
+    "party": "Rubber Resources B.V., The Netherlands",
+    "nature": "Step-down subsidiary - Sale of goods, purchase of goods, rendering of services, guarantees reduced, interest reversal, provisions for trade/other receivables/advances/loan/investment",
+    "amount_cr": 114.63
+   },
+   {
+    "party": "Elgi Rubber Company Holdings B.V., The Netherlands",
+    "nature": "Subsidiary - Rendering of services, loan given, guarantees extended, provisions for other receivables/loan/investment",
+    "amount_cr": 26.32
+   },
+   {
+    "party": "Elgi Equipments Limited",
+    "nature": "Other related party - Purchase of goods, rendering of services, dividend received, trade receivables",
+    "amount_cr": 0.12
+   },
+   {
+    "party": "LRG Technologies Limited",
+    "nature": "Other related party - Sale of goods, purchase of goods, rendering of services, receiving of services, security deposit, trade payables",
+    "amount_cr": 5.9
+   },
+   {
+    "party": "Sudarsan Varadaraj",
+    "nature": "Chairman and Managing Director - Managerial remuneration, interest paid, loans taken/repaid, loan payable",
+    "amount_cr": 7.07
+   },
+   {
+    "party": "Harsha Varadaraj",
+    "nature": "Executive Director - Managerial remuneration, interest paid, loans taken/repaid, loan payable",
+    "amount_cr": 2.59
+   },
+   {
+    "party": "Bharathi Varadaraj",
+    "nature": "Relative of KMP - Interest paid, deposit taken, deposit from members",
+    "amount_cr": 3.15
+   },
+   {
+    "party": "Varshini Varadaraj",
+    "nature": "Relative of KMP - Interest paid, deposit taken, deposit from members",
+    "amount_cr": 3.9
    },
    {
     "party": "Related party",
@@ -749,20 +870,20 @@
    },
    {
     "party": "Related party",
-    "nature": "Other payables to related party",
-    "amount_cr": 0.005
+    "nature": "Deposit From Members (including related party)",
+    "amount_cr": 7.05
    },
    {
     "party": "Related party",
-    "nature": "Deposit From Members (including related party)",
-    "amount_cr": 7.05
+    "nature": "Other payables to related party",
+    "amount_cr": 0.005
    }
   ],
   "borrowings": [
    {
     "lender_or_type": "public deposits",
     "amount_cr": 7.05,
-    "note": "Deposits as on 31.03.2026: INR 70.50 million; Credit Rating: IVR BB+/Stable by Infomerics Valuation and Rating Limited"
+    "note": "Deposits renewed during year, no fresh deposits accepted. Amount as on 31.03.2026: INR 70.50 million. Credit rating: IVR BB+/Stable by Infomerics Valuation and Rating Limited."
    },
    {
     "lender_or_type": "Long term borrowings",
@@ -775,12 +896,12 @@
     "note": "Current borrowings as at March 31, 2026"
    },
    {
-    "lender_or_type": "From Banks (Secured Term loans)",
+    "lender_or_type": "Banks (Term loans - Secured)",
     "amount_cr": 58.13,
     "note": "Non-current portion after current maturities"
    },
    {
-    "lender_or_type": "From NBFC (Secured Term loans)",
+    "lender_or_type": "NBFC (Term loans - Secured)",
     "amount_cr": 40.86,
     "note": "Non-current portion after current maturities"
    },
@@ -790,84 +911,139 @@
     "note": "Non-current portion after current maturities"
    },
    {
-    "lender_or_type": "Cash Credit loans - From Banks (Secured)",
+    "lender_or_type": "Banks (Cash Credit loans - Secured)",
     "amount_cr": 48.0,
-    "note": "Current borrowings"
+    "note": "Current"
    },
    {
-    "lender_or_type": "Demand loan - From Banks (Secured)",
+    "lender_or_type": "Banks (Demand loan - Secured)",
     "amount_cr": 20.0,
-    "note": "Current borrowings"
+    "note": "Current"
    },
    {
-    "lender_or_type": "Buyers Credit loans - From Banks (Secured)",
+    "lender_or_type": "Banks (Buyers Credit loans - Secured)",
     "amount_cr": 2.48,
-    "note": "Current borrowings"
+    "note": "Current"
    },
    {
-    "lender_or_type": "Loan from NBFC (Unsecured)",
+    "lender_or_type": "NBFC (Unsecured)",
     "amount_cr": 4.78,
-    "note": "Current borrowings"
+    "note": "Current"
    },
    {
-    "lender_or_type": "Loan from related parties (Unsecured)",
+    "lender_or_type": "Related parties (Unsecured)",
     "amount_cr": 8.88,
-    "note": "Current borrowings"
+    "note": "Current"
    },
    {
     "lender_or_type": "Current Maturities of Long-term debt",
     "amount_cr": 31.64,
-    "note": "Current portion of long-term borrowings"
+    "note": "Current"
    },
    {
     "lender_or_type": "Current Maturities of Deposit from Members (including related party)",
     "amount_cr": 1.58,
-    "note": "Current portion of deposits"
+    "note": "Current"
+   },
+   {
+    "lender_or_type": "Axis Bank Ltd - Rupee term loan",
+    "amount_cr": 2.542,
+    "note": "Working Capital Term Loan @ 8% pa, repayable in 62 months, matures October 2028, secured by hypothecation on movable fixed assets and exclusive charge on immovable properties"
+   },
+   {
+    "lender_or_type": "HDFC Bank Ltd - Rupee term loans",
+    "amount_cr": 1.901,
+    "note": "GECL loans @ 9.25% pa (60 months maturing Nov 2026, 48 months maturing Jul 2028) and commercial vehicle loan @ 9% pa (60 months maturing Mar 2029)"
+   },
+   {
+    "lender_or_type": "CSB Bank Ltd - Rupee term loan",
+    "amount_cr": 20.0,
+    "note": "@ 9.50% pa, repayable in 60 monthly instalments, matures March 2028, secured by exclusive hypothecation charge on fixed assets and immovable properties"
+   },
+   {
+    "lender_or_type": "Federal Bank Ltd - Rupee term loans",
+    "amount_cr": 18.683,
+    "note": "Multiple working capital term loans @ 7.75-8.00% pa with various maturities (Dec 2025 to Jul 2028), secured by pledge of equity shares and pari passu charge on immovable property with RBL Bank"
+   },
+   {
+    "lender_or_type": "Tata Capital Ltd - Rupee term loan",
+    "amount_cr": 21.209,
+    "note": "Total outstanding Rs 212.09 million"
+   },
+   {
+    "lender_or_type": "Non-current borrowings (total)",
+    "amount_cr": 106.036,
+    "note": "As per balance sheet"
+   },
+   {
+    "lender_or_type": "Current borrowings (total)",
+    "amount_cr": 117.354,
+    "note": "As per balance sheet"
+   },
+   {
+    "lender_or_type": "Related party borrowings",
+    "amount_cr": 8.32,
+    "note": "Interest on borrowings from related parties"
+   },
+   {
+    "lender_or_type": "Fixed deposits",
+    "amount_cr": 7.04,
+    "note": "Interest on fixed deposits"
    },
    {
     "lender_or_type": "HDFC Bank Ltd",
     "amount_cr": 22.525,
-    "note": "Cash Credit @ 8.25% p.a., Demand loan @ 8.25% p.a., Buyers Credit Foreign Currency loan linked to TERM SOFR/EURIBOR plus spread, repayable within 180 days. Secured by exclusive charge over specific immovable properties, hypothecation of stock in trade and book debts on pari passu basis, first charge over plant and machinery."
+    "note": "Total Outstanding: Rs 225.25 million. Cash Credit @ 8.25% p.a., Demand loan @ 8.25% p.a., Buyers Credit Foreign Currency loan linked to TERM SOFR/EURIBOR plus spread. Secured by exclusive charge over specific immovable properties, hypothecation of stock in trade and book debts on pari passu basis, first charge over plant and machinery."
    },
    {
     "lender_or_type": "Federal Bank Ltd",
     "amount_cr": 6.51,
-    "note": "Cash Credit @ 9.0% p.a., repayable on demand. Secured by pari passu charge on entire current assets and specific immovable property along with RBL Bank Ltd."
+    "note": "Total Outstanding: Rs 65.10 million. Cash credit @ 9.0% p.a. Secured by pari passu charge on entire current assets and specific immovable property along with RBL Bank Ltd."
    },
    {
     "lender_or_type": "Axis Bank Ltd",
     "amount_cr": 7.648,
-    "note": "Cash Credit @ 8.0% p.a., repayable on demand. Secured by hypothecation of entire current assets on first pari passu basis and exclusive charge over specific immovable properties."
+    "note": "Total Outstanding: Rs 76.48 million. Cash credit @ 8.0% p.a. Secured by hypothecation of entire current assets on first pari passu basis and exclusive charge over specific immovable properties."
    },
    {
     "lender_or_type": "Bank of Maharashtra",
     "amount_cr": 8.956,
-    "note": "Cash Credit @ 8.50% p.a., repayable on demand. Secured by pari passu first charge on entire current assets and exclusive charge over specific immovable properties of LRG Technologies Ltd."
+    "note": "Total Outstanding: Rs 89.56 million. Cash credit @ 8.50% p.a. Secured by pari passu first charge on entire current assets and exclusive charge over specific immovable properties of LRG Technologies Ltd."
    },
    {
     "lender_or_type": "Canara Bank Ltd",
     "amount_cr": 24.837,
-    "note": "Cash Credit @ 9.0% p.a., repayable on demand. Secured by hypothecation of entire current assets on first pari passu basis and exclusive charge over specific immovable properties."
+    "note": "Total Outstanding: Rs 248.37 million. Cash credit @ 9.0% p.a. Secured by hypothecation of entire current assets on first pari passu basis and exclusive charge over specific immovable properties."
    },
    {
     "lender_or_type": "Bajaj Finance Limited",
     "amount_cr": 4.784,
-    "note": "Loan against securities @ 9.75% p.a. for working capital. Secured by exclusive charge on pledge of shares of Elgi Equipments Ltd held by Promoter."
+    "note": "Total Outstanding: Rs 47.84 million. Loan against securities @ 9.75% p.a. for working capital. Secured by exclusive charge on pledge of shares of Elgi Equipments Ltd held by Promoter."
    },
    {
     "lender_or_type": "Kotak Mahindra Prime Limited",
     "amount_cr": 9.65,
-    "note": "Rupee term loan (Loan against property) @ 9.25% p.a., repayable in 144 monthly instalments, matures September 2036. Secured by exclusive charge over specific immovable properties."
+    "note": "Total Outstanding: Rs 96.50 million. Rupee term loan (Loan against property) @ 9.25% p.a., repayable in 144 monthly instalments, matures September 2036. Secured by exclusive charge over specific immovable properties."
    },
    {
     "lender_or_type": "RBL Bank Limited",
     "amount_cr": 15.0,
-    "note": "Working Capital Term loan @ 9.90% p.a., repayable in 20 quarterly instalments, matures March 2031. Secured by first pari passu charge over specific immovable properties along with Federal Bank Ltd and exclusive charge on pledge of shares of Elgi Equipments Ltd held by the Company."
+    "note": "Total Outstanding: Rs 150.00 million. Working Capital Term loan @ 9.90% p.a., repayable in 20 quarterly instalments, matures March 2031. Secured by first pari passu charge over specific immovable properties along with Federal Bank Ltd and exclusive charge on pledge of shares of Elgi Equipments Ltd held by the Company."
    },
    {
     "lender_or_type": "RAR Fincare Limited",
     "amount_cr": 10.0,
-    "note": "Term loan @ 15.00% p.a., repayable in 18 monthly instalments, matures March 2028. Secured by exclusive charge over specific immovable properties, pledge of equity shares held by Promoter, and residual charge on current and movable assets."
+    "note": "Total Outstanding: Rs 100.00 million. Term loan @ 15.00% p.a., repayable in 18 monthly instalments, matures March 2028. Secured by exclusive charge over specific immovable properties, pledge of equity shares held by Promoter, and residual charge on current and movable assets."
+   },
+   {
+    "lender_or_type": "Term loan (unspecified lender)",
+    "amount_cr": null,
+    "note": "Interest @ 10.30% p.a., repayable in 60 monthly instalments, matures September 2029. Secured by extension of mortgage over existing specific immovable properties."
+   },
+   {
+    "lender_or_type": "Term loan (unspecified lender)",
+    "amount_cr": null,
+    "note": "Interest @ 10.25% p.a., repayable in 60 monthly instalments, matures June 2030. Secured by extension of mortgage over existing specific immovable properties."
    },
    {
     "lender_or_type": "Long term borrowings",
@@ -880,85 +1056,103 @@
     "note": "Current financial liabilities as at March 31, 2026"
    },
    {
-    "lender_or_type": "Banks - Term loans (Secured)",
+    "lender_or_type": "Banks (Term loans - Secured)",
     "amount_cr": 90.95,
     "note": "Non-current portion: Rs 864.11 million; Current maturities: Rs 453.98 million"
    },
    {
-    "lender_or_type": "NBFC - Term loans (Secured)",
+    "lender_or_type": "NBFC (Term loans - Secured)",
     "amount_cr": 40.859,
-    "note": "Non-current portion: Rs 54.75 million; Current maturities included in current borrowings"
+    "note": "Non-current portion: Rs 54.75 million; Current maturities included in current maturities of long-term debt"
    },
    {
-    "lender_or_type": "Deposit From Members (including related party) - Unsecured",
+    "lender_or_type": "Deposit From Members (Unsecured)",
     "amount_cr": 7.05,
     "note": "Non-current portion: Rs 54.75 million; Current maturities: Rs 15.75 million"
    },
    {
-    "lender_or_type": "Banks - Cash Credit loans (Secured)",
+    "lender_or_type": "Banks (Cash Credit loans - Secured)",
     "amount_cr": 47.871,
-    "note": "Current borrowing"
+    "note": ""
    },
    {
-    "lender_or_type": "Banks - Demand loan (Secured)",
+    "lender_or_type": "Banks (Demand loan - Secured)",
     "amount_cr": 109.648,
-    "note": "Current borrowing"
+    "note": ""
    },
    {
-    "lender_or_type": "Banks - Buyers Credit loans (Secured)",
+    "lender_or_type": "Banks (Buyers Credit loans - Secured)",
     "amount_cr": 2.475,
-    "note": "Current borrowing"
+    "note": ""
    },
    {
-    "lender_or_type": "NBFC - Loan (Unsecured)",
+    "lender_or_type": "NBFC (Unsecured loan)",
     "amount_cr": 4.784,
-    "note": "Current borrowing"
+    "note": ""
    },
    {
-    "lender_or_type": "Related parties - Loan (Unsecured)",
+    "lender_or_type": "Related parties (Unsecured loan)",
     "amount_cr": 8.88,
-    "note": "Current borrowing"
+    "note": ""
    }
   ],
-  "litigation": [
-   "No applications have been made and no proceedings were pending against the Company under the Insolvency and Bankruptcy Code, 2016 during the year under review.",
-   "There were no significant or material orders passed by the regulators or courts or tribunals impacting the going concern status and company's operations in future.",
-   "Voluntary application for the liquidation/bankruptcy proceedings in respect of the wholly owned material step-down subsidiary of the Company, Rubber Resources B.V., The Netherlands",
-   "The Company has disclosed the impact of pending litigations on its financial position in its financial statements \u2013 Refer Note 46 to the financial statements.",
-   "Uncertain tax positions including matters under dispute which involves significant judgment to determine the possible outcome of these disputes (Refer note 46 to standalone financial statements).",
-   "Non-compliance: Company did not include agenda relating to consideration of dividend for FY ended March 31, 2025 in prior intimation for Board meeting held on May 29, 2025; NSE imposed fine of Rs. 11,800/- (inclusive of GST) vide Notice Ref.No.NSE/LIST-SOP/COMB/FINES/0661 dated June 13, 2025; fine paid on June 16, 2025.",
-   "ITAT Commission paid to overseas disallowance dispute - Amount: Rs. 9.53 million, Financial year: 2021-22, Forum: ITAT-chennai",
-   "Excise Valuation dispute in non-inclusion of advertisement expenses reimbursed to franchisee - Amount: Rs. 0.41 million, Financial year: 2006-2007 to 2009-2010, Forum: CESTAT-CHENNAI",
-   "Excise Valuation Dispute - Amount: Rs. 4.14 million, Financial year: 2009-2014, Forum: CESTAT -Bangalore",
-   "Excise Valuation Dispute - Amount: Rs. 1.26 million, Financial year: 2014-2015, Forum: CESTAT -Bangalore",
-   "Excise Valuation Dispute - Amount: Rs. 0.54 million, Financial year: 2015-2016, Forum: CESTAT -Bangalore",
-   "Excise Valuation Dispute - Amount: Rs. 0.15 million, Financial year: 2016-17, Forum: The Commissioner of Central Excise and Customs, Cochin",
-   "Service tax Service Tax on Know how - Amount: Rs. 1.47 million, Financial year: 2008-2009, Forum: CESTAT \u2013 Chennai",
-   "VAT Levy of Entry Tax on Rubber Products Paid Under Protest - Amount: Rs. 0.08 million, Financial year: 2004-05, Forum: Deputy Commissioner, Bhopal",
-   "VAT Dispute on rate of tax - Amount: Rs. 4.17 million, Financial year: 2008-2009 to 2010-2011, Forum: Appellate Tribunal, Hyderabad",
-   "VAT Dispute on rate of tax penalty levied - Amount: Rs. 1.04 million, Financial year: 2008-2009 to 2010-2011, Forum: Appellate Tribunal, Hyderabad",
-   "VAT Levy of Tax on Labor Charges on Works Contract - Amount: Rs. 4.60 million, Financial year: 2010-2011 to 2012-2013, Forum: High Court Chennai",
-   "VAT Non submission of A/c's & Forms - Amount: Rs. 2.34 million, Financial year: 2011-2012, Forum: Sales Tax officer (STO) Kolkatta",
-   "CST Non submission of Forms - Amount: Rs. 4.26 million, Financial year: 2015-16, Forum: Deputy Commissioner Appeals- Palakkad",
-   "VAT Defective Documents - Amount: Rs. 0.00 million, Financial year: 2012-13, Forum: DCTO-Enforcement",
-   "GST E-Waybill - Amount: Rs. 0.00 million, Financial year: 2017-18, Forum: Assistant Excise &Taxation Officer(Enf)-Gurugram(North)",
-   "GST E-Waybill - Amount: Rs. 0.05 million, Financial year: 2018-19, Forum: Additional Commissioner - Pune",
-   "Disputed income tax payments",
-   "Other disputed statutory payments/deposits",
-   "The Group does not have any Benami property, where any proceeding has been initiated or pending against the Group for holding any Benami property.",
-   "The Group has not traded or invested in Crypto currency or virtual currency during the financial year",
-   "The Group has not advanced or loaned or invested funds to any persons or entities, including foreign entities (Intermediaries) with the understanding that the Intermediary shall: a) directly or indirectly lend or invest in other persons or entities identified in any manner whatsoever by or on behalf of the Group (Ultimate Beneficiaries) or b) provide any guarantee, security or the like on behalf of the Ultimate Beneficiaries",
-   "The Group has not received any fund from any persons or entities, including foreign entities (Funding Party) with the understanding (whether recorded in writing or otherwise) that the Group shall: a) directly or indirectly lend or invest in other persons or entities identified in any manner whatsoever by or on behalf of the Funding Party (Ultimate Beneficiaries) or b) provide any guarantee, security or the like on behalf of the Ultimate Beneficiaries.",
-   "The Group does not have any transaction which is not recorded in the books of accounts that has been surrendered or disclosed as income during the year in the tax assessments under the Income Tax Act, 1961 (such as, search or survey or any other relevant provisions of the Income Tax Act, 1961).",
-   "The Group does not have any charges or satisfaction which is yet to be registered with Registrar of Companies (ROC) beyond statutory period.",
-   "The Group does not have any transactions with companies struck off under Section 248 of the Companies Act, 2013 or Section 560 of Companies Act, 1956 during the financial year.",
-   "The Group has not been declared willful defaulter by any bank or financial institution or government or any government authority."
+  "capex_plans": [
+   {
+    "item": "44KVA Solar Panel",
+    "amount_cr": 0.256,
+    "timeline": "Installed during the year"
+   },
+   {
+    "item": "G4X Mill Panel",
+    "amount_cr": 1.25,
+    "timeline": "Installed during the year"
+   },
+   {
+    "item": "Refiner Mill Panel",
+    "amount_cr": 0.219,
+    "timeline": "Installed during the year"
+   },
+   {
+    "item": "Capital commitments - estimated amount of contracts remaining to be executed on capital account and not provided for",
+    "amount_cr": 2.996,
+    "timeline": "As at March 31, 2026"
+   }
   ],
   "orders_or_contracts": [
    {
     "statement": "Material related party transactions with LRG Technologies Limited for purchase/sale of goods, availing/rendering of services, leasing of property, purchase/sale of assets for an aggregate amount not exceeding Rs.500 million",
     "value_cr": 50
+   },
+   {
+    "statement": "Approval to sell, lease, transfer, liquidate or otherwise dispose of the entire shareholding or any part thereof held by the Company in its material wholly owned subsidiary in Netherlands and/or its Step Down Subsidiary and/or the assets thereof pursuant to Section 180(1)(a) of the Companies Act, 2013 read with Regulation 24(5) & 24(6) and Regulation 37A of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+    "value_cr": null
    }
+  ],
+  "litigation": [
+   "Voluntary application for the liquidation/bankruptcy proceedings in respect of the wholly owned material step-down subsidiary of the Company, Rubber Resources B.V., The Netherlands, approved by Board on 19th January, 2026.",
+   "Company has uncertain tax positions including matters under dispute (Refer note 46 to standalone financial statements)",
+   "Pending litigations impact disclosed in financial statements (Refer Note 46)",
+   "ITAT Commission paid to overseas disallowance dispute (Amount: Rs. 9.53 million, FY 2021-22, Forum: ITAT-Chennai)",
+   "Excise Valuation dispute in non-inclusion of advertisement expenses reimbursed to franchisee (Amount: Rs. 0.41 million, FY 2006-2007 to 2009-2010, Forum: CESTAT-Chennai)",
+   "Excise Valuation Dispute (Amount: Rs. 4.14 million, FY 2009-2014, Forum: CESTAT-Bangalore)",
+   "Excise Valuation Dispute (Amount: Rs. 1.26 million, FY 2014-2015, Forum: CESTAT-Bangalore)",
+   "Excise Valuation Dispute (Amount: Rs. 0.54 million, FY 2015-2016, Forum: CESTAT-Bangalore)",
+   "Excise Valuation Dispute (Amount: Rs. 0.15 million, FY 2016-17, Forum: The Commissioner of Central Excise and Customs, Cochin)",
+   "Service tax on Know how (Amount: Rs. 1.47 million, FY 2008-2009, Forum: CESTAT-Chennai)",
+   "VAT Levy of Entry Tax on Rubber Products (Amount: Rs. 0.08 million, FY 2004-05, Forum: Deputy Commissioner, Bhopal)",
+   "VAT Dispute on rate of tax (Amount: Rs. 4.17 million, FY 2008-2009 to 2010-2011, Forum: Appellate Tribunal, Hyderabad)",
+   "VAT Dispute on rate of tax penalty levied (Amount: Rs. 1.04 million, FY 2008-2009 to 2010-2011, Forum: Appellate Tribunal, Hyderabad)",
+   "VAT Levy of Tax on Labor Charges on Works Contract (Amount: Rs. 4.60 million, FY 2010-2011 to 2012-2013, Forum: High Court Chennai)",
+   "VAT Non submission of A/c's & Forms (Amount: Rs. 2.34 million, FY 2011-2012, Forum: Sales Tax officer (STO) Kolkatta)",
+   "CST Non submission of Forms (Amount: Rs. 4.26 million, FY 2015-16, Forum: Deputy Commissioner Appeals-Palakkad)",
+   "VAT Defective Documents (Amount: Rs. 0.00 million, FY 2012-13, Forum: DCTO-Enforcement)",
+   "GST E-Waybill (Amount: Rs. 0.00 million, FY 2017-18, Forum: Assistant Excise & Taxation Officer(Enf)-Gurugram(North))",
+   "GST E-Waybill (Amount: Rs. 0.05 million, FY 2018-19, Forum: Additional Commissioner - Pune)",
+   "Income tax matters - Rs 11.92 million",
+   "Excise and service tax matters - Rs 8.38 million",
+   "Sales tax matters - Rs 22.12 million",
+   "The Group does not have any Benami property, where any proceeding has been initiated or pending against the Group for holding any Benami property.",
+   "The Group has not been declared willful defaulter by any bank or financial institution or government or any government authority."
   ],
   "contingent_liabilities": [
    {
@@ -986,11 +1180,11 @@
     "amount_cr": 0.015
    },
    {
-    "nature": "Service tax Service Tax on Know how",
+    "nature": "Service tax on Know how",
     "amount_cr": 0.147
    },
    {
-    "nature": "VAT Levy of Entry Tax on Rubber Products Paid Under Protest",
+    "nature": "VAT Levy of Entry Tax on Rubber Products",
     "amount_cr": 0.008
    },
    {
@@ -1015,15 +1209,39 @@
    },
    {
     "nature": "VAT Defective Documents",
-    "amount_cr": 0.0
+    "amount_cr": 0
    },
    {
     "nature": "GST E-Waybill",
-    "amount_cr": 0.0
+    "amount_cr": 0
    },
    {
     "nature": "GST E-Waybill",
     "amount_cr": 0.005
+   },
+   {
+    "nature": "Income tax matters",
+    "amount_cr": 1.192
+   },
+   {
+    "nature": "Excise and service tax matters",
+    "amount_cr": 0.838
+   },
+   {
+    "nature": "Sales tax",
+    "amount_cr": 2.212
+   },
+   {
+    "nature": "Standby letter of credit (SBLC) and Corporate Guarantees for subsidiaries",
+    "amount_cr": 0
+   },
+   {
+    "nature": "Guarantee on account of security deposits with electricity boards, transport corporations and statutory authorities",
+    "amount_cr": 0.811
+   },
+   {
+    "nature": "Letter of credit on account of import of goods",
+    "amount_cr": 2.797
    },
    {
     "nature": "Show cause notices issued by various Government authorities are considered for evaluation of contingent liabilities only when converted into demand.",

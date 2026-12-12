@@ -6,31 +6,31 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 599709,
  "chunks": 16,
- "chunks_ok": 15,
- "reread": 0,
+ "chunks_ok": 16,
+ "reread": 1,
  "facts": {
   "business": {
-   "description": "Aspinwall and Company Limited is a multi-line business organization engaged in shipping and logistics, coffee processing and trading (including exports), rubber plantation, manufacture and trading including export of coir and natural fibre products.",
+   "description": "This Company is a multi-line business organization and is engaged in shipping and logistics, coffee processing and trading (including exports), rubber plantation, manufacture and trading including export of coir and natural fibre products.",
    "products": [
     {
      "name": "Monsooned Coffee",
      "share_of_revenue_pct": null,
-     "note": "Core product of Coffee Division with extended cycle where procurement and processing are followed by sales culminating in September of subsequent year"
+     "note": "Core product of Coffee Division; operates on extended cycle where procurement and processing are followed by sales culminating in September of subsequent year"
     },
     {
      "name": "Rubber",
      "share_of_revenue_pct": null,
-     "note": "Plantation Division product, performance dependent on weather conditions and international prices"
+     "note": "Plantation Division product; performance dependent on weather conditions and international prices"
     },
     {
      "name": "Coir and natural fibre products",
      "share_of_revenue_pct": null,
-     "note": "Manufacture and trading including export, impacted by US tariffs under Section 301"
+     "note": "Natural Fibre Division; manufacture and trading including export"
     },
     {
-     "name": "Bulk cargo handling (fertilizers, coal, food grains)",
+     "name": "Bulk Cargo handling (fertilizers, coal, food grains)",
      "share_of_revenue_pct": null,
-     "note": "Logistics Division core operations, dependent on government import policies"
+     "note": "Logistics Division core operations"
     },
     {
      "name": "Logistics services",
@@ -48,7 +48,7 @@
      "note": ""
     },
     {
-     "name": "Natural fibre products and mattresses manufacturing and trading",
+     "name": "Natural fibre products and mattresses",
      "share_of_revenue_pct": null,
      "note": ""
     },
@@ -83,14 +83,9 @@
      "note": "Processing at Pollachi"
     },
     {
-     "name": "Raw materials, stores and spare parts and trading goods",
+     "name": "Rubber trees",
      "share_of_revenue_pct": null,
-     "note": "Valued on weighted average cost"
-    },
-    {
-     "name": "Finished goods",
-     "share_of_revenue_pct": null,
-     "note": "Valued on weighted average cost"
+     "note": "Revenue recognised when trees are cut down and delivered"
     },
     {
      "name": "Clearing and forwarding (bulk cargo)",
@@ -100,12 +95,12 @@
     {
      "name": "Clearing and forwarding (others)",
      "share_of_revenue_pct": null,
-     "note": "Revenue recognised at a point in time"
+     "note": "Revenue recognised at a point in time when services are rendered"
     },
     {
      "name": "Rental income from investment property",
      "share_of_revenue_pct": null,
-     "note": "Fixed portion on straight line basis over lease term; variable portion when right to receive arises"
+     "note": "Fixed portion on straight-line basis over lease term; variable portion when right to receive arises"
     },
     {
      "name": "Export incentives",
@@ -116,11 +111,6 @@
      "name": "Despatch money",
      "share_of_revenue_pct": null,
      "note": "Recognised upon realisation or charterer confirmation"
-    },
-    {
-     "name": "Sale of rubber trees",
-     "share_of_revenue_pct": null,
-     "note": "Recognised at point in time when trees are cut down and delivered"
     },
     {
      "name": "Coir mats and mattings",
@@ -153,9 +143,19 @@
      "note": "Raw material"
     },
     {
+     "name": "Sale of rubber trees",
+     "share_of_revenue_pct": null,
+     "note": "Recognised at point in time when cut down and delivered"
+    },
+    {
      "name": "Mattress",
      "share_of_revenue_pct": null,
-     "note": "Traded goods: Rs 54 lakhs (2026), Rs 132 lakhs (2025)"
+     "note": "Traded"
+    },
+    {
+     "name": "Coir yarn",
+     "share_of_revenue_pct": null,
+     "note": "Raw material consumed"
     },
     {
      "name": "Plantation - standing timber (teakwood, rosewood, mahogany)",
@@ -163,9 +163,24 @@
      "note": "Biological assets other than bearer plants"
     },
     {
+     "name": "Geotech services",
+     "share_of_revenue_pct": null,
+     "note": "Through subsidiary Aspinwall Geotech Limited"
+    },
+    {
+     "name": "Marine services",
+     "share_of_revenue_pct": null,
+     "note": "Through subsidiary Malabar Coast Marine Services Private Limited"
+    },
+    {
      "name": "Pharma logistics",
      "share_of_revenue_pct": null,
-     "note": "Through SFS Pharma Logistics Private Limited subsidiary"
+     "note": "Through subsidiary SFS Pharma Logistics Private Limited"
+    },
+    {
+     "name": "Healthcare services",
+     "share_of_revenue_pct": null,
+     "note": "Through subsidiary Aspinwall Healthcare Private Limited"
     }
    ],
    "geographies": [
@@ -178,11 +193,15 @@
      "share_pct": null
     },
     {
-     "name": "Far East nations",
+     "name": "India",
      "share_pct": null
     },
     {
-     "name": "India",
+     "name": "EU",
+     "share_pct": null
+    },
+    {
+     "name": "Far East nations",
      "share_pct": null
     },
     {
@@ -202,38 +221,57 @@
      "share_pct": null
     },
     {
-     "name": "Kerala",
+     "name": "USD transactions",
      "share_pct": null
     },
     {
-     "name": "Netherlands",
-     "share_pct": null,
-     "note": "Foreign national employee at Hertogenbosch"
+     "name": "EURO transactions",
+     "share_pct": null
+    },
+    {
+     "name": "CHF transactions",
+     "share_pct": null
+    },
+    {
+     "name": "Netherlands (Hertogenbosch)",
+     "share_pct": null
     }
    ],
    "value_chain_position": "manufacturer",
    "end_markets": [
-    "coffee exports",
-    "rubber",
+    "shipping and logistics",
+    "coffee processing and trading",
+    "rubber plantation",
     "coir and natural fibre products",
-    "bulk cargo logistics",
+    "domestic mattress sales",
+    "US customers",
+    "export markets",
+    "fertilizer cargo",
+    "perishable air exports",
     "Export markets (Europe, Far East)",
     "Domestic market",
     "domestic",
     "international",
-    "Export",
     "Logistics",
+    "Coffee",
+    "Plantation (rubber)",
+    "Natural fibre products",
+    "Mattresses",
+    "Commercial space rental",
     "Plantation",
-    "Pharmaceutical logistics"
+    "Geotech",
+    "Marine services",
+    "Pharma logistics",
+    "Healthcare"
    ],
    "plants": [
     {
      "location": "Pollachi factory",
-     "capacity": "Second tufting line production-ready; infrastructure upgrades on track for completion in Q1 FY 26-27"
+     "capacity": ""
     },
     {
      "location": "Aluva, Kochi, Kerala",
-     "capacity": "Factory for producing Multi-Band Ligators (operations ceased, assets disposed)"
+     "capacity": ""
     },
     {
      "location": "Mangalore Coffee factory",
@@ -272,19 +310,19 @@
      "capacity": "natural fibre division"
     },
     {
-     "location": "Willingdon Island",
-     "capacity": ""
-    },
-    {
-     "location": "Tuticorin",
-     "capacity": ""
-    },
-    {
      "location": "Mangalore (Padavu village, Maroli Village, Iddya Village, Suratkal, Kana)",
      "capacity": ""
     },
     {
-     "location": "Kawdiar, Thiruvananthapuram",
+     "location": "Tuticorin (Meelavittam Village)",
+     "capacity": ""
+    },
+    {
+     "location": "Willingdon Island (Office building, Godown)",
+     "capacity": ""
+    },
+    {
+     "location": "Thiruvananthapuram (Kawdiar - Aspinwall House)",
      "capacity": ""
     },
     {
@@ -296,22 +334,25 @@
      "capacity": "Office building (lease period expiry 03 September 2054)"
     },
     {
-     "location": "Thiruvananthapuram, Kerala",
-     "capacity": ""
+     "location": "Kowdiar, Thiruvananthapuram",
+     "capacity": "Commercial complex named Aspinwall House (investment property)"
     }
+   ],
+   "raw_materials": [
+    "coffee",
+    "natural fibre",
+    "rubber",
+    "latex",
+    "Raw materials",
+    "Stores and spare parts",
+    "Trading goods",
+    "PVC resin",
+    "Coir yarn and others",
+    "Coir mats and mattings"
    ],
    "brands_or_certifications": [
     "Rainforest Alliance certification",
     "EUDR compliance"
-   ],
-   "raw_materials": [
-    "Coffee",
-    "Raw materials",
-    "Stores and spare parts",
-    "PVC resin",
-    "Coir yarn",
-    "Coir mats and mattings",
-    "Coir yarn and others"
    ],
    "customers": [
     "No customers have contributed for more than 10% of the revenue"
@@ -319,102 +360,104 @@
   },
   "outlook": [
    {
-    "statement": "Company is expecting not less than a 25% growth in its profits by fiscal 2028 driven by strategic interventions, cost-optimization measures, and proactive geopolitical risk management",
+    "statement": "Driven by these comprehensive strategic interventions, cost-optimization measures, and proactive geopolitical risk management, the Company is expecting not less than a 25% growth in its profits by fiscal 2028.",
     "period": "by fiscal 2028"
    },
    {
-    "statement": "Coffee Division: Strong opening order book position provides a stable foundation for the upcoming season.",
-    "period": "upcoming season"
-   },
-   {
-    "statement": "Natural Fibre Division: Outlook for FY 26-27 is promising with strong Q1 orders in hand and domestic sales initiatives launching in Q2. However, continued geopolitical conflict in the Middle East poses a risk of inflating raw material, packaging, and logistics costs.",
+    "statement": "The outlook for FY 26-27 is promising with strong Q1 orders in hand and domestic sales initiatives launching in Q2. However, continued geopolitical conflict in the Middle East poses a risk of inflating raw material, packaging, and logistics costs.",
     "period": "FY 26-27"
    },
    {
-    "statement": "Logistics Division: EXIM freight forwarding environment remains highly volatile due to Middle East conflicts and Red Sea disruptions, causing sharp hikes in freight rates, container shortages, and premium war risk insurance. The division is proactively managing schedules and routing to mitigate these pressures.",
+    "statement": "The Division foresee favorable outlook for FY 2026-27, with expectations of a better crop and sustained strong pricing driven by a growing demand-supply gap and high synthetic rubber prices tied to global oil disruptions.",
+    "period": "FY 2026-27"
+   },
+   {
+    "statement": "A strong opening order book position provides a stable foundation for the upcoming season.",
+    "period": "upcoming season"
+   },
+   {
+    "statement": "The Company continues to closely monitor the Central and State Rules, along with further clarifications from the Government on other aspects of the Labour Codes, and will incorporate appropriate accounting effects as developments occur.",
     "period": "ongoing"
-   },
-   {
-    "statement": "Plantation Division: Foresees favorable outlook for FY 2026-27, with expectations of a better crop and sustained strong pricing driven by a growing demand-supply gap and high synthetic rubber prices tied to global oil disruptions.",
-    "period": "FY 2026-27"
-   },
-   {
-    "statement": "SFS Pharma Logistics Private Limited: Positive business momentum will continue for FY 2026-27 with plans to invest in Infrastructure/Manpower/Technology/Packaging and shift Mumbai office to a bigger premise (Office cum warehouse).",
-    "period": "FY 2026-27"
    }
   ],
   "risks": [
-   "Coffee Division exposed to global commodity market volatility and EUDR taking effect December 2026",
-   "Rubber Division dependent on weather conditions and international prices, affected by imported product surge",
-   "Logistics Division dependent on government import policies and privatization of port berths, impacted by Red Sea crisis",
-   "Natural Fibre Division impacted by exorbitant export freight rates and 50% US tariff under Section 301 on Indian coir",
-   "Climatic and economic conditions affecting demand and supply",
-   "Government regulations and taxation",
-   "Natural calamities",
-   "Geopolitical conflict in the Middle East inflating raw material, packaging, and logistics costs (Natural Fibre Division)",
-   "EXIM freight forwarding volatility due to Middle East conflicts and Red Sea disruptions causing sharp hikes in freight rates, container shortages, and premium war risk insurance (Logistics Division)",
-   "Domestic supply dynamics and volatile international terminal markets pressuring margins (Coffee Division)",
-   "Withdrawal of export credit interest subventions leading to higher cost of interest on export credit (Coffee Division)",
-   "Significant decline in domestic Indian mattress sales and forced price reductions for US customers due to 50% US import tariff (Natural Fibre Division)",
-   "Absence of maize cargo impacting Tuticorin branch performance (Logistics Division)",
+   "Coffee Division susceptible to global commodity market volatility and adverse global price fluctuations during extended procurement-to-sales cycle",
+   "Impending European Union Deforestation Regulation (EUDR) taking effect December 2026 introduces operational complexities and traceability costs for exports to Europe",
+   "Rubber Division performance dependent on weather conditions and international prices; constrained by drastic depression in domestic realisations due to falling international prices and surge in imported product",
+   "Logistics Division bulk cargo handling dependent on Government import policies; structural headwinds from accelerated privatization of port berths; bulk cargo volumes diminishing year after year; global supply chain disruptions including protracted Red Sea crisis causing freight rate and vessel availability volatility",
+   "Natural Fibre Division underperformance due to exorbitant export freight rates compromising competitive edge and loss of important clients; geopolitical tensions and 50% US tariff under Section 301 on Indian coir severely impacting turnover volume",
+   "soaring domestic procurement costs",
+   "international price volatility",
+   "rising finance costs",
+   "withdrawal of export credit interest subventions",
+   "significant decline in domestic Indian mattress sales",
+   "forced price reductions for US customers navigating a newly implemented 50% US import tariff",
+   "continued geopolitical conflict in the Middle East poses a risk of inflating raw material, packaging, and logistics costs",
+   "EXIM freight forwarding environment remains highly volatile due to Middle East conflicts and Red Sea disruptions, causing sharp hikes in freight rates, container shortages, and premium war risk insurance",
+   "climatic and economic conditions affecting demand and supply",
+   "government regulations and taxation",
+   "natural calamities",
    "Delay in statutory dues remittance (PF, Professional Tax) due to technical portal issues",
-   "Inventory valuation differences with bank statements",
+   "Inventory valuation differences with banks for working capital limits",
    "Loan to subsidiary Aspinwall Healthcare Private Limited provided for impairment (Rs 410 lakhs) due to discontinuation of operations",
-   "Cash losses in subsidiary Aspinwall Healthcare Private Limited",
-   "Decline in coffee segment profitability impacting overall margins",
-   "Interest coverage ratio decline from 9.24 to 4.19 times",
-   "Debt-equity ratio increase from 0.48% to 0.63%",
+   "Cash losses in subsidiary Aspinwall Healthcare Private Limited for multiple years",
+   "Decline in net profit margin and operating profit margin due to drastic reduction in coffee segment profitability",
+   "Interest coverage ratio declined from 9.24 to 4.19 times",
+   "Debt-equity ratio increased from 0.48% to 0.63%",
    "Coffee price fluctuations after procurement period (January-August) can affect margins",
    "Foreign exchange risk on expected sales and purchases",
+   "risk of revenue being overstated on account of recognition before transfer of control particularly due to pressures for achieving the performance target at the reporting period end",
    "Foreign currency exchange differences",
    "Credit risk on financial assets",
    "Impairment of non-financial assets",
    "Onerous contracts",
    "Disputed tax demands including service tax and income tax",
    "Destination charges claimed by shipping line",
-   "Interest on loan from Indian Jute Mills Association",
+   "Likely demand of interest on loan from Indian Jute Mills Association",
    "Lease rent disputes with Government of Kerala",
-   "Provident Fund contribution interpretation challenges",
-   "Commercial/contractual matters",
+   "Provident Fund contribution interpretation challenges post Supreme Court judgment",
+   "Commercial/contractual matters with low likelihood of unfavourable outcome",
    "Credit risk primarily concentrated in logistics segment",
-   "Foreign currency risk exposure to USD, EURO, CHF",
+   "Foreign currency risk exposure to USD, EURO, and CHF",
    "Interest rate risk from variable-rate borrowings",
    "Liquidity risk from financial liabilities",
    "Regulatory and environmental risks from agricultural activities",
-   "Labour Codes implementation impact (gratuity charge of Rs 66 lakhs)",
+   "Labour Codes implementation impact on gratuity charges",
+   "Liquidity risks related to borrowings",
+   "Liquidity risks related to trade payables",
    "Disputed tax demands (Service tax, Income tax)",
-   "Likely demand of interest on loan from Indian Jute Mills Association",
-   "Lease rent arrears demand from Government of Kerala (Rs 4,144 lakhs including interest)",
-   "Provident Fund contribution interpretation challenges post Supreme Court judgment",
-   "Foreign currency risk from USD, GBP, EURO, CHF, SGD transactions",
+   "Interest on loan from Indian Jute Mills Association",
+   "Provident Fund contribution interpretative challenges",
+   "Commercial/contractual matters",
+   "Foreign currency risk from USD, GBP, EURO, CHF, SGD exposures",
    "Regulatory and environmental risks in agricultural activities",
-   "Labour law changes under new Labour Codes"
+   "Labour law changes (Labour Codes) impacting gratuity and wages"
   ],
   "subsidiaries": [
    {
     "name": "Not specified",
     "holding_pct": null,
-    "business": "Mr. CRR Varma holds directorships in three subsidiary companies of Aspinwall and Company Limited"
+    "business": "Mr. CRR Varma holds directorships in the three subsidiary companies of Aspinwall and Company Limited"
    },
    {
     "name": "Malabar Coast and Marine Services Pvt. Ltd.",
     "holding_pct": 100,
-    "business": "Stevedoring and freight forwarding, predominantly at the port of Mormugao in Goa. Majority of revenue derived from investments as operational income has significantly decreased."
+    "business": "stevedoring and freight forwarding, predominantly at the port of Mormugao in Goa"
    },
    {
     "name": "Aspinwall Geotech Limited",
     "holding_pct": 100,
-    "business": "Established for geotextiles business; commercial operations halted since 2002 fire incident. Revenue primarily from investment income."
+    "business": "geotextiles business (commercial operations halted since 2002 fire incident)"
    },
    {
     "name": "SFS Pharma Logistics Private Limited",
     "holding_pct": 100,
-    "business": "Pharma logistics with good client base in domestic and global markets; plans to invest in infrastructure, manpower, technology, packaging and shift Mumbai office to bigger premise."
+    "business": "pharma logistics"
    },
    {
     "name": "Aspinwall Healthcare Private Limited",
     "holding_pct": 100,
-    "business": "Manufacture and trade medical equipment and accessories, specifically Multi-Band Ligators for liver-cirrhosis patients. Operations ceased effective May 25, 2024; all non-current assets disposed and major liabilities settled."
+    "business": "manufacture and trade medical equipment and accessories, specifically Multi-Band Ligators (operations ceased effective May 25, 2024)"
    },
    {
     "name": "AGL",
@@ -467,6 +510,16 @@
     "business": ""
    },
    {
+    "name": "Aspinwall Healthcare Private Limited",
+    "holding_pct": null,
+    "business": "decided to discontinue its business operations"
+   },
+   {
+    "name": "Malabar Coast Marine Services Private Limited",
+    "holding_pct": null,
+    "business": "wholly owned subsidiary"
+   },
+   {
     "name": "SFS Pharma Logistics Private Limited",
     "holding_pct": 100,
     "business": ""
@@ -504,25 +557,29 @@
    {
     "name": "Aspinwall Healthcare Private Limited",
     "holding_pct": null,
-    "business": "Healthcare"
+    "business": "Healthcare services"
    }
   ],
   "auditor": {
    "name": "M/s. B S R and Co",
-   "opinion": "Qualified/Emphasis on delays in statutory dues, inventory reporting differences, and loan impairment to subsidiary",
    "key_audit_matters": [
     "Delay in remittance of Provident Fund and Professional Tax due to technical portal issues",
-    "Inventory reporting differences with bank statements (Rs 30 lakhs each for HDFC, Federal, Canara Bank)",
+    "Inventory valuation differences with banks for working capital limits (Rs 30 lakhs each for HDFC, Federal, Canara Bank)",
     "Loan to subsidiary Aspinwall Healthcare Private Limited: interest of Rs 36 lakhs unpaid, total outstanding Rs 416 lakhs provided to extent of Rs 410 lakhs due to discontinuation of operations",
-    "Cash losses in subsidiary Aspinwall Healthcare Private Limited for FY 2025-26 (Rs 1.49 lakhs) and FY 2024-25 (Rs 46.67 lakhs)",
-    "Revenue recognition - timing of revenue recognition due to variations in different sale contracts and risk of revenue being overstated on account of recognition before transfer of control",
-    "Revenue recognition - timing of revenue recognition due to variations in sale contracts and risk of revenue being overstated on account of recognition before transfer of control"
+    "Cash losses incurred by company in current and previous financial year",
+    "Revenue recognition",
+    "Revenue recognition - timing of revenue recognition due to variations in different sale contracts and risk of revenue being overstated on account of recognition before transfer of control"
    ],
    "qualifications_or_emphasis": [
-    "Slight delays in deposit of Provident Fund and Professional Tax",
-    "Quarterly inventory statements filed with banks not in agreement with books of account (difference of Rs 30 lakhs per bank)",
+    "Slight delays in deposit of undisputed statutory dues (Provident Fund, Professional Tax)",
+    "Quarterly returns filed with banks not in agreement with books of account for inventory values",
     "Unpaid interest of Rs 36 lakhs on loan to subsidiary Aspinwall Healthcare Private Limited",
-    "Subsidiary Aspinwall Healthcare Private Limited incurred cash losses and discontinued operations",
+    "Company incurred cash losses in FY 2025-26 and FY 2024-25",
+    "title deeds of immovable properties not held in the name of the Company: Rubber estate at Pullangode (INR 0.11 lakhs) - title under dispute",
+    "quarterly returns/statements filed with banks for working capital limits not in agreement with books of account for Q1 (Inventory differences of INR 30 lakhs each for HDFC Bank, Federal Bank, Canara Bank)",
+    "interest amounting to INR 36 Lakhs not received on loan to subsidiary Aspinwall Healthcare Private Limited; total outstanding loan of INR 416 Lakhs provided to extent of INR 410 Lakhs as subsidiary decided to discontinue operations",
+    "slight delays in payment of Provident Fund and Professional tax dues",
+    "statutory dues not deposited on account of disputes: Service Tax INR 795 lakhs (FY 2007-08 to FY 2012-13), GST INR 22 lakhs (FY 2019-20 to FY 2020-21)",
     "The Company has not surrendered or disclosed any transactions, previously unrecorded as income in the books of account, in the tax assessments under the Income Tax Act, 1961 as income during the year.",
     "The Company has not defaulted in repayment of loans and borrowing or in the payment of interest thereon to any lender.",
     "The Company has not been declared a wilful defaulter by any bank or financial institution or government or government authority.",
@@ -544,9 +601,11 @@
     "The Group does not have CIC as part of the Group.",
     "The Company has not incurred cash losses in the current and in the immediately preceding financial year.",
     "There has been no resignation of the statutory auditors during the year.",
-    "Nothing has come to attention that causes belief that material uncertainty exists as on the date of the audit report that the Company is not capable of meeting its liabilities existing at the date of balance sheet as and when they fall due within a period of one year from the balance sheet date.",
-    "There is no unspent amount under sub-section (5) of Section 135 of the Act pursuant to any project."
-   ]
+    "Nothing has come to attention that causes to believe that any material uncertainty exists as on the date of the audit report that the Company is not capable of meeting its liabilities existing at the date of balance sheet as and when they fall due within a period of one year from the balance sheet date.",
+    "There is no unspent amount under sub-section (5) of Section 135 of the Act pursuant to any project.",
+    "Unfavourable remarks in CARO report for Holding Company: Clause (i)(c), (ii)(b), (iii)(c) to (d) and (vii)(a); for Subsidiary Aspinwall Healthcare Private Limited: Clause xvii"
+   ],
+   "opinion": "Unmodified audit opinion"
   },
   "governance": {
    "top_shareholders": [
@@ -557,10 +616,6 @@
     {
      "name": "H.H. Gouri Parvathy Bayi",
      "pct": 13.366
-    },
-    {
-     "name": "H.H. Gouri Lakshmi Bayi",
-     "pct": 0.84
     },
     {
      "name": "Mr. CRR Varma",
@@ -596,17 +651,18 @@
     }
    ],
    "director_changes": [
-    "Re-appointment of Mr. Rama Varma as Managing Director for 3 years from August 1, 2026",
-    "Change in remuneration terms of Mr. T.R. Radhakrishnan, Executive Director & CFO effective May 17, 2026",
-    "Appointment of M/s BBS & Associates as Cost Auditors for FY ending March 31, 2027",
+    "Re-appointment of Mr. Rama Varma as Managing Director for 3 years effective August 1, 2026 (subject to shareholder approval)",
+    "Revision of remuneration terms for Mr. T.R. Radhakrishnan, Executive Director & CFO effective May 17, 2026 (subject to shareholder approval)",
+    "Appointment of M/s BBS & Associates as Cost Auditors for FY ending March 31, 2027 (subject to shareholder ratification)",
+    "Mr.Thalasseril Raghavankutty Radhakrishnan (DIN: 00086627), Executive Director & CFO was re-appointed effective from May 17, 2025",
+    "Mr.Krishnaswamy Srinivasan (DIN: 00088424) was re-appointed as Independent Director effective from October 01, 2025 for another period of five years",
     "Mr. Thalasseril Raghavankutty Radhakrishnan (DIN: 00086627), Executive Director & CFO re-appointed effective May 17, 2025",
-    "Mr. Krishnaswamy Srinivasan (DIN: 00088424) re-appointed as Independent Director effective October 01, 2025 for another period of five years",
     "Mr. Krishnaswamy Srinivasan (DIN: 00088424) re-appointed as Independent Director effective October 01, 2025 for five years",
     "Ms. Nina Nayar (Till 10 August 2024)",
     "Ms. Nina Nayar ceased to be Non-Executive Director w.e.f. 10 August 2024"
    ],
-   "auditor_change": "Cost Auditors M/s BBS & Associates re-appointed for FY 2026-27; Secretarial Auditors M/s Gopi Mohan Satheeshan & Associates LLP appointed for FY 2025-26 to FY 2029-30",
-   "promoter_holding_pct": 64.46
+   "promoter_holding_pct": 64.46,
+   "auditor_change": "There has been no resignation of the statutory auditors during the year."
   },
   "people": {
    "key_management": [
@@ -619,7 +675,7 @@
      "role": "Executive Director & CFO"
     },
     {
-     "name": "Mr. Neeraj R. Varma",
+     "name": "Mr. Neeraj R Varma",
      "role": "Company Secretary"
     },
     {
@@ -647,15 +703,31 @@
      "role": "Director"
     },
     {
-     "name": "Mr. Thalasseril Raghavankutty Radhakrishnan",
+     "name": "Mr.Rama Varma",
+     "role": "Managing Director"
+    },
+    {
+     "name": "Mr.Thalasseril Raghavankutty Radhakrishnan",
      "role": "Executive Director & CFO"
     },
     {
-     "name": "Mr. Neeraj R Varma",
+     "name": "Mr.Neeraj R Varma",
      "role": "Company Secretary"
     },
     {
-     "name": "Mr. TR Radhakrishnan",
+     "name": "Rama Varma",
+     "role": "Managing Director"
+    },
+    {
+     "name": "T.R. Radhakrishnan",
+     "role": "Executive Director & CFO"
+    },
+    {
+     "name": "Neeraj R Varma",
+     "role": "Company Secretary"
+    },
+    {
+     "name": "Mr. Thalasseril Raghavankutty Radhakrishnan",
      "role": "Executive Director & CFO"
     },
     {
@@ -664,15 +736,27 @@
     },
     {
      "name": "Rama Varma",
-     "role": "Managing Director"
+     "role": "Managing Director (DIN: 00031890)"
+    },
+    {
+     "name": "M Lakshminarayanan",
+     "role": "Chairman (DIN: 05003710)"
+    },
+    {
+     "name": "T.R. Radhakrishnan",
+     "role": "Executive Director & CFO (DIN: 00086627)"
+    },
+    {
+     "name": "Neeraj R. Varma",
+     "role": "Company Secretary (Membership No.: F11669)"
+    },
+    {
+     "name": "Mr. Neeraj R. Varma",
+     "role": "Company Secretary"
     },
     {
      "name": "M Lakshminarayanan",
      "role": "Chairman"
-    },
-    {
-     "name": "T.R. Radhakrishnan",
-     "role": "Executive Director & CFO"
     },
     {
      "name": "Neeraj R. Varma",
@@ -683,76 +767,81 @@
   },
   "other_notable": [
    "106th AGM scheduled for July 23, 2026 at 11:00 a.m. through Video Conferencing",
-   "Record date for dividend eligibility: July 16, 2026",
-   "Cost Auditor remuneration: Rs. 2,50,000 for FY 2026-27 (plus taxes and expenses)",
-   "Foreign exchange earnings (export of goods FOB): Rs. 13,722 lakhs for FY 2025-26 vs Rs. 11,019 lakhs for FY 2024-25",
-   "Total Comprehensive Income after tax: Rs. 1,271 lakhs for FY 2025-26 vs Rs. 1,395 lakhs for FY 2024-25",
-   "Net Worth: Rs. 19,280 lakhs as of March 31, 2026 vs Rs. 18,517 lakhs as of March 31, 2025",
-   "EPS: Rs. 16.01 for FY 2025-26 vs Rs. 18.42 for FY 2024-25",
+   "Record Date for dividend eligibility: July 16, 2026",
+   "Dispatch of Annual Report and AGM notice completed on June 30, 2026",
+   "Cost Auditor remuneration: Rs. 2,50,000 for FY 2026-27 (plus taxes and out-of-pocket expenses)",
+   "Company incorporated in 1920, in existence since 1867",
    "75 Non-Resident Shareholders holding 22,876 shares (negligible percentage) as of March 31, 2026",
    "No foreign collaborations as of March 31, 2026",
-   "Company incorporated in 1920, commercial operations since 1867",
-   "Revenue from operations for FY 2025-26: Rs. 40,678 lacs (vs Rs. 32,771 lacs previous year)",
-   "EBITDA (before exceptional items) for FY 2025-26: Rs. 1,564 lacs (vs Rs. 1,772 lacs previous year)",
-   "Total comprehensive income for FY 2025-26: Rs. 1,271 lacs (vs Rs. 1,395 lacs previous year)",
-   "Transfer to General Reserve: Rs. 10 crore proposed",
-   "Final dividend declared: Rs. 6.50 per equity share for FY 2025-26 (same as previous year)",
-   "Coffee Division: Achieved 100% EUDR compliance by mapping comprehensive estate polygon database; expanded Rainforest Alliance certification to 101 planters across 1,838 certified acres",
-   "Natural Fibre Division: Successfully completed trial runs for second tufting line, making it production-ready",
-   "Plantation Division: Achieved superior yield of 1,316 kg per hectare; long-term strategies to extend tree lifespans from 25 to 32 years delivering positive results",
-   "Aspinwall House: Registered office comprises six floors, two retained for own use, four leased out primarily on revenue-sharing basis",
-   "Internal audit for FY 2025-26 conducted by M/s. BDO India Services Private Limited, Chartered Accountants",
-   "Five Board meetings held during the year",
-   "AGM convened through VC with e-voting facility provided by CDSL; voting period July 20, 2026 (9:00 a.m.) to July 22, 2026 (5:00 p.m.); cut-off date July 16, 2026",
-   "CSR expenditure of Rs 31 lakhs spent on medical infrastructure, old age facilities, public park, student training, first aid boxes, sports infrastructure",
-   "Foreign exchange earnings: Rs 13,722 lakhs (FY 2025-26) vs Rs 11,019 lakhs (previous year)",
-   "Foreign exchange outgo: Rs 38 lakhs (FY 2025-26) vs Rs 23 lakhs (previous year)",
-   "No buy-back of shares contemplated",
+   "Export earnings (FOB basis): Rs. 13,722 lakhs for FY 2025-26 vs Rs. 11,019 lakhs for FY 2024-25",
+   "Total Comprehensive Income after tax: Rs. 1,271 lakhs for FY 2025-26 vs Rs. 1,395 lakhs for FY 2024-25",
+   "EPS: Rs. 16.01 for FY 2025-26 vs Rs. 18.42 for FY 2024-25",
+   "Net Worth: Rs. 19,280 lakhs as of March 31, 2026 vs Rs. 18,517 lakhs as of March 31, 2025",
+   "Bankers: Canara Bank, State Bank of India, HDFC Bank, Federal Bank",
+   "Registrar and Share Transfer Agents: MUFG Intime India Pvt Ltd",
+   "Achieved 100% EUDR compliance by mapping a comprehensive estate polygon database",
+   "Expanded the Rainforest Alliance certification program to cover 101 planters across 1,838 certified acres",
+   "Long-term strategies to extend tree lifespans from 25 to 32 years are delivering positive initial results",
+   "Operational cost optimizations\u2014including the use of contract labour in tapping and banana intercropped areas\u2014yielded substantial savings in overheads",
+   "The Company proposes to transfer an amount of Rs.10,00,00,000/- (Rupees Ten Crores only) from the profit available for appropriation to the General Reserves",
+   "HR successfully developed and implemented an internal online Performance Appraisal Portal for conducting annual appraisals with KRAs and KPIs",
+   "Five meetings of the Board of Directors were held during the year",
+   "CSR expenditure of Rs 31 lakhs spent in FY 2025-26 (2% of average net profit of Rs 1,505 lakhs)",
+   "Foreign exchange earnings: Rs 13,722 lakhs (previous year Rs 11,019 lakhs); outgo: Rs 38 lakhs (previous year Rs 23 lakhs)",
+   "No buy-back of shares contemplated; no change in share capital",
    "No deposits accepted from public",
-   "No significant material orders by regulators/courts/tribunals",
-   "Net profit margin declined from 4.39% to 3.08%, operating profit margin from 5.41% to 3.84%",
-   "Return on net worth declined from 7.98% to 6.62%",
-   "Debtors turnover increased from 36 to 44 days, inventory turnover from 236 to 240 days",
-   "Current ratio declined from 1.82 to 1.78 times",
-   "Company has separate Chairman (Mr. Mahadev Lakshminarayanan) and Managing Director (Mr. Rama Varma)",
-   "No materially significant related party transactions during FY 2025-26",
-   "No investor complaints received, disposed, or pending during FY 2025-26",
-   "No sexual harassment complaints received, disposed, or pending during FY 2025-26",
+   "No cases filed under Sexual Harassment of Women at Workplace Act",
+   "Compliance with Secretarial Standards confirmed",
+   "Vigil Mechanism/Whistle-blower policy in place",
+   "Mentorship and Succession Planning Policy formulated",
+   "Enterprise Risk Management Policy with risks categorized under Strategic, Operational, Financial, Compliance and Project headings",
+   "Cost Auditors: M/s BBS & Associates re-appointed for FY 2026-27",
+   "Secretarial Auditors: M/s Gopi Mohan Satheeshan & Associates LLP appointed for FY 2025-26 to FY 2029-30",
+   "Secretarial Audit Report contains no qualification or adverse remarks",
+   "Ratio of Managing Director remuneration to median employee remuneration: 72.79; Executive Director & CFO: 58.18",
+   "Median employee remuneration increase: 7.04%; non-managerial salaries increase: 3.18%; managerial remuneration increase: 13.37%",
+   "Net profit margin declined from 4.39% to 3.08%; operating profit margin declined from 5.41% to 3.84%; return on net worth declined from 7.98% to 6.62%",
+   "Revenue growth driven by higher turnover in coffee and logistics division and scaled-up rubber trading, but overall profit after tax declined due to drastic reduction in coffee segment profitability",
+   "Company enters into foreign exchange forward contracts to reduce forex risk; not designated as hedges, measured at fair value through P&L",
+   "No commodity hedging activities",
+   "No materially significant related party transactions in FY 2025-26",
+   "Zero investor complaints received, disposed, pending in FY 2025-26",
+   "Zero sexual harassment complaints in FY 2025-26",
    "Statutory auditor fees: Rs. 56 lacs for FY 2025-26",
    "Internal auditors: M/s BDO India Services Private Limited",
    "Cost auditors: M/s. BBS & Associates",
    "Secretarial auditors: M/s Gopi Mohan Satheesan & Associates LLP",
-   "Listed on National Stock Exchange of India Limited",
-   "ISIN: INE991I01015",
-   "Registered Office: Aspinwall House, Kawdiar, Thiruvananthapuram, Kerala - 695003",
+   "Listed on NSE; annual listing fee paid",
+   "Registered office: Aspinwall House, Kawdiar, Thiruvananthapuram, Kerala - 695003",
    "AGM scheduled for July 23, 2026 at 11:00 AM via Video Conference",
-   "Dividend payment date (if declared): On or before August 18, 2026",
-   "Company enters into foreign exchange forward contracts to reduce forex risk (not designated as hedges, measured at FVTPL)",
-   "No commodity hedging activities",
-   "Vigil Mechanism/Whistle-Blower Policy established",
+   "Dividend payment date (if declared): on or before August 18, 2026",
+   "ISIN: INE991I01015",
+   "Share registrars: M/s. MUFG Intime India Private Limited, Coimbatore",
+   "Vigil Mechanism/Whistle-Blower Policy established; no personnel denied access to Audit Committee",
    "Code of Conduct for Directors/Senior Management and Prevention of Insider Trading adopted",
-   "Secretarial Audit confirms compliance with applicable laws including Plantation Labour Act, Coffee Act, Coir Industry Act, environmental laws, labour codes",
-   "Corporate Governance compliance certificate issued by B S R and Co for year ended 31 March 2026",
-   "Certificate of Non-Disqualification of Directors issued by SAJEEV S, Practising Company Secretary",
-   "CEO/CFO certification by T R Radhakrishnan and Rama Varma for financial year ended 31 March 2026",
-   "Audit trail feature enabled in accounting software from 6 January 2025",
-   "Loan to employees: aggregate amount during year INR 54 lakhs, balance outstanding INR 74 lakhs",
-   "Interest of INR 36 lakhs not received on loan to subsidiary Aspinwall Healthcare Private Limited",
-   "Loan to subsidiary provided to extent of INR 410 lakhs as subsidiary decided to discontinue operations",
-   "The Company has transferred Rs 1,000 lakhs to general reserve for various requirements including future business developments, as approved by the Board of Directors.",
-   "The Company's operating cycle is twelve months for determining current and non-current classification of assets and liabilities.",
-   "The Company's functional and presentation currency is Indian Rupees (INR). All amounts have been rounded-off to the nearest lakhs."
+   "Separate posts of Chairman (Mr. Mahadev Lakshminarayanan) and Managing Director (Mr. Rama Varma)",
+   "Nomination and Remuneration Policy and criteria for NED payments available on website",
+   "Board skills matrix covers Businesses of Company, Strategy and Planning, Governance - all directors rated Y on all three",
+   "No postal ballot resolutions in FY 2025-26",
+   "Quarterly results published in Financial Express and Mangalam newspapers; uploaded on company website and stock exchange",
+   "No presentations to institutional investors/analysts in FY 2025-26",
+   "Unclaimed dividend details provided for FY 2018-19 through FY 2024-25 with due transfer dates to IEPF"
   ],
   "capex_plans": [
    {
-    "item": "Infrastructure upgrades at Pollachi factory",
+    "item": "Infrastructure upgrades at the Pollachi factory",
     "amount_cr": null,
-    "timeline": "Completion in Q1 FY 26-27"
+    "timeline": "completion in Q1 FY 26-27"
    },
    {
-    "item": "SFS Pharma Logistics: Investment in Infrastructure/Manpower/Technology/Packaging and shift Mumbai office to bigger premise",
+    "item": "Second tufting line",
     "amount_cr": null,
-    "timeline": "As soon as possible"
+    "timeline": "Successfully completed trial runs, making it production-ready"
+   },
+   {
+    "item": "Invest in Infrastructure/Manpower/Technology/Pkg. etc & likewise there is a plan to add/shift current Mumbai office to a bigger premise (Office cum warehouse)",
+    "amount_cr": null,
+    "timeline": "as soon as possible"
    },
    {
     "item": "Solar power plants installation",
@@ -762,11 +851,7 @@
   ],
   "orders_or_contracts": [
    {
-    "statement": "Natural Fibre Division: Strong Q1 orders in hand for FY 26-27",
-    "value_cr": null
-   },
-   {
-    "statement": "Coffee Division: Strong opening order book position for upcoming season",
+    "statement": "strong Q1 orders in hand",
     "value_cr": null
    }
   ],
@@ -779,7 +864,7 @@
    },
    {
     "party": "Aspinwall Healthcare Private Limited",
-    "nature": "Loan given to subsidiary",
+    "nature": "loan given to subsidiary",
     "amount_cr": 4.16
    },
    {
@@ -918,6 +1003,16 @@
     "amount_cr": 0.0
    },
    {
+    "party": "Mr. T.R. Radhakrishnan",
+    "nature": "Dividend paid",
+    "amount_cr": 0
+   },
+   {
+    "party": "Mr. Neeraj R. Varma",
+    "nature": "Dividend paid",
+    "amount_cr": 0
+   },
+   {
     "party": "Narayanan Investment Trust Private Limited",
     "nature": "Dividend paid",
     "amount_cr": 1.11
@@ -947,17 +1042,17 @@
    {
     "lender_or_type": "HDFC Bank",
     "amount_cr": null,
-    "note": "Working capital limits secured by current assets; inventory reporting difference of Rs 30 lakhs in Q1"
+    "note": "Working capital limits secured by current assets; inventory valuation difference of Rs 30 lakhs in Q1"
    },
    {
     "lender_or_type": "Federal Bank",
     "amount_cr": null,
-    "note": "Working capital limits secured by current assets; inventory reporting difference of Rs 30 lakhs in Q1"
+    "note": "Working capital limits secured by current assets; inventory valuation difference of Rs 30 lakhs in Q1"
    },
    {
     "lender_or_type": "Canara Bank",
     "amount_cr": null,
-    "note": "Working capital limits secured by current assets; inventory reporting difference of Rs 30 lakhs in Q1"
+    "note": "Working capital limits secured by current assets; inventory valuation difference of Rs 30 lakhs in Q1"
    },
    {
     "lender_or_type": "Banks",
@@ -967,7 +1062,7 @@
    {
     "lender_or_type": "HDFC Bank, Federal Bank, Canara Bank",
     "amount_cr": null,
-    "note": "Working capital limits in excess of five crore rupees, in aggregate, from banks on the basis of security of current assets"
+    "note": "working capital limits in excess of five crore rupees, in aggregate, from banks on the basis of security of current assets"
    },
    {
     "lender_or_type": "short-term borrowings",
@@ -982,22 +1077,22 @@
    {
     "lender_or_type": "Canara Bank",
     "amount_cr": 41.95,
-    "note": "Export credit (packing credit loan, overdraft, foreign bill discounting) secured by pari-passu charge on current assets of Coffee and Logistics Division, hypothecation of plant and machinery, equitable mortgage of land and buildings in Padavu and Maroli villages, Mangalore, and registered equitable mortgage of land and buildings in Meelavittam Village, Tuticorin. Packing credit loan repayable within 270 days at STRLLR + 2.50% p.a. Overdraft repayable on demand at RLLR + 0.35% p.a. till August 2025 and RLLR + 2.50% p.a. thereafter. Foreign bill discounting at STRLLR + 1.60% p.a."
+    "note": "Export credit (packing credit loan, overdraft, foreign bill discounting) secured by pari-passu charge on current assets of Coffee and Logistics Division, hypothecation of plant and machinery, equitable mortgage of land and buildings in Padavu village and Maroli Village, Mangalore, and registered equitable mortgage of land and building in Meelavittam Village, Tuticorin. Packing credit loan repayable within 270 days at STRLLR + 2.50% p.a. Overdraft repayable on demand at RLLR + 0.35% p.a. till August 2025 and RLLR + 2.50% p.a. thereafter. Foreign bill discounting at STRLLR + 1.60% p.a."
    },
    {
     "lender_or_type": "State Bank of India",
     "amount_cr": 3.47,
-    "note": "Export credit (packing credit loan, overdraft, foreign bill discounting) secured by hypothecation of current assets of Natural Fibre Division. Packing credit loan repayable within 270 days at 3M T-Bill + 1.15% p.a. Overdraft repayable on demand at 1 year EBLR + 2.50% p.a. till 31 Dec 2025 and EBLR + 1% p.a. thereafter. Foreign bill discounting at 3M T-Bill + 1.15% p.a."
+    "note": "Export credit (packing credit loan, foreign bill discounting) secured by hypothecation of current assets of Natural Fibre Division. Packing credit loan repayable within 270 days at 3M T-Bill + 1.15% p.a. Foreign bill discounting as per tenure of underlying bill at 3M T-Bill + 1.15% p.a."
    },
    {
     "lender_or_type": "HDFC Bank Limited",
     "amount_cr": 11.12,
-    "note": "Export credit (packing credit loan, foreign bill discounting) secured by pari-passu first charge on current assets of Coffee Division, exclusive charge on land in Iddya Village and commercial property at Suratkal, Kana, Mangalore. Packing credit loan repayable within 270 days at Repo rate + 2.30% p.a. Foreign bill discounting at Repo + 2.30% p.a."
+    "note": "Export credit (packing credit loan, foreign bill discounting) secured by pari-passu first charge on current assets of Coffee Division, exclusive charge on land in Iddya Village, Mangalore Taluk, and commercial property at Suratkal, Kana, Mangalore. Packing credit loan repayable within 270 days at Repo rate + 2.30% p.a. Foreign bill discounting at Repo + 2.30% p.a."
    },
    {
     "lender_or_type": "Federal Bank Limited",
-    "amount_cr": 0,
-    "note": "Overdraft and packing credit loan secured by paripassu first charge on stock, advance to suppliers of Coffee Division along with other working capital lenders. Overdraft repayable on demand at Repo + 3.10% p.a. (Outstanding as on 31 March 2025: Rs 100 lakhs)"
+    "amount_cr": 0.0,
+    "note": "Overdraft and packing credit loan secured by paripassu first charge on stock, advance to suppliers of Coffee Division along with other working capital lenders. Overdraft repayable on demand at Repo + 3.10% p.a. (Outstanding as on 31 March 2025: 100 lakhs)"
    },
    {
     "lender_or_type": "Indian Jute Mills Association",
@@ -1007,7 +1102,12 @@
    {
     "lender_or_type": "Current borrowings from banks",
     "amount_cr": 75.02,
-    "note": "As at 31 March 2026, variable-rate instruments"
+    "note": "As at 31 March 2026: Rs 7,502 lakhs; As at 31 March 2025: Rs 6,619 lakhs"
+   },
+   {
+    "lender_or_type": "Non-current borrowings",
+    "amount_cr": 0.48,
+    "note": "As at 31 March 2026: Rs 48 lakhs; As at 31 March 2025: Rs 48 lakhs"
    },
    {
     "lender_or_type": "Non-current borrowings",
@@ -1015,68 +1115,116 @@
     "note": "As at 31 March 2026"
    },
    {
-    "lender_or_type": "Current borrowings from banks",
-    "amount_cr": 66.19,
-    "note": "As at 31 March 2025, variable-rate instruments"
-   },
-   {
-    "lender_or_type": "Non-current borrowings",
-    "amount_cr": 0.48,
-    "note": "As at 31 March 2025"
+    "lender_or_type": "Current borrowings",
+    "amount_cr": 75.02,
+    "note": "As at 31 March 2026"
    },
    {
     "lender_or_type": "Loan from Indian Jute Mills Association (Unsecured, Non-current)",
     "amount_cr": 0.48,
-    "note": "Outstanding as on 31 March 2026 and 31 March 2025"
+    "note": "Outstanding as on 31 March 2026"
    },
    {
     "lender_or_type": "Overdraft and cash credits from banks (Secured, Current)",
     "amount_cr": 5.68,
-    "note": "Outstanding as on 31 March 2026 (Rs 532 lakhs as on 31 March 2025)"
+    "note": "Outstanding as on 31 March 2026"
    },
    {
     "lender_or_type": "Export credit from banks (Secured, Current)",
     "amount_cr": 69.34,
-    "note": "Outstanding as on 31 March 2026 (Rs 6,087 lakhs as on 31 March 2025)"
+    "note": "Outstanding as on 31 March 2026"
    },
    {
-    "lender_or_type": "Canara Bank - Packing credit loan and overdraft",
-    "amount_cr": null,
-    "note": "Secured by pari-passu charge on current assets of Coffee and Logistics Division, hypothecation of plant and machineries, equitable mortgage of land and buildings at Padavu village, Maroli Village, Meelavittam Village"
+    "lender_or_type": "Packing credit loan from Canara Bank",
+    "amount_cr": 41.95,
+    "note": "Secured by pari-passu charge on current assets, hypothecation of plant and machinery, equitable mortgage of land and buildings; repayable within 270 days at STRLLR + 2.50% p.a."
    },
    {
-    "lender_or_type": "State Bank of India - Packing credit loan and overdraft",
-    "amount_cr": null,
-    "note": "Secured by hypothecation of current assets of Natural Fibre Division"
+    "lender_or_type": "Foreign bill discounting from Canara Bank",
+    "amount_cr": 0,
+    "note": "Secured by documents to title to goods; repayable as per tenure of underlying bill at STRLLR + 1.60% p.a."
    },
    {
-    "lender_or_type": "HDFC Bank Limited - Packing credit loan and overdraft",
-    "amount_cr": null,
-    "note": "Secured by pari-passu first charge on current assets of Coffee Division, exclusive charge on land at Iddya Village, commercial property at Suratkal"
+    "lender_or_type": "Bank overdraft from Canara Bank",
+    "amount_cr": 5.25,
+    "note": "Repayable on demand at RLLR + 0.35% p.a. till August 2025 and RLLR + 2.50% p.a. thereafter"
    },
    {
-    "lender_or_type": "Federal Bank Limited - Overdraft and packing credit loan",
-    "amount_cr": null,
-    "note": "Secured by paripassu first charge on stock, advance to suppliers of Coffee Division, receivables of Coffee Division"
+    "lender_or_type": "Overdraft from other banks",
+    "amount_cr": 0.43,
+    "note": "Repayable on demand at 1 year EBLR + 2.50% p.a. till 31 December 2025 and EBLR + 1% p.a. thereafter"
    },
    {
-    "lender_or_type": "Banks",
+    "lender_or_type": "Packing credit loan from State Bank of India",
+    "amount_cr": 3.47,
+    "note": "Secured by hypothecation of current assets of Natural Fibre Division; repayable within 270 days at 3M T-Bill + 1.15% p.a."
+   },
+   {
+    "lender_or_type": "Foreign bill discounting from State Bank of India",
+    "amount_cr": 0,
+    "note": "Secured by documents to title to goods; repayable as per tenure of underlying bill at 3M T-Bill + 1.15% p.a."
+   },
+   {
+    "lender_or_type": "Export credit from HDFC Bank",
+    "amount_cr": 11.12,
+    "note": "Secured by pari-passu first charge on current assets of Coffee Division, exclusive charge on land and commercial property; repayable within 270 days at Repo rate + 2.30% p.a."
+   },
+   {
+    "lender_or_type": "Bank overdraft from HDFC Bank",
+    "amount_cr": 0,
+    "note": "Repayable on demand at Repo + 3.10% p.a."
+   },
+   {
+    "lender_or_type": "Export credit from Federal Bank",
+    "amount_cr": 12.8,
+    "note": "Secured by paripassu first charge on stock, advance to suppliers, receivables of Coffee Division; repayable within 360 days at Repo + 2.30% p.a."
+   },
+   {
+    "lender_or_type": "Banks (current borrowings)",
     "amount_cr": 75.02,
-    "note": "Current borrowings from banks as at 31 March 2026 (Rs 7,502 lakhs)"
+    "note": "Variable-rate instruments; 31 March 2026: Rs 7,502 lakhs"
    },
    {
-    "lender_or_type": "Banks",
+    "lender_or_type": "Non-current borrowings",
     "amount_cr": 0.48,
-    "note": "Non-current borrowings as at 31 March 2026 (Rs 48 lakhs)"
+    "note": "31 March 2026: Rs 48 lakhs"
    }
+  ],
+  "litigation": [
+   "No significant and material orders passed by Regulators, Courts or Tribunals impacting going concern status and operations",
+   "Service Tax disputes: INR 23 lakhs (FY 2007-08 to FY 2011-12) pending at CESTAT Chennai; INR 772 lakhs (FY 2010-11 to FY 2012-13) pending at CESTAT Bengaluru",
+   "GST dispute: INR 22 lakhs (FY 2019-20 to FY 2020-21) pending at Deputy Commissioner (Appeals), Thirunelveli",
+   "title dispute on Rubber estate at Pullangode (INR 0.11 lakhs) - refer Note 27(2)",
+   "Kerala Agricultural Income Tax Act, 1991 - FY 2011-12 to FY 2014-15 - Kerala Sales Tax and Agricultural Income Tax Appellate Tribunal",
+   "Income-tax Act, 1961 - FY 2016-17 - Commissioner of Income-tax Appeals",
+   "The initial compensation received on compulsory acquisition of the Company's land has been accepted under protest by the Company without prejudice to the right to receive the enhanced compensation.",
+   "Service tax demands for the period from April, 2007 to March, 2012 under appeal before Customs, Excise and Service Tax Appellate Tribunal [CESTAT] - favourable order received during current year, no contingent liability outstanding as at 31 March 2026",
+   "Income-tax demand for the Financial year 2016-17 under appeal before Commissioner of Income-tax Appeals [CIT(A)]",
+   "Destination charges claimed by the shipping line - matter under dispute before Bombay City Civil Court, Dindoshi",
+   "Likely demand of interest on loan from Indian Jute Mills Association",
+   "Lease rent dispute with Government of Kerala - demand notice for ` 4,144 lakhs challenged before Hon'ble High Court of Kerala, provision of ` 614 lakhs created",
+   "Provident Fund contribution interpretation challenges post Supreme Court judgment - no provision made",
+   "Certain other commercial/contractual matters - likelihood of unfavourable outcome considered low",
+   "Land at Sasthamangalam had defect in title - provision of Rs 527 lakhs made and offset upon sale of clear title portion and relinquishment of rights of defective portion",
+   "Pending litigations as at 31 March 2026 disclosed in Note 26 to consolidated financial statements",
+   "Service tax demands for April 2007 to March 2012 under appeal before CESTAT (favourable order received during current year, no contingent liability outstanding as at 31 March 2026)",
+   "Income-tax demand for FY 2013-14 on write back of loan, appeal pending before CIT(A)",
+   "Income-tax demand for FY 2004-05 on insurance claim received, appeal pending before CIT(A)",
+   "Income-tax demand for FY 2016-17, appeal pending before CIT(A)",
+   "Destination charges claimed by shipping line, dispute before Bombay City Civil Court, Dindoshi",
+   "Lease rent dispute with Government of Kerala for 129 cents of landed property, demand of Rs 4,144 lakhs challenged before Hon'ble High Court of Kerala, stay in favour of Company",
+   "Land title dispute for rubber estate at Pullangode, appeal pending before Hon'ble High Court of Kerala",
+   "Provident Fund contribution interpretative challenges post Supreme Court judgment (28 Feb 2019), no provision made",
+   "Other commercial/contractual matters being defended",
+   "Land at Sasthamangalam had defect in title; provision of Rs 527 lakhs made and offset upon sale/relinquishment"
   ],
   "contingent_liabilities": [
    {
-    "nature": "Service Tax dispute under Finance Act, 1994",
+    "nature": "Service Tax dispute",
     "amount_cr": 7.95
    },
    {
-    "nature": "Goods and Services Tax dispute under GST Act",
+    "nature": "Goods and Services Tax dispute",
     "amount_cr": 0.22
    },
    {
@@ -1100,6 +1248,10 @@
     "amount_cr": 1.79
    },
    {
+    "nature": "pending litigations as at 31 March 2026 on the consolidated financial position of the Group",
+    "amount_cr": null
+   },
+   {
     "nature": "Income-tax demand for FY 2013-14 on write back of loan",
     "amount_cr": 0.26
    },
@@ -1115,34 +1267,6 @@
     "nature": "Destination charges claimed by shipping line",
     "amount_cr": 0.74
    }
-  ],
-  "litigation": [
-   "Service Tax disputes: INR 23 lakhs for FY 2007-08 to FY 2011-12 pending at CESTAT Chennai; INR 772 lakhs for FY 2010-11 to FY 2012-13 pending at CESTAT Bengaluru",
-   "GST dispute: INR 22 lakhs for FY 2019-20 to FY 2020-21 pending at Deputy Commissioner (Appeals), Thirunelveli",
-   "Title deed dispute: Rubber estate at Pullangode (INR 0.11 lakhs) under dispute (refer Note 27(2))",
-   "Kerala Agricultural Income Tax Act, 1991 - FY 2011-12 to FY 2014-15 - Kerala Sales Tax and Agricultural Income Tax Appellate Tribunal",
-   "Income-tax Act, 1961 - FY 2016-17 - Commissioner of Income-tax Appeals",
-   "The initial compensation received on compulsory acquisition of the Company's land has been accepted under protest by the Company without prejudice to the right to receive the enhanced compensation.",
-   "Service tax demands for the period from April, 2007 to March, 2012 under appeal before Customs, Excise and Service Tax Appellate Tribunal [CESTAT]",
-   "Income-tax demand for the Financial year 2016-17 under appeal before Commissioner of Income-tax Appeals [CIT(A)]",
-   "Destination charges claimed by the shipping line before Bombay City Civil Court, Dindoshi",
-   "Likely demand of interest on loan from Indian Jute Mills Association",
-   "Lease rent dispute with Government of Kerala for period 1995 till 2016",
-   "Provident Fund contribution interpretation challenges post Supreme Court judgment",
-   "Certain other commercial/contractual matters",
-   "No Benami property proceedings",
-   "No transactions with struck off companies",
-   "Not declared wilful defaulter",
-   "No undisclosed income surrendered in tax assessments",
-   "Service tax demands for April 2007 to March 2012 under appeal before CESTAT (favourable order received during current year, no contingent liability outstanding as at 31 March 2026)",
-   "Income-tax demand for FY 2013-14 on write back of loan, appeal pending before CIT(A)",
-   "Income-tax demand for FY 2004-05 on insurance claim received, appeal pending before CIT(A)",
-   "Income-tax demand for FY 2016-17, appeal pending before CIT(A)",
-   "Destination charges claimed by shipping line, dispute before Bombay City Civil Court, Dindoshi",
-   "Lease rent arrears demand from Government of Kerala for Rs 4,144 lakhs (including interest) for period 1995-2016, challenged before Hon'ble High Court of Kerala, under stay",
-   "Land title disputes at Pullangode rubber estate, appeal pending before Hon'ble High Court of Kerala",
-   "Provident Fund contribution interpretation challenges post Supreme Court judgment (28 February 2019)",
-   "Defect in title of land at Sasthamangalam (provision of Rs 527 lakhs made, offset upon sale/relinquishment)"
   ]
  }
 }

@@ -6,11 +6,11 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 667087,
  "chunks": 17,
- "chunks_ok": 16,
- "reread": 0,
+ "chunks_ok": 17,
+ "reread": 1,
  "facts": {
   "business": {
-   "description": "Monte Carlo Fashions Limited is a company engaged in the fashion business, as indicated by its name and the context of the annual report.",
+   "description": "Monte Carlo Fashions Limited is a company engaged in the fashion and apparel business.",
    "plants": [
     {
      "location": "B-XXIX-106, G.T.Road, Sherpur, Ludhiana",
@@ -37,20 +37,24 @@
      "capacity": "240 KW solar plant installed"
     },
     {
-     "location": "B-XXIX-106, G.T. Road, Sherpur-Ludhiana",
-     "capacity": ""
+     "location": "Registered Office, Ludhiana",
+     "capacity": "Existing solar plant installed"
     },
     {
-     "location": "231, Industrial Area-A-Ludhiana",
-     "capacity": ""
+     "location": "B-XXIX-106, G.T. Road, Sherpur-Ludhiana"
     },
     {
-     "location": "Plot No-425 & 427, Near Textile Colony-Ludhiana",
-     "capacity": ""
+     "location": "231, Industrial Area-A-Ludhiana"
+    },
+    {
+     "location": "Plot No-425 & 427, Near Textile Colony-Ludhiana"
+    },
+    {
+     "location": "B-XXX-1781/784, Old C-12, Phase V, Focal Point, Ludhiana"
     },
     {
      "location": "Ludhiana, Punjab",
-     "capacity": "Two state-of-the-art integrated manufacturing facilities; in-house design team of 26+ professionals producing ~900 SKUs/month"
+     "capacity": "Two state-of-the-art integrated manufacturing facilities; in-house design team of 26+ professionals producing approximately 900 SKUs per month; manufactures 100% of woollen clothing and approximately 70% of cotton garments in-house"
     }
    ],
    "value_chain_position": "manufacturer",
@@ -64,7 +68,7 @@
     "Rock.it",
     "Monte Carlo (flagship)",
     "Cloak & Decker",
-    "Sub-brands (unspecified)",
+    "Sub-brands (not individually named)",
     "MONTE CARLO",
     "SUPERBRAND"
    ],
@@ -73,6 +77,16 @@
      "name": "Woollen, cotton, cotton-blended, knitted and woven garments, home furnishing products, footwear",
      "share_of_revenue_pct": null,
      "note": "Includes sweaters, sweatshirts, jackets, coats, T-shirts, shirts, jeans, trousers, suits, thermals, mufflers, mink blankets, bedsheets, towels, and footwear"
+    },
+    {
+     "name": "Woollen products",
+     "share_of_revenue_pct": null,
+     "note": "Mentioned in employee experience and company name context"
+    },
+    {
+     "name": "Non-woollen products",
+     "share_of_revenue_pct": null,
+     "note": "Referenced in Head-Production (Non-Woolen) role"
     },
     {
      "name": "Woollen and Winterwear",
@@ -107,17 +121,17 @@
     {
      "name": "Cotton wear",
      "share_of_revenue_pct": 55,
-     "note": "Approximately 55% of total revenue"
+     "note": "Cotton products currently contributing approximately 55% of total revenue"
     },
     {
      "name": "Woollens",
      "share_of_revenue_pct": null,
-     "note": "100% manufactured in-house; accounted for 19.4% of Q4 segmental sales vs 27.7% for full year FY26"
+     "note": "Woollen knitted garments have historically contributed a meaningful share of the Company's annual turnover"
     },
     {
      "name": "Home furnishings",
      "share_of_revenue_pct": null,
-     "note": "Part of outsourced categories (~30%)"
+     "note": ""
     },
     {
      "name": "Kids' apparel",
@@ -125,9 +139,14 @@
      "note": ""
     },
     {
-     "name": "Poly-blend products",
+     "name": "Blankets and quilts",
      "share_of_revenue_pct": null,
-     "note": "Outsourced to third-party manufacturers"
+     "note": "Emerging categories"
+    },
+    {
+     "name": "Ultra-premium apparel",
+     "share_of_revenue_pct": null,
+     "note": "Emerging categories"
     },
     {
      "name": "designer woolen/cotton readymade apparels",
@@ -137,27 +156,22 @@
     {
      "name": "readymade apparels including blankets",
      "share_of_revenue_pct": null,
-     "note": "traded"
-    },
-    {
-     "name": "Finished goods",
-     "share_of_revenue_pct": null,
-     "note": "Includes manufactured apparel"
-    },
-    {
-     "name": "Stock-in-trade",
-     "share_of_revenue_pct": null,
-     "note": "Traded goods"
+     "note": "traded under brand MONTE CARLO"
     },
     {
      "name": "textile garments",
      "share_of_revenue_pct": null,
-     "note": "single operating segment"
+     "note": ""
     },
     {
      "name": "Sale of products",
+     "share_of_revenue_pct": 99.9,
+     "note": "Revenue from sale of products is Rs 127,481 crore out of total revenue from operations of Rs 127,591 crore for FY2026"
+    },
+    {
+     "name": "Fashion apparel",
      "share_of_revenue_pct": null,
-     "note": "Revenue from sale of products was Rs 127,481 lakhs in FY2026 and Rs 109,902 lakhs in FY2025"
+     "note": "Revenue recognized net of variable consideration and provision for sales returns"
     }
    ],
    "geographies": [
@@ -178,15 +192,15 @@
      "share_pct": null
     },
     {
-     "name": "South India",
+     "name": "Southern regions",
      "share_pct": null
     },
     {
-     "name": "West India",
+     "name": "Western regions",
      "share_pct": null
     },
     {
-     "name": "International (via Joom.com, Stylishop.com)",
+     "name": "International (via Joom.com and Stylishop.com)",
      "share_pct": null
     },
     {
@@ -219,15 +233,11 @@
    ],
    "customers": [
     "Consumers across multiple touchpoints",
-    "Corporate/CSD/Govt",
-    "National Chain Stores",
-    "Multi-Brand Outlets",
-    "E-commerce marketplace customers",
-    "Quick-commerce platform customers"
+    "Corporate/CSD/Govt. customers"
    ],
    "competitors_named": [
     "Domestic and international brands",
-    "Foreign brands entering Indian market"
+    "Foreign brands entering the Indian market"
    ]
   },
   "auditor": {
@@ -236,20 +246,21 @@
    "qualifications_or_emphasis": [
     "Relied on management representations for compliance with specific laws",
     "Did not verify correctness of financial records and books of accounts",
-    "Secretarial Audit Report is not an assurance of future viability or efficacy of management",
+    "Audit conducted on test check basis",
+    "Secretarial Audit Report is not an assurance of future viability or management efficacy",
     "We have not verified the correctness and appropriateness of financial records and Books of Accounts of the Company.",
     "The report is neither an assurance as to the future viability of the Company nor of the efficiency or effectiveness with which the management has conducted the affairs of the Company.",
-    "Audit trail (edit log) feature not enabled at database level for one accounting software; no tampering instances found",
-    "Proper books of account kept except for audit trail compliance as noted",
-    "Title deeds of two immovable properties (Land at G.T. Road, Sherpur, Ludhiana) not held in the name of the Company; mutation pending.",
-    "Audit trail feature operated during the year ended March 31, 2026; no tampering reported. Audit trail preserved till March 31, 2025 as per statutory requirements.",
+    "Audit trail (edit log) feature was not enabled at database level for one accounting software",
+    "Proper books of account maintained except in relation to compliance with the requirement of audit trail",
+    "Title deeds of immovable properties (Land - 160 Sq yds at G.T. Road, Sherpur, Ludhiana and Land - 20 Sq yds at G.T. Road, Sherpur, Ludhiana) not held in name of Company; mutation pending.",
+    "Audit trail feature operated during year ended March 31, 2026; no tampering reported. Audit trail preserved till March 31, 2025 as per statutory requirements.",
     "Audit trail (edit log) feature was not enabled at database level for one accounting software used by Parent Company and its subsidiary companies",
     "CARO qualification: Clause i(c) - Title deeds of immovable properties not held in the name of the Company (Monte Carlo Fashions Limited)",
-    "Other Matter: Our aforesaid report under Section 143(3)(i) of the Act on the adequacy and operating effectiveness of the internal financial controls with reference to consolidated financial statements insofar as it relates to a subsidiary company, which is incorporated in India, is based solely on the corresponding report of the auditor of such company incorporated in India. Our opinion is not modified in respect of the above matter."
+    "Our aforesaid report under Section 143(3)(i) of the Act on the adequacy and operating effectiveness of the internal financial controls with reference to consolidated financial statements insofar as it relates to a subsidiary company, which is incorporated in India, is based solely on the corresponding report of the auditor of such company incorporated in India. Our opinion is not modified in respect of the above matter."
    ],
    "key_audit_matters": [
-    "Provision for Expected Sales Return (Rs. 17,160 Lakhs as at March 31, 2026) - significant management judgement in estimation methodology and assumptions",
-    "Provision for Expected Sales Return - Refer Note 2.10, 2.23, 23 and 43 to the consolidated financial statements. Revenue recognition involves significant management judgments in estimating expected sales returns. Provision for expected sales returns amounting to Rs. 17,160 Lakhs as at March 31, 2026."
+    "Provision for Expected Sales Return - The Company has recognized provision for expected sales returns amounting to Rs. 17,160 Lakhs as at March 31, 2026. The methodology and assumptions used to estimate expected sales return involves significant judgements by the Management.",
+    "Provision for Expected Sales Return - Refer Note 2.10, 2.23, 23 and 43 to the consolidated financial statements. Parent Company recognized provision for expected sales returns amounting to Rs. 17,160 Lakhs as at March 31, 2026."
    ]
   },
   "governance": {
@@ -259,15 +270,14 @@
     "Re-appointment of Smt. Monica Oswal as Executive Director for 5 years w.e.f. August 10, 2026",
     "Re-appointment of Sh. Manikant Prasad Singh as Independent Director for second term of 5 years from February 01, 2027 to January 31, 2032",
     "Re-appointment of Sh. Parvinder Singh Pruthi as Independent Director for second term of 5 years from February 01, 2027 to January 31, 2032, including continuation after attaining age of 75 years",
-    "Re-appointment of Sh. Jawahar Lal Oswal as Chairman and Managing Director for 5 years effective August 10, 2026, subject to member approval.",
-    "Re-appointment of Smt. Ruchika Oswal as Executive Director for 5 years effective August 10, 2026, subject to member approval.",
-    "Re-appointment of Smt. Ruchika Oswal as Executive Director for 5 years",
-    "Re-appointment of Sh. Manikant Prasad Singh as Non-Executive Independent Director for second term of 5 years w.e.f. February 1, 2027",
-    "Re-appointment of Sh. Parvinder Singh Pruthi as Non-Executive Independent Director for second term of 5 years w.e.f. February 1, 2027, including continuation after attaining age of 75 years",
+    "Re-appointment of Sh. Jawahar Lal Oswal as Chairman and Managing Director for 5 years w.e.f. August 10, 2026",
+    "Re-appointment of Smt. Ruchika Oswal as Executive Director for 5 years (Item No. 7)",
+    "Re-appointment of Smt. Monica Oswal as Executive Director for 5 years w.e.f. August 10, 2026 (Item No. 8)",
+    "Re-appointment of Sh. Manikant Prasad Singh as Non-Executive Independent Director for second term of 5 years from February 1, 2027 to January 31, 2032 (Item No. 9)",
+    "Re-appointment of Sh. Parvinder Singh Pruthi as Non-Executive Independent Director for second term of 5 years from February 1, 2027 to January 31, 2032, including continuation after attaining age of 75 years (Item No. 10)",
     "During the year under review, there were no changes in the directors.",
     "No Independent Director resigned during the financial year under review",
-    "During the financial year under review, the name of the Company's wholly-owned subsidiary was changed from Monte Carlo Home Textiles Limited to MCFL Ventures Limited, pursuant to the Certificate of Incorporation issued by the Ministry of Corporate Affairs on July 2, 2025.",
-    "The Company incorporated MCFL Energy Projects Private Limited (CIN: U35105PB2026PTC066950) as its wholly-owned subsidiary on January 19, 2026, to undertake business in the field of renewable energy and allied activities.",
+    "Delay in appointment of Woman Independent Director during Financial year 2024-25, penalty levied by Stock Exchange and paid",
     "Sh. Yash Paul Sachdeva appointed 27/06/2024",
     "Sh. Anchal Kumar Jain appointed 27/06/2024",
     "Smt. Prem Lata Singla appointed 30/08/2024",
@@ -289,6 +299,14 @@
     },
     {
      "name": "Smt. Monica Oswal",
+     "pct": null
+    },
+    {
+     "name": "Sh. Rishabh Oswal",
+     "pct": null
+    },
+    {
+     "name": "Sh. Dinesh Gogna",
      "pct": null
     },
     {
@@ -320,7 +338,7 @@
      "pct": 16.03
     }
    ],
-   "auditor_change": "No change in statutory auditors during the year. M/s Deloitte Haskins & Sells appointed for 5 years from 14th AGM (2022) to 19th AGM. Secretarial Auditor M/s. P.S. Dua & Associates appointed for 5 years from FY 2025-26 to FY 2029-30 at 17th AGM (2025).",
+   "auditor_change": "No change in statutory auditors during the year. M/s Deloitte Haskins & Sells appointed for 5 years from 14th AGM (2022) to 19th AGM. Secretarial Auditor M/s P.S. Dua & Associates appointed for 5 years from FY 2025-26 to FY 2029-30 at 17th AGM (2025).",
    "promoter_holding_pct": 64.17
   },
   "people": {
@@ -556,6 +574,18 @@
     {
      "name": "Ankur Gauba",
      "role": "Company Secretary & Compliance Officer"
+    },
+    {
+     "name": "Monica Oswal",
+     "role": "Key management personnel"
+    },
+    {
+     "name": "Ruchika Oswal",
+     "role": "Key management personnel"
+    },
+    {
+     "name": "Rishabh Oswal",
+     "role": "Key management personnel"
     }
    ],
    "employees": 2360
@@ -566,27 +596,32 @@
    "Book closure from September 22, 2026 to September 28, 2026 (both days inclusive)",
    "Record date for dividend: September 21, 2026",
    "Dividend recommended at 200% i.e. Rs. 20/- per Equity Share",
-   "RTA name changed from Link Intime India Private Limited to MUFG Intime India Private Limited w.e.f. December 31, 2024",
-   "SEBI mandate: securities of listed companies can be transferred only in dematerialized form; company stopped accepting fresh lodgement of transfer of shares in physical form",
+   "Registrar and Transfer Agent changed from Link Intime India Private Limited to MUFG Intime India Private Limited w.e.f. December 31, 2024",
+   "Sh. Jawahar Lal Oswal basic salary: Rs 75,00,000 per month (max Rs 1,00,00,000 per month) plus 2% commission on net profit",
+   "Smt. Ruchika Oswal basic salary: Rs 4,50,000 per month (max Rs 10,00,000 per month)",
+   "Smt. Monica Oswal basic salary: Rs 4,50,000 per month (max Rs 10,00,000 per month)",
    "RTA: M/s MUFG Intime India Private Limited",
    "E-voting agency: CDSL",
-   "AGM cut-off date: Monday, September 21, 2026",
-   "Remote e-voting period: September 25, 2026 (9:00 a.m. IST) to September 27, 2026 (5:00 p.m. IST)",
-   "Special Window for transfer and dematerialization of Physical Shares: February 5, 2026 to February 4, 2027",
+   "EVSN: 260817029",
+   "Cut-off date for e-voting: Monday, September 21, 2026",
+   "Remote e-voting period: September 25, 2026 (9:00 a.m.) to September 27, 2026 (5:00 p.m.)",
+   "AGM to be held via VC/OAVM",
+   "Special Window for transfer and dematerialization of Physical Shares open from February 5, 2026 to February 4, 2027",
    "ODR Portal for dispute resolution: https://smartodr.in/login",
    "Company website: www.montecarlocorporate.com",
    "Registered Office: B-XXIX-106, G.T. Road, Sherpur, Ludhiana \u2013 141003",
    "Contact: Ph. 0161-5066628, E-mail: investor@montecarlocorporate.com",
-   "Financial performance FY2026 (Standalone): Revenue from operations Rs 1,27,591 Lakhs, PAT Rs 11,173 Lakhs, EPS Rs 53.89",
-   "Financial performance FY2026 (Consolidated): Revenue from operations Rs 1,27,591 Lakhs, PAT Rs 11,206 Lakhs, EPS Rs 54.05",
-   "Retail network: 497+ EBOs, 1,615+ MBOs, 1469+ NCS & SIS points",
-   "Omni-channel presence: own e-commerce platform and partnerships with Myntra, Flipkart, Amazon, Ajio, Nykaa Fashion",
+   "Retail network: 497+ Exclusive Brand Outlets (EBOs), 1,615+ Multi-Brand Outlets (MBOs), 1469+ NCS & SIS points",
+   "Omni-channel presence through own e-commerce platform and partnerships with Myntra, Flipkart, Amazon, Ajio, Nykaa Fashion",
+   "Financial performance FY2026: Total Revenue Rs 1,31,205 Lakhs (Standalone), PAT Rs 11,173 Lakhs (Standalone), EPS Rs 53.89",
+   "Financial performance FY2025: Total Revenue Rs 1,13,532 Lakhs (Standalone), PAT Rs 7,980 Lakhs (Standalone), EPS Rs 38.49",
    "Remuneration FY2026: Sh. Jawahar Lal Oswal Rs 986 Lakhs, Smt. Ruchika Oswal Rs 86 Lakhs, Smt. Monica Oswal Rs 86 Lakhs, Sh. Sandeep Jain Rs 279 Lakhs, Sh. Dinesh Gogna Rs 1 Lakh, Sh. Manikant Prasad Singh Rs 1 Lakh, Sh. Parvinder Singh Pruthi Rs 0.75 Lakh",
    "Shareholding: Sh. Jawahar Lal Oswal 1,20,059 shares, Smt. Ruchika Oswal 5,15,838 shares, Smt. Monica Oswal 5,15,837 shares, Sh. Dinesh Gogna 2000 shares",
-   "Nature of industry: Ready-made garments, apparel, and accessories manufacturing",
+   "Nature of Industry: Ready-made garments, apparel, and accessories manufacturing",
+   "No foreign collaborations",
    "Production increased to 43,01,887 pcs from 37,31,846 pcs (15.27% increase) in FY 2025-26.",
    "Revenue from operations stood at Rs 1,27,591 Lakhs vs Rs 1,10,041 Lakhs previous year (15.94% increase).",
-   "EBITDA Rs 26,342 Lakhs vs Rs 22,045 Lakhs previous year.",
+   "EBIDTA Rs 26,342 Lakhs vs Rs 22,045 Lakhs previous year.",
    "Net Profit Rs 11,173 Lakhs vs Rs 7,980 Lakhs previous year.",
    "Other income Rs 3,614 Lakhs vs Rs 3,491 Lakhs previous year.",
    "Net Block Rs 19,212 Lakhs vs Rs 18,341 Lakhs previous year.",
@@ -595,33 +630,28 @@
    "Net cash from operating activities Rs 9,952 Lakhs vs Rs 7,040 Lakhs previous year.",
    "Net cash used in investing activities Rs (1,377) Lakhs vs Rs (3,194) Lakhs previous year.",
    "Net cash used in financing activities Rs (8,567) Lakhs vs Rs (3,812) Lakhs previous year.",
-   "Authorized Share Capital Rs 25,00,00,000 (2,50,00,000 shares of Rs 10 each).",
-   "Issued, Subscribed and Paid-up Equity Share Capital Rs 20,73,20,640 (2,07,32,064 shares of Rs 10 each).",
-   "Board recommends dividend of Rs 20 per Equity Share (200%) involving cash outflow of Rs 4,146.41 Lakhs.",
-   "Record date for dividend: Monday, September 21, 2026; Book closure: September 22-28, 2026.",
+   "Authorized share capital Rs 25,00,00,000 (2,50,00,000 shares of Rs 10 each).",
+   "Issued, subscribed and paid-up capital Rs 20,73,20,640 (2,07,32,064 shares of Rs 10 each).",
+   "Board recommends dividend of Rs 20 per share (200%) involving cash outflow of Rs 4,146.41 Lakhs.",
+   "Record date for dividend: September 21, 2026; Book closure: September 22-28, 2026.",
    "General Reserve stood at Rs 38,087 Lakhs as at March 31, 2026; no transfer to reserves during the year.",
-   "No material changes affecting financial position between March 31, 2026 and date of report.",
+   "No material changes affecting financial position between March 31, 2026 and report date.",
    "No frauds reported during the year.",
-   "Board consists of 12 Directors: 1 Chairman & Managing Director, 4 Executive Directors, 1 Non-Executive Non-Independent Director, 6 Independent Directors (including 3 Women Directors).",
-   "Independent Directors appointed/re-appointed during the year: Mr. Manikant Prasad Singh (01.02.2022), Mr. Parvinder Singh Pruthi (01.02.2022), Dr. Roshan Lal Behl (re-appointment 05.08.2024), Dr. Yash Paul Sachdeva (27.06.2024), Dr. Anchal Kumar Jain (27.06.2024), Dr. Prem Lata Singla (30.08.2024).",
-   "Directors retiring by rotation: Sh. Dinesh Gogna and Sh. Sandeep Jain, both eligible for re-appointment.",
-   "Board met 4 times during FY 2025-26: May 26, 2025; August 06, 2025; November 12, 2025; January 28, 2026.",
-   "Committees: Audit Committee, Nomination and Remuneration Committee, Stakeholders Relationship Committee, CSR Committee, Share Transfer Committee, Risk Management Committee.",
-   "No instance where Board did not accept any committee recommendation.",
-   "Annual Board Evaluation conducted as per Companies Act and SEBI regulations.",
+   "Board composition: 12 Directors (1 Chairman & MD, 4 Executive, 1 Non-Executive Non-Independent, 6 Independent).",
+   "3 Women Directors: Smt. Ruchika Oswal, Smt. Monica Oswal, Dr. Prem Lata Singla.",
+   "6 Independent Directors appointed/re-appointed between 2022-2024.",
+   "Sh. Dinesh Gogna and Sh. Sandeep Jain to retire by rotation at upcoming AGM.",
+   "4 Board meetings held during FY 2025-26: May 26, 2025; August 6, 2025; November 12, 2025; January 28, 2026.",
+   "6 Board committees: Audit, Nomination & Remuneration, Stakeholders Relationship, CSR, Share Transfer, Risk Management.",
+   "Annual Board evaluation conducted per Companies Act and SEBI regulations.",
    "No public deposits accepted during the year.",
-   "Internal financial controls adequate and effective.",
-   "CSR obligation Rs 238 Lakhs fulfilled by donating to Oswal Foundation.",
+   "Internal financial controls deemed adequate and effective.",
+   "CSR obligation of Rs 238 Lakhs fulfilled by donating to Oswal Foundation.",
    "Average net profit for CSR calculation: Rs 11,860.36 Lakhs.",
-   "No loans/guarantees under Section 185; complied with Section 186 for loans/investments.",
-   "Equity shares listed on BSE and NSE; listing fees paid for FY 2025-26.",
-   "Vigil Mechanism/Whistle Blower Policy in place.",
-   "No sexual harassment complaints received in FY 2025-26.",
-   "Management Discussion and Analysis, Corporate Governance Report, BRSR form part of Annual Report.",
-   "No default in payment of interest/repayment of loans to financial institutions/banks.",
-   "Compliance with Secretarial Standards confirmed.",
-   "Cordial industrial relations maintained.",
-   "Unclaimed dividend for FY 2017-18 (Rs 3,55,428) transferred to IEPF."
+   "No loans/guarantees under Section 185; complied with Section 186 for investments.",
+   "Annual Return extract available on company website.",
+   "Adequate insurance coverage including D&O liability policy.",
+   "Internal audit by M/s S. Tandon and Associates, Chartered Accountants."
   ],
   "outlook": [
    {
@@ -637,94 +667,28 @@
     "period": "Medium to long term"
    },
    {
-    "statement": "The industry is also witnessing a shift towards branded and organised retail, premiumisation, omnichannel commerce and products offering greater comfort, functionality and sustainability. These trends are expected to create opportunities across apparel, winterwear, athleisure, kids' wear and home textiles.",
-    "period": "Medium to long term"
-   },
-   {
-    "statement": "With its large consumer base, diversified manufacturing capabilities, strong raw-material ecosystem and growing integration with global value chains, India is well positioned to strengthen its role as a leading global textile and apparel hub.",
-    "period": "Medium to long term"
-   },
-   {
-    "statement": "Companies with established brands, differentiated product portfolios, strong distribution networks and the ability to adapt to changing consumer preferences are expected to be well positioned to participate in the sector's long-term growth.",
-    "period": "Medium to long term"
-   },
-   {
     "statement": "According to the International Monetary Fund (IMF), global economic growth is expected to remain around 3% in calendar year 2026, below its long-term historical average.",
-    "period": "CY2026"
+    "period": "Calendar year 2026"
    },
    {
     "statement": "Reserve Bank of India projects the Indian economy to grow by approximately 6.6% in FY2026-27, reflecting a moderation from the pace recorded in FY2025-26 amid persistent global uncertainties and evolving trade conditions.",
     "period": "FY2026-27"
    },
    {
-    "statement": "Global textile market valued at approximately USD 2.1 trillion in 2025 and is estimated to reach around USD 2.3 trillion in 2026, with the market projected to reach approximately USD 4.3 trillion by 2035, representing a CAGR of 7.24% between 2026 and 2036.",
-    "period": "2026-2035"
+    "statement": "Global textile market valued at approximately USD 2.1 trillion in 2025, estimated to reach around USD 2.3 trillion in 2026, projected to reach approximately USD 4.3 trillion by 2035, representing a CAGR of 7.24% between 2026 and 2036.",
+    "period": "2026-2036"
    },
    {
-    "statement": "Global apparel market was valued at approximately USD 1.4 trillion in 2025 and is estimated to reach around USD 1.5 trillion in 2026 and USD 1.7 trillion by 2031, registering a CAGR of approximately 3.12%.",
+    "statement": "Global apparel market valued at approximately USD 1.4 trillion in 2025, estimated to reach around USD 1.5 trillion in 2026 and USD 1.7 trillion by 2031, registering a CAGR of approximately 3.12%.",
     "period": "2026-2031"
    },
    {
-    "statement": "India's cotton market was valued at approximately USD 6.9 billion in 2025 and is projected to reach around USD 9.6 billion by 2034, registering a CAGR of approximately 3.59%.",
-    "period": "2025-2034"
-   },
-   {
-    "statement": "Indian thermal and winterwear market was valued at approximately USD 13.5 billion in 2025 and is projected to reach around USD 23.0 billion by 2034, registering a CAGR of approximately 6.1% during 2026-2034.",
-    "period": "2026-2034"
-   },
-   {
-    "statement": "India's home textile market is estimated at approximately USD 11.91 billion in 2026 and is projected to reach around USD 16.76 billion by 2031, representing a CAGR of approximately 7.08%.",
+    "statement": "India's online fashion retail market projected to grow at a CAGR of approximately 21.1% between 2026 and 2030, while broader direct-to-consumer (D2C) e-commerce market estimated at USD 108.76 billion in 2026 and projected to reach around USD 322.1 billion by 2031.",
     "period": "2026-2031"
    },
    {
-    "statement": "India's kids' wear market was valued at approximately USD 11.1 billion in 2025 and is projected to reach around USD 17.4 billion by 2034, registering a CAGR of approximately 4.90% during 2026-2034.",
-    "period": "2026-2034"
-   },
-   {
-    "statement": "India's footwear market was valued at approximately USD 20.67 billion in 2025 and is projected to reach around USD 47.53 billion by 2034, representing a CAGR of approximately 9.7%.",
-    "period": "2025-2034"
-   },
-   {
-    "statement": "Global athleisure market is estimated at approximately USD 415.28 billion in 2026 and is projected to reach around USD 647.21 billion by 2031, registering a CAGR of approximately 9.28%. India is expected to grow at a faster pace, with the domestic athleisure market projected to expand at a CAGR of approximately 12.7% through 2033.",
-    "period": "2026-2033"
-   },
-   {
-    "statement": "India's online fashion retail market is projected to grow at a CAGR of approximately 21.1% between 2026 and 2030, while the broader direct-to-consumer (D2C) e-commerce market is estimated at USD 108.76 billion in 2026 and is projected to reach around USD 322.1 billion by 2031.",
-    "period": "2026-2031"
-   },
-   {
-    "statement": "Expanding presence in underpenetrated markets (South and West India) through asset-light FOFO model; broadening product portfolio into summer wear, athleisure, blankets, quilts, ultra-premium apparel; strengthening e-commerce, D2C and quick-commerce channels; Salesforce-led digital transformation; selective international expansion via overseas digital platforms; modernising manufacturing and warehousing infrastructure.",
+    "statement": "Monte Carlo's outlook for the year ahead is centred on expanding its presence in underpenetrated markets, broadening its product portfolio and strengthening its omnichannel capabilities. The Company intends to further deepen its presence across its established markets in North and East India while accelerating its expansion into the Southern and Western regions through an asset-light FOFO model. Product diversification will remain an important strategic priority, focused on strengthening presence across summer wear, athleisure, blankets, quilts, ultra-premium apparel and other emerging categories. Digital transformation will remain another key area of focus, strengthening e-commerce and D2C channels while evaluating opportunities in quick-commerce. The Company will also selectively explore international opportunities through suitable overseas digital and online platforms. The Company plans to continue investing in the modernisation of its manufacturing and warehousing infrastructure.",
     "period": "FY27 and beyond"
-   },
-   {
-    "statement": "Target of adding 40\u201345 Exclusive Brand Outlets annually through FOFO model.",
-    "period": "Going forward"
-   },
-   {
-    "statement": "Further modernise manufacturing facilities and warehousing infrastructure and streamline business processes to support expanding, increasingly diversified product portfolio.",
-    "period": "FY27 growth strategy"
-   }
-  ],
-  "capex_plans": [
-   {
-    "item": "Addition of 40\u201350 new stores every year",
-    "amount_cr": null,
-    "timeline": "annual"
-   },
-   {
-    "item": "Modernisation of manufacturing facilities and warehousing infrastructure",
-    "amount_cr": null,
-    "timeline": "FY27"
-   },
-   {
-    "item": "Capital work-in-progress additions",
-    "amount_cr": 23.63,
-    "timeline": "FY 2025-26"
-   },
-   {
-    "item": "Estimated value of contracts on capital account, excluding capital advances, remaining to be executed and not provided for",
-    "amount_cr": 25.42,
-    "timeline": "As at March 31, 2026"
    }
   ],
   "risks": [
@@ -736,47 +700,41 @@
    "Higher inventory levels, product returns, discounts and markdowns, particularly during lean or transitional seasons",
    "Increased expenditure towards brand building, retail expansion, digital initiatives and other growth-oriented activities",
    "Major risks identified by the businesses and functions from time to time are systematically addressed through mitigating actions on a continuing basis.",
+   "Geopolitical tensions, particularly in the Middle East, intensifying disruptions to energy markets and key global trade routes",
+   "Volatility in oil, natural gas, fertiliser and other commodity prices",
    "Fluctuations in raw material and energy prices",
-   "Evolving trade policies",
+   "Evolving trade policies and tariff actions",
    "Changing consumer behaviour",
    "Increasing regulatory requirements relating to sustainability and supply-chain transparency",
-   "Geopolitical tensions, particularly in the Middle East",
-   "Disruptions to energy markets and key global trade routes",
-   "Volatility in oil, natural gas, fertiliser and other commodity prices",
-   "Heightened uncertainty affecting investment activity",
-   "Elevated bond yields",
-   "Influenced capital flows, particularly across emerging economies",
-   "Geopolitical developments",
-   "Trade uncertainties",
-   "Financial conditions",
-   "Commodity price volatility",
-   "Moderation in global trade",
-   "Uneven demand across key export markets",
-   "Evolving international trade policies",
-   "Heightened global risk aversion",
-   "Geopolitical developments and evolving trade dynamics",
-   "Regulatory Risk, Legal and Tax Compliance (including evolving GST structure)",
-   "Sustained discounting environment pressuring realisations",
-   "Seasonal nature of business (woollen concentration in Q3)",
-   "Input Cost Risk (cotton, synthetic fibre, power, freight volatility; customs duty relief on cotton imports temporary, lapsing 31 Oct 2026)",
-   "Competition Risk (foreign brand entry, need for continuous innovation, inventory management)",
-   "Execution Risk in New Categories (footwear, athleisure, quick-commerce: unfamiliar supply chains, competitive dynamics, brand dilution risk)",
-   "Macro Headwinds (global growth slowdown, elevated inflation, Middle East conflict, trade tensions)",
-   "Forward Carbon Border Tax Exposure (sector in watch category for future regulatory expansion)",
-   "Title deeds of two land parcels (160 sq yds and 20 sq yds at G.T. Road, Sherpur, Ludhiana) not mutated in company's name since purchase 13 and 12 years ago respectively",
-   "Provision for impairment loss on investment in subsidiary MCFL Ventures Limited increased from Rs 119 lakhs to Rs 944 lakhs",
-   "Provision for expected credit loss on trade receivables increased from Rs 318 lakhs to Rs 451 lakhs",
-   "Significant judgments involved in estimating expected sales returns",
+   "Global economic growth below long-term historical average",
+   "Policy uncertainty weighing on pace of global trade expansion",
+   "Regulatory Risk, Legal and Tax Compliance - Changes in regulatory and tax environment can increase costs, erode margins and affect cash flows",
+   "Discounts - Sustained discounting environment could continue to pressure realisations across the branded apparel industry",
+   "Seasonal Nature of Business - Woollen knitted garments contribute meaningful share concentrated in Q3",
+   "Input Cost Risk - Profitability sensitive to fluctuations in raw material, power and other input costs; cotton and synthetic fibre prices volatile; customs duty relief on cotton imports temporary and scheduled to lapse on 31st October 2026",
+   "Competition Risk - Continued entry of foreign brands intensifying competition and raising cost of maintaining market visibility",
+   "Execution Risk in New Categories - Scaling nascent categories such as footwear, athleisure and quick-commerce partnerships faces execution risks including unfamiliar supply chains, different competitive dynamics, and risk of brand dilution",
+   "Macro Headwinds from Global Growth Slowdown and Elevated Inflation - Could dampen discretionary consumer spending and add cost pressure",
+   "Forward Carbon Border Tax Exposure - Sector's high emissions intensity places it in watch category for future regulatory expansion",
+   "Interest rate risk: The plan exposes the Company to the risk of fall in interest rates. A fall in interest rates will result in an increase in the ultimate cost of providing the above benefit and will thus result in an increase in the value of the liability.",
+   "Salary Escalation risk: The present value of the defined benefit plan liability is calculated by reference to the future salaries of plan participants. As such, an increase in the salary of the plan participants will increase the plan's liability.",
+   "Demographic risk: The Company has used certain mortality and attrition assumptions in valuation of the liability. The Company is exposed to the risk of actual experience turning out to be worse compared to the assumption.",
+   "Investment risk: This may arise from volatility in asset values due to market fluctuations and impairment of assets due to credit losses. LIC of India primarily invests in debt instruments such as Government securities and highly rated corporate bonds wherein the risk of downward fluctuation in value is minimal.",
+   "The Company is exposed to market risk, credit risk and liquidity risk.",
+   "Market risk (foreign currency risk, interest rate risk, price risk)",
+   "Credit risk",
+   "Liquidity risk",
+   "Significant management judgment involved in estimating expected sales returns",
    "Audit trail feature not enabled at database level for one accounting software",
    "inherent limitations of internal financial controls with reference to consolidated financial statements, including the possibility of collusion or improper management override of controls, material misstatements due to error or fraud may occur and not be detected",
-   "projections of any evaluation of the internal financial controls with reference to consolidated financial statements to future periods are subject to the risk that the internal financial control may become inadequate because of changes in conditions, or that the degree of compliance with the policies or procedures may deteriorate",
+   "projections of any evaluation of the internal financial controls with reference to consolidated financial statements to future periods are subject to the risk that the internal financial control with reference to consolidated financial statements may become inadequate because of changes in conditions, or that the degree of compliance with the policies or procedures may deteriorate",
    "Interest rate risk on gratuity plan",
    "Salary escalation risk on gratuity plan",
    "Demographic risk on gratuity plan",
    "Investment risk on gratuity plan assets",
-   "Market risk (foreign currency risk, interest rate risk, price risk)",
-   "Credit risk",
-   "Liquidity risk"
+   "Market risk: foreign currency risk (USD, JPY), interest rate risk, price risk on investments",
+   "Credit risk: from trade receivables, investments, loans and advances",
+   "Liquidity risk: ability to meet cash and collateral obligations"
   ],
   "subsidiaries": [
    {
@@ -802,22 +760,22 @@
    {
     "name": "MCFL Ventures Limited",
     "holding_pct": 100,
-    "business": ""
+    "business": "formerly Monte Carlo Home Textiles Limited, name changed on July 2, 2025"
    },
    {
     "name": "MCFL Energy Projects Private Limited",
     "holding_pct": 100,
-    "business": "renewable energy and allied activities"
+    "business": "incorporated on January 19, 2026, to undertake business in the field of renewable energy and allied activities"
    },
    {
     "name": "MCFL Ventures Limited (formerly Monte Carlo Home Textiles Limited)",
     "holding_pct": 100,
-    "business": "Unlisted subsidiary"
+    "business": "Wholly owned unlisted subsidiary"
    },
    {
     "name": "MCFL Energy Projects Private Limited",
     "holding_pct": 100,
-    "business": "Unlisted subsidiary"
+    "business": "Wholly owned unlisted subsidiary"
    },
    {
     "name": "",
@@ -835,9 +793,24 @@
     "business": "Wholly Owned Subsidiary"
    },
    {
-    "name": "Not specified",
+    "name": "MCFL Energy Projects Private Limited",
+    "holding_pct": 100,
+    "business": "Energy projects"
+   },
+   {
+    "name": "MCFL Ventures Limited (Formerly Monte Carlo Home Textiles Ltd.)",
     "holding_pct": null,
-    "business": "Subsidiary with total assets of Rs. 50 lakhs, total revenues of Rs. 0.39 lakhs, and net cash inflows of Rs. 14 lakhs for year ended March 31, 2026"
+    "business": ""
+   },
+   {
+    "name": "MCFL Energy Projects Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "One subsidiary (name not specified)",
+    "holding_pct": null,
+    "business": "Total assets of Rs. 50 lakhs as at March 31, 2026, total revenues of Rs. 0.39 lakhs and net cash inflows of Rs. 14 lakhs for the year ended March 31, 2026"
    },
    {
     "name": "MCFL Ventures Limited (Formerly Known as Monte Carlo Home Textiles Limited)",
@@ -863,17 +836,12 @@
     "name": "MCFL Ventures Limited (Formerly Monte Carlo Home Textiles Limited)",
     "holding_pct": null,
     "business": ""
-   },
-   {
-    "name": "MCFL Energy Projects Private Limited",
-    "holding_pct": null,
-    "business": ""
    }
   ],
   "related_party": [
    {
     "party": "Group Companies",
-    "nature": "Transactions in ordinary course of business and on arm's length basis; prior approval of Audit Committee obtained; details placed before Audit Committee and Board quarterly; disclosed in Financial Statements at Note No. 42",
+    "nature": "Transactions in ordinary course of business on arm's length basis, none material",
     "amount_cr": null
    },
    {
@@ -883,7 +851,7 @@
    },
    {
     "party": "Related parties",
-    "nature": "Contracts/arrangements/transactions at arm's length basis in ordinary course of business",
+    "nature": "Contracts/arrangements/transactions in ordinary course of business and at arm's length basis",
     "amount_cr": null
    },
    {
@@ -892,29 +860,29 @@
     "amount_cr": 0
    },
    {
+    "party": "Related party",
+    "nature": "Recoverable from related party",
+    "amount_cr": 0.13
+   },
+   {
     "party": "MCFL Energy Projects Private Limited",
-    "nature": "Loan granted",
+    "nature": "Loan granted to wholly owned subsidiary",
     "amount_cr": 0.4
    },
    {
     "party": "MCFL Energy Projects Private Limited",
-    "nature": "Loan from subsidiary",
+    "nature": "Loan from subsidiary company",
     "amount_cr": 5.23
    },
    {
     "party": "Related parties",
-    "nature": "Interest expense on borrowings",
+    "nature": "Interest on borrowings from related parties",
     "amount_cr": 0.47
    },
    {
     "party": "Related parties",
-    "nature": "Rent received",
+    "nature": "Rent received from related party",
     "amount_cr": 0.08
-   },
-   {
-    "party": "Related parties",
-    "nature": "Recoverable from related party",
-    "amount_cr": 0.13
    },
    {
     "party": "Related parties",
@@ -923,23 +891,13 @@
    },
    {
     "party": "Related parties",
-    "nature": "Trade payables",
+    "nature": "Trade payables to related parties",
     "amount_cr": 24.36
    },
    {
     "party": "Oswal Foundation",
     "nature": "CSR expenditure",
     "amount_cr": 2.38
-   },
-   {
-    "party": "Related Parties (trade payables)",
-    "nature": "Trade payables",
-    "amount_cr": 24.36
-   },
-   {
-    "party": "Related party (rent received)",
-    "nature": "Rent received",
-    "amount_cr": 0.08
    },
    {
     "party": "Nahar Spinning Mills Limited",
@@ -979,7 +937,7 @@
    {
     "party": "Nahar Industrial Enterprises Limited",
     "nature": "Sales returns",
-    "amount_cr": 0
+    "amount_cr": 0.01
    },
    {
     "party": "Nahar Spinning Mills Limited",
@@ -1107,6 +1065,26 @@
     "amount_cr": 0.14
    },
    {
+    "party": "MCFL Energy Projects Private Limited",
+    "nature": "Investment in Equity shares",
+    "amount_cr": 0.1
+   },
+   {
+    "party": "MCFL Energy Projects Private Limited",
+    "nature": "Loan given",
+    "amount_cr": 0.4
+   },
+   {
+    "party": "MCFL Ventures Limited",
+    "nature": "Loan taken",
+    "amount_cr": 0
+   },
+   {
+    "party": "MCFL Ventures Limited",
+    "nature": "Interest accrued on loan",
+    "amount_cr": 0.47
+   },
+   {
     "party": "Nahar Spinning Mills Limited",
     "nature": "Rent received",
     "amount_cr": 0.08
@@ -1162,6 +1140,16 @@
     "amount_cr": 0
    },
    {
+    "party": "MCFL Ventures Limited",
+    "nature": "Reimbursement received/receivable",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "MCFL Energy Projects Private Limited",
+    "nature": "Reimbursement received/receivable",
+    "amount_cr": 0.05
+   },
+   {
     "party": "Nahar Spinning Mills Limited",
     "nature": "Reimbursement received/receivable",
     "amount_cr": 0
@@ -1182,9 +1170,149 @@
     "amount_cr": 0
    },
    {
+    "party": "MCFL Ventures Limited",
+    "nature": "Advance Paid on behalf of Subsidiary",
+    "amount_cr": 0
+   },
+   {
     "party": "Oswal Foundation",
     "nature": "Contribution made to the fund (CSR activities)",
     "amount_cr": 2.37
+   },
+   {
+    "party": "Related Parties (trade payables)",
+    "nature": "Trade payables",
+    "amount_cr": 24.36
+   },
+   {
+    "party": "Related party (rent received)",
+    "nature": "Rent received",
+    "amount_cr": 0.08
+   },
+   {
+    "party": "Nahar Industrial Enterprises Limited",
+    "nature": "Sales returns",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Alok Kumar Misra",
+    "nature": "Sitting Fees Paid",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Nahar Spinning Mills Limited",
+    "nature": "Rent received",
+    "amount_cr": 8
+   },
+   {
+    "party": "Nahar Spinning Mills Limited",
+    "nature": "Rent paid",
+    "amount_cr": 53
+   },
+   {
+    "party": "Nahar Industrial Enterprises Limited",
+    "nature": "Rent paid",
+    "amount_cr": 694
+   },
+   {
+    "party": "Oswal Woollen Mills Limited",
+    "nature": "Rent paid",
+    "amount_cr": 182
+   },
+   {
+    "party": "Nahar Spinning Mills Limited",
+    "nature": "Processing charges paid",
+    "amount_cr": 143
+   },
+   {
+    "party": "Oswal Woollen Mills Limited",
+    "nature": "Processing charges paid",
+    "amount_cr": 1
+   },
+   {
+    "party": "Nahar Industrial Enterprises Limited",
+    "nature": "Reimbursement paid/payable",
+    "amount_cr": 164
+   },
+   {
+    "party": "Nahar Spinning Mills Limited",
+    "nature": "Reimbursement paid/payable",
+    "amount_cr": 64
+   },
+   {
+    "party": "Oswal Woollen Mills Limited",
+    "nature": "Reimbursement paid/payable",
+    "amount_cr": 92
+   },
+   {
+    "party": "Nahar Industrial Enterprises Limited",
+    "nature": "Reimbursement received/receivable",
+    "amount_cr": 3
+   },
+   {
+    "party": "Oswal Woollen Mills Limited",
+    "nature": "Reimbursement received/receivable",
+    "amount_cr": 1
+   },
+   {
+    "party": "Oswal Foundation",
+    "nature": "Contribution made to the fund (CSR activities)",
+    "amount_cr": 237
+   },
+   {
+    "party": "Nahar Spinning Mills Limited",
+    "nature": "Trade payables",
+    "amount_cr": 492
+   },
+   {
+    "party": "Nahar Industrial Enterprises Limited",
+    "nature": "Trade payables",
+    "amount_cr": 224
+   },
+   {
+    "party": "Oswal Woollen Mills Limited",
+    "nature": "Trade payables",
+    "amount_cr": 1720
+   },
+   {
+    "party": "Mohan Dai Oswal Cancer Treatment & Research Foundation",
+    "nature": "Trade receivable",
+    "amount_cr": 0
+   },
+   {
+    "party": "Jawahar Lal Oswal",
+    "nature": "Remuneration payable",
+    "amount_cr": 112
+   },
+   {
+    "party": "Sandeep Jain",
+    "nature": "Remuneration payable",
+    "amount_cr": 19
+   },
+   {
+    "party": "Monica Oswal",
+    "nature": "Remuneration payable",
+    "amount_cr": 6
+   },
+   {
+    "party": "Ruchika Oswal",
+    "nature": "Remuneration payable",
+    "amount_cr": 8
+   },
+   {
+    "party": "Rishabh Oswal",
+    "nature": "Remuneration payable",
+    "amount_cr": 16
+   },
+   {
+    "party": "Raj Kapoor Sharma",
+    "nature": "Remuneration payable",
+    "amount_cr": 3
+   },
+   {
+    "party": "Ankur Gauba",
+    "nature": "Remuneration payable",
+    "amount_cr": 1
    }
   ],
   "borrowings": [
@@ -1201,7 +1329,7 @@
    {
     "lender_or_type": "Long-term borrowings",
     "amount_cr": 0,
-    "note": "Zero long-term borrowings, consistent with FY2025; debt-free status"
+    "note": "Long-term borrowings remain at zero, consistent with FY2025, reaffirming the company's debt-free status"
    },
    {
     "lender_or_type": "short-term borrowings",
@@ -1221,26 +1349,41 @@
    {
     "lender_or_type": "Cash credits/working capital loans from banks (Secured)",
     "amount_cr": 280.88,
-    "note": "Current borrowings as at March 31, 2026"
+    "note": "Secured at amortised cost"
    },
    {
     "lender_or_type": "Loan from subsidiary company",
     "amount_cr": 5.23,
-    "note": "Current borrowings as at March 31, 2026"
+    "note": "Refer note 42"
    },
    {
     "lender_or_type": "Other Borrowings (Bill Discounting) (Unsecured)",
     "amount_cr": 48.2,
-    "note": "Current borrowings as at March 31, 2026"
+    "note": ""
    },
    {
-    "lender_or_type": "Non-current lease liabilities",
-    "amount_cr": 191.58,
+    "lender_or_type": "State Bank of India - Overdraft/Cash Credit borrowings and Working Capital Demand Loan",
+    "amount_cr": 215.79,
+    "note": "First pari-passu charge on all current assets of the Company (present and future)"
+   },
+   {
+    "lender_or_type": "HDFC Bank - Overdraft/Cash Credit borrowings and Working Capital Demand Loan",
+    "amount_cr": 64.41,
+    "note": "Current year - First pari-passu charge on all current assets of the Company (present and future); Previous year - First charge created on mutual funds and first pari-passu charge created on current assets (present and Future)"
+   },
+   {
+    "lender_or_type": "ICICI Bank - Overdraft/Cash Credit borrowings and Working Capital Demand Loan",
+    "amount_cr": 0.68,
+    "note": "Current year - First pari-passu charge on all current assets of the Company (present and future) upto Rs.50 Crore for CC limit. Residual charge over the current assets of the Borrower upto Rs.50 Crores, both present and future. Previous year - Residual charge over the current assets of the Borrower, both present and future"
+   },
+   {
+    "lender_or_type": "Variable rate borrowings",
+    "amount_cr": 334.31,
     "note": "As at March 31, 2026"
    },
    {
-    "lender_or_type": "Current lease liabilities",
-    "amount_cr": 59.0,
+    "lender_or_type": "Total borrowings",
+    "amount_cr": 334.31,
     "note": "As at March 31, 2026"
    },
    {
@@ -1249,24 +1392,19 @@
     "note": "as at March 31, 2026"
    },
    {
-    "lender_or_type": "long-term borrowings",
-    "amount_cr": 0,
-    "note": "repayment of long-term borrowings during year ended March 31, 2026 was nil"
-   },
-   {
-    "lender_or_type": "State Bank of India - Overdraft/Cash Credit borrowings and Working Capital Demand Loan",
+    "lender_or_type": "State Bank of India - Cash credits/working capital loans",
     "amount_cr": 215.79,
-    "note": "First pari-passu charge on all current assets of the group (present and future)"
+    "note": "First pari-passu charge on all current assets (present and future)"
    },
    {
-    "lender_or_type": "HDFC Bank - Overdraft/Cash Credit borrowings and Working Capital Demand Loan",
+    "lender_or_type": "HDFC Bank - Cash credits/working capital loans",
     "amount_cr": 64.41,
-    "note": "First pari-passu charge on all current assets of the group (present and future)"
+    "note": "First pari-passu charge on all current assets (present and future)"
    },
    {
-    "lender_or_type": "ICICI Bank - Overdraft/Cash Credit borrowings and Working Capital Demand Loan",
+    "lender_or_type": "ICICI Bank - Cash credits/working capital loans",
     "amount_cr": 0.68,
-    "note": "First pari-passu charge on all current assets of the Company (present and future) upto Rs.50 Crore for CC limit; Residual charge over current assets upto Rs.50 Crores"
+    "note": "First pari-passu charge on all current assets upto Rs.50 Crore for CC limit; Residual charge over current assets upto Rs.50 Crores"
    },
    {
     "lender_or_type": "Other Borrowings (Bill Discounting) - Unsecured",
@@ -1279,31 +1417,34 @@
     "note": "As at March 31, 2026"
    },
    {
-    "lender_or_type": "Total borrowings",
-    "amount_cr": 329.08,
-    "note": "As at March 31, 2026"
+    "lender_or_type": "Variable rate borrowings",
+    "amount_cr": 286.93,
+    "note": "As at March 31, 2025"
    }
   ],
   "litigation": [
    "No significant or material orders were passed by the Regulators or Courts or Tribunals which impact the going concern status and Company's operations in future.",
-   "The Company has complied with all applicable requirements of the Listing Regulations and other regulations and SEBI guidelines, except for a delay in the appointment of a Woman Independent Director during Financial year 2024-25, for which a penalty was levied by the Stock Exchange and duly paid.",
-   "No pending litigations which would impact financial position (per Note 34(A))",
-   "Income Tax dispute: Rs 424.96 lakhs (AY 2022-23) pending at CIT(A)",
-   "GST dispute: Rs 305.91 lakhs (FY 2017-18, FY 2019-20 to FY 2020-21) pending at Commissioner (Appeals)",
-   "The Group does not have any pending litigations which would impact the consolidated financial position of the Group (Refer Note 34(A))"
+   "Delay in appointment of Woman Independent Director during Financial year 2024-25, penalty levied by Stock Exchange and paid",
+   "The Company does not have any pending litigations which would impact its financial position - Refer Note 34(A) to the standalone financial statements",
+   "Income Tax dispute: Amount Rs 424.96 lakhs, paid under protest Rs 382.79 lakhs, AY 2022-23, pending at CIT(A)",
+   "Goods and Services Tax dispute: Amount Rs 305.91 lakhs, paid under protest Rs 14.62 lakhs, FY 2017-18, FY 2019-20 to FY 2020-21, pending at Commissioner (Appeals)",
+   "The Group does not have any pending litigations which would impact the consolidated financial position of the Group (Refer Note 34(A) to the consolidated financial statements)"
   ],
-  "orders_or_contracts": [
+  "capex_plans": [
    {
-    "statement": "Strategic collaboration with Salesforce to streamline operations, enhance customer experience and strengthen long-term loyalty through digital transformation initiatives.",
-    "value_cr": null
+    "item": "Modernisation of manufacturing facilities and warehousing infrastructure",
+    "amount_cr": null,
+    "timeline": "FY27"
    },
    {
-    "statement": "Partnerships with quick-commerce platforms Blinkit, Swiggy and Zepto for hyperlocal delivery.",
-    "value_cr": null
+    "item": "Estimated value of contracts on capital account, excluding capital advances, remaining to be executed and not provided for",
+    "amount_cr": 25.42,
+    "timeline": "As at March 31, 2026"
    },
    {
-    "statement": "Direct international e-commerce via Joom.com and Stylishop.com.",
-    "value_cr": null
+    "item": "Estimated value of contracts on capital account remaining to be executed",
+    "amount_cr": 25.42,
+    "timeline": "As at March 31, 2026"
    }
   ],
   "contingent_liabilities": [
