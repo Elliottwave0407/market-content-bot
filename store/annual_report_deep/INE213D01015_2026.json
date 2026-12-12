@@ -6,44 +6,60 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 715900,
  "chunks": 18,
- "chunks_ok": 17,
+ "chunks_ok": 18,
+ "reread": 1,
  "facts": {
   "business": {
-   "description": "Beekay Steel Industries Limited is an Indian listed company holding its 45th Annual General Meeting for the financial year 2025-26.",
+   "description": "Beekay Steel Industries Limited is a listed company holding its 45th Annual General Meeting for the financial year 2025-26.",
    "value_chain_position": "manufacturer",
    "products": [
     {
-     "name": "TMT bars",
+     "name": "TMT bars (Turbo TMT)",
      "share_of_revenue_pct": null,
-     "note": "Includes Turbo TMT brand"
+     "note": "Manufactured at Cuttack facility; brand carries over 25 years of manufacturing expertise with certifications including ISO 9001:2015, IATF 16949, ISO 14001:2015, ISO 45001:2018"
     },
     {
      "name": "Bright bars",
      "share_of_revenue_pct": null,
-     "note": ""
+     "note": "Capacity of 40,000 MTPA; supplied to automotive and engineering sectors"
     },
     {
-     "name": "Structural steel",
+     "name": "Structural steel (rounds and beams)",
      "share_of_revenue_pct": null,
-     "note": "Rounds and beams for engineering and export markets"
+     "note": "Produced at Beekay Structural mill; serves engineering and export markets"
     },
     {
-     "name": "Special profiles",
+     "name": "Special profiles and engineering steel",
      "share_of_revenue_pct": null,
-     "note": ""
+     "note": "Manufactured at Vizag and Chennai facilities; includes job work for institutional partners"
     },
     {
-     "name": "Job work / conversion manufacturing",
+     "name": "Rolling Mills products",
      "share_of_revenue_pct": null,
-     "note": "Non-proprietary manufacturing for institutional steel partner"
+     "note": "Production volume: 6,40,838 Metric tons in FY 2025-26 (previous year: 6,63,197 MT)"
+    },
+    {
+     "name": "Sponge Iron",
+     "share_of_revenue_pct": null,
+     "note": "Production: 95,010 Metric tons in FY 2025-26 (previous year: 65,606 MT)"
+    },
+    {
+     "name": "Silico Manganese",
+     "share_of_revenue_pct": null,
+     "note": "Production: 6,980 Metric tons in FY 2025-26 (previous year: Nil)"
     },
     {
      "name": "Billets",
      "share_of_revenue_pct": null,
-     "note": ""
+     "note": "Production: 46,063 Metric tons in FY 2025-26 (previous year: Nil)"
     },
     {
-     "name": "Silico Manganese",
+     "name": "Power Generation",
+     "share_of_revenue_pct": null,
+     "note": "Generation: 9,57,85,600 Kwh in FY 2025-26 (previous year: 1,28,95,400 Kwh)"
+    },
+    {
+     "name": "TMT Bars",
      "share_of_revenue_pct": null,
      "note": ""
     },
@@ -73,19 +89,14 @@
      "note": ""
     },
     {
-     "name": "Sponge Iron",
-     "share_of_revenue_pct": null,
-     "note": ""
-    },
-    {
      "name": "High strength steel",
      "share_of_revenue_pct": null,
-     "note": "Promising material in construction industry due to potential to reduce steel required in structures, lowering carbon footprint"
+     "note": "Reduces steel required in structures, lowering carbon footprint; involves higher temperatures and energy inputs in production"
     },
     {
      "name": "Squares/Angles etc",
      "share_of_revenue_pct": null,
-     "note": "Steel products with social implications related to occupational safety and fair labor practices"
+     "note": "Steel products with social implications related to occupational safety and fair labor practices; environmental risks from raw material extraction and waste generation"
     },
     {
      "name": "crane rails",
@@ -118,19 +129,34 @@
      "note": ""
     },
     {
+     "name": "Steel products",
+     "share_of_revenue_pct": null,
+     "note": "Sale of Products Rs 90,532.51 lakhs in FY2026"
+    },
+    {
+     "name": "Services",
+     "share_of_revenue_pct": null,
+     "note": "Sale of Services Rs 20,748.01 lakhs in FY2026"
+    },
+    {
+     "name": "Scrap and fines",
+     "share_of_revenue_pct": null,
+     "note": "Scrap and fines sales Rs 5,863.35 lakhs in FY2026"
+    },
+    {
      "name": "Sale of Products",
      "share_of_revenue_pct": null,
-     "note": "Revenue of Rs. 90,532.51 lakhs in FY2026"
+     "note": "Revenue of Rs 90,532.51 lakhs in FY2026"
     },
     {
      "name": "Sale of Services",
      "share_of_revenue_pct": null,
-     "note": "Revenue of Rs. 20,748.01 lakhs in FY2026"
+     "note": "Revenue of Rs 20,748.01 lakhs in FY2026"
     },
     {
      "name": "Scrap and fines sales",
      "share_of_revenue_pct": null,
-     "note": "Other operating revenue of Rs. 5,863.35 lakhs in FY2026"
+     "note": "Other operating revenue of Rs 5,863.35 lakhs in FY2026"
     }
    ],
    "customers": [
@@ -143,8 +169,11 @@
     "Amalgamations Group",
     "Vedanta",
     "BHEL",
-    "Institutional customers",
-    "Retail customers"
+    "Institutional customers (job work)",
+    "Retail customers (engineering, automotive, construction)",
+    "B2B operations",
+    "trade partners and distributors",
+    "leading players in the steel sector"
    ],
    "geographies": [
     {
@@ -160,7 +189,15 @@
      "share_pct": null
     },
     {
+     "name": "Pan-India distribution",
+     "share_pct": null
+    },
+    {
      "name": "India",
+     "share_pct": null
+    },
+    {
+     "name": "Export markets",
      "share_pct": null
     },
     {
@@ -211,35 +248,51 @@
    "plants": [
     {
      "location": "Cuttack, Odisha",
-     "capacity": "Phase I: 1.5 Lakh Tonnes; Target Phase II: 4.5 Lakh Tonnes"
+     "capacity": "Phase I: 1.5 Lakh Tonnes (fully commissioned Aug-Oct 2025); Phase II target: 4.5 Lakh Tonnes (completion FY 2028-29)"
     },
     {
-     "location": "Jamshedpur",
-     "capacity": "30,000 Tonnes per month (dedicated conversion facility)"
+     "location": "Jamshedpur, Jharkhand",
+     "capacity": "30,000 Tonnes per month (dedicated conversion facility for engineering/automotive)"
     },
     {
-     "location": "Visakhapatnam (Vizag)",
-     "capacity": "20,000 Tonnes per month (100% job-work model)"
+     "location": "Visakhapatnam, Andhra Pradesh",
+     "capacity": "~20,000 Tonnes per month (100% job-work model for long products)"
     },
     {
-     "location": "Chennai",
+     "location": "Chennai, Tamil Nadu",
      "capacity": "Engineering and automotive conversion facility"
     },
     {
-     "location": "Chengalpattu, Tamil Nadu",
+     "location": "Parawada, Visakhapatnam, Andhra Pradesh",
+     "capacity": "Manufacturing unit (operational since 2014)"
+    },
+    {
+     "location": "Howrah, West Bengal",
+     "capacity": "Rolling mill unit (original facility from 1974)"
+    },
+    {
+     "location": "Jamshedpur, Jharkhand",
      "capacity": ""
     },
     {
-     "location": "Howrah",
+     "location": "Chennai, Tamil Nadu",
      "capacity": ""
     },
     {
-     "location": "Parawada, Visakhapatnam",
+     "location": "Visakhapatnam, Andhra Pradesh (Autonagar, Bheemlipatnam, Vellanki, Parwada)",
+     "capacity": ""
+    },
+    {
+     "location": "Howrah, West Bengal",
+     "capacity": ""
+    },
+    {
+     "location": "Cuttack, Odisha",
      "capacity": ""
     },
     {
      "location": "Cuttack",
-     "capacity": "Expansion completed with commercial production commenced for Billets, Silico Manganese, TMT Bars & Power (AFBC)"
+     "capacity": "Expansion program approved by Board on 30.05.2024 for Plant configuration and production capacity enhancement; commercial production commenced for Billets, Silico Manganese, TMT Bars & Power (AFBC) as per disclosure on 8th September 2025"
     },
     {
      "location": "7 manufacturing facilities in India",
@@ -266,17 +319,35 @@
      "capacity": ""
     },
     {
+     "location": "Cuttack Unit",
+     "capacity": ""
+    },
+    {
+     "location": "Village-Rampai, Khuntuni, District-Cuttack",
+     "capacity": "Cuttack Project under construction (qualifying asset)"
+    },
+    {
      "location": "Cuttack",
      "capacity": ""
     },
     {
      "location": "Village-Rampai, Khuntuni, District-Cuttack",
      "capacity": ""
-    },
-    {
-     "location": "Cuttack Unit",
-     "capacity": ""
     }
+   ],
+   "raw_materials": [
+    "Iron ore (for sponge iron/DRI)",
+    "Coal (for captive power and DRI)",
+    "Scrap (for steel melting)",
+    "Billets (for rolling)",
+    "Iron ore",
+    "coal",
+    "scrap",
+    "recycled steel",
+    "steel scrap",
+    "indigenous coal",
+    "indigenous coal (MCL Coal)",
+    "spare parts"
    ],
    "end_markets": [
     "Railways",
@@ -287,7 +358,12 @@
     "Construction",
     "Defence",
     "Ports",
-    "Metro infrastructure"
+    "Metro infrastructure",
+    "manufacturing",
+    "automotive",
+    "capital goods",
+    "renewable energy",
+    "affordable housing"
    ],
    "brands_or_certifications": [
     "Turbo TMT",
@@ -295,44 +371,37 @@
     "ISO 14001:2015",
     "ISO 45001:2018",
     "IATF 16949",
+    "ISO TS 16949",
+    "ISO 14001",
+    "OHSAS 18001",
     "Beekay Turbo TMT Bars",
     "ISO 9001:15000",
     "ISO 14001:2004",
     "ISI marks"
-   ],
-   "raw_materials": [
-    "iron ore",
-    "recycled steel",
-    "steel scrap",
-    "indigenous coal",
-    "Indigenous Coal (MCL Coal)"
    ]
   },
   "auditor": {
    "name": "M/s. S K Agrawal & Co., Chartered Accountants LLP",
-   "opinion": "Clear and self-explanatory, no further elaboration required",
+   "opinion": "Auditors' Report does not include any qualifications, reservations, adverse remarks, or disclaimers. Observations are clear and self-explanatory.",
    "qualifications_or_emphasis": [
-    "No qualifications, reservations, adverse remarks, or disclaimers in Auditors' Report (both Standalone and Consolidated)",
     "delays in compliance in other applicable laws to the Company",
-    "Emphasis of Matter: Fire incident that occurred in the Company's coal yard on May 25, 2025, resulting in damage to the inventory of indigenous coal. The Company has recognised the loss arising from the fire incident, which has been presented separately as an exceptional item in the Statement of Profit and Loss. The Company has also accounted for the related insurance claim in accordance with the applicable accounting principles. Opinion is not modified in respect of this matter.",
-    "No transactions entered into for investments, guarantees and security; loan provisions of section 185 and 186 complied with",
-    "No default in repayment of loans or interest; not declared wilful defaulter",
-    "Term loans applied for purposes obtained; short-term funds not used for long-term purposes",
-    "No funds taken from entities on account of subsidiaries/associates; no loans raised on pledge of securities in subsidiaries/JV/associates",
-    "No public offer or preferential allotment/private placement during year",
-    "No undisclosed income surrendered in tax assessments",
-    "No material fraud noticed or reported; no ADT-4 filed; no whistle-blower complaints",
-    "Not a Nidhi Company; related party transactions compliant with sections 177 and 188",
-    "No non-cash transactions with directors; not required to register under RBI Act 1934",
-    "No cash losses in current and preceding financial year",
-    "No resignation of statutory auditors during year",
-    "No material uncertainty on going concern; capable of meeting liabilities",
-    "No ongoing projects; no unspent CSR amount under section 135(5)",
-    "Emphasis of Matter: Fire incident at Company's coal yard on May 25, 2025, resulting in damage to inventory of indigenous coal; loss recognised as exceptional item and insurance claim accounted for; opinion not modified.",
-    "proper books of account as required by law relating to preparation of the aforesaid consolidated financial statements have been kept by the Holding Company and its subsidiary and associate so far as it appears from our examination of those books and the reports of the other auditors except for the matters stated in paragraph i(vi) below on reporting under Rule 11(g) of the Companies (Audit and Auditors) Rules, 2014 (as amended)",
-    "the Group has used multiple accounting software for maintaining its books of accounts, which have a feature of recording audit trail (edit log) facility and that has operated throughout the year for all relevant transactions recorded in accounting softwares, except for the modifications, if any, made by certain users with privileged access in some applications and for direct database changes for all the accounting softwares",
-    "the Associate Company has used accounting software for maintaining its books of accounts, which have a feature of recording audit trail (edit log) facility, however, they are unable to comment whether audit trail feature of the said software was operated throughout the year since, the history of activation and deactivation of the audit trail feature was not available from the system. Further, the audit trail (edit log) feature was found to be enabled but the details of changes made to transaction were not available from the System",
-    "CARO 2020 qualifications: Holding Company - Clause (iib), (iiia), (viib); Subsidiary Company - Beekay Utkal Steel Private Limited - Clause (ic), (xvii); Associate Company - AKC Engineering Limited - Clause (viib)"
+    "Emphasis of Matter: Fire incident in coal yard on May 25, 2025 resulting in damage to inventory of indigenous coal, loss presented as exceptional item, insurance claim accounted per applicable accounting principles",
+    "no detailed examination of records to determine whether they are accurate or complete for loans/advances",
+    "Company has not defaulted in repayment of loans or other borrowings or in the payment of interest thereon to any lender during the year",
+    "Company has not been declared wilful defaulter by any bank or financial institution or government or any government authority",
+    "term loans have been applied, on an overall basis, for the purposes for which they were obtained",
+    "funds raised on short-term basis have, prima facie, not been used during the year for long-term purposes",
+    "Company has not taken any funds from any entity or person on account of or to meet the obligations of its subsidiaries, associates",
+    "Company has not raised any loans during the year on the pledge of securities held in its subsidiaries, joint venture or associate companies",
+    "no material fraud by or on the company noticed or reported during the year",
+    "no whistle blower complaint received during the year",
+    "Company has not incurred cash losses in the financial year and in the immediately preceding financial year",
+    "no resignation of the statutory auditors during the year",
+    "no material uncertainty exists as on the date of the audit report indicating that Company is not capable of meeting its liabilities existing at the date of balance sheet",
+    "Emphasis of Matter: Fire incident at Company's coal yard on May 25, 2025, resulting in damage to inventory of indigenous coal; loss recognised as exceptional item and insurance claim accounted for",
+    "proper books of account as required by law relating to preparation of the aforesaid consolidated financial statements have been kept by the Holding Company and its subsidiary and associate so far as it appears from examination of those books and the reports of the other auditors except for the matters stated in paragraph i(vi) below on reporting under Rule 11(g) of the Companies (Audit and Auditors) Rules, 2014 (as amended)",
+    "Group has used multiple accounting software for maintaining its books of accounts, which have a feature of recording audit trail (edit log) facility and that has operated throughout the year for all relevant transactions recorded in accounting softwares, except for modifications, if any, made by certain users with privileged access in some applications and for direct database changes for all the accounting softwares",
+    "Associate Company has used accounting software for maintaining its books of accounts, which have a feature of recording audit trail (edit log) facility, however, unable to comment whether audit trail feature of the said software was operated throughout the year since the history of activation and deactivation of the audit trail feature was not available from the system. Further, the audit trail (edit log) feature was found to be enabled but the details of changes made to transaction were not available from the System."
    ],
    "key_audit_matters": [
     "Capitalisation of Fixed Assets Including Allocation of Common Capital Work-in-Progress (CWIP) Expenses and GST Reversal Adjustments"
@@ -340,34 +409,34 @@
   },
   "governance": {
    "director_changes": [
-    "Re-appointment of Mr. Mukesh Chand Bansal (DIN: 00103098) as Executive Director & Key Managerial Personnel for 5 years w.e.f. 1st January, 2027 till 31st December, 2031",
-    "Appointment of Mr. Lokanath Sahu (DIN: 11376365) as Whole Time Director (Operation) for 5 years w.e.f. 12th November, 2025 till 11th November, 2030",
-    "Appointment of Mr. Binod Kumar Tulsyan (DIN: 09025810) as Independent Director for 5 years w.e.f. 12th November, 2025 till 11th November, 2030",
+    "Re-appointment of Mr. Mukesh Chand Bansal (DIN: 00103098) as Executive Director & Key Managerial Personnel for 5 years w.e.f. 1st January, 2027",
+    "Appointment of Mr. Lokanath Sahu (DIN: 11376365) as Whole Time Director (Operation) for 5 years w.e.f. 12th November, 2025",
+    "Appointment of Mr. Binod Kumar Tulsyan (DIN: 09025810) as Independent Director for 5 years w.e.f. 12th November, 2025",
     "Mr. Gautam Bansal (DIN: 00102957) retiring by rotation and eligible for re-appointment",
     "Re-appointment of Mr. Mukesh Chand Bansal as Executive Director (KMP) for 5 years w.e.f. January 1, 2027",
     "Appointment of Mr. Lokanath Sahu as Whole-time Director (Operations) for 5 years w.e.f. November 12, 2025",
-    "Appointment of Mr. Binod Kumar Tulsyan as Independent Director (Non-executive) for 5 years w.e.f. November 12, 2025",
-    "Transition of Chief Financial Officer responsibilities completed with appointment of dedicated CFO",
+    "Appointment of Mr. Binod Kumar Tulsyan as Independent Director for 5 years w.e.f. November 12, 2025",
+    "CFO responsibilities transitioned with appointment of dedicated CFO",
     "New Plant Head recruited for Cuttack facility",
-    "Senior HR leader at CHRO-equivalent level expected to join shortly",
-    "Recruitment underway for All-India Sales Head and Head of Strategy and New Business Development",
-    "Mr. Lokanath Sahu (DIN: 11376365) appointed as Additional Director (Independent) w.e.f 12th November 2025, then appointed as Wholetime Director (Operation) for 5 years w.e.f 12th November 2025 to 11th November 2030",
-    "Mr. Binod Kumar Tulsyan (DIN: 09025810) appointed as Additional Director (Independent) w.e.f 12th November 2025, subject to shareholder approval at AGM",
-    "Mr. Gautam Bansal (DIN: 00102957) to retire by rotation at ensuing AGM, eligible for reappointment",
-    "Mr. Manav Bansal resigned as CFO w.e.f 14th February 2026",
-    "Mr. Ashok Agarwal appointed as CFO (KMP) w.e.f 14th February 2026",
+    "Senior HR leader (CHRO-equivalent) expected to join shortly",
+    "Recruitment underway for All-India Sales Head and Head of Strategy & New Business Development",
+    "Mr. Lokanath Sahu appointed as Wholetime Director (Operation) w.e.f. 12th November, 2025",
+    "Mr. Binod Kumar Tulsyan appointed as Independent Director w.e.f. 12th November, 2025",
+    "Mr. Manav Bansal ceased as Chief Financial Officer upto 13th February, 2026",
+    "Mr. Ashok Agarwal appointed as Chief Financial Officer w.e.f. 14th February, 2026",
+    "Mr. Lokanath Sahu (DIN: 11376365) appointed as Additional Director (Independent) w.e.f 12th November 2025; subsequently appointed as Wholetime Director (Operation) for 5 years w.e.f 12th November 2025 till 11th November 2030; approval obtained via Postal Ballot on 7th January 2026",
+    "Mr. Binod Kumar Tulsyan (DIN: 09025810) appointed as Additional Director (Independent) w.e.f 12th November 2025; appointment recommended for approval at ensuing AGM",
+    "Mr. Gautam Bansal (DIN: 00102957) to retire by rotation at ensuing AGM and offers himself for reappointment",
+    "Mr. Ashok Agarwal appointed as Chief Financial Officer (CFO) w.e.f 14th February 2026 in place of Mr. Manav Bansal who resigned w.e.f 14th February 2026",
     "Mr. Lokanath Sahu appointed w.e.f. 12th November, 2025",
     "Mr. Binod Kumar Tulsyan appointed w.e.f. 12th November, 2025",
     "Mr. Lokanath Sahu appointed as Additional Director & subsequently as Wholetime Director (Operation) w.e.f. 12th November, 2025",
     "Mr. Binod Kumar Tulsyan appointed as Independent Director (Additional Director) w.e.f. 12th November, 2025",
     "Mrs. Shayanthi Dasgupta ceased to be a Director upon completion of her second term on March 31, 2025",
-    "Mrs. Shalini Jain appointed as member of Audit Committee, Stakeholders Relationship Committee, Nomination & Remuneration Committee, Risk Management Committee, Management Functional Committee w.e.f. 01.04.2025 in place of Mrs. Shyanthi Dasgupta",
+    "Mrs. Shalini Jain appointed as member of Audit Committee, Stakeholders Relationship Committee, Nomination & Remuneration Committee, Risk Management Committee, and Management Functional Committee w.e.f. 01.04.2025 in place of Mrs. Shayanthi Dasgupta",
     "Mr. Lokanath Sahu has been appointed as an Additional Director & subsequently as a Wholetime Director (Operation) of the Company w.e.f. 12th November, 2025.",
     "Mr. Binod Kumar Tulsyan has been appointed as an Independent Director (Additional Director) of the Company w.e.f. 12th November, 2025.",
-    "Mrs. Shalini Jain has been appointed as a member of the NRC w.e.f. 01.04.2025 in the place of outgoing member Mrs. Shyanthi Dasgupta whose period of Office of Director ceased upon completion of her second term on March 31, 2025.",
-    "Appointment of Mr. Jyotirindu Chatterjee (DIN: 10112031) as an Independent Director of the Company.",
-    "Appointment of Mr. Lokanath Sahu (DIN: 11376365) as a Wholetime Director (Operation).",
-    "Appointment of Mr. Binod Kumar Tulsyan (DIN: 09025810) as an Independent Director of the Company."
+    "Mrs. Shalini Jain has been appointed as a member of the NRC w.e.f. 01.04.2025 in the place of outgoing member Mrs. Shyanthi Dasgupta whose period of Office of Director ceased upon completion of her second term on March 31, 2025."
    ],
    "auditor_change": "M/s. S K Agrawal & Co., Chartered Accountants LLP appointed as Branch Auditors for Bangalore, Pune & Coimbatore branches for FY 2026-27",
    "promoter_holding_pct": 71.7498,
@@ -461,38 +530,6 @@
      "role": "Director"
     },
     {
-     "name": "Mr. Suresh Chand Bansal",
-     "role": "Executive Chairman"
-    },
-    {
-     "name": "Mr. Mukesh Chand Bansal",
-     "role": "Executive Director"
-    },
-    {
-     "name": "Mr. Vikas Bansal",
-     "role": "Executive Director"
-    },
-    {
-     "name": "Mr. Manav Bansal",
-     "role": "Whole Time Director"
-    },
-    {
-     "name": "Mr. Gautam Bansal",
-     "role": "Whole Time Director"
-    },
-    {
-     "name": "Mr. Rabindra Kumar Sahoo",
-     "role": "Company Secretary and Compliance Officer"
-    },
-    {
-     "name": "Mr. Ashok Agarwal",
-     "role": "Chief Financial Officer (CFO) / Key Managerial Personnel (w.e.f 14th February 2026)"
-    },
-    {
-     "name": "Mr. Manav Bansal",
-     "role": "Former Chief Financial Officer (resigned w.e.f 14th February 2026)"
-    },
-    {
      "name": "Suresh Chand Bansal",
      "role": "Executive Chairman"
     },
@@ -513,6 +550,58 @@
      "role": "Whole Time Director"
     },
     {
+     "name": "Mr. Suresh Chand Bansal",
+     "role": "Executive Chairman"
+    },
+    {
+     "name": "Mr. Mukesh Chand Bansal",
+     "role": "Executive Director"
+    },
+    {
+     "name": "Mr. Santosh Kumar Tibrewalla",
+     "role": "Executive Director"
+    },
+    {
+     "name": "Mr. Vikas Bansal",
+     "role": "Executive Director"
+    },
+    {
+     "name": "Mr. Manav Bansal",
+     "role": "Executive Director"
+    },
+    {
+     "name": "Mr. Gautam Bansal",
+     "role": "Wholetime Director"
+    },
+    {
+     "name": "Mr. Lokanath Sahu",
+     "role": "Wholetime Director (Operation)"
+    },
+    {
+     "name": "Mr. Ashok Agarwal",
+     "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Mr. Rabindra Kumar Sahoo",
+     "role": "Company Secretary"
+    },
+    {
+     "name": "Mr. Rabindra Kumar Sahoo",
+     "role": "Company Secretary and Compliance Officer"
+    },
+    {
+     "name": "Mr. Ashok Agarwal",
+     "role": "Chief Financial Officer (CFO) (w.e.f 14th February 2026)"
+    },
+    {
+     "name": "Mr. Manav Bansal",
+     "role": "Former Chief Financial Officer (resigned w.e.f 14th February 2026)"
+    },
+    {
+     "name": "Mr. Lokanath Sahu",
+     "role": "Wholetime Director (Operation) (w.e.f 12th November 2025)"
+    },
+    {
      "name": "Rabindra Kumar Sahoo",
      "role": "Company Secretary"
     },
@@ -521,35 +610,7 @@
      "role": "CFO"
     },
     {
-     "name": "Mr. Suresh Chand Bansal",
-     "role": "Executive Chairman (EC)"
-    },
-    {
-     "name": "Mr. Mukesh Chand Bansal",
-     "role": "Executive Director (ED)"
-    },
-    {
-     "name": "Mr. Vikas Bansal",
-     "role": "Executive Director (ED)"
-    },
-    {
      "name": "Mr. Manav Bansal",
-     "role": "Wholetime Director (WTD)"
-    },
-    {
-     "name": "Mr. Gautam Bansal",
-     "role": "Wholetime Director (WTD)"
-    },
-    {
-     "name": "Mr. Lokanath Sahu",
-     "role": "Wholetime Director (Operation)"
-    },
-    {
-     "name": "Mr. Manav Bansal",
-     "role": "Wholetime Director"
-    },
-    {
-     "name": "Mr. Gautam Bansal",
      "role": "Wholetime Director"
     },
     {
@@ -577,10 +638,6 @@
      "role": "Independent Director (Additional Director)"
     },
     {
-     "name": "Mr. Rabindra Kumar Sahoo",
-     "role": "Company Secretary"
-    },
-    {
      "name": "Mr. Mukesh Chand Bansal",
      "role": "Director"
     },
@@ -593,16 +650,16 @@
      "role": "Independent Director"
     },
     {
+     "name": "Suresh Chand Bansal",
+     "role": "Chairperson (Executive Chairman)"
+    },
+    {
      "name": "Mukesh Chand Bansal",
      "role": "Executive Director and CEO"
     },
     {
      "name": "Ashok Agarwal",
      "role": "Chief Financial Officer"
-    },
-    {
-     "name": "Suresh Chand Bansal",
-     "role": "Chairperson (Executive Chairman)"
     },
     {
      "name": "Suresh Chand Bansal",
@@ -614,23 +671,23 @@
     },
     {
      "name": "Suresh Chand Bansal",
-     "role": "Director/Key Management Personnel"
+     "role": "Director/KMP"
     },
     {
      "name": "Mukesh Chand Bansal",
-     "role": "Director/Key Management Personnel"
+     "role": "Director/KMP"
     },
     {
      "name": "Vikas Bansal",
-     "role": "Director/Key Management Personnel"
+     "role": "Director/KMP"
     },
     {
      "name": "Manav Bansal",
-     "role": "Director/Key Management Personnel"
+     "role": "Director/KMP"
     },
     {
      "name": "Gautam Bansal",
-     "role": "Director/Key Management Personnel"
+     "role": "Director/KMP"
     },
     {
      "name": "Mr. Suresh Chand Bansal",
@@ -670,61 +727,61 @@
    "RTA: M/s Maheshwari Datamatics Private Limited",
    "Special re-lodgement window for physical share transfers till 4th February 2027",
    "ODR Portal for dispute resolution: https://smartodr.in/login",
-   "Board recommended dividend of 10% i.e. Re. 1/- per Equity share of nominal value Rs.10/- each for year ended 31st March, 2026",
-   "Register of Members and Share Transfer books closed from 23rd September, 2026 to 29th September, 2026 for AGM and dividend payment",
-   "Dividend payable on or after 29th September, 2026 to shareholders as on cut-off date 22nd September, 2026",
+   "Board recommended dividend of 10% i.e. Re. 1/- per Equity share of nominal value Rs.10/- each for year ended March 31, 2026",
+   "Register of Members and Share Transfer books closed from September 23, 2026 to September 29, 2026 for AGM and dividend payment",
+   "Dividend payable on or after September 29, 2026 to shareholders as on cut-off date September 22, 2026",
    "Cost Auditors M/s. Somnath Roy & Associates appointed for FY 2026-27 at remuneration of Rs. 45,000 plus applicable taxes and reimbursement of out of pocket expenses",
-   "Financial performance: Turnover (Gross) Rs. 1196.94 crore, Net Profit Rs. 37.78 crore for FY 2025-26",
+   "Branch Auditors M/s. S K Agrawal & Co., Chartered Accountants LLP appointed for Bangalore, Pune & Coimbatore branches for FY 2026-27",
+   "Financial performance (Rs in Crores): FY2026 Turnover 1196.94, Net Profit 37.78; FY2025 Turnover 1114.49, Net Profit 90.18; FY2024 Turnover 1049.05, Net Profit 132.98",
+   "No foreign investment made by the Company during FY 2025-26",
    "Nature of industry: Manufacturing of Steel",
    "Company existing since 1981",
-   "No foreign investment made during FY 2025-26",
-   "AGM to be held through Video Conferencing or Other Audio Visual Means",
-   "Company website: www.beekaysteel.com",
-   "Listed on Bombay Stock Exchange (BSE)",
-   "RTA: MDPL Corporate (contact@mdplcorporate.com)",
-   "CDSL e-Voting system used for AGM",
-   "Market capitalisation Rs. 622 Cr as on 31 March 2026",
-   "Listed on BSE",
-   "India Ratings & Research (Ind-Ra) reaffirmed long-term rating 'IND A'/Stable and short-term rating 'IND A1' in December 2025 for bank loan facilities of Rs. 423 Cr plus additional facilities of Rs. 61 Cr",
-   "Treasury investments of Rs. 211 Cr as at 31 March 2026",
-   "Net worth increased to Rs. 1,053 Cr from Rs. 1,017 Cr",
+   "Registered Office: 'Lansdowne Towers', 4th Floor, 2/1A, Sarat Bose Road, Kolkata - 700 020",
+   "Market capitalisation Rs. 622 Cr as on 31 March 2026 (BSE listed)",
+   "Treasury investments Rs. 211 Cr (capital preservation, liquidity focus)",
+   "India Ratings reaffirmed long-term rating 'IND A'/Stable and short-term 'IND A1' (Dec 2025) for Rs. 423 Cr bank facilities + Rs. 61 Cr additional",
+   "Employee retention rate 90% in FY 2025-26; avg age 47-52 years; ~2,000 contractual laborers",
+   "SAP Business One implemented across all units except Chennai (migration underway)",
+   "Digital workflows including banking processes fully online",
+   "Star Employment Award 2024-25 (Odisha); multiple Tata Steel awards (2017-18, 2012-13); EPA Performance Award 2011-12",
+   "Acquired Odisha integrated plant (Rs. 1,000 Cr asset value) via SARFAESI route for ~Rs. 225 Cr (replacement cost est. Rs. 800-900 Cr)",
+   "Brownfield revival completed in ~3 years vs 5+ years for greenfield; environmental clearance transferred Jan 2023",
+   "Net worth increased to Rs. 1,053 Cr (Mar 2026) from Rs. 1,017 Cr; total debt Rs. 330 Cr from Rs. 296 Cr",
+   "Operating cash flow Rs. 117 Cr in FY 2025-26; trade receivables Rs. 173 Cr (54 days); inventory Rs. 330 Cr",
+   "CSR spending of Rs. 274.06 Lakh in FY 2025-26",
+   "Generated cash profit of Rs. 93.14 Cr in FY 2025-26",
+   "Generated treasury income of Rs. 22 Cr in FY 2025-26",
+   "Gearing expected to remain below 0.3x post expansion",
+   "Acquired a steel unit at an attractive valuation, unlocking significant value potential",
+   "Advancing plans for a proposed manufacturing unit at Kalinganagar",
+   "Strengthening direct engagement with trade partners and distributors",
+   "Expanding customer base and market share",
+   "Entering into new markets and developing new products/services",
+   "Investing in brand building to enhance market visibility and consumer pull",
+   "Focusing on improving margins through a higher share of proprietary sales",
+   "Maintaining a prudent capital structure with debt-equity ratio of 0.31x as of FY 2025-26",
+   "Interest coverage ratio of 4.04x as of 31st March, 2026",
+   "Operating cash flow of Rs. 117 Cr provided meaningful support for debt servicing",
+   "Total debt increased moderately to Rs. 330 Cr from Rs. 296 Cr in FY 2024-25",
    "Gearing increased to 0.32x from 0.30x",
-   "Operating cash flows Rs. 117 Cr in FY 2025-26",
-   "Trade receivables Rs. 173 Cr (54 days), Inventory Rs. 330 Cr in FY 2025-26",
-   "ROCE moderated to 4% from 9% in FY 2024-25",
-   "EBITDA margin moderated from 15% to 10% in FY 2025-26",
-   "PAT declined to Rs. 37.78 Cr from Rs. 91 Cr in FY 2024-25",
-   "Revenue grew 9.17% to Rs. 1,175.04 Cr in FY 2025-26",
-   "Quarterly FY 2025-26: Q1 Rev Rs. 282.84 Cr, Q2 Rs. 265.66 Cr, Q3 Rs. 287.92 Cr, Q4 Rs. 338.62 Cr",
-   "Employee retention rate 90% in FY 2025-26, average age 47-52 years, ~2,000 contractual laborers",
-   "Awards: Star Employment Award 2024-25, TATA Steel Best Steel Manufacturer awards, Eastern Region Star Performer, Export Excellence awards, 5 Star Safety Certificate, EPA Performance award",
-   "Digital transformation: SAP Business One implemented across all units except Chennai (migration underway), shift to digital workflows and online banking",
-   "Acquired integrated steel plant in Odisha (Rs. 1,000 Cr asset value) through SARFAESI route in 2021",
-   "Cuttack Phase I: Sponge iron production commenced December 2024, downstream facilities commissioned Q2 FY 2025-26, full integrated value chain operational",
-   "Cash and cash equivalents as at March 31, 2026: Rs. 116.93 Lakhs (Previous year Rs. 132.17 Lakhs)",
-   "Company has formulated Dividend Distribution Policy available on website",
-   "No deposits accepted during the year, no unpaid/unclaimed deposits",
-   "Board decided to retain entire profit for FY 2025-26 in statement of profit and loss, no transfer to reserves",
-   "No loans or guarantees given during the year",
-   "Further investment of Rs. 1.50 Crores in Optionally Convertible Debentures of WOS (Beekay Utkal Steel Pvt. Ltd.) during FY 2025-26, total investment Rs. 21.045 Crores",
-   "Internal financial controls adequate and effective, no material weakness observed",
-   "CSR obligation for FY 2025-26: Rs. 2,74,05,756 (Previous year Rs. 3,36,06,131), actual expenditure: Rs. 2,74,05,756, no unspent amount",
-   "CSR Committee comprises three directors, details in Corporate Governance Report",
-   "Board met 4 times during FY 2025-26, maximum interval not exceeding 120 days",
-   "Independent Directors: Mr. Bharat Kumar Nadhani, Mr. Pranab Kumar Chakrabarty, Mrs. Shalini Jain, Mr. Sandip Kumar Kejriwal, Mr. Jyotirindu Chatterjee, Mr. Binod Kumar Tulsyan (as on 31st March 2026)",
-   "Credit rating: Long term credit rating affirmed/assigned as \"IND A\" with \"Stable\" outlook by India Rating and Research (Ind-Ra), a FITCH Group company",
-   "No materially significant related party transactions requiring Form AOC-2 disclosure",
-   "Risk Management Committee constituted under Chairmanship of Mr. Manav Bansal (Wholetime Director), though not mandatory as not in top 1000 listed companies",
-   "Vigil Mechanism/Whistle Blower Policy in place, includes reporting of UPSI leaks",
-   "Secretarial Audit Report (MR-3) by Mr. Santosh Kumar Tibrewalla - no qualification, reservation, disclaimer or adverse remark",
-   "Secretarial Compliance Report for FY 2025-26 available on website",
-   "Cost Audit Report for FY 2024-25 filed with MCA",
-   "Equity shares listed on BSE Limited, annual listing fees paid till FY 2026-27",
-   "Compliant with Secretarial Standards issued by ICSI"
+   "Interest cover moderated to 4.9x from 9.0x in FY 2024-25",
+   "Interest outflow increased to Rs. 23.45 Cr in FY 2025-26 from Rs. 17.20 Cr in FY 2024-25",
+   "Inventory holding increased during the year, reflecting transitional requirements of the newly commissioned Cuttack facility",
+   "Phase 1 of Southern Odisha investment programme substantially completed and commercialised during FY 2025-26",
+   "Company transitioned from investment phase to operating asset",
+   "New facility has begun contributing to production and proprietary volumes, while utilisation continues to ramp up",
+   "Mobilisation for Phase 2 of Southern Odisha expansion commenced",
+   "India's steel market projected to grow from 162.23 Mn Tonnes in 2025 to 177.03 Mn Tonnes in 2026, and 273.88 Mn Tonnes by 2031 (CAGR ~9.1%)",
+   "India emerged as the only top-10 steel-producing nation to register double-digit growth in output in 2025",
+   "Crude steel output reached approximately 153-154 MT in FY 2025-26, up from 151.1 MT in FY 2024-25",
+   "Finished steel exports surged by about 36.6% to 6.02 MT (Apr 2025-Feb 2026), while imports declined by around 37% to roughly 5.6 MT",
+   "Real terms consumption expanding in the high single digit to low double digit band (around 9-10%) versus prior year",
+   "Per capita steel consumption climbed to over 100 Kg in FY 2025-26, up from 78 Kg in FY 2024-25 and 61 Kg in FY 2022-23",
+   "Construction sector accounts for estimated 60-65% of demand"
   ],
   "outlook": [
    {
-    "statement": "The Company is progressing through one of the most significant capacity expansions in its history, opening the pathway to a larger and more integrated operating platform. The alignment of these moving parts enable the Company to enter its next orbit of growth, creating a stronger, more resilient and future-ready business with sustainable growth prospects across the years ahead.",
+    "statement": "The Company is progressing through one of the most significant capacity expansions in its history, opening the pathway to a larger and more integrated operating platform. This next phase will require disciplined execution, commissioning of new capacities, prudent capital allocation and continued strengthening of operational capabilities.",
     "period": "future"
    },
    {
@@ -732,16 +789,48 @@
     "period": "future"
    },
    {
-    "statement": "Targeting revenue of approximately Rs. 1,600 Cr for FY 2026-27, with Q1 revenue of approximately Rs. 350 Cr already achieved and profitability expected to improve materially through the year. Medium-term ambition to reach revenue potential of approximately Rs. 3,000 Cr over the next four years (by FY 2029-30), leveraging fully integrated manufacturing platform, expanding branded business, improving operating margins, and strengthening market presence.",
-    "period": "FY 2026-27 and next four years"
+    "statement": "Targeting revenue of approximately Rs. 1,600 Cr for FY 2026-27 with Q1 revenue of ~Rs. 350 Cr already achieved; medium-term ambition to reach ~Rs. 3,000 Cr over next four years (by FY 2029-30) leveraging integrated manufacturing platform, branded business expansion, and operating margin improvement.",
+    "period": "FY 2026-27 to FY 2029-30"
    },
    {
-    "statement": "Cuttack Phase II targeting completion during FY 2028-29 with commercial contribution from FY 2029-30. Beekay Utkal flat products project (colour coating, galvanising, galvalume/galvannealing) expected to commence during current financial year (FY 2026-27) with commissioning within 18-24 months of budget approval. Cuttack capacity expected to increase from 1.5 Lakh Tonnes to 4.5 Lakh Tonnes. Phase I revenue run-rate ~Rs. 650 Cr, potential TMT revenue opportunity ~Rs. 2,000 Cr, combined revenue potential ~Rs. 3,000 Cr with long-term EBITDA margin target 8-10%.",
-    "period": "FY 2028-29 to FY 2029-30"
+    "statement": "Cuttack Phase I revenue run-rate ~Rs. 650 Cr; potential TMT revenue opportunity ~Rs. 2,000 Cr; combined site revenue potential ~Rs. 3,000 Cr with long-term EBITDA margin target 8-10%.",
+    "period": "Long-term (FY 2028-30)"
    },
    {
-    "statement": "Targeting 50-60% of total power requirement from renewable sources (captive solar) within next two years. Digital transformation continuing with SAP Business One implementation across all manufacturing units (Chennai migration underway). Strengthening distribution footprint with branch scaling and warehousing expansion.",
+    "statement": "Beekay Utkal flat products project (64 acres at Jajpur, Odisha) to commence in current financial year (FY 2026-27), commissioning within 18-24 months of budget approval; expected to emerge as significant revenue driver alongside Cuttack Phase II during FY 2028-29 and FY 2029-30.",
+    "period": "FY 2026-27 to FY 2029-30"
+   },
+   {
+    "statement": "Targeting 50-60% of total power requirement from renewable sources (captive solar in Andhra Pradesh) within next two years.",
     "period": "Next two years"
+   },
+   {
+    "statement": "Auto/engineering business targeted at ~48,000 Tonnes annual run-rate (currently ~9,000 TPM across Vizag and Chennai; Beekay Special Unit II adding ~4,000 TPM from Oct 2026).",
+    "period": "FY 2026-27"
+   },
+   {
+    "statement": "Dealer volumes increased from ~5,000 to ~9,000 Tonnes/month; continuing expansion of branch/warehouse network in Southern India (Coimbatore, Bengaluru, Pune).",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "Higher utilisation of the newly commissioned capacity is expected to improve fixed-cost absorption and operating leverage. Over time, the benefits of increased scale are expected to progressively offset the initial ramp-up costs, higher depreciation and financing charges associated with the expansion.",
+    "period": "FY 2026-27 and beyond"
+   },
+   {
+    "statement": "The performance in Q1 FY 2026-27 is expected to provide an early indication of the operating benefits emerging from the Company's expanded manufacturing platform. The contribution from the Cuttack facility, its capacity utilisation and the improvement over FY 2025-26 will be important indicators of the transition from capacity commissioning towards capacity utilisation.",
+    "period": "Q1 FY 2026-27"
+   },
+   {
+    "statement": "We expect the integrated and expanded manufacturing footprint to progressively translate into higher volumes, revenue growth, margin recovery, improved capital efficiency and stronger long-term shareholder value.",
+    "period": "FY 2026-27 and beyond"
+   },
+   {
+    "statement": "Any improvement in volumes, margins or profitability during Q1 FY 2026-27 would reinforce our expectation of stronger operating performance through the remainder of the year and provide early evidence of the benefits of the expanded manufacturing platform.",
+    "period": "Q1 FY 2026-27"
+   },
+   {
+    "statement": "The combination of Phase 1 commercialisation, improving utilisation, continued job-work visibility and a disciplined approach to leverage provides a foundation for a more favourable operating trajectory in FY 2026-27.",
+    "period": "FY 2026-27"
    },
    {
     "statement": "Financial year 2025-26 witnessed considerable global economic and geopolitical challenges including prolonged Russia-Ukraine war, USA & Iran War, Israel & Iran War, Trade and Tariff war, Elections in multiple countries & States in India, volatile foreign exchange markets, and slower-than-anticipated Chinese economic growth which negatively impacted global steel prices.",
@@ -752,27 +841,47 @@
    {
     "item": "Cuttack Phase II expansion",
     "amount_cr": 950,
-    "timeline": "Targeting completion during FY 2028-29, commercial contribution from FY 2029-30"
+    "timeline": "Completion targeted FY 2028-29; commercial contribution from FY 2029-30; Rs. 55-60 Cr already invested; funded via Rs. 500 Cr debt + internal accruals"
    },
    {
-    "item": "Beekay Utkal flat products project (flat products - colour coating, galvanising, galvalume/galvannealing)",
+    "item": "Beekay Utkal flat products project (Jajpur, Odisha)",
     "amount_cr": null,
-    "timeline": "Expected to commence during current financial year (FY 2026-27), commissioning within 18-24 months of budget approval"
+    "timeline": "Commencement FY 2026-27; commissioning within 18-24 months of budget approval; revenue contribution from FY 2028-29/2029-30"
    },
    {
-    "item": "Captive solar power initiative (subsidiary in Andhra Pradesh)",
+    "item": "Captive solar power project (Andhra Pradesh, via subsidiary)",
     "amount_cr": null,
-    "timeline": "Targeting 50-60% of total power requirement from renewable sources within next two years"
+    "timeline": "Target 50-60% renewable power within 2 years"
    },
    {
     "item": "Cuttack Phase I (completed)",
     "amount_cr": 550,
-    "timeline": "Fully commissioned between August and October 2025"
+    "timeline": "Commissioned Aug-Oct 2025 (DRI, CPP, SMS, Rolling Mill, Ferro Alloys)"
    },
    {
-    "item": "Expansion of Cuttack Unit - Plant configuration and production capacity enhancement for Billets, Silico Manganese, TMT Bars & Power (AFBC)",
+    "item": "Beekay Special Unit II (Chennai/Vizag)",
     "amount_cr": null,
-    "timeline": "Board approved on 30.05.2024, commercial production commenced as per disclosure on 8th September 2025"
+    "timeline": "Commissioning targeted October 2026; adds ~4,000 TPM"
+   },
+   {
+    "item": "Warehouse expansion (Coimbatore, Pune)",
+    "amount_cr": null,
+    "timeline": "Coimbatore under construction; Pune capacity doubled in FY 2024-25"
+   },
+   {
+    "item": "Phase 2 of Southern Odisha expansion",
+    "amount_cr": 950,
+    "timeline": "over the next five years"
+   },
+   {
+    "item": "Expansion of Cuttack Unit - Billets, Silico Manganese, TMT Bars & Power (AFBC)",
+    "amount_cr": null,
+    "timeline": "Board approval 30.05.2024; commercial production commenced as per disclosure on 8th September 2025"
+   },
+   {
+    "item": "Investment in Optionally Convertible Debentures of Wholly Owned Subsidiary Beekay Utkal Steel Private Limited",
+    "amount_cr": 1.5,
+    "timeline": "During FY 2025-26"
    },
    {
     "item": "Solar Power Plant",
@@ -780,9 +889,9 @@
     "timeline": "evaluating installation of 10-20 MW"
    },
    {
-    "item": "Cuttack Project",
+    "item": "Cuttack Project development",
     "amount_cr": 1.27,
-    "timeline": "FY2026"
+    "timeline": "FY2026 (borrowing costs capitalised)"
    },
    {
     "item": "Cuttack Project",
@@ -792,27 +901,54 @@
   ],
   "orders_or_contracts": [
    {
-    "statement": "Long-term job work contracts at Vizag facility running at approximately 20,000 Tonnes per month. Strategic partnership with Tata International for value-added conversion contributing around 2,500 Tonnes per month. Order inflows remained healthy through FY 2025-26.",
+    "statement": "Long-term job work contracts with institutional steel partner (Tata International) for ~2,500 TPM conversion at Vizag; Vizag running at ~20,000 TPM under long-term contracts; Jamshedpur at ~30,000 TPM as dedicated conversion facility.",
+    "value_cr": null
+   },
+   {
+    "statement": "Order inflows remained healthy through FY 2025-26 with volume growth continuing unabated.",
+    "value_cr": null
+   },
+   {
+    "statement": "Exploring conversion arrangements with leading players in the steel sector",
     "value_cr": null
    }
   ],
   "risks": [
-   "Middle East-related market volatility",
-   "Lower steel realisations and subdued steel prices",
-   "Incremental industry capacity resulting in temporary oversupply",
-   "Margin pressures across the sector",
-   "Customer concentration in non-proprietary (job work) business monitored by rating agency",
-   "Raw material availability delays (affected Beekay Special unit II commissioning)",
-   "Project execution delays and commissioning losses",
-   "Higher depreciation and interest costs from expanded capacity",
-   "Treasury income volatility due to equity market performance",
+   "Middle East-related market volatility affecting non-operating income",
+   "Subdued steel realisations and margin pressure from incremental industry capacity",
+   "Customer concentration in job-work business (monitored by rating agency)",
+   "Raw material availability delays (affected Beekay Special Unit II commissioning)",
+   "Project execution delays (though brownfield route mitigated this for Cuttack)",
+   "Power shortages (mitigated by captive solar strategy)",
+   "Equity market performance impacting treasury income",
+   "Commissioning losses and ramp-up costs for new capacities",
+   "Higher depreciation and interest costs from capitalised assets",
    "Working capital absorption with scale expansion",
+   "Funding risk: Insufficient availability of funds for capital expenditure may impact the Company's ability to pursue growth initiatives and sustain cost competitiveness",
+   "Currency volatility risk: Fluctuations in foreign exchange rates may adversely affect the profitability of export operations",
+   "Competition risk: Intensifying competition, including the entry of new players, may impact the Company's market share and pricing power",
+   "Employee risk: The ability to attract and retain skilled talent remains a key challenge for the steel industry, given rising attrition levels and operational complexities",
+   "Quality risk: A decline in product quality can negatively affect the Company's brand and revenue",
+   "Slow industry growth",
+   "Low per capita consumption",
+   "Substitution by Aluminum, plastics",
+   "Threat of technological obsolescence in a large part of the market",
+   "Recession in other countries resulting in dumping of material",
+   "High cost of capital",
+   "Low labour productivity",
+   "Poor R&D",
+   "High cost of some basic inputs like power, coal, fuel etc.",
+   "High social costs",
+   "Low export market penetration",
+   "Distribution network",
+   "Unexplored rural market",
    "Global economic and geopolitical challenges including prolonged Russia-Ukraine war, USA & Iran War, Israel & Iran War, Trade and Tariff war, Elections in multiple countries & States in India, volatile foreign exchange markets, and slower-than-anticipated Chinese economic growth negatively impacting global steel prices",
-   "Energy-intensive production processes",
-   "Greenhouse gas emissions",
-   "Worker safety during manufacturing and handling",
-   "Environmental impact of raw material extraction and processing",
+   "Higher temperatures and greater energy inputs in high strength steel production",
+   "Energy-intensive processes in TMT bar production",
+   "Greenhouse gas emissions from manufacturing",
+   "Extraction and processing of raw materials",
    "Waste generation during manufacturing",
+   "Worker safety during manufacturing and handling",
    "strategic",
    "financial",
    "operational",
@@ -821,51 +957,55 @@
    "IT (including cyber security)",
    "compliance",
    "commodity price risks",
-   "fire incident in coal yard on May 25, 2025 resulting in damage to inventory of indigenous coal",
-   "Credit risk from trade receivables and financing/investing activities",
+   "fire incident in coal yard on May 25, 2025 causing damage to inventory of indigenous coal",
+   "Credit risk from trade receivables and financing activities",
    "Liquidity risk",
    "Market risk",
-   "Actuarial risks such as adverse salary growth, change in demographic experience, inadequate return on underlying plan assets for gratuity plan",
-   "Currency risk, interest risk and market (investment) risk for defined benefit plans",
-   "Credit risk: Revenue concentration from top customer (12.52%) and top five customers (37.64%) as of 31 March 2026; trade receivables are primarily unsecured.",
-   "Liquidity risk: Contractual maturities of financial liabilities show borrowings of Rs 32,974.32 lakhs (31 March 2026) with Rs 4,434.06 lakhs due in less than 1 year.",
-   "Interest rate risk: Exposure to variable rate borrowings of Rs 28,540.27 lakhs (31 March 2026); a 100 bps change impacts profit/loss by Rs 285.40 lakhs.",
-   "Currency risk: Foreign currency exposure primarily in USD for import of raw materials, spare parts, capital expenditure, and exports; net exposure of USD 1,07,396 (Rs 97.93 lakhs) as of 31 March 2026; 5% USD movement impacts profit/loss by Rs 4.90 lakhs.",
-   "Equity price risk: Not exposed as equity investments are held for strategic purposes.",
-   "Fire accident at Coal Yard on 25 May 2025 causing inventory loss of Rs 37.04 lakhs.",
-   "Losses from Cuttack unit due to high operational common cost, higher depreciation and interest cost, volume down impact, and increase in manufacturing cost across all units.",
-   "impact of climate change which may result in a change of current production process of the Group",
-   "The Group is involved in legal proceedings, both as plaintiff and as defendant",
-   "The Group has ongoing disputes with income tax authorities relating to tax treatment of certain items",
-   "Pending litigations for various matters relating to Excise/Service Tax, Sales Tax/VAT matter and GST",
-   "The plan is defined benefit in nature which is sponsored by the Group. In particular, this exposes the Group, to actuarial risk such as adverse salary growth, change in demographic experience, inadequate return on underlying plan assets",
-   "Credit risk from trade receivables and loans",
-   "Liquidity risk in settling obligations",
-   "Market risk including interest rate risk, equity price risk, and currency risk (USD exposure)",
+   "Actuarial risks on gratuity plan (adverse salary growth, demographic changes, inadequate investment returns)",
+   "Interest rate risk on borrowings (3M TBILL + 2.08%, 12M MCLR + 1.05%)",
+   "Tax disputes (Income Tax, Excise/Service Tax, Sales Tax/VAT, GST)",
+   "MSME payment compliance risk due to incomplete transactional data",
+   "Credit risk from customer concentration (top customer 12.52%, top five 37.64% of revenue)",
    "Interest rate risk on floating rate borrowings",
-   "Foreign currency risk primarily from import of raw materials, spare parts, capital expenditure, and exports denominated in USD",
-   "Initial losses from Cuttack unit due to high operational common cost, higher depreciation and interest cost"
+   "Currency risk (USD exposure on imports/exports)",
+   "Fire accident at Coal Yard damaging inventory",
+   "Losses from Cuttack unit due to high operational common cost, higher depreciation and interest cost",
+   "audit trail (edit log) feature not maintained for modifications by certain users with privileged access in some applications and for direct database changes for all accounting softwares",
+   "audit trail feature enabled but details of changes made to transaction not available from the System for Associate Company",
+   "history of activation and deactivation of audit trail feature not available from the system for Associate Company",
+   "The Group is involved in legal proceedings, both as plaintiff and as defendant",
+   "Ongoing disputes with income tax authorities relating to tax treatment of certain items",
+   "Pending litigations for various matters relating to Excise/Service Tax, Sales Tax/VAT matter and GST",
+   "Defined benefit plans expose the Group to actuarial risks, such as currency risk, interest risk and market (investment) risk",
+   "Inadequate return on underlying plan assets may increase cost of providing benefits",
+   "Adverse salary growth, change in demographic experience",
+   "Credit risk from trade receivables and concentration of revenue from top customers (top customer 12.52%, top five customers 37.64% in FY2026)",
+   "Liquidity risk managed through rolling forecasts and credit facilities",
+   "Market risk including interest rate risk on variable rate borrowings (Rs 28,540.27 lakhs variable rate liabilities in FY2026)",
+   "Currency risk from USD denominated transactions (net exposure USD 1,07,396 / Rs 97.93 lakhs in FY2026)",
+   "Initial losses from Cuttack unit due to high operational common cost, higher depreciation and interest cost",
+   "Fire accident at Coal Yard on 25th May 2025 causing inventory loss of Rs 37.04 lakhs"
   ],
   "subsidiaries": [
    {
-    "name": "Beekay Utkal (wholly-owned subsidiary for flat products project)",
+    "name": "Beekay Utkal (proposed wholly-owned subsidiary for flat products)",
     "holding_pct": 100,
-    "business": "Flat products - colour coating, galvanising, galvalume/galvannealing on 64 acres land at Jajpur, Odisha"
+    "business": "Flat steel products - colour coating, galvanising, galvalume/galvannealing at Jajpur, Odisha (64 acres secured)"
    },
    {
-    "name": "Subsidiary for captive solar power initiative",
+    "name": "Subsidiary for captive solar power (Andhra Pradesh)",
     "holding_pct": null,
-    "business": "Captive solar generation in Andhra Pradesh"
+    "business": "Renewable energy generation for captive consumption"
    },
    {
     "name": "Beekay Utkal Steel Private Limited",
     "holding_pct": 100,
-    "business": "Wholly owned subsidiary setting up a rolling mill in Kalinga Nagar, Jajpur district, Odisha. Acquired adequate land for green field project and in process of getting permissions under New Industrial Policy of Govt. of Odisha."
+    "business": "Wholly owned subsidiary setting up a rolling mill in Kalinga Nagar, Jajpur district, Odisha; acquired adequate land for green field project; in process of getting permissions under New Industrial Policy of Govt. of Odisha"
    },
    {
     "name": "AKC Steel Industries Ltd.",
     "holding_pct": null,
-    "business": "Associate company listed with CSE, deals in machining jobs manufacturing and trading of steel. Reported total revenue of Rs. 8.63 Crores (Previous Year Rs. 10.31 Crores) and profit of Rs. 257.37 Lakhs (Previous Year Rs. 411.04 Lakhs) during FY 2025-26."
+    "business": "Associate company listed with CSE dealing in machining jobs manufacturing and trading of steel; reported total revenue of Rs. 8.63 Crores (Previous Year Rs. 10.31 Crores) and profit of Rs. 257.37 Lakhs (Previous Year Rs. 411.04 Lakhs) during FY 2025-26"
    },
    {
     "name": "Beekay Utkal Steel Private Limited",
@@ -890,34 +1030,54 @@
    {
     "name": "Beekay Utkal Steel Private Limited",
     "holding_pct": null,
-    "business": "has leased a land parcel from the Odisha Industrial Development Authority for setting up of a Rolling Mill"
+    "business": "Subsidiary; OCD subscribed Rs 150 lakhs in FY2026, investment Rs 2,104.50 lakhs as at 31 March 2026"
+   },
+   {
+    "name": "Beekay Utkal Steel Private Limited",
+    "holding_pct": null,
+    "business": "Wholly Owned Subsidiary Company incorporated in India on 31st December, 2019, has leased a land parcel from the Odisha Industrial Development Authority for setting up of a Rolling Mill."
+   },
+   {
+    "name": "AKC Engineering Limited",
+    "holding_pct": null,
+    "business": "Associate Company, a listed company incorporated in India on 20th February,1957, principally engaged in the business of trading and machining iron and steels, equity shares listed on the Calcutta Stock Exchange since 18th October, 1973."
    }
   ],
   "borrowings": [
    {
-    "lender_or_type": "Term loan",
+    "lender_or_type": "Term loans (bank facilities rated by India Ratings)",
     "amount_cr": 43,
-    "note": "Outstanding term loan as of 31 March 2026"
+    "note": "Outstanding term loan as of FY 2025-26; total debt Rs. 330 Cr (incl. working capital Rs. 275 Cr); gearing 0.32x"
    },
    {
-    "lender_or_type": "Working capital",
-    "amount_cr": 275,
-    "note": "Working capital borrowings as of 31 March 2026"
-   },
-   {
-    "lender_or_type": "Total debt",
-    "amount_cr": 330,
-    "note": "Total debt increased from Rs. 296 Cr in FY 2024-25"
-   },
-   {
-    "lender_or_type": "Cuttack Phase II funding",
+    "lender_or_type": "Proposed debt for Cuttack Phase II",
     "amount_cr": 500,
-    "note": "Project funded through Rs. 500 Cr debt, balance through internal accruals; Rs. 55-60 Cr already invested, financial closure underway"
+    "note": "Financial closure underway; Rs. 500 Cr debt planned for Phase II (total revised cost Rs. 950 Cr)"
+   },
+   {
+    "lender_or_type": "Long-term debt for Phase 2",
+    "amount_cr": 500,
+    "note": "As previously guided, Phase 2 investment of Rs. 950 Cr expected to be substantially funded through internal accruals and Rs. 500 Cr of long-term debt"
+   },
+   {
+    "lender_or_type": "State Bank of India",
+    "amount_cr": null,
+    "note": "Listed as banker"
+   },
+   {
+    "lender_or_type": "Punjab National Bank",
+    "amount_cr": null,
+    "note": "Listed as banker"
+   },
+   {
+    "lender_or_type": "YES Bank",
+    "amount_cr": null,
+    "note": "Listed as banker"
    },
    {
     "lender_or_type": "banks",
     "amount_cr": null,
-    "note": "working capital limits in excess of Rs. 5 crores, in aggregate, from banks on the basis of security of current assets"
+    "note": "working capital limits in excess of Rs. 5 crores sanctioned on basis of security of current assets"
    },
    {
     "lender_or_type": "Non-current borrowings",
@@ -931,68 +1091,83 @@
    },
    {
     "lender_or_type": "Yes Bank (Term Loan)",
-    "amount_cr": 32.4,
-    "note": "Secured on fixed assets at Village-Rampai, Khuntuni, District-Cuttack; repayable in 7 years with 28 quarterly installments of Rs. 267.85 lacs starting June 2023; interest at 3M TBILL +2.08% p.a."
+    "amount_cr": 43.12,
+    "note": "Secured on fixed assets at Cuttack; repayable in 28 quarterly installments of Rs 267.85 lakhs from June 2023; interest 3M TBILL + 2.08% p.a.; non-current Rs 3,240.42 lakhs, current maturity Rs 1,071.43 lakhs as at 31 March 2026"
    },
    {
-    "lender_or_type": "Punjab National Bank (Term Loan)",
+    "lender_or_type": "Punjab National Bank (Term Loan - vehicles)",
     "amount_cr": 0.0,
-    "note": "Secured on fixed assets at Village-Rampai, Khuntuni, District-Cuttack; repayable in 6 years with 24 quarterly installments of Rs. 208.33 lacs starting March 2023; interest at 12M MCLR +1.05% p.a."
+    "note": "Repaid fully; was secured on vehicles; repayable in 36 months from Dec 2022 at 8.15%"
    },
    {
-    "lender_or_type": "PNB/HDFC Bank/Indian Bank (Car Loan)",
-    "amount_cr": 0.82,
-    "note": "Secured car loans"
+    "lender_or_type": "Indian Bank (Car Loan)",
+    "amount_cr": 0.36,
+    "note": "Secured on vehicles; repayable in 36 months from July 2025 at 8.30%; non-current Rs 36.15 lakhs as at 31 March 2026"
    },
    {
-    "lender_or_type": "Bodies Corporate (Unsecured)",
+    "lender_or_type": "HDFC Bank (Car Loan)",
+    "amount_cr": 0.46,
+    "note": "Secured on vehicles; repayable in 36 months from April 2026 at 8.10%; non-current Rs 45.54 lakhs as at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Punjab National Bank (Term Loan - Cuttack fixed assets)",
+    "amount_cr": 0.0,
+    "note": "Repaid fully; was secured on fixed assets at Cuttack; repayable in 24 quarterly installments of Rs 208.33 lakhs from March 2023 at 12M MCLR + 1.05%"
+   },
+   {
+    "lender_or_type": "Bodies Corporate (Unsecured Loans)",
     "amount_cr": 11.12,
-    "note": "Unsecured loans from bodies corporate"
+    "note": "Non-current unsecured loans Rs 1,111.94 lakhs as at 31 March 2026"
    },
    {
     "lender_or_type": "State Bank of India (Working Capital)",
     "amount_cr": 116.84,
-    "note": "Secured working capital loan"
+    "note": "Secured working capital loan Rs 11,684.20 lakhs as at 31 March 2026"
    },
    {
     "lender_or_type": "Punjab National Bank (Working Capital)",
     "amount_cr": 24.6,
-    "note": "Secured working capital loan"
+    "note": "Secured working capital loan Rs 2,459.88 lakhs as at 31 March 2026"
    },
    {
     "lender_or_type": "Bank of Baroda (Working Capital)",
     "amount_cr": 20.04,
-    "note": "Secured working capital loan"
+    "note": "Secured working capital loan Rs 2,003.97 lakhs as at 31 March 2026"
    },
    {
     "lender_or_type": "Yes Bank (Working Capital)",
     "amount_cr": 109.93,
-    "note": "Secured working capital loan"
+    "note": "Secured working capital loan Rs 10,992.91 lakhs as at 31 March 2026"
    },
    {
     "lender_or_type": "Debtors Under IBD & FBD",
     "amount_cr": 3.28,
-    "note": "Secured working capital loan"
+    "note": "Current borrowing Rs 327.88 lakhs as at 31 March 2026"
    },
    {
     "lender_or_type": "State Bank of India",
-    "amount_cr": 116.842,
-    "note": "Working capital loan; Interest at 6M MCLR 8.65% + 0.50%; Secured by first hypothecation on entire current assets, personal guarantee of promoter director, second charge on fixed assets."
+    "amount_cr": 116.84,
+    "note": "Working capital loan, interest at 6M MCLR 8.65% + 0.50%"
    },
    {
     "lender_or_type": "Punjab National Bank",
-    "amount_cr": 24.5988,
-    "note": "Working capital loan; Interest at 12M MCLR 8.75% + 1.05%; Secured by first hypothecation on entire current assets, personal guarantee of promoter director, second charge on fixed assets."
+    "amount_cr": 24.6,
+    "note": "Working capital loan, interest at 12M MCLR 8.75% + 1.05%"
    },
    {
     "lender_or_type": "Yes Bank",
-    "amount_cr": 113.2079,
-    "note": "Working capital loan; Interest at 3M T-Bill + 2.97%; Secured by first hypothecation on entire current assets, personal guarantee of promoter director, second charge on fixed assets."
+    "amount_cr": 113.21,
+    "note": "Working capital loan, interest at 3M T-Bill + 2.97%"
    },
    {
     "lender_or_type": "Bank of Baroda",
-    "amount_cr": 20.0397,
-    "note": "Working capital loan; Interest at 3M MCLR + 8.55%; Secured by first hypothecation on entire current assets, personal guarantee of promoter director, second charge on fixed assets."
+    "amount_cr": 20.04,
+    "note": "Working capital loan, interest at 3M MCLR + 8.55%"
+   },
+   {
+    "lender_or_type": "Total Borrowings (31 March 2026)",
+    "amount_cr": 329.74,
+    "note": "Includes fixed rate (Rs 44.34 cr) and variable rate (Rs 285.40 cr) instruments"
    },
    {
     "lender_or_type": "bank borrowings",
@@ -1000,59 +1175,59 @@
     "note": "Certain property, plant and equipment are pledged against borrowings, the details relating to which has been described in Note 17 pertaining to borrowings."
    },
    {
-    "lender_or_type": "Yes Bank (Term Loan)",
+    "lender_or_type": "Yes Bank",
     "amount_cr": 43.1185,
-    "note": "Secured on Fixed assets at Cuttack; repayable in 28 quarterly installments of Rs 267.85 lacs starting June 2023; interest at 3M TBILL +2.08% p.a."
+    "note": "Term loan secured on fixed assets at Cuttack project, repayable in 28 quarterly installments starting June 2023, interest at 3M TBILL +2.08% p.a."
    },
    {
-    "lender_or_type": "Punjab National Bank (Term Loan)",
+    "lender_or_type": "Punjab National Bank",
     "amount_cr": 0,
-    "note": "Secured on Fixed assets at Cuttack; repaid fully in FY2026"
+    "note": "Term loan secured on fixed assets at Cuttack project, repaid fully in FY2026"
    },
    {
-    "lender_or_type": "Indian Bank (Car Loan)",
+    "lender_or_type": "Indian Bank",
     "amount_cr": 0.3615,
-    "note": "Secured on vehicles; repayable in 36 months from July 2025; interest 8.30%"
+    "note": "Vehicle loan, repayable in 36 months starting July 2025, interest 8.30%"
    },
    {
-    "lender_or_type": "HDFC Bank (Car Loan)",
+    "lender_or_type": "HDFC Bank",
     "amount_cr": 0.4554,
-    "note": "Secured on vehicles; repayable in 36 months from April 2026; interest 8.10%"
+    "note": "Vehicle loan, repayable in 36 months starting April 2026, interest 8.10%"
    },
    {
-    "lender_or_type": "Punjab National Bank (Car Loan)",
+    "lender_or_type": "Punjab National Bank",
     "amount_cr": 0.8169,
-    "note": "Secured on vehicles; repayable in 36 months from Dec 2022; interest 8.15%"
+    "note": "Car loan, repayable in 36 months starting Dec 2022, interest 8.15%"
    },
    {
     "lender_or_type": "Bodies Corporate (Unsecured)",
     "amount_cr": 11.1194,
-    "note": "Unsecured loans from bodies corporate"
+    "note": ""
    },
    {
-    "lender_or_type": "State Bank of India (Working Capital)",
+    "lender_or_type": "State Bank of India",
     "amount_cr": 116.842,
-    "note": "Secured working capital loan"
+    "note": "Working capital loan"
    },
    {
-    "lender_or_type": "Punjab National Bank (Working Capital)",
+    "lender_or_type": "Punjab National Bank",
     "amount_cr": 24.5988,
-    "note": "Secured working capital loan"
+    "note": "Working capital loan"
    },
    {
-    "lender_or_type": "Bank of Baroda (Working Capital)",
+    "lender_or_type": "Bank of Baroda",
     "amount_cr": 20.0397,
-    "note": "Secured working capital loan"
+    "note": "Working capital loan"
    },
    {
-    "lender_or_type": "Yes Bank (Working Capital)",
+    "lender_or_type": "Yes Bank",
     "amount_cr": 109.9291,
-    "note": "Secured working capital loan"
+    "note": "Working capital loan"
    },
    {
     "lender_or_type": "Debtors Under IBD & FBD",
     "amount_cr": 3.2788,
-    "note": "Secured working capital loan"
+    "note": ""
    },
    {
     "lender_or_type": "State Bank of India",
@@ -1087,189 +1262,99 @@
     "amount_cr": 0
    },
    {
-    "party": "promoters, Directors or the management, their subsidiaries or relatives",
-    "nature": "All material transactions entered into with related parties as defined under the Act and SEBI LODR during the financial year were in the ordinary course of business. No related party transactions of materially significant nature were entered into by the Company with its promoters, the Directors or the management, their subsidiaries or relatives, etc. which could conflict with the interests of the Company.",
-    "amount_cr": null
-   },
-   {
-    "party": "Beekay Utkal Steel Private Limited (Subsidiary Company)",
-    "nature": "unsecured loans granted",
-    "amount_cr": 21.045
-   },
-   {
     "party": "related parties",
     "nature": "transactions in compliance with sections 177 and 188 of the Act; details disclosed in Standalone financial statements as required under Ind AS 24",
     "amount_cr": null
    },
    {
     "party": "AKC Steel Industries Limited",
-    "nature": "Purchase of Goods",
-    "amount_cr": 0.03
-   },
-   {
-    "party": "AKC Steel Industries Limited",
-    "nature": "Sale of Goods",
-    "amount_cr": 0.23
+    "nature": "Associate; Purchase of Goods Rs 3.13 lakhs, Sale of Goods Rs 23.42 lakhs, Rent & Electricity Rs 144.60 lakhs, Machining Charges Rs 133.67 lakhs",
+    "amount_cr": null
    },
    {
     "party": "Beekay Utkal Steel Private Limited",
-    "nature": "OCD Subscribed",
-    "amount_cr": 1.5
+    "nature": "Subsidiary; OCD Subscribed Rs 150.00 lakhs",
+    "amount_cr": null
    },
    {
     "party": "Thirupathy Bright Industries",
-    "nature": "Purchase of Goods",
-    "amount_cr": 0.38
-   },
-   {
-    "party": "Thirupathy Bright Industries",
-    "nature": "Sale of Goods",
-    "amount_cr": 5.07
+    "nature": "Related Enterprise; Purchase of Goods Rs 37.57 lakhs, Sale of Goods Rs 507.17 lakhs",
+    "amount_cr": null
    },
    {
     "party": "Srinivasa Steel Products LLP",
-    "nature": "Purchase of Goods",
-    "amount_cr": 0.31
-   },
-   {
-    "party": "Srinivasa Steel Products LLP",
-    "nature": "Sale of Goods",
-    "amount_cr": 32.71
-   },
-   {
-    "party": "Srinivasa Steel Products LLP",
-    "nature": "Rent Services",
-    "amount_cr": 0.05
+    "nature": "Related Enterprise; Purchase of Goods Rs 31.07 lakhs, Sale of Goods Rs 3,271.31 lakhs, Rent Services Rs 4.96 lakhs",
+    "amount_cr": null
    },
    {
     "party": "Entvent Tools & Services",
-    "nature": "Sale of Goods",
-    "amount_cr": 2.34
+    "nature": "Related Enterprise; Sale of Goods Rs 234.31 lakhs",
+    "amount_cr": null
    },
    {
-    "party": "AKC Steel Industries Limited",
-    "nature": "Rent & Electricity",
-    "amount_cr": 1.45
+    "party": "Emerald Suppliers Private Limited",
+    "nature": "Related Enterprise; Rent, Electricity & Maintenance Rs 132.75 lakhs",
+    "amount_cr": null
    },
    {
-    "party": "Emerald suppliers Private Limited",
-    "nature": "Rent, Electricity & Maintenance",
-    "amount_cr": 1.33
+    "party": "Beekay Associates Private Limited",
+    "nature": "Related Enterprise; Rent, Electricity & Maintenance Rs 1.36 lakhs",
+    "amount_cr": null
    },
    {
-    "party": "Beekay Associates Pvt Ltd",
-    "nature": "Rent, Electricity & Maintenance",
-    "amount_cr": 0.01
+    "party": "Metropolis Estates Private Limited",
+    "nature": "Related Enterprise; Rent, Electricity & Maintenance Rs 1.49 lakhs",
+    "amount_cr": null
    },
    {
-    "party": "Metropolis Estates Pvt Ltd",
-    "nature": "Rent, Electricity & Maintenance",
-    "amount_cr": 0.01
+    "party": "Pleasant Holdings Private Limited",
+    "nature": "Related Enterprise; Rent, Electricity & Maintenance Rs 0.67 lakhs",
+    "amount_cr": null
    },
    {
-    "party": "Pleasant Holdings Pvt Ltd",
-    "nature": "Rent, Electricity & Maintenance",
-    "amount_cr": 0.01
+    "party": "After Link Homes Private Limited",
+    "nature": "Related Enterprise; Rent, Electricity & Maintenance Rs 1.79 lakhs",
+    "amount_cr": null
    },
    {
-    "party": "Afterlink Homes Private Ltd",
-    "nature": "Rent, Electricity & Maintenance",
-    "amount_cr": 0.02
+    "party": "B L Bansal & Sons (HUF)",
+    "nature": "Related Enterprise; Rent, Electricity & Maintenance Rs 0.36 lakhs",
+    "amount_cr": null
    },
    {
-    "party": "B.L.Bansal & Sons (HUF)",
-    "nature": "Rent, Electricity & Maintenance",
-    "amount_cr": 0.0
-   },
-   {
-    "party": "Aruna Bansal",
-    "nature": "Rent, Electricity & Maintenance",
-    "amount_cr": 0.03
-   },
-   {
-    "party": "Indu Bansal",
-    "nature": "Rent, Electricity & Maintenance",
-    "amount_cr": 0.03
-   },
-   {
-    "party": "Mukesh Chand Bansal",
-    "nature": "Rent, Electricity & Maintenance",
-    "amount_cr": 0.02
-   },
-   {
-    "party": "Manav Bansal",
-    "nature": "Rent, Electricity & Maintenance",
-    "amount_cr": 0.02
-   },
-   {
-    "party": "AKC Steel Industries Limited",
-    "nature": "Machining Charges",
-    "amount_cr": 1.34
-   },
-   {
-    "party": "BSIL Employees Group Gratuity Trust",
-    "nature": "Gratuity Contribution",
-    "amount_cr": 1.25
+    "party": "Beekay Steel Industries Limited Employees Group Gratuity Trust",
+    "nature": "Gratuity Trust; Gratuity Contribution Rs 125.00 lakhs",
+    "amount_cr": null
    },
    {
     "party": "Beekay Bansal Foundation",
-    "nature": "CSR Spends",
-    "amount_cr": 2.59
+    "nature": "Company Controlled Charitable Trust; CSR Spends Rs 258.70 lakhs",
+    "amount_cr": null
    },
    {
-    "party": "Saanya Bansal",
-    "nature": "Salary",
-    "amount_cr": 0.04
+    "party": "Key Management Personnel (Suresh Chand Bansal, Mukesh Chand Bansal, Vikas Bansal, Manav Bansal, Gautam Bansal)",
+    "nature": "Managerial Remuneration total Rs 961.00 lakhs; Rent, Electricity & Maintenance paid to directors and relatives",
+    "amount_cr": null
    },
    {
-    "party": "Jaahanvi Bansal",
-    "nature": "Salary",
-    "amount_cr": 0.04
-   },
-   {
-    "party": "Shaurya Bansal",
-    "nature": "Salary",
-    "amount_cr": 0.24
-   },
-   {
-    "party": "Yuvraj Bansal",
-    "nature": "Salary",
-    "amount_cr": 0.04
-   },
-   {
-    "party": "Suresh Chand Bansal",
-    "nature": "Managerial Remuneration",
-    "amount_cr": 2.07
-   },
-   {
-    "party": "Mukesh Chand Bansal",
-    "nature": "Managerial Remuneration",
-    "amount_cr": 1.65
-   },
-   {
-    "party": "Vikas Bansal",
-    "nature": "Managerial Remuneration",
-    "amount_cr": 2.81
-   },
-   {
-    "party": "Manav Bansal",
-    "nature": "Managerial Remuneration",
-    "amount_cr": 2.33
-   },
-   {
-    "party": "Gautam Bansal",
-    "nature": "Managerial Remuneration",
-    "amount_cr": 0.75
+    "party": "Close Members of Directors/KMP (Indu Bansal, Aruna Bansal, Saanya Bansal, Shaurya Bansal, Yuvraj Bansal, Jahaanvi Bansal)",
+    "nature": "Salary payments (Saanya, Jahaanvi, Shaurya, Yuvraj) and Rent, Electricity & Maintenance",
+    "amount_cr": null
    },
    {
     "party": "AKC Engineering Limited",
-    "nature": "Purchase of Goods",
-    "amount_cr": 0.0313
+    "nature": "Associate",
+    "amount_cr": 0.1871
    },
    {
     "party": "AKC Engineering Limited",
     "nature": "Sale of Goods",
     "amount_cr": 0.2342
+   },
+   {
+    "party": "Beekay Utkal Steel Private Limited",
+    "nature": "OCD Subscribed",
+    "amount_cr": 1.5
    },
    {
     "party": "Thirupathy Bright Industries",
@@ -1362,6 +1447,11 @@
     "amount_cr": 1.3367
    },
    {
+    "party": "BSIL Employees Group Gratuity Trust",
+    "nature": "Gratuity Contribution",
+    "amount_cr": 1.25
+   },
+   {
     "party": "Beekay Bansal Foundation",
     "nature": "CSR Spends",
     "amount_cr": 2.587
@@ -1377,85 +1467,91 @@
     "amount_cr": 0.036
    },
    {
+    "party": "Shaurya Bansal",
+    "nature": "Salary",
+    "amount_cr": 0.24
+   },
+   {
     "party": "Yuvraj Bansal",
     "nature": "Salary",
     "amount_cr": 0.036
+   },
+   {
+    "party": "Suresh Chand Bansal",
+    "nature": "Managerial Remuneration",
+    "amount_cr": 2.07
+   },
+   {
+    "party": "Mukesh Chand Bansal",
+    "nature": "Managerial Remuneration",
+    "amount_cr": 1.65
+   },
+   {
+    "party": "Vikas Bansal",
+    "nature": "Managerial Remuneration",
+    "amount_cr": 2.81
+   },
+   {
+    "party": "Manav Bansal",
+    "nature": "Managerial Remuneration",
+    "amount_cr": 2.33
+   },
+   {
+    "party": "Gautam Bansal",
+    "nature": "Managerial Remuneration",
+    "amount_cr": 0.75
    }
   ],
   "litigation": [
-   "No significant and material orders passed by regulators, courts or tribunals impacting going concern status and company's operations in future",
+   "There have been no significant and material orders passed by the regulators or courts or tribunals impacting the going concern status and company's operations in future.",
    "There have been no significant & material orders passed by regulators / courts / tribunals impacting going concern status and Company's operations in future.",
    "No pending show cause notices or legal notices from CPCB/SPCB as of March 31, 2026",
-   "No cases filed or pending related to unfair trade practices, irresponsible advertising, and/or anti-competitive behavior during past five years",
-   "The Company has disclosed the impact of pending litigations as at 31st March, 2026 on its financial position in its Standalone financial statements.",
-   "Excise Duty disputes pending at CESTAT, Hyderabad and Custom, Excise & Service Tax Appellate Tribunal, Regional Bench at Hyderabad",
-   "Sales Tax disputes pending at Andhra Pradesh Value Added Tax Appellate Tribunal and Appellate Tribunal/Deputy Commissioner, Visakhapatnam",
-   "GST disputes pending at GST Appellate Authority, Visakhapatnam",
-   "Income Tax dispute pending at Commissioner of Income Tax (Appeal-20), Kolkata",
-   "Water Tax dispute pending at The Development Commissioner-Cum Additional Chief Secretary, Govt of Water Services-Odisha",
-   "Excise Duty dispute pending at High Court, Ranchi, Jharkhand (full amount deposited, under protest)",
-   "Sales Tax disputes pending at various appellate forums in Visakhapatnam (full amount deposited, under protest)",
-   "Income Tax disputes relating to disallowance of expenses, tax treatment of certain expenses claimed as deduction, and computation of or eligibility of tax incentives or allowances",
-   "Excise/Service Tax, Sales Tax/VAT and GST matters pending litigation",
-   "The Company does not have any Benami property proceedings.",
-   "The Company has not been declared a wilful defaulter by any lender.",
-   "No transactions with struck off companies under section 248 of Companies Act, 2013 or section 560 of Companies Act, 1956.",
-   "No charges or satisfaction of charges pending registration with Registrar of Companies.",
-   "No undisclosed income surrendered or disclosed in tax assessments under Income Tax Act, 1961.",
-   "No trading or investment in Crypto Currency or Virtual Currency.",
-   "The consolidated financial statements disclose the impact of pending litigations on the consolidated financial position of the Group and its associates.",
-   "The Group is involved in legal proceedings, both as plaintiff and as defendant",
-   "The Group has ongoing disputes with income tax authorities relating to tax treatment of certain items",
-   "Pending litigations for various matters relating to Excise/Service Tax, Sales Tax/VAT matter and GST",
-   "The Company does not have any Benami property proceedings",
-   "The Company has not been declared as a wilful defaulter",
+   "No cases filed or pending related to unfair trade practices, irresponsible advertising, or anti-competitive behavior in past five years",
+   "pending litigations as at 31st March, 2026 disclosed in standalone financial statements",
+   "Central Excise Act, 1944 - Excise Duty disputes pending at CESTAT, Hyderabad and Custom, Excise & Service Tax Appellate Tribunal, Regional Bench at Hyderabad",
+   "Sales Tax Law - Sales Tax disputes pending at Andhra Pradesh Value Added Tax Appellate Tribunal and The Appellate Tribunal, Commercial Taxes, Visakhapatnam-VIZAG and The Appellate Deputy Commissioner, Vijayawada -VIZAG",
+   "GST Law - GST disputes pending at GST Appellate Authority, Visakhapatnam",
+   "Income-tax Act, 1961 - Income Tax dispute pending at The Commissioner of Income Tax (Appeal-20), Ayyakar Bhavan Poorva, Kolkata",
+   "OTS-Water Tax - Water Tax dispute pending at The Development Commissioner-Cum Additional Chief Secretary, Govt of Water Services-Odisha",
+   "Income Tax disputes: disallowance of expenses, tax treatment of deductions, eligibility of tax incentives",
+   "Excise/Service Tax matters in dispute/under appeal",
+   "Sales Tax/VAT matters in dispute/under appeal",
+   "GST matters in dispute/under appeal",
+   "Interest on Water Tax (OTS) in dispute/under appeal",
    "No transactions with struck off companies",
-   "No unrecorded transactions surrendered as income",
-   "No crypto currency trading"
+   "Not declared as wilful defaulter by any lender",
+   "No benami property proceedings",
+   "No unrecorded transactions surrendered as income in tax assessments",
+   "The consolidated financial statements disclose the impact of pending litigations on the consolidated financial position of the Group and its associates.",
+   "Income Tax disputes with authorities relating to tax treatment of certain items",
+   "Interest on Water Tax(OTS) in dispute/under appeal",
+   "No transactions with companies struck off under section 248 of Companies Act, 2013 or section 560 of Companies Act, 1956",
+   "No benami property proceedings initiated or pending",
+   "No charges or satisfaction of charges yet to be registered with Registrar of Companies"
   ],
   "contingent_liabilities": [
    {
-    "nature": "Excise Duty (Central Excise Act, 1944) - July'12 to Sep'14",
-    "amount_cr": 0.071
+    "nature": "Central Excise Act, 1944 - Excise Duty",
+    "amount_cr": 1.1729
    },
    {
-    "nature": "Excise Duty (Central Excise Act, 1944) - Oct'14 to Sep'15",
-    "amount_cr": 0.0511
-   },
-   {
-    "nature": "Excise Duty (Central Excise Act, 1944) - 07/2010 to 11/2012 & 12/2012 to 09/2013",
-    "amount_cr": 0.8979
-   },
-   {
-    "nature": "Excise Duty (Central Excise Act, 1944) - Oct'13 to March'15",
-    "amount_cr": 0.0506
-   },
-   {
-    "nature": "Excise Duty (Central Excise Act, 1944) - April'15 to June'17",
-    "amount_cr": 0.1023
-   },
-   {
-    "nature": "Sales Tax (Sales Tax Law) - 2014-15 to 30.06.2017",
+    "nature": "Sales Tax Law - Sales Tax",
     "amount_cr": 0.0654
    },
    {
-    "nature": "GST (GST Law) - 2017-18",
-    "amount_cr": 0.0686
+    "nature": "GST Law - GST",
+    "amount_cr": 0.4564
    },
    {
-    "nature": "GST (GST Law) - 01.07.2017 to 31.03.2020",
-    "amount_cr": 0.3878
-   },
-   {
-    "nature": "Income Tax (Income-tax Act, 1961) - 2021-22",
+    "nature": "Income-tax Act, 1961 - Income Tax",
     "amount_cr": 0.2006
    },
    {
-    "nature": "Water Tax (OTS-Water Tax) - Up to March'22",
+    "nature": "OTS-Water Tax - Water Tax",
     "amount_cr": 2.5106
    },
    {
-    "nature": "Excise /Service Tax matters in dispute/under appeal",
+    "nature": "Excise/Service Tax matters in dispute/under appeal",
     "amount_cr": 1.17
    },
    {
@@ -1471,15 +1567,15 @@
     "amount_cr": 0.2
    },
    {
-    "nature": "Interest on Water Tax(OTS) in Dispute/under appeal",
+    "nature": "Interest on Water Tax (OTS) in Dispute/under appeal",
     "amount_cr": 2.51
    },
    {
-    "nature": "Estimated amount of contracts remaining to be executed on capital account and not provided for (net of advances)",
+    "nature": "Estimated amount of contracts remaining to be executed on capital account (net of advances)",
     "amount_cr": 4.39
    },
    {
-    "nature": "Bank guarantee issued on behalf of the Company to secure the financial assistance and business contract",
+    "nature": "Bank guarantee issued on behalf of the Company",
     "amount_cr": 11.71
    },
    {

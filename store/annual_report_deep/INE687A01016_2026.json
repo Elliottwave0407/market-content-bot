@@ -6,7 +6,8 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 743423,
  "chunks": 19,
- "chunks_ok": 18,
+ "chunks_ok": 19,
+ "reread": 1,
  "facts": {
   "business": {
    "description": "Transpek Industry Limited manufactures specialty chemicals built on chlorine and sulphur chemistries, with a manufacturing legacy spanning six decades. Its portfolio includes Thionyl Chloride, Acid Chlorides and Alkyl Chlorides, serving industrial applications across domestic and international markets.",
@@ -29,22 +30,47 @@
     {
      "name": "Pharmaceutical Intermediates",
      "share_of_revenue_pct": null,
-     "note": "Derived benefits through R&D activities in manufacturing"
+     "note": "Derived benefits through R&D activities"
     },
     {
      "name": "new Acid Chlorides with multiple end uses",
      "share_of_revenue_pct": null,
-     "note": "Derived benefits through R&D activities in manufacturing"
+     "note": "Derived benefits through R&D activities"
     },
     {
      "name": "new organic chlorides with multiple uses",
      "share_of_revenue_pct": null,
-     "note": "Derived benefits through R&D activities in manufacturing"
+     "note": "Derived benefits through R&D activities"
     },
     {
      "name": "intermediates of personal care chemicals",
      "share_of_revenue_pct": null,
-     "note": "Derived benefits through R&D activities in manufacturing"
+     "note": "Derived benefits through R&D activities"
+    },
+    {
+     "name": "Company's product",
+     "share_of_revenue_pct": null,
+     "note": "Manufactured on job-work basis by TML Industries Limited at Piludra, Bharuch and Karakhadi, Vadodara"
+    },
+    {
+     "name": "Chemicals",
+     "share_of_revenue_pct": null,
+     "note": "Products carry information on environmental and social parameters, safe and responsible usage, and recycling/safe disposal (100% of turnover)"
+    },
+    {
+     "name": "Products",
+     "share_of_revenue_pct": null,
+     "note": "Sale of Products revenue: Rs 61,486.05 Lakhs (2025-26), Rs 64,806.23 Lakhs (2024-25)"
+    },
+    {
+     "name": "Conversion Charges (Job Work)",
+     "share_of_revenue_pct": null,
+     "note": "Other Operating Revenue: Rs 449.92 Lakhs (2025-26), Rs 89.91 Lakhs (2024-25)"
+    },
+    {
+     "name": "Sale of Scrap and Other Items",
+     "share_of_revenue_pct": null,
+     "note": "Other Operating Revenue: Rs 183.93 Lakhs (2025-26), Rs 89.17 Lakhs (2024-25)"
     },
     {
      "name": "Sale of Products",
@@ -57,19 +83,9 @@
      "note": "Other operating revenue from scrap sales was Rs 183.93 lakhs in FY2026 and Rs 89.17 lakhs in FY2025"
     },
     {
-     "name": "Conversion Charges (Job Work)",
+     "name": "Manufactured products",
      "share_of_revenue_pct": null,
-     "note": "Other operating revenue from conversion charges was Rs 449.92 lakhs in FY2026 and Rs 89.91 lakhs in FY2025"
-    },
-    {
-     "name": "Income from Sale of Scrap and Other Items",
-     "share_of_revenue_pct": null,
-     "note": "Part of Other Operating Revenue, Rs 183.93 Lakhs for year ended March 31, 2026 and Rs 89.17 Lakhs for year ended March 31, 2025"
-    },
-    {
-     "name": "Chemicals",
-     "share_of_revenue_pct": null,
-     "note": "Only operating segment"
+     "note": "Sale of Products revenue was Rs 61,486.05 lakhs for year ended March 31, 2026"
     }
    ],
    "customers": [
@@ -84,7 +100,7 @@
     "Pharmaceuticals segment",
     "Specialty chemicals segment",
     "Agrochemicals segment",
-    "Multinational companies in said fields",
+    "Multinationals in said fields",
     "Major pharma and specialty industries in India",
     "Customer A",
     "Customer B",
@@ -112,7 +128,7 @@
      "share_pct": 11.5
     },
     {
-     "name": "America",
+     "name": "Others",
      "share_pct": 8.7
     },
     {
@@ -124,20 +140,24 @@
      "share_pct": null
     },
     {
-     "name": "Gujarat",
-     "share_pct": null
-    },
-    {
      "name": "Domestic (India)",
      "share_pct": null
     },
     {
-     "name": "National (India)",
+     "name": "National",
      "share_pct": 14.04
     },
     {
-     "name": "International (15 countries)",
+     "name": "International",
      "share_pct": 85.96
+    },
+    {
+     "name": "India",
+     "share_pct": 59
+    },
+    {
+     "name": "Export markets",
+     "share_pct": null
     },
     {
      "name": "Within India",
@@ -175,7 +195,7 @@
     },
     {
      "location": "Vadodara, Gujarat",
-     "capacity": ""
+     "capacity": "TPC Plant, SOL Plant, 10 TPH Boiler, 6 TPH Boiler, 250 Tr Chilled water Plant, 257 Tr chilled water Plant, 6 TPH Boiler, Sulphuric acid Plant"
     },
     {
      "location": "Ekalbara, Vadodara District",
@@ -186,8 +206,8 @@
      "capacity": ""
     },
     {
-     "location": "National (1 plant)",
-     "capacity": "Not specified"
+     "location": "National (India)",
+     "capacity": "1 plant, 2 offices"
     },
     {
      "location": "Not specified in this part",
@@ -198,6 +218,10 @@
      "capacity": ""
     },
     {
+     "location": "India",
+     "capacity": "The Group has common Property, Plant and Equipment for producing goods for domestic as well as overseas market. There are no Property, Plant and Equipment situated outside India."
+    },
+    {
      "location": "Ekalbara, Taluka Padra, District Vadodara, Gujarat, India",
      "capacity": ""
     }
@@ -205,7 +229,9 @@
    "raw_materials": [
     "chlorine",
     "sulphur",
-    "Sulphur Dioxide"
+    "Sulphur Dioxide",
+    "SO2",
+    "Sulphur Dioxide (SO2)"
    ],
    "value_chain_position": "manufacturer",
    "end_markets": [
@@ -215,7 +241,7 @@
     "Agro Chemicals",
     "Cosmetics",
     "Dyes",
-    "industrial chemicals",
+    "chemicals industry",
     "agrochemicals",
     "environmental businesses",
     "Chemicals",
@@ -226,6 +252,10 @@
     "Performance Materials",
     "Organic Peroxides",
     "Photoinitiators",
+    "Aerospace",
+    "Automotive",
+    "Green energy transitions (electric vehicle batteries)",
+    "High-performance electronics",
     "Textiles",
     "Advanced Polymers"
    ],
@@ -250,16 +280,25 @@
     "Responsible Care",
     "UN Global Compact",
     "Roundtable on Sustainable Palm Oil (RSPO)",
-    "EcoVadis Gold Rating",
-    "Responsible Care Company Certification",
+    "EcoVadis Gold rating",
+    "Responsible Care Company certification",
     "QMS ISO 9001:2015",
     "EMS ISO 14001:2015",
     "OHSMS ISO 45001:2018",
     "EnMS ISO 50001:2018",
     "ISMS ISO 27001:2022",
-    "United Nations Global Compact (UNGC) membership",
+    "EcoVadis Gold Rating",
+    "UN Global Compact membership",
     "RSPO certified",
     "Great Place To Work Certificate"
+   ],
+   "competitors_named": [
+    "Deepak Nitrite Limited",
+    "Excel Industries Limited",
+    "Herdillia Chemicals",
+    "Gujarat Narmada Valley Fertilisers",
+    "Gujarat Alkalies",
+    "Agrocel Industries"
    ]
   },
   "outlook": [
@@ -268,15 +307,15 @@
     "period": "2026-27"
    },
    {
-    "statement": "US trade agreement and EU-India Free Trade Agreement could support demand across key end-use industries.",
-    "period": "2026-27"
+    "statement": "The Company is evaluating advanced process technologies to strengthen process control, operational efficiency and decision-making.",
+    "period": "ongoing"
    },
    {
     "statement": "Achieve 100% participation in employee ethics training by 2025-26.",
     "period": "2025-26"
    },
    {
-    "statement": "Conduct quarterly compliance reviews and annual internal ethics audits.",
+    "statement": "Conduct quarterly compliance reviews and annual internal ethics policy refresh.",
     "period": "2025-26"
    },
    {
@@ -312,15 +351,15 @@
     "period": "2025-26"
    },
    {
+    "statement": "Scale Responsible Care\u00ae practices to cover the full supply chain by 2025-26.",
+    "period": "2025-26"
+   },
+   {
     "statement": "Sustain 100% on-schedule certification renewals.",
     "period": "2025-26"
    },
    {
     "statement": "Conduct annual third-party audits across all certifications.",
-    "period": "2025-26"
-   },
-   {
-    "statement": "Scale Responsible Care\u00ae practices to cover the full supply chain by 2025-26.",
     "period": "2025-26"
    },
    {
@@ -376,24 +415,36 @@
     "period": "May 2026"
    },
    {
-    "statement": "For the upcoming cycles, the Company expects consistent off-take of its primary catalog, accompanied by modest volumetric growth. The next major growth inflection point is projected to stem from the successful rollout of newly developed molecules.",
+    "statement": "The broader trajectory for the Indian chemical sector is highly optimistic, propelled by internal consumption and integration into next-generation supply chains like semiconductor manufacturing and electric mobility. The Company expects consistent off-take of its primary catalog, accompanied by modest volumetric growth. The next major growth inflection point is projected to stem from the successful rollout of newly developed molecules.",
     "period": "Upcoming cycles"
    },
    {
-    "statement": "The broader trajectory for the Indian chemical sector is highly optimistic, propelled by internal consumption and integration into next-generation supply chains like semiconductor manufacturing and electric mobility.",
-    "period": "Future"
+    "statement": "The Company is committed to integrate its Environmental, Social and Governance (ESG) principles into its businesses to improve the quality of life of the community it serves. Environmental aspects cover Climate, Natural resources, Bio-diversity, Waste Water Management etc. The Company has established policies for Safety Health and Environment (EHS).",
+    "period": "ongoing"
+   },
+   {
+    "statement": "The Company is targeting zero accidents and incidents at its site and is working on aligning its existing procedures to meet the said target.",
+    "period": "ongoing"
+   },
+   {
+    "statement": "The Company is in the process of setting goals and targets with defined timelines.",
+    "period": "ongoing"
+   },
+   {
+    "statement": "The Company is focused on improving energy efficiency in manufacturing processes by adopting advanced technologies and optimising equipment efficiencies and implementing energy management systems. The Company is in process of implementing waste heat recovery. The Company also in process of carrying out research and development initiatives aimed at developing new technologies and processes that reduce greenhouse gas emissions. The Company has invested in renewable energy sources to reduce dependency on fossil fuels and reduce greenhouse gas emissions e.g. biomass. The Company has also invested in Solar and Wind energy to reduce Green House Gas emission.",
+    "period": "Ongoing"
    }
   ],
   "capex_plans": [
    {
-    "item": "Acquiring up to 4.00% stake in First Energy Eleven Private Limited (SPV of Thermax Limited) for access to 2.80 MW renewable solar and wind energy",
+    "item": "Acquiring up to 4.00% stake in First Energy Eleven Private Limited for access to 2.80 MW renewable solar and wind energy",
     "amount_cr": 3.5,
     "timeline": "2025-26"
    },
    {
     "item": "Subscription to Hybrid Power Project",
     "amount_cr": null,
-    "timeline": "Benefits expected from 2026-27"
+    "timeline": "benefits expected from 2026-27"
    },
    {
     "item": "Capital Expenditure towards Energy Conservation and Process Improvements",
@@ -401,12 +452,12 @@
     "timeline": "2025-26"
    },
    {
-    "item": "Investment in Equity Share Capital of First Energy 11 Private Limited for hybrid captive power plant (Windmill and Solar)",
+    "item": "Investment in Equity Share Capital of First Energy 11 Private Limited (Hybrid Captive Power Plant - Windmill and Solar)",
     "amount_cr": 3.5,
     "timeline": "Partially commercialised in May 2026"
    },
    {
-    "item": "Capacity expansion for production infrastructure",
+    "item": "Capacity expansion to accommodate future scale",
     "amount_cr": null,
     "timeline": "Material developments regarding these capacity expansions will be communicated in due course"
    },
@@ -414,11 +465,6 @@
     "item": "Energy Conservation Activities and process improvement activities",
     "amount_cr": 0.75,
     "timeline": "2025-26"
-   },
-   {
-    "item": "Improvement at Plant/in Process",
-    "amount_cr": 4.6,
-    "timeline": "As at March 31, 2026"
    },
    {
     "item": "Property, Plant and Equipment - Freehold Land",
@@ -433,7 +479,7 @@
   ],
   "orders_or_contracts": [
    {
-    "statement": "Ten-year exclusive supply agreement with a global chemical major, commenced on 1st January 2018, continues to be EPS-accretive.",
+    "statement": "Ten-year exclusive supply agreement with a global chemical major, commenced on 1st January, 2018, continues to be EPS-accretive.",
     "value_cr": null
    },
    {
@@ -450,14 +496,18 @@
    },
    {
     "statement": "The Company had entered into a \"Captive Power Agreement\" (CPA) with First Energy 11 Private Limited (\"FE11PL\") dated August 21, 2025, pursuant to which FE11PL, as Captive Power Producer, would produce and supply solar power for captive use by the Company, as Captive User.",
-    "value_cr": null
-   },
-   {
-    "statement": "The Company had entered into a \"Captive Power Agreement\" (CPA) with First Energy 11 Private Limited (\"FE11PL\") dated August 21, 2025, pursuant to which FE11PL, as Captive Power Producer, would produce and supply solar power for captive use by the Company, as Captive User.",
     "value_cr": 3.5
    },
    {
     "statement": "The Company has entered into an agreement with TML Industries Limited whereby the Company has to pay fixed amount of Rs 137.62 Lakhs (For the year ended March 31, 2025 - Rs 138.83 Lakhs) on monthly basis against the entire facility reserved by the above related party exclusively for the Company for carrying manufacturing activities of its products.",
+    "value_cr": 1.3762
+   },
+   {
+    "statement": "The Company had entered into a \u201cCaptive Power Agreement\u201d (CPA) with First Energy 11 Private Limited (\u201cFE11PL\u201d) dated August 21, 2025, pursuant to which FE11PL, as Captive Power Producer, would produce and supply solar power for captive use by the Company, as Captive User.",
+    "value_cr": 3.5
+   },
+   {
+    "statement": "The Company has entered into an agreement with TML Industries Limited whereby the Company has to pay fixed amount of Rs 137.62 Lakhs on monthly basis against the entire facility reserved by the above related party exclusively for the Company for carrying manufacturing activities of its products.",
     "value_cr": 1.3762
    }
   ],
@@ -466,41 +516,51 @@
    "Geopolitical uncertainty in West Asia reshaping demand patterns",
    "Overcapacity in global chemical industry",
    "Cautious procurement by customers",
-   "Pricing pressure and margin compression",
+   "Pricing pressure across key export markets",
    "Uneven recovery in global chemical demand",
-   "Subdued demand from Western markets",
    "The Company has identified critical risks which the Committee/Board periodically review and suggest mitigating measures.",
-   "Market Rivalry: Intense competition in Acid Chlorides space from new domestic players",
-   "Supply Chain & Inputs: Raw material scarcity and cost fluctuations",
-   "Freight and Logistics: Transportation bottlenecks and rising freight costs",
-   "Global Economic Health: Unpredictable macroeconomic and geopolitical climate including possibility of widespread recession",
+   "Market Rivalry: Intense competition from new domestic players in Acid Chlorides space resulting in margin and volume pressures",
+   "Supply Chain & Inputs: Threat of raw material scarcity and cost fluctuations",
+   "Freight and Logistics: Potential for transportation bottlenecks and rising freight costs",
+   "Global Economic Health: Systemic risks from unpredictable macroeconomic and geopolitical climate including possibility of widespread recession",
    "Revenue Concentration: Reliance on select group of flagship products and key accounts",
    "Tariff Exposure: Changing US import duties",
-   "Product Obsolescence: Risk of product obsolescence or catastrophic demand collapse (currently no imminent critical vulnerabilities)",
-   "The Company has framed a Foreign Exchange Risk Management Policy for hedging activities which takes care of foreign exchange risk.",
-   "The Company has formulated a detailed risk management policy which shall include: a framework for identification of internal and external risks specifically faced by the Company, in particular including financial, operational, sectoral, sustainability [particularly, Environment, Social and Governance ('ESG') related risks], information, cyber security risks or any other risk as may be determined by the Committee; measures for risk mitigation including systems and processes for internal control of identified risks; business continuity plan.",
+   "Product obsolescence or catastrophic demand collapse (currently no imminent critical vulnerabilities)",
+   "financial, operational, sectoral, sustainability [particularly, Environment, Social and Governance ('ESG') related risks], information, cyber security risks",
    "Accident and Injury can affect productivity, integrity and morale",
    "Pollution due to manufacturing of chemicals, planning for reduction of carbon emissions",
    "Impact on neighboring communities",
-   "Interest Rate Risk: A fall in the discount rate which is linked to the G.Sec. Rate will increase the present value of the obligation requiring higher provision.",
+   "No significant adverse impact to the environment arising from the value chain",
+   "No operations in ecologically sensitive areas",
+   "No non-compliance with environmental laws",
+   "The Company reviews the condition of its inventories and makes provision against obsolete and slow-moving inventory items which are identified as no longer suitable for sale or use.",
+   "The Company assesses impairment based on ECL model on trade receivables.",
+   "The Company assesses at each reporting date whether there is an indication that an asset may be impaired.",
+   "Legal proceedings often involve complex legal issues and are subject to substantial uncertainties.",
+   "Interest Rate Risk: A fall in the discount rate which is linked to the Government securities rate will increase the present value of the liability requiring higher provision.",
    "Salary Risk: The present value of the defined benefit plan liability is calculated by reference to the future salaries of members. As such, an increase in the salary of the members more than assumed level will increase the plan's liability.",
-   "Investment Risk: The present value of the defined benefit plan liability is calculated using a discount rate which is determined by reference to market yields at the end of the reporting period on government bonds. If the return on plan asset is below this rate, it will create a plan deficit.",
-   "Asset Liability Matching (ALM) Risk: The plan faces the ALM risk as to the matching cash flow.",
-   "Concentration Risk: Plan has a concentration risk as all the assets are invested with the insurance company and a default will wipe out all the assets.",
+   "Investment Risk: The present value of the defined benefit plan liability is calculated using a discount rate which is determined by",
+   "Credit risk from receivables and investment securities",
+   "Market risk",
+   "Liquidity risk",
+   "Interest rate risk on defined benefit plan assets",
+   "Asset Liability Matching (ALM) risk",
+   "Concentration risk (all plan assets invested with insurance company)",
+   "Mortality risk (though noted as not having longevity risk)",
    "Credit risk influenced by individual customer characteristics, industry and country default risk",
    "Liquidity risk - risk of not being able to settle obligations on time or at reasonable price",
-   "Market risk primarily related to foreign exchange rate risk (USD exposure)",
+   "Market risk primarily related to foreign exchange rate risk (USD)",
    "Currency risk on account of operations in other countries",
    "Uncertain tax positions and litigations relating to indirect tax and other matters",
    "Related party transactions requiring significant judgement for arm's length pricing",
-   "Claims against the Company not acknowledged as debts: Rs 136.74 Lakhs",
-   "Disputed Excise, Service Tax and Goods and Service Tax Liability: Rs 347.09 Lakhs (As at March 31, 2026)",
-   "Guarantees issued by Banks to third parties on behalf of the Company: Rs 2,438.09 Lakhs (As at March 31, 2026)",
-   "Interest Rate Risk: A fall in the discount rate which is linked to the Government securities rate will increase the present value of the liability requiring higher provision.",
+   "Material discrepancies between stock/book debt statements submitted to banks and books of account due to timing differences in valuation, export stock classification, and subsequent debit/credit notes",
+   "Contingent liabilities for disputed tax demands and claims against the company",
+   "Impact of new Labour Codes on gratuity provisions",
    "Salary Risk: An increase in the salary of the members more than assumed level will increase the plan's liability.",
    "Investment Risk: If the return on plan asset is below the discount rate, it will create a plan deficit.",
+   "Asset Liability Matching (ALM) Risk: The plan faces the ALM risk as to the matching cash flow.",
    "Mortality Risk: Since the benefits under the plan is not payable for life time and payable till retirement age only, plan does not have any longevity risk.",
-   "Credit risk from receivables and investment securities",
+   "Concentration Risk: Plan has a concentration risk as all the assets are invested with the insurance company and a default will wipe out all the assets.",
    "Liquidity risk in meeting obligations",
    "Market risk from foreign exchange rates, interest rates, and equity prices",
    "Currency risk from operations in other countries"
@@ -509,24 +569,30 @@
    "name": "Bansi S. Mehta & Co., Chartered Accountants",
    "opinion": "The Secretarial Audit Report does not contain any qualification, reservation or adverse remark.",
    "key_audit_matters": [
-    "Accounting of Leases (Ind AS 116) - Company has leased large number of ISO tanks from various vendors and also has office buildings. Application involves significant judgements and estimates including determination of discount rates and lease term. Refer Note 2.1(N) and Note 40.",
-    "Evaluation of uncertain tax positions and litigations - Company has on-going legal matters relating to indirect tax and other matters requiring significant management judgement. Refer Note 35 (A).",
-    "Transactions with Related Parties - Identification of related parties, transactions entered into with them and determination of arm's length price involves significant judgement and estimates. Refer Note 42.",
+    "Accounting of Leases (Ind AS 116) - Company has leased large number of ISO tanks from various vendors and also has office buildings. Significant judgements and estimates including determination of discount rates and lease term. Refer Note 2.1(N) and Note 40.",
+    "Evaluation of uncertain tax positions and litigations - Company has on-going legal matters relating to indirect tax and other matters requiring significant management judgement. Magnitude of potential outflow and uncertainty of outcome. Refer Note 35 (A).",
+    "Transactions with Related Parties - Identification of related parties, transactions entered and determination of arm's length price involves significant judgement and estimates. Volume of transactions and materiality of amounts. Refer Note 42.",
     "Accounting of Leases (Ind AS 116) - large number of ISO tanks and office buildings leased, significant judgements in discount rates and lease term",
     "Evaluation of uncertain tax positions and litigations - ongoing legal matters relating to indirect tax and other matters",
-    "Transactions with Related Parties - volume and materiality of transactions, determination of arm's length price involves significant judgement"
+    "Transactions with Related Parties - volume and materiality of transactions, determination of arm's length price"
    ],
    "qualifications_or_emphasis": [
-    "No material fraud by the Company or any fraud on the Company has been noticed or reported during the year.",
-    "No report under Section 143(12) of the Act has been filed by the auditors in Form ADT-4.",
-    "The Company has not received any whistle-blower complaint during the year.",
-    "Transactions with related parties are in compliance with Sections 177 and 188 of the Act.",
-    "The Company has an internal audit system commensurate with the size and nature of its business.",
-    "The Company has not incurred cash losses in the financial year covered by audit and the immediately preceding financial year.",
-    "There has been no resignation by the statutory auditors during the year.",
-    "No material uncertainty exists indicating that the Company is not capable of meeting its liabilities existing at the date of balance sheet as and when they fall due within a period of one year from the balance sheet date.",
-    "For Corporate Social Responsibility, there is no unspent amount under sub-section (5) of Section 135 of the Act, 2013 pursuant to any project.",
-    "CARO report qualification for Holding Company (Transpek Industry Limited) under clause 3(ii)(b) as per Companies (Auditor's Report) Order, 2020"
+    "No term loans obtained during the year",
+    "No money raised by way of initial public offer or further public offer during the year",
+    "No preferential allotment or private placement of shares or convertible debentures during the year",
+    "No material fraud noticed or reported during the year",
+    "No report under Section 143(12) filed by auditors",
+    "No whistle-blower complaint received during the year",
+    "Company is not a Nidhi company",
+    "Transactions with related parties in compliance with Sections 177 and 188 of the Act",
+    "Internal audit system commensurate with size and nature of business",
+    "No non-cash transactions with directors or persons connected to directors",
+    "Company not required to be registered under Section 45-IA of RBI Act, 1934; not a Core Investment Company",
+    "No cash losses incurred in current and immediately preceding financial year",
+    "No resignation by statutory auditors during the year",
+    "No material uncertainty exists indicating Company incapable of meeting liabilities within one year from balance sheet date",
+    "No unspent amount under CSR pursuant to any project",
+    "CARO report qualification: Clause 3(ii)(b) for Transpek Industry Limited (Holding Company)"
    ]
   },
   "governance": {
@@ -554,7 +620,7 @@
     "Hemant J. Bhatt Upto August 8, 2024",
     "Ramkisan A. Devidayal (Independent Director) upto 24.06.2025"
    ],
-   "auditor_change": "Appointed M/s. TNT & Associates as Secretarial Auditors for a term of 5 years from the conclusion of the 59th AGM held on 3rd September, 2025, replacing Shri Vijay L. Vyas who continues as Consultant.",
+   "auditor_change": "Appointed M/s. TNT & Associates as Secretarial Auditors for a term of 5 years from conclusion of 59th AGM held on 3rd September, 2025, replacing Shri Vijay L. Vyas who could not simultaneously function as Secretarial Auditor and Consultant per SEBI circular dated 12th December, 2024.",
    "promoter_holding_pct": 57.47,
    "top_shareholders": [
     {
@@ -658,12 +724,44 @@
      "role": "VP (Finance) & CFO"
     },
     {
+     "name": "Ashwin C. Shroff",
+     "role": "Chairman"
+    },
+    {
+     "name": "Dipesh K. Shroff",
+     "role": "Director"
+    },
+    {
+     "name": "Ravi A. Shroff",
+     "role": "Director"
+    },
+    {
+     "name": "Anand Mohan Tiwari",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Rajeev M. Pandia",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Vijay S. Maniar",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Rita A. Teaotia",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Maulik D. Mehta",
+     "role": "Independent Director"
+    },
+    {
      "name": "Shri Ashwin C. Shroff",
      "role": "Chairman, Promoter Non-Executive Director"
     },
     {
-     "name": "Shri Bimal V. Mehta",
-     "role": "Managing Director (Executive Director)"
+     "name": "Shri Avtar Singh",
+     "role": "Joint Managing Director (ceased w.e.f. 31st March, 2026)"
     },
     {
      "name": "Shri Dipesh K. Shroff",
@@ -730,8 +828,8 @@
      "role": "Assistant General Manager - IT"
     },
     {
-     "name": "Ashwin C. Shroff",
-     "role": "Chairman"
+     "name": "Not specified in this part",
+     "role": "Managing Director"
     },
     {
      "name": "Vijay S. Maniar",
@@ -747,11 +845,23 @@
     },
     {
      "name": "Avtar J. Singh",
-     "role": "Joint Managing Director"
+     "role": "Joint Managing Director (upto March 31, 2026)"
     },
     {
      "name": "Ashwin C. Shroff",
      "role": "Chairman and Non Executive Director"
+    },
+    {
+     "name": "Ravi A. Shroff",
+     "role": "Non Executive Director"
+    },
+    {
+     "name": "Dipesh K. Shroff",
+     "role": "Non Executive Director"
+    },
+    {
+     "name": "Anand M. Tiwari",
+     "role": "Independent Director"
     },
     {
      "name": "Alak D. Vyas",
@@ -778,36 +888,8 @@
      "role": "Chief Financial Officer (ACA: 118400)"
     },
     {
-     "name": "Ravi A. Shroff",
-     "role": "Non Executive Director"
-    },
-    {
-     "name": "Dipesh K. Shroff",
-     "role": "Non Executive Director"
-    },
-    {
-     "name": "Anand M. Tiwari",
-     "role": "Independent Director"
-    },
-    {
-     "name": "Rajeev M. Pandia",
-     "role": "Independent Director"
-    },
-    {
-     "name": "Vijay S. Maniar",
-     "role": "Independent Director"
-    },
-    {
-     "name": "Rita A. Teaotia",
-     "role": "Independent Director"
-    },
-    {
-     "name": "Maulik D. Mehta",
-     "role": "Independent Director"
-    },
-    {
      "name": "Ramkisan A. Devidayal",
-     "role": "Independent Director"
+     "role": "Independent Director (upto 24.06.2025)"
     }
    ],
    "employees": 571
@@ -818,45 +900,38 @@
    "CIN: L23205GJ1965PLC001343",
    "BSE Code: 506687",
    "AGM Date: 15th September, 2026 through Video Conferencing/Other Audio-Visual Means",
-   "Revenue 2025-26: \u20b9645.70 Crores (vs \u20b9678.60 Crores in 2024-25)",
-   "EBITDA 2025-26: \u20b9117.90 Crores (vs \u20b9123.40 Crores in 2024-25)",
-   "EBITDA Margin 2025-26: 18.30% (vs 18.20% in 2024-25)",
-   "PAT 2025-26: \u20b945.60 Crores (vs \u20b948.70 Crores in 2024-25)",
-   "PAT Margin 2025-26: 7.10% (vs 7.20% in 2024-25)",
-   "EPS 2025-26: \u20b981.72 (vs \u20b987.25 in 2024-25)",
-   "Export Contribution 2025-26: 83.10% (vs 85.80% in 2024-25)",
+   "Revenue 2025-26: \u20b9645.70 Crores (down from \u20b9678.60 Crores in 2024-25)",
+   "EBITDA 2025-26: \u20b9117.90 Crores (down from \u20b9123.40 Crores in 2024-25)",
+   "EBITDA Margin 2025-26: 18.30% (up from 18.20% in 2024-25)",
+   "PAT 2025-26: \u20b945.60 Crores (down from \u20b948.70 Crores in 2024-25)",
+   "PAT Margin 2025-26: 7.10% (down from 7.20% in 2024-25)",
+   "EPS 2025-26: \u20b981.72 (down from \u20b987.25 in 2024-25)",
+   "Export Contribution 2025-26: 83.10% (down from 85.80% in 2024-25)",
    "Sales Distribution by Application 2025-26: Polymer 63.50%, Pharma 9.70%, Specialty 9.70%, Others 17.10%",
    "Introduced three non-acid chloride products in 2025-26",
-   "New acid chloride products introduced in smaller commercial volumes, with additional product under development",
-   "Products in advanced stage of development expected to commercialise in 2026-27",
+   "New acid chloride products introduced in smaller commercial volumes",
+   "Further acid chloride product under development",
    "Phased 48-month AI roadmap developed covering manufacturing, R&D, supply chain and corporate functions",
-   "Advanced process technologies being evaluated: molecular distillation, fixed-bed catalytic reactors, flow reactors, biomass-derived syngas as chemical feedstock, new approaches to effluent treatment, waste management and recycling (all at pilot stage)",
-   "CSR Spend 2025-26: \u20b91.73 Crores",
-   "11,736 beneficiaries across all CSR activities",
-   "25 community development initiatives completed",
+   "Advanced process technologies being evaluated: molecular distillation, fixed-bed catalytic reactors, flow reactors, biomass-derived syngas as chemical feedstock, new effluent treatment/waste management/recycling approaches",
+   "Zero environmental violation complaints in 2025-26",
+   "Achieved Scope 1, Scope 2 and Scope 3 emissions reduction targets",
+   "300-KLD Biofilter Sewage Treatment Plant operational at Ekalbara",
    "Zero workplace fatalities or serious injuries in 2025-26",
    "100% employees paid above living wage benchmark",
    "Zero cases of child, bonded or forced labour",
-   "Over 600 ISO tanks managed in-house with own cleaning and repair stations",
-   "300-KLD Biofilter Sewage Treatment Plant at Ekalbara operational",
-   "Scope 1, 2 and 3 emissions verified per ISO 14064 and GHG Protocol",
-   "Scope 1 Emissions 2025-26: 1,07,708 tCO2e (vs 1,03,716 in 2024-25)",
-   "Scope 2 Emissions 2025-26: 11,127 tCO2e (vs 1,26,806 in 2024-25)",
-   "Scope 3 Emissions 2025-26: 89,557 tCO2e (vs 192 in 2024-25)",
-   "Total Energy Consumed 2025-26: 2,59,867 GJ (vs 2,74,723 GJ in previous year)",
-   "Water Consumed 2025-26: 1,81,372 KL (vs 2,10,113 KL in previous year)",
-   "Total Waste Generated 2025-26: 1,981.04 MT",
-   "1,000 new trees planted, 1,514 native species supported, 25-30 acres green campus",
+   "CSR Spend 2025-26: \u20b91.73 Crores, 25 community development initiatives completed, 11,736 beneficiaries",
+   "FICCI Chemical and Petrochemical Awards for Leadership in Water Management and Sustainability Leader of the Year received",
    "100% Employees Trained in Ethics, Zero Reported Violations of the Code of Conduct in 2025-26",
    "Zero Whistleblower Complaints Received in 2025-26",
    "2 Internal Governance and Compliance Audits Conducted in 2025-26, 100% Closure Rate for Audit Recommendations",
    "Zero Data Breaches or Privacy Complaints Recorded in 2025-26",
+   "100% Procurement Team Trained on Sustainable Sourcing and Supplier Ethics",
    "EcoVadis Gold Medal for Sustainability retained in 2025-26 (top 5% of chemical companies globally)",
    "Responsible Care Certification retained through 2025-26",
    "FICCI Chemical and Petrochemical Awards 2025: Two honours - Leader in Water Management and Sustainability Leader of the Year",
-   "4th GEO Excellence Awards: CSR Award in Large Scale Category",
-   "Parul University CSR Convention Award 2025",
-   "Vadodara Industrial Gaurav Award: 'Industry Working for Nation Building'",
+   "4th GEO Excellence Awards: Winner of CSR Award in Large Scale Category",
+   "Parul University CSR Convention Award 2025: Recognised for CSR work",
+   "Vadodara Industrial Gaurav Award: Recognised in category 'Industry Working for Nation Building'",
    "60th Annual General Meeting scheduled for 15th September 2026 through VC/OAVM",
    "Dividend declared at 200% i.e. Rs 20 per Equity Share for year ended 31st March 2026 on 55,85,569 Equity Shares of Rs 10 each",
    "Cost Auditor remuneration ratified at Rs 3,15,000 plus applicable tax and out of pocket expenses for FY 2026-27",
@@ -868,12 +943,19 @@
    "Net Sales (Standalone) for 2025-26: Rs 62,119.90 Lakhs (Rs 621.20 Crore)",
    "Profit After Tax (Standalone) for 2025-26: Rs 4,564.81 Lakhs (Rs 45.65 Crore)",
    "Export sales decreased 7.50% to Rs 51,530.13 Lakhs; Domestic sales increased 9.40% to Rs 9,955.92 Lakhs",
-   "Dividend recommended: Rs 20 per equity share (200%) on face value of Rs 10",
+   "Dividend recommended: Rs 20 per equity share (200%) on face value Rs 10",
    "Cut-off date for dividend: 7th September, 2026",
-   "Unclaimed dividend of Rs 4,79,574 transferred to IEPF for FY 2017-18",
+   "Unpaid/unclaimed dividend of Rs 4,79,574 transferred to IEPF for FY 2017-18",
    "2968 equity shares transferred to IEPF",
    "Cost Auditor: Kishore Bhatia & Associates, Fees: Rs 3,15,000 plus taxes and out-of-pocket expenses for FY ending 31st March, 2027",
-   "Annual Return available at: https://transpek.com/wp-content/uploads/2025/12/Form-MGT-7.pdf"
+   "Annual Return available at: https://transpek.com/wp-content/uploads/2025/12/Form-MGT-7.pdf",
+   "Dividend Distribution Policy available at: https://www.transpek.com/wp-content/uploads/2021/07/Dividend-Distribution-Policy-1.pdf",
+   "Related Party Transaction Policy available at: https://transpek.com/wp-content/uploads/2026/04/Policy-on-Related-Party-Transactions-final.pdf",
+   "Nomination and Remuneration Policy available at: https://www.transpek.com/wp-content/uploads/2022/05/Nomination-and-Remuneration-Policy.pdf",
+   "CSR Obligation for FY 2025-26: Rs 141.50 Lakhs; Actual spent: Rs 173.17 Lakhs; Excess set off available: Rs 31.67 Lakhs",
+   "R&D Expenditure FY 2025-26: Capital Rs 115.32 Lakhs, Recurring Rs 488.75 Lakhs, Total Rs 604.50 Lakhs (0.97% of turnover)",
+   "Foreign Exchange Earnings FY 2025-26: Rs 47,649.20 Lakhs; Outgo: Rs 10,488.99 Lakhs",
+   "Energy conservation investment approx Rs 75 Lakhs with estimated annual saving Rs 71 Lakhs; Steam from waste heat saving equivalent Rs 257 Lakhs"
   ],
   "subsidiaries": [
    {
@@ -887,19 +969,14 @@
     "business": "owning, operating and maintenance of the Captive Power Plant (Windmill and Solar)"
    },
    {
-    "name": "",
-    "holding_pct": null,
-    "business": "The Company has one Wholly Owned subsidiary which is a Private Limited Company"
+    "name": "Wholly Owned subsidiary which is a Private Limited Company",
+    "holding_pct": 100,
+    "business": ""
    },
    {
     "name": "Transpek Creative Chemistry Private Limited",
     "holding_pct": 100.0,
     "business": "Wholly Owned Subsidiary"
-   },
-   {
-    "name": "Not specified in this part",
-    "holding_pct": null,
-    "business": ""
    },
    {
     "name": "Transpek Creative Chemistry Private Limited",
@@ -912,7 +989,7 @@
     "business": "Located in India, total assets of Rs 3.22 lakhs as at March 31, 2026, total revenue of NIL lakhs, net cash outflow of Rs 0.29 lakhs for year ended March 31, 2026"
    },
    {
-    "name": "Transpek Creative Chemistry India Private Limited",
+    "name": "Transpek Creative Chemistry Private Limited",
     "holding_pct": 100,
     "business": ""
    },
@@ -925,12 +1002,12 @@
   "related_party": [
    {
     "party": "TML Industries Limited",
-    "nature": "Job-work arrangement for manufacture of Company's product",
+    "nature": "Manufacture of Company's product on job-work basis",
     "amount_cr": null
    },
    {
     "party": "Silox India Private Limited",
-    "nature": "Supply agreement for Sulphur Dioxide",
+    "nature": "Supply of Sulphur Dioxide",
     "amount_cr": null
    },
    {
@@ -950,22 +1027,22 @@
    },
    {
     "party": "TML Industries Limited",
-    "nature": "Contract for manufacture of the Company's product on job-work basis at TML's factory premises and payment of job work charges",
+    "nature": "Manufacture of Company's product on job-work basis at TML's factory premises; payment of job work charges",
     "amount_cr": null
    },
    {
     "party": "Shroff Foundation Trust",
-    "nature": "Donations, Contributions and payment of expenses relating to the Company's CSR activities",
+    "nature": "Donations, Contributions and payment of expenses relating to Company's CSR activities",
     "amount_cr": null
    },
    {
     "party": "Shroffs Family Charitable Trust",
-    "nature": "Donations, Contributions and payment of expenses relating to the Company's CSR activities",
+    "nature": "Donations, Contributions and payment of expenses relating to Company's CSR activities",
     "amount_cr": null
    },
    {
     "party": "Ram Krishna Mission Institute",
-    "nature": "Donations, Contributions and payment of expenses relating to the Company's CSR activities",
+    "nature": "Donations, Contributions and payment of expenses relating to Company's CSR activities",
     "amount_cr": null
    },
    {
@@ -979,14 +1056,24 @@
     "amount_cr": null
    },
    {
-    "party": "Related Parties (not specifically named)",
-    "nature": "Transactions with related parties in course of operations; identification, transactions and determination of arm's length price involves significant judgement and estimates. Refer Note 42.",
+    "party": "Related parties (not specifically named)",
+    "nature": "Transactions with related parties in course of operations; identification, transactions and determination of arm's length price involves significant judgement and estimates",
     "amount_cr": null
    },
    {
-    "party": "Silox India Private Limited",
-    "nature": "Sale of Goods",
-    "amount_cr": 3.4483
+    "party": "TML Industries Limited",
+    "nature": "Manufacturing facility agreement - fixed monthly payment for reserved facility",
+    "amount_cr": 1.3762
+   },
+   {
+    "party": "Smt. Shruti A. Shroff (Spouse of Late Shri Atul G. Shroff, Former Director)",
+    "nature": "Commitment to pay Rs 4.09 Lakhs per month (subject to indexation), 50% of value payable to Late Shri Atul G. Shroff per agreement",
+    "amount_cr": 0.0409
+   },
+   {
+    "party": "Related Parties (Deposits from Members)",
+    "nature": "Unsecured borrowings - Deposits from Members",
+    "amount_cr": 0.93
    },
    {
     "party": "TML Industries Limited",
@@ -999,9 +1086,29 @@
     "amount_cr": 2.8742
    },
    {
+    "party": "TML Industries Limited",
+    "nature": "Interest Received",
+    "amount_cr": 0.0314
+   },
+   {
+    "party": "TML Industries Limited",
+    "nature": "Fixed Assets and Scrap Sold",
+    "amount_cr": 0.0864
+   },
+   {
+    "party": "Silox India Private Limited",
+    "nature": "Sale of Goods",
+    "amount_cr": 3.4483
+   },
+   {
     "party": "Silox India Private Limited",
     "nature": "Dividend Received",
     "amount_cr": 5.6674
+   },
+   {
+    "party": "Silox India Private Limited",
+    "nature": "Rent Income",
+    "amount_cr": 0.0485
    },
    {
     "party": "Excel Industries Limited",
@@ -1009,49 +1116,29 @@
     "amount_cr": 0.2154
    },
    {
+    "party": "Excel Industries Limited",
+    "nature": "Purchase of Capital Goods",
+    "amount_cr": 0.0719
+   },
+   {
+    "party": "Shroffs Foundation Trust",
+    "nature": "Services Paid",
+    "amount_cr": 0.2464
+   },
+   {
     "party": "Shroffs Foundation Trust",
     "nature": "Donation Paid",
     "amount_cr": 1.0
    },
    {
-    "party": "Shrujan Living and Learning Design Centre",
-    "nature": "Donation Paid",
-    "amount_cr": 0.2
+    "party": "Shroffs Foundation Trust",
+    "nature": "CSR Expense",
+    "amount_cr": 0.9495
    },
    {
-    "party": "Bimal V. Mehta",
-    "nature": "Remuneration",
-    "amount_cr": 3.8362
-   },
-   {
-    "party": "Avtar Singh",
-    "nature": "Remuneration",
-    "amount_cr": 2.9402
-   },
-   {
-    "party": "TML Industries Limited",
-    "nature": "Manufacturing facility agreement - fixed monthly payment for reserved facility",
-    "amount_cr": 1.3762
-   },
-   {
-    "party": "Smt. Shruti A. Shroff (Spouse of Late Shri Atul G. Shroff)",
-    "nature": "Commitment to pay Rs 4.09 Lakhs per month (subject to indexation) as 50% of value payable to former director",
-    "amount_cr": 0.0409
-   },
-   {
-    "party": "Related Parties (Deposits from Members)",
-    "nature": "Unsecured borrowings - Deposits from members (Related Parties)",
-    "amount_cr": 0.93
-   },
-   {
-    "party": "TML Industries Limited",
-    "nature": "Interest Received",
-    "amount_cr": 0.0314
-   },
-   {
-    "party": "TML Industries Limited",
-    "nature": "Fixed Assets and Scrap - Sold",
-    "amount_cr": 0.0864
+    "party": "Aatapi Seva Foundation",
+    "nature": "CSR Expense",
+    "amount_cr": 0.1325
    },
    {
     "party": "Transchem Agritech Private Limited",
@@ -1059,19 +1146,109 @@
     "amount_cr": 0.0298
    },
    {
-    "party": "Shroff Foundation Trust (Ramkrishna Paramhans Hospital)",
-    "nature": "Services Paid",
-    "amount_cr": 0.2464
-   },
-   {
     "party": "Mobitrash Recycle Ventures Private Limited",
     "nature": "Services Paid",
     "amount_cr": 0.0564
    },
    {
-    "party": "Excel Industries Limited",
-    "nature": "Purchase of Capital Goods",
-    "amount_cr": 0.0719
+    "party": "Anshul Specialty Molecules Private Limited",
+    "nature": "Dividend Paid",
+    "amount_cr": 2.7529
+   },
+   {
+    "party": "Anshul Specialty Molecules Private Limited",
+    "nature": "Sales Promotion Expenses",
+    "amount_cr": 0.154
+   },
+   {
+    "party": "Kamaljyot Investments Limited",
+    "nature": "Dividend Paid",
+    "amount_cr": 1.4054
+   },
+   {
+    "party": "Pritami Investments Private Limited",
+    "nature": "Dividend Paid",
+    "amount_cr": 0.126
+   },
+   {
+    "party": "Shrodip Investments Private Limited",
+    "nature": "Dividend Paid",
+    "amount_cr": 0.144
+   },
+   {
+    "party": "Vibrant Greentech India Private Limited",
+    "nature": "Dividend Paid",
+    "amount_cr": 0.0033
+   },
+   {
+    "party": "Madison Investment Private Limited",
+    "nature": "Dividend Paid",
+    "amount_cr": 0.1464
+   },
+   {
+    "party": "Dipkanti Investments and Financing Private Limited",
+    "nature": "Dividend Paid",
+    "amount_cr": 0.138
+   },
+   {
+    "party": "Bimal V. Mehta",
+    "nature": "Remuneration",
+    "amount_cr": 3.8362
+   },
+   {
+    "party": "Bimal V. Mehta",
+    "nature": "Commission Paid to Managing Director",
+    "amount_cr": 0.7818
+   },
+   {
+    "party": "Avtar Singh",
+    "nature": "Remuneration",
+    "amount_cr": 2.9402
+   },
+   {
+    "party": "Avtar Singh",
+    "nature": "Commission Paid to Joint Managing Director",
+    "amount_cr": 0.5894
+   },
+   {
+    "party": "Pratik P. Shah",
+    "nature": "Remuneration",
+    "amount_cr": 0.7371
+   },
+   {
+    "party": "Alak D. Vyas",
+    "nature": "Remuneration",
+    "amount_cr": 0.2994
+   },
+   {
+    "party": "TML Industries Limited",
+    "nature": "Manufacturing facility agreement - monthly payment for reserved facility",
+    "amount_cr": 1.3762
+   },
+   {
+    "party": "Smt. Shruti A. Shroff (Spouse of Late Shri Atul G. Shroff)",
+    "nature": "Commitment to pay Rs 4.09 Lakhs per month (subject to indexation) as per agreement",
+    "amount_cr": 0.0409
+   },
+   {
+    "party": "Related Parties (Deposits from Members)",
+    "nature": "Unsecured borrowings - Deposits from members",
+    "amount_cr": 0.93
+   },
+   {
+    "party": "TML Industries Limited",
+    "nature": "Fixed Assets and Scrap - Sold",
+    "amount_cr": 0.0864
+   },
+   {
+    "party": "Shroff Foundation Trust (Ramkrishna Paramhans Hospital)",
+    "nature": "Services Paid",
+    "amount_cr": 0.2464
+   },
+   {
+    "party": "Shrujan Living and Learning Design Centre",
+    "nature": "Donation Paid",
+    "amount_cr": 0.2
    },
    {
     "party": "Shroffs Foundation Trust",
@@ -1089,16 +1266,6 @@
     "amount_cr": 0.0841
    },
    {
-    "party": "Anshul Specialty Molecules Private Limited",
-    "nature": "Sales Promotion Expenses",
-    "amount_cr": 0.154
-   },
-   {
-    "party": "Silox India Private Limited",
-    "nature": "Rent Income",
-    "amount_cr": 0.0485
-   },
-   {
     "party": "Chandaba Enterprise Private Limited",
     "nature": "Purchase of Goods",
     "amount_cr": 0.0023
@@ -1109,20 +1276,163 @@
     "amount_cr": 0.0001
    }
   ],
+  "borrowings": [
+   {
+    "lender_or_type": "Fixed Deposits from shareholders",
+    "amount_cr": 6.3435,
+    "note": "Accepted/renewed during the year; unclaimed matured deposits Rs 2.60 lakh as on 31st March 2026"
+   },
+   {
+    "lender_or_type": "State Bank of India and Trade Consortium of Banks",
+    "note": "Working Capital limit in excess of Rs 5 Crores sanctioned on basis of security of current assets. Quarterly returns/statements filed with banks."
+   },
+   {
+    "lender_or_type": "Long-term Borrowings",
+    "amount_cr": 14.37,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Short-term Borrowings",
+    "amount_cr": 28.08,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "bankers",
+    "amount_cr": null,
+    "note": "The Freehold Land and Buildings, all Plant and Machineries and other assets are given as security on pari passu basis to the bankers under a mortgage. The Company is not allowed to sell these assets to other entity."
+   },
+   {
+    "lender_or_type": "Deposits from Members - Related Parties (Unsecured, Non-Current)",
+    "amount_cr": 0.93,
+    "note": "Repayable within 2-3 years from date of acceptance; interest rate 7.25% to 8.32% per annum"
+   },
+   {
+    "lender_or_type": "Deposits from Members - Others (Unsecured, Non-Current)",
+    "amount_cr": 13.4418,
+    "note": "Repayable within 2-3 years from date of acceptance; interest rate 7.25% to 8.32% per annum"
+   },
+   {
+    "lender_or_type": "Current Maturities of Deposits from Members (Current)",
+    "amount_cr": 10.6248,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Working Capital Loans from Banks (Secured, Current)",
+    "amount_cr": 17.4588,
+    "note": "Consortium: State Bank of India, Axis Bank Limited, Bank of Baroda, IDBI Bank Limited; secured by first charge on stock and book debts, second charge on fixed assets; interest rate 8.95% to 10.25% for Cash Credit, PCFC linked to SOFR plus 100 bps; no Cash Credit availed during year"
+   },
+   {
+    "lender_or_type": "Acceptances from Banks (Secured, Current)",
+    "amount_cr": 0,
+    "note": "Consortium: State Bank of India, Axis Bank Limited, Bank of Baroda, IDBI Bank Limited"
+   },
+   {
+    "lender_or_type": "Borrowings (Non-current)",
+    "amount_cr": 14.3718,
+    "note": "Fair value of non-current borrowings as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Borrowings (Non-current)",
+    "amount_cr": 20.5792,
+    "note": "Fair value of non-current borrowings as at March 31, 2025"
+   },
+   {
+    "lender_or_type": "Total Borrowings (Amortised Cost)",
+    "amount_cr": 42.4554,
+    "note": "Carrying amount as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Total Borrowings (Amortised Cost)",
+    "amount_cr": 36.876,
+    "note": "Carrying amount as at March 31, 2025"
+   },
+   {
+    "lender_or_type": "Borrowings (Non-current and Current)",
+    "amount_cr": 42.4554,
+    "note": "As at March 31, 2026: Rs 4,245.54 lakhs; As at March 31, 2025: Rs 3,687.60 lakhs"
+   },
+   {
+    "lender_or_type": "Lease liabilities (Non-current and Current)",
+    "amount_cr": 31.9692,
+    "note": "As at March 31, 2026: Rs 3,196.92 lakhs; As at March 31, 2025: Rs 5,757.73 lakhs"
+   },
+   {
+    "lender_or_type": "Lease Liabilities (Non-current)",
+    "amount_cr": 14.89,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Lease Liabilities (Current)",
+    "amount_cr": 17.08,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "State Bank of India, Axis Bank Limited, Bank of Baroda and IDBI Bank Limited (Consortium)",
+    "amount_cr": 17.4588,
+    "note": "Working Capital Loans - Cash Credit/Export Packing credit facilities, Buyers credit and Bills discounting secured by first charge on inventory and book debts, second charge on fixed assets. Interest rate 8.95% to 10.25% for Cash Credit, PCFC linked to SOFR plus 100 bps."
+   },
+   {
+    "lender_or_type": "Deposits from Members - Related Parties",
+    "amount_cr": 0.93,
+    "note": "Unsecured, repayable within 2-3 years, interest rate 7.25% to 8.32% per annum"
+   },
+   {
+    "lender_or_type": "Deposits from Members - Others",
+    "amount_cr": 13.4418,
+    "note": "Unsecured, repayable within 2-3 years, interest rate 7.25% to 8.32% per annum"
+   },
+   {
+    "lender_or_type": "Current Maturities of Deposits from Members",
+    "amount_cr": 10.6248,
+    "note": "Current portion of deposits from members"
+   },
+   {
+    "lender_or_type": "Borrowings",
+    "amount_cr": 42.4554,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Lease Liabilities",
+    "amount_cr": 31.9692,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Non-current borrowings (Level 2 fair value)",
+    "amount_cr": 14.37,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Non-current borrowings (Level 2 fair value)",
+    "amount_cr": 20.58,
+    "note": "As at March 31, 2025"
+   },
+   {
+    "lender_or_type": "Total borrowings (current and non-current)",
+    "amount_cr": 42.46,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Total borrowings (current and non-current)",
+    "amount_cr": 36.88,
+    "note": "As at March 31, 2025"
+   }
+  ],
   "litigation": [
-   "Fine of Rs 5,000 plus GST imposed by BSE for delayed filing of reclassification application (1 day delay) under Regulation 31A(3)(a)(iii) of LODR Regulations. Company paid fine under protest on 16th March, 2026.",
+   "Fine of Rs 5,000 plus GST imposed by BSE Limited for delayed filing of reclassification application (1 day delay) under Regulation 31A(3)(a)(iii) of LODR Regulations. Company paid fine under protest on 16th March, 2026.",
+   "No adverse orders related to anti-competitive conduct",
+   "No intellectual property disputes involving traditional knowledge",
+   "No consumer complaints on data privacy, advertising, cyber-security, delivery of essential services, restrictive/unfair trade practices",
    "Service Tax disputes for periods 2015-2017 and 2013-2015 pending at Commissioner, Vadodara and CESTAT, Ahmedabad respectively",
    "Custom Duty dispute for period 2007-2014 pending at CESTAT, Mumbai",
    "GST disputes for periods 2017-18, 2018-19, 2023-24, 2021-22 pending at GST Tribunal, Ahmedabad and Appellant Authority, GST",
-   "Ongoing legal matters relating to indirect tax and other matters which requires significant management judgement to determine likely outcome",
    "Claims against the Company not acknowledged as debts: Rs 136.74 Lakhs",
-   "Disputed Excise, Service Tax and Goods and Service Tax Liability: Rs 347.09 Lakhs (As at March 31, 2026)",
-   "No benami property proceedings",
-   "Not declared wilful defaulter",
-   "No transactions with struck-off companies",
-   "No loans to promoters, directors, KMPs, related parties repayable on demand or without terms",
-   "Complied with layers prescribed under Companies Act, 2013",
-   "No funds advanced or received with understanding to lend/invest/provide guarantee to ultimate beneficiaries"
+   "Disputed Excise, Service Tax and Goods and Service Tax Liability: Rs 347.09 Lakhs (amount paid: Rs 8.84 Lakhs as at March 31, 2026; Rs 31.81 Lakhs as at March 31, 2025)",
+   "Ongoing legal matters relating to indirect tax and other matters which requires significant management judgement to determine likely outcome",
+   "Claims against the Company not acknowledged as debts - Rs 136.74 Lakhs",
+   "Disputed Excise, Service Tax and Goods and Service Tax Liability - Rs 347.09 Lakhs",
+   "No proceedings initiated or pending for Benami property",
+   "Not declared as wilful defaulter by any lender",
+   "No transactions with struck-off companies"
   ],
   "contingent_liabilities": [
    {
@@ -1154,111 +1464,24 @@
     "amount_cr": 0.0314
    },
    {
-    "nature": "Ongoing legal matters relating to indirect tax and other matters requiring significant management judgement",
-    "amount_cr": null
-   },
-   {
     "nature": "Claims against the Company not acknowledged as debts",
     "amount_cr": 1.3674
    },
    {
-    "nature": "Disputed Excise, Service Tax and Goods and Service Tax Liability",
+    "nature": "Disputed Excise, Service Tax and Goods and Service Tax Liability (amount paid: Rs 8.84 Lakhs as at March 31, 2026; Rs 31.81 Lakhs as at March 31, 2025)",
     "amount_cr": 3.4709
    },
    {
     "nature": "Guarantees issued by Banks to third parties on behalf of the Company",
     "amount_cr": 24.3809
-   }
-  ],
-  "borrowings": [
-   {
-    "lender_or_type": "State Bank of India and Consortium of Banks",
-    "note": "Working Capital limit in excess of Rs 5 Crores sanctioned on basis of security of current assets. Quarterly returns/statements filed with banks."
    },
    {
-    "lender_or_type": "Long-term Borrowings",
-    "amount_cr": 14.37,
-    "note": "As at March 31, 2026"
+    "nature": "Ongoing legal matters relating to indirect tax and other matters requiring significant management judgement",
+    "amount_cr": null
    },
    {
-    "lender_or_type": "Short-term Borrowings",
-    "amount_cr": 28.08,
-    "note": "As at March 31, 2026"
-   },
-   {
-    "lender_or_type": "bankers",
-    "amount_cr": null,
-    "note": "The Freehold Land and Buildings, all Plant and Machineries and other assets are given as security on pari passu basis to the bankers under a mortgage. The Company is not allowed to sell these assets to other entity."
-   },
-   {
-    "lender_or_type": "Borrowings (Non-current)",
-    "amount_cr": 14.3718,
-    "note": "Fair value of non-current borrowings as at March 31, 2026"
-   },
-   {
-    "lender_or_type": "Borrowings (Non-current and Current)",
-    "amount_cr": 42.4554,
-    "note": "As at March 31, 2026: Rs 4,245.54 lakhs; As at March 31, 2025: Rs 3,687.60 lakhs"
-   },
-   {
-    "lender_or_type": "Lease liabilities (Non-current and Current)",
-    "amount_cr": 31.9692,
-    "note": "As at March 31, 2026: Rs 3,196.92 lakhs; As at March 31, 2025: Rs 5,757.73 lakhs"
-   },
-   {
-    "lender_or_type": "Bankers",
-    "amount_cr": null,
-    "note": "The Freehold Land and Buildings, all Plant and Machineries and other assets are given as security on pari passu basis to the bankers under a mortgage. The Company is not allowed to sell these assets to other entity. Inventories are given as security to the bankers by way of first pari passu charge against the fund based and non-fund based working capital limits."
-   },
-   {
-    "lender_or_type": "State Bank of India, Axis Bank Limited, Bank of Baroda and IDBI Bank Limited (Consortium)",
-    "amount_cr": 17.4588,
-    "note": "Working Capital Loans from Banks (Secured) as at March 31, 2026. Secured by first charge on stock and book debts, second charge on fixed assets. Interest rate 8.95% to 10.25% p.a. for Cash Credit; PCFC linked to SOFR plus 100 bps."
-   },
-   {
-    "lender_or_type": "Deposits from Members - Related Parties",
-    "amount_cr": 0.93,
-    "note": "Unsecured, repayable within 2-3 years, interest rate 7.25% to 8.32% p.a."
-   },
-   {
-    "lender_or_type": "Deposits from Members - Others",
-    "amount_cr": 13.4418,
-    "note": "Unsecured, repayable within 2-3 years, interest rate 7.25% to 8.32% p.a."
-   },
-   {
-    "lender_or_type": "Current Maturities of Deposits from Members",
-    "amount_cr": 10.6248,
-    "note": "As at March 31, 2026"
-   },
-   {
-    "lender_or_type": "Borrowings",
-    "amount_cr": 42.4554,
-    "note": "Carrying amount as at March 31, 2026"
-   },
-   {
-    "lender_or_type": "Lease Liabilities",
-    "amount_cr": 31.9692,
-    "note": "Carrying amount as at March 31, 2026"
-   },
-   {
-    "lender_or_type": "Non-current borrowings (amortised cost)",
-    "amount_cr": 14.37,
-    "note": "As at March 31, 2026; Level 2 fair value"
-   },
-   {
-    "lender_or_type": "Non-current borrowings (amortised cost)",
-    "amount_cr": 20.58,
-    "note": "As at March 31, 2025; Level 2 fair value"
-   },
-   {
-    "lender_or_type": "Total borrowings (current and non-current)",
-    "amount_cr": 42.46,
-    "note": "As at March 31, 2026; contractual maturities"
-   },
-   {
-    "lender_or_type": "Total borrowings (current and non-current)",
-    "amount_cr": 36.88,
-    "note": "As at March 31, 2025; contractual maturities"
+    "nature": "Disputed Excise, Service Tax and Goods and Service Tax Liability",
+    "amount_cr": 3.4709
    }
   ]
  }

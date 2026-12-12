@@ -6,7 +6,8 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 792102,
  "chunks": 20,
- "chunks_ok": 18,
+ "chunks_ok": 20,
+ "reread": 1,
  "facts": {
   "business": {
    "description": "Vascon Engineers operates through two complementary business verticals\u2014Engineering, Procurement & Construction (EPC) and Real Estate Development. Its expertise spans residential, commercial, industrial, IT parks, hospitality, retail, education, healthcare and public infrastructure.",
@@ -22,39 +23,19 @@
      "note": "Premium residential and mixed-use projects primarily in Pune and Mumbai through asset-light Joint Development and Joint Development Agreements"
     },
     {
-     "name": "EPC Construction",
-     "share_of_revenue_pct": null,
-     "note": "Construction of airports, bridges, buildings, residential, commercial, institutional, industrial, and infrastructure projects"
-    },
-    {
      "name": "EPC contracts",
      "share_of_revenue_pct": null,
-     "note": "Average credit period of 60 days"
+     "note": "Average credit period is 60 days. No interest charged on trade receivables."
     },
     {
      "name": "Development sales",
      "share_of_revenue_pct": null,
-     "note": "No expected credit loss provision"
+     "note": "Company does not provide for expected credit loss allowance on development sales as it does not expect any loss."
     },
     {
      "name": "Investment property rental",
      "share_of_revenue_pct": null,
-     "note": "Rental income of Rs 163.97 lakh in 2025-26"
-    },
-    {
-     "name": "Contract revenue (EPC)",
-     "share_of_revenue_pct": 96.0,
-     "note": "Revenue from contract revenue for the year ended March 31, 2026"
-    },
-    {
-     "name": "Sale of unit (Real Estate)",
-     "share_of_revenue_pct": 3.3,
-     "note": "Revenue from sale of units for the year ended March 31, 2026"
-    },
-    {
-     "name": "Other operating income",
-     "share_of_revenue_pct": 0.7,
-     "note": "Includes maintenance charges, hire charges, scrap sales, rent earned, and share of profit/loss from partnership firms"
+     "note": "Rental income derived from investment property was Rs 163.97 lakh in 2025-26 and Rs 158.81 lakh in 2024-25."
     },
     {
      "name": "Construction Contracts",
@@ -67,24 +48,44 @@
      "note": "Sales recognised on transfer of significant risks and rewards of ownership"
     },
     {
-     "name": "Manufacturing",
+     "name": "Residential and commercial projects",
      "share_of_revenue_pct": null,
-     "note": "Building materials and precast products"
+     "note": "Projects under development and completed projects inventory"
+    },
+    {
+     "name": "EPC/Construction contracts",
+     "share_of_revenue_pct": null,
+     "note": "Amounts due from customers (unbilled revenue) and trade receivables"
+    },
+    {
+     "name": "Contract Revenue (EPC)",
+     "share_of_revenue_pct": 96.0,
+     "note": "From Note 19: Contract Revenue Rs 91,076.14 lakh out of total Revenue from Operations Rs 94,852.72 lakh for FY2026"
     },
     {
      "name": "Sale of Unit/Land (Development)",
-     "share_of_revenue_pct": null,
-     "note": "Rs 3,122.11 lakh in FY2026"
+     "share_of_revenue_pct": 3.3,
+     "note": "From Note 19: Sale of Unit/Land Rs 3,122.11 lakh for FY2026"
     },
     {
-     "name": "Other Sales (maintenance charges, hire charges, scrap sales)",
-     "share_of_revenue_pct": null,
-     "note": "Rs 306.99 lakh in FY2026"
+     "name": "Other sales (maintenance, hire charges, scrap)",
+     "share_of_revenue_pct": 0.3,
+     "note": "From Note 19: Other sales Rs 306.99 lakh for FY2026"
+    },
+    {
+     "name": "Rent / Compensation / Maintenance",
+     "share_of_revenue_pct": 0.4,
+     "note": "From Note 19: Rent/Compensation/Maintenance Rs 423.48 lakh for FY2026"
     },
     {
      "name": "EPC",
      "share_of_revenue_pct": null,
-     "note": "Segment revenue Rs 91,640.99 lakh for year ended March 31, 2026"
+     "note": "Segment revenue Rs 91,640.99 lakhs for year ended March 31, 2026"
+    },
+    {
+     "name": "EPC Construction",
+     "share_of_revenue_pct": null,
+     "note": "Construction of Residential, Commercial, Industrial and other constructions"
     },
     {
      "name": "Manufacturing & BMS",
@@ -112,30 +113,28 @@
     "Hyatt",
     "NBCC",
     "Tata Housing",
-    "Royal Rides Private Limited",
-    "Saudamini Building",
-    "MSEBHCL",
-    "NMMC",
+    "Royal Rides",
     "Yucca Promoters",
+    "MSEB Holdings",
     "Navi Mumbai",
     "Ahmedabad Municipal Corporation",
-    "government",
-    "institutional",
-    "private sectors",
-    "Adani Group (Adani Infra India Limited)",
-    "Private sector",
-    "Navi Mumbai Municipal Corporation",
+    "Saudamini Building",
+    "NMMC",
+    "Lotus Park",
+    "Government",
+    "Institutional",
+    "Private sectors",
     "Adani Infra (India) Limited",
-    "EPC contract clients",
-    "Development sales buyers",
+    "Private sector",
+    "Royal Rides Private Limited",
+    "MSEBHCL",
+    "Navi Mumbai Municipal Corporation",
+    "Large and unrelated customer base",
     "Related parties",
-    "Tenants of commercial properties",
-    "Development customers",
-    "EPC customers",
-    "Government agencies",
-    "Private developers",
-    "Corporate clients",
-    "Individual homebuyers",
+    "Directors or other officers of the company",
+    "Development and EPC customers",
+    "Directors or other officers",
+    "Firms or private companies where directors are partners/members",
     "Development & EPC customer"
    ],
    "geographies": [
@@ -164,7 +163,11 @@
      "share_pct": null
     },
     {
-     "name": "Barmer, Rajasthan",
+     "name": "Barmer",
+     "share_pct": null
+    },
+    {
+     "name": "Kanker",
      "share_pct": null
     },
     {
@@ -188,6 +191,38 @@
      "share_pct": null
     },
     {
+     "name": "Moshi",
+     "share_pct": null
+    },
+    {
+     "name": "Pimpri Chinchwad",
+     "share_pct": null
+    },
+    {
+     "name": "Talegaon",
+     "share_pct": null
+    },
+    {
+     "name": "Santacruz",
+     "share_pct": null
+    },
+    {
+     "name": "Powai",
+     "share_pct": null
+    },
+    {
+     "name": "Baner",
+     "share_pct": null
+    },
+    {
+     "name": "Pashan",
+     "share_pct": null
+    },
+    {
+     "name": "Ajanta",
+     "share_pct": null
+    },
+    {
      "name": "Goa",
      "share_pct": null
     },
@@ -196,11 +231,11 @@
      "share_pct": null
     },
     {
-     "name": "Chennai",
+     "name": "Lucknow",
      "share_pct": null
     },
     {
-     "name": "Lucknow",
+     "name": "Chennai",
      "share_pct": null
     },
     {
@@ -224,10 +259,6 @@
      "share_pct": 13
     },
     {
-     "name": "India",
-     "share_pct": 100.0
-    },
-    {
      "name": "Qatar",
      "share_pct": null
     },
@@ -246,21 +277,19 @@
     "Education",
     "Healthcare",
     "Public Infrastructure",
-    "institutional infrastructure",
-    "residential complexes",
-    "real estate",
+    "Institutional infrastructure",
+    "Residential complexes",
+    "Real estate",
+    "infrastructure",
     "Institutional",
-    "Infrastructure",
-    "Residential real estate",
-    "Commercial real estate",
-    "Industrial infrastructure",
-    "Urban infrastructure",
-    "Construction",
+    "Redevelopment",
     "Real estate development",
     "Commercial property leasing",
-    "Infrastructure construction",
-    "Commercial projects",
-    "Residential projects",
+    "construction",
+    "Residential real estate",
+    "Commercial real estate",
+    "Infrastructure/Construction",
+    "EPC construction",
     "Hotel premises",
     "Industrial park",
     "Airports",
@@ -274,7 +303,7 @@
     "Vascon Tulip",
     "Vascon Tower of Ascend",
     "Vascon Orchids",
-    "Vascon ONYX Santacruz",
+    "Vascon ONYX",
     "GRIHA 5 STAR Rating (Achieved) - Honorable Governor & Chief Minister House, Naya Raipur",
     "IGBC Pre-certified - Windermere",
     "GRIHA Targeting 3 STAR - Sindhudurg Hospital",
@@ -282,27 +311,23 @@
     "GRIHA Targeting 5 STAR - Lotus Park, Shela, Ahmedabad",
     "GRIHA Registered (Targeting 3 STAR) - Medical College Campus & Hospital Campus (Bijnor)",
     "GRIHA Registered (Targeting 3 STAR) - Medical College Campus & Hospital Campus (Kaushambi)",
-    "Tower of Ascend",
-    "Citron Phase II",
+    "IGBC Targeting GOLD Rating",
     "Tulip Phase III",
-    "ISO certifications (implied by quality standards)"
+    "Tower of Ascend",
+    "Citron Phase II"
    ],
    "plants": [
     {
-     "location": "Not applicable",
-     "capacity": "The Company does not have any manufacturing plant."
-    },
-    {
-     "location": "Multiple locations across India",
-     "capacity": "Not specified in this section"
+     "location": "The Company does not have any manufacturing plant.",
+     "capacity": ""
     }
    ],
    "raw_materials": [
     "Building materials / tools",
     "cement",
     "steel",
-    "Aggregates",
-    "Other construction materials"
+    "Building materials",
+    "Tools"
    ]
   },
   "outlook": [
@@ -315,36 +340,52 @@
     "period": "FY27 and beyond"
    },
    {
-    "statement": "Project execution conditions have gradually started normalising across key sites. As we move into FY27, we are well positioned to accelerate execution, capitalise on a healthy order book, and deliver sustainable growth.",
-    "period": "FY27"
-   },
-   {
-    "statement": "The Board of Directors strongly believe that the current market scenario would offer attractive business development opportunities in the real estate sector. Going forward, the Company will focus on expanding into high-potential verticals such as healthcare, institutional infrastructure, and residential complexes while leveraging digital tools and automation to enhance efficiency.",
+    "statement": "The Board strongly believes the current market scenario would offer attractive business development opportunities in the real estate sector. Going forward, the Company will focus on expanding into high-potential verticals such as healthcare, institutional infrastructure, and residential complexes while leveraging digital tools and automation to enhance efficiency.",
     "period": "FY 2026-27 onwards"
    },
    {
-    "statement": "The Company is well positioned to capitalise on opportunities arising from India's expanding infrastructure and real estate sectors, backed by a robust order book, strong execution capabilities, and a disciplined approach to growth.",
+    "statement": "The Company is well positioned to capitalise on opportunities arising from India's expanding infrastructure and real estate sectors, while continuing to create long-term value for all stakeholders.",
     "period": "FY27 and beyond"
    },
    {
-    "statement": "India's construction sector is expected to witness 6-8% revenue growth in FY27, supported by improving order inflows, execution momentum, and increased infrastructure spending.",
+    "statement": "India's construction sector is projected to grow by approximately 6.4% in real terms during 2026, supported by large-scale investments in transport and energy infrastructure.",
+    "period": "2026"
+   },
+   {
+    "statement": "India's construction sector is expected to witness 6\u20138% revenue growth in FY27, supported by improving order inflows, execution momentum, and increased infrastructure spending.",
     "period": "FY27"
    },
    {
-    "statement": "India's real estate sector is projected to reach US$ 5.8 trillion by 2047, contributing around 15.5% to India's GDP. Residential demand expected to remain healthy, particularly in premium and mid-income housing; commercial real estate to benefit from strong office leasing and increasing institutional investments.",
-    "period": "Long-term (by 2047)"
+    "statement": "India's real estate sector is projected to reach US$ 5.8 trillion by 2047, contributing around 15.5% to India's GDP, up from the current ~7.3%.",
+    "period": "2047"
+   },
+   {
+    "statement": "Commercial market is expected to maintain steady growth, supported by GCC expansion, increasing demand for Grade-A office spaces, and rising absorption in major business hubs.",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "Industrial and warehousing market is expected to remain robust, benefiting from manufacturing expansion, supply chain optimisation, e-commerce growth, and government initiatives such as Make in India and PLI schemes.",
+    "period": "Ongoing"
    },
    {
     "statement": "Residential market remains positive, supported by improving affordability, stable home loan rates, and continued urban migration. Premium and redevelopment-led projects are expected to remain key growth drivers in major urban markets.",
     "period": "FY 2025-26 and beyond"
    },
    {
-    "statement": "Commercial real estate maintained positive momentum, supported by strong demand for Grade A office spaces, Global Capability Centres (GCCs), and flexible workspaces. Annual office leasing demand expected to stabilise at 70-75 million sq. ft.",
+    "statement": "Commercial real estate maintained positive momentum, supported by strong demand for Grade A office spaces, Global Capability Centres (GCCs), and flexible workspaces. Annual office leasing demand expected to stabilise at 70\u201375 million sq. ft.",
     "period": "FY 2025-26"
    },
    {
-    "statement": "CRISIL Ratings estimates residential sales value growth at 5-7% in FY26, indicating a transition toward more sustainable and disciplined growth.",
-    "period": "FY 2025-26"
+    "statement": "Strategic partnership with Adani Group under a five-year MoU expected to strengthen Vascon's presence in high-value urban infrastructure and redevelopment projects, with initial phase covering ~13.15 million sq. ft. in Mumbai.",
+    "period": "Medium to long term"
+   },
+   {
+    "statement": "Near-term launches comprise four projects across Mumbai and Pune with total saleable area of ~1.94 million sq. ft. and estimated GDV of Rs 2,360 crore (Rs 1,110 crore attributable to Vascon).",
+    "period": "Near term"
+   },
+   {
+    "statement": "Working capital capacity can support execution of nearly Rs 3,000 crore of additional EPC orders.",
+    "period": "Going forward"
    }
   ],
   "orders_or_contracts": [
@@ -361,7 +402,7 @@
     "value_cr": null
    },
    {
-    "statement": "New Orders from Royal Rides Private Limited, Saudamini Building, MSEBHCL & Navi Mumbai Hospital, NMMC & Lotus Park",
+    "statement": "New Orders from Royal Rides, Yucca Promoters, MSEB Holdings, Navi Mumbai, and Ahmedabad Municipal Corporation",
     "value_cr": null
    },
    {
@@ -369,8 +410,8 @@
     "value_cr": null
    },
    {
-    "statement": "Secured important new orders from Royal Rides, Yucca Promoters, MSEB Holdings, Navi Mumbai, and Ahmedabad Municipal Corporation, further strengthening our order book to approximately \u20b92,717 crore",
-    "value_cr": 2717
+    "statement": "Real Estate New Sales Booking in FY26 for a Total Sales value of \u20b9113 Cr (96,735 sq. ft.)",
+    "value_cr": 113
    },
    {
     "statement": "EPC order book stood at \u20b92,717 crore, equivalent to 2.9 times annual revenues",
@@ -381,7 +422,11 @@
     "value_cr": null
    },
    {
-    "statement": "Secured new EPC orders aggregating approximately Rs 762 crore, including Royal Rides Private Limited project in Goa, Saudamini Building redevelopment project at Haji Ali from MSEBHCL, Navi Mumbai Municipal Corporation Super Speciality Hospital project, and Lotus Park project in Ahmedabad.",
+    "statement": "The Company has been entrusted with several landmark developments, including Lotus Park Ahmedabad, Dabolim Airport Goa, Adampur Airport Jalandhar, Medical College Kaushambi, Vedanta Barmer and Mumbai Metro High Rise Building, Saudamini Building, MSEBHCL etc.",
+    "value_cr": null
+   },
+   {
+    "statement": "New EPC orders secured aggregating approximately Rs 762 crore, including Royal Rides Private Limited project in Goa, Saudamini Building redevelopment at Haji Ali from MSEBHCL, Navi Mumbai Municipal Corporation Super Speciality Hospital project, and Lotus Park project in Ahmedabad.",
     "value_cr": 762
    },
    {
@@ -389,7 +434,7 @@
     "value_cr": 2717
    },
    {
-    "statement": "Strategic partnership with Adani Infra (India) Limited under a five-year MoU; multiple projects in Mumbai covering approximately 13.15 million sq. ft. identified under this partnership.",
+    "statement": "Strategic partnership with Adani Infra (India) Limited under five-year MoU; initial phase covers multiple projects in Mumbai spanning ~13.15 million sq. ft.",
     "value_cr": null
    },
    {
@@ -397,8 +442,8 @@
     "value_cr": 910.76
    },
    {
-    "statement": "Vascon Developers LLP proposes to appoint the Company as the Engineering, Procurement and Construction (EPC) Contractor for execution of the Project (Tranquil Heights).",
-    "value_cr": 150
+    "statement": "Vascon Developer LLP proposes to appoint the Company as the Engineering, Procurement and Construction (EPC) Contractor for execution of the Project (residential project Tranquil Heights).",
+    "value_cr": null
    }
   ],
   "risks": [
@@ -409,116 +454,147 @@
    "Manpower attrition",
    "Geopolitical uncertainties and evolving trade dynamics",
    "Rising protectionism, trade fragmentation, and shipping disruptions",
-   "Inflation vulnerability to fluctuations in food and energy prices",
-   "Temporary moderation in certain sub-segments such as roads and water-related projects",
-   "Project Execution & Timeline Risk: Delays arising from labour shortages, adverse weather conditions, approval bottlenecks, or slower site mobilisation may impact project execution and revenue recognition.",
-   "Margin Pressure in EPC Business: Rising raw material costs, subcontractor inflation, and execution inefficiencies may impact project profitability and operating margins. Fixed-price contracts can further increase cost sensitivity.",
-   "Real Estate Demand & Sales Risk: Slow inventory absorption, weaker consumer sentiment, or elevated home loan interest rates may affect booking momentum and cash inflows from residential projects.",
-   "Project Concentration Risk: Dependence on a few large projects or specific geographies may expose the business to localised disruptions or client-related risks.",
-   "Regulatory & Approval Risk: Delays in statutory approvals, redevelopment clearances, or regulatory changes may impact project launches and execution timelines.",
-   "Competitive Intensity: Increasing competition from regional and national players may exert pressure on bidding margins and market share.",
+   "Inflation vulnerable to fluctuations in food and energy prices, particularly amid geopolitical instability in major commodity-producing regions",
+   "Temporary moderation in certain sub-segments such as roads and water-related projects during FY26",
+   "Project Execution & Timeline Risk: Delays from labour shortages, adverse weather, approval bottlenecks, or slower site mobilisation",
+   "Margin Pressure in EPC Business: Rising raw material costs, subcontractor inflation, execution inefficiencies, fixed-price contracts",
+   "Real Estate Demand & Sales Risk: Slow inventory absorption, weaker consumer sentiment, elevated home loan interest rates",
+   "Project Concentration Risk: Dependence on few large projects or specific geographies",
+   "Regulatory & Approval Risk: Delays in statutory approvals, redevelopment clearances, regulatory changes",
+   "Competitive Intensity: Increasing competition from regional and national players pressuring bidding margins and market share",
+   "Audit trail feature not enabled at database level for SAP and at application level for SAP to log all relevant transactions",
+   "Delays in depositing undisputed statutory dues including Provident Fund and Profession Tax",
+   "Outstanding disputed tax dues under Income Tax Act, Goods and Service Tax Act, and Sales Tax Act",
+   "Concentration of liquidity risk due to supplier finance arrangements",
    "Credit risk on trade receivables from EPC contracts",
-   "Concentration of liquidity risk from supplier finance arrangements",
-   "Uncertainties in estimates affecting asset/liability valuations",
-   "Potential impairment of investments in associates/joint ventures",
+   "Uncertainties in estimates and assumptions affecting reported amounts",
+   "Global minimum tax rules (top-up tax) under Ind AS 12 amendments",
    "Credit risk from counterparty failure to repay or service debt",
-   "Liquidity risk - risk that the Company cannot meet its financial obligations",
-   "Concentration risk - some customers contribute more than 10% of outstanding accounts receivable",
-   "Excessive risk concentrations when counterparties are engaged in similar business activities or geographical regions",
+   "Liquidity risk that the Company cannot meet its financial obligations",
+   "Concentration of credit risk from customers contributing more than 10% of outstanding accounts receivable",
    "Breaches in meeting financial covenants would permit the bank to immediately call loans and borrowings",
-   "Legal and regulatory risks from disputed tax demands, arbitration proceedings, and property attachment by Enforcement Directorate",
+   "Labour supplier filed criminal complaint for recovery of dues \u20b93.95 lakhs",
+   "Customer filed arbitration for \u20b92,867 lakhs for wastage, escalation, defective work, VAT refund, reputation loss and liquidated damages; arbitrators resigned in 2022, no new panel appointed, limitation expired",
+   "Immovable property (Investment Property) carrying amount \u20b913.06 crore provisionally attached by Enforcement Directorate under PMLA; Appellate Tribunal upheld attachment but directed legal possession not disturbed; matter pending final adjudication",
+   "Customer of Goodlife Project at Katvi filed consumer complaint for refund \u20b94.66 lakhs, medical expenses \u20b925 lakhs, compensation \u20b950 lakhs, damages \u20b92.96 lakhs; company willing to refund consideration with stamp duty and registration charges but customer declined",
+   "Pending final decision and interim stay by Hon'ble High Court of Bombay in case of MCHI, company has neither collected nor paid Maharashtra VAT in certain development projects, and in certain projects has paid Maharashtra VAT",
    "Revenue recognition involves significant judgments regarding identification of distinct performance obligations, recognition of revenue over the period, and cost estimation as per Ind AS 115",
    "Changes in cost estimates could give rise to variances in the amount of revenue recognised and profit/loss recognised",
    "Dispute among partners of Ramanuj Venture regarding validity of share transfer of Almet Corporation Limited, matter is subjudice",
-   "Implementation of new Labour Codes notified on November 21, 2025 may have financial impact from changes in definition of wages and employee benefit entitlements",
-   "Credit risk on trade receivables",
-   "Project execution delays",
-   "Raw material price volatility",
-   "Regulatory changes in real estate sector",
-   "Liquidity risk",
-   "Concentration risk in certain geographies/projects",
-   "Credit risk on trade receivables with lifetime expected credit loss provisioning",
-   "Concentration of borrowings secured against specific project assets and personal guarantees",
-   "Supplier finance arrangements for working capital management",
+   "Implementation of new Labour Codes notified on November 21, 2025 resulting in incremental employee benefit expense of \u20b9 59.02 Lakhs",
+   "Credit risk on trade receivables and contract assets",
+   "Liquidity risk from supplier finance arrangements",
+   "Concentration of credit risk",
+   "Impairment risk on non-financial assets",
+   "Foreign exchange rate risk",
+   "Global minimum tax rules impact",
+   "Credit risk on trade receivables - Group performs credit assessment annually and recognises credit risk based on lifetime expected losses where receivables are due for more than six months (Note 10)",
+   "Expected credit loss allowance on trade receivables increased to Rs 3,168.05 lakh as at March 31, 2026 from Rs 3,023.36 lakh as at March 31, 2025",
+   "Significant borrowings secured against project assets, land, receivables and personal guarantee of Managing Director",
+   "Supplier finance arrangements with finance providers for early payments to suppliers (Note 15)",
    "Liquidity risk that the Group cannot meet its financial obligations",
    "Excessive risk concentrations when counter parties are engaged in similar business activities or geographical region",
    "Impairment of non-financial assets when carrying value exceeds recoverable amount",
-   "Defined benefit plan sensitivity to discount rate, future salary increases and mortality rates",
-   "Fair value measurement uncertainty for financial instruments when quoted prices not available",
-   "Dispute among partners of Ramanuj Venture regarding validity of share transfer of Almet Corporation Limited",
-   "Share Transfer Agreement of ACL placed in abeyance pending resolution of dispute, matter subjudice",
-   "Labour Codes notified November 21, 2025 may have further financial impact as Central and State Rules are finalised"
+   "Defined benefit plan sensitivity to discount rate, salary increases, mortality rates",
+   "Fair value measurement uncertainty for financial instruments not based on quoted prices",
+   "Dispute over share transfer of Almet Corporation Limited and Marathwada Realtors Private Limited, matter subjudice",
+   "Valuation of financial instruments through profit & loss involves significant judgements and estimates such as cash flows, EBITDA of investee group, fair value of share price, probability of meeting performance targets and discount factor"
   ],
   "borrowings": [
    {
     "lender_or_type": "State Bank of India",
     "amount_cr": null,
-    "note": "Bankers & Lenders"
+    "note": "Banker & Lender"
    },
    {
     "lender_or_type": "Federal Bank",
     "amount_cr": null,
-    "note": "Bankers & Lenders"
+    "note": "Banker & Lender"
    },
    {
     "lender_or_type": "Karnataka Bank",
     "amount_cr": null,
-    "note": "Bankers & Lenders"
-   },
-   {
-    "lender_or_type": "SBICAP Trustee Company Limited",
-    "amount_cr": null,
-    "note": "Bankers & Lenders"
+    "note": "Banker & Lender"
    },
    {
     "lender_or_type": "HDFC Bank Limited",
     "amount_cr": null,
-    "note": "Bankers & Lenders"
+    "note": "Banker & Lender"
    },
    {
     "lender_or_type": "Indusind Bank",
     "amount_cr": null,
-    "note": "Bankers & Lenders"
+    "note": "Banker & Lender"
    },
    {
     "lender_or_type": "IDBI Bank",
     "amount_cr": null,
-    "note": "Bankers & Lenders"
+    "note": "Banker & Lender"
    },
    {
     "lender_or_type": "ICICI Bank",
     "amount_cr": null,
-    "note": "Bankers & Lenders"
+    "note": "Banker & Lender"
    },
    {
     "lender_or_type": "Bank of Maharashtra",
     "amount_cr": null,
-    "note": "Bankers & Lenders"
+    "note": "Banker & Lender"
    },
    {
     "lender_or_type": "Aditya Birla Finance Limited",
     "amount_cr": null,
-    "note": "Bankers & Lenders"
+    "note": "Banker & Lender"
    },
    {
     "lender_or_type": "Aditya Birla Housing Finance Limited",
     "amount_cr": null,
-    "note": "Bankers & Lenders"
+    "note": "Banker & Lender"
    },
    {
     "lender_or_type": "Tata Capital Financial Services Limited",
     "amount_cr": null,
-    "note": "Bankers & Lenders"
+    "note": "Banker & Lender"
    },
    {
     "lender_or_type": "Vivriti Capital Limited",
     "amount_cr": null,
-    "note": "Bankers & Lenders"
+    "note": "Banker & Lender"
+   },
+   {
+    "lender_or_type": "SBICAP Trustee Company Limited",
+    "amount_cr": null,
+    "note": "Security Trustee"
+   },
+   {
+    "lender_or_type": "Catalyst Trusteeship Limited",
+    "amount_cr": null,
+    "note": "Security Trustee"
+   },
+   {
+    "lender_or_type": "Long-term bank facilities",
+    "amount_cr": null,
+    "note": "CRISIL A-; Stable"
+   },
+   {
+    "lender_or_type": "Short-term bank facilities",
+    "amount_cr": null,
+    "note": "CRISIL A2+"
+   },
+   {
+    "lender_or_type": "Total consolidated debt",
+    "amount_cr": 298.6,
+    "note": "As on March 31, 2026 (Rs 201.90 crore as on March 31, 2025)"
    },
    {
     "lender_or_type": "SBI",
     "amount_cr": null,
-    "note": "Completed revised assessment of working capital facilities with improved commercial terms, including better collateral leverage and lower bank guarantee margins"
+    "note": "Completed revised assessment of working capital facilities with improved commercial terms, better collateral leverage, lower bank guarantee margins"
+   },
+   {
+    "lender_or_type": "Banks and financial institutions",
+    "amount_cr": 297.92,
+    "note": "Non-current borrowings Rs 16,571.06 lakhs; current borrowings Rs 13,221.25 lakhs as at March 31, 2026. Working capital facility renewed in excess of Rs 5 crores on security of current assets."
    },
    {
     "lender_or_type": "Bank overdraft",
@@ -541,54 +617,189 @@
     "note": "Refer Note 13.1"
    },
    {
-    "lender_or_type": "Trade receivables secured against loans",
+    "lender_or_type": "Trade Receivables secured against loans",
     "amount_cr": null,
     "note": "Refer Note 13.1"
    },
    {
     "lender_or_type": "Aditya Birla Capital Limited",
     "amount_cr": 47.91,
-    "note": "Multiple loans secured by residential units, land, and duplex flat in Pune; interest rates 11.75%-12.50%"
+    "note": "Multiple loans secured by residential units, land parcels, and personal guarantee of Managing Director; interest rates 11.75%-12.50%"
    },
    {
     "lender_or_type": "Aditya Birla Finance Limited",
     "amount_cr": 0.02,
-    "note": "Loan of 15 Crore at 12.50%"
+    "note": "Interest rate 12.50%"
    },
    {
     "lender_or_type": "Aditya Birla Housing Finance Limited",
     "amount_cr": 19.57,
-    "note": "Secured by mortgage on Prakash CHSL redevelopment project and Vascon Goodlife buildings; interest 11.90%"
+    "note": "Secured by mortgage on Prakash CHSL redevelopment project and Vascon Goodlife buildings; interest rate 11.90%"
    },
    {
     "lender_or_type": "Tata Capital Financial Services Limited",
     "amount_cr": 27.34,
-    "note": "Two loans secured by commercial project land at Kharadi and Tulips Phase 3 at Coimbatore; interest 12.50%-13.25%"
+    "note": "Secured by mortgage on commercial project land at Kharadi and hypothecation of receivables; interest rates 12.50%-13.25%"
    },
    {
     "lender_or_type": "Vivriti Capital Limited",
     "amount_cr": 25.88,
-    "note": "Secured by hypothecation of current assets, mortgage of commercial/residential units in Pune, and cash collateral; interest 11.75%-12.25%"
+    "note": "Secured by hypothecation of current assets, mortgage of commercial/residential units, and cash collateral; interest rates 11.75%-12.25%"
    },
    {
     "lender_or_type": "Federal Bank",
-    "amount_cr": 1.44,
-    "note": "Vehicle loans and term loans secured by fixed deposits; interest 6.20%-8.90%"
+    "amount_cr": 0.84,
+    "note": "Vehicle loans and term loans secured by fixed deposits; interest rates 6.20%-8.90%"
    },
    {
     "lender_or_type": "ARKA FINCAP LTD / Arka Fincap Limited",
     "amount_cr": 46.08,
-    "note": "Secured by hypothecation of current assets, mortgage of immovable properties and development rights for Santacruz and Powai projects, ISRA, DPN, undated cheques; interest 12.00%-13.50%"
+    "note": "Secured by hypothecation of current assets, mortgage of immovable properties and development rights for Santacruz and Powai projects, ISRA, DPN, undated cheques; interest rates 12.00%-13.50%"
    },
    {
     "lender_or_type": "SBM Bank Limited",
     "amount_cr": 25.91,
-    "note": "Secured by hypothecation of current assets/receivables, mortgage of immovable properties and development rights for Vascon Orchids, Vascon Tranquil Heights, Santacruz, Powai projects; interest 12.00%-13.50%"
+    "note": "Secured by hypothecation of current assets/receivables, mortgage of immovable properties and development rights for Vascon Orchids and Vascon Tranquil Heights, and Santacruz/Powai projects; interest rates 12.00%-13.50%"
    },
    {
     "lender_or_type": "State Bank of India",
     "amount_cr": 4.33,
-    "note": "Guaranteed Emergency Credit Line; extension of charge over existing primary and collateral securities; interest 8.95%"
+    "note": "Guaranteed Emergency Credit Line; 2nd charge on existing securities; interest rate 8.95%"
+   },
+   {
+    "lender_or_type": "Bank of Maharashtra",
+    "amount_cr": 0.11,
+    "note": "Vehicle loan; interest rate 10.45%"
+   },
+   {
+    "lender_or_type": "ICICI Bank Mutual Fund Loan",
+    "amount_cr": 13.17,
+    "note": "Secured against investments in Axis Money Market Fund and Aditya Birla Sun Life Savings Fund; interest rate 8.50%"
+   },
+   {
+    "lender_or_type": "Cash Credit from Banks",
+    "amount_cr": 132.21,
+    "note": "Ranging from 9.65%-10.95%; secured by hypothecation of building materials, WIP, finished flats, book debts, equitable mortgage of specified properties, and personal guarantee of Managing Director"
+   },
+   {
+    "lender_or_type": "Borrowings",
+    "amount_cr": 297.9231,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Working capital demand loans / Term loans",
+    "amount_cr": 297.9231,
+    "note": "Total borrowings as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Banks",
+    "amount_cr": null,
+    "note": "Term loans secured against inventories, trade receivables, and fixed deposits"
+   },
+   {
+    "lender_or_type": "Banks",
+    "amount_cr": null,
+    "note": "Term loans obtained against mutual funds"
+   },
+   {
+    "lender_or_type": "Interest-bearing loans and borrowings",
+    "amount_cr": null,
+    "note": "Measured at amortised cost using EIR method"
+   },
+   {
+    "lender_or_type": "Aditya Birla Capital Limited",
+    "amount_cr": 47.91,
+    "note": "Secured by residential units, duplex flat, land parcels in Pune; interest 11.75%"
+   },
+   {
+    "lender_or_type": "Aditya Birla Capital Limited",
+    "amount_cr": 18.69,
+    "note": "Interest 11.75%"
+   },
+   {
+    "lender_or_type": "Aditya Birla Capital Limited",
+    "amount_cr": 8.74,
+    "note": "10 Crore facility; secured by residential units, duplex flat, land parcels; interest 12.00%"
+   },
+   {
+    "lender_or_type": "Aditya Birla Capital Limited",
+    "amount_cr": 5.6,
+    "note": "6.60 Crore facility; interest 12.50%"
+   },
+   {
+    "lender_or_type": "Aditya Birla Finance Limited",
+    "amount_cr": 0.02,
+    "note": "15 Crore facility; interest 12.50%"
+   },
+   {
+    "lender_or_type": "Aditya Birla Capital Limited",
+    "amount_cr": 2.72,
+    "note": "5476 (10C facility; interest 12.00%"
+   },
+   {
+    "lender_or_type": "Aditya Birla Capital Ltd",
+    "amount_cr": 22.43,
+    "note": "30CR facility; secured by land parcels in Kharadi, Pune; interest 11.75%"
+   },
+   {
+    "lender_or_type": "Aditya Birla Housing Finance Limited",
+    "amount_cr": 19.57,
+    "note": "Secured by mortgage on Prakash CHSL redevelopment project, Vascon Goodlife buildings, hypothecation of receivables and escrow account; interest 11.90%"
+   },
+   {
+    "lender_or_type": "Tata Capital Financial Services Limited",
+    "amount_cr": 14.93,
+    "note": "Secured by mortgage on commercial project land at Kharadi, hypothecation of receivables, escrow account; interest 13.25%"
+   },
+   {
+    "lender_or_type": "Tata Capital Limited",
+    "amount_cr": 12.41,
+    "note": "Secured by hypothecation of receivables, mortgage on property at Coimbatore; interest 12.50%"
+   },
+   {
+    "lender_or_type": "Vivriti Capital Limited",
+    "amount_cr": 24.71,
+    "note": "Secured by hypothecation of current assets, mortgage on commercial/residential units in Pune, cash collateral 5%; interest 12.25%"
+   },
+   {
+    "lender_or_type": "Vivriti Capital Limited",
+    "amount_cr": 1.17,
+    "note": "TL 08 (10 Crore); secured by mortgage on commercial/residential units in Pune, cash collateral 10%; interest 11.75%"
+   },
+   {
+    "lender_or_type": "Federal Bank",
+    "amount_cr": 0.28,
+    "note": "Vehicle loan A/c 13487400006213; interest 8.90%"
+   },
+   {
+    "lender_or_type": "Federal Bank",
+    "amount_cr": 0.6,
+    "note": "Vehicle loan A/c 13487400006205; interest 8.90%"
+   },
+   {
+    "lender_or_type": "ARKA FINCAP LTD",
+    "amount_cr": 33.92,
+    "note": "Secured by hypothecation of current assets/receivables for Santacruz and Powai projects, mortgage on Powai project immovable properties, mortgage on Santacruz development rights, ISRA, DPN, undated cheques; interest 13.50%"
+   },
+   {
+    "lender_or_type": "Arka Fincap Limited",
+    "amount_cr": 12.15,
+    "note": "Secured by hypothecation of current assets/receivables for Santacruz and Powai projects, mortgage on Powai project immovable properties, mortgage on Santacruz development rights, ISRA, DPN, undated cheques; interest 12.00%"
+   },
+   {
+    "lender_or_type": "SBM Bank Limited",
+    "amount_cr": 12.35,
+    "note": "Secured by hypothecation of current assets/receivables and mortgage over immovable properties & development rights for Vascon Orchids and Vascon Tranquil Heights; DPN, FD lien, undated cheques; minimum security cover 1.75x; interest 12.00%"
+   },
+   {
+    "lender_or_type": "SBM Bank Limited",
+    "amount_cr": 13.56,
+    "note": "Secured by hypothecation of current assets/receivables for Santacruz and Powai projects, mortgage on Powai project immovable properties, mortgage on Santacruz development rights, ISRA, DPN, undated cheques; interest 13.50%"
+   },
+   {
+    "lender_or_type": "State Bank of India - Guaranteed Emergency Credit Line",
+    "amount_cr": 4.33,
+    "note": "Extension of charge (2nd charge) over existing primary & collateral securities; interest 8.95%"
    },
    {
     "lender_or_type": "Bank of Maharashtra",
@@ -601,154 +812,24 @@
     "note": "Secured against investments in Axis Money Market Fund and Aditya Birla Sun Life Savings Fund; interest 8.50%"
    },
    {
-    "lender_or_type": "Cash Credit from Banks",
-    "amount_cr": 132.21,
-    "note": "Ranging from 9.65%-10.95%; secured by hypothecation of building materials, WIP, finished flats, book debts, equitable mortgage of specified properties, and personal guarantee of Managing Director"
-   },
-   {
-    "lender_or_type": "Borrowings",
-    "amount_cr": 297.92,
-    "note": "As at March 31, 2026"
-   },
-   {
-    "lender_or_type": "Working capital demand loans / Term loans",
-    "amount_cr": 297.92,
-    "note": "Breakdown: Less than 1 year \u20b9132.21 cr, 1-3 years \u20b9136.69 cr, 4-5 years \u20b929.02 cr"
-   },
-   {
-    "lender_or_type": "Banks",
-    "amount_cr": null,
-    "note": "Term loans secured against land & building, plant and equipment, inventories, trade receivables, and fixed deposits"
-   },
-   {
-    "lender_or_type": "Banks",
-    "amount_cr": null,
-    "note": "Term loans obtained against mutual funds"
-   },
-   {
-    "lender_or_type": "Aditya Birla Capital Limited",
-    "amount_cr": 47.91,
-    "note": "Secured by residential units and land at Vascon Goodlife, Pune; 11.75% interest"
-   },
-   {
-    "lender_or_type": "Aditya Birla Capital Limited",
-    "amount_cr": 18.69,
-    "note": "11.75% interest"
-   },
-   {
-    "lender_or_type": "Aditya Birla Capital Limited",
-    "amount_cr": 8.74,
-    "note": "10 Crore facility; 12.00% interest; secured by Vascon Goodlife and Kharadi land"
-   },
-   {
-    "lender_or_type": "Aditya Birla Capital Limited",
-    "amount_cr": 5.6,
-    "note": "6.60 Crore facility; 12.50% interest"
-   },
-   {
-    "lender_or_type": "Aditya Birla Finance Limited",
-    "amount_cr": 0.02,
-    "note": "15 Crore facility; 12.50% interest"
-   },
-   {
-    "lender_or_type": "Aditya Birla Capital Limited",
-    "amount_cr": 2.72,
-    "note": "5476 (10C); 12.00% interest"
-   },
-   {
-    "lender_or_type": "Aditya Birla Capital Ltd",
-    "amount_cr": 22.43,
-    "note": "30CR facility; 11.75% interest; secured by Kharadi land"
-   },
-   {
-    "lender_or_type": "Aditya Birla Housing Finance Limited",
-    "amount_cr": 19.57,
-    "note": "11.90% interest; secured by Prakash CHSL redevelopment and Vascon Goodlife"
-   },
-   {
-    "lender_or_type": "Tata Capital Financial Services Limited",
-    "amount_cr": 14.93,
-    "note": "13.25% interest; secured by commercial project land at Kharadi"
-   },
-   {
-    "lender_or_type": "Tata Capital Limited",
-    "amount_cr": 12.41,
-    "note": "12.50% interest; secured by Tulips Phase-3, Coimbatore"
-   },
-   {
-    "lender_or_type": "Vivriti Capital Limited",
-    "amount_cr": 24.71,
-    "note": "12.25% interest; hypothecation of current assets and mortgage of commercial/residential units at Vadgaon Sheri"
-   },
-   {
-    "lender_or_type": "Vivriti Capital Limited",
-    "amount_cr": 1.17,
-    "note": "TL 08 (10 Crore); 11.75% interest; secured by same assets as above with 10% cash collateral"
-   },
-   {
-    "lender_or_type": "Federal Bank",
-    "amount_cr": 0.28,
-    "note": "Vehicle loan; 8.90% interest"
-   },
-   {
-    "lender_or_type": "Federal Bank",
-    "amount_cr": 0.6,
-    "note": "Vehicle loan; 8.90% interest"
-   },
-   {
-    "lender_or_type": "ARKA FINCAP LTD",
-    "amount_cr": 33.92,
-    "note": "13.50% interest; hypothecation of current assets, mortgage of Powai/Santacruz projects, ISRA, DPN, undated cheques"
-   },
-   {
-    "lender_or_type": "Arka Fincap Limited",
-    "amount_cr": 12.15,
-    "note": "12.00% interest; same security as ARKA FINCAP 33.92 Cr facility"
-   },
-   {
-    "lender_or_type": "SBM Bank Limited",
-    "amount_cr": 12.35,
-    "note": "12.00% interest; hypothecation and mortgage for Vascon Orchids and Vascon Tranquil Heights; 1.75x security cover"
-   },
-   {
-    "lender_or_type": "SBM Bank Limited",
-    "amount_cr": 13.56,
-    "note": "13.50% interest; hypothecation and mortgage for Santacruz/Powai projects, ISRA, DPN, undated cheques"
-   },
-   {
-    "lender_or_type": "State Bank of India",
-    "amount_cr": 4.33,
-    "note": "Guaranteed Emergency Credit Line; 8.95% interest; 2nd charge on existing consortium securities"
-   },
-   {
-    "lender_or_type": "Bank of Maharashtra",
-    "amount_cr": 0.11,
-    "note": "Vehicle loan; 10.45% interest"
-   },
-   {
-    "lender_or_type": "ICICI Bank Mutual Fund Loan",
-    "amount_cr": 13.17,
-    "note": "8.50% interest; secured against Axis Money Market Fund and Aditya Birla Sun Life Savings Fund"
-   },
-   {
     "lender_or_type": "Federal Bank Term Loan - OD 1",
     "amount_cr": 8.14,
-    "note": "6.90% interest; secured against fixed deposits"
+    "note": "Secured against fixed deposits held with Federal Bank; interest 6.90%"
    },
    {
     "lender_or_type": "Federal Bank Term Loan - OD 2",
     "amount_cr": 4.56,
-    "note": "6.20% interest; secured against fixed deposits"
+    "note": "Secured against fixed deposits held with Federal Bank; interest 6.20%"
    },
    {
     "lender_or_type": "Cash Credit from Banks (SBI, Bank of Maharashtra, Karnataka Bank, Federal Bank)",
     "amount_cr": 44.74,
-    "note": "9.65%-10.95% interest; secured by building materials, WIP, finished flats, book debts, equitable mortgage, personal guarantee of Managing Director"
+    "note": "Secured by hypothecation of building materials, WIP, finished flats, book debts, equitable mortgage of specified properties of company and other entities including wholly owned subsidiary, personal guarantee of Managing Director; interest 9.65%-10.95%"
    },
    {
     "lender_or_type": "Bank Overdraft",
     "amount_cr": 7.21,
-    "note": "Current borrowing"
+    "note": "As at March 31, 2026"
    },
    {
     "lender_or_type": "Borrowings (Non-Current)",
@@ -761,25 +842,46 @@
     "note": "Refer Note 13 & 14A"
    },
    {
-    "lender_or_type": "Total Borrowings",
-    "amount_cr": 298.6031,
-    "note": "Refer Note 13 & 14A"
+    "lender_or_type": "Lease Liability (Non-Current)",
+    "amount_cr": 0.7274,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Lease Liability (Current)",
+    "amount_cr": 0.3458,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Working capital demand loans / Term loans (Current)",
+    "amount_cr": 132.2125,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Working capital demand loans / Term loans (1-3 Years)",
+    "amount_cr": 136.6933,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Working capital demand loans / Term loans (4-5 Years)",
+    "amount_cr": 29.0174,
+    "note": ""
    }
   ],
   "auditor": {
    "name": "Sharp & Tannan Associates Chartered Accountants (FRN 109983W)",
    "opinion": "No qualifications, reservations or adverse remarks in Statutory Auditor report for FY ended March 31, 2026",
    "qualifications_or_emphasis": [
-    "Observation regarding CSR expenditure: Company did not incur required CSR expenditure for FY 2025-26, transferred funds to unspent CSR Account for ongoing projects; pending liability of \u20b918.51 lakh from FY 2024-25 fully spent towards ongoing projects as of report dispatch date",
-    "Emphasis of Matter: Note 45 regarding Company's divestment of entire shareholding in Almet Corporation Limited under Share Transfer Agreement dated March 31, 2025. Due to dispute among transferees, agreement kept in abeyance. Matter under review, appropriate action to be taken upon resolution.",
-    "Emphasis of Matter: Note 44 regarding Holding Company's divestment of entire shareholding in Almet Corporation Limited under Share Transfer Agreement dated March 31, 2025. Due to dispute among transferees, agreement kept in abeyance. Matter under review.",
+    "Observation regarding CSR expenditure: Company did not incur required CSR expenditure for FY 2025-26, transferred funds to unspent CSR Account for ongoing projects; pending liability of \u20b918.51 lakh from FY 2024-25 fully spent towards ongoing projects as of report date",
+    "Emphasis of Matter: Note 45 regarding divestment of entire shareholding in Almet Corporation Limited under Share Transfer Agreement dated March 31, 2025; agreement kept in abeyance due to dispute among transferees; matter under review",
+    "Audit trail feature not enabled at database level for SAP and at application level for SAP to log all relevant transactions; audit trail preserved as per statutory requirements except for these exceptions",
+    "Emphasis of Matter: Note 44 regarding Holding Company's divestment of entire shareholding in Almet Corporation Limited under Share Transfer Agreement dated March 31, 2025, and relinquished control. However, due to dispute among transferees, agreement kept in abeyance. Matter under review.",
     "Audit trail feature was not enabled at the application level for Enterprise Resource Planning Software (SAP) to log all relevant transactions recorded in the software.",
     "Audit trail feature was not enabled at the database level for Enterprise Resource Planning Software (SAP) and Human Resource Management System (Ellisys by Ascent Software) to log any direct data changes, used for maintenance of all relevant accounting records by the holding company."
    ],
    "key_audit_matters": [
-    "Revenue Recognition: Ind AS 115 prescribes detailed guidance for various elements of revenue recognition and requires detailed contract assessment as per accounting principles. Significant judgements regarding identification of distinct performance obligations, recognition of revenue over the period, recognition of contract acquisition costs, appropriateness of the basis used for measuring the estimation of the total cost of completion of the projects over a wide range of customers and contracts.",
+    "Revenue Recognition (Ind AS 115): Significant judgements regarding identification of distinct performance obligations, recognition of revenue over period, contract acquisition costs, estimation of total cost of completion",
     "Revenue Recognition: Ind AS 115 prescribes detailed guidance for various elements of revenue recognition and requires detailed contract assessment as per the accounting principles. The revenue accounting standards application involves certain significant judgments regarding the identification of distinct performance obligations, recognition of revenue over the period, recognition and cost estimation as per the requirement of the revenue accounting standard.",
-    "The Group has valued its financial instruments through profit & loss which involves significant judgements and estimates such as cash flows for the period for which the instrument is valid, EBITDA of investee group, fair value of share price of the investee group on meeting certain requirements as per the agreement, etc. The determination of the fair value is based on expected discounted cash flows. The key assumptions take into consideration the probability of meeting each performance target and the discount factor."
+    "The Group has valued its financial instruments through profit & loss which involves significant judgements and estimates such as cash flows for the period for which the instrument is valid, EBITDA of investee group, fair value of share price of the investee group on meeting certain requirements as per the agreement, etc. The determination of the fair value is based on expected discounted cash flows."
    ]
   },
   "governance": {
@@ -787,58 +889,35 @@
     "Mr. Divya Maneklal Shah (DIN: 11707687) appointed as Additional Director (Non-Executive Independent Director) w.e.f. May 15, 2026",
     "Mr. Mukesh Satpal Malhotra, Chairman and Independent Director to complete second term on May 16, 2026",
     "Dr. Santosh Sundararajan (DIN: 00015229), Whole Time Director to retire by rotation at ensuing 41st AGM",
-    "Mr. Mukesh Satpal Malhotra (Non-Executive, Independent Director, Chairman)",
-    "Ms. Tara Subramaniam (Non-Executive, Independent Director)",
-    "Mr. S. Bala Subramanian (Non-Executive, Independent Director)",
-    "Mr. Siddharth Vasudevan Moorthy (Managing Director, Whole Time Director & Group CEO)",
-    "Dr. Santosh Sundararajan (Non-Executive Director)",
-    "Ms. Sowmya Aditya Iyer (Non-Executive Director)",
-    "Re-appointment of Dr. Santosh Sundararajan (DIN: 00015229) as Whole-time Director and Group CEO approved at 40th AGM",
-    "Revision in terms of remuneration of Mr. Siddharth Vasudevan Moorthy (DIN: 02504124), Managing Director approved at 40th AGM",
+    "Mr. Mukesh Satpal Malhotra, Chairman and Independent Director has completed his second term of appointment as an Independent Director w.e.f. May 16, 2026.",
     "Ms. Sarita Rameshlal Ahuja resigned w.e.f 22-05-2024",
     "Ms. Neelam Pipada appointed w.e.f 08-07-2024",
     "Mr. K G Krishnamurthy retired w.e.f 20.09.2024",
-    "Re-appointment of Dr. Santosh Sundararajan (DIN: 00015229) as Director liable to retire by rotation",
-    "Re-appointment of Mr. Sankaramahalingam Balasubramanian (DIN: 06622735) as Non-Executive Independent Director for second term of five years from November 26, 2026 to November 25, 2031",
-    "Appointment of Mr. Divya Maneklal Shah (DIN: 11707687) as Non-Executive Independent Director for first term of five years from May 15, 2026 to May 14, 2031",
-    "Continuation of directorship of Mr. Divya Maneklal Shah on attaining age of 75 years during term",
-    "Re-appointment of Mr. Sankaramahalingam Balasubramanian (DIN: 06622735) as Non-Executive Independent Director for a second and final term of five consecutive years effective from November 26, 2026 to November 25, 2031.",
-    "Appointment of Mr. Divya Maneklal Shah (DIN: 11707687) as Non-Executive Independent Director for a term of 5 years w.e.f. May 15, 2026 and continuation of holding office on attaining the age of 75 years during the said term.",
+    "Dr. Santosh Sundararajan (DIN: 00015229) retires by rotation and offers himself for re-appointment",
+    "Mr. Sankaramahalingam Balasubramanian (DIN: 06622735) re-appointed as Non-Executive Independent Director for second term of five years from November 26, 2026 to November 25, 2031",
+    "Mr. Divya Maneklal Shah (DIN: 11707687) appointed as Non-Executive Independent Director for term of 5 years w.e.f. May 15, 2026, continuation on attaining age 75 years",
+    "Reappointment of Mr. Sankaramahalingam Balasubramanian (DIN: 06622735) as Non-Executive Independent Director for a second and final term of five consecutive years effective from November 26, 2026 to November 25, 2031.",
+    "Appointment of Mr. Divya Maneklal Shah (DIN: 11707687) as Non-Executive Independent Director for a term of 5 years w.e.f. May 15, 2026 and continuation of holding of office on attaining the age of 75 years during the said term.",
     "Re-appointment of Mr. Santosh Sundararajan (DIN: 00015229) as a Director, liable to retire by rotation."
    ],
    "auditor_change": "M/s Sharp and Tannan Associates reappointed as Statutory Auditors for 5 years from conclusion of 39th AGM (2024) till conclusion of 44th AGM (2029)",
+   "promoter_holding_pct": 30.38,
    "top_shareholders": [
-    {
-     "name": "Mr. Siddharth Vasudevan Moorthy",
-     "pct": null
-    },
-    {
-     "name": "Dr. Santosh Sundararajan",
-     "pct": null
-    },
-    {
-     "name": "Ms. Sowmya Aditya Iyer",
-     "pct": null
-    },
-    {
-     "name": "Mr. Mukesh Satpal Malhotra",
-     "pct": null
-    },
     {
      "name": "Promoter and Promoter Group",
      "pct": 30.38
     },
     {
-     "name": "Individuals, HUF & Employees",
-     "pct": 52.06
+     "name": "Key Managerial Personnel",
+     "pct": 6.63
     },
     {
      "name": "Body Corporates",
      "pct": 9.38
     },
     {
-     "name": "Key Managerial Personnel",
-     "pct": 6.63
+     "name": "Individuals, HUF & Employees",
+     "pct": 52.06
     },
     {
      "name": "Vasudevan Family Trust",
@@ -855,9 +934,12 @@
     {
      "name": "Vatsalya Enterprises Private Limited",
      "pct": 4.14
+    },
+    {
+     "name": "Santosh sundararajan",
+     "pct": 5.63
     }
-   ],
-   "promoter_holding_pct": 30.38
+   ]
   },
   "people": {
    "employees": 751,
@@ -911,8 +993,16 @@
      "role": "Company Secretary and Compliance Officer"
     },
     {
-     "name": "Mr. Siddharth Vasudevan Moorthy",
-     "role": "Managing Director, Whole Time Director & Group CEO"
+     "name": "Santosh Sundararajan",
+     "role": "Whole Time Director and Group CEO"
+    },
+    {
+     "name": "Somnath Biswas",
+     "role": "CFO"
+    },
+    {
+     "name": "Neelam Pipada",
+     "role": "CS"
     },
     {
      "name": "Dr. Santosh Sundararajan",
@@ -920,14 +1010,34 @@
     },
     {
      "name": "Ms. Neelam Pipada",
-     "role": "Company Secretary, Compliance Officer"
+     "role": "Company Secretary and Compliance Officer"
     },
     {
-     "name": "Mr. Raveesh Rao",
-     "role": "Chief Executive Officer - Real Estate (designated as Senior Management Personnel as of date of signing report)"
+     "name": "Santosh Sundararajan",
+     "role": "Whole Time Director and Group Chief Executive Officer"
     },
     {
-     "name": "Ms. Neelam Piyush Pipada",
+     "name": "Raveesh Rao",
+     "role": "Chief Executive Officer- Real Estate (Senior Management Personnel as of date of signing report)"
+    },
+    {
+     "name": "Neelam Piyush Pipada",
+     "role": "Company Secretary & Compliance Officer"
+    },
+    {
+     "name": "Siddharth Vasudevan",
+     "role": "Managing Director (DIN-02504124)"
+    },
+    {
+     "name": "Mukesh Malhotra",
+     "role": "Director (DIN-00129504)"
+    },
+    {
+     "name": "Dr. Santosh Sundararajan",
+     "role": "Whole Time Director & Group CEO (DIN-00015229)"
+    },
+    {
+     "name": "Neelam Pipada",
      "role": "Company Secretary & Compliance Officer"
     },
     {
@@ -941,10 +1051,6 @@
     {
      "name": "Dr. Santosh Sundararajan",
      "role": "Whole Time Director & Group CEO"
-    },
-    {
-     "name": "Neelam Pipada",
-     "role": "Company Secretary & Compliance Officer"
     },
     {
      "name": "Mr. R. Vasudevan",
@@ -972,19 +1078,23 @@
     },
     {
      "name": "Mr. R. Vasudevan",
-     "role": "Chairman/Key Management Personnel"
+     "role": "Key Management Personnel"
     },
     {
-     "name": "Mr. Siddharth Vasudevan",
-     "role": "Managing Director"
+     "name": "Ms. Sowmya Aditya Iyer",
+     "role": "Key Management Personnel"
+    },
+    {
+     "name": "Mr. Santosh Sundararajan",
+     "role": "Whole Time Director & Group CEO"
     },
     {
      "name": "Mr. Mukesh Malhotra",
      "role": "Director"
     },
     {
-     "name": "Ms. Sowmya Aditya Iyer",
-     "role": "Key Management Personnel"
+     "name": "Mr. Siddharth Vasudevan",
+     "role": "Managing Director"
     },
     {
      "name": "Ms. Neelam Pipada",
@@ -1005,74 +1115,70 @@
     {
      "name": "Mr. Divya Maneklal Shah",
      "role": "Non-Executive Independent Director"
-    },
-    {
-     "name": "Neelam Piyush Pipada",
-     "role": "Company Secretary & Compliance Officer"
     }
    ]
   },
   "other_notable": [
-   "40 years of experience (founded 1986)",
-   "45 million sq. ft. of projects delivered",
-   "225+ projects delivered",
-   "30+ presence across India",
+   "40 years of experience (Founded in 1986)",
+   "45 million Sq. ft. of projects delivered",
+   "225+ Projects delivered",
+   "30+ Presence across India",
    "8 Real estate Projects, 3 in Mumbai worth GDV of \u20b9925 crore",
    "Currently executing approximately 3.7 million sq. ft. annually with 90% capacity utilisation",
    "Dedicated team of 500+ engineering and project professionals",
-   "Real Estate New Sales Booking in FY26: 96,735 sq. ft. worth \u20b9113 Cr, Total Collection \u20b9119 Cr",
-   "Ongoing Real Estate Projects: Tulip Phase III (Coimbatore), Tower of Ascend Kharadi (Pune), GoodLife Talegaon (Pune), Orchids Santacruz (Mumbai) - Total Saleable Area 0.78 msft, Vascon Share 0.65 msft, Expected Sales Value \u20b9600 Cr, Sold \u20b9331 Cr",
-   "Pipeline Real Estate Projects: Powai Mumbai, Prakash Housing Society Redevelopment, Tower of Future Baner-Pashan Pune, 4 Acre HDH Ajanta - Total Saleable Area 1.94 msft, Vascon Share 0.82 msft, Expected Sales Value \u20b91,110 Cr",
-   "CSR focus on Healthcare, Education, Sports Development",
-   "Healthcare: Donated ventilator and syringe pump to Kokan Mitra Mandal Medical Trust; conducted health check-up camps, immunisation drives, awareness programmes for 563 individuals",
-   "Sports Development: Support for promising young sporting talent with professional coaching, training, developmental opportunities",
+   "Asset-light growth approach supported by strategic partnerships",
+   "Partnership with Adani Infra (India) Limited for urban infrastructure and redevelopment segment",
+   "Ongoing projects: Pune MDRA \u2013 Residential Quarters, Vedanta (Barmer), Government Medical College Kanker, Medical Colleges at Suphal Bihar, Mumbai Police Housing, JILA Karagar Amethi, Hospital Building at Moshi Pimpri Chinchwad, Medical College Sindhudurg, Pune Police Staff Quarters, Medical College and Upgradation of District Hospital at Koderma, Mumbai Metro High-rise Building, Capgemini IT Park",
+   "Successfully launched real estate projects: Tulip Phase III (92% sold), Goodlife \u2013 Value Home (82% sold), Tower of Ascend Kharadi (70% sold), Orchids (26% sold)",
+   "Current real estate projects under development: Tulip Phase III Coimbatore, Tower of Ascend Kharadi Pune, GoodLife Talegaon, Orchids Santacruz Mumbai",
+   "Real estate pipeline launches: Powai Mumbai JV, Prakash Housing Society Redevelopment, Tower of Future Baner-Pashan Pune, 4 Acre HDH Ajanta JV",
+   "CSR initiatives in Healthcare (donated ventilator and syringe pump, health check-up camps for 563 individuals), Education, Sports Development",
+   "Authorised Capital: \u20b92,69,13,00,000 divided into 26,41,30,000 Equity Shares of \u20b910/- each and 50,00,000 Preference Shares",
+   "No dividend recommended for FY2026",
    "Listed on BSE (533156) and NSE (VASCONEQ)",
-   "CIN: L70100PN1986PLC175750",
    "Registered Office: Vascon Weikfield Chambers, Behind Hotel Novotel, Opposite Hyatt Hotel, Pune Nagar Road, Pune-411014",
-   "41st AGM scheduled on Friday, 07th August 2026 at 11:30 A.M. at MonarQ Royal Orchid Golden Suites, Golden Nest, Opp. Cerebrum IT Park, Kalyani Nagar Pune-411014",
-   "Credit Rating: CRISIL A- (Stable) for Long Term, CRISIL A2+ for Short Term - unchanged during year",
+   "Credit Rating: CRISIL A- (Stable) for Long Term, CRISIL A2+ for Short Term",
    "Share Capital: \u20b9231,69,71,110 (23,16,97,111 equity shares of \u20b910 each) as on March 31, 2026",
    "54,10,000 equity shares allotted to employees under ESOS 2020 during FY 2025-26",
    "Divested entire stake in Ascent Hotels Private Limited during FY 2025-26",
-   "Awards: ISDA Infracon National Awards 2025 (Best Practices in Health, Safety, Environment), Maharashtra State Best Employer Brand Awards 2025, CWAB Award 2025 (Fastest Growing Construction Company), Real Estate Icon of Pune Awards, Builders' Association of India Awards, 17th CIDC Vishwakarma Awards 2026 (3 awards), World Happiness Congress Awards (Happy Companies to Work For)",
-   "CSR: Works with Vascon Moorthy Foundation; unspent CSR amount transferred to unspent CSR Account for ongoing projects",
-   "No public deposits accepted/renewed during year",
-   "Internal Financial Controls: Adequate and operating effectively",
-   "Secretarial Audit Report: No qualification, reservation, adverse remark or disclaimer",
-   "Cost Auditor: Mrs. Varsha S. Limaye appointed for FY 2026-27 at \u20b92.5 lakh plus taxes",
-   "Vigil Mechanism/Whistle Blower Policy in place",
-   "Green building certifications: Multiple projects with GRIHA/IGBC ratings",
-   "Independent Directors confirmation: All Independent Directors confirmed they meet criteria for Independence under Regulation 16(1)(b) of Listing Regulations and Section 149 of the Act; names included in IICA databank; passed/exempted from online proficiency self-assessment test. None hold office as Independent Director in more than seven listed companies.",
-   "Board confirmation: In the opinion of the Board, Independent Directors fulfil conditions specified in Listing Regulations and are independent of the Management.",
-   "Separate meeting of Independent Directors held on 9th February 2026 without attendance of Non-Independent Directors and Management to review performance of Chairman, Non-Independent Directors, Committees and Board as a whole; quality, content and timeliness of flow of information from Management to Board and Committees.",
-   "Familiarisation Programme for Independent Directors: Company familiarises Independent Directors on roles, rights, responsibilities, nature of industry, business model; provided with documents/brochures/reports/internal policies; periodic presentations at Board and Committee meetings on business and performance updates. Details available on website: https://www.vascon.com/investors/services",
-   "Succession Planning: Company places significant emphasis on continuous growth of workforce; committed to developing internal talent and capable leaders; assesses current employees, identifies high-potential individuals, provides training, mentorship, development opportunities; Nomination & Remuneration Committee discusses training and succession plan.",
-   "Core Skills/Expertise/Competencies of Board: Industry Knowledge, Construction of Civil Structures and Modular Structures, Managing of Manpower and other resources, Understanding market dynamics of Core Business, Leadership & Strategic Planning, Financial, Regulatory/Legal & Risk Management, Financial Restructuring and Turn around, Corporate Governance.",
-   "Audit Committee composition (as on 31st March 2026): Mr. Mukesh Satpal Malhotra (Chairman), Ms. Tara Subramaniam, Mr. S. Balasubramanian, Mr. Siddharth Vasudevan Moorthy. Met 4 times during FY 2025-26 (14th May 2025, 4th August 2025, 10th November 2025, 9th February 2026). Max gap between meetings not more than 120 days. Statutory Auditors permanent invitees; CEO and CFO permanent invitees; Internal Auditors & Cost Auditors attend as considered necessary.",
-   "Nomination and Remuneration Committee composition (as on 31st March 2026): Ms. Tara Subramaniam (Chairman), Mr. Mukesh Malhotra, Ms. Sowmya Iyer. Met once on 4th August 2025.",
-   "Stakeholders Relationship Committee composition (as on 31st March 2026): Mr. Mukesh Satpal Malhotra (Chairman), Mr. Siddharth Vasudevan Moorthy, Ms. Tara Subramaniam. Met once on 14th May 2025. Ms. Neelam Pipada, Company Secretary, designated as Compliance Officer. Email: compliance.officer@vascon.com. No complaints received/resolved/pending during FY 2025-26.",
-   "Corporate Social Responsibility Committee composition (as on 31st March 2026): Mr. Siddharth Vasudevan Moorthy (Chairperson), Mr. Mukesh Satpal Malhotra, Ms. Sowmya Aditya Iyer. Met twice (14th May 2025, 31st March 2026). Confirms to requirements of Section 135 of the Act.",
-   "Vigil Mechanism and Whistle-Blower Policy: Formal mechanism for Directors and employees to make protected disclosures regarding unethical behaviours, actual or suspected fraud or violation of Code of Conduct. Access to Chairman of Audit Committee in exceptional cases. No Director/employee denied access. Policy available on website: https://www.vascon.com/investors/services",
-   "Policy on Materiality of Related Party Transactions and on dealing with Related Party Transactions available on website: https://www.vascon.com/investors/services",
-   "Prevention of Sexual Harassment (POSH) Policy: Zero Tolerance Policy; Internal Complaints Committee (ICC) constituted; Multiple Reporting Channels; Confidential and Impartial Investigation; Protection Against Retaliation; Awareness sessions given. No complaints received during the year.",
-   "No-Disqualification Certificate from Mr. Amit Jaste of M/s Amit Jaste & Associates, Practicing Company Secretaries, confirming none of the Directors debarred or disqualified by SEBI, MCA or any Statutory Authority.",
-   "Reporting of Internal Auditor: Company appointed Internal Auditors under Section 138 of the Act who report to Audit Committee. Quarterly internal audit reports submitted to Audit Committee.",
+   "Awards: ISDA Infracon National Awards 2025 (Best Practices in Health, Safety & Environment), Maharashtra State Best Employer Brand Awards 2025, CWAB Award 2025 (Fastest Growing Construction Company), Real Estate Icon of Pune Awards, Builders' Association of India Awards, 17th CIDC Vishwakarma Awards 2026 (3 awards), World Happiness Congress Awards (Happy Companies to Work For)",
+   "CSR activities through Vascon Moorthy Foundation focusing on healthcare, child education",
+   "Whistle Blower/Vigil Mechanism policy in place",
+   "Internal Financial Controls adequate and operating effectively",
+   "Secretarial Audit Report for FY 2026 has no qualification, reservation, adverse remark or disclaimer",
+   "Cost Auditor: Mrs. Varsha S. Limaye appointed for FY 2026-27 at \u20b92.50 lakh plus taxes",
+   "No frauds reported by Statutory or Secretarial Auditors under Section 143(12)",
+   "No public deposits accepted under Section 73 of Companies Act, 2013",
+   "No shares issued with differential rights, sweat equity, or buyback during the year",
+   "Software for maintaining books of account with audit trail feature",
+   "CSR obligation for FY 2025-26: Rs 202.82 lakh; unspent amount transferred to Unspent CSR Account on 30.04.2026.",
+   "Board met 5 times during FY 2025-26: 14th May 2025, 04th August 2025, 10th November 2025, 23rd January 2026, 09th February 2026.",
+   "Maximum gap between Board meetings not more than 120 days.",
+   "Company has 6 Directors as on March 31, 2026: 3 Independent Directors (including 1 Woman Independent Director), 1 Non-Executive Woman Director, 2 Executive Directors.",
+   "Non-Executive Chairman is not a promoter and not related to any promoter or person occupying management positions at Board level or one level below.",
+   "Managing Director and Whole Time Director do not serve in any other listed company.",
+   "Secretarial Audit conducted by Amit Jaste & Associates, Practising Company Secretaries.",
+   "Company complies with Secretarial Standards SS-1 and SS-2.",
+   "No Foreign Exchange Earnings and Outgo reported during the year.",
+   "No technology absorption or import/export business.",
+   "Financial statements prepared under Ind AS, historical cost convention, accrual basis, certain financial instruments at fair value.",
+   "Audit Committee met 4 times during FY 2025-26 on 14th May 2025, 4th August 2025, 10th November 2025, and 9th February 2026.",
+   "Nomination and Remuneration Committee met once on 4th August 2025.",
+   "Stakeholders Relationship Committee met once on 14th May 2025.",
+   "Corporate Social Responsibility Committee met twice on 14th May 2025 and 31st March 2026.",
+   "Separate meeting of Independent Directors held on 9th February 2026.",
+   "No complaints received from shareholders during FY 2025-26.",
+   "No materially significant related party transactions with potential conflict of interest.",
+   "Vigil Mechanism and Whistle-blower Policy in place with access to Chairman of Audit Committee.",
+   "POSH Policy aligned with Sexual Harassment of Women at Workplace Act, 2013; Internal Complaints Committee constituted.",
+   "No loans and advances given to firms/companies in which directors are interested during the year.",
    "41st AGM scheduled for Friday, August 07, 2026 at 11:30 A.M. at Monarq Hall, Royal Orchid Golden Suites, Golden Nest, Opp. Cerebrum IT Park, Kalyani Nagar, Pune-411014.",
-   "Previous AGMs: 38th AGM on 26th September 2023 at Royal Orchid Golden Suites, Golden Nest, Opp. Cerebrum IT Park, Kalyani Nagar, Pune.",
-   "No dividend proposed for FY 2025-26",
-   "100% of equity share capital held in dematerialised form as on 31st March 2026",
-   "Credit Rating: Long-term bank facilities CRISIL A-; Stable, Short-term bank facilities CRISIL A2+",
-   "Listed on NSE and BSE",
-   "Registrar and Share Transfer Agent: Kfin Technologies Limited",
-   "ISIN: INE893I01013",
-   "Certificate of Non-Disqualification of Directors confirms none of the directors debarred or disqualified as on 31st March 2026",
-   "Annual Secretarial Compliance Report obtained from M/s. Amit Jaste & Associates confirming compliance with applicable regulations",
-   "Company has in-house compliance portal for monitoring regulatory compliance",
-   "Code of Conduct for Directors and Senior Management adopted and affirmed for FY 2025-26",
-   "Zero Tolerance Policy under Sexual Harassment of Women at Workplace Act, 2013",
-   "No Postal Ballot resolutions passed during the year; No EGM held",
-   "Unclaimed dividend/shares transferred to IEPF Authority as per statutory requirements",
-   "SEBI Complaints Redress System (SCORES) and Online Dispute Resolution Portal (ODR) registered"
+   "No Dividend is proposed during the year under review.",
+   "As on 31st March, 2026, 100% of Equity Share Capital of the Company was held in the dematerialised form with NSDL and CDSL.",
+   "The Company has paid annual listing fees for the Financial Year 2025-26 to the Stock Exchanges.",
+   "The Annual Custody/Issuer fee for the financial year 2025-26 has been paid by the Company within due date.",
+   "The Company has registered itself on the ODR Portal (Online Dispute Resolution) pursuant to SEBI Circular dated 31st July, 2023.",
+   "The Company has developed an in-house compliance portal to monitor regulatory compliance performance, remediation plans for non-conformities, and maintain updated list of applicable laws and compliance checklists."
   ],
   "subsidiaries": [
    {
@@ -1091,9 +1197,29 @@
     "business": "Wholly owned subsidiary (acquired 100% stake w.e.f. 31st March 2026)"
    },
    {
+    "name": "Marvel Housing Private Limited",
+    "holding_pct": 100,
+    "business": ""
+   },
+   {
+    "name": "Vascon Value Homes Private Limited",
+    "holding_pct": 100,
+    "business": ""
+   },
+   {
+    "name": "Kanchi Properties Private Limited",
+    "holding_pct": 100,
+    "business": ""
+   },
+   {
     "name": "Almet Corporation Limited",
     "holding_pct": null,
     "business": "Divested entire shareholding under Share Transfer Agreement dated March 31, 2025; agreement kept in abeyance due to dispute among transferees"
+   },
+   {
+    "name": "Subsidiary",
+    "holding_pct": null,
+    "business": "Investment of Rs 1.02 lakhs made during the year; balance outstanding Rs 1.02 lakhs as at balance sheet date"
    },
    {
     "name": "Marvel Housing Private Limited",
@@ -1156,16 +1282,6 @@
     "business": ""
    },
    {
-    "name": "GMP Technical Solution Pvt Ltd",
-    "holding_pct": null,
-    "business": ""
-   },
-   {
-    "name": "Stresstech Engineers Private Limited",
-    "holding_pct": null,
-    "business": ""
-   },
-   {
     "name": "Conamore Resorts Pvt Ltd",
     "holding_pct": null,
     "business": ""
@@ -1177,21 +1293,6 @@
    },
    {
     "name": "Rose Landmark LLP",
-    "holding_pct": null,
-    "business": ""
-   },
-   {
-    "name": "Bellflower Premises Private Limited",
-    "holding_pct": null,
-    "business": ""
-   },
-   {
-    "name": "Cherry Construction Private Limited",
-    "holding_pct": null,
-    "business": ""
-   },
-   {
-    "name": "Syringa Engineers Private Limited",
     "holding_pct": null,
     "business": ""
    },
@@ -1236,24 +1337,29 @@
     "business": ""
    },
    {
+    "name": "Marathawada Realtors Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary"
+   },
+   {
     "name": "Almet Corporation Limited",
     "holding_pct": null,
-    "business": "Wholly-owned subsidiary (divestment in process, matter subjudice)"
+    "business": "Subsidiary (divested, control relinquished)"
    },
    {
-    "name": "Marathwada Realtors Private Limited",
+    "name": "GMP Technical Solution Pvt Ltd",
     "holding_pct": null,
-    "business": "Wholly-owned subsidiary (divested)"
-   },
-   {
-    "name": "GMP Technical Solutions Private Limited",
-    "holding_pct": null,
-    "business": "Material subsidiary (sold on October 10, 2024)"
+    "business": "Subsidiary (sold, 85% stake)"
    },
    {
     "name": "Kanchi Properties Private Limited",
     "holding_pct": 100,
-    "business": "Wholly owned subsidiary acquired on March 31, 2026"
+    "business": "Wholly owned subsidiary (acquired March 31, 2026)"
+   },
+   {
+    "name": "Flora Facilities Private Limited",
+    "holding_pct": null,
+    "business": "Enterprise where KMP & Relatives of KMP significant influence"
    },
    {
     "name": "Vascon Value Homes",
@@ -1261,49 +1367,9 @@
     "business": ""
    },
    {
-    "name": "Marvel Housing Private Limited",
-    "holding_pct": 100,
-    "business": ""
-   },
-   {
-    "name": "Vascon Value Homes Private Limited",
-    "holding_pct": 100,
-    "business": ""
-   },
-   {
-    "name": "Kanchi Properties Private Limited",
-    "holding_pct": 100,
-    "business": ""
-   },
-   {
-    "name": "DCS Conventions and Hospitality Private Limited",
-    "holding_pct": null,
-    "business": "Hospitality and conventions"
-   },
-   {
     "name": "Vascon Engineers Ltd Wll (Qatar)",
     "holding_pct": null,
-    "business": "Engineering and construction in Qatar"
-   },
-   {
-    "name": "Phoenix Venture",
-    "holding_pct": null,
-    "business": "Joint venture for real estate development"
-   },
-   {
-    "name": "Ajanta Enterprises",
-    "holding_pct": null,
-    "business": "Joint venture for real estate development"
-   },
-   {
-    "name": "Vascon Developers LLP",
-    "holding_pct": null,
-    "business": "Real estate development"
-   },
-   {
-    "name": "VASCON Saga Construction LLP",
-    "holding_pct": null,
-    "business": "Construction joint venture"
+    "business": "Joint venture"
    },
    {
     "name": "DCS Conventions and Hospitality Private Limited",
@@ -1323,17 +1389,22 @@
    {
     "name": "Kanchi Properties Private Limited",
     "holding_pct": 100,
-    "business": "Wholly owned subsidiary acquired March 31, 2026; pre-acquisition reserves Rs 33.45 lakh recognised as Capital Reserve"
+    "business": "Real Estate"
+   },
+   {
+    "name": "Vascon Value Homes Private Limited",
+    "holding_pct": null,
+    "business": "Real Estate"
+   },
+   {
+    "name": "Marvel Housing Private Limited",
+    "holding_pct": null,
+    "business": "Real Estate"
    },
    {
     "name": "Vascon Saga Construction LLP",
     "holding_pct": 76,
-    "business": "EPC, Bengaluru"
-   },
-   {
-    "name": "Vascon Qatar WLL",
-    "holding_pct": 49,
-    "business": "EPC, Qatar"
+    "business": "EPC"
    },
    {
     "name": "Vascon Engineers Limited",
@@ -1409,7 +1480,7 @@
    },
    {
     "party": "Promoters, group Companies and its subsidiaries",
-    "nature": "Material related party transactions entered into based on considerations of various business exigencies, such as synergy in operations, sectoral specifications and Company's long-term strategy for sectoral investments, profitability, legal requirements, liquidity and capital resources. All contracts/arrangements/transactions entered by the Company during the year under review with related parties were in its ordinary course of business and on an arm's length basis. Certain transactions which were repetitive in nature were approved through omnibus route by the Audit Committee.",
+    "nature": "Material related party transactions in ordinary course of business and on arm's length basis",
     "amount_cr": null
    },
    {
@@ -1418,14 +1489,29 @@
     "amount_cr": 19.01
    },
    {
-    "party": "Related parties/Designated Partner",
-    "nature": "Loans (Current Capital A/c)",
+    "party": "Related parties/Designated Partner Current Capital A/c",
+    "nature": "Loans (Non-current)",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Related parties/Designated Partner Current Capital A/c",
+    "nature": "Loans (Current)",
     "amount_cr": 72.65
    },
    {
     "party": "Related parties",
-    "nature": "Loans to related parties (Non-current)",
-    "amount_cr": 0.01
+    "nature": "Project Advances (Non-current)",
+    "amount_cr": 153.24
+   },
+   {
+    "party": "Related parties",
+    "nature": "Project Advances (Current)",
+    "amount_cr": 68.35
+   },
+   {
+    "party": "JV Partner",
+    "nature": "Other Recoverable",
+    "amount_cr": 6.37
    },
    {
     "party": "Marvel Housing Private Limited",
@@ -1468,44 +1554,14 @@
     "amount_cr": 0.02
    },
    {
-    "party": "Bellflower Infradevelopment LLP",
-    "nature": "Purchase of Goods / Work/Rent",
-    "amount_cr": 7.5
-   },
-   {
-    "party": "Deep Advisory Services",
-    "nature": "Purchase of Goods / Work/Rent",
-    "amount_cr": 3.63
-   },
-   {
-    "party": "Sira Assets LLP",
-    "nature": "Purchase of Goods / Work/Rent",
-    "amount_cr": 7.41
-   },
-   {
-    "party": "Yucca Reality LLP",
-    "nature": "Purchase of Goods / Work/Rent",
-    "amount_cr": 0.0
-   },
-   {
-    "party": "Vastech Consultants Private Limited",
-    "nature": "Purchase of Goods / Work/Rent",
-    "amount_cr": 0.57
-   },
-   {
-    "party": "Vastech Consultants & Engineers LLP",
-    "nature": "Purchase of Goods / Work/Rent",
-    "amount_cr": 5.11
-   },
-   {
     "party": "Stresstech Engineers Private Limited",
     "nature": "Sales and work",
-    "amount_cr": 25.29
+    "amount_cr": 17.1
    },
    {
     "party": "Cherry Constructions Private Limited",
     "nature": "Sales and work",
-    "amount_cr": 10.77
+    "amount_cr": 1.29
    },
    {
     "party": "Kanchi Properties Pvt Ltd",
@@ -1515,22 +1571,27 @@
    {
     "party": "Rose Premsies P Ltd",
     "nature": "Sales and work",
-    "amount_cr": 0.04
+    "amount_cr": 0.01
    },
    {
     "party": "Yucca Promoters LLP",
     "nature": "Sales and work",
-    "amount_cr": 19.92
+    "amount_cr": 13.84
    },
    {
     "party": "Sira Assets LLP",
     "nature": "Sales and work",
-    "amount_cr": 3.36
+    "amount_cr": 0.0
+   },
+   {
+    "party": "GMP Technical Solutions Private Limited",
+    "nature": "Interest Income/commission Received",
+    "amount_cr": 0.11
    },
    {
     "party": "Ajanta Enterprises",
     "nature": "Interest Income/commission Received",
-    "amount_cr": 1.32
+    "amount_cr": 0.67
    },
    {
     "party": "Conamore Resorts Pvt Ltd",
@@ -1545,127 +1606,277 @@
    {
     "party": "Flora Facilities Private Limited",
     "nature": "Interest Expense /commission Paid",
-    "amount_cr": 0.94
+    "amount_cr": 0.19
    },
    {
     "party": "Hamcon Engineers Pvt Limited",
     "nature": "Interest Expense /commission Paid",
-    "amount_cr": 0.18
+    "amount_cr": 0.1
    },
    {
     "party": "Sira Assets LLP",
     "nature": "Interest Expense /commission Paid",
-    "amount_cr": 1.79
+    "amount_cr": 0.94
    },
    {
     "party": "Dr Santosh Sundararajan",
-    "nature": "Receiving of Services (KMP remuneration)",
-    "amount_cr": 6.98
+    "nature": "Receiving of Services - Short term benefits",
+    "amount_cr": 2.92
+   },
+   {
+    "party": "Dr Santosh Sundararajan",
+    "nature": "Receiving of Services - Post Employment benefits",
+    "amount_cr": 0.19
+   },
+   {
+    "party": "Dr Santosh Sundararajan",
+    "nature": "Receiving of Services - Share based payments",
+    "amount_cr": 3.87
    },
    {
     "party": "Mr. Somnath Biswas",
-    "nature": "Receiving of Services (KMP remuneration)",
-    "amount_cr": 2.2
+    "nature": "Receiving of Services - Short term benefits",
+    "amount_cr": 0.9
+   },
+   {
+    "party": "Mr. Somnath Biswas",
+    "nature": "Receiving of Services - Post Employment benefits",
+    "amount_cr": 0.11
+   },
+   {
+    "party": "Mr. Somnath Biswas",
+    "nature": "Receiving of Services - Share based payments",
+    "amount_cr": 1.19
    },
    {
     "party": "Mr. Siddharth Vasudevan",
-    "nature": "Receiving of Services (KMP remuneration)",
-    "amount_cr": 7.66
+    "nature": "Receiving of Services - Short term benefits",
+    "amount_cr": 5.28
+   },
+   {
+    "party": "Mr. Siddharth Vasudevan",
+    "nature": "Receiving of Services - Post Employment benefits",
+    "amount_cr": 0.2
    },
    {
     "party": "Ms. Sarita Rameshlal Ahuja",
-    "nature": "Receiving of Services (KMP remuneration)",
+    "nature": "Receiving of Services - Short term benefits",
     "amount_cr": 0.02
    },
    {
-    "party": "Ms. Neelam Pipada",
-    "nature": "Receiving of Services (KMP remuneration)",
+    "party": "Ms. Sarita Rameshlal Ahuja",
+    "nature": "Receiving of Services - Post Employment benefits",
     "amount_cr": 0.0
+   },
+   {
+    "party": "Ms. Neelam Pipada",
+    "nature": "Receiving of Services",
+    "amount_cr": null
    },
    {
     "party": "Phoenix Ventures",
     "nature": "Joint Venture",
-    "amount_cr": 1.3
+    "amount_cr": null
    },
    {
     "party": "Vascon Developers LLP",
     "nature": "Joint Venture",
-    "amount_cr": 18.96
+    "amount_cr": null
    },
    {
     "party": "Ajanta Enterprises",
     "nature": "Joint Venture",
-    "amount_cr": 1.65
+    "amount_cr": null
    },
    {
-    "party": "Flora Facilities Private Limited",
-    "nature": "Enterprise where KMP & Relatives of KMP significant influence",
-    "amount_cr": 8.6
-   },
-   {
-    "party": "Kanchi Properties Pvt Ltd",
-    "nature": "Enterprise where KMP & Relatives of KMP significant influence",
-    "amount_cr": 8.6
+    "party": "Mumbai Estate Private Limited",
+    "nature": "Joint Venture",
+    "amount_cr": null
    },
    {
     "party": "Sita Laxmi Mills Limited",
     "nature": "Associate",
-    "amount_cr": 1.5
+    "amount_cr": null
+   },
+   {
+    "party": "Flora Facilities Private Limited",
+    "nature": "Enterprise where KMP & Relatives of KMP significant influence",
+    "amount_cr": null
    },
    {
     "party": "Conamore Resorts Pvt Ltd",
     "nature": "Enterprise where KMP & Relatives of KMP significant influence",
-    "amount_cr": 6.68
+    "amount_cr": null
+   },
+   {
+    "party": "Kanchi Properties Pvt Ltd",
+    "nature": "Enterprise where KMP & Relatives of KMP significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Daffodil Projects Pvt Ltd",
+    "nature": "Enterprise where KMP & Relatives of KMP significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Yucca Promoters LLP",
+    "nature": "Enterprise where KMP & Relatives of KMP significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Mrs. Lalitha Vasudevan",
+    "nature": "Enterprise where KMP & Relatives of KMP significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Rose Premsies Pvt Ltd",
+    "nature": "Enterprise where KMP & Relatives of KMP significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Sira Assets LLP",
+    "nature": "Enterprise where KMP & Relatives of KMP significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Cherry Constructions Private Limited",
+    "nature": "Enterprise where KMP & Relatives of KMP significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "One Stop Shop India Pvt Ltd",
+    "nature": "Enterprise where KMP & Relatives of KMP significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Venus Ventures",
+    "nature": "Enterprise where KMP & Relatives of KMP significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Mr. R. Vasudevan",
+    "nature": "Key Management Personnel",
+    "amount_cr": null
+   },
+   {
+    "party": "Ms. Sowmya Aditya Iyer",
+    "nature": "Key Management Personnel",
+    "amount_cr": null
+   },
+   {
+    "party": "Mr. Santosh Sundararajan",
+    "nature": "Key Management Personnel",
+    "amount_cr": null
+   },
+   {
+    "party": "Mr. Mukesh Malhotra",
+    "nature": "Key Management Personnel",
+    "amount_cr": null
+   },
+   {
+    "party": "Mr. Somnath Biswas",
+    "nature": "Key Management Personnel",
+    "amount_cr": null
+   },
+   {
+    "party": "Mr. Siddharth Vasudevan",
+    "nature": "Key Management Personnel",
+    "amount_cr": null
+   },
+   {
+    "party": "Deep Advisory Services",
+    "nature": "Enterprise where KMP & Relatives of KMP significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Stresstech Engineers Private Limited",
+    "nature": "Enterprise where KMP & Relatives of KMP significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Vastech Consultants & Engineers LLP",
+    "nature": "Enterprise where KMP & Relatives of KMP significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Vastech Consultants Private Limited",
+    "nature": "Enterprise where KMP & Relatives of KMP significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Yucca Reality LLP",
+    "nature": "Enterprise where KMP & Relatives of KMP significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Rose Landmark LLP",
+    "nature": "Enterprise where KMP & Relatives of KMP significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "RAMYA SIDDHARTH MOORTHY",
+    "nature": "Enterprise where KMP & Relatives of KMP significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Space Centric Marketing & Construction Consultancy Pvt Ltd",
+    "nature": "Enterprise where KMP & Relatives of KMP significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Vasudevan Ramamoorthy HUF",
+    "nature": "Enterprise where KMP & Relatives of KMP significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Suburban Homes LLP",
+    "nature": "Enterprise where KMP & Relatives of KMP significant influence",
+    "amount_cr": null
+   },
+   {
+    "party": "Hamcon Engineers Pvt Limited",
+    "nature": "Enterprise where KMP & Relatives of KMP significant influence",
+    "amount_cr": null
    },
    {
     "party": "DCS Conventions and Hospitality Private Limited",
-    "nature": "Associate - Investment in equity shares",
+    "nature": "Associate",
     "amount_cr": 0.0005
    },
    {
     "party": "Vascon Engineers Ltd Wll (Qatar)",
-    "nature": "Joint venture - Investment in equity shares",
+    "nature": "Joint venture",
     "amount_cr": 0.0001
    },
    {
     "party": "Phoenix Venture",
-    "nature": "Joint venture - Investment",
+    "nature": "Joint venture",
     "amount_cr": 2.0
    },
    {
     "party": "Ajanta Enterprises",
-    "nature": "Joint venture - Investment",
+    "nature": "Joint venture",
     "amount_cr": 42.73
    },
    {
     "party": "Vascon Developers LLP",
-    "nature": "Joint venture - Investment",
+    "nature": "Joint venture",
     "amount_cr": 7.0
    },
    {
     "party": "VASCON Saga Construction LLP",
-    "nature": "Joint venture - Investment",
+    "nature": "Joint venture",
     "amount_cr": 0.0152
    },
    {
     "party": "Ascent Hotels Private Limited",
-    "nature": "Investment in optionally convertible redeemable debentures",
+    "nature": "Related party (debentures)",
     "amount_cr": 27.5
    },
    {
-    "party": "Sita Lakshmi Mills Limited",
-    "nature": "Investment in equity shares",
-    "amount_cr": 2.34
-   },
-   {
-    "party": "The Saraswat Co-Op Bank Limited",
-    "nature": "Investment in equity shares",
-    "amount_cr": 0.0025
-   },
-   {
-    "party": "Related parties/Designated Partners",
-    "nature": "Loans and advances - Current capital account",
-    "amount_cr": 72.01
+    "party": "Designated Partner Current Capital A/c",
+    "nature": "Loans to related parties",
+    "amount_cr": 72.02
    },
    {
     "party": "Related Parties",
@@ -1675,12 +1886,12 @@
    {
     "party": "Related Parties",
     "nature": "Related Unearned Receivables",
-    "amount_cr": -9.42
+    "amount_cr": -4.54
    },
    {
     "party": "Related Parties",
     "nature": "Loans from related parties",
-    "amount_cr": null
+    "amount_cr": 6.62
    },
    {
     "party": "Ajanta Enterprises",
@@ -1688,24 +1899,14 @@
     "amount_cr": 0.67
    },
    {
-    "party": "Phoenix Ventures",
-    "nature": "Joint Venture",
-    "amount_cr": 0.09
-   },
-   {
-    "party": "Vascon Developers LLP",
-    "nature": "Joint Venture",
-    "amount_cr": 75.45
-   },
-   {
     "party": "Flora Facilities Private Limited",
     "nature": "Enterprise where KMP & Relatives of KMP significant influence",
-    "amount_cr": 13.1
+    "amount_cr": 3.0
    },
    {
     "party": "Dr Santosh Sundararajan",
     "nature": "Key Management Personnel",
-    "amount_cr": 6.98
+    "amount_cr": 7.17
    },
    {
     "party": "Mr. Somnath Biswas",
@@ -1719,73 +1920,58 @@
    },
    {
     "party": "Vascon Developers LLP",
-    "nature": "Material Related Party Transaction(s)/Contract(s)/Arrangement(s)/Agreement(s)",
+    "nature": "Material Related Party Transaction(s)/Contract(s)/Arrangement(s)/Agreement(s) for financial year 2026-27",
     "amount_cr": 150
    },
    {
     "party": "Vascon Developers LLP",
-    "nature": "Associate Entity (35% Contribution in Capital Contribution and P&L Sharing); Execution of Construction Contract, providing construction/sales marketing/technical services; Availing or rendering of services; Transfer or exchange of resources, services or obligations including advances",
-    "amount_cr": 150
+    "nature": "Associate Entity, 35% Contribution in Capital Contribution and P & L Sharing; Siddharth Vasudevan Moorthy is authorised representative on behalf of Vascon Engineers Limited and a relative holds 15% Stake",
+    "amount_cr": null
    }
   ],
   "litigation": [
    "No petition/application admitted under Insolvency and Bankruptcy Code, 2016 by NCLT",
    "No significant/material orders passed by Courts/Regulators/Tribunals impacting going concern status",
    "BSE Limited levied a penalty of \u20b91,40,000/- on the Company for Non-compliance with the constitution of nomination and remuneration committee under Regulation 19(1)/19(2) of the SEBI Listing Regulations. The Company has applied for waiver of the same.",
-   "Dispute among transferees regarding divestment of Almet Corporation Limited shareholding under Share Transfer Agreement dated March 31, 2025",
-   "Civil suit by creditors claiming \u20b988.28 lakhs",
-   "Criminal complaint by labour supplier for \u20b93.95 lakhs",
-   "Arbitration proceeding by customer for \u20b92,867 lakhs (arbitrators resigned in 2022, no new panel assigned)",
-   "Property attachment by Enforcement Directorate under PMLA (carrying amount \u20b913.06 crore) - challenged before Appellate Tribunal",
-   "Consumer complaint by customer of Goodlife Project at Katvi seeking refund and damages",
+   "Dispute among transferees regarding Share Transfer Agreement for Almet Corporation Limited divestment dated March 31, 2025",
+   "Income Tax disputes pending at CIT(A) for AY 2018-19 to 2023-24 totalling Rs 2,644.17 lakhs",
+   "GST disputes pending at Assistant Commissioner, Pondy and Office of Superintendent of GST and Central Excise, Chennai totalling Rs 490.67 lakhs",
+   "Sales Tax/VAT/CST disputes pending at Commercial Tax Officer, Goa and Joint Commissioner, Mumbai totalling Rs 276.45 lakhs",
+   "No proceedings under Benami Transactions (Prohibition) Act, 1988",
+   "Disputed demands for Income Tax",
+   "Disputed demands for Value Added Tax, GST & Others",
+   "Claims against the Company not acknowledged as debt",
+   "Civil suit filed by Creditors claiming \u20b9 88.28 lakhs",
+   "Labour supplier filed criminal complaint in Additional Magistrate Court, Dadar, Mumbai for recovery of dues \u20b93.95 lakhs",
+   "Customer filed arbitration for \u20b92,867 lakhs for wastage, escalation, defective work, VAT refund, reputation loss and liquidated damages; arbitrators resigned in 2022, no new panel appointed, limitation expired",
+   "Immovable property (Investment Property) carrying amount \u20b913.06 crore provisionally attached by Enforcement Directorate under PMLA; Appellate Tribunal upheld attachment but directed legal possession not disturbed; matter pending final adjudication",
+   "Customer of Goodlife Project at Katvi filed consumer complaint before Consumer Court, Pune for refund \u20b94.66 lakhs, medical expenses \u20b925 lakhs, compensation \u20b950 lakhs, damages \u20b92.96 lakhs",
+   "Pending final decision and interim stay by Hon'ble High Court of Bombay in case of MCHI regarding Maharashtra VAT collection/payment in certain development projects",
    "Dispute among partners of Ramanuj Venture regarding validity of share transfer of Almet Corporation Limited, matter is subjudice",
-   "Share Transfer Agreement of Almet Corporation Limited placed in abeyance pending resolution of dispute",
-   "Civil suit by creditors claiming \u20b9 88.28 lakhs",
-   "Criminal complaint by labour supplier for recovery of \u20b9 3.95 lakhs",
-   "Arbitration proceeding by customer for \u20b9 2,867.00 lakhs (arbitrators resigned, limitation expired)",
-   "Property attachment by Enforcement Directorate under PMLA (Appellate Tribunal upheld attachment but directed legal possession not disturbed)",
-   "Dispute among partners of Ramanuj Venture regarding validity of share transfer of Almet Corporation Limited; matter subjudice"
+   "Civil suit by creditors claiming \u20b988.28 lakhs",
+   "Criminal complaint by labour supplier for recovery of \u20b93.95 lakhs",
+   "Arbitration proceeding by customer for \u20b92,867.00 lakhs (arbitrators resigned in 2022, no new panel assigned)",
+   "Immovable property provisionally attached by ED under PMLA (carrying amount \u20b913.06 crore) - Appellate Tribunal upheld attachment but directed legal possession not disturbed",
+   "Consumer complaint by customer of Goodlife Project at Katvi seeking refund and damages",
+   "Dispute emerged among partners of Ramanuj Venture regarding validity of share transfer of Almet Corporation Limited, matter subjudice",
+   "Share Transfer Agreement of ACL placed in abeyance pending resolution of dispute"
   ],
   "contingent_liabilities": [
    {
+    "nature": "Income Tax disputes",
+    "amount_cr": 26.44
+   },
+   {
+    "nature": "Goods and Service Tax disputes",
+    "amount_cr": 4.91
+   },
+   {
+    "nature": "Sales Tax/Value Added Tax/Central Sales Tax disputes",
+    "amount_cr": 2.77
+   },
+   {
     "nature": "Restrictions on realisability and disposal of certain investment properties",
     "amount_cr": null
-   },
-   {
-    "nature": "Disputed demands for Income Tax",
-    "amount_cr": 27.22
-   },
-   {
-    "nature": "Disputed demands for Value Added Tax, GST & Others",
-    "amount_cr": 7.72
-   },
-   {
-    "nature": "Performance and financial guarantees given by the Banks on behalf of the Company",
-    "amount_cr": 332.32
-   },
-   {
-    "nature": "Claims against the Company not acknowledged as debt",
-    "amount_cr": 1.75
-   },
-   {
-    "nature": "Civil suit by creditors claiming \u20b988.28 lakhs",
-    "amount_cr": 0.88
-   },
-   {
-    "nature": "Criminal complaint by labour supplier for \u20b93.95 lakhs",
-    "amount_cr": 0.04
-   },
-   {
-    "nature": "Arbitration proceeding by customer for \u20b92,867 lakhs",
-    "amount_cr": 28.67
-   },
-   {
-    "nature": "Immovable property attached by Enforcement Directorate under PMLA (carrying amount \u20b913.06 crore)",
-    "amount_cr": 13.06
-   },
-   {
-    "nature": "Consumer complaint by customer of Goodlife Project at Katvi",
-    "amount_cr": 0.83
    },
    {
     "nature": "Disputed demands for Income Tax",
@@ -1800,19 +1986,19 @@
     "amount_cr": 332.3226
    },
    {
-    "nature": "Claims against the Group not acknowledged as debt",
+    "nature": "Claims against the Company not acknowledged as debt",
     "amount_cr": 1.7485
    },
    {
-    "nature": "Civil suit by creditors claiming amount due",
+    "nature": "Civil suit filed by Creditors claiming \u20b9 88.28 lakhs",
     "amount_cr": 0.8828
    },
    {
-    "nature": "Criminal complaint by labour supplier for recovery of dues",
-    "amount_cr": 0.0395
+    "nature": "Labour supplier criminal complaint for recovery of dues",
+    "amount_cr": 0.04
    },
    {
-    "nature": "Arbitration proceeding by customer for loss on account of wastage, escalation, additional cost, refund, loss of reputation and liquidated damages",
+    "nature": "Customer arbitration for wastage, escalation, defective work, VAT refund, reputation loss and liquidated damages",
     "amount_cr": 28.67
    },
    {
@@ -1820,8 +2006,43 @@
     "amount_cr": 13.06
    },
    {
-    "nature": "Consumer complaint by customer of Goodlife Project at Katvi seeking refund, reimbursement, compensation and damages",
+    "nature": "Consumer complaint by customer of Goodlife Project at Katvi",
+    "amount_cr": 0.78
+   },
+   {
+    "nature": "Maharashtra VAT matter pending before Hon'ble High Court of Bombay in case of MCHI",
+    "amount_cr": null
+   },
+   {
+    "nature": "Claims against the Group not acknowledged as debt",
+    "amount_cr": 1.7485
+   },
+   {
+    "nature": "Civil suit by creditors claiming \u20b988.28 lakhs",
+    "amount_cr": 0.8828
+   },
+   {
+    "nature": "Criminal complaint by labour supplier for recovery of \u20b93.95 lakhs",
+    "amount_cr": 0.0395
+   },
+   {
+    "nature": "Arbitration proceeding by customer for \u20b92,867.00 lakhs",
+    "amount_cr": 28.67
+   },
+   {
+    "nature": "Immovable property provisionally attached by ED under PMLA (carrying amount \u20b913.06 crore)",
+    "amount_cr": 13.06
+   },
+   {
+    "nature": "Consumer complaint by customer of Goodlife Project at Katvi",
     "amount_cr": 0.8262
+   }
+  ],
+  "capex_plans": [
+   {
+    "item": "Estimated amount of contracts remaining to be executed on capital account and not provided for",
+    "amount_cr": 20.37,
+    "timeline": "As at March 31, 2026"
    }
   ]
  }
