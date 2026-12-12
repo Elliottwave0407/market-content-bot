@@ -64,24 +64,27 @@ def work(item):
     except Exception as e:
         err += 1
     name = r["name"]
-    inst = bool(INST.search(name)) if name.upper() == name else False
+    inst = not isin.startswith("INE")
     def cls(rowsx, want):
         withatt = [x for x in rowsx if x["att"]]
-        if inst: return "instrument_not_company"
-        if n == 0: return "no_announcements_at_all_since_apr_2024"
+        if inst: return "instrument_not_company", []
+        if n == 0: return "no_announcements_at_all_since_apr_2024", []
         if want == "ar":
-            true_ar = [x for x in withatt if re.search(r"annual report", x["h"], re.I) or "annual" in str(x["sub"] or "").lower()]
-            if true_ar: return "OUR_MISS_annual_report_filed"
-            if [x for x in rowsx if re.search(r"agm|annual general", x["h"], re.I)]: return "agm_notice_only_no_report_filed"
-            return "company_filed_no_annual_report"
+            true_ar = [x for x in withatt if re.search(r"annual report", x["h"], re.I) and not re.search(r"secretarial|disclosure|compliance|notice of|intimation|newspaper|book closure|record date|dividend", x["h"], re.I)]
+            if true_ar: return "OUR_MISS_annual_report_filed_with_attachment", true_ar
+            agm = [x for x in withatt if x["cat"] == "AGM/EGM" and re.search(r"notice", x["h"], re.I)]
+            if agm: return "agm_notice_filed_annual_report_may_be_inside", agm
+            if [x for x in rowsx if re.search(r"agm|annual general", x["h"], re.I)]: return "agm_held_no_report_attachment_found", []
+            return "company_filed_no_annual_report", []
         else:
-            real = [x for x in withatt if x["cat"] == "Result" or re.search(r"financial result|unaudited|audited", x["h"], re.I)]
-            if real: return "OUR_MISS_result_filed"
-            if rowsx: return "result_related_text_without_attachment"
-            return "company_filed_no_result"
+            real = [x for x in withatt if x["cat"] == "Result" and re.search(r"financial result", str(x["sub"] or ""), re.I)]
+            if real: return "OUR_MISS_result_filed_with_attachment", real
+            part = [x for x in rowsx if x["cat"] == "Result"]
+            if part: return "result_category_filing_without_attachment", part
+            return "company_filed_no_result", []
     out = {"name": name, "code": code, "isin": isin, "all_ann": n, "first_ann": first, "errs": err, "cats": dict(cats.most_common(6)), "meta": meta}
-    if "ar" in o["want"]: out["ar_cls"] = cls(ar, "ar"); out["ar_sample"] = ar[:3]
-    if "results" in o["want"]: out["res_cls"] = cls(rs, "res"); out["res_sample"] = rs[:3]
+    if "ar" in o["want"]: c_, ev = cls(ar, "ar"); out["ar_cls"] = c_; out["ar_n"] = len(ev); out["ar_sample"] = ev[:4]
+    if "results" in o["want"]: c_, ev = cls(rs, "res"); out["res_cls"] = c_; out["res_n"] = len(ev); out["res_sample"] = ev[:4]
     p(name[:24], code, "ann", n, out.get("ar_cls", ""), out.get("res_cls", ""))
     return isin, out
 res = {}
