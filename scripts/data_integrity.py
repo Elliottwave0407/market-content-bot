@@ -94,6 +94,20 @@ if pages:
     b = base.get("company pages")
     if b and len(pages) < b * 0.98: problems.append(f"company pages shrank: {len(pages):,} vs {b:,}")
 
+# 5. silence rule (12 Dec 2026): the BSE result filings list (feeds the ledger and the SME / BSE-only result reader) stopped at 4 Nov unnoticed for 5 weeks.
+# Its newest filing must be at most 6 days old (weekends and holidays included).
+try:
+    newest = ""
+    for l in open(os.path.join(S, "result_events", "bse_raw.jsonl"), encoding="utf-8"):
+        k = l.find('"filed": "')
+        if k >= 0: newest = max(newest, l[k + 10:k + 20])
+    if newest:
+        age = (datetime.date.today() - datetime.date.fromisoformat(newest)).days
+        if age > 6: problems.append(f"BSE result filings list is stale: newest filing {newest} ({age} days old); dispatch bse-result-events.yml")
+        notes.append(f"BSE result filings newest {newest} ({age} days old)")
+except FileNotFoundError:
+    problems.append("BSE result filings list is missing")
+
 print("INTEGRITY", "FAIL" if problems else "OK"); print(notes[0])
 for n in notes[1:]: print("note:", n)
 for p in problems: print("PROBLEM:", p)
