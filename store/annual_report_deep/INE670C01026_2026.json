@@ -6,40 +6,41 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 459943,
  "chunks": 12,
- "chunks_ok": 11,
+ "chunks_ok": 12,
+ "reread": 1,
  "facts": {
   "business": {
-   "description": "IIRM Holdings India Limited is a prominent player in the insurance sector, recognised for its innovative distribution strategies and presence across multiple geographies. The company operates through a network of group companies in India, Singapore, Sri Lanka, the Maldives, and Kenya, focusing on distributing a wide range of insurance products for both corporate and retail clients, including Commercial Lines, Reinsurance, Personal Lines and Consultancy services.",
+   "description": "IIRM Holdings India Limited is a prominent player in the insurance sector, recognised for its innovative distribution strategies and presence across multiple geographies. The company operates through a network of group companies in India, Singapore, Sri Lanka, the Maldives, and Kenya, focusing on distributing a wide range of insurance products for both corporate and retail clients.",
    "products": [
     {
      "name": "Corporate Insurance",
      "share_of_revenue_pct": 74.1,
-     "note": "Includes property, energy, health, engineering, employee benefits, cyber insurance, M&A insurance, bonds insurance, and financial institutions cover."
+     "note": "Includes property, energy, health, engineering, employee benefits, cyber insurance, M&A insurance, bonds insurance, financial institutions cover"
     },
     {
      "name": "Retail Insurance",
      "share_of_revenue_pct": 12.8,
-     "note": "Encompasses health, motor, and life products tailored for individual clients, including workplace distribution model."
+     "note": "Encompasses health, motor, and life products tailored for individual clients; workplace distribution model reaching nearly 10 lakh employees"
     },
     {
      "name": "Reinsurance",
      "share_of_revenue_pct": 13.1,
-     "note": "Provides facultative, treaty, retro, facilities, and risk modelling solutions."
+     "note": "Services such as facultative, treaty, retro, facilities, and risk modelling solutions; manages major risk transfers for insurers domestically and internationally"
     },
     {
      "name": "Specialty Lines",
      "share_of_revenue_pct": 14.9,
-     "note": "Addresses unique risk requirements including cyber insurance, M&A insurance, bonds insurance, and financial institutions cover."
+     "note": "Addresses unique risk requirements including cyber insurance, M&A insurance, bonds insurance, and financial institutions cover"
     },
     {
      "name": "Other Services",
      "share_of_revenue_pct": 10.9,
-     "note": "Includes lenders' insurance schemes, claims processing support, advisory, wellness programmes, and self-funded structures."
+     "note": "Includes lenders' insurance schemes, claims processing support, advisory, wellness programmes, self-funded structures"
     },
     {
      "name": "Professional and Consultancy Services",
      "share_of_revenue_pct": 100,
-     "note": "Entire revenue from this segment"
+     "note": "Entire revenue from professional and consultancy services"
     },
     {
      "name": "On direct insurance",
@@ -55,7 +56,7 @@
    "customers": [
     "Over 2,000 corporate clients across diverse industries",
     "100,000+ retail customers benefiting from services annually",
-    "Employees of corporate partners for retail insurance"
+    "Employees of corporate partners for personal lines distribution"
    ],
    "geographies": [
     {
@@ -86,18 +87,19 @@
    "value_chain_position": "service",
    "end_markets": [
     "Insurance distribution",
-    "Risk management solutions",
-    "Corporate insurance",
+    "Corporate risk management",
     "Retail insurance",
     "Reinsurance broking",
+    "Employee benefits",
+    "Specialty lines",
     "insurance broking",
-    "shared services",
-    "wellness services"
+    "shared services"
    ],
    "brands_or_certifications": [
     "PHYGITAL model",
     "AI/ML platforms",
     "Indiainsure.com",
+    "First licensed insurance broker in India (2003)",
     "IRDAI registered composite broker",
     "IRDAI Corporate Agent registration"
    ],
@@ -120,26 +122,42 @@
   ],
   "capex_plans": [
    {
-    "item": "Investments in digital platforms and CRM transformation",
+    "item": "Digital platforms and CRM transformation",
     "amount_cr": null,
     "timeline": "Continued investments"
    }
   ],
   "risks": [
    "Evolving regulatory landscape",
-   "Changes in regulatory environment impacting Reinsurance business",
-   "Higher finance costs arising from increased working capital requirements following regulatory changes",
+   "Dynamic business environment",
+   "Changes in regulatory environment impacting Reinsurance business income recognition",
+   "Higher finance costs from increased working capital requirements",
    "Motor claims leakage, medical inflation and affordability constraints in Kenya",
    "Geopolitical tensions, tariff-related uncertainties, export controls and volatility in global trade policies",
    "Natural catastrophe losses influencing underwriting discipline",
    "Commercial insurance pricing conditions becoming more competitive",
-   "Claims inflation, fraud risk and cost efficiency challenges in motor insurance",
+   "Climate risk, severe convective storms, floods, hurricanes and other secondary perils in portfolio management",
+   "Emerging risks including cyber threats, climate change, supply chain disruption and professional liability",
    "Non-submission of intimation to Calcutta Stock Exchange regarding stock split led to penalty of Rs. 10,000 plus GST",
-   "Delay in appointment of Company Secretary and Compliance Officer within timeline",
+   "Delay in appointment of Company Secretary and Compliance Officer in prior period",
    "Independent director requirement not met within prescribed time limit due to acquisition of Sampada Business Solutions Limited",
    "Incomplete disclosures filed with BSE for related party transactions involving step-down subsidiaries",
+   "Delays in submission of requisite filings and instances of incomplete or inadequate disclosures to Stock Exchange",
+   "Failure to intimate change in designation of director within prescribed timeline",
+   "Non-disclosure of ongoing process of shift of registered office and settlement order received by promoter",
+   "Non-disclosure of penalties and closure of penalties to stock exchange",
+   "Non-compliance with required format for ESOP/ESPS submission to Stock Exchange",
+   "Delay in submission of consolidated cash flow statement within prescribed timeline",
+   "Non-receipt of disclosures from certain promoters under SEBI SAST Regulations",
+   "Suspension on Calcutta Stock Exchange and penalties imposed",
+   "Delay in filing application for promoter reclassification to public within 24 hours",
+   "Non-response to query raised by BSE regarding peer review certificate",
    "The Company is not exposed to material commodity price risk and does not undertake any hedging activities. The Company's foreign exchange exposure is limited, and accordingly, the disclosure relating to foreign exchange risk and hedging activities is not material.",
-   "Market risk from changes in foreign exchange rates, interest rates and equity prices",
+   "The Company does not involve in hedging activities in commodity markets.",
+   "The Company has not raised any funds through preferential allotment or qualified institutions placement during the year under review.",
+   "The Company has not given any loans and advances to firms / companies in which directors are interested.",
+   "No such agreement entered into by the Company as defined under clause 5A of paragraph A of Part A of Schedule III of the Listing Regulations.",
+   "Market risk from changes in market prices such as foreign exchange rates, interest rates and equity prices",
    "Credit risk from counter party failure to discharge obligations",
    "Liquidity risk managed through cash flows from operations and committed credit facilities"
   ],
@@ -157,22 +175,22 @@
    {
     "name": "Finlay Insurance Brokers",
     "holding_pct": null,
-    "business": "Insurance broking"
+    "business": "Insurance broking (Sri Lanka)"
    },
    {
     "name": "IIRM Kenya Insurance Brokers",
     "holding_pct": null,
-    "business": "Insurance broking"
+    "business": "Insurance broking (Kenya)"
    },
    {
     "name": "Insurance broker in Maldives",
     "holding_pct": null,
-    "business": "Insurance broking"
+    "business": "Insurance broking (Maldives)"
    },
    {
     "name": "Sampada Business Solutions Limited",
     "holding_pct": null,
-    "business": "Amalgamated with IIRM Holdings India Limited"
+    "business": "Amalgamated with IIRM Holdings India Limited per Scheme of Amalgamation approved July 22, 2025"
    },
    {
     "name": "India Insure Risk Management & Insurance Broking Services Private Limited",
@@ -190,24 +208,24 @@
     "business": "Wellness services"
    },
    {
-    "name": "IIRM Holdings Pte Ltd",
+    "name": "IIRM Holdings Pte Ltd, Singapore",
     "holding_pct": 100,
-    "business": "Holding company in Singapore"
+    "business": "Holding company"
    },
    {
-    "name": "IIRM Lanka Insurance Brokers Private Limited",
+    "name": "IIRM Lanka Insurance Brokers Private Limited, Sri Lanka",
     "holding_pct": 83.19,
-    "business": "Insurance broking in Sri Lanka"
+    "business": "Insurance broking"
    },
    {
-    "name": "IIRM Maldives Insurance Brokers Private Limited",
+    "name": "IIRM Maldives Insurance Brokers Private Limited, Maldives",
     "holding_pct": 75,
-    "business": "Insurance broking in Maldives"
+    "business": "Insurance broking"
    },
    {
-    "name": "IIRM Kenya Insurance Brokers Limited",
+    "name": "IIRM Kenya Insurance Brokers Limited, Kenya",
     "holding_pct": 40,
-    "business": "Insurance broking in Kenya (associate)"
+    "business": "Insurance broking"
    },
    {
     "name": "India Insure Risk Management and Insurance Broking Services Private Limited",
@@ -215,9 +233,9 @@
     "business": "Composite insurance broker registered with IRDAI"
    },
    {
-    "name": "IIRM Global Shared Services Private Limited (Formerly known as I Share Business Services (India) Private Limited)",
+    "name": "IIRM Global Shared Services Private Limited (formerly I Share Business Services (India) Private Limited)",
     "holding_pct": 100,
-    "business": "Shared services; approved to commence insurance distribution as Corporate Agent under IRDAI"
+    "business": "Shared services; approved to commence insurance distribution as Corporate Agent under IRDAI regulations"
    },
    {
     "name": "Sampada Business Solutions Limited",
@@ -227,7 +245,7 @@
    {
     "name": "Saferisk Insurance Brokers Private Limited",
     "holding_pct": null,
-    "business": "Insurance brokers; India Insure acquired 100% shares and granted in-principle approval for merger"
+    "business": "Insurance broker; India Insure acquired 100% shares and granted in-principle approval for merger"
    },
    {
     "name": "IIRM Holdings PTE. LTD. Singapore",
@@ -315,38 +333,32 @@
     "business": ""
    },
    {
-    "name": "IIRM Kenya Insurance Brokers Limited",
+    "name": "IIRM Holdings",
     "holding_pct": null,
-    "business": "Insurance brokers"
+    "business": ""
    }
   ],
   "auditor": {
    "name": "M/s. Seshachalam & Co.",
    "opinion": "The Auditor's Report does not contain any qualification, reservation, adverse remark, or disclaimer.",
-   "key_audit_matters": [
-    "Non-submission of intimation to Calcutta Stock Exchange regarding stock split from Rs. 10 to Rs. 5, resulting in penalty of Rs. 10,000 plus GST",
-    "Maintenance of Structural Digital Database (SDD) shifted from I-Track to Orion Legal Supplies software effective 10th November 2025",
-    "Scheme of amalgamation of Sampada Business Solutions Limited with IIRM Holdings approved by Regional Director on 22nd July 2025",
-    "Revocation of suspension from Calcutta Stock Exchange effective 23rd October 2025",
-    "Conversion of unsecured loan of Rs. 11.9367 crore into equity shares by India Insure",
-    "Change in designation of Mr. Yugandhara Rao Sunkara from Non-Executive Non-Independent Director to Non-Executive Independent Director approved via Postal Ballot on 21st July 2025",
-    "Resignation of Mr. Naveen Kumar as Company Secretary effective 3rd November 2025; appointment of Ms. Pooja Gaur effective 5th November 2025",
-    "Board approval for corporate guarantee to India Insure for NCD issuance up to INR 65 crore to Kotak Credit Opportunities Fund",
-    "Board approval for sale/disposal/leasing of assets exceeding 20% of material subsidiary India Insure subject to shareholder approval",
-    "No key audit matters to communicate"
-   ],
    "qualifications_or_emphasis": [
-    "Non-compliance with SEBI LODR Regulation 30: Failure to submit intimation to CSE regarding stock split, penalty levied and paid",
-    "Previous non-compliance: Delay in appointment of Company Secretary and Compliance Officer (fine paid)",
-    "Previous non-compliance: Independent director requirement not met within prescribed time due to acquisition of Sampada Business Solutions (complied on 15th August 2024)",
-    "Previous non-compliance: Incomplete disclosures for related party transactions with step-down subsidiaries",
-    "Previous non-compliance: Independent director not appointed on board of unlisted material subsidiaries (appointment in process)",
+    "Non-submission of intimation to Calcutta Stock Exchange regarding stock split from Rs. 10 to Rs. 5; penalty of Rs. 10,000 plus GST levied and paid",
+    "Did not examine compliance with financial laws like direct and indirect tax laws",
+    "Secretarial Audit Report is not an assurance of future viability or efficacy of management",
+    "This is neither an audit nor an expression of opinion. I have not verified the correctness and appropriateness of financial records and books of account of the listed entity.",
     "No fraud by the Company or on the Company has been noticed or reported during the year.",
     "No report under sub-section (12) of section 143 of the Act has been filed by secretarial auditor or by us in Form ADT-4 with the Central Government.",
+    "Transactions with related parties are in compliance with sections 177 and 188 of the Act where applicable and details have been disclosed in the notes to the Standalone Financial Statements.",
     "The Company has an internal audit system commensurate with the size and nature of its business.",
+    "The Company has not entered into any non-cash transactions with directors or persons connected with its directors.",
     "The Company has not incurred cash losses in the current year and preceding financial year.",
     "There is no change in the statutory auditors for the year.",
-    "Nothing has come to attention that causes belief that material uncertainty exists as on the date of the audit report that Company is not capable of meeting its liabilities existing at the date of balance sheet as and when they fall due within a period of one year from the balance sheet date."
+    "Nothing has come to attention that causes belief that any material uncertainty exists as on the date of the audit report that Company is not capable of meeting its liabilities existing at the date of balance sheet as and when they fall due within a period of one year from the balance sheet date.",
+    "In respect of other than ongoing projects, there are no unspent amounts required to be transferred to a fund specified in Schedule VII of the Act. There are no unspent amounts in respect of ongoing projects required to be transferred to a special account in compliance of provision of sub-section (6) of section 135 of the Act.",
+    "No qualifications or adverse remarks in CARO reports of companies included in consolidated financial statements"
+   ],
+   "key_audit_matters": [
+    "No key audit matters to communicate in our report"
    ]
   },
   "governance": {
@@ -359,26 +371,26 @@
     "CS Pooja Gaur appointed as Company Secretary and Compliance Officer w.e.f. November 5, 2025.",
     "CS Pooja Gaur resigned as Company Secretary and Compliance Officer w.e.f. May 15, 2026.",
     "CS V. Sri Lakshmi appointed as Company Secretary and Compliance Officer w.e.f. July 1, 2026.",
-    "Mr. Yugandhara Rao Sunkara (DIN: 06527762) changed from Non-Executive Non-Independent Director to Non-Executive Independent Director approved by Postal Ballot on 21st July 2025",
+    "Mr. Yugandhara Rao Sunkara (DIN: 06527762) redesignated from Non-Executive Non-Independent Director to Non-Executive Independent Director via Postal Ballot dated 21st July 2025",
     "Mr. Naveen Kumar resigned as Company Secretary and Compliance Officer effective 3rd November 2025",
     "Ms. Pooja Gaur appointed as Company Secretary and Compliance Officer effective 5th November 2025",
+    "Mr. Rahul Chabra appointed as Independent Director effective 15th August 2024",
     "Mr. Yugandhara Rao Sunkara category changed from Non-Executive and Non-Independent Director to Non-Executive and Independent Director w.e.f. April 23, 2025",
     "Mr. Naveen Kumar ceased to be Company Secretary w.e.f. November 3, 2025",
     "Ms. Pooja Gaur appointed as Company Secretary w.e.f. November 5, 2025",
     "CS Naveen Kumar resigned as the Company Secretary and Compliance Officer of the Company with effect from November 3, 2025. Subsequently, CS Pooja Gaur was appointed as the Company Secretary and Compliance Officer with effect from November 5, 2025. Thereafter, CS Pooja Gaur resigned from the position of Company Secretary and Compliance Officer with effect from May 15, 2026.",
     "Ms. V. Sri Lakshmi, Company Secretary, is the Compliance Officer, in accordance with the requirements of Listing Regulations. Appointed with effect from July 01, 2026.",
     "Mr. Yugandhara Rao Sunkara category changed from Non-Executive and Non-Independent Director to Non-Executive and Independent Director w.e.f. April 23, 2025.",
-    "*Mr. Yugandhara Rao Sunkara Appointed as member w.e.f. July 31, 2025.",
+    "*Appointed as member w.e.f. July 31, 2025. (Mr. Yugandhara Rao Sunkara to Audit Committee)",
     "The Board was reconstituted by appointing an Independent Director, and compliance was restored with effect from August 15, 2024.",
-    "Non-appointment of an Independent Director on the Boards of certain material unlisted subsidiaries \u2013 The required appointments have been made.",
-    "Temporary non-compliance with the independence criteria of an Independent Director following the acquisition of a subsidiary \u2013 The Company initiated appropriate corrective actions, including reconstitution of the Board, to restore compliance.",
-    "Reappointment of Mr. Rama Mohana Rao Bandlamudi (DIN: 00285798) as director liable to retire by rotation proposed at AGM",
-    "Appointment of Mr. Hithendra Karadathodi Ramachandran (DIN: 01773455) as Non-Executive, Non-Independent Director with effect from July 31, 2026",
-    "Appointment of Mr. Sathya Pramod Nagaraj (DIN: 03263700) as Non-Executive, Non-Independent Director with effect from July 31, 2026",
-    "Mr. Hithendra Karadathodi Ramachandran (DIN: 01773455) appointed as Additional Director (Non-Executive, Non-Independent) effective July 31, 2026",
-    "Mr. Sathya Pramod Nagaraj (DIN: 03263700) appointed as Additional Director (Non-Executive, Non-Independent) effective July 31, 2026"
+    "The required appointments of Independent Directors on the Boards of certain material unlisted subsidiaries have been made.",
+    "Reappointment of Mr. Rama Mohana Rao Bandlamudi (DIN: 00285798) as director liable to retire by rotation proposed at 33rd AGM",
+    "Appointment of Mr. Hithendra Karadathodi Ramachandran (DIN: 01773455) as Additional Director (Non-Executive, Non-Independent) effective July 31, 2026, proposed for appointment at AGM",
+    "Appointment of Mr. Sathya Pramod Nagaraj (DIN: 03263700) as Additional Director (Non-Executive, Non-Independent) effective July 31, 2026, proposed for appointment at AGM",
+    "Appointment of Mr. Hithendra Karadathodi Ramachandran (DIN: 01773455) as Additional Director (Non-Executive, Non-Independent) effective July 31, 2026",
+    "Appointment of Mr. Sathya Pramod Nagaraj (DIN: 03263700) as Additional Director (Non-Executive, Non-Independent) effective July 31, 2026"
    ],
-   "auditor_change": "M/s. Hemang Satra & Associates appointed as Secretarial Auditor for five consecutive financial years commencing from FY26 to FY30. M/s. B Venkata Chandu & Associates appointed as Internal Auditors for FY 2026-27.",
+   "auditor_change": "M/s. Hemang Satra & Associates appointed as Secretarial Auditor for five consecutive financial years commencing from FY26 to FY30 at the 32nd AGM held on September 27, 2025. M/s. B Venkata Chandu & Associates appointed as Internal Auditors for FY 2026-27 upon completion of tenure of M/s. PS Reddy & Associates.",
    "promoter_holding_pct": 57.89,
    "top_shareholders": [
     {
@@ -390,16 +402,40 @@
      "pct": 21.29
     },
     {
-     "name": "Bodies Corporate",
-     "pct": 6.16
+     "name": "Resident Individuals holding nominal share capital up to Rs. 2 Lakhs",
+     "pct": 4.28
     },
     {
      "name": "Directors and their relatives (excluding independent directors and nominee directors)",
      "pct": 3.4
     },
     {
+     "name": "Bodies Corporate",
+     "pct": 6.16
+    },
+    {
+     "name": "Non-Resident Indians",
+     "pct": 1.17
+    },
+    {
+     "name": "Banks",
+     "pct": 0.66
+    },
+    {
      "name": "Unclaimed or Suspense or Escrow Account",
      "pct": 4.08
+    },
+    {
+     "name": "Clearing Members",
+     "pct": 0.02
+    },
+    {
+     "name": "Hindu Undivided Family",
+     "pct": 0.79
+    },
+    {
+     "name": "Key Managerial Personnel",
+     "pct": 0.14
     },
     {
      "name": "Vurakaranam Rama Krishna",
@@ -407,6 +443,10 @@
     },
     {
      "name": "Vurakaranam Ramakrishna",
+     "pct": 57.51
+    },
+    {
+     "name": "Mr. Vurakaranam Ramakrishna",
      "pct": 57.51
     }
    ]
@@ -444,7 +484,11 @@
     },
     {
      "name": "Ms. Pooja Gaur",
-     "role": "Company Secretary and Compliance Officer"
+     "role": "Company Secretary and Compliance Officer (from 5th November 2025)"
+    },
+    {
+     "name": "Mr. Rahul Chabra",
+     "role": "Independent Director (from 15th August 2024)"
     },
     {
      "name": "Mr. Vurakaranam Ramakrishna",
@@ -456,15 +500,15 @@
     },
     {
      "name": "Mr. Naveen Kumar",
-     "role": "Company Secretary & Compliance Officer"
+     "role": "Company Secretary & Compliance Officer (Resigned w.e.f. November 3, 2025)"
     },
     {
      "name": "Ms. Pooja Gaur",
-     "role": "Company Secretary & Compliance Officer"
+     "role": "Company Secretary & Compliance Officer (Appointed w.e.f. November 5, 2025, Resigned w.e.f. May 15, 2026)"
     },
     {
      "name": "Ms. V. Sri Lakshmi",
-     "role": "Company Secretary & Compliance Officer"
+     "role": "Company Secretary & Compliance Officer (Appointed w.e.f. July 01, 2026)"
     },
     {
      "name": "Vurakaranam Ramakrishna",
@@ -475,7 +519,7 @@
      "role": "Chief Financial Officer"
     },
     {
-     "name": "Vaka Ramesh",
+     "name": "Vaka Ramesh Kumar",
      "role": "Chairman - Managing Director"
     },
     {
@@ -487,11 +531,11 @@
      "role": "Managing Director"
     },
     {
-     "name": "Mr. Ventamudu Jasthi",
+     "name": "Mr. Venkata Ramudu Jasthi",
      "role": "Director"
     },
     {
-     "name": "Mr. Ygadhaara Skaara",
+     "name": "Mr. Yugandhara Rao Sanka",
      "role": "Director"
     },
     {
@@ -507,7 +551,7 @@
      "role": "Director"
     },
     {
-     "name": "Mr. Guru Ventaka Subba Rao Shaara Vaara",
+     "name": "Mr. Guru Venkata Subba Rao Sharma Varanasi",
      "role": "Director"
     },
     {
@@ -541,72 +585,73 @@
    ]
   },
   "other_notable": [
-   "Listed on Bombay Stock Exchange (Scrip Code: 526530) and Calcutta Stock Exchange (Scrip Code: 029404)",
-   "33rd AGM scheduled for August 27, 2026 at 4:00 PM IST through Video Conferencing/OAVM",
+   "Listed on Bombay Stock Exchange (2024) and Calcutta Stock Exchange",
+   "Scrip Code: 526530 (BSE), 029404 (CSE)",
+   "33rd AGM scheduled for August 27, 2026 at 4:00 PM IST through VC/OAVM",
    "E-voting period: August 24, 2026 (9:00 AM) to August 26, 2026 (5:00 PM)",
    "Cut-off date for e-voting eligibility: August 20, 2026",
-   "Authorised share capital: INR 75.60 crore (15 crore equity shares of INR 5 each and 6 lakh preference shares of INR 10 each)",
+   "Annual Report available at: https://www.iirmholdings.in/content_images/annualreports/Annual%20Report%202026.pdf",
+   "Authorised share capital: INR 75.60 crore (15 crore equity shares of INR 5 each + 6 lakh preference shares of INR 10 each)",
    "Paid-up equity share capital as on March 31, 2026: INR 34.07 crore (6.81 crore equity shares of INR 5 each)",
+   "No change in issued/subscribed/paid-up equity share capital during FY26",
    "No deposits accepted during FY26",
-   "Financial statements prepared in accordance with Ind AS and Companies Act, 2013",
-   "Scheme of Amalgamation of Sampada Business Solutions Limited approved by Regional Director, South East Region, MCA, Hyderabad on July 22, 2025",
+   "Financial statements prepared per Ind AS and Companies Act, 2013",
+   "Internal control framework maintained with periodic review and audit",
+   "Audit Committee supervises internal control processes",
+   "Global insurance premiums grew 5.2% in real terms in 2024, projected ~2.0% in 2025 and 2.3% in 2026 (Swiss Re Institute)",
+   "Marsh's Global Insurance Market Index reported 4% decline in global commercial insurance rates in Q2 2025 (fourth consecutive quarterly decline)",
+   "Munich Re reported global natural catastrophe losses of ~USD 320 billion in 2024 (USD 140 billion insured losses)",
+   "IMF projects global growth at 3.1% in 2026 and 3.2% in 2027; India growth at 6.5% in both 2026 and 2027",
+   "RBI maintained policy repo rate at 5.25% in April 2026 with neutral stance",
+   "India's current account deficit narrowed to 0.8% of GDP in H1 FY2026",
    "No dividend recommended for FY26.",
    "No amount transferred to General Reserve during FY26.",
-   "No material changes or commitments affecting financial position between end of FY26 and date of report.",
-   "Scheme of Amalgamation of Sampada Business Solutions Limited (wholly owned subsidiary) with IIRM Holdings India Limited approved by Regional Director on July 22, 2025.",
-   "Trading suspension on Calcutta Stock Exchange revoked w.e.f. October 15, 2025; voluntary delisting process underway.",
-   "No cyber security incidents during FY26.",
-   "No whistle blower complaints received during FY26.",
-   "No complaints of sexual harassment received during FY26.",
-   "CSR provisions not applicable for FY26.",
-   "BRSR not applicable for FY26.",
-   "Cost audit not applicable.",
-   "Risk Management Committee not constituted as not applicable under Listing Regulations.",
-   "IIRM Employee Stock Option Plan 2025 (ESOP 2025) approved by shareholders w.e.f. April 17, 2025.",
+   "No material changes or commitments affecting financial position between end of financial year and date of report.",
+   "Scheme of Amalgamation of Sampada Business Solutions Limited (wholly owned subsidiary) with IIRM Holdings India Limited approved by Regional Director, South East Region, Ministry of Corporate Affairs, Hyderabad vide approval letter dated July 22, 2025.",
+   "Company's equity shares listed on BSE Limited and The Calcutta Stock Exchange Limited (CSE). Suspension of trading on CSE revoked w.e.f. October 15, 2025. Company in process of voluntary delisting from CSE.",
+   "No whistle blower complaints received during the year.",
+   "No cyber security incidents w.r.t breach or loss of data or documents during the year.",
+   "No complaints of sexual harassment received during the financial year.",
+   "No instance of one-time settlement with any bank or financial institution.",
+   "CSR provisions not applicable to the Company during FY26.",
+   "BRSR requirement not applicable to the Company for FY26.",
+   "Cost audit provisions not applicable to the Company.",
+   "Risk Management Committee not constituted as provisions were not applicable during FY26.",
+   "ESOP 2025 approved by shareholders w.e.f. April 17, 2025.",
    "D&O Liability Insurance Policy in place for Directors including Independent Directors.",
-   "Annual Return for FY25 available on website; FY26 to be made available upon filing.",
-   "No amounts transferred to IEPF during FY26.",
-   "Stock split of shares from Rs. 10/- to Rs. 5/- implemented; face value sub-division effective 1st November 2025 for IIRM Holdings, India Insure, and IIRM Global Shared Services",
-   "Scheme of amalgamation of Sampada Business Solutions Limited with IIRM Holdings approved by Regional Director, South East Region, MCA, Hyderabad on 22nd July 2025",
-   "India Insure became wholly owned subsidiary of IIRM Holdings pursuant to amalgamation scheme",
-   "IIRM Global Shared Services became wholly owned subsidiary of IIRM Holdings pursuant to amalgamation scheme",
-   "India Insure shifted branch-cum-corporate office within Mumbai from Art Guild House, Kurla (West) to The Qube, Andheri (East) effective during the year",
-   "India Insure granted in-principle approval for merger after acquiring 100% shares in Saferisk Insurance Brokers Private Limited",
-   "Structural Digital Database (SDD) maintained with Orion Legal Supplies since 10th November 2025, replacing I-Track software",
+   "Company followed applicable Secretarial Standards (SS-1 and SS-2) issued by ICSI.",
+   "Scheme of amalgamation between Sampada Business Solutions Limited (Transferor) and IIRM Holdings India Limited (Transferee) approved by Regional Director, Ministry of Corporate Affairs, Hyderabad vide letter dated 22nd July 2025",
    "Calcutta Stock Exchange revoked suspension effective 23rd October 2025",
-   "Board meetings held with adequate notice; decisions unanimous with no dissenting views",
-   "Secretarial audits conducted for IIRM Holdings, India Insure, and IIRM Global Shared Services for FY ended 31st March 2026",
-   "IIRM Employee Stock Option Plan 2025 (ESOP 2025) approved by shareholders on April 17, 2025 with maximum 15,00,000 equity shares",
-   "IIRM Employee Stock Purchase Scheme 2025 (ESPS 2025) approved by shareholders on April 17, 2025 with maximum 5,00,000 equity shares",
-   "9,00,000 options granted under ESOP 2025 during FY26 at exercise price INR 45.905 per option (50% discount to closing market price of INR 91.81)",
-   "No allotment of shares made under ESPS 2025 during FY26",
-   "Company shifted SDD software from I-Track to Orion Legal Supplies on November 10, 2025 due to technical issues",
+   "India Insure shifted branch-cum-corporate office within Mumbai from Kurla (West) to Andheri (East) effective during the year",
+   "Face value of equity shares of IIRM Holdings and IIRM Global Shared Services sub-divided from Rs. 10 to Rs. 5 effective 1st November 2025",
+   "India Insure maintained Structural Digital Database (SDD) software with Orion Legal Supplies since 10th November 2025, replacing I-Track software",
+   "IIRM Global Shared Services approved amendment of object clause of Memorandum of Association to commence insurance distribution as Corporate Agent under IRDAI regulations",
+   "Board decisions unanimous with no dissenting views during audit period",
+   "Adequate compliance systems and processes commensurate with size and operations",
+   "IIRM Employee Stock Option Plan 2025 (ESOP 2025) approved with maximum 15,00,000 equity shares",
+   "IIRM Employee Stock Purchase Scheme 2025 (ESPS 2025) approved with maximum 5,00,000 equity shares",
+   "9,00,000 options granted under ESOP 2025 at exercise price INR 45.905 per option (50% discount to closing market price INR 91.81)",
+   "No allotment made under ESPS 2025 during FY26",
    "Foreign Exchange Earnings and Outgo: Nil for both FY26 and FY25",
-   "Company suspended on Calcutta Stock Exchange (CSE), penalties paid, in process to get suspension revoked followed by delisting from CSE",
-   "Promoter reclassification to public application filed with stock exchange, status: 'Case is under process with Listing Operation team'",
-   "Company yet to respond to BSE query raised for quarter ended March 2023 regarding peer review certificate",
-   "Delay in submission of consolidated cash flow statement regularised by filing on July 29, 2024",
-   "Disclosures not received from Ms. Agarwal Anupma and Ms. Agarwal Indu Bala under Regulation 31(4) of SEBI SAST Regulations",
+   "Company maintains SDD software with Orion Legal Supplies since 10th November 2025 (previously used I-Track software)",
+   "Board met 5 times during FY26 on April 23, 2025, July 31, 2025, October 30, 2025, February 11, 2026 and March 28, 2026",
+   "Last AGM held on September 27, 2025",
+   "Company is in process to get suspension revoked from Calcutta Stock Exchange followed by delisting",
    "The Company has not issued any debt instruments or undertaken any fixed deposit programme. Accordingly, the disclosure relating to credit ratings is not applicable to the Company.",
-   "The Company did not have any outstanding Global Depository Receipts (GDRs), American Depository Receipts (ADRs), warrants, convertible securities, or other instruments convertible into equity shares as on March 31, 2026.",
-   "As on March 31, 2026, 100% of the Company's issued and paid-up equity share capital was held in dematerialised form.",
    "The provisions relating to the constitution of a Risk Management Committee under the applicable provisions of the Listing Regulations, were not applicable to the Company during the financial year under review. Accordingly, the Company has not constituted a Risk Management Committee.",
-   "During the year under review, no meeting of the Rights Issue Committee was held.",
+   "As on March 31, 2026, 100% of the Company's issued and paid-up equity share capital was held in dematerialised form.",
+   "The Company did not have any outstanding Global Depository Receipts (GDRs), American Depository Receipts (ADRs), warrants, convertible securities, or other instruments convertible into equity shares as on March 31, 2026.",
    "There were no investor complaints pending at the beginning of the financial year. No complaints were received during the year, and consequently, no complaints were pending as on March 31, 2026.",
-   "The requests received from the Shareholders relating to physical annual reports, updation of KYC, etc., were promptly attended by the Company and there were no pending requests as on March 31, 2026.",
-   "All the recommendations made by the Committee during the year under review were accepted by the Board.",
-   "The Company has designated cs@iirmholdings.in as the exclusive e-mail ID for investor correspondence and grievance redressal.",
-   "The Company has established a Vigil Mechanism / Whistle Blower Policy. During the year under review, the Company did not receive any genuine concerns or complaints under the Vigil Mechanism.",
-   "The Company has complied with all the mandatory requirements relating to Corporate Governance as prescribed under the Listing Regulations. The Company has also adopted the non-mandatory requirements to the extent disclosed.",
-   "The Company does not involve in hedging activities in commodity markets. As the Company is into the business of management consultancy services, the disclosure of commodity price risks is not applicable.",
-   "During the year under review, the Company has not raised any funds through preferential allotment or qualified institutions placement.",
-   "The Company has not given any loans and advances to firms / companies in which directors are interested."
+   "During the year under review, no meeting of the Rights Issue Committee was held.",
+   "All the recommendations made by the Committee during the year under review were accepted by the Board. (Applicable to Audit Committee, NRC, SRC)",
+   "The Company follows the financial year from April 1 to March 31."
   ],
   "litigation": [
    "No significant or material orders passed by any Regulators, Courts, or Tribunals impacting the going concern status of the Company and its future operations.",
-   "No proceedings filed by the Company or against the Company pending under the Insolvency and Bankruptcy Code, 2016.",
+   "No proceedings filed by the Company or against the Company pending under the Insolvency and Bankruptcy Code, 2016, before the National Company Law Tribunal or any other court.",
    "Calcutta Stock Exchange levied penalty of Rs. 10,000 plus GST for non-submission of intimation regarding stock split; penalty paid and default made good",
    "Promoter received a settlement order from SEBI on 31/01/2025",
+   "Company received few penalties and subsequently paid; closure of penalties not informed to stock exchange",
    "CSE (Calcutta Stock Exchange) levied a fine of Rs. 10,000 plus GST for not submitting intimation regarding Stock Split",
    "FY25 Delay in appointment of the Company Secretary and Compliance Officer \u2013 Regulation 6 of the Listing Regulations. The Company appointed the Company Secretary & Compliance Officer and paid the applicable fine.",
    "The Company does not have any pending litigations which would impact its financial position other than those disclosed.",
@@ -634,19 +679,19 @@
     "amount_cr": 11.9367
    },
    {
-    "party": "Step-down subsidiaries (Sampada Business Solutions Limited, India Insure, IIRM Global Shared Services, IIRM Holdings PTE. LTD., IIRM Wellness, IIRM Lanka, IIRM Maldives)",
-    "nature": "Transactions with step-down subsidiaries; disclosures filed with BSE were incomplete",
+    "party": "India Insure Risk Management and Insurance Broking Services Private Limited",
+    "nature": "Corporate guarantee for issuance of up to 6,500 NCDs of face value INR 1,00,000 each aggregating up to INR 65 crore to Kotak Credit Opportunities Fund",
+    "amount_cr": 65
+   },
+   {
+    "party": "Saferisk Insurance Brokers Private Limited",
+    "nature": "India Insure acquired 100% shares and granted in-principle approval for merger",
     "amount_cr": null
    },
    {
     "party": "related parties",
-    "nature": "transactions entered with related parties during the FY26 are in compliance with the provisions of the Companies Act, 2013 and Regulation 23 of the Listing Regulations. Such transactions were carried out in the ordinary course of business and on an arm's length basis. During the year under review, there were no materially significant related party transactions that had any potential conflict with the interests of the Company.",
+    "nature": "All transactions entered with related parties during the FY26 are in compliance with the provisions of the Companies Act, 2013 and Regulation 23 of the Listing Regulations. Such transactions were carried out in the ordinary course of business and on an arm's length basis. During the year under review, there were no materially significant related party transactions that had any potential conflict with the interests of the Company.",
     "amount_cr": null
-   },
-   {
-    "party": "IIRM Global Shared Services Private Limited",
-    "nature": "Interest free unsecured loan",
-    "amount_cr": 34.78
    },
    {
     "party": "Related parties",
@@ -710,6 +755,11 @@
    },
    {
     "party": "Related parties",
+    "nature": "Advance to related parties",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Related parties",
     "nature": "Advance from related parties",
     "amount_cr": 1.6566
    },
@@ -723,7 +773,12 @@
    {
     "lender_or_type": "Kotak Credit Opportunities Fund",
     "amount_cr": 65,
-    "note": "Corporate guarantee by IIRM Holdings for NCD issuance by India Insure (material subsidiary) of 6,500 secured NCDs of face value INR 1,00,000 each aggregating INR 65 crore"
+    "note": "India Insure issued 6,500 senior, unlisted, unrated, redeemable, secured, non-convertible debentures of face value INR 1,00,000 each; IIRM Holdings provided corporate guarantee"
+   },
+   {
+    "lender_or_type": "None",
+    "amount_cr": 0,
+    "note": "The Company did not have any outstanding loans or borrowings or interest thereon due to any lender during the year."
    },
    {
     "lender_or_type": "Non-current borrowings",
@@ -736,29 +791,39 @@
     "note": "No short-term borrowings"
    },
    {
-    "lender_or_type": "Banks (Secured - Vehicle loans)",
+    "lender_or_type": "Banks (Vehicle loans - secured)",
     "amount_cr": 1.5955,
     "note": "Interest 8.5%-9.34%, repayable in 24-60 months EMI"
    },
    {
-    "lender_or_type": "Banks (Unsecured)",
+    "lender_or_type": "Banks (Cash Credit / Working Capital - secured)",
+    "amount_cr": 6.4064,
+    "note": "Included in current borrowings"
+   },
+   {
+    "lender_or_type": "Non-convertible debentures (secured)",
+    "amount_cr": 65.0,
+    "note": "Coupon rate 12.00% quarterly, Rs 6,500 lakh as on 31 March 2026"
+   },
+   {
+    "lender_or_type": "Banks (Unsecured loans)",
     "amount_cr": 6.1587,
     "note": "Interest 8.3%-10.3%, repayable in 24-48 months EMI"
    },
    {
-    "lender_or_type": "Others (Unsecured)",
+    "lender_or_type": "Others (Unsecured loans)",
     "amount_cr": 3.5059,
     "note": "Interest 8.3%-10.3%, repayable in 24-48 months EMI"
    },
    {
-    "lender_or_type": "Non-convertible debentures",
-    "amount_cr": 65.0,
-    "note": "Coupon rate 12.00% quarterly payable"
+    "lender_or_type": "Related parties (Unsecured)",
+    "amount_cr": 0.0,
+    "note": "Current borrowings from related parties nil as at 31 March 2026"
    },
    {
-    "lender_or_type": "Related parties",
-    "amount_cr": 0.0,
-    "note": "Non-current borrowing"
+    "lender_or_type": "Kotak Credit Opportunities Fund",
+    "amount_cr": 65,
+    "note": "Proposed issuance of up to 6,500 Senior, Unlisted, Unrated, Redeemable, Secured, Non-Convertible Debentures of face value INR 1,00,000 each by India Insure Risk Management and Insurance Broking Services Private Limited on private placement basis."
    }
   ],
   "contingent_liabilities": [

@@ -6,7 +6,8 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 742743,
  "chunks": 19,
- "chunks_ok": 18,
+ "chunks_ok": 19,
+ "reread": 2,
  "facts": {
   "business": {
    "description": "Transindia Real Estate Limited is a real estate and infrastructure development company engaged in investing, developing, leasing, and managing logistics parks, warehousing infrastructure, container freight stations, inland container depots, commercial office spaces, and other integrated real estate assets.",
@@ -19,7 +20,7 @@
     {
      "name": "Commercial Office Space",
      "share_of_revenue_pct": null,
-     "note": "Premium office spaces with leasing-led growth approach, stable rental income, portfolio diversification"
+     "note": "Premium office spaces with leasing-led growth approach, stable recurring income, portfolio diversification"
     },
     {
      "name": "CFS/ICD Operations",
@@ -29,7 +30,7 @@
     {
      "name": "Strategic Land Bank",
      "share_of_revenue_pct": null,
-     "note": "~300 acres strategic land reserves (including planned development) for future expansion across logistics, industrial, commercial, emerging asset classes"
+     "note": "~300 acres strategic land reserves (including planned development) for future expansion across logistics, industrial, commercial, emerging real estate segments"
     },
     {
      "name": "Warehousing infrastructure",
@@ -62,7 +63,7 @@
      "note": ""
     },
     {
-     "name": "Logistics parks and commercial properties",
+     "name": "Logistics parks and warehousing",
      "share_of_revenue_pct": null,
      "note": "Revenue includes income from logistics parks and commercial properties"
     },
@@ -92,19 +93,19 @@
      "note": "Rental income arising from investment properties before depreciation was Rs 4,545 lakhs in FY2026 and Rs 4,708 lakhs in FY2025"
     },
     {
-     "name": "Leasing of cranes and equipment",
+     "name": "Income from leasing of crane and equipment",
      "share_of_revenue_pct": null,
      "note": "Income from leasing was Rs 152 lakhs in FY2026 and Rs 465 lakhs in FY2025"
     },
     {
      "name": "Equipment hiring",
      "share_of_revenue_pct": null,
-     "note": "Revenue of Rs 152 lakhs in FY2026 vs Rs 465 lakhs in FY2025"
+     "note": "Revenue of Rs 152 lakhs in FY2026 and Rs 465 lakhs in FY2025"
     },
     {
      "name": "Rentals from Logistics park and commercial properties",
      "share_of_revenue_pct": null,
-     "note": "Revenue of Rs 4,545 lakhs in FY2026 vs Rs 4,708 lakhs in FY2025"
+     "note": "Revenue of Rs 4,545 lakhs in FY2026 and Rs 4,708 lakhs in FY2025"
     },
     {
      "name": "Logistics Park and commercial properties",
@@ -114,21 +115,21 @@
     {
      "name": "Logistics Park",
      "share_of_revenue_pct": 94.3,
-     "note": "Revenue of Rs 7,709 lakhs for year ended 31 March 2026"
+     "note": "Revenue of Rs 7,709 lakh for year ended 31 March 2026"
     }
    ],
    "customers": [
-    "3PL",
-    "manufacturing",
-    "retail",
-    "e-commerce",
-    "engineering",
-    "FMCG",
-    "corporate enterprises",
     "Instakart",
     "Allcargo Supply Chain",
     "Crown Logistics",
     "Credila Solutions",
+    "Caterpillar India Private Limited",
+    "3PL",
+    "manufacturing",
+    "retail",
+    "e-commerce",
+    "FMCG",
+    "logistics sectors",
     "Logistics and supply chain operators",
     "Manufacturing companies",
     "Engineering businesses",
@@ -136,7 +137,7 @@
     "Consumer goods companies",
     "E-commerce players",
     "Retailers",
-    "Corporate occupiers"
+    "Other corporate occupiers"
    ],
    "geographies": [
     {
@@ -164,10 +165,6 @@
      "share_pct": null
     },
     {
-     "name": "Gurugram",
-     "share_pct": null
-    },
-    {
      "name": "Mubarikpur",
      "share_pct": null
     },
@@ -181,6 +178,18 @@
     },
     {
      "name": "Vavandhal",
+     "share_pct": null
+    },
+    {
+     "name": "Gurugram",
+     "share_pct": null
+    },
+    {
+     "name": "Key Tier I markets",
+     "share_pct": null
+    },
+    {
+     "name": "Strategic industrial corridors",
      "share_pct": null
     },
     {
@@ -242,7 +251,7 @@
      "capacity": "38.48 acres planned development (warehousing)"
     },
     {
-     "location": "JNPT Khopta, Maharashtra",
+     "location": "JNPT Khopta",
      "capacity": "7.00 acres, 0.15 mn sq. ft. warehouse infrastructure"
     },
     {
@@ -259,11 +268,31 @@
     },
     {
      "location": "Andheri East, Mumbai",
-     "capacity": "36,670 sq. ft. upcoming commercial office (acquired during year)"
+     "capacity": "36,670 sq. ft. upcoming commercial office (acquired)"
     },
     {
      "location": "Mubarikpur",
      "capacity": "52.3-acre PFT project"
+    },
+    {
+     "location": "Bhiwandi",
+     "capacity": "Development opportunity"
+    },
+    {
+     "location": "Dankuni",
+     "capacity": "Development opportunity"
+    },
+    {
+     "location": "Andheri East, Mumbai",
+     "capacity": "36,670 sq. ft. commercial office space"
+    },
+    {
+     "location": "Allcargo House",
+     "capacity": "18,906 sq. ft. leased to Credila Solutions"
+    },
+    {
+     "location": "Gurugram",
+     "capacity": "Leased commercial office asset (via Comptech Solutions acquisition)"
     },
     {
      "location": "Mubarikpur",
@@ -287,11 +316,11 @@
     },
     {
      "location": "Chennai CFS",
-     "capacity": "Rooftop solar plant installed - Capacity = 160 kWp; Electricity procurement from Group captive model for Chennai CFS of 2,50,000 units (47%) per year"
+     "capacity": "Rooftop solar plant installed - Capacity = 160 kWp; Electricity procurement from Group captive model of 2,50,000 units (47%) per year"
     },
     {
      "location": "Koproli",
-     "capacity": "STP at Koproli \u2013 75KLD (Water Conservation \u2013 using treated water for flushing in all the warehouses)"
+     "capacity": "STP - 75KLD (Water Conservation \u2013 using treated water for flushing in all the warehouses)"
     }
    ],
    "value_chain_position": "manufacturer",
@@ -300,30 +329,31 @@
     "retail",
     "e-commerce",
     "third-party logistics (3PL)",
-    "engineering",
     "FMCG",
-    "corporate enterprises",
+    "engineering",
     "import-export oriented businesses",
-    "Logistics",
-    "Warehousing",
+    "corporate/enterprise office occupiers",
+    "Logistics and supply chain",
+    "Chemicals",
+    "Consumer goods",
     "Commercial office",
     "Industrial",
+    "Warehousing",
+    "logistics",
     "commercial",
     "trade",
     "real estate",
-    "logistics parks",
-    "Commercial property",
     "Commercial properties",
     "commercial property rental"
    ],
    "brands_or_certifications": [
     "IGBC Platinum Rating (Decathlon facility at Malur)",
     "Best Industrial & Warehousing Project of the Year (Jhajjar Logistics Park)",
-    "Top 10 'Logistics Champion Companies' at ISCM Indian Logistics Strategy Summit",
-    "Allcargo House",
+    "Top 10 'Logistics Champion Companies' industrial space category (ISCM Indian Logistics Strategy Summit)",
     "Allcargo Group ecosystem",
-    "BitSight Security Rating of ~780",
-    "Information Security Management System (ISMS)"
+    "Transindia Real Estate Limited",
+    "Information Security Management System (ISMS)",
+    "BitSight Security Rating of ~780"
    ]
   },
   "outlook": [
@@ -336,20 +366,24 @@
     "period": "going forward"
    },
    {
-    "statement": "India's growth outlook remains favourable, supported by resilient private consumption, improving private investment sentiment, sustained government capital expenditure, and continued infrastructure development. Investments in transportation, warehousing, industrial and multimodal logistics infrastructure are expected to strengthen long-term growth prospects for the logistics and transportation sector.",
-    "period": "FY2026 and beyond"
+    "statement": "India's real estate market projected to reach nearly USD 1 trillion by 2030, reflecting sector's growing strategic importance.",
+    "period": "by 2030"
    },
    {
-    "statement": "The outlook for India's real estate investment industry remains positive, supported by stable economic growth, rising infrastructure investments, strong domestic consumption, continued formalisation of the economy, growing global investor interest, and institutional investors expected to continue increasing allocations towards commercial office assets, warehousing and logistics infrastructure, mixed-use developments, data centres, and yield-generating real estate platforms.",
+    "statement": "India's growth outlook remains favourable, supported by resilient private consumption, improving private investment sentiment, sustained government capital expenditure, and continued infrastructure development. Investments in transportation, warehousing, industrial and multimodal logistics infrastructure are expected to strengthen long-term growth prospects for the logistics and transportation sector.",
+    "period": "FY27 and beyond"
+   },
+   {
+    "statement": "The outlook for India's real estate investment industry remains positive, supported by stable economic growth, rising infrastructure investments, strong domestic consumption, continued formalisation of the economy, growing global investor interest, and institutional investors expected to continue increasing allocations towards commercial office assets, warehousing and logistics infrastructure, mixed-use developments, data centres, yield-generating real estate platforms.",
     "period": "Long-term"
    },
    {
-    "statement": "Priorities for the year ahead are to strengthen recurring income streams, advance projects through defined development milestones, and selectively recycle capital to create capacity for new opportunities. Focus on converting opportunities into well-executed assets while maintaining financial discipline and strengthening long-term shareholder value.",
-    "period": "FY2027"
+    "statement": "Our priorities for the year ahead are clear: strengthen recurring income streams, advance projects through defined development milestones, and selectively recycle capital to create capacity for new opportunities. We remain disciplined in evaluating investments, with a focus on asset quality, location, cash-flow potential, feasibility, and long-term returns.",
+    "period": "FY27"
    },
    {
     "statement": "The Company remains focused on strengthening recurring income streams, improving asset utilisation, and creating long-term shareholder value through strategic investments across high-potential real estate and infrastructure opportunities.",
-    "period": "F.Y.2025-26"
+    "period": "ongoing"
    },
    {
     "statement": "Continue focusing on sustainability, operational excellence, and future-ready developments aligned with evolving infrastructure and ESG trends.",
@@ -358,61 +392,63 @@
    {
     "statement": "Supported by disciplined capital allocation, prudent project selection and strong execution capabilities, Transindia Real Estate Limited remains well positioned to capitalise on India's favourable industrial, logistics and infrastructure growth opportunities while creating sustainable long-term value for its stakeholders.",
     "period": "ongoing"
-   },
-   {
-    "statement": "These initiatives continue to make operations faster, smarter, more transparent, and increasingly customer-centric, while supporting sustainable growth and long-term value creation.",
-    "period": "future"
-   },
-   {
-    "statement": "nothing has come to our attention, which causes us to believe that any material uncertainty exists as on the date of the audit report indicating that the Company is not capable of meeting its liabilities existing at the date of balance sheet as and when they fall due within a period of one year from the balance sheet date",
-    "period": "one year from the balance sheet date"
    }
   ],
   "capex_plans": [
    {
-    "item": "Mubarikpur PFT project development",
+    "item": "Mubarikpur PFT project (52.31-acre)",
     "amount_cr": null,
-    "timeline": "Construction activities commenced during FY2025-26"
+    "timeline": "Construction activities commenced during F.Y.2025-26"
    },
    {
     "item": "Acquisition of 36,670 sq. ft. premium commercial office space at Andheri East, Mumbai",
     "amount_cr": null,
-    "timeline": "During FY2025-26"
+    "timeline": "During F.Y.2025-26"
    },
    {
-    "item": "Bhiwandi integrated logistics platform development",
+    "item": "Mubarikpur planned development (73.39 acres, 2.08 mn sq. ft. industrial, logistics, mixed use)",
     "amount_cr": null,
-    "timeline": "Upcoming/planned"
+    "timeline": "Upcoming"
    },
    {
-    "item": "Mubarikpur industrial, logistics and mixed-use development (73.39 acres, 2.08 mn sq. ft.)",
+    "item": "Bhiwandi integrated logistics platform (43.85 acres)",
     "amount_cr": null,
-    "timeline": "Upcoming/planned"
+    "timeline": "Upcoming"
    },
    {
-    "item": "Dankuni planned development (38.48 acres, warehousing)",
+    "item": "Dankuni planned development (38.48 acres warehousing)",
     "amount_cr": null,
-    "timeline": "Upcoming/planned"
+    "timeline": "Upcoming"
    },
    {
     "item": "Mubarikpur PFT project development",
     "amount_cr": null,
-    "timeline": "Commenced development activities during FY2025-26"
+    "timeline": "Commenced development activities during FY26"
    },
    {
-    "item": "Bhiwandi and Dankuni opportunities development",
+    "item": "Bhiwandi development opportunity",
     "amount_cr": null,
     "timeline": "Progressing as part of strategy to build scale across high-demand logistics markets"
    },
    {
-    "item": "Andheri East commercial office acquisition",
+    "item": "Dankuni development opportunity",
     "amount_cr": null,
-    "timeline": "Completed during FY2025-26"
+    "timeline": "Progressing as part of strategy to build scale across high-demand logistics markets"
+   },
+   {
+    "item": "Andheri East acquisition",
+    "amount_cr": null,
+    "timeline": "During FY26"
    },
    {
     "item": "Comptech Solutions Private Limited acquisition (controlling stake)",
     "amount_cr": null,
-    "timeline": "Proposed during FY2025-26"
+    "timeline": "Proposed during FY26"
+   },
+   {
+    "item": "Strategic land reserves evaluation (300+ acres)",
+    "amount_cr": null,
+    "timeline": "Ongoing, selective evaluation matching development intensity with market demand"
    },
    {
     "item": "Mubarikpur PFT project development",
@@ -425,19 +461,9 @@
     "timeline": "commencing development"
    },
    {
-    "item": "integrated, cloud-native digital finance platform comprising Zoho Books, Zoho Expense and Zoho Analytics",
-    "amount_cr": null,
-    "timeline": "During F.Y.2025-26, the Company is at advance stage of implementing"
-   },
-   {
     "item": "Estimated amount of contracts remaining to be executed on capital account and towards acquisition of interests not provided for",
     "amount_cr": 85.92,
     "timeline": "As at 31 March 2026"
-   },
-   {
-    "item": "Utilization of Cash Investments towards CAPEX",
-    "amount_cr": null,
-    "timeline": "FY 2025-26"
    },
    {
     "item": "Estimated amount of contracts remaining to be executed on capital account and towards acquisition of interests not provided for",
@@ -453,6 +479,26 @@
   "orders_or_contracts": [
    {
     "statement": "Leased 18,906 sq. ft. of premium office space to Credila Solutions at Allcargo House property",
+    "value_cr": null
+   },
+   {
+    "statement": "Successfully developed and leased approximately 2.0 million sq. ft. of warehousing infrastructure across India to marquee customers including Instakart, Allcargo Supply Chain, and Crown Logistics (2020)",
+    "value_cr": null
+   },
+   {
+    "statement": "Successfully delivered approximately 4.0 million sq. ft. of Grade A warehousing infrastructure across Delhi-NCR, Bengaluru, and Hyderabad (2021)",
+    "value_cr": null
+   },
+   {
+    "statement": "Divested Jhajjar Logistics Park in Haryana to Blackstone-managed funds at enterprise valuation of approximately \u20b9625 crore (2024)",
+    "value_cr": 625
+   },
+   {
+    "statement": "Completed downsale transaction with Blackstone, exiting approximately 4.80 million sq. ft. of built-to-suit warehousing assets across India (2024)",
+    "value_cr": null
+   },
+   {
+    "statement": "Exited Hosur facility through strategic sale to Caterpillar India Private Limited during Q4 F.Y.2024-25 (2025)",
     "value_cr": null
    },
    {
@@ -472,35 +518,35 @@
     "value_cr": null
    },
    {
-    "statement": "Acquisition of rights and interests in Target Companies from promoter group companies for total purchase consideration of Rs 27,778 lakhs",
+    "statement": "Acquisition of rights and interests in Target Companies (Gorsai Logistics Park Private Limited, Dighanta Landscape Private Limited, Panchghara Landscape Private Limited, Panchghara Logistics Parks Private Limited, PCPL Industrial & Logistic Park (Hoskote) Private Limited) from promoter group companies for total purchase consideration of Rs 27,778 lakhs based on third party valuation report.",
     "value_cr": 277.78
    },
    {
-    "statement": "Payment of Rs 16,158 lakhs to promoter group companies towards acquisition",
+    "statement": "Payment of Rs 16,158 lakhs to promoter group companies towards acquisition of rights and interests in Target Companies during previous year.",
     "value_cr": 161.58
    },
    {
-    "statement": "Additional payment of Rs 4,479 lakhs as advance towards land acquisition to Target Companies and promoters",
+    "statement": "Additional payment of Rs 4,479 lakhs as advance towards land acquisition to Target Companies and its promoters subsequent to reporting period.",
     "value_cr": 44.79
    },
    {
-    "statement": "Purchase of Investment Property by wholly owned subsidiary AGL Warehousing Private Limited for total consideration of Rs 10,730 lakhs",
+    "statement": "Share Purchase Agreements for acquisition of 100% equity share capital of Panchghara Landscape Private Limited (effective April 28, 2026), Panchghara Logistics Parks Private Limited (effective May 02, 2026), and Dighanta Landscape Private Limited (effective May 06, 2026), making them wholly owned subsidiaries.",
+    "value_cr": null
+   },
+   {
+    "statement": "Purchase of Investment Property by wholly owned subsidiary AGL Warehousing Private Limited from Allnet Financial Services Private Limited, Sealand Cranes Private Limited, Talentos (India) Private Limited and Avash Builders & Infrastructure Private Limited for total consideration of Rs 10,730 lakhs during previous year.",
     "value_cr": 107.3
    },
    {
-    "statement": "Sale of investment property by Madanhatti Logistics and Industrial Parks Private Limited for total consideration of Rs 6,776 lakhs to Caterpillar India Private Limited",
+    "statement": "Sale of investment property (Land, building and other appurtenance) by wholly owned subsidiary Madanhatti Logistics and Industrial Parks Private Limited to Caterpillar India Private Limited for total consideration of Rs 6,776 lakhs, concluded during previous year.",
     "value_cr": 67.76
    },
    {
-    "statement": "Holding Company entered into a Memorandum of Understanding (MOU) with Allcargo Terminals Limited (ATL) in relation to the proposed development of a Private Freight Terminal at Farukhnagar through Allcargo Inland Park Private Limited (AIPPL), a wholly owned subsidiary. Received a deposit of Rs 500 Lakhs from ATL during the quarter ended 31st March 2026.",
+    "statement": "MOU with Allcargo Terminals Limited for proposed development of a Private Freight Terminal at Farukhnagar through Allcargo Inland Park Private Limited",
     "value_cr": 5
    },
    {
-    "statement": "Madanahatti Logistics and Industrial Parks Private Limited (wholly owned subsidiary) sold investment property (Land, building and other appurtenance) for a total consideration of Rs 6,776 Lakhs to Caterpillar India Private Limited. Final Sales Deed executed and transaction concluded during the year.",
-    "value_cr": 67.76
-   },
-   {
-    "statement": "Sale of investment property comprising land situated at Village Kandhroli Tarfe, Vankhal, and Wavandhal, Taluka Khalapur, District Raigad, Maharashtra for a total consideration of Rs 1,407 Lakhs. Sale Deed executed dated 12th November 2025 and 01st December 2025. Gain of Rs 114 Lakhs recognised as Exceptional Item.",
+    "statement": "Sale of investment property comprising land situated at Village Kandhroli Tarfe, Vankhal, and Wavandhal, Taluka Khalapur, District Raigad, Maharashtra",
     "value_cr": 14.07
    },
    {
@@ -508,7 +554,7 @@
     "value_cr": 277.78
    },
    {
-    "statement": "Purchase of Investment Property through wholly owned subsidiary AGL Warehousing Private Limited for total consideration of Rs 10,730 Lakhs",
+    "statement": "Purchase of Investment Property by AGL Warehousing Private Limited from Allnet Financial Services Private Limited, Sealand Cranes Private Limited, Talentos (India) Private Limited and Avash Builders & Infrastructure Private Limited for total consideration of Rs 10,730 Lakhs",
     "value_cr": 107.3
    },
    {
@@ -523,6 +569,7 @@
    "Evolving supply chain realignments",
    "Known or unknown risks or uncertainties materialising",
    "Underlying assumptions proving inaccurate",
+   "Forward-looking statements may not be realised",
    "Geopolitical tensions",
    "Commodity price volatility",
    "Global trade disruptions",
@@ -531,35 +578,31 @@
    "Housing sector challenges in China",
    "Subdued domestic consumption in China",
    "Tighter global financial conditions",
-   "No commodity price risk as the Company is in the real estate industry; no commodity hedging activity.",
-   "absence of Service Organisation Controls (SOC) Report there is no independent evidence verifiable as to whether audit trail feature is enabled for direct changes to the data while using certain access rights that may be available with service provider",
-   "in absence of Service Organisation Controls (SOC) Report we are unable to comment whether the audit trail has been preserved (at Database level) as per statutory requirements for record retention",
-   "Impairment of investment in Avvashya Inland Park Private Limited (Rs 524 lakhs in FY2026)",
-   "Impairment allowance on loans to subsidiaries (Rs 244 lakhs in FY2026)",
-   "Provision for impairment of interest on loans to subsidiaries (Rs 90 lakhs in FY2026)",
-   "Significant increase in credit risk on trade receivables (Rs 1,264 lakhs allowance as at 31 March 2026)",
-   "Contingent liabilities including claims not acknowledged as debt (Chennai Land Rs 189 lakhs, Stamp duty deficit Malur Property Rs 771 lakhs)",
-   "Letters of undertaking to provide need-based unconditional financial support to 12 subsidiaries",
-   "Claims, demand and obligations pertaining to demerged undertaking not acknowledged as liability (value cannot be accurately determined)",
-   "Conditions Subsequent (CS) remain outstanding subject to investor satisfaction",
-   "Deadlines for meeting CS may be extended until all CS are satisfied",
-   "Income Tax search conducted under Section 132 at Company premises and residence of key management personnel",
-   "Block assessment order raising demand of Rs 3 lakh",
-   "Penalty proceedings initiated under Section 158BFA(2) of Income-tax Act",
-   "Audit trail feature not independently verifiable for other accounting software (Microsoft) due to absence of SOC Report",
-   "Trade receivables with significant increase in credit risk: Rs 1,264 Lakhs (FY2026) and Rs 1,652 Lakhs (FY2025)",
-   "Disputed trade receivables with significant increase in credit risk: Rs 601 Lakhs (FY2026) and Rs 951 Lakhs (FY2025)",
-   "Capital advances doubtful: Rs 100 Lakhs (FY2026 and FY2025)",
-   "Security deposits doubtful: Rs 6 Lakhs (FY2026)",
-   "Title deeds of certain immovable properties not held in the name of the Holding Company (promoter holding land in Nagpur and Khopta, Kacherpada; Allcargo Logistics Limited holding land in Chennai and Malur)",
-   "One current account title still remains in the name of the Demerged Company (Allcargo Logistics Limited)",
+   "External risks arising from geopolitical tensions, commodity price volatility, and global trade disruptions",
+   "No commodity price risk as the company is in the real estate industry; no commodity hedging activity.",
+   "Impairment loss recognised on investment in Avvashya Inland Park Private Limited of Rs 524 lakhs based on management's assessment of recoverable amount",
+   "Impairment allowance on loans to subsidiaries of Rs 244 lakhs and interest of Rs 90 lakhs relating to four subsidiaries based on management's assessment of recoverability",
+   "Claims against the Company not acknowledged as debt - Chennai Land of Rs 189 lakhs",
+   "Claims against the Company not acknowledged as debt (Stamp duty deficit) - Malur Property of Rs 771 lakhs",
+   "Letters of undertakings to provide need based unconditional financial support to 12 subsidiaries",
+   "Bank guarantees of Rs 77 lakhs",
+   "Certain assets were offered as security for borrowings by entities over which Key Management Personnel exercise significant influence (securities released during the year)",
    "Market risk primarily related to interest rate risk",
+   "Credit risk from operating activities (trade receivables) and financing activities",
+   "Liquidity risk in meeting commitments associated with financial instruments",
+   "Excessive risk concentration when counterparties engaged in similar business activities or geographical region",
+   "Conditions Subsequent (CS) under SSPA remain outstanding and subject to investor satisfaction, with deadlines extendable by mutual agreement",
+   "Certain substantive conditions precedent under transaction documents for acquisition of Target Companies remained outstanding as at 31 March 2026",
+   "Income Tax search conducted under Section 132 at Company premises and residence of key management personnel; block assessment order raised demand of Rs 3 lakh; penalty proceedings initiated under Section 158BFA(2)",
+   "Audit trail feature for other accounting software (Microsoft) lacks SOC Report, unable to assess compliance with statutory record-retention requirements",
+   "CARO qualification/adverse remarks for Holding Company (Transindia Real Estate Limited) and subsidiary Allcargo Inland Park Private Limited under clause 1(c)",
    "Credit risk from operating activities (primarily trade receivables) and financing activities",
    "Liquidity risk - risk that the Group will encounter difficulty in meeting commitments associated with financial instruments",
    "Excessive risk concentration when counterparties engaged in similar business activities or same geographical region",
-   "Conditions Subsequent (CS) remain outstanding for BRE Asia Urban Holdings Limited transaction",
-   "Income Tax search proceedings and block assessment order raising demand of Rs 3 Lakhs",
-   "Penalty proceedings initiated under Section 158BFA(2) of Income-tax Act, 1961",
+   "Income Tax search conducted under Section 132 at Holding Company premises and residence of key management personnel",
+   "Block assessment order raising demand of Rs 3 Lakhs",
+   "Penalty proceedings initiated under Section 158BFA(2) of Income-tax Act",
+   "Outstanding Conditions Subsequent (CS) in transaction with BRE Asia Urban Holdings Limited",
    "Audit trail compliance issues with certain accounting software lacking SOC Report"
   ],
   "borrowings": [
@@ -589,74 +632,63 @@
     "note": "No specific borrowing details provided in this section"
    },
    {
-    "lender_or_type": "Banks/Financial Institutions",
-    "note": "The Company has not defaulted in repayment of loans or other borrowings or in the payment of interest thereon to any lender. The Company has not been declared willful defaulter by any bank or financial institution or government or any government authority. The Company has not obtained any term loans during the year. The Company has not raised any funds on a short-term basis during the year. On an overall examination of the financial statements of the Company, we report that the Company has not taken any funds from any entity or person, specifically on account of or to meet the obligations of its subsidiary companies. The Company has not raised loans during the year on the pledge of securities held in its subsidiaries."
-   },
-   {
-    "lender_or_type": "Bank Term loan",
+    "lender_or_type": "Non-current borrowings",
     "amount_cr": 0,
-    "note": "No outstanding as at 31 March 2026 (Rs 3,887 lakhs repaid during FY2025)"
+    "note": "Opening balance Rs 3,887 lakhs, fully repaid during FY2026"
    },
    {
     "lender_or_type": "Current borrowings",
     "amount_cr": 0,
-    "note": "No outstanding as at 31 March 2026 (Rs 1,943 lakhs repaid during FY2025)"
+    "note": "Opening balance Rs 1,943 lakhs, fully repaid during FY2026"
    },
    {
-    "lender_or_type": "Class A Optionally Convertible Debentures",
-    "amount_cr": 10.78,
-    "note": "1,07,78,147 Class A OCDs fully redeemed by Madanhatti Logistics and Industrial Parks Private Limited"
+    "lender_or_type": "All borrowings repaid",
+    "amount_cr": 0.0,
+    "note": "Company has fully repaid all outstanding borrowings during the financial year ended 31 March 2025"
+   },
+   {
+    "lender_or_type": "Class A Optionally Convertible Debentures (Class A OCDs)",
+    "amount_cr": null,
+    "note": "1,07,78,147 Class A OCDs fully redeemed by Madanhatti Logistics and Industrial Parks Private Limited from proceeds of investment property sale; impairment loss of Rs 682 lakhs recognised on redemption"
    },
    {
     "lender_or_type": "No outstanding borrowings as at 31 March 2026",
     "amount_cr": 0,
     "note": "The Holding Company has fully repaid all outstanding borrowings during the financial year ended 31 March 2026"
-   },
-   {
-    "lender_or_type": "Borrowings (including short-term borrowings)",
-    "amount_cr": 0,
-    "note": "As per reconciliation of segment liabilities for 31 March 2026 and 31 March 2025"
    }
   ],
   "auditor": {
    "name": "M/s. C. C. Dangi & Associates",
    "opinion": "The Statutory Auditor's Report do not contain any qualification, reservation or adverse remark or disclaimer.",
    "qualifications_or_emphasis": [
-    "No audit qualification on the Company's financial statements during the year under review.",
-    "The Company has used ERP-based accounting software systems for maintaining its books of account which has a feature of recording audit trail (edit log) facility and the same has operated throughout the year for all relevant transactions recorded in the softwares, except, as described in note 39 to the Standalone Financial Statements, in absence of Service Organisation Controls (SOC) Report there is no independent evidence verifiable as to whether audit trail feature is enabled for direct changes to the data while using certain access rights that may be available with service provider. Further, during the course of our audit we did not come across any instance of audit trail feature being tampered with in respect of the accounting softwares where audit trail has been enabled. Additionally, the audit trail of relevant prior years has been preserved by the Company as per the statutory requirements for record retention, except for the reasons stated in Note 39 to the Standalone Financial Statements, in absence of Service Organisation Controls (SOC) Report we are unable to comment whether the audit trail has been preserved (at Database level) as per statutory requirements for record retention.",
-    "Proper books of account as required by law have been kept by the Company so far as it appears from our examination of those books, except for the matters stated in paragraph 2(i)(vi) below on reporting under Rule 11(g).",
-    "CARO qualification clause 1(c) for TransIndia Real Estate Limited (Holding company)",
-    "CARO qualification clause 1(c) for Allcargo Inland Park Private Limited (Subsidiary)",
-    "Audit trail feature not independently verifiable for other accounting software (Microsoft) due to absence of SOC Report for Holding company and 2 subsidiaries",
-    "Proper books of account maintained except for matters stated in Rule 11(g) reporting",
+    "Post-facto approvals obtained from Audit Committee and Shareholders for three material related party transactions instead of prior approval as required under Regulation 23(2) and 23(4) of SEBI (LODR) Regulations, 2015 (for year ended 31.03.2025, regularised during review period)",
+    "Proper books of account maintained except for matters stated in paragraph 2(i)(vi) on reporting under Rule 11(g) regarding audit trail feature not enabled for direct changes to data using certain access rights with service provider, and inability to comment on preservation of audit trail at database level due to absence of SOC report.",
+    "Proper books of account kept except for matters stated in paragraph 2(i)(vi) on reporting under Rule 11(g) regarding audit trail",
+    "CARO qualification/adverse remarks for Holding Company (Transindia Real Estate Limited) and subsidiary Allcargo Inland Park Private Limited under clause 1(c)",
+    "Audit trail feature for other accounting software (Microsoft) lacks SOC Report; unable to assess whether audit trail preserved in compliance with statutory record-retention requirements",
     "Our aforesaid report under Section 143(3)(i) of the Act on the adequacy and operating effectiveness of the internal financial controls with reference to consolidated financial statement in so far as it relates to 2 subsidiaries is based on the corresponding reports of the auditors of such companies incorporated in India. Our opinion is not modified in respected of these matters with respect to our reliance on the work done by and on the reports of the other auditors.",
     "Unable to assess whether audit trail has been preserved in compliance with statutory record-retention requirements for certain accounting software due to absence of SOC Report"
-   ],
-   "key_audit_matters": [
-    "We have determined that there are as no such key audit matters to be communicated in our report."
    ]
   },
   "governance": {
    "director_changes": [
-    "Mr. Ram Walase appointed as Whole Time Director & CEO w.e.f. August 07, 2025",
-    "Mr. Mahendra Kumar Chouhan appointed as Non-Executive Independent Director w.e.f. April 01, 2026",
-    "Ms. Nishka Hegde appointed as Non-Executive Non-Independent Director w.e.f. January 30, 2026",
-    "Mr. Vinit Prabhugaonkar resigned as Non-Executive Independent Director w.e.f. March 30, 2026",
-    "Ms. Shloka Shetty resigned as Non-Executive Non-Independent Director w.e.f. January 30, 2026",
+    "Mr. Ram Walase appointed as Whole Time Director & Chief Executive Officer w.e.f. August 07, 2025",
+    "Mr. Mahendra Kumar Chouhan appointed as Non-Executive, Independent Director w.e.f. April 01, 2026",
+    "Ms. Nishka Hegde appointed as Non-Executive, Non-Independent Director w.e.f. January 30, 2026",
+    "Mr. Vinit Prabhugaonkar resigned as Non-Executive, Independent Director w.e.f. March 30, 2026",
+    "Ms. Shloka Shetty resigned as Non-Executive, Non-Independent Director w.e.f. January 30, 2026",
     "Re-appointment of Mr. Jatin Chokshi (DIN:00495015) as Managing Director, liable to retire by rotation",
-    "Mr. Ram Walase appointed as Whole Time Director w.e.f. August 07, 2025 for 3 years",
-    "Ms. Nishika Hegde appointed as Non-Executive, Non-Independent Director w.e.f. January 30, 2026",
-    "Ms. Shloka Shetty resigned as Non-Executive, Non-Independent Director w.e.f. close of business hours January 30, 2026",
-    "Mr. Vinit Prabhugaonkar resigned as Non-Executive, Independent Director w.e.f. close of business hours March 30, 2026",
-    "Mr. Mahendra Kumar Chouhan appointed as Non-Executive, Independent Director w.e.f. April 01, 2026 for 5 years",
+    "Mr. Ram Walase appointed as Whole Time Director with effect from August 07, 2025 for a term of three consecutive years",
+    "Ms. Nishika Hegde appointed as Non-Executive, Non-Independent Director, approved by Members via Postal Ballot results declared March 29, 2026",
+    "Ms. Shloka Shetty resigned as Non-Executive, Non-Independent Director with effect from close of business hours on January 30, 2026",
+    "Mr. Vinit Prabhugaonkar resigned as Non-Executive, Independent Director with effect from close of business hours on March 30, 2026",
+    "Mr. Mahendra Kumar Chouhan appointed as Non-Executive, Independent Director for first term of five consecutive years commencing April 01, 2026, subject to Members' approval",
     "Mr. Ram Walase was appointed as Whole Time Director w.e.f. August 07,2025.",
     "Ms. Shloka Shetty resigned as Non-Executive, Non-Independent Director w.e.f. January 30, 2026.",
     "Ms. Nishika Hegde appointed as Non-Executive, Non-Independent Director w.e.f. January 30, 2026.",
     "Mr. Vinit Prabhugaonkar resigned as Non-Executive, Independent Director w.e.f. March 30, 2026.",
-    "Mr. Ram Walase appointed as Whole Time Director & Chief Executive Officer w.e.f. August 07, 2025.",
-    "Ms. Nishika Adarsh Hegde appointed as Director w.e.f. January 30, 2026.",
-    "The changes in the composition of the Board of Directors that took place during the period under review were carried out in compliance with the provisions of the Act.",
-    "There has been no resignation of statutory auditors during the year",
+    "Ms. Nishika Adarsh Hegde appointed as Director w.e.f. January 30, 2026",
+    "Changes in the composition of the Board of Directors took place during the period under review and were carried out in compliance with the provisions of the Act.",
     "Ms. Nishika Hegde appointed as Non-executive Independent director w.e.f. 30 January 2026",
     "Ms. Shloka Shetty resigned as Non-executive Non Independent director w.e.f. January 30, 2026",
     "Mr. Vinit Prabhugaokar resigned as Non-executive Independent director w.e.f. March 30, 2026",
@@ -795,20 +827,16 @@
      "role": "Chief Information Officer"
     },
     {
-     "name": "Mr. Manish Kumar Sinha",
-     "role": "Head-Real Estate (Senior Management Personnel)"
-    },
-    {
      "name": "Nishika Hegde",
      "role": "Non-Executive Director"
     },
     {
      "name": "Jatin Chokshi",
-     "role": "Managing Director & Chairperson of CSR Committee"
+     "role": "Managing Director & Chairperson of CSR Committee (DIN: 00495015)"
     },
     {
-     "name": "Mr. Shashi Kiran Shetty",
-     "role": "Promoter"
+     "name": "Ram Walase",
+     "role": "Whole Time Director & Chief Executive Officer (DIN: 00927502)"
     },
     {
      "name": "Mohinder Pal Bansal",
@@ -819,12 +847,96 @@
      "role": "Whole Time Director and Chief Executive Officer"
     },
     {
+     "name": "Mr. Shashi Kiran Shetty",
+     "role": "Promoter"
+    },
+    {
      "name": "Mrs. Arathi Shetty",
      "role": "Promoter"
     },
     {
      "name": "Mr. Adarsh Hegde",
      "role": "Promoter"
+    },
+    {
+     "name": "Mrs. Priya Adarsh Hegde",
+     "role": "Promoter Group"
+    },
+    {
+     "name": "Shloka Shetty Trust",
+     "role": "Promoter group"
+    },
+    {
+     "name": "Sealand Crane Private Limited",
+     "role": "Promoter group"
+    },
+    {
+     "name": "Mr. Mohinder Pal Bansal",
+     "role": "Chairman and Non-executive Independent Director"
+    },
+    {
+     "name": "Ms. Shloka Shetty",
+     "role": "Director (Resigned w.e.f. January 30, 2026)"
+    },
+    {
+     "name": "Mr. Kaiwan Kayaniwalla",
+     "role": "Non-executive Non Independent director"
+    },
+    {
+     "name": "Mrs. Alka Arora Misra",
+     "role": "Non-executive Independent director"
+    },
+    {
+     "name": "Mr. Vinit Prabhugaokar",
+     "role": "Non-executive Independent director (Resigned w.e.f. March 30, 2026)"
+    },
+    {
+     "name": "Ms. Nishika Hegde",
+     "role": "Non-executive Independent director (w.e.f. 30 January 2026)"
+    },
+    {
+     "name": "Mr. Nilesh Mishra",
+     "role": "Chief Financial Officer (w.e.f 30 January 2025)"
+    },
+    {
+     "name": "Mr. Mahesh Shetty",
+     "role": "Chief Financial Officer (w.e.f 01 December 2023 to 30 January 2025)"
+    },
+    {
+     "name": "Ms. Khushboo Dinesh Mishra",
+     "role": "Company Secretary and Compliance Officer"
+    },
+    {
+     "name": "Mr. Ram Walase",
+     "role": "Whole Time Director and Chief Executive Officer"
+    },
+    {
+     "name": "Jatin Chokshi",
+     "role": "Director"
+    },
+    {
+     "name": "Mohinder Pal Bansal",
+     "role": "Director"
+    },
+    {
+     "name": "Kaiwan Kalyaniwalla",
+     "role": "Director"
+    },
+    {
+     "name": "Vinit Prabhugaonkar",
+     "role": "Director"
+    },
+    {
+     "name": "Alka Arora Misra",
+     "role": "Director"
+    },
+    {
+     "name": "Ram Walase",
+     "role": "Director"
+    },
+    {
+     "name": "Shloka Shetty",
+     "role": "Director"
     },
     {
      "name": "Mr Shashi Kiran Shetty",
@@ -835,28 +947,12 @@
      "role": "Promoter"
     },
     {
-     "name": "Mr. Mohinder Pal Bansal",
-     "role": "Chairman and Non-executive Independent Director"
-    },
-    {
      "name": "Mr Jatin Chokshi",
      "role": "Managing Director"
     },
     {
-     "name": "Ms. Nishika Hegde",
-     "role": "Non-executive Independent director (w.e.f. 30 January 2026)"
-    },
-    {
      "name": "Mr.Kaiwan Kalyaniwalla",
      "role": "Non-executive Non Independent director"
-    },
-    {
-     "name": "Mrs. Alka Arora Misra",
-     "role": "Non-executive Independent director"
-    },
-    {
-     "name": "Mr. Vinit Prabhugaokar",
-     "role": "Non-executive Independent director (Resigned w.e.f. March 30, 2026)"
     },
     {
      "name": "Mr Ravi Jakhar",
@@ -869,10 +965,6 @@
     {
      "name": "Mr.Nilesh Mishra",
      "role": "Chief Financial Officer (w.e.f 30 January 2025)"
-    },
-    {
-     "name": "Ms. Khushboo Dinesh Mishra",
-     "role": "Company Secretary and Compliance Officer"
     },
     {
      "name": "Mr. Ram Walase",
@@ -895,71 +987,76 @@
   },
   "other_notable": [
    "Part of Allcargo Group with presence in 180+ countries",
-   "Demerged from Allcargo Logistics Limited in 2024",
-   "Completed downsale transaction with Blackstone exiting ~4.80 mn sq. ft. built-to-suit warehousing assets",
-   "Divested Jhajjar Logistics Park to Blackstone-managed funds at enterprise valuation ~\u20b9625 crore",
-   "Acquired strategic land parcels at Bhiwandi, Hoskote, Dankuni",
-   "Exited Hosur facility through strategic sale to Caterpillar India Private Limited in Q4 FY2024-25",
-   "Delivered ~6 mn sq. ft. logistics/warehousing infrastructure historically",
-   "~59.80 acres CFS/ICD land assets",
-   "~28.44 acres warehousing portfolio",
-   "Commercial office portfolio ~1.55 lakh sq. ft.",
-   "~300 acres strategic land reserves (including planned development)",
+   "Transindia emerged from demerger of logistics parks business of Allcargo Logistics Limited (2024)",
+   "~300 acres strategic land reserves including planned development",
+   "Total warehousing portfolio: 28.44 acres across key industrial corridors",
+   "CFS/ICD land assets: ~59.80 acres",
+   "Commercial office portfolio: ~1.55 lakh sq. ft. (including Allcargo House 1,12,711 sq. ft. and Andheri East 36,670 sq. ft.)",
    "5th AGM scheduled for September 21, 2026 at 11:30 a.m. IST via VC/OAVM",
-   "Financial Highlights FY2025-26: Revenue from Operations \u20b98,375 Lakhs, Total Revenue \u20b910,360 Lakhs, Profit Before Tax \u20b94,697 Lakhs, Profit After Tax \u20b93,696 Lakhs",
+   "Financial Highlights F.Y.2025-26: Revenue from Operations \u20b98,375 Lakhs, Total Revenue \u20b910,360 Lakhs, Profit Before Tax \u20b94,697 Lakhs, Profit After Tax \u20b93,696 Lakhs",
+   "Registrar & Share Transfer Agent: M/s. MUFG Intime India Private Limited (erstwhile Link Intime India Private Limited)",
    "Secretarial Auditors: M/s. AVS & Associates",
    "Internal Auditors: Mr. Yogesh Singh",
-   "Registrar & Share Transfer Agent: M/s. MUFG Intime India Private Limited (erstwhile Link Intime)",
-   "CIN: L61200MH2021PLC372756",
    "Registered Office: Allcargo House, 6th Floor, B-wing, CST Road, Kalina, Santacruz (E), Mumbai - 400 098",
+   "CIN: L61200MH2021PLC372756",
+   "Website: www.transindia.co.in",
+   "Revenue from Operations for FY26: Rs 8,375 lakhs (Rs 83.75 crore)",
+   "Profit After Tax for FY26: Rs 3,696 lakhs (Rs 36.96 crore)",
    "Strategic land reserves of more than 300 acres across Bengaluru, Kolkata, NCR, MMR, and other high-growth corridors",
    "Proposed merger of wholly owned subsidiaries into Transindia Real Estate Limited to simplify corporate structure, improve governance efficiency, optimise resource allocation, and enhance organisational agility",
-   "Revenue from Operations for FY2025-26 stood at Rs 8,375 lakhs (Rs 83.75 crore)",
-   "Profit After Tax for FY2025-26 stood at Rs 3,696 lakhs (Rs 36.96 crore)",
    "India's warehousing market recorded more than 30 million sq. ft. of leasing activity in H2 2025",
    "Gross office leasing across India reached approximately 83.3 million sq. ft. in 2025, highest ever recorded",
    "Net office absorption touched record levels of around 57 million sq. ft., vacancy levels declined to approximately 15.2%",
-   "Institutional capital inflows into India's real estate reached all-time high of approximately USD 14.3 billion in 2025, up nearly 25% year-on-year",
+   "Institutional capital inflows into India's real estate reached all-time high of approximately USD 14.3 billion in CY2025, up ~25% YoY",
    "India's listed REITs collectively manage over 125 million sq. ft. of operational commercial real estate assets",
+   "Government initiatives: PM GatiShakti, Bharatmala, Dedicated Freight Corridors (DFC), Industrial Corridors, Multimodal Logistics Parks (MMLPs)",
    "5th Annual General Meeting scheduled for Monday, September 21, 2026 at 11:30 a.m. through VC/OAVM",
    "Remote e-voting period: September 16, 2026 (9:00 a.m.) to September 20, 2026 (5:00 p.m.)",
    "Scrutinizer: Mr. Vijay Yadav (CP No:16806), Partner of M/s. AVS & Associates",
    "Registrar & Share Transfer Agent: M/s. MUFG Intime India Private Limited (Erstwhile Link Intime India Private Limited)",
    "Registered Office: 6th Floor, B-wing, Allcargo House, CST Road, Kalina, Santacruz (East), Mumbai-400098",
-   "Scheme of Merger of Madanahatti Logistics and Industrial Parks Private Limited with Transindia Real Estate Limited approved by Board on August 07, 2025, pending NCLT approval",
+   "Scheme of Merger of Madanahatti Logistics and Industrial Parks Private Limited with Transindia Real Estate Limited approved by Board on August 07, 2025, subject to NCLT approval",
    "Scheme of Merger of Avvashya Inland Park Private Limited, Dankuni Industrial Parks Private Limited, Avvashya Projects Private Limited, Bhiwandi Multimodal Private Limited and Hoskote Warehousing Private Limited with Transindia Real Estate Limited approved by Board on May 14, 2026, subject to regulatory approvals",
-   "Acquisition of 100% equity share capital of Panchghara Landscape Private Limited, Panchghara Logistics Parks Private Limited and Dighanta Landscape Private Limited completed in April-May 2026",
-   "Acquisition of 7,00,000 Class A Equity Shares (48.28% equity, 100% voting rights) of Comptech Solutions Private Limited completed on July 09, 2026",
-   "Allcargo Group Services Private Limited ceased to be Wholly Owned Subsidiary and became Associate Company (25% holding) w.e.f. July 01, 2026",
-   "No dividend recommended for F.Y.2025-26",
+   "Acquisition of 100% equity share capital of Panchghara Landscape Private Limited, Panchghara Logistics Parks Private Limited and Dighanta Landscape Private Limited completed on April 28, 2026, May 02, 2026 and May 06, 2026 respectively",
+   "Acquisition of 7,00,000 Class A Equity Shares of Comptech Solutions Private Limited representing 48.28% equity share capital and 100% voting rights, making it a subsidiary with effect from July 09, 2026",
+   "Allcargo Group Services Private Limited ceased to be Wholly Owned Subsidiary and became Associate Company with effect from July 01, 2026, Company's shareholding reduced from 100% to 25%",
    "Company has not accepted any public deposits",
-   "Standalone cash and investments (net of borrowings) of Rs 7,987 lakhs as at March 31, 2026",
-   "5th AGM scheduled for Monday, September 21, 2026",
-   "EVEN for e-voting: 141554",
-   "CSR funds allocated during FY2025-26 were utilized for approved purposes as recommended by CSR Committee and approved by Board.",
+   "No change in nature of business during the year",
+   "Board met 5 times during the year",
+   "Company has 2 unlisted material subsidiaries as on March 31, 2026: Koproli Warehousing Private Limited and AGL Warehousing Private Limited",
+   "All Related Party Transactions were at arm's length basis and in ordinary course of business, within threshold limits",
+   "No dividend recommended for F.Y.2025-26",
+   "Cash and investments (net of borrowings) of Rs 7,987 lakhs as at March 31, 2026 on standalone basis",
+   "CSR funds allocated for FY2025-26 were utilized for approved purposes as certified by CFO.",
    "Secretarial Auditors M/s. AVS & Associates appointed for 5 years from FY2025-26 to FY2029-30.",
-   "Internal audit framework established with risk-based annual audit plan reviewed by Audit Committee.",
-   "No instances of suspected fraud, material irregularity or significant failure of internal control systems identified during FY2025-26.",
-   "Statutory Auditors and Secretarial Auditors have not reported any instances of fraud under Section 143(12).",
+   "Internal audit framework established; no material weaknesses or significant deficiencies reported.",
+   "No fraud reported by Statutory or Secretarial Auditors under Section 143(12).",
    "Company not required to maintain cost records under Section 148.",
    "Whistle Blower Policy and Vigil Mechanism in place; no complaints received during FY2025-26.",
-   "POSH Policy adopted; zero complaints of sexual harassment received during FY2025-26.",
+   "POSH Policy implemented; zero complaints of sexual harassment received during FY2025-26.",
    "Compliance with Maternity Benefit Act, 1961 confirmed.",
    "Code for Prevention of Insider Trading adopted per SEBI regulations.",
-   "Internal financial control system adequate; no material weaknesses reported by Internal Auditors.",
-   "Corporate Governance Report forms part of Annual Report as Annexure-II.",
-   "Investor relations activities conducted with transparency; presentations hosted on website for minimum 5 years.",
-   "Unpaid/unclaimed interim dividend of Rs 47,179.50 as on March 31, 2026 (declared August 7, 2024).",
-   "4,643 equity shares transferred to IEPF Authority pursuant to Scheme of Arrangement and Demerger.",
-   "Demat Suspense Account status: 34 shareholders, 21,042 shares outstanding as on March 31, 2026.",
+   "Internal financial controls adequate; no material weaknesses reported.",
+   "Corporate Governance Report annexed as Annexure-II; certificate from Secretarial Auditor confirming compliance attached.",
+   "No disclosure required for: differential voting rights shares, sweat equity, ESOP, employee share purchase schemes, valuation differences, buyback, bonus shares, rights issue, IBC applications.",
+   "Investor relations activities conducted; presentations and transcripts hosted on website for minimum 5 years.",
+   "Unpaid/unclaimed interim dividend for FY2024-25: Rs 47,179.50 (declared Aug 7, 2024).",
+   "4,643 equity shares transferred to IEPF Authority pursuant to demerger scheme.",
+   "Demat Suspense Account status as on March 31, 2026: 34 shareholders, 21,042 shares outstanding (voting rights frozen).",
    "Compliance with Secretarial Standards SS-1 and SS-2 confirmed.",
-   "Safety, Health and Environment initiatives including fire drills and green initiatives undertaken."
+   "Safety, Health and Environment initiatives: fire/safety drills conducted, green initiatives at various locations.",
+   "5 Board Meetings held during FY2025-26 (Apr 9, May 15, Aug 7, Nov 11, Jan 30)."
   ],
   "subsidiaries": [
    {
     "name": "Transindia Real Estate Limited",
     "holding_pct": null,
-    "business": "Wholly owned subsidiary proposed for merger"
+    "business": "Wholly owned subsidiary proposed to be merged into Transindia Real Estate Limited"
+   },
+   {
+    "name": "Comptech Solutions Private Limited",
+    "holding_pct": null,
+    "business": "Provides access to a leased commercial office asset in Gurugram; proposed acquisition of controlling stake"
    },
    {
     "name": "Koproli Warehousing Private Limited",
@@ -1049,7 +1146,7 @@
    {
     "name": "Allcargo Inland Park Private Limited",
     "holding_pct": 100.0,
-    "business": "Inland park operations"
+    "business": "Warehousing/Industrial Park"
    },
    {
     "name": "Hoskote Warehousing Private Limited",
@@ -1059,7 +1156,7 @@
    {
     "name": "Madanahatti Logistics and Industrial Parks Private Limited",
     "holding_pct": 100.0,
-    "business": "Logistics and industrial parks"
+    "business": "Logistics and Industrial Parks"
    },
    {
     "name": "Jhajjar Warehousing Private Limited",
@@ -1069,7 +1166,7 @@
    {
     "name": "Bhiwandi Multimodal Private Limited",
     "holding_pct": 100.0,
-    "business": "Multimodal logistics (yet to commence operations)"
+    "business": "Multimodal Logistics (yet to commence operations)"
    },
    {
     "name": "Avvashya Projects Private Limited",
@@ -1079,22 +1176,22 @@
    {
     "name": "Avvashya Inland Park Private Limited",
     "holding_pct": 100.0,
-    "business": "Inland park (yet to commence operations)"
+    "business": "Inland Park (yet to commence operations)"
    },
    {
     "name": "Allcargo Group Services Private Limited",
     "holding_pct": 100.0,
-    "business": "Group services"
+    "business": "Group Services"
    },
    {
     "name": "Dankuni Industrial Parks Private Limited",
     "holding_pct": 100.0,
-    "business": "Industrial parks (yet to commence operations)"
+    "business": "Industrial Parks (yet to commence operations)"
    },
    {
     "name": "Marasandra Logistics and Industrial Parks Private Limited",
     "holding_pct": 100.0,
-    "business": "Logistics and industrial parks"
+    "business": "Logistics and Industrial Parks"
    },
    {
     "name": "Koproli Warehousing Private Limited",
@@ -1109,7 +1206,7 @@
    {
     "name": "Transindia Freight Services Private Limited",
     "holding_pct": 100.0,
-    "business": "Freight services"
+    "business": "Freight Services"
    },
    {
     "name": "Koproli Warehousing Private Limited",
@@ -1139,20 +1236,17 @@
    {
     "name": "Allcargo Group Services Private Limited (Erstwhile Allcargo Warehousing Management Private Limited)",
     "holding_pct": 25,
-    "business": "became an Associate Company with effect from July 01, 2026"
+    "business": "Associate Company (ceased to be wholly owned subsidiary w.e.f. July 01, 2026)"
    },
    {
     "name": "Koproli Warehousing Private Limited",
     "holding_pct": null,
-    "business": "Secretarial Audit Report for FY ended March 31, 2026"
+    "business": "Subsidiary (subject to secretarial audit under Regulation 24A)"
    },
    {
     "name": "AGL Warehousing Private Limited",
     "holding_pct": null,
-    "business": "Secretarial Audit Report for FY ended March 31, 2026"
-   },
-   {
-    "name": "AGL Warehousing Private Limited"
+    "business": "Subsidiary (subject to secretarial audit under Regulation 24A)"
    },
    {
     "name": "Allcargo Inland Park Private Limited",
@@ -1176,108 +1270,218 @@
    },
    {
     "name": "Allcargo Group Services Private Limited (Formerly Allcargo Warehousing Management Private Limited)",
-    "holding_pct": 100,
+    "holding_pct": null,
     "business": ""
-   },
-   {
-    "name": "Koproli Warehousing Private Limited",
-    "holding_pct": 100,
-    "business": ""
-   },
-   {
-    "name": "AGL Warehousing Private Limited",
-    "holding_pct": 100,
-    "business": "Warehousing and logistics park development"
-   },
-   {
-    "name": "Allcargo Inland Park Private Limited",
-    "holding_pct": 100,
-    "business": "Inland park development"
-   },
-   {
-    "name": "Bhiwandi Multimodal Private Limited",
-    "holding_pct": 100,
-    "business": "Multimodal logistics"
-   },
-   {
-    "name": "Allcargo Warehousing Management Private Limited",
-    "holding_pct": 100,
-    "business": "Warehousing management"
    },
    {
     "name": "Avvashya Projects Private Limited",
-    "holding_pct": 100,
-    "business": "Projects development"
+    "holding_pct": null,
+    "business": ""
    },
    {
     "name": "Avvashya Inland Park Private Limited",
-    "holding_pct": 100,
-    "business": "Inland park development"
-   },
-   {
-    "name": "Dankuni Industrial Park Private Limited",
-    "holding_pct": 100,
-    "business": "Industrial park development"
-   },
-   {
-    "name": "Hoskote Warehousing Private Limited",
-    "holding_pct": 100,
-    "business": "Warehousing"
-   },
-   {
-    "name": "Madanahatti Logistics and Industrial Park Private Limited",
-    "holding_pct": 100,
-    "business": "Logistics and industrial parks"
-   },
-   {
-    "name": "Koproli Warehousing Private Limited",
-    "holding_pct": 100,
-    "business": "Warehousing"
-   },
-   {
-    "name": "Panchghara Landscape Private Limited",
-    "holding_pct": 100,
-    "business": "Landscape development"
-   },
-   {
-    "name": "Panchghara Logistics Parks Private Limited",
-    "holding_pct": 100,
-    "business": "Logistics parks"
-   },
-   {
-    "name": "Dighanta Landscape Private Limited",
-    "holding_pct": 100,
-    "business": "Landscape development"
-   },
-   {
-    "name": "Allcargo Inland Park Private Limited",
     "holding_pct": null,
-    "business": "Wholly owned subsidiary; proposed development of Private Freight Terminal at Farukhnagar"
+    "business": ""
+   },
+   {
+    "name": "Dankuni Industrial Parks Private Limited",
+    "holding_pct": null,
+    "business": ""
    },
    {
     "name": "Madanahatti Logistics and Industrial Parks Private Limited",
     "holding_pct": null,
-    "business": "Wholly owned subsidiary of Transindia Real Estate Limited; sold investment property to Caterpillar India Private Limited"
+    "business": ""
+   },
+   {
+    "name": "Transindia Freight Services Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Hoskote Warehousing Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Allcargo Group Services Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Ecu Worldwide India Private Limited (Formerly known as Panvel Industrial Parks Private Limited)",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Allcargo Terminals Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Allcargo Corporate Services Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Allcargo Supply Chain Pvt Ltd",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Allcargo Logistics Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Talentos India Pvt Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Contech Logistics Solutions Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Talentos warehousing & industrial parks Pvt ltd",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Talentos Entertainment Pvt ltd",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Allcargo Global Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Meridien Tradeplace Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Conserve buildcon LLP",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Diamond Square Association",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "AGL Warehousing Private Limited",
+    "holding_pct": null,
+    "business": "Wholly owned subsidiary; purchased investment property for Rs 10,730 lakhs"
+   },
+   {
+    "name": "Madanhatti Logistics and Industrial Parks Private Limited",
+    "holding_pct": null,
+    "business": "Wholly owned subsidiary of Transindia Real Estate Limited; sold investment property for Rs 6,776 lakhs; redeemed Class A OCDs and partly repaid loan; merger with Transindia Real Estate Limited approved by Board, NCLT application under consideration"
+   },
+   {
+    "name": "Transindia Freight Services Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary company"
+   },
+   {
+    "name": "Allcargo Inland Park Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary company; CARO qualification under clause 1(c)"
+   },
+   {
+    "name": "Jhajjar Warehousing Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary company"
+   },
+   {
+    "name": "Bhiwandi Multimodal Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary company"
+   },
+   {
+    "name": "Allcargo Warehousing Management Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary company"
+   },
+   {
+    "name": "Marasandra Logistics and Industrial Parks Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary company"
+   },
+   {
+    "name": "Avvashya Projects Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary company"
+   },
+   {
+    "name": "Avvashya Inland Park Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary company"
+   },
+   {
+    "name": "Dankuni Industrial Park Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary company"
+   },
+   {
+    "name": "Hoskote Warehousing Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary company"
+   },
+   {
+    "name": "Koproli Warehousing Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary company"
+   },
+   {
+    "name": "Panchghara Landscape Private Limited",
+    "holding_pct": null,
+    "business": "Became wholly owned subsidiary effective April 28, 2026"
+   },
+   {
+    "name": "Panchghara Logistics Parks Private Limited",
+    "holding_pct": null,
+    "business": "Became wholly owned subsidiary effective May 02, 2026"
+   },
+   {
+    "name": "Dighanta Landscape Private Limited",
+    "holding_pct": null,
+    "business": "Became wholly owned subsidiary effective May 06, 2026"
+   },
+   {
+    "name": "Allcargo Inland Park Private Limited",
+    "holding_pct": null,
+    "business": "Warehousing development"
+   },
+   {
+    "name": "Madanahatti Logistics and Industrial Parks Private Limited",
+    "holding_pct": null,
+    "business": "Investment property"
    },
    {
     "name": "Panvel Warehousing Private Limited",
     "holding_pct": null,
-    "business": "Loan outstanding of Rs 366 Lakhs (FY2026 and FY2025)"
+    "business": "Warehousing"
    },
    {
     "name": "Malur Logistics and Industrial Parks Private Limited",
     "holding_pct": null,
-    "business": "50,00,000 Class B Optionally Convertible Debentures of Rs 10 each carrying interest at 0.0001% p.a. (Rs 500 Lakhs outstanding FY2026 and FY2025)"
+    "business": "Logistics and industrial parks"
    },
    {
     "name": "Jhajjar Warehousing Development Private Limited",
     "holding_pct": null,
-    "business": "Project status: 12 months, not yet commenced"
+    "business": "Warehousing development"
    },
    {
     "name": "Marasandra Logistics Development and Industrial Parks Private Limited",
     "holding_pct": null,
-    "business": "Project status: 12 months, not yet commenced"
+    "business": "Logistics development and industrial parks"
    },
    {
     "name": "Koproli Warehousing Private Limited",
@@ -1290,72 +1494,81 @@
     "business": ""
    },
    {
-    "name": "Transindia Freight Services Private Limited (w.e.f 06 September 2024)",
+    "name": "Transindia Freight Services Private Limited (w.e.f 06 September, 2024)",
     "holding_pct": 100,
     "business": ""
    },
    {
     "name": "Allcargo Inland Park Private Limited",
-    "holding_pct": 100,
-    "business": "Logistics park operations"
+    "holding_pct": null,
+    "business": "Logistics park"
    },
    {
-    "name": "Koproli Warehousing Private Limited",
-    "holding_pct": 100,
-    "business": "Warehousing operations"
+    "name": "Bhiwandi Multimodal Private Limited",
+    "holding_pct": null,
+    "business": "Multimodal logistics"
    },
    {
-    "name": "AGL Warehousing Private Limited",
-    "holding_pct": 100,
-    "business": "Warehousing operations"
+    "name": "Allcargo Warehousing Management Private Limited",
+    "holding_pct": null,
+    "business": "Warehousing management"
+   },
+   {
+    "name": "Marasandra Logistics and Industrial Parks Private Limited",
+    "holding_pct": null,
+    "business": "Logistics and industrial parks"
    },
    {
     "name": "Avvashya Projects Private Limited",
-    "holding_pct": 100,
+    "holding_pct": null,
     "business": "Projects"
    },
    {
     "name": "Avvashya Inland Park Private Limited",
-    "holding_pct": 100,
-    "business": "Inland park operations"
+    "holding_pct": null,
+    "business": "Inland park"
    },
    {
     "name": "Dankuni Industrial Parks Private Limited",
-    "holding_pct": 100,
+    "holding_pct": null,
     "business": "Industrial parks"
    },
    {
+    "name": "Hoskote Warehousing Private Limited",
+    "holding_pct": null,
+    "business": "Warehousing"
+   },
+   {
+    "name": "Jhajjar Warehousing Private Limited",
+    "holding_pct": null,
+    "business": "Warehousing"
+   },
+   {
     "name": "Madanahatti Logistics & Industrial Park Private Limited",
-    "holding_pct": 100,
+    "holding_pct": null,
     "business": "Logistics and industrial parks"
+   },
+   {
+    "name": "Transindia Freight Services Private Limited",
+    "holding_pct": 100,
+    "business": "Freight services"
    }
   ],
   "litigation": [
    "No significant and material orders were passed by the regulators or courts or tribunals impacting the going concern status and company's operations in future.",
-   "No proceedings have been initiated or are pending against the Company for holding any benami property under the Prohibition of Benami Property Transactions Act, 1988 and rules made thereunder.",
-   "The Company has not surrendered or disclosed any transaction, previously unrecorded in the books of account, in the tax assessments under the Income Tax Act, 1961 as income during the year.",
-   "No fraud by the Company and no material fraud on the Company has been noticed or reported during the year.",
-   "No report under sub-section (12) of Section 143 of the Act has been filed in Form ADT-4 as prescribed under Rule 13 of Companies (Audit and Auditors) Rules 2014 with the Central Government, during the year and up to the date of this report.",
-   "There were no whistle blower complaints received by the Company during the year.",
-   "Claims against the Company, not acknowledged as debt - Chennai Land (Rs 189 lakhs)",
-   "Claims against the Company, not acknowledged as debt (Stamp duty deficit) - Malur Property (Rs 771 lakhs)",
-   "Claims, demand and obligations pertaining to demerged undertaking not acknowledged as liability",
-   "Income Tax search under Section 132 conducted at Company premises and residence of key management personnel",
-   "Block assessment proceedings for block period 1st April 2018 to 5th April 2025",
-   "Block assessment order dated 28th April 2026 raising demand of Rs 3 lakh",
-   "Penalty proceedings initiated under Section 158BFA(2) of Income-tax Act",
-   "Merger application filed with NCLT for amalgamation of Madanahatti Logistics and Industrial Parks Private Limited with Transindia Real Estate Limited, next hearing scheduled for 2 June 2026",
-   "Deposit of Rs 120 Lakhs with the High Court as required in relation to one of the contingent liabilities",
+   "The Company has disclosed the impact of pending litigations on its financial position in its standalone financial statements (Refer note 25 to the standalone financial statements).",
+   "Claims against the Company, not acknowledged as debt - Chennai Land of Rs 189 lakhs",
+   "Claims against the Company, not acknowledged as debt (Stamp duty deficit) - Malur Property of Rs 771 lakhs",
+   "The Company does not have any Benami property, where any proceeding has been initiated or pending against the Company for holding any Benami property.",
+   "Income Tax Authorities conducted search under Section 132 at Company premises and residence of key management personnel; disclosures made to stock exchanges on 12 February 2025",
+   "Block assessment order passed on 28 April 2026 raising demand of Rs 3 lakh (already provided and paid on 8 May 2026)",
+   "Penalty proceedings initiated under Section 158BFA(2) of Income-tax Act, 1961; Company to submit response within prescribed time",
+   "Block assessment proceedings for key management personnel concluded on 15 April 2026 without additions or disallowances",
    "Claims against the Group, not acknowledged as debt: Rs 189 Lakhs",
    "Claims against the Company, not acknowledged as debt (Stamp Duty deficit) - Malur Property: Rs 771 Lakhs",
    "Avvashya Projects Private Limited filed complaint under Section 138 r/w 141 of Negotiable Instruments Act, 1881 against Ms. Surabhe Mishra, matter listed for 28 June 2026"
   ],
   "related_party": [
-   {
-    "party": "M/s. Maneksha and Sethna",
-    "nature": "Mr. Kaiwan Kalyaniwalla is a Partner",
-    "amount_cr": null
-   },
    {
     "party": "Allcargo Logistics Limited",
     "nature": "Leasing of property at Uran, District Raigad, Maharashtra for three years",
@@ -1363,42 +1576,22 @@
    },
    {
     "party": "Allcargo Logistics Limited",
-    "nature": "Material Related Party transactions",
+    "nature": "Material Related Party Transactions (Promoter Group Entity)",
     "amount_cr": null
    },
    {
     "party": "Subsidiaries",
-    "nature": "Loans",
+    "nature": "Loans and advances in the nature of loans",
     "amount_cr": 185.82
    },
    {
-    "party": "Others",
-    "nature": "Loans",
-    "amount_cr": 3.66
-   },
-   {
-    "party": "Subsidiaries",
-    "nature": "Loans granted during the year",
-    "amount_cr": 13.13
-   },
-   {
-    "party": "Mr. Shashi Kiran Shetty",
-    "nature": "Promoter holding land on behalf of company under Trusteeship Agreement",
-    "amount_cr": null
-   },
-   {
-    "party": "Allcargo Logistics Limited",
-    "nature": "Demerged Company; properties transferred pursuant to Scheme of Demerger",
-    "amount_cr": null
-   },
-   {
-    "party": "Allcargo Terminals Limited",
-    "nature": "Deposit received pursuant to MOU for development of Private Freight Terminal at Farukhnagar through Allcargo Inland Park Private Limited",
-    "amount_cr": 5.0
+    "party": "Related Parties",
+    "nature": "Loans and advances in the nature of loans",
+    "amount_cr": 185.82
    },
    {
     "party": "Contech Logistics Solutions Private Limited",
-    "nature": "Acquisition of non-controlling interest in AGL Warehousing Private Limited",
+    "nature": "Acquisition of Non-Controlling Interest in AGL Warehousing Private Limited",
     "amount_cr": 5.94
    },
    {
@@ -1407,64 +1600,424 @@
     "amount_cr": 5.81
    },
    {
-    "party": "Panvel Warehousing Private Limited",
-    "nature": "Loan outstanding (company having common directors till 07 March 2024)",
-    "amount_cr": 3.66
+    "party": "Allcargo Terminals Limited",
+    "nature": "Deposit received pursuant to MOU for development of Private Freight Terminal at Farukhnagar",
+    "amount_cr": 5.0
+   },
+   {
+    "party": "Allcargo Inland Park Private Limited",
+    "nature": "Subsidiary",
+    "amount_cr": 185.82
+   },
+   {
+    "party": "AGL Warehousing Private Limited",
+    "nature": "Subsidiary",
+    "amount_cr": 185.82
+   },
+   {
+    "party": "Transindia Freight Services Private Limited",
+    "nature": "Subsidiary",
+    "amount_cr": 185.82
+   },
+   {
+    "party": "Jhajjar Warehousing Private Limited",
+    "nature": "Subsidiary",
+    "amount_cr": 185.82
+   },
+   {
+    "party": "Koproli Warehousing Private Limited",
+    "nature": "Subsidiary",
+    "amount_cr": 185.82
+   },
+   {
+    "party": "Bhiwandi Multimodal Private Limited",
+    "nature": "Subsidiary",
+    "amount_cr": 185.82
+   },
+   {
+    "party": "Allcargo Group Services Private Limited",
+    "nature": "Subsidiary",
+    "amount_cr": 185.82
+   },
+   {
+    "party": "Marasandra Logistics and Industrial Parks Private Limited",
+    "nature": "Subsidiary",
+    "amount_cr": 185.82
+   },
+   {
+    "party": "Avvashya Projects Private Limited",
+    "nature": "Subsidiary",
+    "amount_cr": 185.82
+   },
+   {
+    "party": "Avvashya Inland Park Private Limited",
+    "nature": "Subsidiary",
+    "amount_cr": 185.82
+   },
+   {
+    "party": "Dankuni Industrial Parks Private Limited",
+    "nature": "Subsidiary",
+    "amount_cr": 185.82
+   },
+   {
+    "party": "Hoskote Warehousing Private Limited",
+    "nature": "Subsidiary",
+    "amount_cr": 185.82
+   },
+   {
+    "party": "Madanahatti Logistics and Industrial Parks Private Limited",
+    "nature": "Subsidiary",
+    "amount_cr": 185.82
+   },
+   {
+    "party": "Allcargo Supply chain Private Limited",
+    "nature": "Entities over which key managerial personnel or their relatives exercise significant influence",
+    "amount_cr": 39.48
+   },
+   {
+    "party": "Conserve buildcon LLP",
+    "nature": "Entities over which key managerial personnel or their relatives exercise significant influence",
+    "amount_cr": 0.13
+   },
+   {
+    "party": "Ecu Worldwide India Private Limited",
+    "nature": "Entities over which key managerial personnel or their relatives exercise significant influence",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Talentos India Pvt Limited",
+    "nature": "Entities over which key managerial personnel or their relatives exercise significant influence",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Allcargo Logistics Limited",
+    "nature": "Entities over which key managerial personnel or their relatives exercise significant influence",
+    "amount_cr": 39.48
+   },
+   {
+    "party": "Allcargo Corporate Services Private Limited",
+    "nature": "Entities over which key managerial personnel or their relatives exercise significant influence",
+    "amount_cr": 39.48
+   },
+   {
+    "party": "Allcargo Terminals Limited",
+    "nature": "Entities over which key managerial personnel or their relatives exercise significant influence",
+    "amount_cr": 39.48
+   },
+   {
+    "party": "Contech Logistics Solutions Private Limited",
+    "nature": "Entities over which key managerial personnel or their relatives exercise significant influence",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Speedy Multimodes Limited",
+    "nature": "Entities over which key managerial personnel or their relatives exercise significant influence",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Diamond Square Association",
+    "nature": "Entities over which key managerial personnel or their relatives exercise significant influence",
+    "amount_cr": 0.02
    },
    {
     "party": "Avvashya Foundation Trust",
-    "nature": "CSR contribution where key managerial personnel and relatives exercise significant influence",
+    "nature": "Entities over which key managerial personnel or their relatives exercise significant influence",
     "amount_cr": 0.54
    },
    {
-    "party": "Allcargo Terminals Limited (ATL)",
+    "party": "Talentos Warehousing and Industrial Parks Pvt Ltd",
+    "nature": "Entities over which key managerial personnel or their relatives exercise significant influence",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Allcargo Global Limited",
+    "nature": "Entities over which key managerial personnel or their relatives exercise significant influence",
+    "amount_cr": 39.48
+   },
+   {
+    "party": "Talentos Entertainment Pvt ltd",
+    "nature": "Entities over which key managerial personnel or their relatives exercise significant influence",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Meridien Tradeplace Private Limited",
+    "nature": "Entities over which key managerial personnel or their relatives exercise significant influence",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Maneksha and Sethna",
+    "nature": "Entities in which a director or manager or his relative is a member or director",
+    "amount_cr": 0.17
+   },
+   {
+    "party": "Mr. Shashi Kiran Shetty",
+    "nature": "Key managerial personnel (Promoter)",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Mr. Adarsh Hegde",
+    "nature": "Key managerial personnel (Promoter)",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Mrs. Arathi Shetty",
+    "nature": "Key managerial personnel (Promoter)",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Mrs. Priya Adarsh Hegde",
+    "nature": "Key managerial personnel (Promoter Group)",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Shloka Shetty Trust",
+    "nature": "Key managerial personnel (Promoter group)",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Sealand Crane Private Limited",
+    "nature": "Key managerial personnel (Promoter group)",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Mr. Mohinder Pal Bansal",
+    "nature": "Key managerial personnel (Chairman and Non-executive Independent Director)",
+    "amount_cr": 0.05
+   },
+   {
+    "party": "Mr. Jatin Chokshi",
+    "nature": "Key managerial personnel (Managing Director)",
+    "amount_cr": 3.52
+   },
+   {
+    "party": "Ms. Shloka Shetty",
+    "nature": "Key managerial personnel (Director) (Resigned w.e.f. January 30, 2026)",
+    "amount_cr": 0.24
+   },
+   {
+    "party": "Mr. Kaiwan Kayaniwalla",
+    "nature": "Key managerial personnel (Non-executive Non Independent director)",
+    "amount_cr": 0.05
+   },
+   {
+    "party": "Mrs. Alka Arora Misra",
+    "nature": "Key managerial personnel (Non-executive Independent director)",
+    "amount_cr": 0.17
+   },
+   {
+    "party": "Mr. Vinit Prabhugaokar",
+    "nature": "Key managerial personnel (Non-executive Independent director) (Resigned w.e.f. March 30, 2026)",
+    "amount_cr": 0.15
+   },
+   {
+    "party": "Ms. Nishika Hegde",
+    "nature": "Key managerial personnel (Non-executive Independent director) (w.e.f. 30 January 2026)",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Mr. Nilesh Mishra",
+    "nature": "Key managerial personnel (Chief Financial Officer) (w.e.f 30 January 2025)",
+    "amount_cr": 0.71
+   },
+   {
+    "party": "Mr. Mahesh Shetty",
+    "nature": "Key managerial personnel (Chief Financial Officer) (w.e.f 01 December 2023 to 30 January 2025)",
+    "amount_cr": 0.55
+   },
+   {
+    "party": "Ms. Khushboo Dinesh Mishra",
+    "nature": "Key managerial personnel (Company Secretary and Compliance Officer)",
+    "amount_cr": 0.18
+   },
+   {
+    "party": "Mr. Ram Walase",
+    "nature": "Key managerial personnel (Whole Time Director and Chief Executive Officer)",
+    "amount_cr": 2.81
+   },
+   {
+    "party": "Allcargo Inland Park Private Limited",
+    "nature": "Interest charged on advances",
+    "amount_cr": 0.47186
+   },
+   {
+    "party": "Allcargo Inland Park Private Limited",
+    "nature": "Interest received on OCDs",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Madanahatti Logistics and Industrial Parks Private Limited",
+    "nature": "Interest received on OCDs",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "AGL Warehousing Private Limited",
+    "nature": "Interest received on loan",
+    "amount_cr": 11.29
+   },
+   {
+    "party": "Avvashya Inland Park Private Limited",
+    "nature": "Interest received on loan",
+    "amount_cr": 0.06
+   },
+   {
+    "party": "Jhajjar Warehousing Private Limited",
+    "nature": "Interest received on loan",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Koproli Warehousing Private Limited",
+    "nature": "Interest received on loan",
+    "amount_cr": 4.85
+   },
+   {
+    "party": "Madanahatti Logistics and Industrial Parks Private Limited",
+    "nature": "Interest received on loan",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Ecu Worldwide India Private Limited (Formerly known as Panvel Industrial Parks Private Limited)",
+    "nature": "Interest received on loan",
+    "amount_cr": 0.21148
+   },
+   {
+    "party": "Transindia Freight Services Private Limited",
+    "nature": "Interest received on loan",
+    "amount_cr": 0.08
+   },
+   {
+    "party": "Allcargo Group Services Private Limited (Formerly Allcargo Warehousing Management Private Limited)",
+    "nature": "Interest received on loan",
+    "amount_cr": 0.03
+   },
+   {
+    "party": "Marasandra Logistics and Industrial Parks Private Limited",
+    "nature": "Interest received on loan",
+    "amount_cr": 0.06
+   },
+   {
+    "party": "Madanahatti Logistics and Industrial Parks Private Limited",
+    "nature": "Redemption of OCDs",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Talentos India Pvt Limited",
+    "nature": "Deposits given earlier now received back",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Allcargo Terminals Limited",
+    "nature": "Deposits received from tenants",
+    "amount_cr": 0.23
+   },
+   {
+    "party": "Allcargo Corporate Services Private Limited",
+    "nature": "Deposits received from tenants",
+    "amount_cr": 0.38
+   },
+   {
+    "party": "Allcargo Supply Chain Pvt Ltd",
+    "nature": "Deposits received from tenants",
+    "amount_cr": 1.07
+   },
+   {
+    "party": "Allcargo Logistics Limited",
+    "nature": "Deposits received from tenants",
+    "amount_cr": 0.11
+   },
+   {
+    "party": "Allcargo Terminals Limited",
+    "nature": "PFT Deposits received",
+    "amount_cr": 5.0
+   },
+   {
+    "party": "Allcargo Logistics Limited",
+    "nature": "Deposits repaid to tenants",
+    "amount_cr": 0.46
+   },
+   {
+    "party": "Mr. Shashi Kiran Shetty",
+    "nature": "Payments done to promoter group for stake purchase in entity (Buy out of Transindia Freight Services Private Limited)",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Mrs. Arathi Shetty",
+    "nature": "Payments done to promoter group for stake purchase in entity (Buy out of Transindia Freight Services Private Limited)",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Contech Logistics Solutions Private Limited",
+    "nature": "Payments done to buy non controlling interest in subsidiary (Minority stake in AGL Warehousing Private Limited)",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Jatin Chokshi",
+    "nature": "Interim dividend paid",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Shashi Kiran Shetty",
+    "nature": "Interim dividend paid",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Arathi Shetty",
+    "nature": "Interim dividend paid",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Adarsh Sudhakar Hegde",
+    "nature": "Interim dividend paid",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Priya Adarsh Hegde",
+    "nature": "Interim dividend paid",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Shloka Shetty Trust",
+    "nature": "Interim dividend paid",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Talentos warehousing & industrial parks Pvt ltd",
+    "nature": "Consideration paid towards Acquisition of rights and interests from promoter group companies",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Talentos Entertainment Pvt ltd",
+    "nature": "Consideration paid towards Acquisition of rights and interests from promoter group companies",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Allcargo Logistics Limited",
+    "nature": "Purchase of Investment property",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Avvashya Foundation Trust",
+    "nature": "CSR contribution where key managerial personnel and relatives are able to exercise significant influence",
+    "amount_cr": 0.54
+   },
+   {
+    "party": "Allcargo Terminals Limited",
     "nature": "Deposit received per MOU for Private Freight Terminal development",
     "amount_cr": 5
    },
    {
-    "party": "Allcargo Logistics Limited (Demerged Company)",
-    "nature": "Current account title remains in name of Demerged Company; security released on borrowings repaid",
+    "party": "Allcargo Logistics Limited",
+    "nature": "Demerged Company; security released on borrowings; title transfer pending",
+    "amount_cr": null
+   },
+   {
+    "party": "Mr. Shashi Kiran Shetty",
+    "nature": "Promoter holding land in Nagpur and Khopta/Kacherpada on behalf of company under Trusteeship Agreement",
     "amount_cr": null
    },
    {
     "party": "Panvel Warehousing Private Limited",
     "nature": "Loan outstanding",
     "amount_cr": 3.66
-   },
-   {
-    "party": "Malur Logistics and Industrial Parks Private Limited",
-    "nature": "Class B Optionally Convertible Debentures investment",
-    "amount_cr": 5
-   },
-   {
-    "party": "Directors/Key Management Personnel",
-    "nature": "Directors sitting fees and commission",
-    "amount_cr": 0.4
-   },
-   {
-    "party": "Related parties",
-    "nature": "Trade receivables",
-    "amount_cr": 2.13
-   },
-   {
-    "party": "Related parties",
-    "nature": "Trade payables",
-    "amount_cr": 0.06
-   },
-   {
-    "party": "Related parties",
-    "nature": "Security deposits received",
-    "amount_cr": 23.35
-   },
-   {
-    "party": "Related parties",
-    "nature": "Interest Income on ICD",
-    "amount_cr": 0.09
-   },
-   {
-    "party": "Related parties",
-    "nature": "Advance to related parties",
-    "amount_cr": null
    },
    {
     "party": "Allcargo Terminals Limited",
@@ -1547,21 +2100,17 @@
     "amount_cr": 10.0
    },
    {
-    "party": "Allcargo Terminals Limited",
-    "nature": "PFT Deposits received",
-    "amount_cr": 5.0
-   },
-   {
     "party": "Allcargo Global Limited",
     "nature": "Inter Corporate Deposits repaid",
     "amount_cr": 10.0
+   },
+   {
+    "party": "Avvashya Foundation Trust",
+    "nature": "CSR contribution where key managerial personnel and relatives exercise significant influence",
+    "amount_cr": 0.54
    }
   ],
   "contingent_liabilities": [
-   {
-    "nature": "Title deeds of freehold land parcels and buildings held in the name of promoter/demerged company pending transfer in revenue records",
-    "amount_cr": null
-   },
    {
     "nature": "Claims against the Company, not acknowledged as debt - Chennai Land",
     "amount_cr": 1.89
@@ -1575,23 +2124,27 @@
     "amount_cr": 0.77
    },
    {
-    "nature": "Letters of undertaking to provide need-based unconditional financial support to 12 subsidiaries",
+    "nature": "Letters of undertakings to provide need based unconditional financial support to 12 subsidiaries",
     "amount_cr": null
    },
    {
-    "nature": "Claims, demand and obligations pertaining to demerged undertaking not acknowledged as liability",
+    "nature": "Certain Assets offered as security for borrowings by entities over which Key Management Personnel exercise significant influence (securities released during the year)",
     "amount_cr": null
    },
    {
-    "nature": "Income Tax block assessment demand",
-    "amount_cr": 0.03
-   },
-   {
-    "nature": "Penalty proceedings under Section 158BFA(2) of Income-tax Act",
+    "nature": "Claims, demand and obligations pertaining to Demerged undertaking not acknowledged as liability (value cannot be accurately determined)",
     "amount_cr": null
    },
    {
-    "nature": "Deposit of Rs 120 Lakhs with the High Court as required in relation to one of the contingent liabilities",
+    "nature": "Assets of the Company offered as security to the extent of outstanding borrowings",
+    "amount_cr": 78.78
+   },
+   {
+    "nature": "Assets of the Company offered as security to the extent of outstanding borrowings to Allcargo Logistics Limited",
+    "amount_cr": 0.0
+   },
+   {
+    "nature": "Deposit of Rs 120 Lakhs with High Court",
     "amount_cr": 1.2
    },
    {
@@ -1607,11 +2160,10 @@
     "amount_cr": 0.97
    },
    {
-    "nature": "Assets of the Holding Company offered as security in favor of bankers for borrowings availed by entities over which Key Management Personnel exercise significant influence (Allcargo Logistics Limited)",
+    "nature": "Assets of the Holding company offered as security in favor of bankers for borrowings availed by entities over which Key management Personnel exercise significant influence",
     "amount_cr": 0
    }
   ],
   "dividend_per_share": 0
- },
- "reread": 1
+ }
 }

@@ -6,35 +6,26 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 807004,
  "chunks": 21,
- "chunks_ok": 19,
+ "chunks_ok": 21,
+ "reread": 1,
  "facts": {
   "business": {
-   "description": "Shree Digvijay Cement Company Limited is a cement manufacturing company with over 81 years of operations, focused on building materials and creating value for stakeholders through sustainable practices.",
+   "description": "Shree Digvijay Cement Company Limited is a cement manufacturing company with over 81 years of operations, focused on building materials and creating value for stakeholders through sustainable practices and partnerships.",
    "products": [
-    {
-     "name": "Kamal Cement",
-     "share_of_revenue_pct": null,
-     "note": "Brand mentioned in Chairman's message as target for number one brand in Saurashtra"
-    },
-    {
-     "name": "Hi-Bond Cement",
-     "share_of_revenue_pct": null,
-     "note": "Brand from Hi Bond Cement (India) Private Limited, distributed under Brand Usage, Supply, and Distributorship Agreement effective 19th March 2026"
-    },
     {
      "name": "Cement",
      "share_of_revenue_pct": null,
-     "note": "Inferred from company name and industry context; not explicitly stated in the provided text."
+     "note": "Brands include Kamal and Hi-Bond"
     },
     {
      "name": "Clinker",
      "share_of_revenue_pct": null,
-     "note": "Produced 10.49 Lakh MT in FY2025-26; no clinker sales reported"
+     "note": "Produced 10.49 Lakh MT in 2025-26; no clinker sales reported"
     },
     {
      "name": "Composite Cement",
      "share_of_revenue_pct": null,
-     "note": "Two new products launched in Composite Cement segment to reduce carbon footprint & Sustainable Products"
+     "note": "Two new products launched in Composite Cement segment to reduce carbon footprint & Sustainable Products."
     },
     {
      "name": "OPC",
@@ -59,7 +50,7 @@
     {
      "name": "Hi Bond Cement",
      "share_of_revenue_pct": null,
-     "note": "Distribution Rights purchased for Hi Bond Cement"
+     "note": "Distribution Rights purchased during the year"
     },
     {
      "name": "Logistics and trading",
@@ -89,11 +80,27 @@
      "share_pct": 0.2
     },
     {
-     "name": "domestic market",
+     "name": "Domestic market",
      "share_pct": null
     },
     {
      "name": "Sikka, Gujarat",
+     "share_pct": null
+    },
+    {
+     "name": "Domestic",
+     "share_pct": null
+    },
+    {
+     "name": "Overseas",
+     "share_pct": null
+    },
+    {
+     "name": "domestic market",
+     "share_pct": null
+    },
+    {
+     "name": "Gujarat, India",
      "share_pct": null
     },
     {
@@ -103,32 +110,24 @@
     {
      "name": "Overseas",
      "share_pct": 0.2
-    },
-    {
-     "name": "Gujarat, India",
-     "share_pct": null
     }
    ],
    "plants": [
     {
      "location": "P.O. Digvijaygram \u2013 361 140, Via Jamnagar, Gujarat, India",
-     "capacity": "New grinding unit commissioned during FY 2025-26, expanding capacity; market reach elevated to over 5 million tonnes"
+     "capacity": "Expanded to over 5 million tonnes per annum after new grinding unit commissioning and Hi-Bond integration"
     },
     {
      "location": "Digvijaygram, Gujarat, India",
      "capacity": ""
     },
     {
-     "location": "Digvijaygram, Jamnagar, Gujarat, India",
-     "capacity": "3.0 Million Tons per annum (effective from 1st October 2025, increased from 1.5 Million Tons)"
+     "location": "Digvijaygram, Jamnagar, Gujarat",
+     "capacity": "3.0 Million Tons per annum (expanded from 1.5 Million Tons effective October 1, 2025)"
     },
     {
-     "location": "Sikka, Gujarat, India",
-     "capacity": "New grinding unit commissioned effective 1st October 2025"
-    },
-    {
-     "location": "Not specified in text",
-     "capacity": "Not specified in text"
+     "location": "Sikka, Gujarat",
+     "capacity": "New grinding unit commissioned October 1, 2025"
     },
     {
      "location": "Sikka, Jamnagar, Gujarat",
@@ -139,15 +138,15 @@
      "capacity": ""
     },
     {
-     "location": "Digvijaygram, Gujarat, India",
+     "location": "Digvijaygram, Jamnagar, Gujarat",
      "capacity": "1 Integrated Cement Plant"
     },
     {
-     "location": "Not explicitly stated in this section; referred to as 'plant premises', 'mine lease area', 'colony'",
-     "capacity": "Not specified in this section"
+     "location": "Not explicitly stated in this section",
+     "capacity": "Not explicitly stated in this section"
     },
     {
-     "location": "Sikka (via Jamnagar)",
+     "location": "Sikka (via Jamnagar), Gujarat",
      "capacity": "30 lacs MT per annum"
     },
     {
@@ -156,7 +155,7 @@
     },
     {
      "location": "Digvijaygram, Sikka, Gujarat",
-     "capacity": ""
+     "capacity": "Grinding unit"
     },
     {
      "location": "India",
@@ -167,8 +166,16 @@
      "capacity": "Grinding Units Project capitalized during the year"
     },
     {
+     "location": "Sikka (via Jamnagar)",
+     "capacity": "30 lacs MT per annum"
+    },
+    {
      "location": "Jamnagar, Gujarat",
-     "capacity": "Clinker division, Grinding unit, Jetty, Mining operations"
+     "capacity": "Not specified in this part"
+    },
+    {
+     "location": "Sikka, Gujarat",
+     "capacity": "Leasehold land with nominal ground rent, lease expires November 20, 2044 with option to renew for 99 years"
     },
     {
      "location": "Digvijaygram Sikka, Gujarat",
@@ -177,11 +184,9 @@
    ],
    "value_chain_position": "manufacturer",
    "end_markets": [
-    "construction",
-    "building materials",
-    "infrastructure",
+    "Construction",
+    "Infrastructure",
     "housing",
-    "urban development",
     "commercial real estate",
     "Trade",
     "Government projects"
@@ -192,44 +197,46 @@
     "Hi-Bond (brand usage, supply and distributorship agreement)",
     "ISO 14001:2015 Environment Management System Certified",
     "ISO 45001:2018 Occupational Health and Safety Management Systems",
-    "OHSAS (previous standard)",
     "Kamal Cement",
     "Hi-Bond Cement",
     "KAMAL Cement",
-    "ESG Policy",
-    "Whistle Blower Policy",
-    "Code of Conduct for Prevention of Insider Trading",
-    "Policy for preservation of documents",
-    "Policy for determination of material event and price sensitive information",
-    "Cyber Security protocols",
-    "ISO certifications implied by management systems",
+    "ISO 14001",
+    "ISO 45001",
+    "ISO 9001",
+    "ISO 50001",
+    "SA 8000",
+    "GRI Standards",
+    "PAT Scheme designated consumer (BEE)",
     "CPCB/GPCB compliance",
-    "BEE PAT Scheme participant",
-    "EPR compliance for plastic waste",
+    "ISO certifications implied by management systems",
     "BIS regulations for product packaging",
     "Hi-Bond (distribution rights)",
-    "Hi-Bond cement (distribution rights)"
+    "Hi-Bond Cement (distribution rights)"
+   ],
+   "competitors_named": [
+    "Hi-Bond Cement (India) Private Limited"
    ],
    "customers": [
-    "dealers",
+    "retail dealers",
     "infrastructure projects",
     "real estate projects",
     "channel partners",
-    "end consumer",
-    "engineers",
     "builders",
     "contractors",
+    "engineers",
+    "end consumer",
     "Commercial Customers (B2B Business)",
     "Private Customers (B2C Business)",
     "Trade",
     "Non-trade",
     "Government undertakings infrastructure projects",
+    "Dealers/Distributors",
+    "Customers",
+    "Construction workers",
+    "Masons",
     "Construction professionals (Masons, Contractors, Engineers)",
-    "domestic market",
-    "There are no individual customers or a particular group contributing to more than 10% of revenue"
-   ],
-   "competitors_named": [
-    "Hi-Bond Cement (India) Private Limited"
+    "Dealers",
+    "No individual customers or particular group contributing to more than 10% of revenue"
    ],
    "raw_materials": [
     "limestone",
@@ -241,13 +248,16 @@
     "alternative fuel",
     "Coal",
     "Other raw materials sourced domestically",
+    "PP mould gypsum",
+    "Copper slag",
+    "Waste plastic (AFR)",
     "Pet coke",
-    "Alternative Fuels and Raw Materials (AFR) including hazardous waste, plastic waste, industrial process residues, waste oil, spent solvents, RDF, biomass residues, tyre-derived fuel (TDF), contaminated packaging, textile waste, rubber waste, industrial sludge, spent carbon",
-    "Limestone (implied from cement manufacturing)",
-    "Lime stone",
-    "Packing material",
+    "Alternative fuels (hazardous waste, plastic waste, industrial process residues, waste oil, spent solvents, RDF, biomass residues, TDF)",
+    "Raw meal for cement production",
     "Packing materials",
-    "Fuels"
+    "Fuels",
+    "Lime stone",
+    "Packing material"
    ]
   },
   "outlook": [
@@ -260,7 +270,7 @@
     "period": "coming years"
    },
    {
-    "statement": "To mitigate the adverse impact and for growth, the Company took various measures such as stabilizing plant operations, expansion of cement grinding capacity, making alternate arrangements of purchasing raw materials at lower cost, executing contracts for power and fuels at best available lower cost, branding promotions, and exploring new markets for sale of cement.",
+    "statement": "The Company continue to make substantial investment in plant for stabilizing the operations & for enhancing cement grinding capacity and exploring new markets.",
     "period": "ongoing"
    },
    {
@@ -268,7 +278,7 @@
     "period": "FY26"
    },
    {
-    "statement": "The Indian cement industry has a positive and resilient outlook, supported by strong demand from infrastructure development, housing, urbanisation, and government capital expenditure, with cement demand expected to grow by about 6-7% annually in the near term.",
+    "statement": "The Indian cement industry has a positive and resilient outlook, supported by strong demand from infrastructure development, housing, urbanisation, and government capital expenditure, with cement demand expected to grow by about 6\u20137% annually in the near term.",
     "period": "near term"
    },
    {
@@ -280,24 +290,48 @@
     "period": "long term"
    },
    {
-    "statement": "Environmental Clearance (EC) has been granted as of 18 April 2025. Company had applied for non-agriculture (NA) status for company-owned land spanning 22 hectares. It is anticipating that the completion of the NA process will occur by June 2026. As per the terms and conditions outlined in the Letter of Intent (LOI) for the mining lease, the management is expecting to register the lease deed by September 2026.",
-    "period": "FY2026-27"
-   },
-   {
-    "statement": "Management is confident of getting positive response from the respective authorities and will be able to get the requisite clearance for Debhar-Bhavneshwar and Mokhana mines. This matter is an industry wide issue.",
+    "statement": "Increased focus on sustainable community development; expanding scope of existing CSR programmes to reach more communities and create wider social impact",
     "period": "Ongoing"
    },
    {
-    "statement": "Management is confident of getting positive response from the respective authorities and will be able to get the requisite clearance for Debhar-Bhavneshwar and Mokhana mines.",
-    "period": "Future"
+    "statement": "Strategic plan to become water neutral to address ground water depletion risk",
+    "period": "Ongoing"
    },
    {
-    "statement": "As per the terms and conditions outlined in the Letter of Intent (LOI) for the mining lease, the management is expecting to register the lease deed by September 2026.",
+    "statement": "Energy efficient technologies to reduce consumption; dependency on non-renewable coal-based grid consumption",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "Communicate sustainability stories to consumers via interactive platforms like digital marketing for better market positioning",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "Influencing policies and accounting procedures for larger good; working closely with stakeholders",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "The organization has put in place plan of action to incorporate environmental and social parameters, safe and responsible usage, and recycling and/or safe disposal as part of labelling/product information over short to medium term as a part of corporate sustainability strategy.",
+    "period": "short to medium term"
+   },
+   {
+    "statement": "Management is confident of getting positive response from the respective authorities and will be able to get the requisite clearance for Debhar-Bhavneshwar and Mokhana mines.",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "Company is anticipating that the completion of the NA process will occur by June 2026.",
+    "period": "By June 2026"
+   },
+   {
+    "statement": "Management is expecting to register the lease deed by September 2026.",
     "period": "By September 2026"
    },
    {
-    "statement": "Company had applied for non-agriculture (NA) status for company-owned land spanning 22 hectares. It is anticipating that the completion of the NA process will occur by June 2026.",
-    "period": "By June 2026"
+    "statement": "Management is confident of getting positive response from the respective authorities and will be able to get the requisite clearance for Debhar-Bhavneshwar and Mokhana mines",
+    "period": "Future"
+   },
+   {
+    "statement": "Company is anticipating that the completion of the NA process will occur by June 2026. As per the terms and conditions outlined in the Letter of Intent (LOI) for the mining lease, the management is expecting to register the lease deed by September 2026",
+    "period": "FY2026-27"
    }
   ],
   "capex_plans": [
@@ -307,9 +341,9 @@
     "timeline": "Completed during FY 2025-26"
    },
    {
-    "item": "Expansion of cement grinding capacity / new grinding unit at Sikka",
+    "item": "Expansion of cement grinding capacity and stabilizing plant operations",
     "amount_cr": null,
-    "timeline": "Commissioned effective 1st October 2025"
+    "timeline": "ongoing"
    },
    {
     "item": "Replacement of Cement Mill 1 motors by energy efficiency motors",
@@ -327,11 +361,6 @@
     "timeline": "2025"
    },
    {
-    "item": "New Contract for purchase of solar power (4.84 MW) in January 2026 & wind power (2.1 MW) in February 2026",
-    "amount_cr": null,
-    "timeline": "January 2026 - February 2026"
-   },
-   {
     "item": "New grinding unit at Sikka",
     "amount_cr": null,
     "timeline": "Commissioned October 2025"
@@ -342,62 +371,77 @@
     "timeline": "2025-26"
    },
    {
+    "item": "Replacement of Cement Mill 1 motors by energy efficiency motors",
+    "amount_cr": 1.83,
+    "timeline": "FY 2025-26"
+   },
+   {
+    "item": "AFR shredding and feeding system upgradation",
+    "amount_cr": null,
+    "timeline": "Implemented during FY 2025-26"
+   },
+   {
+    "item": "8.5 MW Waste Heat Recovery (WHR) Power Plant",
+    "amount_cr": null,
+    "timeline": "Commissioned and operational"
+   },
+   {
+    "item": "8.1 MW Captive Wind-Solar Hybrid Power Plant",
+    "amount_cr": null,
+    "timeline": "Commissioned and operational"
+   },
+   {
+    "item": "Third-party renewable power procurement (4.73 MW wind + 4.84 MW solar)",
+    "amount_cr": null,
+    "timeline": "Ongoing"
+   },
+   {
     "item": "Grinding Unit project",
     "amount_cr": 208.45,
-    "timeline": "Completed during FY2025-26 (CWIP reduced from Rs 20,845.11 lakhs to nil)"
+    "timeline": "As at March 31, 2025, CWIP of Rs 20,845.11 lakhs; completed/capitalised by March 31, 2026"
    },
    {
-    "item": "Hi-Bond cement distribution rights acquisition",
+    "item": "Hi-Bond distribution rights acquisition",
     "amount_cr": 356.0,
-    "timeline": "Term loans sanctioned in FY2025-26, repayable from June 2027 to March 2034"
+    "timeline": "Term loans of Rs 35,600 lakhs sanctioned for financing acquisition"
    },
    {
-    "item": "Refinancing of existing term loan for Grinding Unit",
-    "amount_cr": 132.13,
-    "timeline": "Refinanced during FY2025-26, repayable from March 2026 to May 2030"
+    "item": "Mining rights development",
+    "amount_cr": 10.93,
+    "timeline": "Intangible assets under development of Rs 1,092.82 lakhs as at March 31, 2026"
    },
    {
-    "item": "Estimated amount of contracts remaining to be executed on capital account (net of advances)",
-    "amount_cr": 44.54,
+    "item": "Estimated amount of contracts remaining to be executed on capital account (net of advances) and not provided for",
+    "amount_cr": 44.541,
     "timeline": "As at March 31, 2026"
-   },
-   {
-    "item": "Grinding Units Project",
-    "amount_cr": null,
-    "timeline": "capitalized during the year ended March 31, 2026"
-   },
-   {
-    "item": "Distribution Rights for Hi Bond Cement",
-    "amount_cr": null,
-    "timeline": "purchased during the year ended March 31, 2026"
    },
    {
     "item": "Capital work-in-progress additions",
     "amount_cr": 62.95,
-    "timeline": "FY 2025-26"
+    "timeline": "FY2025-26"
    },
    {
     "item": "Intangible assets under development additions",
     "amount_cr": 8.82,
-    "timeline": "FY 2025-26"
+    "timeline": "FY2025-26"
    },
    {
     "item": "Borrowing costs capitalised",
     "amount_cr": 5.65,
-    "timeline": "FY 2025-26"
+    "timeline": "FY2025-26"
    },
    {
     "item": "Directly attributable costs capitalised",
     "amount_cr": 6.08,
-    "timeline": "FY 2025-26"
+    "timeline": "FY2025-26"
    },
    {
     "item": "Captive consumption of cement for CWIP",
     "amount_cr": 0.34,
-    "timeline": "FY 2025-26"
+    "timeline": "FY2025-26"
    },
    {
-    "item": "Capital commitments",
+    "item": "Capital commitments (estimated amount of contracts remaining to be executed on capital account, net of advances)",
     "amount_cr": 4.4541,
     "timeline": "As at March 31, 2026"
    },
@@ -409,31 +453,27 @@
   ],
   "orders_or_contracts": [
    {
-    "statement": "Strategic integration with Hi Bond Cement (India) Private Limited under Brand Usage, Supply, and Distributorship Agreement effective 19th March 2026 to purchase and distribute Hi Bond's cement products.",
+    "statement": "Strategic integration with Hi Bond Cement (India) Private Limited under Brand Usage, Supply, and Distributorship Agreement effective 19th March 2026",
     "value_cr": null
    },
    {
-    "statement": "Brand Usage, Supply and Distributorship Agreement dated 4th September 2025 executed between the Company and Hi-Bond Cement (India) Private Limited for exclusive long-term distribution of cement products manufactured by Hi-Bond.",
+    "statement": "Brand Usage, Supply and Distributorship Agreement with Hi-Bond Cement (India) Private Limited for exclusive long-term distribution of Hi-Bond cement products",
+    "value_cr": 400
+   },
+   {
+    "statement": "Options Agreement with option to acquire 100% equity shares of Hi-Bond Cement (India) Private Limited",
     "value_cr": null
    },
    {
-    "statement": "Options Agreement with an option to acquire 100% equity shares of Hi-Bond from its shareholders.",
-    "value_cr": null
-   },
-   {
-    "statement": "Power Purchase Agreement (PPA) and Share Purchase Agreement (SPA) executed between SDCCL and CGE Shree Digvijay Cement Green Energy Private Limited (CGESDC) for supply of hybrid wind and solar energy (8.10 MW contracted capacity).",
+    "statement": "Power Purchase Agreement with CGE Shree Digvijay Cement Green Energy Private Limited for 8.10 MW hybrid wind and solar power",
     "value_cr": 7.99
    },
    {
-    "statement": "Facility agreements with Axis Trustee Services Limited (Security Agent) for availing term loan amounting to Rs 356 crore from Axis Bank and ICICI Bank to partly fund refundable security deposit of Rs 400 crore under BDA with Hi-Bond.",
-    "value_cr": 356
-   },
-   {
-    "statement": "Long term power purchase contracts with power producer ensured increased usage of Green Energy from 477.34 Lacs kWh (44.74%) to 566.73 Lakh kWH (48.4%)",
+    "statement": "New Contract for purchase of solar power (4.84 MW) in January 2026 & wind power (2.1 MW) in February 2026.",
     "value_cr": null
    },
    {
-    "statement": "New Contract for purchase of solar power (4.84 MW) in January 2026 & wind power (2.1 MW) in February 2026",
+    "statement": "Long term power purchase contracts with power producer ensured increased usage of Green Energy.",
     "value_cr": null
    },
    {
@@ -449,31 +489,23 @@
     "value_cr": null
    },
    {
-    "statement": "Brand Usage, Supply and Distributorship Agreement (BDA) executed between the Company and Hi-Bond Cement (India) Private Limited on September 4, 2025 relating to the exclusive long term distribution of cement products manufactured by Hi-Bond. The Company has effective from 19 March, 2026 commenced purchase and distribution of cement manufactured by Hi-Bond as per BDA.",
+    "statement": "Brand Usage, Supply and Distributorship Agreement (BDA) executed with Hi-Bond Cement (India) Private Limited on September 4, 2025 for exclusive long-term distribution of cement products manufactured by Hi-Bond.",
     "value_cr": 400.0
    },
    {
-    "statement": "Power Purchase Agreement (PPA) executed on 06 April 2022 with CGE Shree Digvijay Cement Green Energy Private Limited for supply of contracted capacity of 8.10 MW hybrid wind and solar power. Project fully commissioned on 24 January 2025.",
+    "statement": "Power Purchase Agreement (PPA) executed with CGE Shree Digvijay Cement Green Energy Private Limited on 06 April 2022 for supply of contracted capacity of 8.10 MW hybrid wind and solar power.",
     "value_cr": null
    },
    {
-    "statement": "Brand Usage, Supply and Distributorship Agreement (BDA) with Hi-Bond Cement (India) Private Limited for exclusive long term distribution of cement products manufactured by Hi-Bond, with minimum volume commitment requiring the Company to absorb substantially all of Hi-Bond's output at cost plus pre-determined margin",
+    "statement": "Under Brand Usage, Supply and Distributorship Agreement (BDA) executed between the Company and Hi-Bond Cement (India) Private Limited on September 4, 2025 relating to the exclusive long term distribution of cement products manufactured by Hi-Bond, the Company has paid refundable security deposit of Rs 40,000 Lakhs to Hi-Bond in terms of BDA. Further the Company has effective from 19 March, 2026 commenced purchase and distribution of cement manufactured by Hi-Bond as per BDA. The BDA stipulates minimum volume commitment requiring the Company to absorb substantially all of Hi-Bond's output at cost plus pre-determined margin.",
+    "value_cr": 400
+   },
+   {
+    "statement": "Brand Usage, Supply and Distributorship Agreement (BDA) and Options Agreement (OA) entered into with Hi Bond and its shareholders",
     "value_cr": null
    },
    {
-    "statement": "Options Agreement (OA) granting call option to purchase all shares of Hi-Bond held by selling shareholders at value determined per OA criteria",
-    "value_cr": null
-   },
-   {
-    "statement": "Refundable security deposit of Rs 40,000 lakhs paid to Hi-Bond under BDA",
-    "value_cr": 400.0
-   },
-   {
-    "statement": "Brand Usage, Supply and Distributorship Agreement (BDA) and Options Agreement (OA) entered into with Hi-Bond and its shareholders",
-    "value_cr": null
-   },
-   {
-    "statement": "Letter of Intent (LOI) for mining lease obtained through e-auction",
+    "statement": "Letter of Intent (LOI) for the mining lease obtained",
     "value_cr": null
    },
    {
@@ -481,7 +513,7 @@
     "value_cr": null
    },
    {
-    "statement": "Options Agreement (OA) entered by the Company, Hi-Bond and the selling shareholders of Hi-Bond on September 4, 2025, granting the Company a call option to purchase all shares of Hi-Bond held by selling shareholders",
+    "statement": "Options Agreement (OA) entered by the Company, Hi-Bond and the selling shareholders of Hi-Bond on September 4, 2025, granting the Company a call option to purchase all shares of Hi-Bond held by the selling shareholders",
     "value_cr": null
    },
    {
@@ -493,43 +525,45 @@
    "name": "BSR and Co., Chartered Accountants",
    "opinion": "unmodified opinion on the Standalone Financial Statements",
    "qualifications_or_emphasis": [
-    "Reports do not contain any qualifications, reservations, adverse remarks, or disclaimers",
-    "Belated submission of statement of related party transaction under Regulation 23(9) of SEBI-LODR for half year ended 30th September, 2025 with NSE",
-    "Number of Directors on the Board fell from six to five due to resignation of CEO & Managing Director, not as per Regulation 17(1)(c) of SEBI-LODR",
-    "Delayed submission of Related Party Transaction statement for half year ended 30th September 2025 under Regulation 23(9), resulting in monetary penalty by NSE",
-    "Temporary fall in Board strength below minimum requirement of six directors after resignation of CEO & MD Mr. Krishnakumar Ramanujan on 6th February 2026; vacancy filled by appointment of Mr. Amit Arora on 17th June 2026",
-    "Audit trail (edit log) facility not enabled at database level to log direct data changes and for certain non-editable fields/tables at application level pertaining to revenue, inventory and other processes",
-    "Proper books of account have been kept except for matters stated in reporting under Rule 11(g) regarding audit trail"
+    "Reports do not contain any qualifications, reservations, adverse remarks, or disclaimers.",
+    "Belated submission of statement of related party transaction under Regulation 23(9) of the SEBI-LODR for the half year ended on 30th September, 2025 with NSE for which the Company paid SOP fine of Rs 58000/- plus GST to NSE.",
+    "Due to resignation of Mr. R Krishnakumar as CEO & Managing Director of the Company w.e.f. 6th February, 2026, the number of Directors on the Board of the Directors has fallen from six to five, which is not as per Regulation 17(1)(c) of the SEBI-LODR.",
+    "Delayed submission of Related Party Transaction statement under Regulation 23(9) for half year ended 30th September 2025, resulting in monetary penalty by NSE",
+    "Temporary board strength fell below minimum requirement of six directors under Regulation 17(1)(c) after resignation of CEO & MD on 6th February 2026; vacancy filled by appointment of new CEO & MD on 17th June 2026",
+    "Audit trail (edit log) facility was not enabled at the database level to log any direct data changes and for certain non-editable fields/tables at the application level pertaining to revenue, inventory and other processes.",
+    "Proper books of account maintained except audit trail (edit log) facility not enabled at database level to log any direct data changes and for certain non-editable fields/tables at application level pertaining to revenue, inventory and other processes"
    ],
    "key_audit_matters": [
-    "Revenue recognition - risk of revenue being overstated due to cut-off issues near year-end and fictitious sales from new customers",
-    "Revenue recognition - risk of revenue being overstated in relation to transactions occurring close to year end (cut-off risk) and risk of fictitious sales from new customers due to pressure to achieve performance targets"
+    "Revenue recognition - risk of revenue being overstated in relation to transactions occurring close to year end (cut-off risk) and risk of revenue being overstated through booking fictitious sales from new customers",
+    "Revenue recognition - risk of revenue being overstated in relation to transactions occurring close to year end (cut-off risk) and risk of fictitious sales from new customers"
    ]
   },
   "governance": {
    "director_changes": [
-    "Mr. Amit Arora appointed as Additional Director w.e.f. 17th June 2026, proposed as CEO & Managing Director for 5 years effective 17th June 2026",
+    "Mr. Amit Arora appointed as Additional Director w.e.f. 17th June 2026, proposed as CEO & Managing Director for 5 years",
     "Mr. Anil Singhvi retires by rotation and offers himself for re-appointment",
-    "Mr. Amit Arora (DIN: 11746165) appointed as Additional Director w.e.f. 17th June, 2026 and simultaneously as Managing Director, designated as CEO & Managing Director for 5 years effective 17th June, 2026 up to 16th June, 2031.",
-    "Mr. Amit Arora (DIN: 11746165) appointed as CEO & Managing Director for 5 years effective 17th June 2026, subject to shareholder approval (Board approval 29th May 2026)",
-    "Mr. Shitij Ramesh Kale (DIN: 08593079) appointed as Non-executive and Non-Independent Director liable to retire by rotation (Shareholder approval via postal ballot concluded 14th March 2026)",
-    "Mr. Anil Singhvi (DIN: 00239589) retires by rotation at ensuing AGM",
-    "Mr. Pramod Kabra (DIN:02252403) resigned from directorship with effect from 18th December, 2025",
-    "Mr. Ramanujan Krishnakumar (DIN: 10412896) ceased to be Director (CEO & Managing Director) with effect from 6th February, 2026 due to resignation on personal grounds",
-    "Mr. Shitij Ramesh Kale (DIN: 08593079) appointed as Additional Director (Non-Executive) pursuant to SPA consummation",
-    "Mr. Amit Arora appointed as Chief Executive Officer & Managing Director w.e.f. 17th June, 2026",
-    "Mr. Pramod Kabra ceased as Director w.e.f. 18-12-2025",
-    "Mr. Shitij Ramesh Kale appointed as Director w.e.f. 18-12-2025",
-    "Mr. R Krishnakumar (Ramanujan Krishnakumar) ceased as CEO & Managing Director w.e.f. 06-02-2026",
-    "Mr. Amit Arora appointed as Managing Director w.e.f. 24-07-2026",
-    "True North Fund VI LLP (erstwhile Promoters) reclassified as Public Shareholder and Acquirers (India Resurgence Fund entities) classified as Promoters w.e.f. 18-12-2025",
+    "Mr. Amit Arora (DIN: 11746165) appointed as Additional Director w.e.f. 17th June, 2026 and simultaneously as Managing Director, designated as 'Chief Executive Officer (CEO) & Managing Director' for a period of 5 years effective from 17th June, 2026 up to 16th June, 2031.",
+    "Mr. Amit Arora (DIN: 11746165) appointed as CEO & Managing Director for 5 years effective June 17, 2026, subject to shareholder approval",
+    "Mr. Shitij Ramesh Kale (DIN: 08593079) appointed as Non-executive and Non-Independent Director effective December 18, 2025",
+    "Mr. Anil Singhvi (DIN: 00239589) continues as Executive Chairman, liable to retire by rotation",
+    "True North Fund VI LLP ceased to be promoter and re-classified as public shareholder",
+    "Appointment of Mr. Shitij Ramesh Kale (DIN: 08593079) as Additional Director (Non-Executive) w.e.f. 4th September 2025",
+    "Resignation of Mr. Pramod Kabra (DIN: 02252403) w.e.f. 18th December 2025",
+    "Resignation of Mr. Ramanujan Krishnakumar (DIN: 10412896) as CEO & Managing Director w.e.f. 6th February 2026",
+    "Appointment of Mr. Amit Arora as Chief Executive Officer & Managing Director w.e.f. 17th June 2026",
+    "Mr. Pramod Kabra (Upto 18-12-2025)",
+    "Mr. Shitij Kale (From 18-12-2025)",
+    "Mr. R Krishnakumar (Upto 06-02-2026)",
+    "Mr. Amit Arora (From 24-07-2026)",
     "Mr. Pramod Kabra ceased to be Director of the Company from 18th December, 2025 pursuant to the consummation of the transaction contemplated by the Share Purchase Agreement (SPA) executed on 4th September, 2025, by and amongst India Resurgence Fund \u2013Scheme 1, India Resurgence Fund 2\u2013 Scheme 2 and India Resurgence Fund 2\u2013 Scheme 4 (collectively referred to as the IRF Entities /Promoters), and True North Fund VI LLP (Sellers /True North).",
     "Mr. Shitij Ramesh Kale, nominee of IRF Entities, was appointed as Director of the Company at the aforesaid Board Meeting effective from 18th December, 2025.",
     "Mr. Ramanujan Krishnakumar ceased to be a Managing Director of the Company w.e.f. 6th February, 2026 due to his resignation on his personal ground.",
     "Mr. Amit Arora (DIN:11746165) was appointed as CEO & Managing Director by the Board of Director at their Meeting held on 29th May, 2026, effective from 17th June, 2026.",
+    "Consequent upon the resignation of Mr. Ramanujan Krishnakumar from the position of Chief Executive Officer & Managing Director (CEO & MD), as well as from the committee(s) of the Company, with effect from February 06, 2026, the Board of Directors, in order to ensure continuity of operations and smooth functioning of the Company, has approved an interim arrangement. Pending the appointment of a suitable replacement of CEO & MD, the Board has constituted a Committee comprising three senior-most employees of the Company, who shall collectively oversee and manage all the functions and operations of the Company during the interim period. The said committee comprises of- 1. Mr. Vikas Kumar (CFO), 2. Mr. Suresh Meher (Sr. Vice President, Legal & HR, and Company Secretary), and 3. Dr. Girish Mehta (Sr. Vice President, Logistics & MRM). The Board further authorised the Executive Chairman to delegate to above committee the power to oversee the day-to-day operations of the Company, subject to his specific approval, as and when needed.",
+    "Mr. Amit Arora - CEO & Managing Director (w.e.f. 17th June, 2026)",
     "Resignation of Mr. Krishnakumar Ramanujan as CEO & Managing Director w.e.f. 6th February 2026",
     "Appointment of Mr. Amit Arora as CEO & Managing Director w.e.f. 17th June 2026",
-    "Appointment of Mr. Shitij Ramesh Kale as Non-Executive & Non-Independent Director via Postal Ballot (approved 14th March 2026)",
+    "Appointment of Mr. Shitij Ramesh Kale as Non-Executive & Non-Independent Director via postal ballot (approved 14th March 2026)",
     "Re-appointment of Mr. Satish Kulkarni as Independent Director (AGM 29th August 2025)",
     "Re-appointment of Mr. Mahesh Gupta as Independent Director (AGM 26th July 2024)",
     "Appointment of Ms. Mitu Samarnath Jha as Independent Director (AGM 28th June 2023)",
@@ -537,21 +571,18 @@
     "Mr. Pramod Kabra (Director) Upto 18 December, 2025",
     "Mr. Shitij Kale (Director) w.e.f. 18 December, 2025"
    ],
+   "auditor_change": "M/s. Kiran J Mehta & Co, Cost Accountants, Ahmedabad re-appointed as Cost Auditors for the financial year ending 31st March, 2027.",
    "top_shareholders": [
     {
-     "name": "India Resurgence Fund \u2013 Scheme 1, India Resurgence Fund 2 \u2013 Scheme 2, India Resurgence Fund 2 \u2013 Scheme 4 (collectively IRF Entities)",
-     "pct": 45.12
-    },
-    {
-     "name": "True North Fund VI LLP (erstwhile promoter, reclassified as public shareholder)",
-     "pct": null
+     "name": "India Resurgence Fund \u2013 Scheme 1, India Resurgence Fund 2 \u2013 Scheme 2, India Resurgence Fund 2 \u2013 Scheme 4 (IRF Entities)",
+     "pct": 63.73
     },
     {
      "name": "India Resurgence Fund \u2013 Scheme 1, India Resurgence Fund 2 \u2013 Scheme 2 and Scheme 4 (collectively, the \"IRF Entities\")",
      "pct": 63.73
     },
     {
-     "name": "True North Fund VI LLP (erstwhile promoter)",
+     "name": "True North Fund VI LLP",
      "pct": 0
     },
     {
@@ -573,6 +604,22 @@
     {
      "name": "Non-Resident Indians",
      "pct": 1.41
+    },
+    {
+     "name": "Other Bodies Corporate",
+     "pct": 1.13
+    },
+    {
+     "name": "FPI",
+     "pct": 0.37
+    },
+    {
+     "name": "Body Corporate \u2013 LLP",
+     "pct": 0.12
+    },
+    {
+     "name": "Key Managerial Personnel",
+     "pct": 0.1
     },
     {
      "name": "India Resurgence Fund 2 - Scheme 2",
@@ -601,14 +648,9 @@
     {
      "name": "India Resurgence Fund 2 - Scheme 4",
      "pct": null
-    },
-    {
-     "name": "True North Fund VI LLP",
-     "pct": 0
     }
    ],
-   "promoter_holding_pct": 63.73,
-   "auditor_change": "M/s. BSR and Co. appointed as Statutory Auditor for second term at 78th AGM held on 28th June, 2023 till conclusion of 83rd AGM in 2028"
+   "promoter_holding_pct": 63.73
   },
   "people": {
    "key_management": [
@@ -618,7 +660,7 @@
     },
     {
      "name": "Mr. Amit Arora",
-     "role": "CEO & Managing Director (appointed w.e.f. 17th June 2026)"
+     "role": "CEO & Managing Director (proposed from 17th June 2026)"
     },
     {
      "name": "Mr. Vikas Kumar",
@@ -646,11 +688,11 @@
     },
     {
      "name": "Mr. Amit Arora",
-     "role": "CEO & Managing Director (appointed effective 17th June 2026)"
+     "role": "CEO & Managing Director (appointed effective June 17, 2026)"
     },
     {
      "name": "Mr. Amit Arora",
-     "role": "Chief Executive Officer & Managing Director (w.e.f. 17th June, 2026)"
+     "role": "Chief Executive Officer & Managing Director (w.e.f. 17th June 2026)"
     },
     {
      "name": "Mr. Suresh Meher",
@@ -661,10 +703,6 @@
      "role": "Sr. Vice President, Logistics & MRM"
     },
     {
-     "name": "Mr. Anil Singhvi",
-     "role": "Executive Chairman (DIN: 00239589)"
-    },
-    {
      "name": "Mr. Suresh Meher",
      "role": "Sr. VP (Legal) & Company Secretary"
     },
@@ -673,8 +711,8 @@
      "role": "CEO & Managing Director (Till 06-02-2026)"
     },
     {
-     "name": "Mr. Amit Arora",
-     "role": "Managing Director (From 24-07-2026)"
+     "name": "Mr. Satish Kulkarni",
+     "role": "Chairman of CSR Committee, Independent Director"
     },
     {
      "name": "Anil Singhvi",
@@ -682,7 +720,19 @@
     },
     {
      "name": "Amit Arora",
-     "role": "CEO & Managing Director (effective 17th June, 2026)"
+     "role": "CEO & Managing Director"
+    },
+    {
+     "name": "Mr. Ramanujan Krishnakumar",
+     "role": "CEO & Managing Director (Up to 6th February, 2026)"
+    },
+    {
+     "name": "Mr. Amit Arora",
+     "role": "CEO & Managing Director (w.e.f. 17th June, 2026)"
+    },
+    {
+     "name": "Mr. Suresh Meher",
+     "role": "Sr. Vice President (Legal) & Company Secretary"
     },
     {
      "name": "Mr. Suresh Kumar Meher",
@@ -690,7 +740,7 @@
     },
     {
      "name": "Mr. P. R. Singh",
-     "role": "Head (Sales & Marketing) \u2013 Till 30th June, 2026"
+     "role": "Head (Sales & Marketing) \u2013 Till 30th June 2026"
     },
     {
      "name": "Dr. Girish Mehta",
@@ -701,8 +751,12 @@
      "role": "CEO & Managing Director (w.e.f. 17th June 2026)"
     },
     {
-     "name": "Mr. Krishnakumar Ramanujan",
-     "role": "Former CEO & Managing Director (resigned w.e.f. 6th February 2026)"
+     "name": "Mr. Shitij Ramesh Kale",
+     "role": "Non-Executive & Non-Independent Director (w.e.f. 14th March 2026)"
+    },
+    {
+     "name": "Mr. Vikas Kumar",
+     "role": "President & CFO"
     },
     {
      "name": "CEO & Managing Director",
@@ -749,89 +803,91 @@
   },
   "dividend_per_share": 1.0,
   "other_notable": [
-   "81st AGM scheduled for Wednesday, 16th September 2026 at 11:00 A.M. IST through VC/OAVM",
-   "Cut-off date for e-voting: Wednesday, 9th September 2026",
-   "Remote e-voting period: 12th September 2026 (9:00 A.M.) to 15th September 2026 (5:00 P.M.)",
-   "Dividend of Rs 1.00 per equity share (10%) recommended for FY 2025-26",
-   "Cost Auditor M/s Kiran J. Mehta & Co. reappointed for FY 2026-27 with remuneration of Rs 1,80,000 plus tax and out-of-pocket expenses",
-   "Former promoters True North Fund VI LLP sold shares to IRF Group during the year",
-   "Market reach elevated to over 5 million tonnes after new grinding unit and Hi-Bond integration",
-   "AGM scheduled via VC/OAVM; remote e-voting period: 12th September 2026 (9:00 A.M. IST) to 15th September 2026 (5:00 P.M. IST); cut-off date for e-voting: 9th September 2026.",
+   "81st AGM scheduled for 16th September 2026 via VC/OAVM",
+   "Cut-off date for e-voting: 9th September 2026",
+   "Remote e-voting period: 12th September 2026 (9:00 AM) to 15th September 2026 (5:00 PM)",
+   "Dividend of Rs 1.00 per share (10%) recommended for FY 2025-26",
+   "Cost Auditor remuneration of Rs 1,80,000 plus tax and out-of-pocket expenses ratified for FY 2026-27",
+   "Promoter change: True North Fund VI LLP sold shares to IRF Group during the year",
+   "Market reach expanded to over 5 million tonnes after grinding unit commissioning and Hi-Bond integration",
+   "AGM scheduled via VC/OAVM; remote e-voting period from 12th September, 2026 (9:00 A.M. IST) to 15th September, 2026 (5:00 P.M. IST).",
+   "Cut-off date for e-voting: 9th September, 2026.",
    "E-voting facilitated by MUFG Intime India Private Limited (formerly Link Intime India Private Limited).",
-   "Cost Auditor M/s. Kiran J Mehta & Co re-appointed for FY 2026-27 at remuneration of Rs 1,80,000 plus out-of-pocket expenses.",
-   "Mr. Amit Arora's remuneration: Annual Base Salary up to Rs 1.51 crore, Performance Linked Variable Pay target 30% of ABS with overachievement up to 45%, plus perquisites including furnished accommodation, company car, insurance, and other benefits.",
-   "Shareholders requested to convert physical shares to demat; SEBI has disallowed physical transfer of equity shares.",
-   "Non-resident shareholders can avail tax treaty benefits by submitting documents to investor.helpdesk@in.mpms.mufg.com or investors.sdccl@digvijaycement.com by 11:59 P.M. IST on 12th September 2026.",
-   "Scrutinizer for e-voting: Mr. Manoj R. Hurkat, Partner, M/s. Manoj Hurkat & Associates, Practicing Company Secretaries, Ahmedabad.",
-   "Paid-up equity share capital increased from Rs 1,47,81,42,780 to Rs 1,47,86,92,780 due to allotment of 55,000 equity shares under ESOP 2019",
-   "Total income Rs 75,315.39 Lakhs (2.47% increase YoY); Profit After Tax Rs 2,499.64 Lakhs (marginal decline YoY)",
-   "Cement production 14.03 Lakh MT (record); Cement sales 14.18 Lakh MT (record) in FY2025-26",
-   "Dividend recommended at Rs 1/- per equity share (10%) for FY2025-26",
-   "Change in promoters: IRF Entities acquired 45.12% via SPA from True North Fund VI LLP (18th Dec 2025), further 9.07% via open offer, and remaining 9.54% (30th March 2026); True North reclassified as public shareholder",
-   "Refundable security deposit of Rs 400 crore provided to Hi-Bond secured by exclusive first charge over Hi-Bond's fixed/movable assets, exclusive mortgage over identified property, and exclusive pledge over 100% of Hi-Bond's equity shares; approved by Competition Commission of India",
-   "CRISIL credit rating: Long-term CRISIL A-/Stable, Short-term CRISIL A2+ for total bank loan facilities of Rs 640 crore (up from Rs 300 crore)",
-   "Cash and cash equivalents Rs 336.12 Lakhs (excluding FDs >3 months Rs 1,696.34 Lakhs) as on 31st March 2026 vs Rs 4,877.83 Lakhs (excl. FDs Rs 8,558.95 Lakhs) previous year",
-   "Total taxes, duties, cess, royalty paid: Rs 20,248.53 Lakhs in FY2025-26",
+   "Cost Auditor remuneration for FY 2026-27: Rs 1,80,000 plus out-of-pocket expenses.",
+   "Mr. Amit Arora's remuneration: Annual Base Salary up to Rs 1,51,00,000; Performance Linked Variable Pay target 30% of ABS with overachievement potential up to 45%; Perquisites include furnished accommodation, company car, insurance, etc.",
+   "Notice date: 24th July, 2026; Registered Office: DIGVIJAYGRAM 361 140, Via: Jamnagar, Gujarat, India.",
+   "Paid-up equity share capital increased from Rs 147.81 crore to Rs 147.87 crore due to exercise of 55,000 stock options under ESOP 2019",
+   "Dividend of Rs 1 per equity share (10%) recommended for FY 2025-26",
+   "Total tax contributions of Rs 2,024.85 crore to State and Central Governments in FY 2025-26",
+   "Cash and cash equivalents of Rs 3.36 crore (excluding FDs >3 months) as on March 31, 2026",
+   "CRISIL credit rating: Long-term CRISIL A-/Stable, Short-term CRISIL A2+",
    "No unclaimed dividends requiring transfer to IEPF",
-   "No material changes and commitments affecting financial position between 31st March 2026 and date of report",
-   "CSR activities include free drinking water and medical amenities to villagers within 15 km radius; focus on women empowerment and diversity & inclusion",
-   "No complaints of sexual harassment received during FY2025-26",
-   "ESOP 2019: 70,60,000 options granted at Rs 16/option; 55,000 shares allotted in FY2025-26; 67,02,000 options vested and 64,95,000 exercised cumulatively as on 31st March 2026",
-   "CSR thematic areas: Healthcare, Hygiene & Sanitation, Promotion of Education, Women empowerment, Rural and Community infrastructure development, Water Conservation & Environmental protection, employment creation initiatives, sustainable livelihood, promotion of sports",
-   "Awards received in 2025-26: Apex India Green Leaf Award for Environment Excellence (Platinum), SEEM National Energy Management Award (Platinum), Greentech Energy Management Excellences Award (Gold), SEEM National Sustainability Award for best CEO, Indian Cement Review Award for second fastest Cement Company in small category",
-   "Shareholding change: On 18th December 2025, IRF Entities acquired 45.12% from True North Fund VI LLP; further acquired 9.07% through open offer; on 30th March 2026 acquired remaining 9.54% from True North Fund VI LLP. Total IRF Entities holding: 63.73% as at end of FY 2025-26",
-   "Foreign Exchange Earnings: Rs 150.59 Lakhs (2025-26) vs Rs 96.74 Lakhs (2024-25)",
-   "Foreign Exchange Outgo: Rs 17,676.96 Lakhs (2025-26) vs Rs 1,292.44 Lakhs (2024-25)",
-   "Energy conservation: Specific power reduction in crusher (1.66 to 1.59 kWh), Raw Mill (13.33 to 12.91 kWh), Coal Mill (50.24 to 42.95 kWh), Clinkerisation (61.79 to 60.67 kWh); Green energy share increased from 44.74% to 48.4%",
-   "Technology absorption: Installation of E-chains System, Pyro camera with flame & clinker temperature monitoring (imported 2025, fully absorbed), Launch of two new Composite Cement products",
-   "R&D expenditure: NIL",
-   "Seven Board Meetings held during year: 28th April 2025, 30th July 2025, 4th September 2025, 17th October 2025, 18th December 2025, 6th February 2026, 5th March 2026",
-   "Six Board-level Committees: Audit Committee, Nomination and Remuneration Committee, Risk Management Committee, Stakeholders' Relationship Committee, CSR Committee, Committee of Directors for routine matters",
-   "Cost Auditors: M/s. Kiran J. Mehta & Co. appointed for FY 2026-27",
-   "Secretarial Auditors: M/s Manoj Hurkat & Associates appointed for 5 years from 80th AGM till 85th AGM (FY ending 31st March 2030)",
-   "Internal Auditors: M/s. RSM Astute Consulting re-appointed for FY 2026-27",
-   "Tax Auditors: M/s B S R and Co re-appointed for Assessment Year 2026-27",
-   "Vigil Mechanism/Whistle Blower Policy in place per Section 177(9) and (10) of Act and Regulation 22 of Listing Regulations",
-   "Code of Conduct, Ethics, Anti-Corruption policy in place; zero tolerance to bribery and corruption",
-   "Insider Trading Code adopted per SEBI (Prohibition of Insider Trading) Regulations, 2015",
-   "No deposits, no differential rights shares, no employee share purchase scheme, no MD remuneration from subsidiary",
-   "No fraud reported by auditors, no financial statement revisions, no IBC proceedings, no one-time settlement with banks/FIs",
-   "ESOP 2019: 1,63,000 options outstanding at beginning of period (1st April 2025), 53,000 forfeited/lapsed, 55,000 exercised, 55,000 shares allotted, exercise price Rs 16/option, money realized Rs 8,80,000, 55,000 options outstanding at end of year.",
-   "CSR: Average net profit Rs 7,474.16 Lakhs; 2% obligation Rs 149.49 Lakhs; Amount spent Rs 151.01 Lakhs; Excess spent Rs 1.52 Lakhs available for set off in succeeding years. CSR activities include education (SDCCL Public School), drinking water supply, preventive healthcare (medical camps, mobile medical van).",
-   "Change of control: True North Fund VI LLP entered into Share Purchase Agreement dated 4th September, 2025 with India Resurgence Fund entities for sale of up to 7,42,71,009 equity shares (50.10%). Acquirers purchased 6,67,25,311 shares (45.01%) on 18th December, 2025. Open Offer for up to 3,85,43,837 shares (26%) at Rs 92.20/share; 1,34,07,285 shares (9.04%) tendered and accepted. Post Offer, Acquirers' shareholding reached 8,01,32,596 shares (54.05%).",
-   "Postal Ballot dated 18th October, 2025 approved: (1) Authority to Board for making Investment, giving Loans, Guarantees and Security up to Rs 1200 Crores over and above Section 186 limits; (2) Increase in Borrowing Powers from Rs 500 Crores to Rs 750 Crores and authority for creation of charge/security under Section 180(1)(a).",
-   "Certificate of Non-Disqualification of Directors issued by MANOJ HURKAT & ASSOCIATES confirming none of the Directors debarred/disqualified as of 31st March, 2026.",
+   "No material changes affecting financial position between March 31, 2026 and report date",
+   "CSR activities include free drinking water and medical amenities to villagers within 15 km radius",
+   "No complaints of sexual harassment received during FY 2025-26",
+   "Company confirms compliance with Maternity Benefit Act 1961",
+   "Plants, properties, equipment and stocks adequately insured including business interruption coverage",
+   "CSR thematic areas: Healthcare, Hygiene & Sanitation, Promotion of Education, Women empowerment, Rural and Community infrastructure development, Water Conservation & Environmental protection, employment creation initiatives, sustainable livelihood, promotion of sports, contribution for other social cause.",
+   "Awards received in FY 2025-26: Apex India Green Leaf Award for Environment Excellence (Platinum), SEEM National Energy Management Award (Platinum), Greentech Energy Management Excellences Award (Gold), SEEM National Sustainability Award for best CEO for promoting sustainability, Indian Cement Review Award for second fastest Cement Company in small category.",
+   "Share transfer only in demat mode as per SEBI norms.",
+   "Equity shares listed on BSE Limited and National Stock Exchange of India Limited.",
+   "Company has complied with applicable Secretarial Standards issued by ICSI.",
+   "No deposits accepted under Chapter V of Companies Act, 2013.",
+   "No issue of equity shares with differential rights.",
+   "No scheme for purchase of own shares by employees.",
+   "Managing Director does not receive remuneration from subsidiary.",
+   "No fraud reported by auditors.",
+   "No revision in previous financial statements except as required by law.",
+   "No proceedings under Insolvency and Bankruptcy Code, 2016.",
+   "No one-time settlement with any bank or Financial Institution.",
+   "Foreign Exchange Earned: Rs 150.59 Lakhs (FY 2025-26) vs Rs 96.74 Lakhs (FY 2024-25).",
+   "Foreign Exchange Used: Rs 17,676.96 Lakhs (FY 2025-26) vs Rs 1,292.44 Lakhs (FY 2024-25).",
+   "Median remuneration increase: 10%.",
+   "Average percentile increase for non-managerial personnel: ~8%.",
+   "Whistle Blower Policy (Vigil Mechanism) in place per Section 177(9) & (10) and Regulation 22 of Listing Regulations.",
+   "Code of Conduct, Ethics, Anti-Corruption policy in place. Zero tolerance to bribery and corruption.",
+   "Insider Trading Code adopted per SEBI (Prohibition of Insider Trading) Regulations, 2015.",
+   "Internal Auditors: M/s. RSM Astute Consulting (RSM) for FY 2025-26, re-appointed for FY 2026-27.",
+   "Cost Auditors: M/s. Kiran J. Mehta & Co. appointed for FY 2026-27.",
+   "Secretarial Auditors: M/s Manoj Hurkat & Associates appointed for 5 years from 80th AGM (2025) to 85th AGM (2030).",
+   "Tax Auditors: M/s B S R and Co re-appointed for AY 2026-27.",
+   "Board met 7 times during FY 2025-26.",
+   "Six Board-level Committees: Audit, Nomination & Remuneration, Risk Management, Stakeholders' Relationship, CSR, Committee of Directors for routine matters.",
+   "ESOP 2019: 1,63,000 options outstanding at beginning of period (1st April 2025), 53,000 forfeited/lapsed, 55,000 exercised, 55,000 shares allotted, exercise price Rs 16/option, Rs 8,80,000 realized, 55,000 options outstanding at end of year.",
+   "CSR: Average net profit Rs 7,474.16 Lakhs, 2% obligation Rs 149.49 Lakhs, amount spent Rs 151.01 Lakhs, excess spent Rs 1.52 Lakhs available for set off.",
+   "Change in control: True North Fund VI LLP (erstwhile Promoters) entered into SPA dated 4th September 2025 with India Resurgence Fund entities (Acquirers) for sale of up to 7,42,71,009 equity shares (50.10%). Acquirers purchased 6,67,25,311 shares (45.01%) on 18th December 2025. Open Offer for up to 3,85,43,837 shares (26%) at Rs 92.20/share. Acquirers accepted 1,34,07,285 shares (9.04%) in Open Offer. Post Offer, Acquirers shareholding reached 8,01,32,596 shares (54.05%). True North reclassified as Public Shareholder, Acquirers classified as Promoters.",
+   "Postal Ballot dated 18th October 2025 approved: authority to Board for making Investment, giving Loans, Guarantees and Security up to Rs 1200 Crores over and above Section 186 limits; increase in Borrowing Powers from Rs 500 Crores to Rs 750 Crores and authority for creation of charge/security under Section 180(1)(a).",
+   "Certificate of Non-Disqualification of Directors issued by MANOJ HURKAT & ASSOCIATES confirming none of the Directors debarred/disqualified as of 31st March 2026.",
    "The Company operates as a Zero Liquid Discharge (ZLD) facility.",
-   "Specific water intensity reduced from 0.138 KL/t cement to 0.045 KL/t cement.",
-   "Co-processed 4,860 MT of alternative fuel in Kiln, 9,896 MT hazardous waste like Chemical Gypsum, 198,009 MT of fly ash, and 4,445.97 MT of plastic waste under EPR initiative.",
-   "Waste Heat Recovery System (WHRS) generated net 226.73 lakh units of electrical energy; 340.00 lakh units of wind and hybrid power sourced through PPAs; total green energy consumption 566.73 lakh units (48.39% of overall electricity consumption).",
-   "Specific Net CO2 emissions reduced by over 12.8% per ton.",
-   "Over 25,000 trees planted; 100% water for industrial use recycled; water positive ~1.20 times.",
-   "Zero fatalities reported.",
-   "CSR Spend: Rs 151.01 Lakhs."
+   "Specific water intensity reduced from 0.138 KL/t cement to 0.045 KL/t cement during FY 2025-26.",
+   "Waste Heat Recovery System (WHRS) generated a net total of 226.73 lakh units of electrical energy during 2025-26.",
+   "340.00 lakh units of wind and hybrid (wind and solar) power were sourced and consumed through Power Purchase Agreements (PPAs).",
+   "Total green energy consumption was 566.73 lakh units, accounting for 48.39% of overall electricity consumption."
   ],
   "risks": [
    "Extremely poor cement prices significantly lower than previous year",
-   "Higher interest expenses resulting from capacity expansion effective October 01, 2025",
-   "Delay in commissioning of renewable energy project (CGESDC) leading to compensation claim of Rs 24.38 crore under arbitration",
-   "Dispute with CGESDC and Continuum Green Energy regarding compensation claim, invoice adjustment, and amounts payable",
+   "Higher interest expenses from capacity expansion",
+   "Dispute with CGESDC and Continuum over delayed commissioning and compensation claim of Rs 24.38 crore",
+   "Arbitration proceedings initiated against CGESDC and Continuum",
    "Potential risk of fraud, corruption and unethical behavior that could adversely impact the Company's business operations, performance, and reputation",
-   "Cost pressures arising from fuel, freight, and currency movements",
-   "Competitive intensity remained high",
-   "Regional demand-supply imbalances",
-   "Geopolitical tensions, especially in energy producing regions, could lead to fluctuations in crude oil prices",
-   "Belated submission of statement of related party transaction under Regulation 23(9) of SEBI-LODR for half year ended 30th September, 2025 with NSE resulting in SOP fine of Rs 58,000 plus GST",
-   "Number of Directors on the Board fell from six to five due to resignation of CEO & Managing Director, not as per Regulation 17(1)(c) of SEBI-LODR",
+   "cost pressures arising from fuel, freight, and currency movements",
+   "competitive intensity remained high",
+   "capacity utilisation remained moderate due to phased project commissioning and regional demand-supply imbalances",
+   "higher power, fuel, and logistics costs",
+   "pricing pressures in the Gujarat cement market",
+   "geopolitical tensions, especially in energy producing regions, could lead to fluctuations in crude oil prices",
+   "belated submission of statement of related party transaction under Regulation 23(9) of SEBI-LODR",
+   "number of Directors on the Board fallen from six to five, not as per Regulation 17(1)(c) of SEBI-LODR",
    "Raw Material & Resource Risk: limited limestone reserves, mining approvals, variability in raw material quality, dependence on industrial by products like fly ash",
    "Market & Demand Risk: economic slowdown, delayed government projects, real estate downturns, seasonal monsoons, uneven regional demand, excess industry capacity",
    "Pricing & Competition Risk: intense competition, price wars, discounting, inability to sustain price hikes, new capacities added faster than demand growth",
    "Compliance Risk (Legal Risk): gap in compliance with legal requirements leading to fines and charges",
    "Environmental & Regulatory Risk: tighter environmental norms, carbon pricing, compliance costs, litigation, heavy capex for pollution control or carbon reduction technologies",
-   "Sustainability & ESG Risk: clinker reduction, alternative fuels, carbon capture costs, ESG compliance, investor scrutiny, risk losing access to capital, markets, or regulatory approvals",
+   "Sustainability & ESG Risk: clinker reduction, alternative fuels, carbon capture costs, ESG compliance, investor scrutiny, risk of losing access to capital, markets, or regulatory approvals",
    "Human Resource Risk (Talent Management Risk): retaining talent, ensuring right people in right roles",
-   "Financial & Leverage Risk: high debt levels, interest rate fluctuations, refinancing risk, liquidity constraints, lower than expected returns, over expansion during upcycles",
+   "Financial & Leverage Risk: high debt levels, interest rate fluctuations, refinancing risk, liquidity constraints, lower than expected returns",
    "Infrastructure Risk: government pullback on initiatives, too many regulatory approvals and compliances",
-   "Energy & Fuel Risk: volatile coal, petcoke, diesel, and electricity prices, supply disruptions, dependence on imports, sharp increases in fuel costs compress margins",
+   "Energy & Fuel Risk: volatile coal, petcoke, diesel, and electricity prices, supply disruptions, dependence on imports",
    "Operational & Technology Risk: equipment breakdowns, kiln shutdowns, low plant efficiency, maintenance failures, technology obsolescence, difficulty in scaling capacity utilisation",
    "Logistics & Supply Chain Risk: high freight costs, fuel price escalation, port bottlenecks, rail shortages, trucking disruptions, regional supply imbalances",
    "Geopolitical & External Risk: global conflicts, trade disruptions, import restrictions, exchange rate volatility, international energy shocks",
@@ -840,86 +896,96 @@
    "Commodity price risk (coal)",
    "Regulatory compliance risk (delayed RPT filing)",
    "Board composition risk (temporary shortfall in director count)",
+   "Dynamic regulatory landscape",
+   "Ground water depletion",
+   "Dependency on non-renewable coal-based grid consumption",
+   "Low awareness among key stakeholders",
    "Environmental compliance risks",
-   "Water scarcity risk (groundwater dependence)",
-   "Regulatory risk from environmental laws",
-   "Climate change transition risk",
-   "Human rights compliance risk in value chain",
-   "Revenue recognition risk due to cut-off issues near year-end",
-   "Risk of fictitious sales from new customers due to performance pressure",
-   "Cyber security risks and data breaches",
+   "Water scarcity risks",
+   "Energy cost volatility",
+   "Regulatory changes in environmental norms",
+   "Climate change transition risks",
+   "Revenue recognition risk due to cut-off issues and fictitious sales from new customers",
+   "Cyber security and data privacy risks",
    "Mines Reclamation Provisions and related asset: assumptions and estimates are made in relation to discount rates, the expected cost of mines restoration and the expected timing of those costs.",
    "Provisions & Contingent Liabilities: The Company exercises judgement in measuring and recognising provisions and the exposures to contingent liabilities which is related to pending litigation or other outstanding claims.",
    "Current tax expense and deferred tax: The calculation of the Company's tax charge necessarily involves a degree of estimation and judgement in respect of certain items whose tax treatment cannot be finally determined until resolution has been reached with the relevant tax authority.",
    "Useful lives of property, plant and equipment and intangibles: The estimate of useful life requires significant management judgment and requires assumptions that can include planned use of equipments, future volume trends, revenue and expense growth rates and annual operating plans.",
-   "Employee benefit plans: The Company's obligation on account of gratuity and compensated absences is determined based on actuarial valuations which are highly sensitive to changes in assumptions such as discount rate, future salary increases and mortality rates.",
-   "Environmental clearance pending for Debhar-Bhavneshwar and Mokhana mines, major portion of which fall within 1km restrictions of Barda Wildlife Sanctuary",
-   "Ongoing arbitration with CGE and Continuum regarding compensation for delayed commissioning and non-supply of electricity under PPA; claimed amount of Rs 2,437.60 lakhs as on 31 March 2026",
-   "Competition Commission of India (CCI) investigation initiated in December 2022; matter at preliminary stage, no contravention found as on date",
-   "Contingent liabilities of Rs 3,192.15 lakhs as on 31 March 2026 including tax demands and leasehold property disputes",
+   "Employee benefit plans: The Company's obligation on account of gratuity and compensated absences is determined based on actuarial valuations which involve assumptions that may differ from actual developments.",
+   "Environment clearance pending for Debhar-Bhavneshwar and Mokhana mines, major portion of which fall within 1km restrictions of Barda Wildlife Sanctuary",
+   "Ongoing arbitration with CGE and Continuum regarding compensation for delayed commissioning and short supply of electricity under PPA; claimed amount of Rs 2,437.60 lakhs",
+   "Competition Commission of India (CCI) investigation initiated; search and seizure conducted on 22 December 2022; investigation report received; matter at preliminary stage",
+   "Contingent liabilities of Rs 3,192.15 lakhs as at March 31, 2026 including tax demands and legal disputes",
    "Mine reclamation provision of Rs 666.74 lakhs with outflows expected over 1-30 years",
-   "Demographic Risk: variability of results due to unsystematic nature of decrements including mortality, withdrawal, disability and retirement",
+   "Demographic Risk: variability of results due to unsystematic nature of decrements that include mortality, withdrawal, disability and retirement",
    "Salary Inflation Risk: Higher than expected increases in salary will increase the defined benefit obligation",
-   "Interest-rate risk: If bond yields fall, the defined benefit obligation will tend to increase",
-   "Credit risk from trade receivables, cash and cash equivalents and bank deposits",
+   "Interest-rate risk: The defined benefit obligation calculated uses a discount rate based on government bonds. If bond yields fall, the defined benefit obligation will tend to increase",
+   "Credit risk: mainly arises from trade receivables, cash and cash equivalents and bank deposits",
    "Liquidity risk: risk that the Company will not be able to meet its financial obligations as they become due",
-   "Interest Rate Risk on short-term and long-term floating rate interest bearing liabilities",
-   "Foreign Currency Risk from trade payables for imported materials & capital goods",
-   "Commodity Price Risk from movement of coal prices",
-   "Revenue recognition cut-off risk due to sales under various contractual terms and across locations",
-   "Risk of revenue being overstated through fictitious sales from new customers due to pressure to achieve performance targets",
-   "Audit trail (edit log) facility not enabled at database level to log direct data changes and for certain non-editable fields/tables at application level pertaining to revenue, inventory and other processes",
+   "Interest Rate Risk: exposed to interest rate risk on short-term and long-term floating rate interest bearing liabilities",
+   "Foreign Currency Risk: exposed to fluctuations in foreign currency exchange rates where transaction references more than one currency",
+   "Commodity Price Risk: exposed to the movement of coal prices linked to various external factors",
+   "Revenue cut-off risk due to sales under various contractual terms and across locations",
+   "Risk of fictitious sales from new customers due to pressure to achieve performance targets",
+   "Significant increase in borrowings for purchasing Distribution Rights for Hi Bond Cement",
+   "Substantial increase in debt and corresponding finance costs",
+   "Significant increase in capital employed due to capitalization of Grinding Units Project",
+   "Significant increase in working capital outpacing revenue growth",
+   "Audit trail (edit log) facility not enabled at database level and for certain non-editable fields/tables at application level pertaining to revenue, inventory and other processes",
    "Mines reclamation provisions depend on assumptions for discount rates, expected cost and timing of restoration",
-   "Provisions and contingent liabilities related to pending litigation or outstanding claims",
-   "Tax treatment uncertainties requiring estimation and judgement",
+   "Provisions & contingent liabilities related to pending litigation or outstanding claims",
+   "Current tax expense and deferred tax involve estimation uncertainty",
    "Useful lives of property, plant and equipment and intangibles require significant management judgment",
    "Employee benefit obligations highly sensitive to discount rate, salary increases and mortality assumptions",
    "Environmental clearance pending for Debhar-Bhavneshwar and Mokhana mines which fall within 1km restrictions of Barda Wildlife Sanctuary",
-   "Industry-wide issue regarding environmental clearances for mines near wildlife sanctuaries",
+   "Non-agriculture (NA) status process for 22 hectares of company-owned land pending completion by June 2026",
    "Contingent liabilities for various tax demands and legal cases totaling Rs 3,192.15 lakhs",
-   "Ongoing arbitration with CGE/Continuum regarding PPA compensation claims of Rs 2,437.60 lakhs",
+   "Ongoing arbitration with CGE/Continuum regarding compensation for delayed commissioning and non-supply of electricity under PPA (claimed amount Rs 2,437.60 lakhs)",
    "Competition Commission of India investigation initiated in December 2022",
    "Electricity duty demand of Rs 1,472 lakhs from Paschim Gujarat Vij Company Limited",
-   "Leasehold property dispute with Mumbai Port Trust involving Rs 767.84 lakhs",
+   "Mumbai Port Trust leasehold property dispute of Rs 767.84 lakhs",
+   "Demographic Risk: variability of results due to unsystematic nature of decrements including mortality, withdrawal, disability and retirement",
    "Interest-Rate Risk: If bond yields fall, the defined benefit obligation will tend to increase",
+   "Credit risk from trade receivables, cash and cash equivalents and bank deposits",
    "Liquidity risk: risk that the Group will not be able to meet its financial obligations as they become due",
-   "Commodity Price Risk: exposure to movement of coal prices linked to various external factors"
+   "Interest rate risk on short-term and long-term floating rate interest bearing liabilities",
+   "Foreign currency risk from trade payables for imported materials & capital goods",
+   "Commodity price risk from movement of coal prices",
+   "The Group does not have any Benami property, where any proceeding has been initiated or pending against the Group for holding any Benami property.",
+   "The Group does not have any transactions with companies struck off.",
+   "The group has not revalued its property, plant and equipment (including right-of-use assets) or intangible assets or both during the current or previous year.",
+   "The Group has not traded or invested in Crypto currency or Virtual Currency during the financial year.",
+   "The Group has not any such transaction which is not recorded in the books of accounts that has been surrendered or disclosed as income during the year in the tax assessments under the Income Tax Act, 1961.",
+   "The group has borrowings from banks and financial institutions on the basis of security of current assets. The quarterly returns or statements of current assets filed by the group with banks and financial institutions are in agreement with the books of accounts.",
+   "None of the entities in the group have been declared wilful defaulter by any bank or financial institution or government or any government authority.",
+   "The group has complied with the number of layers prescribed under the Companies Act, 2013.",
+   "The group has not entered into any scheme of arrangement which has an accounting impact on current or previous financial year."
   ],
   "subsidiaries": [
    {
     "name": "SDCCL Logistics Limited",
     "holding_pct": 100,
-    "business": "Logistics (Wholly Owned Subsidiary, CIN: U63000GJ2020PLC115066)"
-   },
-   {
-    "name": "No subsidiary mentioned",
-    "holding_pct": null,
-    "business": "No company has ceased to be Subsidiary, Associate, or joint venture of the Company during the year under review"
-   },
-   {
-    "name": "Not Applicable",
-    "holding_pct": null,
-    "business": "No material subsidiaries"
-   },
-   {
-    "name": "SDCCL Logistics Limited",
-    "holding_pct": 100.0,
     "business": "Logistics"
    },
    {
-    "name": "SDCCL Logistics Limited",
-    "holding_pct": 100.0,
-    "business": "Wholly-Owned Subsidiary Company in India"
+    "name": "CGE Shree Digvijay Cement Green Energy Private Limited",
+    "holding_pct": 27,
+    "business": "Renewable energy (hybrid wind and solar power)"
    },
    {
-    "name": "",
+    "name": "No subsidiary, Associate, or joint venture",
     "holding_pct": null,
-    "business": "subsidiary company incorporated in India"
+    "business": "No company has ceased to be Subsidiary, Associate, or joint venture of the Company during the year under review."
+   },
+   {
+    "name": "SDCCL Logistics Limited",
+    "holding_pct": null,
+    "business": "Wholly-Owned Subsidiary Company in India"
    },
    {
     "name": "CGE Shree Digvijay Cement Green Energy Private Limited",
     "holding_pct": null,
-    "business": "Set up a hybrid power plant in Gujarat under Captive Scheme for Company's unit at Jamnagar. Not a subsidiary or associate of the Company per agreement terms and accounting standards."
+    "business": "Set up a hybrid power plant in Gujarat under Captive Scheme for Company's unit at Jamnagar. Not a subsidiary or associate of the Company."
    },
    {
     "name": "CGE Shree Digvijay Cement Green Energy Private Limited",
@@ -934,19 +1000,14 @@
   ],
   "related_party": [
    {
-    "party": "CGE Shree Digvijay Cement Green Energy Private Limited (CGESDC)",
-    "nature": "Associate company (27% equity stake); Power Purchase Agreement for hybrid wind and solar energy (8.10 MW); Share Purchase Agreement for equity acquisition",
+    "party": "CGE Shree Digvijay Cement Green Energy Private Limited",
+    "nature": "Associate company (27% equity stake); Power Purchase Agreement for hybrid wind and solar energy",
     "amount_cr": 7.99
    },
    {
     "party": "Hi-Bond Cement (India) Private Limited",
-    "nature": "Brand Usage, Supply and Distributorship Agreement (BDA) for exclusive long-term distribution of Hi-Bond cement; Options Agreement to acquire 100% equity; Refundable security deposit of Rs 400 crore provided by SDCCL",
+    "nature": "Brand Usage, Supply and Distributorship Agreement; Options Agreement for potential acquisition; Refundable security deposit of Rs 400 crore",
     "amount_cr": 400
-   },
-   {
-    "party": "Continuum Green Energy (India) Limited",
-    "nature": "Parent of CGESDC; party to PPA and arbitration proceedings regarding delayed commissioning and compensation claim",
-    "amount_cr": 24.38
    },
    {
     "party": "Related parties",
@@ -954,24 +1015,49 @@
     "amount_cr": null
    },
    {
-    "party": "NSE",
-    "nature": "Fine for alleged delay in submission of statement of Related Party Transaction under Regulation 23(9) of SEBI LODR Regulations, 2015",
-    "amount_cr": 0.00531
-   },
-   {
     "party": "CGE Shree Digvijay Cement Green Energy Private Limited",
-    "nature": "Investment in equity shares (79,90,000 shares) at amortised cost; Power Purchase Agreement for 8.10 MW hybrid power; Share Purchase Share Subscription Agreement",
+    "nature": "Investment in equity shares (79,90,000 shares); Power Purchase Agreement for hybrid power supply; Share Purchase Share Subscription Agreement",
     "amount_cr": 2.53
    },
    {
     "party": "Hi-Bond Cement (India) Private Limited",
-    "nature": "Brand Usage, Supply and Distributorship Agreement (BDA) executed September 4, 2025; refundable security deposit of Rs 40,000 lakhs paid; distribution commenced 19 March 2026",
+    "nature": "Brand Usage, Supply and Distributorship Agreement; Security deposit paid of Rs 40,000 lakhs; Purchase and distribution of cement commenced 19 March 2026",
     "amount_cr": 400.0
    },
    {
     "party": "Continuum Green Energy Ltd",
     "nature": "Parent of CGE; party to PPA and SPSA; arbitration invoked for compensation claims",
     "amount_cr": null
+   },
+   {
+    "party": "Holding Entity (True North Fund VI LLP, India Resurgence Fund - Scheme 1, India Resurgence Fund 2 - Scheme 2, India Resurgence Fund 2 - Scheme 4)",
+    "nature": "Dividend Paid",
+    "amount_cr": 12.1239
+   },
+   {
+    "party": "Subsidiary Company (SDCCL Logistics Limited)",
+    "nature": "Balance at the end of Financial Year (Investment)",
+    "amount_cr": 0.06
+   },
+   {
+    "party": "Trust (Shree Digvijay Cement Co. Ltd. Employees' Gratuity Fund)",
+    "nature": "Contribution made to Trust",
+    "amount_cr": 1.1077
+   },
+   {
+    "party": "Key Management Personnel",
+    "nature": "Compensation (Short Term employment benefit, Post employment benefit, Other long-term benefit, Employee Share Option Scheme, Commission to independent directors, Directors' sitting fees)",
+    "amount_cr": 6.7856
+   },
+   {
+    "party": "Hi-Bond Cement (India) Private Limited",
+    "nature": "Brand Usage, Supply and Distributorship Agreement; refundable security deposit paid",
+    "amount_cr": 400.0
+   },
+   {
+    "party": "CGE Shree Digvijay Cement Green Energy Private Limited",
+    "nature": "Power Purchase Agreement; debit notes issued for compensation claims",
+    "amount_cr": 24.376
    },
    {
     "party": "True North Fund VI LLP (Holding Entity upto December 17, 2025)",
@@ -981,22 +1067,17 @@
    {
     "party": "India Resurgence Fund - Scheme 1 (Holding Entity from December 18, 2025)",
     "nature": "Dividend Paid",
-    "amount_cr": null
+    "amount_cr": 0
    },
    {
     "party": "India Resurgence Fund 2 - Scheme 2 (Holding Entity from December 18, 2025)",
     "nature": "Dividend Paid",
-    "amount_cr": null
+    "amount_cr": 0
    },
    {
     "party": "India Resurgence Fund 2 - Scheme 4 (Holding Entity from December 18, 2025)",
     "nature": "Dividend Paid",
-    "amount_cr": null
-   },
-   {
-    "party": "SDCCL Logistics Limited (Subsidiary)",
-    "nature": "Investment balance at end of year",
-    "amount_cr": 0.06
+    "amount_cr": 0
    },
    {
     "party": "Shree Digvijay Cement Co. Ltd. Employees' Gratuity Fund (Trust)",
@@ -1009,36 +1090,6 @@
     "amount_cr": 6.79
    },
    {
-    "party": "Hi-Bond Cement (India) Private Limited",
-    "nature": "Brand Usage, Supply and Distributorship Agreement; Security deposit paid; Purchase of cement",
-    "amount_cr": 400
-   },
-   {
-    "party": "CGE Shree Digvijay Cement Green Energy Private Limited",
-    "nature": "Power Purchase Agreement; Subsidiary",
-    "amount_cr": null
-   },
-   {
-    "party": "Continuum Green Energy Ltd",
-    "nature": "Share Purchase Share Subscription Agreement; Parent of CGE",
-    "amount_cr": null
-   },
-   {
-    "party": "India Resurgence Fund - Scheme 1 (Holding Entity from December 18, 2025)",
-    "nature": "Dividend Paid",
-    "amount_cr": 0
-   },
-   {
-    "party": "India Resurgence Fund 2 - Scheme 2 (Holding Entity from December 18, 2025)",
-    "nature": "Dividend Paid",
-    "amount_cr": 0
-   },
-   {
-    "party": "India Resurgence Fund 2 - Scheme 4 (Holding Entity from December 18, 2025)",
-    "nature": "Dividend Paid",
-    "amount_cr": 0
-   },
-   {
     "party": "Advance India Shares and Securities Pvt. Ltd.",
     "nature": "Share holder",
     "amount_cr": 0.0001
@@ -1046,16 +1097,16 @@
    {
     "party": "Vaishak Shares Ltd.",
     "nature": "Share holder",
-    "amount_cr": 1e-06
+    "amount_cr": 1e-05
    }
   ],
   "contingent_liabilities": [
    {
-    "nature": "Compensation claim of Rs 24,37,59,568 raised via debit notes on CGESDC for delayed commissioning of renewable energy project under PPA; matter under arbitration",
+    "nature": "Compensation claim for delayed commissioning of renewable energy project - arbitration proceedings initiated against CGESDC and Continuum",
     "amount_cr": 24.38
    },
    {
-    "nature": "Regional Director, North-Western Region, Ministry of Corporate Affairs order regarding SBO provisions under Section 90 of Companies Act, 2013",
+    "nature": "Regional Director, North-Western Region, Ministry of Corporate Affairs order on SBO provisions under Section 90 of Companies Act, 2013",
     "amount_cr": 0.045
    },
    {
@@ -1119,16 +1170,8 @@
     "amount_cr": 0.61
    },
    {
-    "nature": "Other cases - leasehold property arrears (MPT order)",
-    "amount_cr": 7.68
-   },
-   {
-    "nature": "Other cases - electricity duty revision demand",
-    "amount_cr": 14.72
-   },
-   {
-    "nature": "Other civil matters",
-    "amount_cr": 0.5
+    "nature": "Other cases including MPT leasehold property arrears (Rs 767.84 lakhs) and electricity duty revision demand (Rs 1,472 lakhs, with Rs 500 lakhs deposited)",
+    "amount_cr": 13.17
    },
    {
     "nature": "The amount assessed as contingent liability do not include interest till the reporting date that could be claimed by counter parties",
@@ -1159,23 +1202,20 @@
     "amount_cr": 0.8708
    },
    {
-    "nature": "Other cases - Leasehold property dispute with Mumbai Port Trust",
-    "amount_cr": 7.6784
-   },
-   {
-    "nature": "Other cases - Electricity duty demand from Paschim Gujarat Vij Company Limited",
-    "amount_cr": 14.72
-   },
-   {
-    "nature": "Other cases - Civil matters",
-    "amount_cr": 0.4965
+    "nature": "Other cases (including MPT leasehold property arrears and electricity duty demand)",
+    "amount_cr": 13.1749
    }
   ],
   "borrowings": [
    {
     "lender_or_type": "Axis Bank and ICICI Bank (via Axis Trustee Services Limited as Security Agent)",
     "amount_cr": 356,
-    "note": "Term loan to partly fund refundable security deposit of Rs 400 crore under BDA with Hi-Bond Cement (India) Private Limited"
+    "note": "Term loan to partly fund refundable security deposit of Rs 400 crore under Hi-Bond distributorship agreement"
+   },
+   {
+    "lender_or_type": "Total bank loan facilities",
+    "amount_cr": 640,
+    "note": "CRISIL confirmed credit ratings for total bank loan facilities of Rs 640 crore"
    },
    {
     "lender_or_type": "ICICI Bank and Axis Bank",
@@ -1183,90 +1223,87 @@
     "note": "Term Loan facilities including funding of Security Deposit of Rs 400 Crores under Distribution Agreement"
    },
    {
-    "lender_or_type": "Bank term-loan for new grinding unit project",
+    "lender_or_type": "Bank term loan for new grinding unit project",
     "amount_cr": null,
-    "note": "Credit rating obtained for term-loan facility, disclosed in Directors' Report"
+    "note": "Credit rating obtained for term-loan facility; disclosed in Directors' Report"
    },
    {
     "lender_or_type": "Banks (working capital limits)",
     "amount_cr": null,
-    "note": "Working capital limits in excess of five crore rupees sanctioned on the basis of security of current assets"
+    "note": "Sanctioned working capital limits in excess of five crore rupees, in aggregate, from banks on the basis of security of current assets."
    },
    {
     "lender_or_type": "ICICI Bank and Axis Bank (consortium) - Term Loan for Grinding Unit refinancing",
     "amount_cr": 132.13,
-    "note": "Interest 8.70%-8.90% p.a. (avg 8.80%), repayable in 51 monthly instalments from March 2026 to May 2030"
+    "note": "Interest 8.70%-8.90% p.a. (avg 8.80%); repayable in 51 structured monthly instalments from March 2026 to May 2030"
    },
    {
     "lender_or_type": "ICICI Bank and Axis Bank (consortium) - Term Loan for Hi-Bond distribution rights acquisition",
     "amount_cr": 356.0,
-    "note": "Interest 8.70%-8.90% p.a. (avg 8.80%), repayable in 28 quarterly instalments from June 2027 to March 2034"
+    "note": "Interest 8.70%-8.90% p.a. (avg 8.80%); repayable in 28 structured quarterly instalments from June 2027 to March 2034"
    },
    {
     "lender_or_type": "HDFC Bank - Short term borrowing",
     "amount_cr": 30.0,
-    "note": "Interest 7.80% p.a., repayable in full on June 12, 2026"
+    "note": "Interest 7.80% p.a.; repayable in full on June 12, 2026"
    },
    {
     "lender_or_type": "HDFC Bank - Cash credit facility",
     "amount_cr": 1.98,
-    "note": "Interest 8.00% p.a., linked to 3 month Repo Rate with 275 bps spread"
+    "note": "Interest 8.00% p.a., linked to 3-month Repo Rate with 275 bps spread"
    },
    {
-    "lender_or_type": "Total Borrowings",
-    "amount_cr": 513.27,
-    "note": "As at March 31, 2026 (Rs 51,327.01 lakhs); As at March 31, 2025 (Rs 10,984.50 lakhs)"
+    "lender_or_type": "Borrowings (Total)",
+    "amount_cr": 513.2701,
+    "note": "As at March 31, 2026: Rs 51,327.01 lakhs; As at March 31, 2025: Rs 10,984.50 lakhs"
    },
    {
-    "lender_or_type": "Undrawn borrowing facilities",
-    "amount_cr": 94.78,
-    "note": "As at March 31, 2026 (Rs 9,478.36 lakhs); As at March 31, 2025 (Rs 4,356.02 lakhs)"
-   },
-   {
-    "lender_or_type": "banks and financial institutions",
-    "amount_cr": null,
-    "note": "borrowings on the basis of security of current assets; substantial increase in borrowings taken for purchasing Distribution Rights for Hi Bond Cement"
-   },
-   {
-    "lender_or_type": "Term Loan from Bank",
-    "amount_cr": null,
-    "note": "Interest on Term Loan is 8.65% p.a. Deposits with banks amounting to Rs 1,690.00 Lakhs are under lien against Term Loan. Properties with carrying amount of Rs 32,985.14 Lakhs are subject to first charge to secure bank loans."
-   },
-   {
-    "lender_or_type": "ICICI Bank and Axis Bank (consortium) - Term Loan for Grinding Unit refinancing",
-    "amount_cr": 132.1333,
-    "note": "Interest 8.70%-8.90% p.a. (avg 8.80%), repayable in 51 structured monthly instalments from March 2026 to May 2030"
-   },
-   {
-    "lender_or_type": "ICICI Bank and Axis Bank (consortium) - Term Loan for Hi-Bond distribution rights acquisition",
-    "amount_cr": 356,
-    "note": "Interest 8.70%-8.90% p.a. (avg 8.80%), repayable in 28 structured quarterly instalments from June 2027 to March 2034"
-   },
-   {
-    "lender_or_type": "HDFC Bank - Cash credit facility",
-    "amount_cr": 1.9823,
-    "note": "Interest 8.00% p.a., linked to 3 month Repo Rate with 275 bps spread"
-   },
-   {
-    "lender_or_type": "Total Borrowings",
-    "amount_cr": 513.27,
-    "note": "As at March 31, 2026"
-   },
-   {
-    "lender_or_type": "Undrawn borrowing facilities",
-    "amount_cr": 94.78,
-    "note": "As at March 31, 2026"
+    "lender_or_type": "Lease Liability",
+    "amount_cr": 0.6613,
+    "note": "As at March 31, 2026: Rs 66.13 lakhs; As at March 31, 2025: Rs 86.18 lakhs"
    },
    {
     "lender_or_type": "Banks and financial institutions",
     "amount_cr": null,
-    "note": "Borrowings on the basis of security of current assets; quarterly returns filed are in agreement with books of accounts"
+    "note": "Borrowings on the basis of security of current assets; substantial increase in borrowings taken for purchasing Distribution Rights for Hi Bond Cement"
+   },
+   {
+    "lender_or_type": "Term Loan from Bank",
+    "amount_cr": null,
+    "note": "Deposits with banks amounting to Rs 1,690.00 Lakhs are under lien against Term Loan from Bank for the year ended March 31, 2026. Interest on Term Loan is 8.65% p.a."
+   },
+   {
+    "lender_or_type": "Term Loan from banks - Secured (ICICI Bank and Axis Bank consortium)",
+    "amount_cr": 457.7332,
+    "note": "Includes refinancing of existing grinding unit loan (Rs 13,213.33 lakhs) and new loans for Hi-Bond distribution rights acquisition (Rs 35,600 lakhs). Interest 8.70%-8.90% p.a. Repayable in structured installments up to 2034."
+   },
+   {
+    "lender_or_type": "Current maturities of long term borrowings",
+    "amount_cr": 23.4196,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Short Term Borrowing - Unsecured (HDFC Bank)",
+    "amount_cr": 32.1173,
+    "note": "Rs 3,000 lakhs at 7.80% p.a. repayable June 12, 2026; cash credit facility Rs 198.23 lakhs at 8.00% p.a. linked to 3-month Repo Rate + 275 bps"
+   },
+   {
+    "lender_or_type": "Borrowings",
+    "amount_cr": 513.27,
+    "note": "Total borrowings as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Undrawn borrowing facilities",
+    "amount_cr": 94.78,
+    "note": "As at March 31, 2026"
    }
   ],
   "litigation": [
-   "Arbitration proceedings initiated against CGESDC and Continuum Green Energy regarding compensation claim for delayed commissioning of renewable energy project, adjustment of invoices, and amounts payable; Statement of Claim filed before Hon'ble Arbitral Tribunal",
-   "Regional Director, North-Western Region, Ministry of Corporate Affairs passed order against ROC's adjudication order alleging non-compliance with Significant Beneficial Ownership (SBO) provisions under Section 90 of Companies Act, 2013, partially allowing Company appeal and dropping penalty of Rs 8,48,400. Final order imposed monetary penalty of Rs 4,50,000 on Company and Rs 12,00,000 on erstwhile holding company Votorantim Cimentos EAA Inversiones S.L. Company/erstwhile Promoters paid penalty during the year.",
-   "Fine of Rs 53,100 (including GST) imposed by NSE for alleged delay in submission of statement of Related Party Transaction under Regulation 23(9) of SEBI LODR Regulations, 2015",
+   "Arbitration proceedings initiated against CGESDC and Continuum for compensation claim of Rs 24.38 crore for delayed commissioning of renewable energy project",
+   "Regional Director, North-Western Region, Ministry of Corporate Affairs passed order against ROC's adjudication order alleging non-compliance with Significant Beneficial Ownership (SBO) provisions under Section 90 of Companies Act, 2013. Final order imposed monetary penalty of Rs 4,50,000 on Company and Rs 12,00,000 on erstwhile holding company Votorantim Cimentos EAA Inversiones S.L. Penalty paid during the year.",
+   "Fine of Rs 53,100 (including GST) imposed by NSE for alleged delay in submission of Related Party Transaction statement under Regulation 23(9) of SEBI LODR Regulations, 2015",
+   "ROC passed order alleging non-compliance with SBO provisions under Section 90 of Companies Act, 2013; penalty of Rs. 4.50 lakhs imposed on Company and Rs. 12 lakhs on erstwhile holding company Votorantim Cimentos EAA Inversiones S.L.; appeal preferred before Regional Director, North-Western Region, MCA, Ahmedabad; appeal partially allowed, penalty of Rs. 8,48,400 dropped",
+   "NSE levied fine of Rs. 45,000 plus GST for belated submission of Related Party Transaction statement under Regulation 23(9); no appeal preferred",
    "Income Tax dispute for AY 2018-19 pending before Joint Commissioner (Appeals), Jamnagar",
    "Central Excise Duty disputes for FY 2007-08 to 2012-13 pending before Commissioner (Appeals), Rajkot",
    "Service Tax disputes for FY 2005-06 to 2017-18 pending before Customs, Excise and Service Tax Appellate Tribunal",
@@ -1276,16 +1313,16 @@
    "Customs Duty dispute for FY 2022-23 pending before Deputy Commissioner Customs, Sikka",
    "Sales Tax disputes for FY 2009-10 to 2017-18 pending before Joint Commissioner (Appeals)",
    "Pending litigation or other outstanding claims related to provisions and contingent liabilities",
-   "Contesting MPT Estate Officer order dated February 28, 2007 for leasehold property arrears of Rs 767.84 lakhs before High Court",
-   "Writ petition filed with High Court against retrospective electricity duty revision demand of Rs 1,472 lakhs from Paschim Gujarat Vij Company Limited; Rs 500 lakhs deposited as fixed deposit with High Court in July 2018",
-   "CCI investigation initiated December 2022; search and seizure conducted; investigation report received; matter at preliminary stage, no contravention found",
-   "Arbitration invoked against CGE and Continuum under PPA for compensation of Rs 2,437.60 lakhs for delayed commissioning and non-supply of electricity; Arbitral Tribunal constituted, Statement of Claim filed",
+   "Contesting Order of Estate Officer of Mumbai Port Trust dated February 28, 2007 regarding leasehold property arrears of Rs 767.84 lakhs before High Court",
+   "Writ petition filed with High Court regarding retrospective revision of electricity duty (August 2012 to January 2018) demand of Rs 1,472 lakhs from Paschim Gujarat Vij Company Limited; Rs 500 lakhs deposited as fixed deposit with High Court",
+   "Competition Commission of India (CCI) investigation: DG initiated investigation, search and seizure on 22 December 2022; investigation report received; matter at preliminary stage; no contravention made out as on date",
+   "Arbitration invoked with CGE Shree Digvijay Cement Green Energy Private Limited under PPA for compensation of Rs 2,437.60 lakhs for delayed commissioning and short supply; Arbitral Tribunal constituted; Statement of Claim filed",
    "Pending litigations as at 31 March 2026 disclosed in Note 27 to consolidated financial statements",
-   "Pending litigation or other outstanding claims requiring provisions and contingent liabilities disclosure",
-   "Contesting Order of Estate Officer of Mumbai Port Trust dated February 28, 2007 before High Court regarding leasehold property arrears of Rs 767.84 lakhs",
-   "Writ petition filed with High Court regarding retrospective revision of electricity duty demand of Rs 1,472 lakhs from Paschim Gujarat Vij Company Limited",
-   "Arbitration invoked with CGE under PPA for compensation claims of Rs 2,437.60 lakhs for delayed commissioning and non-supply of electricity",
-   "Competition Commission of India investigation initiated December 2022, search and seizure conducted, investigation report received, matter at preliminary stage"
+   "Pending litigation or other outstanding claims mentioned in critical estimates",
+   "Contesting Mumbai Port Trust Estate Officer order dated February 28, 2007 regarding leasehold property arrears (Rs 767.84 lakhs) before High Court",
+   "Writ petition filed with High Court against retrospective electricity duty demand of Rs 1,472 lakhs from Paschim Gujarat Vij Company Limited",
+   "Arbitration invoked against CGE/Continuum under PPA for compensation claims of Rs 2,437.60 lakhs; Arbitral Tribunal constituted",
+   "Competition Commission of India investigation initiated December 2022; search and seizure conducted; investigation report received; matter at preliminary stage"
   ]
  }
 }

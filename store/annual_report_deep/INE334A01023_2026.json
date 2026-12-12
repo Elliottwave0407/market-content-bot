@@ -6,7 +6,8 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 901159,
  "chunks": 23,
- "chunks_ok": 20,
+ "chunks_ok": 23,
+ "reread": 1,
  "facts": {
   "business": {
    "description": "Sterling Tools Limited operates across two distinct but complementary businesses: a mature, high-volume fasteners operation serving customers across India and major international markets, and a fast-growing electric vehicle components business positioning the company at the centre of India's mobility transition. The company designs and delivers future-ready mobility solutions shaped by advanced technology, precise execution, and a clear focus on evolving customer needs.",
@@ -14,7 +15,7 @@
     {
      "name": "Fasteners (Axle Bolts, Engine Bolts, Wheel Bolts, Standard Bolts, Special Fasteners, Sealant Parts)",
      "share_of_revenue_pct": null,
-     "note": "Serves passenger vehicles, commercial vehicles, two-wheelers, agricultural equipment, construction equipment; 2nd largest fastener manufacturer for OEMs in India"
+     "note": "Serves passenger vehicles, two-wheelers, commercial vehicles, farm equipment, construction equipment; 2nd largest manufacturer of fasteners for OEMs in India"
     },
     {
      "name": "Motor Control Units (MCUs) for 2W, 3W, LCV, MCV, HCV",
@@ -44,32 +45,12 @@
     {
      "name": "Fasteners",
      "share_of_revenue_pct": null,
-     "note": "Core business, leadership position"
+     "note": "Core fastener business"
     },
     {
-     "name": "EV Powertrain and Power Electronics",
+     "name": "EV powertrain and power-electronics components",
      "share_of_revenue_pct": null,
-     "note": "Through subsidiary Sterling E-Mobility Solutions Limited"
-    },
-    {
-     "name": "High-voltage Components",
-     "share_of_revenue_pct": null,
-     "note": "Through subsidiary Sterling Tech-Mobility Limited"
-    },
-    {
-     "name": "ADAS and DMS Solutions",
-     "share_of_revenue_pct": null,
-     "note": "Through partnership with MINIEYE for Indian market"
-    },
-    {
-     "name": "Rare-earth Magnet-free Traction Motors",
-     "share_of_revenue_pct": null,
-     "note": "Through technology licensing with Advanced Electric Machines, UK"
-    },
-    {
-     "name": "On-Board Chargers, DC/DC Converters, Multi-Function Units",
-     "share_of_revenue_pct": null,
-     "note": "Through technology license with Landworld Technology Co. Ltd., China"
+     "note": "Includes traction motors, on-board chargers, DC/DC converters, multi-function units, ADAS and DMS"
     },
     {
      "name": "Motor Control Units",
@@ -89,17 +70,17 @@
     {
      "name": "On-board Chargers",
      "share_of_revenue_pct": null,
-     "note": "via subsidiary SGEM"
+     "note": ""
     },
     {
      "name": "DC/DC convertors",
      "share_of_revenue_pct": null,
-     "note": "via subsidiary SGEM"
+     "note": ""
     },
     {
      "name": "Multi-Function Units",
      "share_of_revenue_pct": null,
-     "note": "via subsidiary SGEM"
+     "note": ""
     },
     {
      "name": "Manufacturing of High Tensile Fasteners",
@@ -129,7 +110,7 @@
     {
      "name": "Rare-earth magnet-free motors",
      "share_of_revenue_pct": null,
-     "note": "Advanced EV solution under development"
+     "note": "EV powertrain product under development"
     },
     {
      "name": "Onboard and off-board chargers",
@@ -149,7 +130,7 @@
     {
      "name": "Advanced Rider Assistance Systems (ARAS)",
      "share_of_revenue_pct": null,
-     "note": "Intelligent vehicle safety systems for two-wheeler market through partnership with Nanjing Haohang Technology Co., Ltd."
+     "note": "For Indian two-wheeler market, partnership with Nanjing Haohang Technology Co., Ltd."
     },
     {
      "name": "Hi-tensile cold forged fasteners",
@@ -157,14 +138,9 @@
      "note": "Primary revenue source per auditor's report"
     },
     {
-     "name": "EV components",
+     "name": "high tensile cold forged fasteners",
      "share_of_revenue_pct": null,
-     "note": "Emerging segment"
-    },
-    {
-     "name": "Power electronics",
-     "share_of_revenue_pct": null,
-     "note": "Emerging segment"
+     "note": ""
     },
     {
      "name": "products (including scrap sales)",
@@ -177,19 +153,29 @@
      "note": "Sale of finished goods constitutes the primary revenue stream"
     },
     {
-     "name": "high tensile cold forged fasteners",
+     "name": "Automotive Components",
      "share_of_revenue_pct": null,
-     "note": "single performance obligation to transfer primarily hi-tensile fasteners"
+     "note": "The Company is engaged in the manufacturing and marketing of one product line i.e. \"Automotive Components\" primarily used in the automobile industry. Therefore, product wise revenue disclosure is not applicable."
     },
     {
-     "name": "Other automotive products",
+     "name": "other automotive products",
      "share_of_revenue_pct": null,
      "note": ""
     },
     {
+     "name": "Goods with product warranty",
+     "share_of_revenue_pct": null,
+     "note": "Warranty period of 3 years or specified distance run, whichever is earlier"
+    },
+    {
+     "name": "Product support services",
+     "share_of_revenue_pct": null,
+     "note": "Sale of services was INR 51.60 lakhs in FY2026 and INR 73.44 lakhs in FY2025"
+    },
+    {
      "name": "Motor Control Unit (MCU)",
      "share_of_revenue_pct": null,
-     "note": "Manufactured and traded by Sterling E-Mobility Solutions Limited for automobile industry"
+     "note": "Manufactured and traded by Sterling E-Mobility Solutions Limited"
     },
     {
      "name": "Magnet free motor and associated powertrain components",
@@ -219,9 +205,6 @@
     "Mahindra & Mahindra",
     "Tata Motors",
     "Tata Passenger Vehicle segment",
-    "Automotive OEMs",
-    "EV manufacturers",
-    "Commercial and passenger vehicle segments",
     "Daimler",
     "Hyundai",
     "Mahindra",
@@ -257,7 +240,7 @@
      "share_pct": null
     },
     {
-     "name": "National (India)",
+     "name": "National",
      "share_pct": 98.67
     },
     {
@@ -269,15 +252,15 @@
      "share_pct": 98.27
     },
     {
+     "name": "Outside India",
+     "share_pct": null
+    },
+    {
      "name": "Domestic",
      "share_pct": null
     },
     {
      "name": "Export",
-     "share_pct": null
-    },
-    {
-     "name": "Outside India",
      "share_pct": null
     },
     {
@@ -292,7 +275,7 @@
    "plants": [
     {
      "location": "Faridabad, Haryana",
-     "capacity": "Fasteners manufacturing plant; MCU manufacturing plant and tech centre"
+     "capacity": "Fasteners manufacturing plant; MCU manufacturing plant and tech centre; SEM EV campus"
     },
     {
      "location": "Prithla, Palwal, Haryana",
@@ -300,7 +283,7 @@
     },
     {
      "location": "Bengaluru, Karnataka",
-     "capacity": "Fasteners manufacturing plant; HVDC contactor manufacturing facility (STML)"
+     "capacity": "Fasteners manufacturing plant; STML HVDC contactor manufacturing facility; SEM tech centre"
     },
     {
      "location": "Ballabgarh, Faridabad, Haryana",
@@ -327,7 +310,7 @@
      "capacity": ""
     },
     {
-     "location": "Tech Centre- Bengaluru, NO. 73 74 113 114, ND Fusion Mall, 1st PHASE, 16th Main Road, BTM Layout Stage 2, Bengaluru, Bengaluru Urban, Karnataka, 560076",
+     "location": "Sterling E-Mobility Solutions Limited Tech Centre- Bengaluru, NO. 73 74 113 114, ND Fusion Mall, 1st PHASE, 16th Main Road, BTM Layout Stage 2, Bengaluru, Bengaluru Urban, Karnataka, 560076",
      "capacity": ""
     },
     {
@@ -389,34 +372,30 @@
     {
      "location": "49 km stone Delhi Mathura Road, Village Prithla, Tehsil-Palwal, Distt. Palwal, Haryana",
      "capacity": ""
-    },
-    {
-     "location": "Plot No. 52, 53 and 54 DLF Industrial Estate, Phase-I, Delhi-Mathura Road",
-     "capacity": ""
     }
    ],
    "raw_materials": [
     "Steel",
-    "Energy",
-    "Chemicals",
     "electronic components",
     "rare earth elements"
    ],
    "value_chain_position": "manufacturer",
    "end_markets": [
-    "Passenger vehicles",
-    "Two-wheelers",
-    "Commercial vehicles",
-    "Farm equipment",
-    "Construction machinery",
-    "Electric vehicles (2W, 3W, LCV, MCV, HCV)",
-    "Charging infrastructure",
-    "Solar and energy storage",
-    "Smart grid applications",
-    "Automotive",
-    "Electric Vehicles",
+    "Automotive (Passenger Vehicles, Two-wheelers, Commercial Vehicles)",
+    "Farm Equipment",
+    "Construction Machinery",
+    "Electric Vehicles (2W, 3W, LCV, MCV, HCV)",
+    "Charging Infrastructure",
+    "Solar and Energy Storage",
+    "Smart Grid Applications",
+    "automotive",
+    "electric mobility",
+    "commercial vehicles",
+    "passenger vehicles",
+    "Electric vehicles",
     "Hybrid vehicles",
     "passenger cars",
+    "two-wheelers",
     "tractors",
     "off-highway equipment",
     "Automotive - Passenger Vehicles",
@@ -431,11 +410,7 @@
    "brands_or_certifications": [
     "IATF 16949:2016 certified across all facilities",
     "Great Place to Work\u00ae certified (Fasteners Business)",
-    "Long Term Credit Rating: [ICRA] AA- (Stable)",
-    "Short Term Credit Rating: [ICRA] A1+",
-    "ISO certifications implied by management systems",
-    "ZLD (Zero Liquid Discharge) systems",
-    "ESIC compliance",
+    "Long Term: [ICRA] AA- (Stable), Short Term: [ICRA] A1+",
     "IATF 16949:2016",
     "ISO 45001:2018",
     "ISO 14001:2015",
@@ -454,19 +429,15 @@
     "period": "Long term"
    },
    {
-    "statement": "HVDC contactor commercial production to commence July/August 2026; ADAS & DDAWS regulation alignment from January 2027",
+    "statement": "HVDC contactor commercial production to commence July/Aug 2026; ADAS & DDAWS regulation alignment from January 2027",
     "period": "FY27"
    },
    {
-    "statement": "Participate meaningfully in long-term transformation as mobility converges with broader energy ecosystem across charging infrastructure, battery storage and high-voltage applications",
-    "period": "Long term"
-   },
-   {
     "statement": "Management views the future with confidence and anticipates continued improvement in the coming years. The moderation in consolidated revenue and profitability was primarily attributable to a shift in the customer mix of a subsidiary company, following the insourcing of motor control unit production by its largest customer. Such variations are temporary in nature within the context of an overall growing market, and the Company remains well-positioned to recover and grow over the medium term.",
-    "period": "Medium term"
+    "period": "medium term"
    },
    {
-    "statement": "The Board is of the opinion that there are no risks that may threaten the existence or continuity of the Company's business.",
+    "statement": "Based on the assessment carried out during the year, the Board is of the opinion that there are no risks that may threaten the existence or continuity of the Company's business.",
     "period": "FY 2025-26"
    },
    {
@@ -478,12 +449,8 @@
     "period": "By 2030"
    },
    {
-    "statement": "The Indian automotive industry remains positive, supported by strong demand momentum and a favourable policy environment. Adoption of electric mobility, particularly across two- and three-wheelers, is likely to accelerate further, supported by policy initiatives, charging infrastructure expansion and improving ecosystem readiness.",
-    "period": "Medium term"
-   },
-   {
-    "statement": "India's economic outlook remains strong, aided by robust domestic fundamentals and continued policy support. Real GDP growth is projected at 6.6% for FY 2026-27.",
-    "period": "FY 2026-27"
+    "statement": "Electric two- and three-wheelers are expected to remain key growth drivers, while increasing investments in localisation, battery manufacturing and power electronics are likely to strengthen the domestic EV ecosystem.",
+    "period": "Long-term"
    },
    {
     "statement": "Strategic investments in the EV ecosystem are expected to progressively strengthen growth profile. Expanding powertrain and power electronics portfolio and strong customer pipeline set to scale over medium term. Strategic partnerships and collaborations in advanced mobility enhance ability to localise high-value products. Broader policy environment supportive of localisation and technology development in automotive and EV sectors. Recently notified scheme to promote domestic manufacturing of rare-earth permanent magnets expected to strengthen supply chain and reduce import dependence.",
@@ -496,49 +463,19 @@
   ],
   "capex_plans": [
    {
-    "item": "HVDC contactor manufacturing facility in Bengaluru (STML)",
+    "item": "High-tech automated HVDC contactor manufacturing facility",
     "amount_cr": 200,
-    "timeline": "Commissioned in FY26; commercial production commences July/August 2026"
-   },
-   {
-    "item": "SEM expansion to EV campus with 720,000 MCU annual capacity",
-    "amount_cr": null,
-    "timeline": "Completed major expansion in FY26"
-   },
-   {
-    "item": "Automation and digitalisation across facilities (gantry in machining, automatic CNC centres, smart heat treatment, IoT-enabled forging, digitised maintenance)",
-    "amount_cr": null,
-    "timeline": "FY26 investments"
+    "timeline": "FY26 commissioned"
    },
    {
     "item": "983 KW rooftop solar installation at DLF facility",
     "amount_cr": null,
-    "timeline": "Commissioned during FY 2025-26"
+    "timeline": "During the year (FY 2025-26)"
    },
    {
     "item": "Dual-fuel projects at Prithla and DLF facilities",
     "amount_cr": null,
-    "timeline": "Implemented during FY 2025-26"
-   },
-   {
-    "item": "In-house solutions for hot water generation and cooling requirements",
-    "amount_cr": null,
-    "timeline": "Developed during FY 2025-26"
-   },
-   {
-    "item": "EV campus development in Faridabad for local manufacture of On-Board Chargers, DC/DC Converters and Multi-Function Units",
-    "amount_cr": null,
-    "timeline": "Ongoing"
-   },
-   {
-    "item": "Wire Drawing Plant at Ballabhgarh",
-    "amount_cr": null,
-    "timeline": "w.e.f 15th May 2026"
-   },
-   {
-    "item": "Sterling Tech-Mobility Limited facility at Bengaluru",
-    "amount_cr": null,
-    "timeline": "w.e.f. 23rd March 2026"
+    "timeline": "During the year (FY 2025-26)"
    },
    {
     "item": "Gross Fixed Assets including intangible assets",
@@ -568,16 +505,11 @@
    {
     "item": "625 kWp solar power plant at Prithla plant",
     "amount_cr": null,
-    "timeline": "FY 2025-26"
+    "timeline": "Installed during FY 2025-26"
    },
    {
-    "item": "Machinery upgrades",
-    "amount_cr": null,
-    "timeline": "ongoing"
-   },
-   {
-    "item": "Capital advances",
-    "amount_cr": 4.13,
+    "item": "Estimated amount of contracts remaining to be executed on the capital account and not provided for in the books of account (net of capital advances)",
+    "amount_cr": 3.5283,
     "timeline": "As at 31 March 2026"
    },
    {
@@ -592,35 +524,23 @@
     "value_cr": 64
    },
    {
-    "statement": "28 active customer programs for SEM across two-wheelers, three-wheelers, buses and trucks",
+    "statement": "20 Business Contracts (SEM); 33 Live Customer Programs (SEM); 6 Technology Partnerships; 7 STML Program Wins",
     "value_cr": null
    },
    {
-    "statement": "33 live customer contracts for SEM",
+    "statement": "Technology Licensing Agreement with Advanced Electric Machines Limited, UK, to develop, manufacture and market rare-earth magnet-free traction motors for electric vehicles at Faridabad facility, providing exclusive license for India based on AEM's patented technology.",
     "value_cr": null
    },
    {
-    "statement": "7 STML program wins",
+    "statement": "Technology License and Supply agreements with Landworld Technology Co. Ltd., China, for local manufacture of On-Board Chargers, DC/DC Converters and Multi-Function Units at EV campus in Faridabad.",
     "value_cr": null
    },
    {
-    "statement": "First business nomination for On-Board Chargers (OBC) and DC/DC converters from a leading e-CV OEM",
+    "statement": "Partnership with MINIEYE, China, for deployment of Advanced Driver Assistance Systems (ADAS) and Driver Monitoring Systems (DMS) for Indian market across commercial and passenger vehicle segments, aligned with mandatory ADAS and DDAWS regulations effective from 1st January 2027.",
     "value_cr": null
    },
    {
-    "statement": "Technology Licensing Agreement with Advanced Electric Machines Limited, UK, to develop, manufacture and market rare-earth magnet-free traction motors for electric vehicles at Faridabad facility, exclusive license for India",
-    "value_cr": null
-   },
-   {
-    "statement": "Technology License and Supply agreements with Landworld Technology Co. Ltd., China, for local manufacture of On-Board Chargers, DC/DC Converters and Multi-Function Units at EV campus in Faridabad",
-    "value_cr": null
-   },
-   {
-    "statement": "Partnership with MINIEYE, China, for deployment of Advanced Driver Assistance Systems (ADAS) and Driver Monitoring Systems (DMS) for Indian market across commercial and passenger vehicle segments",
-    "value_cr": null
-   },
-   {
-    "statement": "Received compensation of \u20b9949.64 Lacs (included interest of \u20b9622.45 lacs) from DMRC towards acquisition of land pursuant to order dated 02nd July 2025 passed by The Land Acquisition Collector/DRO.",
+    "statement": "The Company received compensation of \u20b9949.64 Lacs (included interest of \u20b9622.45 lacs) from DMRC towards acquisition of land pursuant to order dated 02nd July 2025 passed by The Land Acquisition Collector/DRO.",
     "value_cr": 9.5
    },
    {
@@ -632,7 +552,7 @@
     "value_cr": null
    },
    {
-    "statement": "Subsidiary Sterling Gtake E-Mobility Limited (SGEM) partnered with Landworld Technology Co. Ltd., China, for local manufacturing of On-board Chargers, DC/DC convertors and Multi-Function Units in India",
+    "statement": "Subsidiary Sterling Gtake E-Mobility Limited (SGEM) partnered with Landworld Technology Co. Ltd., China, for local manufacturing of EV components",
     "value_cr": null
    },
    {
@@ -640,84 +560,83 @@
     "value_cr": null
    },
    {
-    "statement": "Convergence Energy Services limited (CESL) concluding tenders for 10,900 Ebuses and having additional tenders 6,230 buses in the pipeline",
+    "statement": "CESL concluding tenders for 10,900 Ebuses and having additional tenders for 6,230 buses in the pipeline",
     "value_cr": null
    }
   ],
   "risks": [
    "EV adoption progressing at measured pace rather than earlier industry expectations",
-   "Rising input cost pressure from steel and energy prices driven by commodity market volatility and supply chain disruptions",
-   "Geopolitical and commodity volatility including West Asia conflict effects on crude oil prices, freight rates, currency movements and global shipping routes",
+   "Rising input cost pressure (steel, energy, chemicals)",
+   "Geopolitical and commodity volatility (West Asia conflict, crude oil prices, freight rates, currency movements, global shipping routes)",
    "Near-term challenges for EV business as industry adoption progressed more gradually than anticipated",
-   "Customer concentration risk - insourcing of motor control unit production by largest customer of subsidiary",
-   "Technology transition risk in EV market",
-   "Regulatory compliance risk - mandatory ADAS and DDAWS regulations effective 1st January 2027",
-   "Integration risk from multiple strategic partnerships and technology collaborations",
-   "Execution risk in scaling new EV businesses",
+   "Shift in customer mix of subsidiary following insourcing of motor control unit production by largest customer",
+   "Dependence on strategic partnerships for EV technology",
+   "Regulatory changes including mandatory ADAS and DDAWS regulations from 1st January 2027",
    "Non-compliance with Regulation 13(3) of SEBI (LODR) Regulations, 2015 relating to incorrect filing of investor grievances statement",
    "Non-compliance with Regulation 6(1) of SEBI (LODR) Regulations, 2015 due to delay in appointment of qualified Company Secretary as Compliance Officer",
    "Delay in appointment of Chief Financial Officer beyond three months as required under Regulation 26A(2) of SEBI (LODR) Regulations, 2015",
-   "Penalty of Rs 25,960 each (inclusive of GST) imposed by NSE and BSE for non-compliance with Regulation 13(3) of SEBI (LODR) Regulations, 2015 regarding incorrect filing of investor grievances statement",
-   "Penalty of Rs 21,240 each (inclusive of GST) for period 31st March 2025 to 30th June 2025 and Rs 43,660 each (inclusive of GST) for period 1st July 2025 to 6th August 2025 levied by NSE and BSE for non-compliance with Regulation 6(2) of SEBI (LODR) Regulations, 2015 concerning appointment of qualified Company Secretary as Compliance Officer",
-   "Delay in filling CFO vacancy beyond three months as required by Regulation 26A(2) of SEBI (LODR) Regulations, 2015 - position vacant from December 31, 2025 to May 15, 2026",
-   "Designated person executed contra trade involving purchase and sale of equity shares in violation of SEBI (Prohibition of Insider Trading) Regulations, 2015 and Company's Code of Conduct",
+   "Penalties imposed by NSE and BSE for non-compliance with SEBI LODR Regulations (Regulation 13(3) and 6(2))",
+   "Delay in appointment of Chief Financial Officer resulting in non-compliance with Regulation 26A(2) of SEBI LODR",
+   "Contra trade by designated person violating SEBI Prohibition of Insider Trading Regulations and Company's Code of Conduct",
    "The Company is exposed to foreign exchange risk on account of import and export transactions entered.",
    "Climate Risk & Change",
    "Emissions Risk & Management",
    "Water Risk & Management",
    "Responsible Supply Chain",
    "Market Transition and Technology Risk: Expansion into EV powertrain and power electronics segments characterised by evolving technologies and extended product validation cycles. Delays in customer approvals or slower-than-expected adoption may impact revenue realisation.",
-   "Near-Term Revenue Volatility and Transition Phase: Near-term performance impacted by factors such as product in-sourcing by strategic customers.",
+   "Near-Term Revenue Volatility and Transition Phase: Impacted by factors such as product in-sourcing by strategic customers.",
    "Long Gestation and Validation Cycles: New EV products involve longer lead times before commercialisation due to extensive testing and validation requirements by OEMs.",
-   "Supply Chain Dependencies and Raw Material Risks: Automotive and EV sectors remain exposed to supply chain risks, including constraints in critical materials such as rare earth elements.",
-   "Environmental, Health and Safety Regulatory Risk: Manufacturing operations subject to environmental laws and regulations",
+   "Supply Chain Dependencies and Raw Material Risks: Exposed to supply chain risks including constraints in critical materials such as rare earth elements. Disruption in availability or pricing volatility may impact production planning and cost structures.",
+   "Environmental laws and regulations relating to manufacturing operations",
    "Environmental and Regulatory Compliance Risk: Tightening regulatory standards or non-compliance may lead to increased compliance costs, operational disruptions or reputational impact.",
    "Supply Chain and Raw Material Risk: Dependence on critical components and materials, including electronic components and rare earth elements, may lead to supply disruptions or cost volatility.",
    "Competitive Intensity: Increasing competition from domestic and global players in both fasteners and EV components may exert pricing pressure and impact margins.",
    "Cyber Security and Data Privacy Risk: Increasing reliance on digital systems and automation exposes the Company to potential cyber threats and data breaches.",
    "Human Resource Risk: Availability and retention of skilled talent, particularly in specialised areas such as power electronics and advanced manufacturing, remain critical to business growth.",
-   "Credit risk on trade receivables subject to bill discounting arrangement with recourse",
-   "Inventory write-down risk (Rs 21.60 lakh write-down in FY26)",
-   "Interest rate risk on borrowings (8.50%-9.20% on cash credit, 6.00%-7.20% on working capital demand loans)",
+   "A decrease in discount yield will increase plan liabilities.",
+   "Increases in life expectancy will result in an increase in plan liabilities.",
+   "Actual salary increase will increase the plan's liabilities. Increase in salary rate assumption in future valuation will also increase the valuation.",
    "credit risk",
    "liquidity risk",
    "market risk (foreign exchange rates and interest rates)",
    "price risk (investment in mutual funds and equity instruments)",
-   "Revenue recognition risk due to variable consideration and volume discounts",
-   "Expected credit loss risk on disputed trade receivables",
-   "Significant receivable from one customer amounting to INR 3,001.36 lakhs classified as disputed due to delay in collection; legal case filed for recovery",
-   "Trade receivables include disputed amounts with significant increase in credit risk (INR 3,001.36 lakhs) and credit impaired amounts (INR 150.46 lakhs)",
-   "Provision for expected credit loss recognized fully for disputed receivables",
+   "Warranty costs may differ from those estimated if actual claim rates are higher or lower than historical rates",
+   "Development of Intangible assets has been overdue by two years as compared to its original plan as at 31 March 2026",
+   "The presumption under Ind AS 109 with reference to significant increases in credit risk since initial recognition (when financial assets are more than 30 days past due) has been rebutted and is not applicable to the Group",
+   "Credit risk on transferred receivables under bills discounting arrangement due to recourse till due date",
+   "Significant receivable from a customer of subsidiary Sterling E-Mobility Solutions Limited amounting to INR 3,001.36 lakhs classified as disputed due to delay in collection, with legal case filed for recovery",
+   "Fully provided for expected credit loss on disputed receivables",
    "Credit risk from trade receivables, derivative financial instruments, loans and advances, cash and cash equivalents and deposits with banks",
    "Liquidity risk",
    "Market risk",
    "Credit risk on trade receivables with expected credit loss of Rs 1,724.36 lakh as at 31 March 2026",
-   "Foreign currency risk exposure in EURO, VND, USD, CNY, GBP, HKD",
+   "Foreign currency risk exposure in EUR, USD, CNY, GBP, VND, HKD",
    "Interest rate risk on floating rate borrowings of Rs 11,790.53 lakh as at 31 March 2026",
    "Price risk on investments in mutual funds and equity instruments",
-   "Liquidity risk though working capital considered sufficient",
-   "Incremental impact of new Labour Codes on gratuity provision (Rs 160.55 lakh) and long-term compensated absences (Rs 27.44 lakh)"
+   "Liquidity risk managed through working capital of Rs 22,314.42 lakh and undrawn borrowing facilities of Rs 12,928.13 lakh",
+   "Incremental impact of new Labour Codes on gratuity provision (Rs 160.55 lakh) and long-term compensated absences (Rs 27.44 lakh)",
+   "Audit trail not enabled at database level for accounting software used by two subsidiaries and payroll processing software"
   ],
   "subsidiaries": [
    {
     "name": "Sterling E-Mobility Solutions Limited (SEM)",
     "holding_pct": 100,
-    "business": "EV Powertrain & Power Electronics - Motor Control Units, integrated motor and controller systems, on-board chargers, DC/DC converters, magnet-free traction motors; 720,000 MCU capacity per annum; 2 technology centres; 60+ engineers"
+    "business": "EV Powertrain & Power Electronics - Motor Control Units, integrated motor and controller systems, on-board chargers, DC/DC converters, magnet-free traction motors; 720,000 MCU capacity per annum; 28 active customer programs; 2 tech centres (Faridabad, Bengaluru); 40%+ workforce in product engineering"
    },
    {
     "name": "Sterling Tech-Mobility Ltd. (STML)",
     "holding_pct": null,
-    "business": "HVDC Contactors & Relays - manufacturing advanced high-voltage DC contactors and relays in India for electric and hybrid electric vehicle industry in collaboration with Kunshan GLVAC Yuantong New Energy Technology Co. Ltd.; state-of-the-art automated facility in Bengaluru"
+    "business": "HVDC Contactors & Relays - manufacturing advanced high-voltage DC contactors and relays in India for electric and hybrid electric vehicles; collaboration with Kunshan GLVAC Yuantong New Energy Technology Co. Ltd.; fully automated manufacturing facility in Bengaluru; targeting battery packs, BDUs, charging infrastructure, solar/energy storage, smart grid applications"
    },
    {
-    "name": "Sterling E-Mobility Solutions Limited (formerly Sterling Gtake E-Mobility Limited)",
+    "name": "Sterling E-Mobility Solutions Limited (formerly known as Sterling Gtake E-Mobility Limited)",
     "holding_pct": 100,
-    "business": "EV powertrain and power-electronics solutions, rare-earth magnet-free traction motors, On-Board Chargers, DC/DC Converters, Multi-Function Units"
+    "business": "EV powertrain and power-electronics solutions"
    },
    {
     "name": "Sterling Tech-Mobility Limited",
     "holding_pct": 100,
-    "business": "High-voltage components development"
+    "business": "High-voltage components business"
    },
    {
     "name": "Sterling E-Mobility Private Limited",
@@ -762,7 +681,7 @@
    {
     "name": "Sterling Gtake E-Mobility Limited (SGEM)",
     "holding_pct": null,
-    "business": "designing, manufacturing, and promoting Motor Control Units (with and without integrated Power Electronics), Motors, and associated E-Powertrain components for Electric and Hybrid vehicles; local manufacturing of On-board Chargers, DC/DC convertors and Multi-Function Units in India"
+    "business": "designing, manufacturing, and promoting Motor Control Units (with and without integrated Power Electronics), Motors, and associated E-Powertrain components for Electric and Hybrid vehicles"
    },
    {
     "name": "Sterling E-Mobility Solutions Limited (formerly Sterling Gtake E-Mobility Limited)",
@@ -775,9 +694,9 @@
     "business": "Wholly owned Subsidiary"
    },
    {
-    "name": "Sterling E-Mobility Solutions Limited (Formerly known as Sterling Gtake E-Mobility Limited)",
+    "name": "Sterling E-Mobility Solutions Limited (Formerly known as Sterling Gtake E-Mobility Ltd.)",
     "holding_pct": 100,
-    "business": ""
+    "business": "Material Subsidiary"
    },
    {
     "name": "Sterling Tech-Mobility Ltd.",
@@ -812,35 +731,50 @@
    {
     "name": "Sterling E-Mobility Solutions Limited (Formerly known as Sterling Gtake E-mobility Limited)",
     "holding_pct": null,
-    "business": "E-mobility solutions"
-   },
-   {
-    "name": "Sterling Advanced Electric Machines Private Limited",
-    "holding_pct": null,
-    "business": "Advanced electric machines"
-   },
-   {
-    "name": "Sterling Tech Mobility Limited",
-    "holding_pct": null,
-    "business": "Tech mobility"
-   },
-   {
-    "name": "Sterling E-Mobility Private Limited",
-    "holding_pct": null,
-    "business": "E-mobility"
-   },
-   {
-    "name": "Sterling Overseas Pte. Limited",
-    "holding_pct": null,
-    "business": "Overseas operations"
-   },
-   {
-    "name": "Sterling E-Mobility Limited",
-    "holding_pct": null,
     "business": ""
    },
    {
     "name": "Sterling Advanced Electric Machines Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Sterling Tech Mobility Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Sterling E-Mobility Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Sterling Overseas Pte. Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Sterling E-Mobility Solutions Limited (Formerly known as Sterling Gtake E-Mobility Limited)",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Sterling Tech Mobility Limited (with effect from 28 June 2024)",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Sterling E-Mobility Private Limited (with effect from 28 June 2024)",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Sterling Overseas Pte. Ltd. (with effect from 23 September 2024)",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Sterling E-Mobility Limited",
     "holding_pct": null,
     "business": ""
    },
@@ -860,17 +794,7 @@
     "business": ""
    },
    {
-    "name": "Sterling E-Mobility Private Limited",
-    "holding_pct": null,
-    "business": ""
-   },
-   {
     "name": "Sterling Tech-Mobility Limited",
-    "holding_pct": null,
-    "business": ""
-   },
-   {
-    "name": "Sterling Overseas Pte. Limited",
     "holding_pct": null,
     "business": ""
    },
@@ -892,7 +816,12 @@
    {
     "name": "Sterling E-Mobility Solutions Limited",
     "holding_pct": null,
-    "business": "Subsidiary company with significant receivable from one customer; has term loans from HDFC Bank and SBI secured by corporate guarantee of Holding Company"
+    "business": "Technology development expenditure assessed for recoverable amount"
+   },
+   {
+    "name": "Sterling E-Mobility Solutions Limited",
+    "holding_pct": null,
+    "business": "Subsidiary company with term loans from HDFC Bank and SBI, secured by corporate guarantee of Holding Company"
    },
    {
     "name": "Sterling E-Mobility Solutions Limited (Formerly known as Sterling Gtake E-Mobility Limited)",
@@ -947,39 +876,64 @@
     "note": "Working capital limit sanctioned, pari-passu charge on current assets"
    },
    {
-    "lender_or_type": "State Bank of India - Term loan",
-    "amount_cr": 22.22,
-    "note": "Interest 8.75%-9.06%, repayable in 60 monthly instalments from April 2024 to February 2029"
+    "lender_or_type": "Non-current borrowings",
+    "amount_cr": 12.23,
+    "note": "As at 31 March 2026"
    },
    {
-    "lender_or_type": "HDFC Bank - Term loans",
-    "amount_cr": 22.22,
-    "note": "Interest 6.37%-8.06%, repayable in 51-60 monthly instalments from October 2021 to November 2029"
+    "lender_or_type": "Current borrowings",
+    "amount_cr": 78.29,
+    "note": "As at 31 March 2026"
    },
    {
-    "lender_or_type": "Working capital demand loan (HDFC Bank, Punjab National Bank, State Bank of India & HSBC Bank)",
-    "amount_cr": 55.22,
-    "note": "Interest 6.00%-7.20%, repayable within 90 days, secured by pari-passu charge on current assets"
+    "lender_or_type": "Lease liabilities (non-current)",
+    "amount_cr": 0.15,
+    "note": "As at 31 March 2026"
    },
    {
-    "lender_or_type": "Cash credit facilities",
+    "lender_or_type": "Lease liabilities (current)",
+    "amount_cr": 0.18,
+    "note": "As at 31 March 2026"
+   },
+   {
+    "lender_or_type": "State Bank of India",
     "amount_cr": null,
-    "note": "Interest 8.50%-9.20%, repayable on demand, secured by hypothecation of inventories, receivables, and equitable mortgage of land/buildings"
+    "note": "Term loan carries an interest in the range of 8.75% to 9.06% and is repayable in 60 monthly instalments commencing from April 2024 with last instalment due in February 2029."
+   },
+   {
+    "lender_or_type": "HDFC Bank",
+    "amount_cr": null,
+    "note": "Term loans carry an interest in the range of 6.37% to 8.06% and are repayable in 51 - 60 monthly instalments commencing from October 2021 with last instalment due in November 2029."
+   },
+   {
+    "lender_or_type": "Working capital demand loan from banks (HDFC Bank, Punjab National Bank, State Bank of India & HSBC Bank)",
+    "amount_cr": 55.22,
+    "note": "Outstanding balance of working capital demand loan is repayable within a period of 90 days and the rate of interest ranges between 6.00% to 7.20% per annum."
    },
    {
     "lender_or_type": "Bill discounting facility from banks",
     "amount_cr": 12.94,
-    "note": "Secured by first charge on trade receivables subject to bills discounting arrangement"
+    "note": "Secured by first charge on trade receivables subject to the bills discounting arrangement."
+   },
+   {
+    "lender_or_type": "Borrowings (amortised cost)",
+    "amount_cr": 905.205,
+    "note": "As at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Lease liabilities",
+    "amount_cr": 3.308,
+    "note": "As at 31 March 2026"
    },
    {
     "lender_or_type": "Rupee term loans",
     "amount_cr": 22.2192,
-    "note": "Variable-rate instruments"
+    "note": "Non-current borrowings including current maturities"
    },
    {
     "lender_or_type": "Working capital facilities",
     "amount_cr": 55.2187,
-    "note": "Variable-rate instruments"
+    "note": "Current borrowings"
    },
    {
     "lender_or_type": "Floating-rate borrowings (undrawn facilities expiring within one year)",
@@ -1007,32 +961,52 @@
     "note": "As at 31 March 2026"
    },
    {
-    "lender_or_type": "HDFC Bank, Punjab National Bank, State Bank of India & HSBC Bank",
-    "amount_cr": 110.95,
-    "note": "Current financial liabilities - borrowings as at 31 March 2026: Cash credit facilities Rs 2,800.00 lakhs, Working capital demand loan Rs 5,521.87 lakhs, Current maturities of long-term borrowings Rs 1,440.29 lakhs, Interest accrued but not due Rs 38.98 lakhs, Bill discounting facility Rs 1,294.11 lakhs"
+    "lender_or_type": "Banks (bill discounting arrangements)",
+    "amount_cr": null,
+    "note": "Proceeds received from transfers with recourse arrangements are recorded as borrowings from banks and classified under current borrowings"
    },
    {
     "lender_or_type": "State Bank of India (Holding Company)",
-    "amount_cr": 34.69,
-    "note": "Term loan carries interest 8.75% to 9.06%, repayable in 60 monthly instalments from April 2024 to February 2029"
+    "amount_cr": null,
+    "note": "Term loan carries interest in range of 8.75% to 9.06%, repayable in 60 monthly instalments commencing April 2024 with last instalment due February 2029"
    },
    {
     "lender_or_type": "HDFC Bank (Holding Company)",
-    "amount_cr": 34.69,
-    "note": "Term loans carry interest 6.37% to 8.06%, repayable in 51-60 monthly instalments from October 2021 to November 2029"
+    "amount_cr": null,
+    "note": "Term loans carry interest in range of 6.37% to 8.06%, repayable in 51-60 monthly instalments commencing October 2021 with last instalment due November 2029"
    },
    {
     "lender_or_type": "HDFC Bank (Sterling E-Mobility Solutions Limited)",
     "amount_cr": null,
-    "note": "Term loan carries variable interest rate 8.60% linked with 3m-Tbill rate; secured by exclusive charge on movable fixed assets and first pari-passu charge on current assets; corporate guarantee by Holding Company"
+    "note": "Term loan carries variable interest rate of 8.60% linked with 3m-Tbill rate, secured by exclusive charge on entire movable fixed assets and first pari-passu charge on entire current assets, with corporate guarantee of Holding Company"
    },
    {
     "lender_or_type": "State Bank of India (Sterling E-Mobility Solutions Limited)",
     "amount_cr": null,
-    "note": "Term loan carries variable interest rate linked with 6m-MCLR plus 0.15%; secured by first charge on fixed assets acquired from loan and first pari-passu charge on unencumbered movable fixed assets; corporate guarantee by Holding Company"
+    "note": "Term loan carries variable interest rate linked with 6m-MCLR rate plus 0.15%, secured by first charge on fixed assets acquired out of loan and first pari-passu charge on unencumbered movable fixed assets, with corporate guarantee of Holding Company"
    },
    {
-    "lender_or_type": "Borrowings (amortised cost)",
+    "lender_or_type": "Cash credit facilities (Holding Company)",
+    "amount_cr": 28.0,
+    "note": "Secured by hypothecation of inventories, receivables, book debts on pari passu basis, equitable mortgage of land and buildings at multiple locations. Interest rate ranges between 8.50% to 9.20% per annum. Outstanding as at 31 March 2026: INR 2,800.00 lakhs"
+   },
+   {
+    "lender_or_type": "Working capital demand loan (Holding Company)",
+    "amount_cr": 55.22,
+    "note": "Secured by same collateral as cash credit facilities. Repayable within 90 days, interest rate ranges between 6.00% to 7.20% per annum. Outstanding as at 31 March 2026: INR 5,521.87 lakhs"
+   },
+   {
+    "lender_or_type": "Cash credit facility (Sterling E-Mobility Solutions Limited)",
+    "amount_cr": null,
+    "note": "Primarily secured by corporate guarantee of Holding Company and exclusive charge on entire movable and current assets of subsidiary. Carries variable interest rate linked with 6M MCLR rate plus 0.15%"
+   },
+   {
+    "lender_or_type": "Bill discounting facility from banks",
+    "amount_cr": 12.94,
+    "note": "Secured by first charge on trade receivables subject to bills discounting arrangement. Outstanding as at 31 March 2026: INR 1,294.11 lakhs"
+   },
+   {
+    "lender_or_type": "Borrowings (measured at amortised cost)",
     "amount_cr": 131.2362,
     "note": "As at 31 March 2026"
    },
@@ -1044,58 +1018,106 @@
    {
     "lender_or_type": "Non-current borrowings (Rupee term loans)",
     "amount_cr": 34.69,
-    "note": "As at 31 March 2026, total Rs 3,468.66 lakh"
+    "note": "As at 31 March 2026, includes current and non-current portions"
    },
    {
     "lender_or_type": "Current borrowings (Working capital loans)",
     "amount_cr": 96.16,
-    "note": "As at 31 March 2026, total Rs 9,615.98 lakh"
+    "note": "As at 31 March 2026"
    },
    {
-    "lender_or_type": "Lease liabilities",
-    "amount_cr": 15.46,
-    "note": "As at 31 March 2026, total Rs 1,546.48 lakh"
-   },
-   {
-    "lender_or_type": "Undrawn floating-rate borrowing facilities expiring within one year",
-    "amount_cr": 129.28,
-    "note": "As at 31 March 2026, Rs 12,928.13 lakh"
+    "lender_or_type": "Total borrowings",
+    "amount_cr": 131.24,
+    "note": "As at 31 March 2026 (Rs 13,123.62 lakh)"
    }
   ],
   "auditor": {
    "name": "Walker Chandiok & Co LLP",
-   "opinion": "No qualification, reservation or adverse remark reported by the Statutory Auditors in its reports on standalone and consolidated financial statements for the year ended 31st March 2026",
+   "opinion": "No qualification, reservation or adverse remark reported by the Statutory Auditors in its reports on standalone and consolidated financial statements for the year ended 31st March, 2026",
    "key_audit_matters": [
-    "Penalties imposed by stock exchanges for regulatory non-compliances",
-    "Delay in appointment of CFO beyond statutory timeline",
+    "Penalties by NSE and BSE for non-compliance with Regulation 13(3) and 6(2) of SEBI LODR",
+    "Delay in CFO appointment beyond three months",
     "Contra trade by designated person violating insider trading regulations",
-    "Changes in Board composition and key managerial personnel",
-    "Revenue recognition: Significant risk due to volume of transactions, variable consideration (volume discounts, programs), and management judgement in determining transaction price. Auditors tested revenue recognition policies, controls, substantive testing of transactions, cut-off procedures, confirmations, journal entries, analytical procedures, and discount computations.",
+    "Board composition changes and reappointments",
+    "CSR expenditure and compliance",
+    "Revenue recognition: Significant risk due to volume of transactions, variable consideration (volume discounts, programs), and management judgement in determining transaction price. Revenue is a key performance measure creating incentive/pressure to meet expectations.",
     "Revenue recognition",
-    "Provision for expected credit loss in relation to disputed trade receivables",
-    "Cost audit for Financial Year ending 31st March 2027"
+    "Provision for expected credit loss in relation to disputed trade receivables"
    ],
    "qualifications_or_emphasis": [
-    "Penalty for non-compliance with Regulation 13(3) of SEBI (LODR) Regulations",
-    "Penalty for non-compliance with Regulation 6(2) of SEBI (LODR) Regulations",
-    "Delay in filling CFO vacancy beyond three months",
-    "Contra trade violation of SEBI (Prohibition of Insider Trading) Regulations",
-    "Audit trail exception: Accounting software for payroll records operated by third-party service provider; unable to comment on audit trail feature at database level due to absence of Type 2 report (SAE 3402).",
-    "Quarterly working capital returns filed with banks showed minor differences with books of account (differences ranging Rs 11.12 lakh to Rs 22.96 lakh across quarters).",
-    "Title deeds of certain immovable properties not held in company's name: Freehold land (Rs 989.54 lakh) merged from Haryana Ispat Private Limited in 2024-26; registration in process. Certain mortgaged properties' title confirmations obtained directly from lenders.",
-    "Qualification relating to the maintenance of accounts and other matters connected therewith with respect to the consolidated financial statements as stated in paragraph 18(b) on reporting under section 143(3)(b) of the Act and paragraph 18(h)(vi) on reporting under Rule 11(g) of the Companies (Audit and Auditors) Rules, 2014 (as amended)",
-    "Instances of accounting software maintained by a third party where auditor is unable to comment on the audit trail feature at database level for payroll records of the Holding Company",
-    "Audit trail feature was not enabled at the database level for the accounting software used for maintenance of accounting records by two subsidiary companies",
-    "Reliance on reports of other auditors for subsidiary companies covered under the Act"
+    "Penalty of Rs 25,960 each by NSE and BSE for incorrect filing of investor grievances statement",
+    "Penalties of Rs 21,240 each (Mar 31-Jun 30, 2025) and Rs 43,660 each (Jul 1-Aug 6, 2025) by NSE and BSE for non-appointment of qualified Company Secretary",
+    "CFO position vacant from Dec 31, 2025 to May 15, 2026 beyond three-month requirement",
+    "Designated person executed contra trade in violation of SEBI PIT Regulations and Company's Code of Conduct",
+    "Accounting software for payroll operated by third-party service provider; unable to comment on audit trail feature at database level due to absence of Type 2 report (SAE 3402).",
+    "Quarterly working capital statements filed with banks show minor differences with books of account (differences ranging Rs 11.12 lakh to Rs 22.96 lakh across quarters).",
+    "No fraud by the Company or on the Company has been noticed or reported during the period covered by our audit.",
+    "No report under sub-section 12 of section 143 of the Act has been filed by the auditors in Form ADT-4 with the Central Government.",
+    "No whistle-blower complaints received by the Company during the year.",
+    "All transactions with related parties are in compliance with sections 177 and 188 of the Act.",
+    "The Company has not incurred any cash losses in the current financial year as well as the immediately preceding financial year.",
+    "There has been no resignation of the statutory auditors during the year.",
+    "No material uncertainty exists as on the date of the audit report indicating that Company is not capable of meeting its liabilities existing at the date of balance sheet as and when they fall due within a period of one year from the balance sheet date.",
+    "The Company does not have any unspent amounts towards Corporate Social Responsibility in respect of any ongoing or other than ongoing project as at the end of the financial year.",
+    "Accounting software used for maintenance of payroll records of the holding Company is operated by a third-party software service provider. In the absence of any information on existence of audit trail (edit logs) for any direct changes made at the database level in the 'Independent Service Auditor's Assurance Report on the Description of Controls, their Design and Operating Effectiveness' ('Type 2 report' issued in accordance with SAE 3402, Assurance Reports on Controls at a Service Organization), we are unable to comment on whether audit trail feature with respect to the database of the said software was enabled and operated throughout the year.",
+    "The audit trail feature was not enabled at the database level for the accounting software to log any direct data changes, used for maintenance of accounting records by two subsidiary companies.",
+    "Section 143(3)(i) of the Act in so far as it relates to such companies, which are companies covered under the Act, subsidiary companies, is based solely on the reports of the auditor of such companies."
    ]
   },
   "governance": {
    "promoter_holding_pct": 64.86,
+   "director_changes": [
+    "Re-appointment of Mr. Anil Aggarwal (DIN: 00027214) as Chairman & Whole-Time Director for a further term of five (5) consecutive years with effect from April 1, 2026",
+    "Re-appointment of Mr. Atul Aggarwal (DIN: 00125825) as Managing Director for a further term of five (5) consecutive years with effect from April 1, 2026",
+    "Re-appointment of Mr. Rakesh Batra (DIN: 06511494) as Independent Director for a second term of five (5) consecutive years from 10th November 2025",
+    "Mr. Akhill Aggarwal (DIN:01681666), Executive Director liable to retire by rotation and being eligible, offered himself for re-appointment",
+    "Ms. Komal Malik appointed as Company Secretary and Compliance Officer with effect from August 7, 2025",
+    "Mr. Pankaj Gupta stepped down as Chief Financial Officer and resigned with effect from close of business hours on December 31, 2025",
+    "Ms. Komal Malik resigned as Company Secretary and Compliance Officer with effect from close of business hours on February 28, 2026",
+    "Ms. Pragya Saxena appointed as Company Secretary and Compliance Officer with effect from March 23, 2026",
+    "Mr. Anish Agarwal (DIN: 07056465) appointed as Chief Financial Officer and designated as Key Managerial Personnel with effect from May 15, 2026",
+    "Resignation of CS Abhishek Chawla on 13th March 2025",
+    "Appointment of CS Komal Malik with effect from 7th August 2025",
+    "Resignation of Mr. Pankaj Gupta as Chief Financial Officer with effect from 31st December 2025",
+    "Appointment of Mr. Anish Agarwal as Chief Financial Officer on 15th May 2026",
+    "Dissolution of Investment Committee with effect from February 03, 2026",
+    "Mr. Rakesh Batra re-appointed as Non-Executive Independent Director for 5 years from 10th November 2025 (AGM 25th September 2025)",
+    "Mr. Anil Aggarwal re-appointed as Chairman and Whole-Time Director for 5 years (Postal Ballot 27th March 2026)",
+    "Mr. Atul Aggarwal re-appointed as Managing Director for 5 years (Postal Ballot 27th March 2026)",
+    "Ms. Komal Malik resigned as Company Secretary & Compliance Officer effective 28th February 2026",
+    "Ms. Pragya Saxena appointed as Company Secretary & Compliance Officer effective 23rd March 2026",
+    "Mr. Pankaj Gupta resigned as CFO effective 31st December 2025",
+    "Mr. Anish Agarwal appointed as CFO effective 15th May 2026",
+    "Mrs. Rashmi Urdhwareshe appointed as Additional Non-Executive Independent Director of subsidiary w.e.f. 30th September 2024, regularized 13th June 2025",
+    "Mr. Anish Agarwal designated as Whole-Time Director w.e.f. 15th May 2026, approved by shareholders 26th June 2026",
+    "Mr. Anil Aggarwal was appointed as a member of the Nomination and Remuneration Committee w.e.f 13th May 2025",
+    "Mr. Jaideep Wadhwa ceased to be a member of the Risk Management Committee w.e.f 13th May 2025",
+    "Mr. Pankaj Gupta resigned from the Company w.e.f. close of business hours on 31st December 2025 and ceased to be a member of the Risk Management Committee upon its reconstitution on 3rd February 2026",
+    "Mr. Vijay Madhav Paradkar was appointed as a member of the Risk Management Committee w.e.f. 13th May 2025",
+    "Mr. Jaideep Wadhwa ceased to be a member of the CSR Committee w.e.f 3rd February 2026",
+    "Mr. Atul Aggarwal was appointed as a member of the CSR Committee w.e.f 4th February 2026",
+    "Ms. Komal Malik was appointed as the Company Secretary and Compliance Officer of the Company with effect from 7th August 2025 and served in this capacity until the closure of business hours on 28th February 2026",
+    "The Board of Directors of the Company in its meeting held on 23rd March 2026 appointed Ms. Pragya Saxena as the Company Secretary and designated her as a Key Managerial Personnel and Compliance Officer of the Company w.e.f. the said date",
+    "Mr. Roney John appointed as Chief Manufacturing Officer w.e.f 11th November, 2025",
+    "Mr. Pankaj Gupta ceased as Chief Financial Officer w.e.f close of business of 31st December 2025",
+    "Re-appointment of Mr. Rakesh Batra (DIN: 06511494) as Non-executive Independent Director of the Company (46th AGM, 2024-25)",
+    "Re-appointment of Mr. Shailendra Swarup (DIN 00167799) as a Non-executive Independent Director of the Company (45th AGM, 2023-24)",
+    "Re-appointment of Mr. Anil Aggarwal (DIN:00027214) as Chairman and Whole Time Director of the Company and payment of remuneration thereof (Postal Ballot, 27th March 2026)",
+    "Reappointment of Mr. Atul Aggarwal, (DIN:00125825) as Managing Director of the Company and payment of remuneration thereof (Postal Ballot, 27th March 2026)",
+    "During the year, two of the KMPs, Chief Financial Officer and Company Secretary, ceased to be associated with the Company with effect from closure of business hours of 31st December 2025 and 28th February 2026 respectively.",
+    "Mr. Anish Agarwal - Director & Chief Financial Officer (with effect from 15 May 2026)",
+    "Mr. Sanjiv Garg - Independent Director (with effect from 10 May 2024)",
+    "Mrs. Komal Malik - Company Secretary (with effect from 7 August 2025 till 28 February 2026)",
+    "Mrs. Pragya Saxena - Company Secretary (with effect from 23 March 2026)",
+    "Mr. Pankaj Gupta - Chief Financial Officer (till 31 December 2025)",
+    "Mr. Anish Agarwal appointed as Director & Chief Financial Officer with effect from 15 May 2026",
+    "Mr. Sanjiv Garg appointed as Independent Director with effect from 10 May 2024",
+    "Mr. Pankaj Gupta ceased as Chief Financial Officer on 31 December 2025",
+    "Mrs. Komal Malik appointed as Company Secretary with effect from 7 August 2025 till 28 February 2026",
+    "Mrs. Pragya Saxena appointed as Company Secretary with effect from 23 March 2026",
+    "Re-appointment of Mr. Akhill Aggarwal (DIN: 01681666) as Whole-Time Director, liable to retire by rotation, tenure unchanged continuing up to 9th May 2029"
+   ],
    "top_shareholders": [
-    {
-     "name": "Promoters and Promoter Group",
-     "pct": 64.86
-    },
     {
      "name": "Mr. Atul Aggarwal",
      "pct": 25.99
@@ -1139,61 +1161,7 @@
     {
      "name": "IEPF",
      "pct": 0.53
-    },
-    {
-     "name": "Ms. Ayesha Aggarwal",
-     "pct": 4.95
     }
-   ],
-   "director_changes": [
-    "Re-appointment of Mr. Anil Aggarwal as Chairman & Whole-Time Director for 5 years from April 1, 2026",
-    "Re-appointment of Mr. Atul Aggarwal as Managing Director for 5 years from April 1, 2026",
-    "Re-appointment of Mr. Rakesh Batra as Independent Director for second term of 5 years from November 10, 2025",
-    "Mr. Akhill Aggarwal liable to retire by rotation, offered for re-appointment",
-    "Ms. Komal Malik appointed as Company Secretary w.e.f. August 7, 2025, resigned w.e.f. February 28, 2026",
-    "Mr. Pankaj Gupta resigned as CFO w.e.f. December 31, 2025",
-    "Ms. Pragya Saxena appointed as Company Secretary w.e.f. March 23, 2026",
-    "Mr. Anish Agarwal appointed as CFO w.e.f. May 15, 2026 (subsequent to year end)",
-    "Resignation of CS Abhishek Chawla on 13th March 2025",
-    "Appointment of CS Komal Malik as Company Secretary with effect from 7th August 2025",
-    "Resignation of Mr. Pankaj Gupta as Chief Financial Officer with effect from 31st December 2025",
-    "Appointment of Mr. Anish Agarwal as Chief Financial Officer on 15th May 2026",
-    "Dissolution of Investment Committee with effect from February 03, 2026",
-    "Mr. Rakesh Batra re-appointed as Non-Executive Independent Director for 5 years from 10th November 2025 to 9th November 2030 (AGM 25th September 2025)",
-    "Mr. Anil Aggarwal re-appointed as Chairman and Whole-Time Director for 5 years (postal ballot 27th March 2026)",
-    "Mr. Atul Aggarwal re-appointed as Managing Director for 5 years (postal ballot 27th March 2026)",
-    "Ms. Komal Malik resigned as Company Secretary & Compliance Officer effective close of business hours 28th February 2026",
-    "Ms. Pragya Saxena appointed as Company Secretary & Compliance Officer effective 23rd March 2026",
-    "Mr. Pankaj Gupta resigned as CFO effective 31st December 2025",
-    "Mr. Anish Agarwal appointed as CFO effective 15th May 2026",
-    "Mr. Anish Agarwal designated as Whole-Time Director effective 15th May 2026 (approved by shareholders 26th June 2026)",
-    "Mrs. Rashmi Urdhwareshe appointed as Additional Non-Executive Independent Director of subsidiary effective 30th September 2024, regularized 13th June 2025",
-    "Mr. Anil Aggarwal was appointed as a member of the Nomination and Remuneration Committee w.e.f 13th May 2025",
-    "Mr. Jaideep Wadhwa ceased to be a member of the Risk Management Committee w.e.f 13th May 2025",
-    "Mr. Pankaj Gupta resigned from the Company w.e.f. close of business hours on 31st December 2025 and ceased to be a member of the Risk Management Committee upon its reconstitution on 3rd February 2026",
-    "Mr. Vijay Madhav Paradkar was appointed as a member of the Risk Management Committee w.e.f. 13th May 2025",
-    "Mr. Jaideep Wadhwa ceased to be a member of the CSR Committee w.e.f 3rd February 2026",
-    "Mr. Atul Aggarwal was appointed as a member of the CSR Committee w.e.f 4th February 2026",
-    "Ms. Komal Malik was appointed as the Company Secretary and Compliance Officer of the Company with effect from 7th August 2025 and served in this capacity until the closure of business hours on 28th February 2026",
-    "Ms. Pragya Saxena was appointed as the Company Secretary and designated as a Key Managerial Personnel and Compliance Officer of the Company w.e.f. 23rd March 2026",
-    "Mr. Roney John was appointed as Chief Manufacturing Officer w.e.f 11th November, 2025",
-    "Mr. Pankaj Gupta ceased as Chief Financial Officer w.e.f close of business of 31st December 2025",
-    "Re-appointment of Mr. Rakesh Batra (DIN: 06511494) as Non-executive Independent Director of the Company (46th AGM, 25.09.2025)",
-    "Re-appointment of Mr. Shailendra Swarup (DIN 00167799) as a Non-executive Independent Director of the Company (45th AGM, 13.09.2024)",
-    "Re-appointment of Mr. Anil Aggarwal (DIN:00027214) as Chairman and Whole Time Director of the Company and payment of remuneration thereof (Postal Ballot, 27th March 2026)",
-    "Reappointment of Mr. Atul Aggarwal, (DIN:00125825) as Managing Director of the Company and payment of remuneration thereof (Postal Ballot, 27th March 2026)",
-    "Non-appointment of Company Secretary & Compliance Officer from 13th June 2025 to 30th June 2025",
-    "Non-appointment of Company Secretary & Compliance Officer from 1st July 2025 to 6th August 2025",
-    "Chief Financial Officer ceased to be associated with the Company with effect from closure of business hours of 31st December 2025",
-    "Company Secretary ceased to be associated with the Company with effect from closure of business hours of 28th February 2026",
-    "Mr. Anish Agarwal appointed as Director & Chief Financial Officer with effect from 15 May 2026",
-    "Mr. Sanjiv Garg appointed as Independent Director with effect from 10 May 2024",
-    "Mr. Pankaj Gupta ceased as Chief Financial Officer on 31 December 2025",
-    "Mrs. Komal Malik appointed as Company Secretary with effect from 7 August 2025 till 28 February 2026",
-    "Mrs. Pragya Saxena appointed as Company Secretary with effect from 23 March 2026",
-    "Re-appointment of Mr. Akhill Aggarwal (DIN: 01681666) as Director, liable to retire by rotation",
-    "Tenure of Mr. Akhill Aggarwal as Whole-Time Director remains unchanged and continues up to 9th May 2029",
-    "Mr. Akhill Aggarwal, Executive and Whole Time Director of the Company, is liable to retire by rotation at the ensuing AGM."
    ]
   },
   "people": {
@@ -1225,11 +1193,11 @@
     },
     {
      "name": "Mr. Anish Agarwal",
-     "role": "Whole Time Director and CFO (w.e.f. May 15, 2026)"
+     "role": "Whole Time Director and CFO (w.e.f 15th May 2026)"
     },
     {
      "name": "Ms. Pragya Saxena",
-     "role": "Company Secretary and Compliance Officer (w.e.f. March 23, 2026)"
+     "role": "Company Secretary and Compliance Officer (w.e.f. 23rd March 2026)"
     },
     {
      "name": "Anil Aggarwal",
@@ -1253,7 +1221,7 @@
     },
     {
      "name": "Mr. Anish Agarwal",
-     "role": "Chief Financial Officer (w.e.f. 15th May 2026) and Whole-Time Director (w.e.f. 15th May 2026)"
+     "role": "Chief Financial Officer (w.e.f. 15th May 2026) / Whole-Time Director (w.e.f. 15th May 2026)"
     },
     {
      "name": "Ms. Pragya Saxena",
@@ -1270,34 +1238,6 @@
     {
      "name": "Mr. Roney John",
      "role": "Chief Manufacturing Officer"
-    },
-    {
-     "name": "Mr. Anish Agarwal",
-     "role": "Executive Director"
-    },
-    {
-     "name": "Mr. Jaideep Wadhwa",
-     "role": "Non-Executive Non-Independent Director"
-    },
-    {
-     "name": "Mr. Shailendra Swarup",
-     "role": "Non-Executive Independent Director"
-    },
-    {
-     "name": "Mr. Rakesh Batra",
-     "role": "Non-Executive Independent Director"
-    },
-    {
-     "name": "Mr. Vijay Madhav Paradkar",
-     "role": "Non-Executive Independent Director"
-    },
-    {
-     "name": "Ms. Rashmi Hemant Urdhwareshe",
-     "role": "Non-Executive Independent Director"
-    },
-    {
-     "name": "Mr. Sanjiv Garg",
-     "role": "Non-Executive Independent Director"
     },
     {
      "name": "Mr. Virendra Kumari Puri",
@@ -1356,10 +1296,6 @@
      "role": "Company Secretary"
     },
     {
-     "name": "Ashish Gera",
-     "role": "Partner, Walker Chandiok & Co LLP"
-    },
-    {
      "name": "Mr. Anil Aggarwal",
      "role": "Chairman cum Whole Time Director"
     },
@@ -1373,7 +1309,7 @@
     },
     {
      "name": "Mr. Shailendra Swarup",
-     "role": "Independent Director"
+     "role": "Independent director"
     },
     {
      "name": "Mr. Rakesh Batra",
@@ -1404,6 +1340,10 @@
      "role": "Company Secretary (with effect from 23 March 2026)"
     },
     {
+     "name": "Mr. Shailendra Swarup",
+     "role": "Independent Director"
+    },
+    {
      "name": "Akhill Aggarwal",
      "role": "Whole Time Director"
     },
@@ -1415,66 +1355,66 @@
   },
   "dividend_per_share": 2.75,
   "other_notable": [
-   "47+ years legacy in fastener manufacturing",
-   "6 strategic technology partnerships: Jiangsu Gtake (MCU mass production), Landworld (DC-DC, PDU, OBC mass production), Advanced Electric Machines (magnet-free motors), Nanjing Haohang (ARAS for two-wheelers), MINIEYE (ADAS and Driver Monitoring), GLVAC YT (HVDC contactors & relays)",
-   "18 warehouses and 100+ distributor network across India",
-   "40%+ of SEM workforce in product engineering",
-   "80-90 new products introduced annually with 2,000+ part numbers",
-   "100% optical sorting on critical product sizes",
-   "Quality framework: Layer 1 (Built-in error proofing/Poka yoke), Layer 2 (Independent audit), Layer 3 (Structured training/DOJO centre)",
-   "Internal Job Posting programme with 7-day internal application window",
-   "Campus partnerships with IIT Madras and other leading academic institutions",
-   "Employee well-being programme with regular medical visits and healthcare provider partnerships",
-   "Amalgamation of Haryana Ispat Private Limited approved by NCLT order dated March 27, 2025, effective from appointed date April 1, 2024",
-   "Sterling Gtake E-Mobility Limited rebranded as Sterling E-Mobility Solutions Limited w.e.f. October 14, 2025",
-   "ESOP Plan 2023: 9,00,605 options approved, 1,60,108 equity shares allotted to Mr. Jaideep Wadhwa during year",
-   "Total installed solar capacity: 3,115 KWP, clean electricity generated: 8,039 units daily",
-   "Zero Liquid Discharge systems across all manufacturing facilities",
-   "Dual-fuel projects at Prithla and DLF facilities reducing diesel dependence",
-   "Rainwater harvesting systems implemented",
-   "Polyethylene and plastic usage reduced through material substitution",
-   "Paper-light operations through digitisation",
-   "Inter-plant material movement reduced by developing capabilities within individual facilities",
-   "CSR focus on healthcare, education, sports, rehabilitation and livelihood opportunities",
-   "Board composition: 10 Directors (5 Independent, 2 Non-Executive, 1 Managing Director, 2 Whole-Time Directors)",
-   "5 Board meetings held during FY 2025-26",
-   "Shares listed on NSE and BSE, 99.83% in dematerialized form",
-   "Authorized Share Capital: Rs 11 crore, Paid-Up Share Capital: Rs 7.27 crore",
-   "Credit rating: ICRA reaffirmed long-term rating at [ICRA] AA- (Stable) and revised outlook to Stable from Positive; short-term rating reaffirmed at [ICRA] A1+",
-   "Internal financial controls over financial reporting assessed as adequate and operating effectively as of March 31, 2026",
-   "No instances of fraud reported by Statutory Auditors, Secretarial Auditor, or Cost Auditors during the year",
-   "Sexual harassment complaints: Nil received, Nil disposed, Nil pending >90 days",
-   "Company is in full compliance with Maternity Benefit Act, 1961",
-   "No proceedings under Insolvency and Bankruptcy Code, 2016",
-   "Business Responsibility and Sustainability Report (BRSR) for FY 2025-26 included in Annual Report",
-   "Annual Return (MGT-7) available on company website",
-   "Cost records maintained as per Section 148 of Companies Act, 2013",
-   "Vigil Mechanism/Whistle Blower Policy adopted",
-   "Corporate Social Responsibility Policy implemented with initiatives detailed in Annexure-V",
-   "Risk Management Committee constituted with comprehensive Risk Management Policy",
-   "Quality Management System certifications across manufacturing facilities",
-   "CSR obligation of Rs 112.00 Lacs for FY 2025-26, fully spent (Rs 110.80 Lacs on projects, Rs 1.20 Lacs administrative overheads)",
+   "Standalone Total Income: \u20b9725.9 Cr (11.4% growth); EBITDA: \u20b9110.96 Cr (17.1% growth, 15.5% margin); PAT: \u20b964.2 Cr",
+   "Consolidated Total Income: \u20b9840 Cr; EBITDA: \u20b988 Cr; PAT: \u20b929 Cr; Net Worth: \u20b9526 Cr; Debt/Equity: 0.25x; Current Ratio: 1.97x",
+   "47+ years legacy in fastener manufacturing; 4 manufacturing plants (Group level); 18 warehouses; 100+ distributor network",
+   "Strategic alliances: Jiangsu Gtake (MCU mass production), Landworld (DC-DC, PDU, OBC mass production), Advanced Electric Machines (magnet-free motors), Nanjing Haohang (ARAS for 2W), MINIEYE (ADAS and Driver Monitoring), GLVAC YT (HVDC contactors/relays)",
+   "Quality framework: 100% optical sorting on critical sizes, poka yoke in every process, central quality team audits, DOJO centre training",
+   "Manufacturing investments in FY26: Gantry in machining, automatic CNC centres, smart heat treatment, IoT-enabled forging, digitised maintenance",
+   "Talent acquisition: Internal mobility first, external hiring via RPO partner, campus partnerships with IIT Madras and other leading institutions",
+   "Learning & development: Enterprise Skills and Functional Skills; diversity and inclusion focus; employee well-being programme with medical visits and healthcare partnerships",
+   "Scheme of amalgamation of Haryana Ispat Private Limited (wholly owned subsidiary) with the Company approved by NCLT vide order dated 27th March 2025 (effective from appointed date of 1st April 2024), given effect during the year with order filed with ROC on 23rd April 2025",
+   "Sterling Gtake E-Mobility Limited re-branded as Sterling E-Mobility Solutions Limited with effect from 14th October 2025",
+   "STL-Employee Stock Option Plan-2023: 9,00,605 ESOP options approved; 1,60,108 equity shares allotted to Mr. Jaideep Wadhwa pursuant to exercise of second tranche of ESOPs; shares listed on NSE and BSE effective from 12th March 2026",
+   "Total installed solar capacity increased to 3,115 KW with commissioning of 983 KW rooftop solar at DLF facility",
+   "Zero Liquid Discharge systems operate across all manufacturing facilities",
+   "Dual-fuel projects implemented at Prithla and DLF facilities enabling diesel generators to operate with alternative fuel blends",
+   "8,039 units clean electricity generated daily",
+   "Renewable energy share: 3.74% in FY 2026 (3.92% in FY 2025)",
+   "Board met five (5) times during FY 2025-26",
+   "CSR focus areas: Healthcare, Education, Rehabilitation and Livelihood Opportunities, Sports",
+   "Governance policies publicly accessible through QR code on company website",
+   "ICRA Limited reaffirmed long-term rating at [ICRA] AA- (Stable) and revised outlook to Stable from Positive, while reaffirming short-term rating at [ICRA] A1+",
+   "Secretarial Auditor noted NSE and BSE imposed penalty of \u20b925,960/- each inclusive of GST for non-compliance with Regulation 13(3) of SEBI (LODR) Regulations, 2015",
+   "NSE and BSE levied penalty of \u20b921,240/- each inclusive of GST for period 1st April 2025 to 30th June 2025, and \u20b943,660/- each inclusive of GST for period 1st July 2025 to 6th August 2025 for non-compliance with Regulation 6(1) of SEBI (LODR) Regulations, 2015",
+   "Designated person contravened insider trading regulations; Audit Committee ordered disgorgement of profit of \u20b950,867 to SEBI's Investor Protection and Education Fund (IPEF)",
+   "Company has constituted Internal Complaints Committee (ICC) under Sexual Harassment of Women at Workplace Act, 2013; zero complaints received during the year",
+   "Company maintains cost records as specified by Central Government under Section 148 of Companies Act, 2013",
+   "Annual Secretarial Compliance Report for FY 2025-26 obtained from Mr. Santosh Kumar Pradhan and filed with Stock Exchanges within prescribed timeline",
+   "Third Business Responsibility and Sustainability Report (BRSR) for FY 2025-26 presented",
+   "During FY 2025-26, Company transferred \u20b91.93 Lacs of unclaimed/unpaid dividend and 5,940 underlying shares to IEPF",
+   "CSR obligation of Rs 112 Lacs for FY 2025-26, fully spent (Rs 110.80 Lacs on projects, Rs 1.20 Lacs administrative overheads)",
    "Foreign exchange earnings: Rs 955.78 Lacs; Foreign exchange outgo: Rs 1,444.83 Lacs",
-   "Technology absorption efforts: Torque Runner for Camber cam stud assembly, CNC SPM, 4 High speed forging machines, heat treatment furnace upgrades",
-   "Energy conservation: Compressor heat recovery system at Prithla Plant, 983kwp rooftop solar plant planned for three NCR plants",
-   "Subsidiary name changed from Sterling Gtake E-Mobility Limited to Sterling E-Mobility Solutions Limited effective 2nd September 2025",
+   "Technology absorption efforts: Torque Runner for Camber cam stud assembly, CNC SPM, 4 high-speed forging machines, heat treatment furnace upgrades",
+   "Energy conservation: Compressor heat recovery system at Prithla Plant, rooftop solar investment of Rs 315.89 Lacs",
+   "Subsidiary name changed from Sterling Gtake E-Mobility Limited to Sterling E-Mobility Solutions Limited (Special Resolution 2nd September 2025)",
    "Remuneration ratios: Chairman & WTD 64.46x, MD 63.23x, WTD 17.64x median employee remuneration",
-   "Median employee remuneration increase: 7.73%; Average employee salary increase: 8.42%",
-   "During FY 2025-26, the Board met 5 times on 13th May 2025, 7th August 2025, 11th November 2025, 3rd February 2026 and 23rd March 2026",
-   "The Board accepted all recommendations of the Committees of the Board, which were statutory in nature and required to be recommended by the Committee and approved by the Board",
-   "A separate meeting of Independent Directors was convened on 30th January 2026, without the presence of non-independent directors or members of management",
-   "The Investment Committee was dissolved w.e.f 3rd February, 2026",
-   "During the Financial Year 2025-26, no meeting of the Investment Committee was held",
-   "The Share Transfer Committee met 2 times during FY 2025-26",
+   "Median employee remuneration increase: 7.73%; Average non-managerial increase: 8.42%",
+   "The Board accepted all recommendations of the Committees of the Board, which were statutory in nature and required to be recommended by the Committee and approved by the Board. Hence, the Company is in compliance of condition of clause 10(j) of Schedule V of the SEBI Listing Regulations.",
+   "The Company convenes a minimum of four Board and Audit Committee meetings in each financial year, with a gap not exceeding 120 days between any two consecutive meetings.",
+   "The secretarial and the operating practices of the Company are in line with the Secretarial Standards issued by The Institute of Company Secretaries of India (ICSI) and approved by the Central Government under Section 118(10) of the Companies Act, 2013.",
+   "During the FY 2025-26 the Company has eight Board Committees out of which 1 was dissolved.",
+   "The Investment Committee was dissolved w.e.f 3rd February, 2026.",
+   "The Nomination and Remuneration Committee is also designated as 'Compensation Committee' pursuant to Regulation 5 of SEBI (Share Based Employee Benefits and Sweat Equity) Regulations, 2021 for administrating and overseeing the STL-Employee Stock Option Plan-2023.",
+   "During the year under review, the Company has further allotted 1,60,108 equity shares to Mr. Jaideep Wadhwa, Non-Executive Non-Independent Director of the Company, pursuant to the exercise of ESOPs out of 6,40,431 options granted to him in the capacity of Managing Director of Sterling E- Mobility Solutions Limited (Formerly known as Sterling Gtake E-Mobility Limited), a Wholly owned Subsidiary, in terms of the STL Employee Stock Option Plan, 2023 and vesting schedule thereof.",
+   "The service contract of Executive Directors are for a period of five years in accordance with the provisions of the Companies Act, 2013.",
+   "The services of the Executive Director may be terminated by either party, by providing three months' prior notice to the other party, as per the policy of the Company. There is no separate provision for payment of severance fees upon such termination.",
+   "The existing sitting fees of Non-Executive Independent Directors is \u20b9 50,000/- per meeting of the Board of Directors as well as Committees.",
+   "None of the Non-Executive Directors received any performance-linked incentives.",
+   "The Company did not advance any loans to any Executive or Non-Executive Directors during the Financial Year 2025\u201326.",
+   "The Company has in place a Directors' and Officers' Liability Insurance Policy.",
    "Number of shareholder's complaints received during the financial year 2025-26: 0",
-   "Number of shareholder's complaints disposed off: 0",
+   "Number of shareholder's complaints disposed off to the satisfaction of shareholders: 0",
    "Number of pending shareholders' complaints: 0",
-   "As on 31st March 2026 no request for transfer/transmission was pending for approval",
-   "The Company has in place a Directors' and Officers' Liability Insurance Policy",
-   "The Company has allotted 1,60,108 equity shares to Mr. Jaideep Wadhwa, Non-Executive Non-Independent Director, pursuant to the exercise of ESOPs out of 6,40,431 options granted to him in the capacity of Managing Director of Sterling E- Mobility Solutions Limited, a Wholly owned Subsidiary, in terms of the STL Employee Stock Option Plan, 2023",
-   "None of the Non-Executive Directors received any performance-linked incentives during FY 2025-26",
-   "The Company did not advance any loans to any Executive or Non-Executive Directors during FY 2025-26",
-   "The secretarial and operating practices of the Company are in line with the Secretarial Standards issued by ICSI"
+   "Further, as on 31st March 2026 no request for transfer/transmission was pending for approval.",
+   "The Company has not issued any GDRs / ADRs / Warrants or any convertible instruments in the past and hence as on 31st March, 2026, the Company does not have any outstanding GDRs / ADRs / Warrants or any convertible instruments.",
+   "The Company doesn't hold any shares in unclaimed suspense Account.",
+   "ICRA Limited, reaffirmed the Company's long-term rating at [ICRA]AA- (Stable) and revised the outlook to Stable from Positive, while reaffirming the short-term rating at [ICRA]A1+.",
+   "The Company has duly complied with all the mandatory provisions of SEBI Listing Regulations as amended from time to time.",
+   "Mr. Ashish Gera has signed the Statutory audit report for FY 2025-26 on behalf of M/s Walker Chandiok & Co., LLP and there is no Audit Qualification by the Statutory Auditors.",
+   "The Internal Auditors make quarterly presentations to the Audit Committee on their reports.",
+   "The Board has accepted all the recommendations of the Committees of the Board during the financial year 2025-26.",
+   "There was no Company Secretary cum Compliance Officer in the Company for the period from 14th March, 2025 to 6th August, 2025."
   ],
   "related_party": [
    {
@@ -1483,14 +1423,169 @@
     "amount_cr": null
    },
    {
-    "party": "Sterling E-Mobility Solutions Limited (SEM)",
+    "party": "",
+    "nature": "All related party transactions that were entered into during the Financial Year 2025-26 were on arm's length basis and in the ordinary course of business",
+    "amount_cr": null
+   },
+   {
+    "party": "Sterling E-Mobility Solutions Limited",
     "nature": "Cross charge of shared services recoverable",
     "amount_cr": null
    },
    {
-    "party": "Sterling Overseas Pte. Limited (SOPL)",
-    "nature": "Receivable from subsidiary",
+    "party": "Sterling Overseas Pte. Limited",
+    "nature": "Receivable",
     "amount_cr": null
+   },
+   {
+    "party": "Sterling E-Mobility Solutions Limited",
+    "nature": "Investment made",
+    "amount_cr": 58.193
+   },
+   {
+    "party": "Sterling Tech Mobility Limited",
+    "nature": "Investment made",
+    "amount_cr": 310.0
+   },
+   {
+    "party": "Sterling Overseas Pte. Ltd.",
+    "nature": "Investment made",
+    "amount_cr": 6.153
+   },
+   {
+    "party": "Sterling E-Mobility Solutions Limited",
+    "nature": "Sale of goods",
+    "amount_cr": 0.963
+   },
+   {
+    "party": "Sterling E-Mobility Solutions Limited",
+    "nature": "Management services",
+    "amount_cr": 5.616
+   },
+   {
+    "party": "Sterling Tech Mobility Limited",
+    "nature": "Sale of asset",
+    "amount_cr": 0.085
+   },
+   {
+    "party": "Sterling Automobiles Private Limited",
+    "nature": "Repairs and maintenance",
+    "amount_cr": 0.218
+   },
+   {
+    "party": "Sterling Automobiles Private Limited",
+    "nature": "Insurance/warranty",
+    "amount_cr": 0.165
+   },
+   {
+    "party": "Sterling Technologies Private Limited",
+    "nature": "Rent paid",
+    "amount_cr": 4.446
+   },
+   {
+    "party": "Manohar Lal Aggarwal Foundation",
+    "nature": "Corporate social responsibility expenses",
+    "amount_cr": 11.189
+   },
+   {
+    "party": "Swarup & Company",
+    "nature": "Legal charges paid",
+    "amount_cr": 0.041
+   },
+   {
+    "party": "Mr. Anil Aggarwal",
+    "nature": "Remuneration paid to directors",
+    "amount_cr": 29.579
+   },
+   {
+    "party": "Mr. Atul Aggarwal",
+    "nature": "Remuneration paid to directors",
+    "amount_cr": 28.856
+   },
+   {
+    "party": "Mr. Akhill Aggarwal",
+    "nature": "Remuneration paid to directors",
+    "amount_cr": 10.368
+   },
+   {
+    "party": "KMP other than directors",
+    "nature": "Remuneration paid",
+    "amount_cr": 11.668
+   },
+   {
+    "party": "Mr. Anil Aggarwal",
+    "nature": "Commission paid to directors",
+    "amount_cr": 8.3
+   },
+   {
+    "party": "Mr. Atul Aggarwal",
+    "nature": "Commission paid to directors",
+    "amount_cr": 8.3
+   },
+   {
+    "party": "Mr. Anil Aggarwal",
+    "nature": "Dividend paid",
+    "amount_cr": 15.276
+   },
+   {
+    "party": "Mr. Atul Aggarwal",
+    "nature": "Dividend paid",
+    "amount_cr": 23.749
+   },
+   {
+    "party": "Mrs. Promila Aggarwal",
+    "nature": "Dividend paid",
+    "amount_cr": 1.888
+   },
+   {
+    "party": "Mr. Akhill Aggarwal",
+    "nature": "Dividend paid",
+    "amount_cr": 6.652
+   },
+   {
+    "party": "Mr. Anish Agarwal",
+    "nature": "Dividend paid",
+    "amount_cr": 6.755
+   },
+   {
+    "party": "Ms. Ayesha Aggarwal",
+    "nature": "Dividend paid",
+    "amount_cr": 4.363
+   },
+   {
+    "party": "Mrs. Sarvat Amin",
+    "nature": "Dividend paid",
+    "amount_cr": 0.135
+   },
+   {
+    "party": "Mr. Jaideep Wadhwa",
+    "nature": "Dividend paid",
+    "amount_cr": 0.379
+   },
+   {
+    "party": "Mr. Shailendra Swarup",
+    "nature": "Director sitting fees",
+    "amount_cr": 0.85
+   },
+   {
+    "party": "Mr. Rakesh Batra",
+    "nature": "Director sitting fees",
+    "amount_cr": 0.9
+   },
+   {
+    "party": "Ms. Rashmi Urdhwareshe",
+    "nature": "Director sitting fees",
+    "amount_cr": 0.55
+   },
+   {
+    "party": "Mr. Sanjiv Garg",
+    "nature": "Director sitting fees",
+    "amount_cr": 0.15
+   },
+   {
+    "party": "Mr. Vijay Madhav Paradkar",
+    "nature": "Director sitting fees",
+    "amount_cr": 0.7
    },
    {
     "party": "Related party",
@@ -1654,67 +1749,61 @@
    }
   ],
   "litigation": [
-   "NSE and BSE imposed a penalty of \u20b925,960/- each inclusive of GST for non-compliance with Regulation 13(3) of SEBI (LODR) Regulations, 2015",
-   "NSE and BSE levied a penalty of \u20b921,240/- each inclusive of GST for period 1st April 2025 to 30th June 2025, and \u20b943,660/- each inclusive of GST for period 1st July 2025 to 6th August 2025 for non-compliance with Regulation 6(1) of SEBI (LODR) Regulations, 2015",
-   "Secretarial Auditor noted designated person contra trade violation; profit of \u20b950,867 disgorged and remitted to SEBI's Investor Protection and Education Fund (IPEF)",
-   "Penalty imposed by NSE and BSE for non-compliance with Regulation 13(3) of SEBI (LODR) Regulations, 2015",
-   "Penalty imposed by NSE and BSE for non-compliance with Regulation 6(2) of SEBI (LODR) Regulations, 2015",
-   "Contra trade violation of SEBI (Prohibition of Insider Trading) Regulations, 2015",
+   "The Company has neither filed an application during the year under review nor are any proceedings pending under the Insolvency and Bankruptcy Code, 2016 as on 31st March, 2026.",
    "National Stock Exchange of India (NSE) and Bombay Stock Exchange (BSE) both levied a penalty of Rs 25,960/- for reporting non-applicability of Section 13(3) of the SEBI (LODR) Regulations, 2015 for the quarter ended 30th June 2025",
    "NSE and BSE levied Rs 21,240/- each for non-appointment of Company Secretary & Compliance Officer from 13th June 2025 to 30th June 2025 during the quarter ended 30th June, 2025",
    "NSE and BSE levied Rs 43,660/- each for non-appointment of Company Secretary & Compliance Officer from 1st July 2025 to 6th August 2025 during the quarter ended 30th September, 2025",
-   "Central Excise duty and penalty Rs 106.04 lakh pending before CESTAT Chandigarh (April 2014 to June 2017)",
-   "Income Tax demand Rs 0.62 lakh for AY 2013-14 pending before CIT(Appeals)",
-   "Income Tax demand Rs 2.94 lakh for AY 2016-17 pending before CIT(Appeals)",
-   "Income Tax demand Rs 51.78 lakh for AY 2018-19 pending before CIT(Appeals)",
-   "Income Tax demand Rs 142.58 lakh for AY 2020-21 pending before CIT(Appeals)",
-   "GST Interest and Penalty Rs 2.10 lakh for April 2018 to March 2024 pending before Commissioner of GST (Appeals)",
+   "Central Excise - Excise duty and penalty (Rs 106.04 lakh) pending before CESTAT, Chandigarh for period April 2014 to June 2017.",
+   "Income Tax demands for AY 2013-14 (Rs 0.62 lakh), AY 2016-17 (Rs 2.94 lakh), AY 2018-19 (Rs 51.78 lakh), AY 2020-21 (Rs 142.58 lakh) pending before Commissioner of Income-Tax (Appeals).",
+   "GST - Interest and Penalty under Central GST Act, 2017 (Rs 2.10 lakh) pending before Commissioner of GST (Appeals) for period April 2018 to March 2024.",
+   "Service tax demand amounting to Rs 106.04 lakh for the period April 2014 to June 2017 was due to disallowance of the Cenvat credit on outward transportation of final product to the buyer's premises. Representation against the aforementioned demand were filed before the Joint Commissioner of Central Tax, Faridabad, Haryana. On 4 June 2021, the Company had received an unfavourable order from the Joint Commissioner. On 2 August 2021, the Company had filed an appeal against the aforesaid order with the Commissioner Appeals, however, the Company had received an unfavorable order from the Commissioner Appeals vide order dated 25 February 2022. The Company had filed an appeal, on 26 May 2022, against the said demand/order with Customs Excise and Service Tax Appellate Tribunal ('CESTAT'), Chandigarh and remains confident of getting a relief against the said order.",
+   "Interest amounting to H 91.58 lakh (31 March 2025 - H 82.65 lakh) on the demands raised by excise authorities has been calculated by the Company based on the demand cum show-cause notices pending adjudication.",
+   "An Order-in-Original (OIO No. 129JC/DDN/2025 dated 29 December 2025) has been received from the Office of the Central GST Commissionerate, Dehradun, wherein demand of interest amounting to \u20b91.60 lakh and penalty of \u20b90.50 lakh relating to supplementary invoices has been confirmed. The Company has filed an appeal on 13 March 2026 before the appropriate appellate authority. The Company has been advised by its legal counsel that its position is likely to be upheld in the litigation process and accordingly no provision has been created in the financial statement.",
+   "Appeals filed before Commissioner of Income tax (CIT) for demands under Income Tax Act 1961 in AY 2013-14, 2016-17, 2018-19 and 2020-21. The appeals has yet not been disposed off by CIT and the company expects a favorable chance of getting the relief against these orders.",
    "The Company does not have any Benami property, where any proceeding has been initiated or pending against the Company for holding any Benami property under the Benami Transactions (Prohibition) Act, 1988 (45 of 1988) and the rules made thereunder.",
    "The Company has not been declared willful defaulter by any bank or financial institutions or other lenders.",
    "The Company does not have any transactions with companies struck off under section 248 of the Companies Act, 2013 or section 560 of the Companies Act, 1956.",
    "The Company does not have any charges or satisfaction which is yet to be registered with Registrar of Companies ('ROC') beyond the statutory period.",
-   "Dispute with one of the customers of the Subsidiary Company involving receivables amounting to \u20b9 1,519.50 lakhs; legal steps taken to recover dues",
-   "Sterling E-Mobility Solutions Limited filed a legal case for recovery of INR 3,001.36 lakhs from a customer due to delay in collection; amount classified as disputed in financial statements",
-   "Service tax demand of Rs 106.04 lakh for April 2014 to June 2017 due to disallowance of Cenvat Credit on outward transportation; appeal filed with CESTAT Chandigarh on 26 May 2022",
-   "Interest of Rs 91.58 lakh on excise demands pending adjudication",
-   "GST Order-in-Original (OIO No. 129JC/DDN/2025 dated 29 December 2025) confirming interest of Rs 1.60 lakh and penalty of Rs 0.50 lakh; appeal filed on 13 March 2026",
-   "Income tax appeals pending before CIT for AY 2013-14, 2016-17, 2018-19, 2020-21",
+   "One of the subsidiary companies had a significant amount receivable from one of the customers amounting to \u20b9 1,519.50 lakhs. Due to delay in collection from such customer and evaluation of customer's ability, the subsidiary company has created a specific provision for such customer due to uncertainty in timing and expected credit risk of such receivables as per Ind AS 109, Financial Instruments. Further, the management of subsidiary company has also taken legal steps to recover the said dues.",
+   "Sterling E-Mobility Solutions Limited filed a legal case for recovery of INR 3,001.36 lakhs receivable from a customer due to delay in collection",
+   "Service tax demand of Rs 106.04 lakh for period April 2014 to June 2017 due to disallowance of Cenvat Credit on outward transportation; appeal filed with CESTAT Chandigarh on 26 May 2022",
+   "Interest of Rs 91.58 lakh on excise demands calculated by Group based on demand cum show-cause notices pending adjudication",
+   "GST Order-in-Original (OIO No. 129JC/DDN/2025 dated 29 December 2025) confirming demand of interest Rs 1.60 lakh and penalty Rs 0.50 lakh relating to supplementary invoices; appeal filed on 13 March 2026",
+   "Income tax appeals filed before CIT for AY 2013-14, 2016-17, 2018-19 and 2020-21; appeals not yet disposed off",
    "No Benami property proceedings initiated or pending",
    "Not declared willful defaulter by any bank or financial institution",
    "No transactions with companies struck off under Companies Act",
    "Complied with number of layers prescribed under Companies Act",
-   "No undisclosed income surrendered in tax assessments",
-   "No crypto currency trading or investment",
-   "No charges pending registration with ROC beyond statutory period"
+   "No funds advanced/loaned/invested to intermediaries for ultimate beneficiaries",
+   "No funds received from funding parties for ultimate beneficiaries",
+   "No unrecorded transactions surrendered as income in tax assessments",
+   "No trading or investment in crypto currency or virtual currency",
+   "No charges or satisfaction pending registration with ROC beyond statutory period"
   ],
   "contingent_liabilities": [
    {
-    "nature": "Central Excise duty and penalty",
+    "nature": "Central Excise - Excise duty and penalty",
     "amount_cr": 1.0604
    },
    {
-    "nature": "Income Tax demand AY 2013-14",
+    "nature": "Income Tax - Demand under Income-tax Act, 1961 (AY 2013-14)",
     "amount_cr": 0.0062
    },
    {
-    "nature": "Income Tax demand AY 2016-17",
+    "nature": "Income Tax - Demand under Income-tax Act, 1961 (AY 2016-17)",
     "amount_cr": 0.0294
    },
    {
-    "nature": "Income Tax demand AY 2018-19",
+    "nature": "Income Tax - Demand under Income-tax Act, 1961 (AY 2018-19)",
     "amount_cr": 0.5178
    },
    {
-    "nature": "Income Tax demand AY 2020-21",
+    "nature": "Income Tax - Demand under Income-tax Act, 1961 (AY 2020-21)",
     "amount_cr": 1.4258
    },
    {
-    "nature": "GST Interest and Penalty",
+    "nature": "GST Act, 2017 - Interest and Penalty under Central GST Act, 2017",
     "amount_cr": 0.021
-   },
-   {
-    "nature": "Corporate guarantee on behalf of subsidiary company (Sterling E-Mobility Limited) for short term borrowings and term loans",
-    "amount_cr": 111.33
    },
    {
     "nature": "Disputed liability - Central Excise Act",
@@ -1727,6 +1816,34 @@
    {
     "nature": "Disputed liability - GST Act",
     "amount_cr": 0.021
+   },
+   {
+    "nature": "Demand under Income-tax Act, 1961 - Assessment year: 2013-14",
+    "amount_cr": 0.0062
+   },
+   {
+    "nature": "Demand under Income-tax Act, 1961 - Assessment year: 2016-17",
+    "amount_cr": 0.0294
+   },
+   {
+    "nature": "Demand under Income-tax Act, 1961 - Assessment year: 2018-19",
+    "amount_cr": 0.5178
+   },
+   {
+    "nature": "Demand under Income-tax Act, 1961 - Assessment year: 2020-21",
+    "amount_cr": 1.4258
+   },
+   {
+    "nature": "Corporate guarantee given on behalf of a subsidiary company",
+    "amount_cr": 111.33
+   },
+   {
+    "nature": "Corporate guarantee on behalf of subsidiary company - Sterling E-Mobility Solutions Limited",
+    "amount_cr": 1113.3
+   },
+   {
+    "nature": "Corporate guarantee on behalf of subsidiary company (Sterling E-Mobility Limited) for short term borrowings and term loans",
+    "amount_cr": 111.33
    },
    {
     "nature": "Demand under Income-tax Act, 1961 - AY 2013-14",

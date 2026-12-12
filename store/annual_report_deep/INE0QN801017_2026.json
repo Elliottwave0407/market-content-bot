@@ -6,7 +6,8 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 874680,
  "chunks": 22,
- "chunks_ok": 19,
+ "chunks_ok": 20,
+ "reread": 1,
  "facts": {
   "business": {
    "description": "Krystal Integrated Services Limited is one of India's leading integrated services organisations, operating the environments in which India travels, works, learns, heals and lives. The company brings together people, technology, equipment, and materials to create safer, more reliable, and more enabling environments across 4,068 locations in 20 states and 4 Union Territories.",
@@ -24,7 +25,7 @@
     {
      "name": "Private Security and Manned Guarding",
      "share_of_revenue_pct": 9.07,
-     "note": "Covers access control, surveillance, patrolling, security audits, event security, traffic management, and emergency response across industrial, institutional, logistics, and government premises. Revenue share for FY 2025-26."
+     "note": "Covers access control, surveillance, patrolling, security audits, event security, traffic management, and emergency response across industrial, institutional, logistics and government premises. Revenue share for FY 2025-26."
     },
     {
      "name": "Solid and Liquid Waste Management",
@@ -34,7 +35,7 @@
     {
      "name": "Technical Facility Management",
      "share_of_revenue_pct": 3.88,
-     "note": "Includes MEP operation and maintenance, HVAC maintenance, DG set maintenance, building automation, fire/smoke detection, access control, lighting control, smart lighting, IoT-enabled city infrastructure, power substation operation and maintenance. Revenue share for FY 2025-26."
+     "note": "Includes MEP systems O&M, building automation, HVAC maintenance, smart lighting, IoT-enabled city infrastructure, DG set maintenance, and power substation O&M. Revenue share for FY 2025-26."
     },
     {
      "name": "Catering Services",
@@ -47,6 +48,11 @@
      "note": "Entered in April 2026; secured first order from Directorate of Medical Education and Research. No revenue contribution in FY 2025-26."
     },
     {
+     "name": "Task Master (B2C)",
+     "share_of_revenue_pct": 0.0,
+     "note": "Wholly owned subsidiary offering deep cleaning and home maintenance services via digital platform. No revenue share disclosed for FY 2025-26."
+    },
+    {
      "name": "Food and Beverages",
      "share_of_revenue_pct": null,
      "note": "73 customers served, 229 locations serviced"
@@ -55,11 +61,6 @@
      "name": "Renewable Energy Solutions",
      "share_of_revenue_pct": null,
      "note": "Includes smart lighting, IoT-enabled urban infrastructure, power substation O&M, solar EPC"
-    },
-    {
-     "name": "Integrated Facility Management (IFM) services",
-     "share_of_revenue_pct": null,
-     "note": "Includes housekeeping, sanitation, landscaping, MEP maintenance, waste management, staffing and payroll management, private security and manned guarding, event management, corporate food and beverage services"
     },
     {
      "name": "Hard/Technical Services",
@@ -99,7 +100,12 @@
     {
      "name": "Manpower services",
      "share_of_revenue_pct": null,
-     "note": "Comprises facility management service, security service and other manpower based solutions"
+     "note": "comprises of facility management service, security service and other manpower based solutions"
+    },
+    {
+     "name": "Information Technology Enabled Services",
+     "share_of_revenue_pct": null,
+     "note": ""
     },
     {
      "name": "Manpower and related service",
@@ -110,11 +116,6 @@
      "name": "Catering service",
      "share_of_revenue_pct": null,
      "note": "Revenue from operations: Rs 1,600.81 Million (FY2026), Rs 739.09 Million (FY2025)"
-    },
-    {
-     "name": "Information Technology Enabled Services",
-     "share_of_revenue_pct": null,
-     "note": "Revenue from operations: Rs 129.10 Million (FY2026), Rs 723.26 Million (FY2025)"
     },
     {
      "name": "Facility management services",
@@ -165,11 +166,6 @@
      "name": "CETP Services",
      "share_of_revenue_pct": 1.0,
      "note": "Revenue of Rs 114.60 million in FY2026"
-    },
-    {
-     "name": "IT enabled services",
-     "share_of_revenue_pct": null,
-     "note": "Started business in this segment involving high value material purchases with very low/no inventory holding"
     }
    ],
    "customers": [
@@ -178,15 +174,14 @@
     "Airports",
     "Metro rail",
     "Manufacturing units",
-    "Corporate offices",
+    "Offices and commercial estates",
     "Industrial sites",
-    "Logistics and quick commerce",
+    "Logistics and warehousing",
+    "Quick commerce",
     "Government institutions",
     "Municipal corporations",
     "Industrial clusters",
-    "R&D centres",
-    "Retail",
-    "Institutional and government customers for Solar EPC",
+    "Individual households (B2C)",
     "Delhi municipal schools (100+)",
     "Government medical hospitals across Tamil Nadu",
     "Hostels and residential schools across Maharashtra",
@@ -202,37 +197,34 @@
     "leading Indian conglomerates",
     "government contracts",
     "corporate and private sector clients",
-    "Vasai\u2013Virar City Municipal Corporation (VVCMC)",
-    "Directorate of Medical Education & Research (DMER), Maharashtra",
-    "Commercial & Corporate Offices",
     "Healthcare",
-    "Manufacturing & Industrial",
-    "Government & Public Administration (including defence)",
+    "Commercial and Corporate Offices",
     "Education",
+    "Manufacturing and Industrial",
+    "Government and Public Administration (including defence)",
+    "Retail and Hospitality (including retail, hospitality, and guesthouses)",
     "Transport Infrastructure (including railways and metros, airports, and seaports)",
-    "Retail & Hospitality (including retail, hospitality, and guesthouses)",
     "Others (including supply chain management, and energy and power systems)",
     "government and private sector organisations",
-    "large corporates",
-    "healthcare institutions",
-    "educational establishments",
-    "government agencies",
     "commercial real estate",
     "manufacturing",
     "hospitality",
+    "entertainment",
     "BFSI",
     "IT and ITeS",
     "private airports",
     "warehouses",
     "metro stations",
+    "commercial establishments",
     "retail spaces",
     "government companies",
+    "national and multi national companies",
     "national and multi-national companies"
    ],
    "geographies": [
     {
-     "name": "India (20 States and 4 Union Territories)",
-     "share_pct": 100
+     "name": "India",
+     "share_pct": 100.0
     },
     {
      "name": "India (Pan-India operations)",
@@ -243,11 +235,7 @@
      "share_pct": null
     },
     {
-     "name": "Northern India (Uttarakhand, Himachal Pradesh)",
-     "share_pct": null
-    },
-    {
-     "name": "Odisha",
+     "name": "Northern industrial corridors (Uttarakhand, Himachal Pradesh, Odisha)",
      "share_pct": null
     },
     {
@@ -269,37 +257,28 @@
      "capacity": "centralised kitchen facility"
     }
    ],
-   "competitors_named": [
-    "Global facility management players",
-    "Citelum S.A.S., France (part of EDF Group) - prior to acquisition"
-   ],
    "value_chain_position": "service",
    "end_markets": [
     "Healthcare",
     "Education",
-    "Aviation (Airports)",
-    "Metro Rail",
+    "Aviation",
+    "Metro rail",
     "Manufacturing",
-    "Logistics and Warehousing",
-    "Commercial Real Estate",
-    "Government Institutions",
-    "Municipal Services",
-    "Urban Infrastructure",
-    "Power Distribution",
-    "Residential (B2C via Task Master)",
-    "Government and municipal",
-    "Healthcare (hospitals)",
-    "Education (schools, hostels)",
-    "Manufacturing and industrial",
+    "Commercial real estate",
+    "Government institutions",
+    "Municipal services",
+    "Industrial clusters",
+    "Urban infrastructure",
+    "Residential (B2C)",
+    "Government and public sector",
+    "Manufacturing and industrial sectors",
     "Multinationals entering India",
     "Indian conglomerates",
-    "Defence",
-    "Pharmaceuticals",
-    "Automotive and auto ancillaries",
-    "Warehousing",
+    "Healthcare (hospitals)",
+    "Education (schools, hostels)",
+    "Urban infrastructure and smart cities",
     "Power sector (electricity boards)",
-    "Urban infrastructure / smart cities",
-    "Renewable energy",
+    "Corporate and private sector",
     "public administration",
     "airports",
     "railways",
@@ -307,34 +286,29 @@
     "entertainment",
     "commercial spaces",
     "retail",
-    "urban infrastructure and smart city segment",
-    "Government hospitals and medical colleges in Maharashtra",
-    "Healthcare infrastructure",
-    "Manufacturing and industrial facilities",
-    "Government and public administration",
-    "Educational institutions",
-    "Transport infrastructure",
-    "Retail and hospitality",
-    "Energy and power systems",
+    "smart city",
+    "Integrated Facility Management",
+    "Healthcare Infrastructure",
+    "Government Infrastructure",
+    "Transport Infrastructure",
+    "Retail & Hospitality",
     "infrastructure",
+    "transportation",
+    "industrial",
     "government",
     "hospitality",
     "BFSI",
     "IT/ITeS",
-    "transportation (airports, metro)",
-    "industrial",
-    "residential"
+    "logistics",
+    "IT enabled services"
    ],
    "brands_or_certifications": [
-    "ISO 22000 (Food Safety Management) for catering",
-    "FSSAI compliance for catering",
-    "Central Bidding System (CBS) qualification for municipal solid waste management",
-    "Task Master (B2C brand)",
-    "Krystal Gourmet Private Limited (subsidiary brand)",
+    "ISO 22000 (Food Safety Management)",
+    "FSSAI compliance",
+    "Central Bidding System (CBS) qualification for waste management",
     "ISO 9001:2015 (Quality Management)",
     "ISO/IEC 27001:2022 (Information Security)",
     "ISO 45001:2018 (Occupational Health and Safety)",
-    "ISO 22000 (Food Safety Management)",
     "ISO 14001:2015 (Environmental Management)",
     "PSARA licences",
     "ISO certifications (implied by compliance references)"
@@ -353,55 +327,59 @@
     "period": "2026-27 to 2028-29"
    },
    {
-    "statement": "Targeting CBS qualification of 800 to 1,000 TPD for municipal solid waste management over the next 18 months.",
-    "period": "Next 18 months"
-   },
-   {
-    "statement": "Expect Technical Facility Management service line to see the greatest change in business mix over the next three years, scaling smart lighting and urban infrastructure through Citelum India platform, pursuing substation O&M opportunities with state electricity utilities, and increasing share of higher-skill, higher-value technical services.",
+    "statement": "Will scale smart lighting and urban infrastructure work through Citelum India platform, pursue substation O&M opportunities with state electricity utilities, and increase share of higher-skill, higher-value technical services.",
     "period": "Next three years"
    },
    {
-    "statement": "Intend to develop Solar EPC selectively, keeping it complementary to core business rather than a defining vertical, focusing on strengthening engineering-led O&M, technical services, waste and wastewater management, mechanisation and corporate business while building solar capabilities at a measured pace.",
+    "statement": "Targeting CBS qualification of 800 to 1,000 TPD in municipal solid waste management over the next 18 months.",
+    "period": "Next 18 months"
+   },
+   {
+    "statement": "Focus on shifting staffing mix towards skilled and technical roles, following manufacturing and warehousing customers into northern and eastern industrial corridors.",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "Intend to grow private security principally through cross-sell within existing customer base and by integrating surveillance and access-control systems with manned security services.",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "Will develop Solar EPC selectively, keeping it complementary to core business rather than a defining vertical.",
     "period": "Ongoing"
    },
    {
     "statement": "The Company is supported by a diversified, multi-year order book and a conservatively financed balance sheet, with substantial contract tenures providing visibility beyond a single financial year. Long-tenure engagements in wastewater and municipal waste, some exceeding 15 years, add a durable operations and maintenance base beneath the contract portfolio.",
-    "period": "beyond a single financial year"
+    "period": "Three-year period from 2026-27 to 2028-29"
    },
    {
-    "statement": "Consolidated Order Book of Rs 2,500 Crores+ for a Three-Year Period from 2026-27 to 2028-29",
-    "period": "2026-27 to 2028-29"
+    "statement": "Make cross-selling a formal commercial discipline rather than an opportunistic one, with wallet share tracked at account level. Deepen customer relationships to increase revenue per customer without a proportionate rise in cost to serve.",
+    "period": "Next phase"
    },
    {
-    "statement": "Pursue substation operations and maintenance with other state electricity utilities and scale smart lighting through the Citelum India platform",
-    "period": "future"
+    "statement": "Penetrate manufacturing, which remains substantially under-served, particularly defence, pharmaceuticals, automotive and auto ancillaries, and warehousing. Build depth in the northern and eastern industrial corridors, and in Uttarakhand, Himachal Pradesh and Odisha.",
+    "period": "Next phase"
    },
    {
-    "statement": "Extend municipal waste operations to further urban local bodies and grow the wastewater and Zero Liquid Discharge portfolio across industrial clusters",
-    "period": "future"
+    "statement": "Continue to be selective in the work we pursue, prioritising engagements that support the training, equipment and supervision needed to deliver quality outcomes, even where this means accepting a slower pace of top-line growth. Deepen corporate presence while building on strong public-sector credentials.",
+    "period": "Next phase"
    },
    {
-    "statement": "Scale solar capabilities",
-    "period": "future"
+    "statement": "Pursue substation operations and maintenance with other state electricity utilities and scale smart lighting through the Citelum India platform. Extend municipal waste operations to further urban local bodies and grow the wastewater and Zero Liquid Discharge portfolio across industrial clusters. Scale solar capabilities.",
+    "period": "Next phase"
    },
    {
-    "statement": "Extend mechanisation across more sites and build the customer case, given that adoption remains constrained by upfront cost",
-    "period": "future"
-   },
-   {
-    "statement": "Build a deeper pipeline of skilled and semi-skilled talent, particularly technicians and diploma holders for technical facility management and substation work",
-    "period": "future"
+    "statement": "Extend mechanisation across more sites and build the customer case, given that adoption remains constrained by upfront cost. Build a deeper pipeline of skilled and semi-skilled talent, particularly technicians and diploma holders for technical facility management and substation work.",
+    "period": "Next phase"
    },
    {
     "statement": "The acquisition is expected to strengthen the Company's presence in the urban infrastructure and smart city segment and expand its infrastructure services portfolio.",
     "period": "post-acquisition"
    },
    {
-    "statement": "The Company continues to leverage its compliance framework, operational capabilities, and scalable delivery model to provide integrated facility management solutions across large assignments.",
+    "statement": "These engagements are aligned with the Company's focus on expanding its presence in the municipal services segment.",
     "period": "ongoing"
    },
    {
-    "statement": "The Company further strengthened its positioning as a preferred integrated services provider to multinational corporations and leading Indian conglomerates.",
+    "statement": "These developments reflect the Company's continued focus on strengthening its integrated service offerings and expanding its service portfolios across domains having a promising future.",
     "period": "ongoing"
    },
    {
@@ -410,27 +388,31 @@
    },
    {
     "statement": "Resilient consumption, continued infrastructure development, policy reforms, and technology adoption are expected to sustain economic activity, though imported inflation, global trade uncertainty, and weather-related risks could exert supply-side pressures.",
-    "period": "2026-27"
+    "period": "Near- and medium-term"
    },
    {
-    "statement": "Deepening client relationships through integrated service offerings and cross-selling across facility management, security, staffing, payroll, technical services, and waste management.",
+    "statement": "Clients are increasingly looking for a single partner able to deliver bundled services, which gives Krystal room to grow its share of business with the customers it already has.",
     "period": "ongoing"
    },
    {
-    "statement": "Growing opportunity in large multi-location contracts from corporates, healthcare, education, and government agencies consolidating service requirements.",
+    "statement": "Large corporates, healthcare institutions, educational establishments and government agencies are increasingly consolidating service requirements across multiple locations under organised service providers able to deliver consistent execution, statutory compliance, and centralised governance.",
     "period": "ongoing"
    },
    {
-    "statement": "Expansion into higher-value service verticals including Technical Facility Management, Waste Management, Water and Wastewater Management, Airport Services, and Engineering Support Services.",
+    "statement": "Krystal continues to strengthen its presence in higher-value and specialised services, including Technical Facility Management, Waste Management, Water and Wastewater Management, Airport Services, and Engineering Support Services.",
     "period": "ongoing"
    },
    {
-    "statement": "Operational leverage through scale on centralised procurement, technology platforms, standardised operating procedures, and shared support functions.",
+    "statement": "As the business continues to expand, Krystal has room to build operating leverage on its centralised procurement, technology platforms, standardised operating procedures, and shared support functions across a larger client base.",
     "period": "ongoing"
    },
    {
     "statement": "The Company expects to pay Rs 20 Millions contributions to its defined benefit plans in 2026-27.",
     "period": "2026-27"
+   },
+   {
+    "statement": "The Indian Parliament has approved the Code on Social Security, 2020 which would impact the contributions by the Company towards Provident Fund and Gratuity. The effective date from which the changes are applicable is yet to be notified and the rules for quantifying the financial impact are yet to be framed. The Company is in the process of carrying out the evaluation and will give appropriate impact in the financial statements in the period in which the Code becomes effective and the related rules to determine the financial impact are published.",
+    "period": "Future period when Code becomes effective"
    }
   ],
   "orders_or_contracts": [
@@ -440,7 +422,7 @@
    },
    {
     "statement": "Won a Rs 168 Crore sanitation services contract for hospitals in Andhra Pradesh",
-    "value_cr": 168
+    "value_cr": 168.0
    },
    {
     "statement": "Appointed for facility management at the new terminals of Jay Prakash Narayan International Airport, Patna, and Vijayawada Airport, Andhra Pradesh",
@@ -452,11 +434,11 @@
    },
    {
     "statement": "Secured a Rs 157 Crore mandate from the Directorate of Education, Government of Delhi, covering sanitation and security manpower across more than 100 municipal schools",
-    "value_cr": 157
+    "value_cr": 157.0
    },
    {
     "statement": "Awarded a Rs 370 Crore project spanning hostels and residential schools across Maharashtra",
-    "value_cr": 370
+    "value_cr": 370.0
    },
    {
     "statement": "Deepened presence in logistics and quick commerce sector with high-volume staffing requirements",
@@ -475,12 +457,16 @@
     "value_cr": null
    },
    {
-    "statement": "Secured first Solar EPC order from Directorate of Medical Education and Research in April 2026",
+    "statement": "Completed acquisition of Citelum India Private Limited in May 2026, bringing smart city lighting contracts in Ahmedabad, Noida, and Chennai, and private lighting projects for Tata Projects and Mahindra townships",
+    "value_cr": null
+   },
+   {
+    "statement": "Entered Solar EPC segment in April 2026 and secured first order from Directorate of Medical Education and Research",
     "value_cr": null
    },
    {
     "statement": "Onboarded 177 new customers across 255 new locations nationally, with combined multi-year business value exceeding Rs 300 Crores",
-    "value_cr": 300
+    "value_cr": 300.0
    },
    {
     "statement": "Secured security services for Maersk Line Shipping across northern and southern India, delivered alongside cargo management",
@@ -515,16 +501,16 @@
     "value_cr": null
    },
    {
-    "statement": "The Company also secured municipal solid waste management contracts from the Vasai\u2013Virar City Municipal Corporation (\"VVCMC\")",
-    "value_cr": null
-   },
-   {
-    "statement": "execution of rooftop solar projects across Government Hospitals and Medical Colleges, wherein the SPV shall act as the designated concessionaire entity",
+    "statement": "The Company also secured municipal solid waste management contracts from the Vasai\u2013Virar City Municipal Corporation (VVCMC).",
     "value_cr": null
    },
    {
     "statement": "Advait Krystal Solar Energy SPV Private Limited, an associate company, entered into a Power Purchase Agreement with the Directorate of Medical Education & Research, Mumbai and the Directorate of Ayush (M.S.) Medical Education & Drug Department, Mumbai, for implementation and maintenance of grid-connected rooftop solar PV systems on a Build-Own-Operate-Transfer (BOOT) model at various Government hospitals and medical colleges in Maharashtra.",
     "value_cr": null
+   },
+   {
+    "statement": "Krystal Gourmet Private Limited sanctioned and availed credit facilities aggregating Rs 17.50 Crores (Cash Credit facility of Rs 15.00 Crores under hybrid module and Letter of Guarantee facility of Rs 2.50 Crores) from Union Bank of India, Wadala Branch, Mumbai",
+    "value_cr": 17.5
    },
    {
     "statement": "M/s. Advait Krystal Solar Energy SPV Private Limited (associate company) entered into a Power Purchase Agreement with the Directorate of Medical Education & Research, Mumbai and the Directorate of Ayush (M.S.) Medical Education & Drug Department, Mumbai, for implementation and maintenance of grid-connected rooftop solar PV systems on a Build-Own-Operate-Transfer (BOOT) model at various Government hospitals and medical colleges in Maharashtra.",
@@ -536,7 +522,7 @@
    }
   ],
   "risks": [
-   "Forward-looking statements subject to inherent risks and uncertainties; assumptions, predictions, and forward-looking statements may not prove accurate",
+   "Forward-looking statements subject to inherent risks and uncertainties; assumptions, predictions, and other forward-looking statements may not prove to be accurate",
    "Several factors could cause assumptions, actual future results and events to differ materially from those expressed in forward-looking statements",
    "Operational risks such as service disruptions, quality lapses, and challenges in diverse service environments",
    "Customer concentration risk",
@@ -548,60 +534,58 @@
    "intense competition in the industry",
    "stretch in debtors leading to increased working capital cycle",
    "stickiness in realisation from debtors",
-   "moderation of liquidity position",
    "increased utilisation of working capital limits",
    "subsequent delays in payments of statutory dues",
-   "No material cyber security incident or breach affecting the operations or business continuity of the Company was reported during the year under review.",
    "Geopolitical uncertainty",
    "Volatile energy prices",
    "Potential disruptions to global trade and supply chains",
    "Imported inflation",
    "Global trade uncertainty",
    "Weather-related risks",
-   "Intensifying competition from organised national players, regional providers, unorganised vendors, and in-house service teams",
-   "Labour cost inflation and workforce availability challenges including rising wage costs, employee attrition, and skilled personnel shortages",
-   "Execution risks associated with business expansion across new geographies, sectors, and service lines",
-   "Technology and cybersecurity risks including cybersecurity threats, data privacy risks, and system disruptions",
-   "Manpower availability and talent retention risk with over 41,000 on-site employees",
-   "Customer concentration and business development risk with revenue concentration among limited customers and dependence on government tenders",
-   "Operational excellence and service delivery risk across thousands of customer locations",
-   "Technology and supply chain risk including supply chain disruptions, vendor performance issues, cybersecurity threats, system failures, data breaches",
-   "Market and competitive risk with 400-500 organised players, domestic conglomerates, and numerous regional providers",
-   "Regulatory, legal and financial risk from labour laws, OHS regulations, environmental requirements, corporate governance standards, legislative changes, legal proceedings, contingent liabilities, working capital requirements, interest rate movements, debt covenant obligations",
+   "Intensifying Competition from organised national players, regional and unorganised service providers",
+   "Labour Cost Inflation and Workforce Availability including rising wage costs, employee attrition, and shortages of skilled personnel",
+   "Execution Risks Associated with Business Expansion across new geographies, sectors, and service lines",
+   "Technology and Cybersecurity Risks including cybersecurity threats, data privacy risks, and system disruptions",
+   "Manpower Availability and Talent Retention Risk with over 41,000 on-site employees",
+   "Customer Concentration and Business Development Risk with revenue concentration among limited customers and dependence on government contracts",
+   "Operational Excellence and Service Delivery Risk across thousands of customer locations",
+   "Technology and Supply Chain Risk including supply chain disruptions, vendor performance issues, cybersecurity threats, system failures, or data breaches",
+   "Market and Competitive Risk with 400-500 organised players, domestic conglomerates, and numerous regional providers",
+   "Regulatory, Legal and Financial Risk including changes in legislation, legal proceedings, contingent liabilities, working capital requirements, interest rate movements, or debt covenant obligations",
    "Credit risk",
    "Liquidity risk",
    "Market risk (foreign exchange rate risk and interest rate risk)",
-   "Inappropriate assessment of revenue can lead to risk of revenue being recognized before satisfaction of performance obligation or overstatement of revenue",
-   "Contingent liabilities related to tax disputes (Income Tax, Service Tax, GST, Provident Fund, ESIC) amounting to significant sums",
-   "Unrecorded income risk (though stated as not applicable)",
+   "Irregularity in timely deposit of statutory dues (Provident Fund, ESIC, Professional Tax, MLWF) overdue for more than six months as of March 31, 2026",
+   "Disputed income tax demands pending at High Court and ITAT for assessment years 2012-13, 2013-14, 2014-15, 2017-18",
+   "Contingent liabilities for tax disputes (Income Tax, Service Tax, GST, Provident Fund, ESIC) totaling significant amounts",
+   "Unrecorded income risk (though none found)",
    "Loan repayment and fund utilization risks",
-   "Fraud risk (though stated as not noticed)",
+   "Fraud risk (though none reported)",
    "Related party transaction compliance",
    "Internal audit adequacy",
    "Non-cash transactions with directors",
    "RBI registration requirements",
-   "Cash losses risk (though stated as not incurred)",
+   "Cash losses risk (though none incurred)",
    "Auditor resignation risk",
-   "Material uncertainty in payment of liabilities (though stated as not identified)",
+   "Material uncertainty in payment of liabilities",
    "CSR compliance",
-   "Defined benefit plans expose the Company to actuarial risks, such as longevity risk, interest rate risk and market (investment) risk.",
-   "The Indian Parliament has approved the Code on Social Security, 2020 which would impact the contributions by the Company towards Provident Fund and Gratuity. The effective date from which the changes are applicable is yet to be notified and the rules for quantifying the financial impact are yet to be framed."
+   "Defined benefit plans expose the Company to actuarial risks, such as longevity risk, interest rate risk and market (investment) risk."
   ],
   "subsidiaries": [
    {
     "name": "Krystal Gourmet Private Limited",
-    "holding_pct": null,
+    "holding_pct": 100.0,
     "business": "Catering services to hospitals and educational institutions (B2B)"
    },
    {
     "name": "Task Master (wholly owned subsidiary)",
-    "holding_pct": 100,
-    "business": "B2C home maintenance and deep cleaning services across plumbing, electrical, handyman services, and specialised requirements"
+    "holding_pct": 100.0,
+    "business": "B2C deep cleaning and home maintenance services via digital platform"
    },
    {
     "name": "Citelum India Private Limited",
     "holding_pct": null,
-    "business": "Smart city lighting contracts, private lighting projects, IoT-connected lighting, energy efficiency, traffic and surveillance management; acquired in May 2026"
+    "business": "Smart city lighting, IoT-connected lighting, energy efficiency, traffic and surveillance management; subsidiary of Citelum S.A.S., France (part of EDF Group), acquired in May 2026"
    },
    {
     "name": "Citelum India",
@@ -611,127 +595,132 @@
    {
     "name": "Krystal Gourmet Private Limited",
     "holding_pct": 100,
-    "business": "Food and beverage services through centralised kitchen facility in Mumbai"
+    "business": "Integrated Facility Management services"
    },
    {
     "name": "Flame Facilities Private Limited",
     "holding_pct": 100,
-    "business": "Facility management services"
+    "business": "Integrated Facility Management services"
    },
    {
     "name": "Taskmaster Private Limited",
     "holding_pct": 100,
-    "business": "Facility management services"
+    "business": "Integrated Facility Management services"
    },
    {
     "name": "Krystal Power Resources Private Limited",
     "holding_pct": 100,
-    "business": "Explore potential opportunities in energy sector"
+    "business": "explore potential opportunities in the energy and infrastructure-related sectors"
    },
    {
     "name": "Krystal Waste Works Private Limited",
     "holding_pct": 100,
-    "business": "Waste management services"
+    "business": "waste management segment"
    },
    {
     "name": "Krystal Water Resources Private Limited",
     "holding_pct": 100,
-    "business": "Water resources management"
+    "business": "water resources segment"
    },
    {
     "name": "Krystal Ports and Harbour Private Limited",
     "holding_pct": 100,
-    "business": "Explore potential opportunities in infrastructure-related sectors"
+    "business": "explore potential opportunities in the energy and infrastructure-related sectors"
    },
    {
     "name": "Krystal Waste Work Prabhag C Private Limited",
     "holding_pct": 100,
-    "business": "Waste management services"
+    "business": "waste management segment"
    },
    {
     "name": "Krystal Waste Work Prabhag F Private Limited",
     "holding_pct": 100,
-    "business": "Waste management services"
+    "business": "waste management segment"
    },
    {
     "name": "Krystal Waste Work Prabhag G Private Limited",
     "holding_pct": 100,
-    "business": "Waste management services"
+    "business": "waste management segment"
    },
    {
     "name": "Citelum India Private Limited",
     "holding_pct": 100,
-    "business": "Urban infrastructure and smart city segment"
+    "business": "urban infrastructure and smart city segment"
    },
    {
     "name": "Advait Krystal Solar Energy SPV Private Limited",
     "holding_pct": null,
-    "business": "Renewable energy projects including solar, wind, and other renewable energy initiatives; designated concessionaire entity for rooftop solar projects across Government Hospitals and Medical Colleges"
+    "business": "renewable energy projects including solar, wind, and other renewable energy initiatives"
    },
    {
     "name": "Krystal Gourmet Private Limited",
     "holding_pct": null,
-    "business": "Material unlisted subsidiary"
+    "business": "material unlisted subsidiary"
+   },
+   {
+    "name": "Advait Krystal Solar Energy SPV Private Limited",
+    "holding_pct": null,
+    "business": "associate company"
+   },
+   {
+    "name": "Krystal Gourmet Private Limited",
+    "holding_pct": 100,
+    "business": "Wholly owned subsidiary; unlisted material subsidiary as on March 31, 2026 under Regulation 16(1)(c) of SEBI (LODR) Regulations, 2015"
    },
    {
     "name": "Krystal Gourmet Private Limited",
     "holding_pct": null,
-    "business": "Wholly owned subsidiary; unlisted material subsidiary as on March 31, 2026 under Regulation 16(1)(c) of SEBI (LODR) Regulations, 2015."
-   },
-   {
-    "name": "Krystal Gourmet Private Limited",
-    "holding_pct": null,
-    "business": "Material subsidiary as per Regulation 16(1)(c) of SEBI Listing Regulations"
+    "business": "Material Subsidiary (as per Regulation 16(1)(c) of SEBI Listing Regulations)"
    },
    {
     "name": "Flame Facilities Private Limited",
     "holding_pct": null,
-    "business": ""
+    "business": "Subsidiary"
    },
    {
     "name": "Taskmaster Private Limited",
     "holding_pct": null,
-    "business": ""
+    "business": "Subsidiary"
    },
    {
     "name": "Krystal Ports and Harbour Private Limited",
     "holding_pct": null,
-    "business": ""
+    "business": "Subsidiary"
    },
    {
     "name": "Krystal Power Resources Private Limited",
     "holding_pct": null,
-    "business": ""
+    "business": "Subsidiary"
    },
    {
     "name": "Krystal Waste Works Private Limited",
     "holding_pct": null,
-    "business": ""
+    "business": "Subsidiary"
    },
    {
     "name": "Krystal Water Resources Private Limited",
     "holding_pct": null,
-    "business": ""
+    "business": "Subsidiary"
    },
    {
     "name": "Krystal Waste Work Prabhag C Private Limited",
     "holding_pct": null,
-    "business": ""
+    "business": "Subsidiary"
    },
    {
     "name": "Krystal Waste Work Prabhag F Private Limited",
     "holding_pct": null,
-    "business": ""
+    "business": "Subsidiary"
    },
    {
     "name": "Krystal Waste Work Prabhag G Private Limited",
     "holding_pct": null,
-    "business": ""
+    "business": "Subsidiary"
    },
    {
     "name": "Citelum India Private Limited",
     "holding_pct": null,
-    "business": ""
+    "business": "Subsidiary"
    },
    {
     "name": "Krystal Gourmet Private Limited",
@@ -741,7 +730,7 @@
    {
     "name": "Task Master",
     "holding_pct": null,
-    "business": "Residential specialised cleaning, maintenance, and allied home services via digital application"
+    "business": "Residential cleaning, maintenance, and allied home services via digital application"
    },
    {
     "name": "Flames Facilities Private Limited",
@@ -754,22 +743,117 @@
     "business": ""
    },
    {
+    "name": "Taskmaster Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
     "name": "Krystal Ports & Harbour Private Limited",
     "holding_pct": null,
     "business": ""
    },
    {
+    "name": "Krystal Power Resources Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Krystal Waste Work Prabhag C Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Krystal Waste Work Prabhag F Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Krystal Waste Work Prabhag G Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Krystal Waste Works Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Krystal Water Resources Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Flame Facilities Private Limited",
+    "holding_pct": 100,
+    "business": ""
+   },
+   {
+    "name": "Krystal Gourmet Private Limited",
+    "holding_pct": 100,
+    "business": ""
+   },
+   {
+    "name": "Taskmaster Private Limited",
+    "holding_pct": 100,
+    "business": ""
+   },
+   {
+    "name": "Krystal Power Resources Private Limited",
+    "holding_pct": 100,
+    "business": ""
+   },
+   {
+    "name": "Krystal Water Resources Private Limited",
+    "holding_pct": 100,
+    "business": ""
+   },
+   {
+    "name": "Krystal Ports and Harbour Private Limited",
+    "holding_pct": 100,
+    "business": ""
+   },
+   {
+    "name": "Krystal Waste Works Private Limited",
+    "holding_pct": 100,
+    "business": ""
+   },
+   {
+    "name": "Krystal Waste Work Prabhag C Private Limited",
+    "holding_pct": 100,
+    "business": ""
+   },
+   {
+    "name": "Krystal Waste Work Prabhag F Private Limited",
+    "holding_pct": 100,
+    "business": ""
+   },
+   {
+    "name": "Krystal Waste Work Prabhag G Private Limited",
+    "holding_pct": 100,
+    "business": ""
+   },
+   {
     "name": "Krystal-Aquachem JV",
     "holding_pct": null,
-    "business": "Joint Venture (Equity method)"
+    "business": ""
    },
    {
     "name": "BVG Krystal Joint Venture",
     "holding_pct": 49,
-    "business": "Partnership firm for providing all types of security solutions, including supply of security personnel, protection of property, house-keeping and all other relevant and incidental work"
+    "business": "providing all types of security solutions, including supply of security personnel, protection of property, house-keeping and all other relevant and incidental work"
+   },
+   {
+    "name": "Flame Facilities Private Limited",
+    "holding_pct": null,
+    "business": ""
    },
    {
     "name": "Task Master Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Krystal Ports and Harbour Private Limited",
     "holding_pct": null,
     "business": ""
    },
@@ -781,52 +865,52 @@
    {
     "name": "Krystal Gourmet Private Limited",
     "holding_pct": 100,
-    "business": ""
+    "business": "Subsidiary with share capital Rs 6.43 million, reserves & surplus Rs 120.23 million, turnover Rs 1,608.15 million, profit after tax Rs 69.31 million (FY2025-26)"
    },
    {
     "name": "Flame Facilities Private Limited",
     "holding_pct": 100,
-    "business": ""
+    "business": "Subsidiary with share capital Rs 0.10 million, reserves & surplus Rs 10.15 million, turnover Rs 219.85 million, loss after tax Rs 2.99 million (FY2025-26)"
    },
    {
     "name": "Taskmaster Private Limited",
     "holding_pct": 100,
-    "business": ""
+    "business": "Subsidiary with share capital Rs 0.10 million, reserves & surplus Rs -7.15 million, turnover Rs 4.60 million, loss after tax Rs 7.14 million (FY2025-26)"
    },
    {
     "name": "Krystal Power Resources Private Limited",
     "holding_pct": null,
-    "business": "yet to commence operations"
+    "business": "Subsidiary yet to commence operations"
    },
    {
     "name": "Krystal Waste Works Private Limited",
     "holding_pct": null,
-    "business": "yet to commence operations"
+    "business": "Subsidiary yet to commence operations"
    },
    {
     "name": "Krystal Water Resources Private Limited",
     "holding_pct": null,
-    "business": "yet to commence operations"
+    "business": "Subsidiary yet to commence operations"
    },
    {
     "name": "Krystal Ports and Harbour Private Limited",
     "holding_pct": null,
-    "business": "yet to commence operations"
+    "business": "Subsidiary yet to commence operations"
    },
    {
     "name": "Krystal Waste Work Prabhag C Private Limited",
     "holding_pct": null,
-    "business": "yet to commence operations"
+    "business": "Subsidiary yet to commence operations"
    },
    {
     "name": "Krystal Waste Work Prabhag F Private Limited",
     "holding_pct": null,
-    "business": "yet to commence operations"
+    "business": "Subsidiary yet to commence operations"
    },
    {
     "name": "Krystal Waste Work Prabhag G Private Limited",
     "holding_pct": null,
-    "business": "yet to commence operations"
+    "business": "Subsidiary yet to commence operations"
    },
    {
     "name": "Krystal Gourmet Private Ltd",
@@ -837,26 +921,34 @@
     "name": "Healthlog Services and Applications Private Limited",
     "holding_pct": null,
     "business": ""
+   },
+   {
+    "name": "Citelum India Private Limited",
+    "holding_pct": null,
+    "business": ""
    }
   ],
   "auditor": {
    "name": "Maheshwari & Co., Chartered Accountants",
-   "opinion": "Rating Agency Rating Nature of Securities Crisil Ratings Crisil BBB+/ Long Term Limited Negative Crisil Ratings Crisil A2 Short Term Limited",
-   "key_audit_matters": [
-    "significant estimates, judgments, and policies adopted by Management were appropriate and compliant with the applicable financial reporting framework",
-    "No material issues or reportable matters were identified during the year",
-    "Revenue Recognition - The Company is primarily engaged in facility management service which majorly includes providing staffing for housekeeping services followed by manpower and security services. Contracts recognized over time per Ind-AS 115. Invoicing on contractual pre-determined dates, revenue recognized as receivables based on customer acceptances. Unbilled revenues recognized for post-billing period and invoiced subsequent to year-end based on customer acceptances.",
-    "Revenue Recognition - The Company is primarily engaged in facility management service. Contracts recognized over time per Ind AS 115. Invoicing cycle on contractual pre-determined dates. Revenue for post billing period recognized as unbilled revenues. Risk of revenue recognized before satisfaction of performance obligation or overstatement."
-   ],
+   "opinion": "The downgrade reflects moderation in the group's business risk profile on account of stretch in debtors leading to increased working capital cycle. Stickiness in realisation from debtors, coupled with increasing loans and advances given to group companies has led to a moderation of liquidity position of the group with increased utilisation of working capital limits and subsequent delays in payments of statutory dues. The ratings continue to reflect established market position of the group in facilities management industry, supported by healthy relationships with its customers and above average capital structure and debt protection metrics.",
    "qualifications_or_emphasis": [
-    "The downgrade reflects moderation in the group's business risk profile on account of stretch in debtors leading to increased working capital cycle. Stickiness in realisation from debtors, coupled with increasing loans and advances given to group companies has led to a moderation of liquidity position of the group with increased utilisation of working capital limits and subsequent delays in payments of statutory dues.",
-    "No qualifications, reservations, adverse remarks or disclaimers made by the Statutory Auditors in their Report.",
-    "Audit committee meeting dated March 02, 2026 and all meetings of Finance Committee and Tender Committee were convened at shorter notice during FY 2025-26.",
-    "Compliance with financial laws (direct/indirect tax) not reviewed as subject to statutory financial auditor.",
-    "Secretarial Audit Report is not an assurance of future viability or management efficacy.",
-    "CARO qualifications/adverse remarks for Holding Company: Para 3 ii(b), Para 3 (vii)(a), Para 3 vii (b); Krystal Gourmet Private Limited: Para 3 ii(b), Para 3 (vii)(a); Flame Facilities Private Limited: Para 3 (vii)(a); Taskmaster Private Limited: Para 3 (xvii); Krystal Ports & Harbour Private Limited: Para 3 (xvii); Krystal Power Resources Private Limited: Para 3 (xvii); Krystal Waste Work Prabhag C Private Limited: Para 3 (xvii); Krystal Waste Work Prabhag F Private Limited: Para 3 (xvii); Krystal Waste Work Prabhag G Private Limited: Para 3 (xvii); Krystal Waste Works Private Limited: Para 3 (xvii); Krystal Water Resources Private Limited: Para 3 (xvii).",
-    "Company has demonstrated irregularity in timely deposit of statutory dues. As of March 31, 2026, undisputed amounts for Provident Fund (Rs 15.53 million), ESIC (Rs 1.32 million), Professional Tax (Rs 0.46 million), MLWF (Rs 0.20 million) overdue for more than six months.",
-    "Income Tax disputes pending at High Court for AY 2012-13 (Rs 59.79 million), AY 2013-14 (Rs 35.17 million), AY 2014-15 (Rs 48.61 million) and at ITAT for AY 2017-18 (Rs 38.62 million).",
+    "There are no qualifications, reservations, adverse remarks or disclaimers made by the Statutory Auditors in their Report.",
+    "Audit committee meeting dated March 02, 2026 and all meetings of Finance Committee and Tender Committee were convened at shorter notice during FY 2025-26",
+    "Compliance of applicable financial laws like direct and indirect tax laws not reviewed in secretarial audit",
+    "Secretarial Audit Report is neither an assurance as to future viability nor of efficacy/effectiveness of management",
+    "CARO qualifications for Holding Company: Para 3 ii(b), Para 3 (vii)(a), Para 3 vii (b)",
+    "CARO qualifications for Krystal Gourmet Private Limited: Para 3 ii(b), Para 3 (vii)(a)",
+    "CARO qualifications for Flame Facilities Private Limited: Para 3 (vii)(a)",
+    "CARO qualifications for Taskmaster Private Limited: Para 3 (xvii)",
+    "CARO qualifications for Krystal Ports & Harbour Private Limited: Para 3 (xvii)",
+    "CARO qualifications for Krystal Power Resources Private Limited: Para 3 (xvii)",
+    "CARO qualifications for Krystal Waste Work Prabhag C Private Limited: Para 3 (xvii)",
+    "CARO qualifications for Krystal Waste Work Prabhag F Private Limited: Para 3 (xvii)",
+    "CARO qualifications for Krystal Waste Work Prabhag G Private Limited: Para 3 (xvii)",
+    "CARO qualifications for Krystal Waste Works Private Limited: Para 3 (xvii)",
+    "CARO qualifications for Krystal Water Resources Private Limited: Para 3 (xvii)",
+    "Irregularity in timely deposit of statutory dues (Provident Fund, ESIC, Professional Tax, MLWF) overdue >6 months as of March 31, 2026",
+    "Disputed income tax demands pending at High Court/ITAT",
     "No fraud by the Company and no material fraud on the Company has been noticed or reported during the year",
     "No report under sub-section (12) of Section 143 of the Companies Act has been filed in Form ADT-4",
     "No whistle blower complaints received during the year",
@@ -870,7 +962,12 @@
     "No resignation of the statutory auditors during the year",
     "No material uncertainty exists as on the date of the audit report indicating that Company is not capable of meeting its liabilities",
     "No unspent amounts towards Corporate Social Responsibility (CSR) on other than on-going projects",
-    "No unspent CSR amount in respect of on-going projects"
+    "No unspent CSR amount as at the end of the previous financial year",
+    "No unspent CSR amount for on-going projects"
+   ],
+   "key_audit_matters": [
+    "Revenue Recognition - The Company is primarily engaged in facility management service which majorly includes providing staffing for housekeeping services followed by manpower and security services. Revenue is recognized over a period of time in accordance with Ind-AS 115 as and when the company satisfies performance obligation by rendering the promised services to its customer.",
+    "Revenue Recognition - Company engaged in facility management services, contracts recognized over time per Ind AS 115; invoicing on contractual dates, unbilled revenue recognized post year-end based on customer acceptances; risk of revenue recognized before satisfaction of performance obligation or overstatement"
    ]
   },
   "governance": {
@@ -882,41 +979,41 @@
     "Dr. Yajyoti Digvijay Singh joined the Board in August 2023 as Independent Director",
     "Mr. Manishkumar Sangani appointed as Company Secretary and Compliance Officer from January 03, 2026",
     "Ms. Stuti Maru served as Company Secretary and Compliance Officer up to January 02, 2026",
-    "Ms. Stuti Maru (ACS A45257) resigned from the position of Company Secretary & Compliance Officer with effect from January 02, 2026 due to personal reasons",
-    "Mr. Manishkumar Sangani (ACS A24871) was appointed as the Company Secretary & Compliance Officer of the Company with effect from January 03, 2026",
-    "Re-appointment of Mrs. Neeta Prasad Lad as Chairperson & Managing Director for a further period of three (3) years with effect from September 15, 2026 to September 14, 2029",
-    "Re-appointment of Mr. Sanjay Suryakant Dighe as Chief Executive Officer & Whole-time Director for a further period of three (3) years with effect from September 15, 2026 to September 14, 2029",
-    "Re-appointment of Mr. Pravin Ramesh Lad, Mr. Shubham Prasad Lad and Ms. Saily Prasad Lad as Whole-time Directors for a further period of three (3) years with effect from September 15, 2026 to September 14, 2029",
-    "Ms. Stuti Maru resigned as Company Secretary & Compliance Officer with effect from January 02, 2026.",
-    "Mr. Manishkumar Sangani appointed as Company Secretary & Compliance Officer / Investor Relations Officer with effect from January 03, 2026.",
-    "Re-appointment of Mrs. Neeta Prasad Lad (DIN: 01122234) as Chairperson and Managing Director approved via Postal Ballot on June 21, 2026.",
-    "Re-appointment of Mr. Sanjay Suryakant Dighe (DIN: 02042603) as Whole-time Director & CEO approved via Postal Ballot on June 21, 2026.",
-    "Re-appointment of Mr. Pravin Ramesh Lad (DIN: 01710743) as Whole-time Director approved via Postal Ballot on June 21, 2026.",
-    "Re-appointment of Mr. Shubham Prasad Lad (DIN: 07557584) as Whole-time Director approved via Postal Ballot on June 21, 2026.",
-    "Re-appointment of Ms. Saily Prasad Lad (DIN: 05336504) as Whole-time Director approved via Postal Ballot on June 21, 2026.",
-    "Re-appointment and payment of remuneration to Mr. Prasad Minesh Lad as Chief Mentor approved via Postal Ballot on June 21, 2026.",
-    "Re-appointment and payment of remuneration to Mrs. Surekha Pravin Lad as Manager \u2013 CMD desk approved via Postal Ballot on June 21, 2026.",
-    "Ms. Stuti Maru resigned as Company Secretary & Compliance Officer w.e.f. January 02, 2026.",
-    "Mr. Manishkumar Sangani appointed as Company Secretary & Compliance Officer w.e.f. January 03, 2026.",
-    "Mr. Vijay Kumar Agarwal (Independent Director) resigned on May 10, 2024 due to advancing age and health related issues.",
+    "Ms. Stuti Maru (ACS A45257) resigned from the position of Company Secretary & Compliance Officer with effect from January 02, 2026 due to personal reasons.",
+    "Mr. Manishkumar Sangani (ACS A24871) was appointed as the Company Secretary & Compliance Officer of the Company with effect from January 03, 2026.",
+    "Re-appointment of Mrs. Neeta Prasad Lad as Chairperson & Managing Director for a further period of three (3) years with effect from September 15, 2026 to September 14, 2029.",
+    "Re-appointment of Mr. Sanjay Suryakant Dighe as Chief Executive Officer & Whole-time Director for a further period of three (3) years with effect from September 15, 2026 to September 14, 2029.",
+    "Re-appointment of Mr. Pravin Ramesh Lad, Mr. Shubham Prasad Lad and Ms. Saily Prasad Lad as Whole-time Directors for a further period of three (3) years with effect from September 15, 2026 to September 14, 2029.",
+    "Ms. Stuti Maru resigned as the Company Secretary & Compliance Officer with effect from January 02, 2026.",
+    "Mr. Manishkumar Sangani was appointed as the Company Secretary & Compliance Officer / Investor Relations Officer of the Company with effect from January 03, 2026.",
+    "Re-appointment of Mrs. Neeta Prasad Lad (DIN: 01122234) as Chairperson and Managing Director approved via Postal Ballot on June 21, 2026",
+    "Re-appointment of Mr. Sanjay Suryakant Dighe (DIN: 02042603) as Whole-time Director & CEO approved via Postal Ballot on June 21, 2026",
+    "Re-appointment of Mr. Pravin Ramesh Lad (DIN: 01710743) as Whole-time Director approved via Postal Ballot on June 21, 2026",
+    "Re-appointment of Mr. Shubham Prasad Lad (DIN: 07557584) as Whole-time Director approved via Postal Ballot on June 21, 2026",
+    "Re-appointment of Ms. Saily Prasad Lad (DIN: 05336504) as Whole-time Director approved via Postal Ballot on June 21, 2026",
+    "Re-appointment and payment of remuneration to Mr. Prasad Minesh Lad as Chief Mentor approved via Postal Ballot on June 21, 2026",
+    "Re-appointment and payment of remuneration to Mrs. Surekha Pravin Lad as Manager \u2013 CMD desk approved via Postal Ballot on June 21, 2026",
+    "Ms. Stuti Maru resigned as Company Secretary & Compliance Officer w.e.f. January 02, 2026",
+    "Mr. Manishkumar Sangani appointed as Company Secretary & Compliance Officer w.e.f. January 03, 2026",
+    "Mr. Vijay Kumar Agarwal resigned as Independent Director on May 10, 2024 due to advancing age and health related issues.",
     "Mr. Mahesh Vinayak Redkar appointed as Independent Director on June 25, 2024.",
-    "No changes in Board composition during Financial Year 2025-26.",
     "Ms. Stuti Maru ceased as Company Secretary & Compliance Officer effective close of business hours on January 02, 2026.",
     "Mr. Manishkumar Sangani appointed as Company Secretary & Compliance Officer effective January 03, 2026.",
-    "Board approved re-appointment of Mrs. Neeta Prasad Lad as Chairperson & Managing Director, Mr. Sanjay Suryakant Dighe as Whole-time Director & CEO, Mr. Pravin Ramesh Lad, Mr. Shubham Prasad Lad, and Ms. Saily Prasad Lad as Whole-time Directors for 3 years from September 15, 2026, subject to shareholder approval.",
-    "Shareholders approved the re-appointments via Special Resolutions through Postal Ballot on June 21, 2026.",
-    "Mr. Pravin Ramesh Lad re-appointed at AGM held on September 16, 2025.",
-    "Mr. Sanjay Suryakant Dighe liable to retire by rotation at ensuing AGM on September 22, 2026 and offered for re-appointment.",
+    "Board approved re-appointment of Mrs. Neeta Prasad Lad as Chairperson & Managing Director, Mr. Sanjay Suryakant Dighe as Whole-time Director & CEO, and Mr. Pravin Ramesh Lad, Mr. Shubham Prasad Lad, Ms. Saily Prasad Lad as Whole-time Directors for three years from September 15, 2026, subject to member approval.",
+    "Members approved the re-appointments via Postal Ballot on June 21, 2026.",
+    "Mr. Pravin Ramesh Lad re-appointed as Director liable to retire by rotation at AGM held September 16, 2025.",
+    "Mr. Sanjay Suryakant Dighe liable to retire by rotation at ensuing AGM on September 22, 2026 and offered himself for re-appointment.",
     "Mrs. Neeta Prasad Lad (DIN: 01122234) was re-appointed and designated as Chairperson & Managing Director of the Company for a period of three (3) years with effect from September 15, 2023 up to September 14, 2026.",
     "Mr. Shubham Prasad Lad (DIN: 07557584), Ms. Saily Prasad Lad (DIN: 05336504), Mr. Pravin Ramesh Lad (DIN: 01710743) and Mr. Sanjay Suryakant Dighe (DIN: 02042603) were re-appointed as Whole-time Directors of the Company for a period of three (3) years with effect from September 15, 2023 up to September 14, 2026.",
-    "The members have also approved the re-appointment and remuneration of Mrs. Neeta Prasad Lad (DIN: 01122234) as Chairperson & Managing Director of the Company for a further period of three (3) years, with effect from September 15, 2026 up to September 14, 2029.",
-    "The members have also approved the re-appointment and remuneration of Ms. Saily Prasad Lad (DIN: 05336504), Mr. Shubham Prasad Lad (DIN: 07557584), Mr. Pravin Ramesh Lad (DIN: 01710743) and Mr. Sanjay Suryakant Dighe (DIN: 02042603) as Whole-time Directors of the Company for a further period of three (3) years, with effect from September 15, 2026 up to September 14, 2029.",
+    "The aforesaid re-appointments were approved by the members at the Extra-Ordinary General Meeting held on September 18, 2023.",
+    "Subsequent to the close of the Financial Year and up to the date of this Report, the members of the Company, by way of a Special Resolution passed through Postal Ballot on June 21, 2026 have approved the re-appointment and remuneration of Mrs. Neeta Prasad Lad (DIN: 01122234) as Chairperson & Managing Director of the Company for a further period of three (3) years, with effect from September 15, 2026 up to September 14, 2029.",
+    "Further, the members have also approved the re-appointment and remuneration of Ms. Saily Prasad Lad (DIN: 05336504), Mr. Shubham Prasad Lad (DIN: 07557584), Mr. Pravin Ramesh Lad (DIN: 01710743) and Mr. Sanjay Suryakant Dighe (DIN: 02042603) as Whole-time Directors of the Company for a further period of three (3) years, with effect from September 15, 2026 up to September 14, 2029.",
     "Re-appointment of Mrs. Neeta Prasad Lad as Chairperson and Managing Director",
     "Re-appointment of Mr. Sanjay Suryakant Dighe as Whole-time Director & Chief Executive Officer",
     "Re-appointment of Mr. Pravin Ramesh Lad as Whole-time Director",
     "Re-appointment of Mr. Shubham Prasad Lad as Whole-time Director",
     "Re-appointment of Ms. Saily Prasad Lad as Whole-time Director",
-    "Mr. Mahesh Redkar appointed as Director (DIN: 10614348) on 25/06/2024",
+    "Mr. Mahesh Redkar appointed as Director w.e.f. June 25, 2024 (DIN: 10614348)",
     "Re-appointment of Mr. Sanjay Suryakant Dighe (DIN: 02042603) as a Director, liable to retire by rotation"
    ],
    "top_shareholders": [
@@ -945,7 +1042,7 @@
      "pct": 69.96
     }
    ],
-   "auditor_change": "M/s. J F Jain & Co., Chartered Accountants (Firm Registration No. 112599W) re-appointed as Internal Auditors for Financial Year 2026\u201327, approved by Board on May 07, 2026.",
+   "auditor_change": "M/s. J F Jain & Co., Chartered Accountants (Firm Registration No. 112599W) appointed as Internal Auditors for FY 2025\u201326 on April 30, 2025 and re-appointed for FY 2026\u201327 on May 07, 2026. Vaibhav Shah & Co., Practicing Company Secretaries appointed as Secretarial Auditors for five consecutive Financial Years from 2025\u201326 to 2029\u201330.",
    "promoter_holding_pct": 69.96
   },
   "people": {
@@ -1012,50 +1109,6 @@
      "role": "Company Secretary and Compliance Officer (from January 03, 2026)"
     },
     {
-     "name": "Mr. Rahul Kamble",
-     "role": "President"
-    },
-    {
-     "name": "Mr. Dhananjay Dave",
-     "role": "President"
-    },
-    {
-     "name": "Mr. Kenny J. Rangel",
-     "role": "Senior Vice President"
-    },
-    {
-     "name": "Mr. Sreeram P.M.",
-     "role": "Senior Vice President"
-    },
-    {
-     "name": "Mr. Chandrashekhar Kokate",
-     "role": "Vice President"
-    },
-    {
-     "name": "Mr. Viral Sheth",
-     "role": "Vice President"
-    },
-    {
-     "name": "Col. Tushar Joshi",
-     "role": "Vice President"
-    },
-    {
-     "name": "Mr. Joseph Augustine Coelho",
-     "role": "Vice President"
-    },
-    {
-     "name": "Mr. Arun Uppal",
-     "role": "Vice President"
-    },
-    {
-     "name": "Mr. Pankaj Kumar",
-     "role": "Vice President"
-    },
-    {
-     "name": "Mr. Raja Arumugam",
-     "role": "Vice President"
-    },
-    {
      "name": "Mrs. Neeta Prasad Lad",
      "role": "Chairperson & Managing Director"
     },
@@ -1073,11 +1126,11 @@
     },
     {
      "name": "Pravin Ramesh Lad",
-     "role": "Whole-time Director"
+     "role": "Executive, Whole-time Director"
     },
     {
      "name": "Shubham Prasad Lad",
-     "role": "Whole-time Director"
+     "role": "Executive, Whole-time Director"
     },
     {
      "name": "Lieutenant Colonel Kaninika Thakur",
@@ -1101,7 +1154,7 @@
     },
     {
      "name": "Manishkumar Sangani",
-     "role": "Company Secretary & Compliance Officer / Investor Relations Officer (w.e.f. January 03, 2026)"
+     "role": "Company Secretary & Compliance Officer / Investor Relations Officer"
     },
     {
      "name": "Mr. Sanjay Suryakant Dighe",
@@ -1141,7 +1194,7 @@
     },
     {
      "name": "Mr. Dhananjay Dave",
-     "role": "President \u2013Business Development"
+     "role": "President \u2013 Business Development"
     },
     {
      "name": "Mr. Rahul Kamble",
@@ -1184,12 +1237,28 @@
      "role": "Chief Financial Officer"
     },
     {
+     "name": "Manishkumar Sangani",
+     "role": "Contact Person"
+    },
+    {
      "name": "Sanjay Suryakant Dighe",
      "role": "CEO and Whole Time Director"
     },
     {
      "name": "Manishkumar Sangani",
      "role": "Company Secretary and Compliance Officer"
+    },
+    {
+     "name": "Neeta Prasad Lad",
+     "role": "Chairperson and Managing Director (DIN: 01122234)"
+    },
+    {
+     "name": "Sanjay Suryakant Dighe",
+     "role": "CEO and Whole Time Director (DIN: 02042603)"
+    },
+    {
+     "name": "Manishkumar Sangani",
+     "role": "Company Secretary and Compliance Officer (Membership No. A24871)"
     },
     {
      "name": "Neeta Prasad Lad",
@@ -1230,63 +1299,63 @@
    "Revenue from Operations: Rs 12,772.8 Million (Rs 1,277.28 Crore) in FY 2025-26, up 5.32% YoY",
    "EBITDA: Rs 835.3 Million (Rs 83.53 Crore) in FY 2025-26, up 7.49% YoY",
    "Profit After Tax: Rs 643.5 Million (Rs 64.35 Crore) in FY 2025-26, up 2.94% YoY",
-   "EBITDA Margin: 6.54% in FY 2025-26 (improvement of 13 basis points)",
-   "PAT Margin: 5.04% in FY 2025-26",
-   "Earnings per Share: Rs 45.94 in FY 2025-26",
+   "EBITDA Margin: 6.54% (improvement of 13 basis points)",
+   "PAT Margin: 5.04%",
+   "Earnings per Share: Rs 45.94",
    "Revenue CAGR (2021-22 to 2025-26): 23.3%",
    "PAT CAGR (2021-22 to 2025-26): 32.5%",
-   "Return on Capital Employed: 17.63% in FY 2025-26",
-   "Return on Equity: 12.83% in FY 2025-26",
-   "Net Worth: Rs 4,992 Million (Rs 499.2 Crore) as of March 31, 2026",
-   "Debt-to-Equity Ratio: 0.22 as of March 31, 2026",
-   "Trade Receivable Days: 118 in FY 2025-26",
-   "Working Capital Days: 101 in FY 2025-26",
+   "Return on Capital Employed: 17.63%",
+   "Return on Equity: 12.83%",
+   "Net Worth: Rs 4,992 Million (Rs 499.2 Crore)",
+   "Debt-to-Equity Ratio: 0.22",
+   "Trade Receivable Days: 118",
+   "Working Capital Days: 101",
    "100% contract renewal rate among eligible non-government clients for five consecutive years",
    "Corporate RFP participation increased fivefold in 2025-26",
    "Managing over 350 tonnes per day of municipal solid waste under CBS qualification",
+   "Expansion into eastern India: Kolkata, Guwahati, Bhubaneswar, Angul, Jorhat",
    "31 branches, 4,068 locations serviced, 572 customers served",
-   "AGM scheduled for Tuesday, September 22, 2026 at 2:00 PM IST through Video Conferencing/OAVM",
-   "CIN: L74920MH2000PLC129827, BSE Code: 544149, NSE Symbol: KRYSTAL",
-   "Registered Office: Krystal House, 15A/17, Shivaji Fort CHS, Duncans Causeway Road, Mumbai - 400 022, Maharashtra",
+   "AGM scheduled for Tuesday, September 22, 2026 at 2:00 PM IST through VC/OAVM",
+   "CIN: L74920MH2000PLC129827, BSE: 544149, NSE: KRYSTAL",
+   "Registered Office: Krystal House, 15A/17, Shivaji Fort CHS, Duncans Causeway Road, Mumbai - 400 022",
    "100% contract renewal/extension rate for non-government customers over five years",
    "40% of top 10 customers retained for over ten years",
    "177+ new corporate clients added in 2025-26",
    "572 customers served",
    "EBITDA margin improved 13 basis points to 6.54% and EBITDA grew 7.49%",
    "Corporate RFP participation rose five-fold",
-   "Entered Kolkata, Guwahati, Jorhat, Bhubaneswar and Angul, opening eastern and north-eastern India and Odisha",
-   "Debt-to-Equity Ratio of 0.22x",
+   "Accelerated deployment of mechanised and robotic cleaning equipment on the principle of one machine and one trained operator in place of a larger unskilled team",
+   "IPO proceeds of Rs 1,633.69 Million fully utilised as per objects of the issue",
+   "Dividend of Rs 1.50 per share (15%) recommended for FY 2025-26, aggregating to Rs 20.96 Million",
    "Net Worth of Rs 4,992 Million",
-   "IPO proceeds of Rs 1,633.69 Million fully utilised as per objects",
-   "Dividend of Rs 1.50 per share (15%) recommended for FY 2025-26",
+   "Debt-to-Equity Ratio of 0.22x",
+   "CSR initiatives through Anthyodaya Pratishthan Trust and Mi Mumbai Abhiyan Abhiman Pratishthan Trust focusing on education, healthcare, and skill development",
+   "Whistle Blower Policy extends to external stakeholders including customers, vendors and outsourcing partners",
    "ISO/IEC 27001:2022 certified for Data Security and Robust Information Systems",
-   "Board comprises 10 Directors: 5 Independent Directors, 5 Women Directors",
-   "CSR initiatives through Anthyodaya Pratishthan Trust and Mi Mumbai Abhiyan Abhiman Pratishthan Trust focusing on Education, Healthcare, and Community Development",
-   "The Company is a subsidiary of Krystal Family Holdings Private Limited",
-   "As on March 31, 2026, Krystal Gourmet Private Limited qualified as a Material Subsidiary of the Company in terms of Regulation 16(1)(c) of the SEBI Listing Regulations",
+   "Board composition: 10 Directors (5 Independent Directors, 5 Women Directors)",
+   "Key Managerial Personnel include Mr. Rahul Kamble (President), Mr. Dhananjay Dave (President), Mr. Kenny J. Rangel (Senior Vice President), and other senior management",
+   "The Company is a subsidiary of Krystal Family Holdings Private Limited.",
+   "As on March 31, 2026, Krystal Gourmet Private Limited qualified as a Material Subsidiary of the Company in terms of Regulation 16(1)(c) of the SEBI Listing Regulations.",
    "The Company has two Joint Ventures namely, Krystal Aquachem and Joint Venture of Nangia & Co LLP & Krystal Integrated Services Limited. However, Joint Venture of Nangia & Co LLP & Krystal Integrated Services Limited is yet to commence its business.",
-   "During the Financial Year 2024\u201325, the Company had incurred CSR expenditure aggregating to ` 45,72,811/- in excess of the minimum CSR obligation prescribed under Section 135 of the Companies Act, 2013",
-   "After giving effect to the permissible set-off of ` 45,72,811/-, the net CSR obligation of the Company for the Financial Year 2025\u201326 stood at ` 65,64,981/-. The Company has incurred CSR expenditure of ` 65,64,981/- during the year and has, therefore, fully complied with its CSR obligation for the Financial Year 2025\u201326.",
-   "The authorised share capital of the Company was increased from `15,00,00,000/- (Rupees Fifteen Crores only) divided into 1,50,00,000 equity shares of face value of `10/- each to `19,00,00,000/- (Rupees Nineteen Crores only) divided into 1,90,00,000 equity shares of face value of `10/- each",
-   "As on March 31, 2026, the issued, subscribed and paid-up equity share capital of the Company stood at `13,97,19,520/- (Rupees Thirteen Crores Ninety-Seven Lakh Nineteen Thousand Five Hundred Twenty only) divided into 1,39,71,952 equity shares of face value of `10/- each",
-   "The Board of Directors of the Company met 7 (seven) times during the Financial Year under review",
-   "The Audit Committee met 7 (seven) times during the Financial Year under review",
-   "The CSR Committee met 4 (four) times during the Financial Year under review",
-   "Two separate meetings of the Independent Directors were held on November 07, 2025 and February 24, 2026",
-   "The Company has in place a Whistle Blower Policy and Vigil Mechanism",
-   "The Company has not accepted any public deposits falling within the ambit of Section 73 of the Act",
-   "The Company has not issued and allotted any Non-Convertible Debentures during the year under review",
-   "IPO Committee and Committee of Independent Directors dissolved with effect from July 31, 2025, post successful completion of IPO process.",
-   "QIP Committee constituted on January 22, 2026 for proposed Qualified Institutions Placement; no meeting held during the year.",
-   "Capex Committee constituted on January 22, 2026; no meeting held during the year.",
-   "Finance Committee met 16 times during the year.",
-   "Tender Committee met 2 times during the year.",
-   "Risk Management Committee (RMC) met 2 times on July 31, 2025 and January 22, 2026.",
-   "Nomination, Remuneration and Compensation Committee met 4 times on April 30, 2025, July 31, 2025, January 02, 2026 and March 24, 2026.",
-   "Stakeholders Relationship Committee met 1 time on July 31, 2025.",
-   "CSR Committee met 4 times during the year; total CSR obligation for FY 2025-26 was Rs 65,64,981, fully spent.",
-   "Average net profit for CSR calculation: Rs 55,68,89,598; 2% thereof: Rs 1,11,37,792; excess spend of Rs 45,72,811 from FY 2024-25 utilized.",
-   "Foreign Exchange Earnings: Nil; Foreign Exchange Outgo: Nil (previous year Rs 7.22 Million)."
+   "During the Financial Year under review, the Company incorporated seven wholly-owned subsidiaries and one associate company in the State of Maharashtra.",
+   "Subsequent to the close of the Financial Year, the Company acquired 100% equity share capital of Citelum India Private Limited on June 29, 2026 pursuant to execution of a Share Purchase Agreement.",
+   "The authorised share capital of the Company was increased from Rs 15 Crores to Rs 19 Crores pursuant to approval of the members obtained through Postal Ballot on March 01, 2026.",
+   "The Board of Directors approved the proposal for raising funds by way of issuance of equity shares through Qualified Institutions Placement (QIP) for an aggregate amount of up to Rs 300 Crores.",
+   "The proposed funds are intended to be utilised towards working capital requirements, investment in subsidiaries, repayment/prepayment of borrowings, strategic growth initiatives including acquisitions, and general corporate purposes.",
+   "As on the date of this Report no allotment has been made pursuant to the aforesaid QIP approval.",
+   "The Company has not accepted any public deposits falling within the ambit of Section 73 of the Act.",
+   "The Company incurred CSR expenditure of Rs 65,64,981 during the Financial Year 2025-26 and has fully complied with its CSR obligation.",
+   "The Board of Directors met 7 times during the Financial Year under review.",
+   "The Audit Committee met 7 times during the Financial Year under review.",
+   "The CSR Committee met 4 times during the Financial Year under review.",
+   "Two separate meetings of the Independent Directors were held on November 07, 2025 and February 24, 2026.",
+   "The Company has implemented an information security and cyber resilience framework commensurate with the size and nature of its operations. During the year under review, no material cyber security incident or breach affecting the operations or business continuity of the Company was reported.",
+   "Foreign Exchange Earnings during the year under review was Nil as against previous year Nil and Foreign Exchange Outgo during the year under review was Nil as against previous year 7.22 Million.",
+   "The Company has registered itself on the Trade Receivables Discounting System (TReDS) platform through the service provider Mynd Solutions Private Limited (M1xchange).",
+   "The Company does not fall within the definition of a Large Corporate for FY 2025\u201326.",
+   "The IPO Committee and the Committee of Independent Directors were dissolved with effect from July 31, 2025, pursuant to the successful completion of the IPO process.",
+   "The QIP Committee was constituted on January 22, 2026, for the proposed raising of capital by way of Qualified Institutions Placement. No meeting of the QIP Committee was held during the year.",
+   "The Capex Committee was constituted on January 22, 2026. No meeting of the Capex Committee was held during the year."
   ],
   "capex_plans": [
    {
@@ -1295,22 +1364,17 @@
     "timeline": "IPO proceeds utilisation up to March 31, 2026"
    },
    {
-    "item": "QIP fund utilization for strategic growth initiatives including acquisitions",
-    "amount_cr": 300,
-    "timeline": "subject to final terms of issue"
-   },
-   {
-    "item": "Constitution of Capex Committee for ensuring effective planning, monitoring, and control over the capital expenditure of the Company",
+    "item": "Capex Committee constituted for ensuring effective planning, monitoring, and control over the capital expenditure of the Company",
     "amount_cr": null,
     "timeline": "Constituted on January 22, 2026"
    },
    {
-    "item": "Capital Expenditure Committee approval limit",
+    "item": "Capex Committee approval limit",
     "amount_cr": 10,
-    "timeline": "Ongoing"
+    "timeline": "delegated by the Board"
    },
    {
-    "item": "Capital advance for purchase of property for purpose of company guest house",
+    "item": "Capital advance for purchase of property for company guest house",
     "amount_cr": 29.253,
     "timeline": "As on March 31, 2026"
    },
@@ -1354,15 +1418,25 @@
    {
     "lender_or_type": "Directors or Directors' relatives",
     "amount_cr": 0,
-    "note": "The Company had not obtained any loan from any of the Directors or their relatives during the year."
+    "note": "During the year, the Company had not obtained any loan from any of the Directors or their relatives."
    },
    {
     "lender_or_type": "Union Bank of India, Wadala Branch, Mumbai",
     "amount_cr": 17.5,
-    "note": "Credit facilities sanctioned and availed by Krystal Gourmet Private Limited: Cash Credit facility of Rs 15.00 Crores under hybrid module and Letter of Guarantee facility of Rs 2.50 Crores."
+    "note": "Credit facilities availed by Krystal Gourmet Private Limited (wholly owned subsidiary): Cash Credit facility of Rs 15.00 Crores under hybrid module and Letter of Guarantee facility of Rs 2.50 Crores"
    },
    {
     "lender_or_type": "Borrowing in excess of paid-up capital & free reserve",
+    "amount_cr": 500,
+    "note": "Approved at EGM on September 18, 2023"
+   },
+   {
+    "lender_or_type": "Mortgage/create charge on assets",
+    "amount_cr": 500,
+    "note": "Approved at EGM on September 18, 2023"
+   },
+   {
+    "lender_or_type": "Loans, guarantees and investment under Section 186",
     "amount_cr": 500,
     "note": "Approved at EGM on September 18, 2023"
    },
@@ -1375,26 +1449,6 @@
     "lender_or_type": "Short-term borrowings",
     "amount_cr": 107.218,
     "note": "As at March 31, 2026"
-   },
-   {
-    "lender_or_type": "Bank deposits",
-    "amount_cr": null,
-    "note": "Bank deposits are lien marked against borrowings, bank guarantees and Loan for EMD"
-   },
-   {
-    "lender_or_type": "Bank deposits",
-    "amount_cr": null,
-    "note": "Bank deposits are held as margin money against bank guarantee, Loan for EMD and term loan"
-   },
-   {
-    "lender_or_type": "Secured loans",
-    "amount_cr": null,
-    "note": "Property, Plant and Equipment are subject to first charge on secured loans"
-   },
-   {
-    "lender_or_type": "Working Capital facilities",
-    "amount_cr": null,
-    "note": "Working Capital facilities is also secured against first charge on book-debts"
    },
    {
     "lender_or_type": "Non-Current Borrowings",
@@ -1412,9 +1466,29 @@
     "note": "As at March 31, 2026"
    },
    {
+    "lender_or_type": "Undrawn borrowing facilities",
+    "amount_cr": 18.62,
+    "note": "As at March 31, 2026 (excluding non-fund based facilities)"
+   },
+   {
     "lender_or_type": "Union Bank of India",
     "amount_cr": null,
-    "note": "Working capital limits in excess of Rs. 5 Crores sanctioned on basis of security of current assets"
+    "note": "Working capital limits in excess of Rs 5 crores sanctioned on security of current assets; quarterly returns filed with differences vs books of accounts for inventory, trade payables, trade receivables"
+   },
+   {
+    "lender_or_type": "Financial Institutions or banks",
+    "amount_cr": null,
+    "note": "Company has not defaulted in repayment of any loans or borrowings from Financial Institutions or banks"
+   },
+   {
+    "lender_or_type": "Term loans",
+    "amount_cr": null,
+    "note": "Term loans were applied for the purpose for which the loans were obtained"
+   },
+   {
+    "lender_or_type": "Short-term borrowings",
+    "amount_cr": null,
+    "note": "Funds raised on short-term basis have, prima facie, not been used during the year for long-term purposes"
    },
    {
     "lender_or_type": "Non-current borrowings (including current maturities)",
@@ -1427,18 +1501,8 @@
     "note": "Opening balance as at April 01, 2025"
    },
    {
-    "lender_or_type": "Long-term borrowings",
-    "amount_cr": 3.737,
-    "note": "As at March 31, 2026 (Non-current borrowings)"
-   },
-   {
-    "lender_or_type": "Short-term borrowings",
-    "amount_cr": 90.304,
-    "note": "As at March 31, 2026 (Current borrowings)"
-   },
-   {
     "lender_or_type": "Bank of Maharashtra",
-    "amount_cr": 1.83,
+    "amount_cr": 3.17,
     "note": "Vehicle loan, 9.30%, 84 monthly installments of Rs 0.37 million from Aug 2024 to Jul 2032"
    },
    {
@@ -1499,33 +1563,37 @@
    {
     "lender_or_type": "Cash Credit (Secured)",
     "amount_cr": 78.39,
-    "note": "Pari Pasu first charge on book debts, receivables, equitable mortgage of promoters' immovable properties, personal guarantee of promoters"
+    "note": "Pari Passu first charge on book debts, receivables, equitable mortgage of promoters' immovable properties, personal guarantee of promoters"
    },
    {
     "lender_or_type": "Working capital loan (From Others)",
     "amount_cr": 11.19,
     "note": "Secured"
+   },
+   {
+    "lender_or_type": "Term Loan",
+    "note": "Interest cost decreased due to repayment of Term Loan (for year ended March 31, 2025)"
    }
   ],
   "related_party": [
    {
     "party": "Volksara Techno Solutions Private Limited",
-    "nature": "Material related party transaction approved by shareholders on January 11, 2024, valid up to March 31, 2026",
+    "nature": "material related party transaction",
     "amount_cr": null
    },
    {
     "party": "Navagunjara Finance Private Limited",
-    "nature": "Material related party transaction approved by shareholders on January 11, 2024, valid up to March 31, 2026",
+    "nature": "material related party transaction",
     "amount_cr": null
    },
    {
     "party": "M/s. Volksara Techno Solutions Private Limited",
-    "nature": "Group Company; contracts include leave and license agreements, granting of loans/advances/guarantees, availing/rendering of services, reimbursement of expenses, and back-to-back service agreement.",
+    "nature": "Group Company; contracts/arrangements/transactions including leave and license agreements, granting of loans/advances/guarantee, availing of services, rendering of services, reimbursement of expenses, and back to back service agreement",
     "amount_cr": 750
    },
    {
     "party": "M/s. Navagunjara Finance Private Limited",
-    "nature": "Group Company; contracts include granting of loans/advances/guarantees, availing/rendering of services, and reimbursement of expenses.",
+    "nature": "Group Company; contracts/arrangements/transactions including granting of loans/advances/guarantee, availing of services, rendering of services, and reimbursement of expenses",
     "amount_cr": 50
    },
    {
@@ -1540,7 +1608,7 @@
    },
    {
     "party": "Advait Krystal Solar Energy SPV Private Limited",
-    "nature": "Associate company - Power Purchase Agreement for rooftop solar PV systems on BOOT model",
+    "nature": "Associate company entered into Power Purchase Agreement with government entities",
     "amount_cr": null
    },
    {
@@ -1550,13 +1618,18 @@
    },
    {
     "party": "Related party",
-    "nature": "Capital advance for negotiation of purchase of property for purpose of company guest house",
+    "nature": "Capital advance paid for negotiation of purchase of property for purpose of company guest house",
     "amount_cr": 29.253
    },
    {
     "party": "Other Group Companies",
     "nature": "Loan to Related Party",
     "amount_cr": 21.667
+   },
+   {
+    "party": "related parties",
+    "nature": "transactions with related parties",
+    "amount_cr": null
    },
    {
     "party": "Krystal Gourmet Private Limited (subsidiary)",
@@ -1594,48 +1667,46 @@
     "amount_cr": 22.68
    },
    {
-    "party": "Related party (capital advance)",
-    "nature": "Capital advance paid to related party for negotiation of purchase of property for purpose of company guest house",
-    "amount_cr": 29.25
-   },
-   {
     "party": "Volksara Techno Solutions Private Limited",
     "nature": "Payable due to demerger",
     "amount_cr": 3.92
+   },
+   {
+    "party": "Promoters/Directors/KMPs",
+    "nature": "Personal guarantee for borrowings",
+    "amount_cr": null
+   },
+   {
+    "party": "Volksara Techno Solutions Private Limited",
+    "nature": "Resulting Company from demerger of Smart city units; net payable as on appointed date",
+    "amount_cr": 3.922
    }
   ],
   "litigation": [
-   "No significant and material orders passed by Regulators or Courts or Tribunals impacting the going concern status and Company's operations in future.",
-   "No penalties levied by any regulator during the year under review.",
-   "No proceedings initiated or pending against the Company under the Insolvency and Bankruptcy Code, 2016 as at March 31, 2026.",
-   "No instances of one-time settlement with any bank or financial institution during the Financial Year under review.",
-   "No prosecution initiated and no fines or penalties imposed during the year under review under the Act, SEBI Act, SCRA, Depositories Act, Listing Agreement and Rules, Regulations and Guidelines framed under these Acts against/on the Company, its directors and officers.",
-   "Pending litigations impact on consolidated financial position \u2013 Refer Note 43 to the Consolidated Financial Statements.",
+   "There were no significant and material orders passed by the Regulators or Courts or Tribunals impacting the going concern status and the Company's operations in the future.",
+   "No penalties have been levied by any regulator during the year under review.",
+   "There were no proceedings initiated or pending against the Company under the Insolvency and Bankruptcy Code, 2016, as at the end of the Financial Year ended March 31, 2026.",
+   "No prosecution initiated and no fines or penalties imposed during the year under review under the Act, SEBI Act, SCRA, Depositories Act, Listing Agreement and Rules, Regulations and Guidelines framed under these Acts against/on the Company, its directors and officers",
+   "Pending litigations impact on consolidated financial position \u2013 Refer Note 43 to the Consolidated Financial Statements",
    "Demands raised by Income tax authorities (Rs 203.15 Million)",
    "Provident fund dues (Rs 375.13 Million)",
    "Interest liability on GST/Service Tax (Rs 79.28 Million)",
    "Demands raised by Service tax authorities (Rs 6.37 Million)",
-   "Income Tax dispute for AY 2012-13 (Rs 59.79 million) pending at High Court",
-   "Income Tax dispute for AY 2013-14 (Rs 35.17 million) pending at High Court",
-   "Income Tax dispute for AY 2014-15 (Rs 48.61 million) pending at High Court",
-   "Income Tax dispute for AY 2017-18 (Rs 38.62 million) - order received from ITAT, company planning to file appeal in High Court",
-   "Income Tax 2018-19: ITAT Order received, company planning to file appeal in High Court (Rs 20.95 million)",
-   "Service Tax 2013-14: Appeal filed at CESTAT, awaiting hearing (Rs 4.74 million)",
-   "GST 2017-18: Appeal filed with Appellate Authority, awaiting hearing (Rs 2.29 million)",
-   "GST 2018-19: Appeal filed with Appellate Authority, awaiting hearing (Rs 3.05 million)",
-   "GST 2018-19: Appeal filed with Appellate Authority, awaiting hearing (Rs 9.35 million)",
-   "GST 2019-20: Appeal filed with Appellate Authority, awaiting hearing (Rs 0.04 million)",
-   "GST 2019-20: Reply filed with State GST Office, awaiting order (Rs 0.48 million)",
-   "GST 2017-18: Appeal filed with Appellate Authority, awaiting hearing (Rs 5.63 million)",
-   "GST 2017-18 to 2019-20: Appeal filed with Appellate Authority, awaiting hearing (Rs 53.40 million)",
-   "GST 2017-18 to 2021-22: Reply filed with Dy. Comm. Office, awaiting order (Rs 0.31 million)",
-   "Provident Fund 2013-14 to 2014-15: Tribunal Court Appeal (Rs 63.94 million)",
-   "Provident Fund 1996-97 to 2016-17: Tribunal Court Appeal (Rs 55.68 million)",
-   "Provident Fund 2016-17 to 2019-20: Tribunal Court Appeal (Rs 29.17 million)",
-   "Provident Fund 2017-18 to 2023-24: Tribunal Court Appeal (Rs 219.14 million)",
-   "ESIC 2020-21: High Court Appeal (Rs 2.75 million)",
-   "ESIC 2020-21 to 2022-23: ESIC Authority Appeal (Rs 1.67 million)",
-   "ESIC 2016-17 to 2019-20: ESIC Authority Appeal (Rs 2.77 million)"
+   "Income tax disputes: AY 2012-13 (Rs 59.79 million), AY 2013-14 (Rs 35.17 million), AY 2014-15 (Rs 48.61 million) pending at High Court; AY 2017-18 (Rs 38.62 million) at ITAT, company planning High Court appeal",
+   "Income Tax 2018-19: ITAT Order received, company planning to file appeal in High Court",
+   "Service Tax 2013-14: Appeal filed at CESTAT, awaiting hearing",
+   "GST 2017-18: Appeal filed with Appellate Authority, awaiting hearing",
+   "GST 2018-19: Appeal filed with Appellate Authority, awaiting hearing (two cases)",
+   "GST 2019-20: Appeal filed with Appellate Authority, awaiting hearing (two cases)",
+   "GST 2017-18 to 2019-20: Appeal filed with Appellate Authority, awaiting hearing",
+   "GST 2017-18 to 2021-22: Reply filed with Dy. Comm. Office, awaiting order",
+   "Provident Fund 2013-14 to 2014-15: Tribunal Court Appeal",
+   "Provident Fund 1996-97 to 2016-17: Tribunal Court Appeal",
+   "Provident Fund 2016-17 to 2019-20: Tribunal Court Appeal",
+   "Provident Fund 2017-18 to 2023-24: Tribunal Court Appeal",
+   "ESIC 2020-21: High Court Appeal",
+   "ESIC 2020-21 to 2022-23: ESIC Authority Appeal",
+   "ESIC 2016-17 to 2019-20: ESIC Authority Appeal"
   ],
   "contingent_liabilities": [
    {
@@ -1663,88 +1734,80 @@
     "amount_cr": 0
    },
    {
-    "nature": "Income Tax dispute for AY 2012-13",
-    "amount_cr": 5.979
+    "nature": "Income tax disputes pending at High Court for AY 2012-13, 2013-14, 2014-15",
+    "amount_cr": 1.4356
    },
    {
-    "nature": "Income Tax dispute for AY 2013-14",
-    "amount_cr": 3.517
+    "nature": "Income tax dispute for AY 2017-18 pending at ITAT, company planning to file appeal in High Court",
+    "amount_cr": 0.3862
    },
    {
-    "nature": "Income Tax dispute for AY 2014-15",
-    "amount_cr": 4.861
+    "nature": "Income Tax Act, 1961 - AY 2018-19",
+    "amount_cr": 0.2095
    },
    {
-    "nature": "Income Tax dispute for AY 2017-18",
-    "amount_cr": 3.862
+    "nature": "Service Tax Act - AY 2013-14",
+    "amount_cr": 0.0474
    },
    {
-    "nature": "Income Tax Act, 1961 - Assessment Year 2018-19",
-    "amount_cr": 2.095
+    "nature": "Goods and Service Tax Act - AY 2017-18",
+    "amount_cr": 0.0229
    },
    {
-    "nature": "Service Tax Act - Assessment Year 2013-14",
-    "amount_cr": 0.474
+    "nature": "Goods and Service Tax Act - AY 2018-19",
+    "amount_cr": 0.0305
    },
    {
-    "nature": "Goods and Service Tax Act - Assessment Year 2017-18",
-    "amount_cr": 0.229
+    "nature": "Goods and Service Tax Act - AY 2018-19",
+    "amount_cr": 0.0935
    },
    {
-    "nature": "Goods and Service Tax Act - Assessment Year 2018-19",
-    "amount_cr": 0.305
+    "nature": "Goods and Service Tax Act - AY 2019-20",
+    "amount_cr": 0.0004
    },
    {
-    "nature": "Goods and Service Tax Act - Assessment Year 2018-19",
-    "amount_cr": 0.935
+    "nature": "Goods and Service Tax Act - AY 2019-20",
+    "amount_cr": 0.0048
    },
    {
-    "nature": "Goods and Service Tax Act - Assessment Year 2019-20",
-    "amount_cr": 0.004
+    "nature": "Goods and Service Tax Act - AY 2017-18",
+    "amount_cr": 0.0563
    },
    {
-    "nature": "Goods and Service Tax Act - Assessment Year 2019-20",
-    "amount_cr": 0.048
+    "nature": "Goods and Service Tax Act - AY 2017-18 to 2019-20",
+    "amount_cr": 0.534
    },
    {
-    "nature": "Goods and Service Tax Act - Assessment Year 2017-18",
-    "amount_cr": 0.563
+    "nature": "Goods and Service Tax Act - AY 2017-18 to 2021-22",
+    "amount_cr": 0.0031
    },
    {
-    "nature": "Goods and Service Tax Act - Assessment Year 2017-18 to 2019-20",
-    "amount_cr": 5.34
+    "nature": "Provident Fund - AY 2013-14 to 2014-15",
+    "amount_cr": 0.6394
    },
    {
-    "nature": "Goods and Service Tax Act - Assessment Year 2017-18 to 2021-22",
-    "amount_cr": 0.031
+    "nature": "Provident Fund - AY 1996-97 to 2016-17",
+    "amount_cr": 0.5568
    },
    {
-    "nature": "Provident Fund - Assessment Year 2013-14 to 2014-15",
-    "amount_cr": 6.394
+    "nature": "Provident Fund - AY 2016-17 to 2019-20",
+    "amount_cr": 0.2917
    },
    {
-    "nature": "Provident Fund - Assessment Year 1996-97 to 2016-17",
-    "amount_cr": 5.568
+    "nature": "Provident Fund - AY 2017-18 to 2023-24",
+    "amount_cr": 2.1914
    },
    {
-    "nature": "Provident Fund - Assessment Year 2016-17 to 2019-20",
-    "amount_cr": 2.917
+    "nature": "ESIC - AY 2020-21",
+    "amount_cr": 0.0275
    },
    {
-    "nature": "Provident Fund - Assessment Year 2017-18 to 2023-24",
-    "amount_cr": 21.914
+    "nature": "ESIC - AY 2020-21 to 2022-23",
+    "amount_cr": 0.0167
    },
    {
-    "nature": "ESIC - Assessment Year 2020-21",
-    "amount_cr": 0.275
-   },
-   {
-    "nature": "ESIC - Assessment Year 2020-21 to 2022-23",
-    "amount_cr": 0.167
-   },
-   {
-    "nature": "ESIC - Assessment Year 2016-17 to 2019-20",
-    "amount_cr": 0.277
+    "nature": "ESIC - AY 2016-17 to 2019-20",
+    "amount_cr": 0.0277
    }
   ]
  }

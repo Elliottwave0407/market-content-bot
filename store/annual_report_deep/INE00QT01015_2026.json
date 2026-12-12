@@ -6,7 +6,8 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 645493,
  "chunks": 17,
- "chunks_ok": 16,
+ "chunks_ok": 17,
+ "reread": 1,
  "facts": {
   "business": {
    "description": "Synergy Green Industries Limited is one of India's leading manufacturers of large, critical SG iron castings for the wind energy, gearbox and industrial sectors. Established in 2010 and part of the Shirgaokar Group, the Company serves leading domestic and global OEMs through its integrated manufacturing facilities in Kolhapur, Maharashtra.",
@@ -19,7 +20,7 @@
     {
      "name": "Wind turbine components (foundry and machined parts)",
      "share_of_revenue_pct": null,
-     "note": "Inferred from context of wind energy industry, foundry capacity expansion, and machine shop setup; no explicit product list or revenue share provided in text."
+     "note": "Inferred from industry context; not explicitly quantified in text"
     },
     {
      "name": "Grey iron castings",
@@ -47,59 +48,69 @@
      "note": "Manufacturing of moulds from related party S. B. Reshellers Pvt. Ltd."
     },
     {
-     "name": "scrap and shot blasting services",
-     "share_of_revenue_pct": null,
-     "note": "Sale of scrap & shot blasting service given to related party S. B. Reshellers Pvt. Ltd."
-    },
-    {
      "name": "sugar",
      "share_of_revenue_pct": null,
-     "note": "Purchase of Sugar from related party The Ugar Sugar Works Ltd."
+     "note": "Purchase of sugar from related party The Ugar Sugar Works Ltd."
     },
     {
      "name": "interlocking paving blocks",
      "share_of_revenue_pct": null,
-     "note": "Manufacturing of interlocking paving blocks from related party The Ugar Sugar Works Ltd."
+     "note": "Manufacturing of interlocking paving blocks from related party Tara Tiles Pvt. Ltd."
     },
     {
      "name": "design tiles and cement base products",
      "share_of_revenue_pct": null,
-     "note": "Design tiles and cement base products from related party Tara Tiles Pvt. Ltd."
+     "note": "Manufacturing of design tiles and cement base products from related party Tara Tiles Pvt. Ltd."
     },
     {
      "name": "fixed assets",
      "share_of_revenue_pct": null,
-     "note": "Purchase of Fixed Assets from related parties Airochem Engineering Co. and Tara Tiles Pvt. Ltd."
+     "note": "Purchase of fixed assets from related parties Airochem Engineering Co. and Tara Tiles Pvt. Ltd."
     },
     {
      "name": "Windmill Castings",
-     "share_of_revenue_pct": 61.9,
-     "note": "Revenue from sale of products for year ended March 31, 2026"
+     "share_of_revenue_pct": null,
+     "note": "Revenue: Rs 22,333.04 lakh (2026), Rs 25,000.88 lakh (2025)"
     },
     {
      "name": "Other Castings",
-     "share_of_revenue_pct": 38.0,
-     "note": "Revenue from sale of products for year ended March 31, 2026"
+     "share_of_revenue_pct": null,
+     "note": "Revenue: Rs 13,714.09 lakh (2026), Rs 10,487.91 lakh (2025)"
     },
     {
      "name": "Sale of Services",
-     "share_of_revenue_pct": 0.0,
-     "note": "Revenue from sale of services for year ended March 31, 2026"
+     "share_of_revenue_pct": null,
+     "note": "Revenue: Rs 0.11 lakh (2026), Rs 12.42 lakh (2025)"
     },
     {
      "name": "Sale of Pattern",
-     "share_of_revenue_pct": 0.9,
-     "note": "Other operating revenue for year ended March 31, 2026"
+     "share_of_revenue_pct": null,
+     "note": "Revenue: Rs 328.32 lakh (2026), Rs 453.23 lakh (2025)"
     },
     {
      "name": "Export Incentive",
-     "share_of_revenue_pct": 0.7,
-     "note": "Other operating revenue for year ended March 31, 2026"
+     "share_of_revenue_pct": null,
+     "note": "Revenue: Rs 249.79 lakh (2026), Rs 236.37 lakh (2025)"
     },
     {
      "name": "Sale of Scrap",
-     "share_of_revenue_pct": 0.0,
-     "note": "Other operating revenue for year ended March 31, 2026"
+     "share_of_revenue_pct": null,
+     "note": "Revenue: Rs 16.59 lakh (2026), Rs 36.10 lakh (2025)"
+    },
+    {
+     "name": "Plant and machinery",
+     "share_of_revenue_pct": null,
+     "note": "Capitalized amount of Rs 11,171.03 Lakhs during the year"
+    },
+    {
+     "name": "Land and building",
+     "share_of_revenue_pct": null,
+     "note": "Capitalized amount of Rs 4,109.60 Lakhs during the year"
+    },
+    {
+     "name": "Dies and moulds",
+     "share_of_revenue_pct": null,
+     "note": "Capitalized amount of Rs 1,282.79 Lakhs during the year"
     }
    ],
    "customers": [
@@ -115,6 +126,9 @@
     "Terex",
     "Milacron",
     "Wilo",
+    "Vestas Nacelles America Inc. (24.41% of revenue in 2026, 25.35% in 2025)",
+    "Vestas Wind Technology India Pvt. Ltd. (15.57% of revenue in 2026, 21.99% in 2025)",
+    "Flender Drives Pvt Ltd (9.72% of revenue in 2026, 10.91% in 2025)",
     "Vestas Nacelles America Inc.",
     "Vestas Wind Technology India Pvt. Ltd.",
     "Flender Drives Pvt Ltd"
@@ -137,22 +151,26 @@
      "share_pct": null
     },
     {
-     "name": "Over 22 countries",
+     "name": "export",
+     "share_pct": null
+    },
+    {
+     "name": "domestic",
      "share_pct": null
     }
    ],
    "plants": [
     {
      "location": "C-18, Five Star MIDC, Kagal, Tal. Hatkanangle, Kolhapur-416216, Maharashtra",
-     "capacity": "Foundry capacity 45,000 TPA; Machining and coating capacity 20,000 TPA; Captive solar capacity 10 MW"
+     "capacity": "Foundry capacity 45,000 TPA; Machining and coating capacity 20,000 TPA; Max single piece weight 30 MT; Captive solar capacity 10 MW"
     },
     {
-     "location": "Kolhapur",
-     "capacity": "Foundry capacity enhanced; machine shop being set up; additional space, mould boxes, machining tooling, auxiliary equipment, and safety equipment planned for FY 2026-27"
+     "location": "Kolhapur (implied from registered office/place of meeting)",
+     "capacity": "Foundry capacity enhanced; machine shop being set up; expansion planned for FY 2026-27"
     },
     {
      "location": "Not specified",
-     "capacity": "Brownfield foundry expansion completed; expected to reduce power consumption by ~5% through economies of scale; solar generation capacity increased from 2 MW to 10 MW; plans for additional 6 MW wind energy access via PPA to support production up to 20,000 MT"
+     "capacity": "Brownfield foundry expansion completed; captive solar generation capacity increased from 2 MW to 10 MW; plans to increase renewable energy portfolio to support production up to 20,000 MT"
     },
     {
      "location": "C-18, Five Star MIDC, Kagal, Tal. Hatkanangle, Kolhapur \u2013 416216, Maharashtra",
@@ -163,11 +181,11 @@
      "capacity": ""
     },
     {
-     "location": "C-18, MIDC, Kagal, Kolhapur",
+     "location": "C-18, MIDC, Kagal",
      "capacity": ""
     },
     {
-     "location": "F-6, Kagal, Kolhapur",
+     "location": "F-6, Kagal location",
      "capacity": ""
     },
     {
@@ -188,31 +206,39 @@
     },
     {
      "location": "Five Star MIDC, Kagal, Kolhapur-416216, Maharashtra",
-     "capacity": "Foundry capacity expansion from 30,000 MT/Annum to 45,000 MT/Annum; New Fettling Shop 45,000 MT/Annum; 10,000 MT/Annum machining capacity; Solar plant for captive consumption"
+     "capacity": "Foundry capacity expansion from 30,000 MT/Annum to 45,000 MT/Annum; New Fettling Shop 45,000 MT/Annum; 10,000 MT/Annum new machining capacity"
     },
     {
-     "location": "Unit 1 and Unit 2",
-     "capacity": "expansion of existing Unit 1 and Unit 2 machine shop and fettling shop"
+     "location": "Unit 1",
+     "capacity": "Expanded during the year"
     },
     {
-     "location": "Village Sayane BK, Taluka Malegaon, District Nashik (Solar power plant)",
+     "location": "Unit 2 machine shop and fettling shop",
+     "capacity": "Expanded during the year"
+    },
+    {
+     "location": "C-18, MIDC, Kagal, Kolhapur",
      "capacity": ""
     },
     {
-     "location": "Mouje Rajuri, Sangola, Solapur (Solar power plant)",
+     "location": "F-6 & F-7/2, Kagal, Kolhapur",
      "capacity": ""
     },
     {
      "location": "Kagal - Hatkanangale Five Star Industrial Area, Kolhapur-416216",
      "capacity": ""
+    },
+    {
+     "location": "Five Star MIDC, Kagal, Kolhapur-416216, Maharashtra",
+     "capacity": "Foundry capacity of 30,000 MT/Annum to enhance the foundry capacity up to 45,000 MT/Annum; New Fettling Shop (Foundry Expansion) 45,000 MT/Annum Capacity; 10,000 MT/Annum of new machining capacity"
     }
    ],
    "raw_materials": [
     "pig iron",
     "CRCA scrap",
-    "Input material largely procured from local suppliers",
     "Raw materials and components",
-    "Pattern Stock"
+    "Pattern Stock",
+    "Stores and spares"
    ],
    "value_chain_position": "manufacturer",
    "end_markets": [
@@ -223,7 +249,6 @@
     "plastic injection",
     "pumps",
     "Renewable energy",
-    "Wind energy (onshore and offshore)",
     "wind turbine"
    ],
    "brands_or_certifications": [
@@ -232,6 +257,8 @@
     "ISO 45001",
     "ISO 9001:2015 \u2013 Quality Management",
     "ISO 14001:2015 \u2013 Environmental Management",
+    "Good Manufacturing Practices (GMP)",
+    "NABL accredited laboratory",
     "ISO 45001:2018 \u2013 Occupational Health and Safety",
     "ISO 50001:2018 \u2013 Energy Management",
     "ISO 27001:2022 \u2013 Information Security Management",
@@ -245,23 +272,19 @@
     "period": "FY 2026-27"
    },
    {
-    "statement": "India's growth in FY27 is projected at 6.6% (World Bank); Middle East conflict raises energy prices, disrupts supply chains, and weighs on domestic and external demand. Importance of energy diversification, accelerated transition to renewables, and prudent fiscal management underscored.",
-    "period": "FY27"
+    "statement": "India's growth in FY27 projected at 6.6% (World Bank); MNRE targets 8\u201310 GW annual onshore wind tenders through 2030 across eight key states; offshore wind focus with 70 GW target off Gujarat and Tamil Nadu; 4 GW tender in Tamil Nadu and 500 MW in Gujarat announced; INR 7,453 crore VGF scheme approved for 1 GW offshore capacity and port upgrades; ISTS charge waiver until 2032. Global wind industry added record 165 GW in 2025; renewables projected 70% of world electricity by 2050. Middle East conflict raises energy prices, disrupts supply chains, weighs on demand. Importance of energy diversification, renewables transition, and prudent fiscal management underscored.",
+    "period": "FY27 and beyond"
    },
    {
-    "statement": "MNRE targets 8\u201310 GW annual onshore wind tenders through 2030 across eight key states; offshore wind focus with 70 GW target off Gujarat and Tamil Nadu; 4 GW tender in Tamil Nadu and 500 MW in Gujarat announced; INR 7,453 crore VGF scheme approved for 1 GW offshore capacity and port upgrades with ISTS charge waiver until 2032.",
-    "period": "Through 2030"
-   },
-   {
-    "statement": "Global wind capacity reached nearly 1,300 GW in 2025, led by China, US, and India; offshore wind surpassing 75 GW; COP28 mandate to triple renewable capacity to 11,000 GW by 2030; India targeting 140 GW offshore wind by 2050; India remained fastest-growing major economy in FY26 at 7.6% growth",
+    "statement": "Global wind capacity reached nearly 1,300 GW in 2025, led by robust onshore expansions in China, the United States, and India; offshore wind surpassed 75 GW. Demand stimulated by falling technology costs, rollout of larger 15+ MW turbines, and maturing offshore sector. COP28 mandate to triple global renewable capacity to 11,000 GW by 2030. India remains fastest-growing major economy with 7.6% growth in FY26. Countries like Japan, South Korea, Australia, Vietnam, Philippines, Kenya setting ambitious offshore wind targets.",
     "period": "2025-2030"
    }
   ],
   "capex_plans": [
    {
-    "item": "Brownfield foundry expansion from 30,000 TPA to 45,000 TPA, enhancement of single piece weight from 23 MT to 30 MT, new fettling and inspection facility, state-of-the-art machining and surface treatment facilities (20,000 TPA), expansion of captive solar power from 2 MW to 10 MW",
+    "item": "Brownfield foundry expansion, in-house machining, captive solar power (completed)",
     "amount_cr": 217,
-    "timeline": "Executed over the past 12-18 months, completed in FY 2025-26"
+    "timeline": "Executed over the past 12-18 months"
    },
    {
     "item": "Additional space and material handling, investments in production ramp up like mould boxes and machining tooling, auxiliary equipment and equipment to enhance safety and environment",
@@ -269,52 +292,47 @@
     "timeline": "FY 2026-27"
    },
    {
-    "item": "Captive solar generation capacity increase from 2 MW to 10 MW",
+    "item": "Captive solar generation capacity increase",
     "amount_cr": null,
-    "timeline": "Completed during FY2025-26"
+    "timeline": "Completed during FY2025-26 (from 2 MW to 10 MW)"
    },
    {
     "item": "Additional 6 MW wind energy access through PPA",
     "amount_cr": null,
-    "timeline": "Planned to support production up to 20,000 MT"
+    "timeline": "Planned"
    },
    {
-    "item": "State-of-the-art machining and surface treatment facility commissioned",
+    "item": "State-of-the-art machining and surface treatment facility",
+    "amount_cr": null,
+    "timeline": "Commissioned during FY2025-26"
+   },
+   {
+    "item": "Infrared Oven installation",
     "amount_cr": null,
     "timeline": "During FY2025-26"
    },
    {
-    "item": "Infrared Oven installation to reduce coating cycle time",
+    "item": "Thermal reclamation plant",
+    "amount_cr": null,
+    "timeline": "Implemented during FY2025-26"
+   },
+   {
+    "item": "Brownfield foundry expansion",
+    "amount_cr": null,
+    "timeline": "Completed during FY2025-26"
+   },
+   {
+    "item": "Shopfloor digitization through IoT-enabled systems",
     "amount_cr": null,
     "timeline": "During FY2025-26"
    },
    {
-    "item": "Thermal reclamation plant implementation improving sand reclamation from 90% to 98%",
-    "amount_cr": null,
-    "timeline": "During FY2025-26"
-   },
-   {
-    "item": "Brownfield foundry expansion completed",
-    "amount_cr": null,
-    "timeline": "During FY2025-26"
-   },
-   {
-    "item": "Property, Plant and Equipment additions",
-    "amount_cr": 168.77,
+    "item": "Payments for PPE and Intangible assets (including lease premium)",
+    "amount_cr": 138.31,
     "timeline": "FY 2025-26"
    },
    {
-    "item": "Capital Work-in-Progress additions",
-    "amount_cr": 194.24,
-    "timeline": "FY 2025-26"
-   },
-   {
-    "item": "Right of Use Assets additions",
-    "amount_cr": 1.03,
-    "timeline": "FY 2025-26"
-   },
-   {
-    "item": "Capital Work-in-Progress (Projects in Progress)",
+    "item": "Capital Work-in-progress (Projects in Progress)",
     "amount_cr": 47.46,
     "timeline": "As at March 31, 2026"
    },
@@ -326,58 +344,77 @@
    {
     "item": "Capital expenditure for enhancement of present foundry capacity of 30,000 MT/Annum to enhance the foundry capacity up to 45,000 MT/Annum (Including GST)",
     "amount_cr": 8.8475,
-    "timeline": "utilised up to March 31, 2026"
+    "timeline": "As per Right Issue Proceeds utilization up to March 31, 2026"
    },
    {
     "item": "Capital Expenditure for setting up New Fettling Shop (Foundry Expansion) 45,000 MT/Annum Capacity at Five Star MIDC, Kagal, Kolhapur-416216, Maharashtra (Including GST)",
     "amount_cr": 5.01,
-    "timeline": "utilised up to March 31, 2026"
+    "timeline": "As per Right Issue Proceeds utilization up to March 31, 2026"
    },
    {
     "item": "Capital Expenditure to build 10,000 MT/Annum of new machining capacity at Five Star MIDC, Kagal, Kolhapur-416216, Maharashtra (Including GST)",
     "amount_cr": 14.4545,
-    "timeline": "utilised up to March 31, 2026"
+    "timeline": "As per Right Issue Proceeds utilization up to March 31, 2026"
    },
    {
     "item": "Installation of Solar plant for Captive consumption (Including GST)",
     "amount_cr": 7.078,
-    "timeline": "utilised up to March 31, 2026"
+    "timeline": "As per Right Issue Proceeds utilization up to March 31, 2026"
    },
    {
     "item": "General Corporate Purposes (Including GST) - includes floor-type milling and boring machines under new machining capacity",
     "amount_cr": 8.5325,
-    "timeline": "utilised up to March 31, 2026"
-   },
-   {
-    "item": "Right Issue Related Expenses (Excluding GST)",
-    "amount_cr": 2.0,
-    "timeline": "utilised up to March 31, 2026"
+    "timeline": "As per Right Issue Proceeds utilization up to March 31, 2026"
    },
    {
     "item": "Property, plant and equipment capitalization",
-    "amount_cr": 169.86,
+    "amount_cr": 169.8561,
     "timeline": "Year ended March 31, 2026"
    },
    {
     "item": "Plant and machinery",
-    "amount_cr": 111.71,
+    "amount_cr": 111.7103,
     "timeline": "Year ended March 31, 2026"
    },
    {
     "item": "Land and building",
-    "amount_cr": 41.1,
+    "amount_cr": 41.096,
     "timeline": "Year ended March 31, 2026"
    },
    {
     "item": "Dies and moulds",
-    "amount_cr": 12.83,
+    "amount_cr": 12.8279,
     "timeline": "Year ended March 31, 2026"
+   },
+   {
+    "item": "Capital expenditure for enhancement of present foundry capacity of 30,000 MT/Annum to enhance the foundry capacity up to 45,000 MT/Annum (Including GST)",
+    "amount_cr": 8.8475,
+    "timeline": "Fund utilised up to March 31, 2026"
+   },
+   {
+    "item": "Capital Expenditure for setting up New Fettling Shop (Foundry Expansion) 45,000 MT/Annum Capacity at Five Star MIDC, Kagal, Kolhapur-416216, Maharashtra (Including GST)",
+    "amount_cr": 5.01,
+    "timeline": "Fund utilised up to March 31, 2026"
+   },
+   {
+    "item": "Capital Expenditure to build 10,000 MT/Annum of new machining capacity at Five Star MIDC, Kagal, Kolhapur-416216, Maharashtra (Including GST)",
+    "amount_cr": 14.4545,
+    "timeline": "Fund utilised up to March 31, 2026"
+   },
+   {
+    "item": "Installation of Solar plant for Captive consumption (Including GST)",
+    "amount_cr": 7.078,
+    "timeline": "Fund utilised up to March 31, 2026"
    }
   ],
   "orders_or_contracts": [
    {
     "statement": "The executable order book for FY 2026-27 is projected to grow by over 33% compared to the previous year, surpassing the \u20b9500 crore mark.",
     "value_cr": 500
+   },
+   {
+    "statement": "Omnibus approval for all related party transactions obtained in Audit Committee Meeting and Board Meeting held on May 09, 2025 for FY 2026-27",
+    "value_cr": null
    },
    {
     "statement": "Refer Note No.35 for estimated amount of contracts remaining to be executed on capital account.",
@@ -394,61 +431,58 @@
    "Policy instability, permitting delays, and grid infrastructure issues in wind sector",
    "West Asia conflict putting pressure on input raw material prices",
    "One-quarter lag in passing on changes in input prices to customers",
-   "Middle East conflict raising energy prices",
-   "Supply chain disruptions",
-   "Weighing on domestic and external demand",
-   "Ongoing conflict in Middle East creating unexpected headwinds",
+   "Middle East conflict raises energy prices, disrupts supply chains, and weighs on domestic and external demand",
+   "Inflation and interest rate volatility (RBI cut policy rate by 125 bps before moving to neutral stance)",
+   "Dependence on government policy (RPO trajectory, VGF scheme, ISTS waiver) for wind sector growth",
+   "Ongoing conflict in the Middle East creating unexpected headwinds",
    "Elevated energy prices and supply chain disruptions increasing inflationary pressures",
-   "Dampening of private consumption and erosion of investor confidence",
+   "Dampened private consumption and eroded investor confidence",
    "risk of fraud, misconduct and unethical behavior",
    "The Company is exposed to the risk of price fluctuations while exporting the castings, which are proactively managed.",
-   "The Company has a robust framework in place to protect its interests from risks arising out of market volatility.",
-   "As exposure to the foreign exchange risk is not significant, the Company has decided not to hedge the currency risk.",
-   "Pending litigations on financial position (Note 34)",
-   "Material foreseeable losses on long-term contracts including derivative contracts (Note 18)",
-   "Benami property proceedings risk",
-   "Fraud risk involving collusion, forgery, intentional omissions, misrepresentations, or override of internal control",
+   "The Company has decided not to hedge the currency risk as exposure to foreign exchange risk is not significant.",
+   "The company has disclosed the impact of pending litigations on its financial position (Refer Note 34 to the Standalone Financial Statements)",
+   "The company has made provision, as required under the applicable law or accounting Standards, for material foreseeable losses, if any, on long-term contracts including derivative contracts (Refer Note 18 to the Standalone Financial Statements)",
+   "Statutory Impact of New Labour Codes of Rs 65.42 lakhs recognized as exceptional item",
    "No provision for impairment loss is made during the year.",
    "Company has hypothecated / mortgaged all above assets as security for borrowings.",
    "Trade receivables are non-interest bearing and generally on terms of 90 to 120 days.",
    "The Company has entered into certain Supplier Finance Arrangements (SFA) with finance providers during the year. Outstanding amount for the same as on March 31, 2026 is `1,770.30 Lakhs. Payment Terms for the same are 90 days.",
+   "There is no continuing default, as at the balance sheet date, in repayment of any of the above loans & interest thereon.",
    "Liability Risk: Asset liability Mismatch Risk, Discount Rate Risk, Future Salary Escalation and Inflation Risk",
    "Asset Risk: Plan assets maintained in trust fund managed by LIC",
    "Company has concentration risk as customer base is not widely distributed, almost 74% of total revenue is contributed by top six customers both economically and geographically.",
+   "Foreign currency risk relates primarily to the Company's operating activities (when revenue, expense, assets & liabilities is denominated in a foreign currency).",
+   "Interest rate risk: Company manages its interest rate risk by having a balanced portfolio of fixed and variable rate loans and borrowings.",
+   "Liquidity risk: The company may not be able to meet its present and future cash flow and collateral obligations without incurring unacceptable losses.",
    "Credit risk from trade receivables and financing activities.",
-   "Liquidity risk - risk that company may not be able to meet present and future cash flow and collateral obligations.",
-   "Market risk including interest rate risk, foreign currency risk, and other price risk.",
-   "Foreign currency exposure risk - EUR, USD, GBP, CNY exposures.",
-   "Inventory valuation and existence risk due to volume of transactions and physical inventory across locations",
-   "Capitalization and useful life estimation risk for property, plant and equipment involving management judgement",
-   "Assessment of slow-moving and obsolete inventory provisions",
-   "Credit risk on trade receivables",
-   "Interest rate risk on borrowings",
-   "Foreign currency risk on borrowings",
-   "Liquidity risk management",
-   "Asset liability Mismatch Risk: Risk which arises if there is a mismatch in the duration of the assets relative to the liabilities.",
-   "Discount Rate Risk: Variations in the discount rate used to compute the present value of the liabilities may seem small, but in practise can have a significant impact on the defined benefit liabilities."
+   "Judgement involved in determining whether capitalisation meets recognition requirements under Ind AS",
+   "Assessment of useful life of plant and machinery involves management judgement, technical assessment, consideration of historical experiences, anticipated technological changes",
+   "Inventory valuation involves significant management judgment in determining net realizable value, assessment of slow-moving and obsolete inventory, and estimation of inventory provisions",
+   "Inherent risk relating to existence and valuation of inventories considering volume of inventory transactions and physical inventory held across locations",
+   "PPE pledged as security",
+   "Credit risk of trade receivables",
+   "Interest risk, foreign currency risk and liquidity risk",
+   "Asset liability Mismatch Risk",
+   "Discount Rate Risk",
+   "Concentration risk as customer base is not widely distributed, almost 74% of total revenue is contributed by top six customers both economically and geographically.",
+   "Foreign currency risk relates primarily to the group's operating activities (when revenue, expense, assets & liabilities is denominated in a foreign currency).",
+   "Liquidity risk is the risk that the group may not be able to meet its present and future cash flow and collateral obligations without incurring unacceptable losses.",
+   "Interest rate risk is the risk that the fair value or future cash flows of a financial instrument will fluctuate because of changes in market interest rates.",
+   "Credit risk from its operating activities (primarily trade receivables) and from its financing activities, foreign exchange transactions and other financial instruments.",
+   "Asset Risk: The group has no control over the management of funds but this option provides a high level of safety for the total corpus.",
+   "Future Salary Escalation and Inflation Risk: Rising salaries will often result in higher future defined benefit payments resulting in a higher present value of liabilities especially unexpected salary increases provided at management's discretion may lead to uncertainties in estimating this increasing risk.",
+   "Pending notification of final central and state rules and related legal guidance under new Labour Codes (Code on Wages 2019, Industrial Relations Code 2020, Code on Social Security 2020, Occupational Safety, Health and Conditions Code 2020); group has estimated obligations based on current interpretations and actuarial valuations."
   ],
   "borrowings": [
    {
     "lender_or_type": "Foreign Currency Term Loans (FCTL)",
     "amount_cr": null,
-    "note": "The Company has availed Foreign Currency Term Loans (FCTL) and implemented currency swap arrangements to establish a natural hedge against export earnings."
+    "note": "Implemented currency swap arrangements to establish a natural hedge against export earnings."
    },
    {
-    "lender_or_type": "HDFC Bank Limited",
-    "amount_cr": null,
-    "note": "Banker"
-   },
-   {
-    "lender_or_type": "Saraswat Co-operative Bank Limited",
-    "amount_cr": null,
-    "note": "Banker"
-   },
-   {
-    "lender_or_type": "IndusInd Bank Limited",
-    "amount_cr": null,
-    "note": "Banker"
+    "lender_or_type": "Borrowing limit approved by shareholders",
+    "amount_cr": 250,
+    "note": "Increased from Rs. 200.00 Crores to Rs. 250.00 Crores u/s 180(1)(c) of Companies Act 2013."
    },
    {
     "lender_or_type": "Financial institutions, Banks, Body Corporate or any other lender",
@@ -456,84 +490,94 @@
     "note": "Borrowing limit proposed to be increased from Rs.200 crores to Rs.250 crores under Section 180(1)(c) of Companies Act, 2013; mortgage/charge on movable/immovable properties authorized under Section 180(1)(a)"
    },
    {
-    "lender_or_type": "Company loan to ESOP Trust",
-    "amount_cr": 0.411,
-    "note": "Loan disbursed by Company to Synergy Green Industries Limited ESOP Trust during FY2025-26: INR 41,10,000; outstanding at year-end: INR 41,10,000"
+    "lender_or_type": "Deposits from members",
+    "amount_cr": 6.0,
+    "note": "Accepted deposits of Rs.60.00 lakhs during FY2025-26"
    },
    {
-    "lender_or_type": "Banks/Financial Institutions - Long Term Borrowings",
+    "lender_or_type": "Deposits from members",
+    "amount_cr": 19.0,
+    "note": "Repaid deposits of Rs.190.00 lakhs during FY2025-26"
+   },
+   {
+    "lender_or_type": "Deposits from members",
+    "amount_cr": 5.075,
+    "note": "Deposits yet to be matured: Rs.507.50 lakhs"
+   },
+   {
+    "lender_or_type": "Loan to ESOP Trust",
+    "amount_cr": 0.411,
+    "note": "Amount of loan disbursed by Company to Trust during the year: INR 41,10,000; Amount outstanding: INR 41,10,000"
+   },
+   {
+    "lender_or_type": "Long Term Borrowings",
     "amount_cr": 148.0,
     "note": "As at March 31, 2026"
    },
    {
-    "lender_or_type": "Banks/Financial Institutions - Short Term Borrowings",
+    "lender_or_type": "Short Term Borrowings",
     "amount_cr": 102.39,
     "note": "As at March 31, 2026"
    },
    {
-    "lender_or_type": "Working capital limits",
+    "lender_or_type": "Working capital limits from banks/financial institutions",
     "amount_cr": null,
     "note": "Sanctioned in excess of five crore rupees on security of current assets"
    },
    {
-    "lender_or_type": "Term Loan from IndusInd Bank (Account No.510003494282)",
+    "lender_or_type": "IndusInd Bank - Term Loan (Account No.510003494282)",
     "amount_cr": 6.38,
-    "note": "Secured by hypothecation of plant & machineries, and equitable mortgage of factory land and building. Charge over current assets as Collateral security. First Pari passu charge on entire fixed assets with Saraswat Co-operative Bank Ltd & HDFC Bank and second Pari passu charge on hypothecation of entire current assets. Repayable in 16 Quarterly Instalments of `79.72 Lakhs each, last instalment Jan 2027."
+    "note": "9.25% interest, 16 Quarterly Instalments of `79.72 Lakhs, last instalment Jan 2027, secured by hypothecation of plant & machineries, equitable mortgage of factory land and building at C-18, Kagal"
    },
    {
-    "lender_or_type": "Term Loan from IndusInd Bank (Account No.510100000562)",
+    "lender_or_type": "IndusInd Bank - Term Loan (Account No.510100000562)",
     "amount_cr": 6.37,
-    "note": "Secured by hypothecation of Solar power plant at Village Sayane BK, Taluka Malegaon, District Nashik. First Pari passu charge on entire fixed assets at C-18, MIDC, Kagal with Saraswat Co-operative Bank Ltd & HDFC Bank and second Pari passu charge on hypothecation of entire current assets. Repayable in 20 Quarterly Instalments of `31.86 Lakhs each, last instalment May 2030."
+    "note": "9.25% interest, 20 Quarterly Instalments of `31.86 Lakhs, last instalment May 2030, secured by hypothecation of Solar power plant at Village Sayane BK, Taluka Malegaon, District Nashik"
    },
    {
-    "lender_or_type": "Term Loan from Saraswat Bank (Multiple Accounts)",
+    "lender_or_type": "Saraswat Bank - Multiple Term Loans",
     "amount_cr": 107.42,
-    "note": "Secured by hypothecation of plant & machineries, tools, Equipment & Other fixed assets and equitable mortgage of factory land and building at C-18, Kagal location. Charge over current assets as Collateral security. First Pari passu charge on entire fixed assets with IndusInd Bank Ltd & HDFC Bank and second Pari passu charge on hypothecation of entire current assets at Kagal Location. Various repayment schedules."
+    "note": "PLR-7.25% interest, various repayment schedules, secured by hypothecation of plant & machineries, tools, equipment & other fixed assets and equitable mortgage of factory land and building at C-18 and F-6, Kagal locations"
    },
    {
-    "lender_or_type": "Term Loan from Saraswat Bank (Account No.910000000098287)",
-    "amount_cr": 18.83,
-    "note": "Secured by hypothecation of plant & machineries, tools, Equipment & Other fixed assets and prime cum collateral equitable mortgage of factory land and building at F-6, Kagal location. Repayable in monthly instalments, last instalment Oct'31."
-   },
-   {
-    "lender_or_type": "Term Loan from HDFC Bank (Account No.007LN76252740001)",
-    "amount_cr": 34.38,
-    "note": "Secured by first Pari Passu charge on entire fixed assets movable & immovable, both present & future, financed by HDFC Bank, situated at C-18 and at F-6 & F-7/2, Kagal, Kolhapur and second pari passu charge on entire current assets as a collateral security. Repayable in 84 Equated Monthly Instalments of `57.85 lakhs each, last instalment Oct 33."
-   },
-   {
-    "lender_or_type": "Term Loan from Saraswat Bank (Account No.910000000043515) - Foreign Currency Term Loan",
+    "lender_or_type": "Saraswat Bank - Foreign Currency Term Loan (Account No.910000000043515)",
     "amount_cr": 1.76,
-    "note": "Secured by hypothecation of Solar power plant at Mouje Rajuri, Sangola, Solapur. Repayable in 55 Monthly instalments of US $0.081 Lakhs each, last instalment Apr 27."
+    "note": "SOFR + 200bps, 55 Monthly instalments of US $0.081 Lakhs, last instalment Apr 2027"
    },
    {
-    "lender_or_type": "Vehicle Loans from Saraswat Bank and ICICI Bank",
-    "amount_cr": 0.78,
-    "note": "Secured by hypothecation of Vehicles. Various interest rates (8.20%-8.55%) and tenures (36-60 months)."
+    "lender_or_type": "HDFC Bank - Term Loan (Account No.007LN76252740001)",
+    "amount_cr": 34.38,
+    "note": "7.85% interest, 84 Equated Monthly Instalments of `57.85 lakhs, last instalment Oct 2033, secured by first Pari Passu charge on entire fixed assets at C-18, F-6 & F-7/2, Kagal"
    },
    {
-    "lender_or_type": "Deposits from Directors, relatives of Directors, members and other body corporates",
-    "amount_cr": 6.38,
-    "note": "Unsecured, repayable on maturity @ 9% p.a.- 11% p.a. interest."
+    "lender_or_type": "Saraswat Bank - Vehicle Loans",
+    "amount_cr": 0.77,
+    "note": "8.20%-8.55% interest, 36-60 monthly instalments, secured by hypothecation of vehicles"
    },
    {
-    "lender_or_type": "Preference Share Capital",
-    "amount_cr": 10.71,
-    "note": "10% Cumulative Redeemable Preference Shares of `100 each. Redeemable at any time after completion of one year but within twenty years from the date of allotment. Held by S. B. Reshellers Pvt. Ltd. (55.65%) and The Ugar Sugar Works Ltd (44.35%)."
+    "lender_or_type": "ICICI Bank - Vehicle Loan",
+    "amount_cr": 0.0,
+    "note": "8.30% interest, 60 monthly instalments, last instalment paid as on 15th July 2025"
    },
    {
-    "lender_or_type": "Cash Credit from Saraswat Co-Operative Bank, IndusInd Bank & HDFC Bank",
+    "lender_or_type": "Deposits from Directors, relatives, members and body corporates",
+    "amount_cr": 5.08,
+    "note": "9%-11% p.a. interest, repayable on maturity"
+   },
+   {
+    "lender_or_type": "Cash Credit - Saraswat Co-Operative Bank, IndusInd Bank & HDFC Bank",
     "amount_cr": 60.81,
-    "note": "Secured against Hypothecation of stock, book debts, current and future, and collateral security in nature of equitable mortgage of factory land and building and extended charge on Plant and Machineries. Repayable on demand. Interest rates: Saraswat at PLR-7.25% p.a., IndusInd & HDFC at 7.75% p.a."
+    "note": "Secured against hypothecation of stock, book debts, equitable mortgage of factory land and building, extended charge on Plant and Machineries. Saraswat: PLR-7.25%, IndusInd & HDFC: 7.75%"
    },
    {
     "lender_or_type": "Packing Credit",
     "amount_cr": 0.0,
-    "note": "Outstanding as at March 31, 2026 is nil."
+    "note": "Outstanding as at March 31, 2025: `971.47 Lakhs"
    },
    {
     "lender_or_type": "Overdraft against FD",
     "amount_cr": 0.0,
-    "note": "Outstanding as at March 31, 2026 is nil."
+    "note": "Outstanding as at March 31, 2025: `3,455.87 Lakhs"
    },
    {
     "lender_or_type": "Bills Payable",
@@ -543,7 +587,12 @@
    {
     "lender_or_type": "Supplier Finance Arrangements (SFA)",
     "amount_cr": 17.7,
-    "note": "The Company has entered into certain Supplier Finance Arrangements (SFA) with finance providers during the year. Outstanding amount as on March 31, 2026 is `1,770.30 Lakhs. Payment Terms are 90 days. No collateral or guarantees provided to finance provider."
+    "note": "Primary objective to benefit suppliers with early payments, no collateral/guarantees provided, payment terms 90 days, outstanding as on March 31, 2026: `1,770.30 Lakhs"
+   },
+   {
+    "lender_or_type": "Preference Share Capital",
+    "amount_cr": 10.71,
+    "note": "10% fixed preferential dividend, cumulative, redeemable after 1 year but within 20 years from allotment. S. B. Reshellers Pvt. Ltd. holds 55.65%, The Ugar Sugar Works Ltd holds 44.35%"
    },
    {
     "lender_or_type": "Long Term Borrowings",
@@ -558,128 +607,128 @@
    {
     "lender_or_type": "Total Borrowings (Debt)",
     "amount_cr": 250.3926,
-    "note": "As at March 31, 2026 for gearing ratio calculation"
+    "note": "As at March 31, 2026 for Gearing Ratio calculation"
    },
    {
-    "lender_or_type": "Long Term Borrowings",
-    "amount_cr": 148.0,
-    "note": "As at March 31, 2026"
-   },
-   {
-    "lender_or_type": "Short Term Borrowings",
-    "amount_cr": 102.39,
-    "note": "As at March 31, 2026"
-   },
-   {
-    "lender_or_type": "IndusInd Bank (Term Loan A/c 510003494282)",
+    "lender_or_type": "IndusInd Bank (Term Loan Account No.510003494282)",
     "amount_cr": 6.38,
-    "note": "Secured by hypothecation of plant & machineries, equitable mortgage of factory land and building at C-18, Kagal; First Pari passu charge on fixed assets with Saraswat & HDFC Bank; Second Pari passu on current assets. Repayable in 16 quarterly instalments of Rs 79.72 Lakhs, last instalment Jan 2027."
+    "note": "Secured by hypothecation of plant & machineries, equitable mortgage of factory land and building at C-18, MIDC, Kagal. First Pari passu charge on entire fixed assets with Saraswat Co-operative Bank Ltd & HDFC Bank and second Pari passu charge on current assets. Repayable in 16 quarterly instalments of Rs 79.72 Lakhs, last instalment Jan 2027."
    },
    {
-    "lender_or_type": "IndusInd Bank (Term Loan A/c 510100000562)",
+    "lender_or_type": "IndusInd Bank (Term Loan Account No.510100000562)",
     "amount_cr": 6.37,
-    "note": "Secured by hypothecation of Solar power plant at Village Sayane BK, Taluka Malegaon, District Nashik; First Pari passu charge on fixed assets at C-18 with Saraswat & HDFC Bank; Second Pari passu on current assets. Repayable in 20 quarterly instalments of Rs 31.86 Lakhs, last instalment May 2030."
+    "note": "Secured by hypothecation of Solar power plant at Village Sayane BK, Taluka Malegaon, District Nashik. First Pari passu charge on entire fixed assets at C-18, MIDC, Kagal with Saraswat Co-operative Bank Ltd & HDFC Bank and second Pari passu charge on current assets. Repayable in 20 quarterly instalments of Rs 31.86 Lakhs, last instalment May 2030."
    },
    {
-    "lender_or_type": "Saraswat Co-operative Bank (Multiple Term Loans)",
+    "lender_or_type": "Saraswat Bank (Multiple Term Loans)",
     "amount_cr": 133.93,
-    "note": "Secured by hypothecation of plant & machineries, tools, equipment & other fixed assets and equitable mortgage of factory land and building at C-18, Kagal; First Pari passu charge on fixed assets with IndusInd & HDFC Bank; Second Pari passu on current assets. Various repayment schedules up to Dec 2030."
+    "note": "Secured by hypothecation of plant & machineries, tools, equipment & other fixed assets and equitable mortgage of factory land and building at C-18, Kagal. First Pari passu charge on entire fixed assets with IndusInd Bank Ltd & HDFC Bank and second Pari passu charge on current assets at Kagal Location."
    },
    {
-    "lender_or_type": "Saraswat Co-operative Bank (Term Loan A/c 910000000098287)",
-    "amount_cr": 15.0,
-    "note": "Secured by hypothecation of plant & machineries, tools, equipment & other fixed assets and prime cum collateral equitable mortgage of factory land and building at F-6, Kagal. Repayable in monthly instalments up to Oct 2031."
+    "lender_or_type": "Saraswat Bank (Term Loan Account No.910000000098287)",
+    "amount_cr": 21.0,
+    "note": "Secured by hypothecation of plant & machineries, tools, equipment & other fixed assets and prime cum collateral equitable mortgage of factory land and building at F-6, Kagal location."
    },
    {
-    "lender_or_type": "HDFC Bank (Term Loan A/c 007LN76252740001)",
+    "lender_or_type": "HDFC Bank (Term Loan Account No.007LN76252740001)",
     "amount_cr": 37.0,
-    "note": "Secured by first Pari Passu charge on entire fixed assets (movable & immovable, present & future) at C-18, F-6 & F-7/2, Kagal; Second pari passu charge on current assets as collateral. Repayable in 84 EMIs of Rs 57.85 Lakhs, last instalment Oct 2033."
+    "note": "Secured by first Pari Passu charge on entire fixed assets movable & immovable, both present & future, financed by HDFC Bank, situated at C-18 and at F-6 & F-7/2, Kagal, Kolhapur and second pari passu charge on entire current assets as collateral security. Repayable in 84 equated monthly instalments of Rs 57.85 Lakhs, last instalment Oct 2033."
    },
    {
-    "lender_or_type": "Saraswat Co-operative Bank (Foreign Currency Term Loan A/c 910000000043515)",
-    "amount_cr": 1.76,
-    "note": "SOFR + 200bps. Secured by hypothecation of Solar power plant at Mouje Rajuri, Sangola, Solapur. Repayable in 55 monthly instalments of US$ 0.081 Lakhs, last instalment Apr 2027."
+    "lender_or_type": "Saraswat Bank (Vehicle Loans)",
+    "amount_cr": 0.77,
+    "note": "Secured by hypothecation of vehicles. Various repayment schedules with last instalments due Dec 2026, Feb 2030."
    },
    {
-    "lender_or_type": "Vehicle Loans (Saraswat Bank & ICICI Bank)",
-    "amount_cr": 0.65,
-    "note": "Secured by hypothecation of vehicles. Various interest rates (8.20%-8.55% p.a.) and tenures up to Feb 2030."
+    "lender_or_type": "ICICI Bank Ltd (Vehicle Loan)",
+    "amount_cr": 0.0,
+    "note": "Secured by hypothecation of vehicle. Last instalment paid as on 15th July 2025."
    },
    {
-    "lender_or_type": "Deposits from Directors, relatives, members and body corporates",
-    "amount_cr": 6.38,
-    "note": "Unsecured, repayable on maturity @ 9%-11% p.a. interest."
+    "lender_or_type": "Deposits from Directors, relatives, members and other body corporates",
+    "amount_cr": 5.08,
+    "note": "Unsecured deposits repayable on maturity @ 9% p.a.- 11% p.a. interest."
    },
    {
     "lender_or_type": "Preference Share Capital",
     "amount_cr": 10.71,
-    "note": "10% Cumulative Redeemable Preference Shares of Rs 100 each, redeemable after 1 year but within 20 years from allotment. Held by S.B. Reshellers Pvt. Ltd (55.65%) and The Ugar Sugar Works Ltd (44.35%)."
+    "note": "10% cumulative redeemable preference shares of Rs 100 each. Redeemable at any time after completion of one year but within twenty years from date of allotment."
    },
    {
-    "lender_or_type": "Cash Credit (Saraswat, IndusInd, HDFC)",
+    "lender_or_type": "Cash Credit (Saraswat Co-Operative Bank, IndusInd Bank & HDFC Bank)",
     "amount_cr": 60.81,
-    "note": "Secured against hypothecation of stock, book debts, current and future, and collateral security of equitable mortgage of factory land/building and extended charge on plant & machinery. Repayable on demand. Interest: Saraswat at PLR-7.25%, IndusInd & HDFC at 7.75% p.a."
+    "note": "Secured against hypothecation of stock, book debts, current and future, and collateral security of equitable mortgage of factory land and building and extended charge on plant and machineries. Repayable on demand. Interest rates: Saraswat at PLR-7.25% p.a., IndusInd Bank & HDFC Bank at 7.75% p.a."
    },
    {
     "lender_or_type": "Packing Credit",
     "amount_cr": 0.0,
-    "note": "Nil as at March 31, 2026 (Rs 9.71 Cr as at March 31, 2025)"
+    "note": "Outstanding as at March 31, 2025: Rs 971.47 Lakhs"
    },
    {
     "lender_or_type": "Overdraft against FD",
     "amount_cr": 0.0,
-    "note": "Nil as at March 31, 2026 (Rs 34.56 Cr as at March 31, 2025)"
+    "note": "Outstanding as at March 31, 2025: Rs 3,455.87 Lakhs"
    },
    {
     "lender_or_type": "Supplier Finance Arrangements (SFA)",
     "amount_cr": 17.7,
-    "note": "Primary objective to benefit suppliers with early payments. No collateral or guarantees provided to finance provider."
+    "note": "Primary objective is to benefit suppliers with early payments. No collateral or guarantees provided to finance provider."
+   },
+   {
+    "lender_or_type": "Term Loan, CC and Bill discounting",
+    "amount_cr": null,
+    "note": "Interest expense of Rs 1,768.44 Lakhs for year ended March 31, 2026"
+   },
+   {
+    "lender_or_type": "Redeemable Preference Shares",
+    "amount_cr": null,
+    "note": "Preference Dividend of Rs 107.10 Lakhs for year ended March 31, 2026"
+   },
+   {
+    "lender_or_type": "Term Loan",
+    "amount_cr": 250.3926,
+    "note": "Maturity profile based on contractual undiscounted payments as at March 31, 2026"
    }
   ],
   "auditor": {
-   "name": "M/s. DAB & Associates, Chartered Accountants",
-   "opinion": "Statutory Auditors Report and Secretarial Audit Report do not contain any qualification, reservation or adverse remarks",
+   "name": "M/s. DAB & Associates, Chartered Accountants (current); M/s. P. G. Bhagwat LLP, Chartered Accountants (proposed for 5 years from conclusion of ensuing AGM)",
+   "opinion": "No qualification, reservation or adverse remarks in Statutory Auditors Report and Secretarial Audit Report",
    "key_audit_matters": [
     "Capitalisation and useful life of property, plant and equipment & Capital Work in Progress",
     "Inventory Valuation and Existence",
-    "Pending litigations impact on financial position (Note 34)",
-    "Provision for material foreseeable losses on long-term contracts (Note 18)",
-    "Dividend compliance with Section 123 of the Act",
-    "Audit trail (edit log) facility in accounting software operating from 08th January 2025",
-    "No funds advanced/loaned/invested to Ultimate Beneficiaries",
-    "No guarantee/security provided on behalf of Ultimate Beneficiaries",
     "Examined the management assessment of the inventory reconciliations on a sample basis.",
     "Performed analytical procedures and tested inventory reconciliations on a sample basis.",
     "Assessed the adequacy of disclosures made"
    ],
    "qualifications_or_emphasis": [
-    "Books of account maintained except matters stated in paragraph 2(h)(vi) on reporting under Rule 11(g)",
-    "Audit trail feature operated from 08th January 2025 (not full year)",
-    "No instance of audit trail tampering noted",
-    "No qualifications or adverse remarks in CARO report",
+    "Proper books of account maintained except for matters stated in paragraph 2(h)(vi) on reporting under Rule 11(g)",
+    "Audit trail (edit log) feature operated throughout the year for all relevant transactions recorded in the software; no instance of tampering noted",
+    "Company maintained audit trail in accordance with statutory record retention requirements from 08th January 2025",
+    "No qualifications or adverse remarks in CARO reports",
     "No material misstatement in other information",
     "No delay in transferring amounts to Investor Education and Protection Fund"
    ]
   },
   "governance": {
    "director_changes": [
-    "Appointment of M/s. P. G. Bhagwat LLP, Chartered Accountants as Statutory Auditors in place of retiring Auditors M/s. D A B And Associates, Chartered Accountants for a period of 5 years from the conclusion of the ensuing AGM till the AGM to be held for the year 2031.",
-    "Continuation of Mr. Subhash G. Kutte (DIN:00233322) as an Independent Director under Regulation 17(1A) of SEBI (LODR) Regulations 2015 who will attain age of 75 years, till his current tenure of appointment, that is till January 07, 2029.",
-    "Mr. Subhash G. Kutte re-appointed as Independent Director for second term of five years w.e.f. 8th January 2024 to 7th January 2029, approved by members via Postal Ballot on 30th December 2023",
-    "Mr. Shishir S. Shirgaokar resigned as Non-Executive Director due to old age (effective April 02, 2025)",
-    "Mr. Niraj S. Shirgaokar appointed as Non-Executive Director (effective April 02, 2025)",
-    "Mr. Sachin R. Shirgaokar re-appointed as Chairman & Managing Director for 3 years (effective April 01, 2026)",
-    "Mr. V. S. Reddy appointed as Additional Executive Director for 3 years (effective February 11, 2026, confirmed March 21, 2026)",
-    "Mr. Sohan S. Shirgaokar re-designated from Joint Managing Director to Non-Executive Director (effective April 01, 2026)",
-    "Dr. Mallappa R. Desai ceased as Independent Director after second term (effective March 31, 2026)",
-    "Mrs. Prabha P. Kulkarni ceased as Independent Director after second term (effective March 31, 2026)",
-    "Mr. Deepak V. Dhadoti appointed as Independent Director for 5 years (effective April 01, 2026 to March 31, 2031)",
-    "Mrs. Meghana A. Mulye appointed as Independent Woman Director for 5 years (effective April 01, 2026 to March 31, 2031)",
-    "Appointment of Mr. Niraj Shishir Shirgaokar (DIN:00254525) as Additional Non-Executive Director w.e.f. 02nd April 2025",
+    "Appointment of M/s. P. G. Bhagwat LLP as Statutory Auditors in place of retiring M/s. DAB & Associates",
+    "Continuation of Mr. Subhash G. Kutte as Independent Director upon attaining age of 75 years (Special Resolution)",
+    "Ratification of remuneration of Cost Auditors M/s. Dhananjay V. Joshi & Associates for FY 2025-26",
+    "Mr. Subhash G. Kutte (DIN: 00233322) re-appointed as Independent Director for second term of five years w.e.f. 8th January 2024 to 7th January 2029, approved by members via Postal Ballot on 30th December 2023; continuation beyond age 75 requires special resolution under Reg 17(1A) of SEBI LODR",
+    "Mr. Chandan S. Shirgaokar re-appointed as Director (retire by rotation) in AGM held on September 23, 2025",
+    "Mr. Niraj S. Shirgaokar appointed as Non-Executive Director w.e.f. April 02, 2025 due to resignation of Mr. Shishir S. Shirgaokar (old age)",
+    "Mr. Sachin R. Shirgaokar re-appointed as Chairman & Managing Director for 3 years w.e.f. April 1, 2026 (Board meeting Feb 11, 2026; confirmed by Postal Ballot March 21, 2026)",
+    "Mr. V. S. Reddy appointed as Additional Executive Director for 3 years w.e.f. April 1, 2026 (Board meeting Feb 11, 2026; confirmed by Postal Ballot March 21, 2026)",
+    "Mr. Sohan S. Shirgaokar re-appointed as Non-Executive Director for 5 years w.e.f. April 1, 2026 (Board meeting Feb 11, 2026; confirmed by Postal Ballot March 21, 2026); relinquished Joint Managing Director position w.e.f. April 1, 2026",
+    "Dr. Mallappa R. Desai ceased as Independent Director w.e.f. March 31, 2026 (completed second term)",
+    "Mrs. Prabha P. Kulkarni ceased as Independent Director w.e.f. March 31, 2026 (completed second term)",
+    "Mr. Deepak V. Dhadoti appointed as Independent Director for 5 years w.e.f. April 1, 2026 to March 31, 2031 (Board meetings Feb 10 & 11, 2026; approved by Postal Ballot March 21, 2026)",
+    "Mrs. Meghana A. Mulye appointed as Independent Director for 5 years w.e.f. April 1, 2026 to March 31, 2031 (Board meetings Feb 10 & 11, 2026; approved by Postal Ballot March 21, 2026)",
+    "Appointment of Mr. Niraj Shishir Shirgaokar (DIN: 00254525) as Additional Non-Executive Director w.e.f. 02nd April 2025",
     "Re-appointment of Mr. Sachin Rajendra Shirgaokar (DIN: 00254442) as Chairman and Managing Director for 3 years w.e.f. 1st April 2026",
     "Re-appointment of Mr. Sohan S. Shirgaokar (DIN: 00217631) as Non-executive Director for 5 years w.e.f. 1st April 2026",
     "Re-appointment of Mr. Vendavagali Srinivasa Reddy (DIN: 03425960) as Whole Time Director for 3 years w.e.f. 1st April 2026",
-    "Appointment of Mr. Deepak Dhadoti (DIN:00511739) as Additional Independent Director w.e.f. 01st April 2026",
+    "Appointment of Mr. Deepak Dhadoti (DIN: 00511739) as Additional Independent Director w.e.f. 01st April 2026",
     "Appointment of Mrs. Meghana A. Mulye (DIN: 02591433) as Additional Independent Director w.e.f. 01st April 2026",
     "Mrs. Prabha P. Kulkarni & Mr. Mallappa R. Desai ceased to be independent directors w.e.f. April 01, 2026 due to completion of their second term.",
     "Mr. Sohan S. Shirgaokar stepped down as Joint Managing Director and reappointed as Non Executive Director w.e.f. April 01, 2026.",
@@ -687,13 +736,12 @@
     "Mrs. Meghana A. Mulye appointed as independent director for first term w.e.f. 01.04.2026.",
     "Mr. Deepak V. Dhadoti appointed as independent director for first term w.e.f. 01.04.2026.",
     "Mr. Mallappa Rachappa Desai and Ms. Prabha Prakash Kulkarni has resigned from the post of director of the company w.e.f. 01/04/2026 due to completion of term of appointment.",
-    "No resignation by statutory auditors during the year",
-    "Shri Shishir Suresh Shirgaokar - Non Executive Director (Upto 01st April 2025)",
-    "Shri Niraj Shishir Shirgaokar - Non Executive Director (W.E.F. 02nd April 2025)",
-    "Shri Pratik Pradipkumar Dukande - Chief Financial Officer (W.E.F. 22nd May 2024)",
-    "Shri Suhas Bhalchandra Kulkarni - Chief Financial Officer (Upto 22nd May 2024)"
+    "Shri Shishir Suresh Shirgaokar Non Executive Director (Upto 01st April 2025)",
+    "Shri Niraj Shishir Shirgaokar Non Executive Director (W.E.F. 02nd April 2025)",
+    "Shri Pratik Pradipkumar Dukande Chief Financial Officer (W.E.F. 22nd May 2024)",
+    "Shri Suhas Bhalchandra Kulkarni Chief Financial Officer (Upto 22nd May 2024)"
    ],
-   "auditor_change": "M/s. P. G. Bhagwat LLP, Chartered Accountants (FRN:101118W/W100682) appointed as Statutory Auditors in place of M/s. D A B And Associates, Chartered Accountants for a period of 5 years.",
+   "auditor_change": "Proposed appointment of M/s. P. G. Bhagwat LLP in place of M/s. DAB & Associates",
    "top_shareholders": [
     {
      "name": "Mr. Sachin R. Shirgaokar",
@@ -720,18 +768,6 @@
      "pct": 8.97
     },
     {
-     "name": "Shri. Sachin Rajendra Shirgaokar & Sou. Laxmi Sachin Shirgaokar",
-     "pct": 5.02
-    },
-    {
-     "name": "Ms. Radhika Sanjeev Shirgaokar & Shri. Sohan Sanjeev Shirgaokar",
-     "pct": 4.93
-    },
-    {
-     "name": "Ms. Radhika Sanjeev Shirgaokar & Shri. Chandan Sanjeev Shirgaokar",
-     "pct": 4.93
-    },
-    {
      "name": "Sachin Rajendra Shirgaokar & Sou. Laxmi Sachin Shirgaokar",
      "pct": 5.02
     },
@@ -741,6 +777,18 @@
     },
     {
      "name": "Radhika Sanjeev Shirgaokar & Chandan Sanjeev Shirgaokar",
+     "pct": 4.93
+    },
+    {
+     "name": "Vendavagali Srinivasa Reddy",
+     "pct": null
+    },
+    {
+     "name": "Ms. Radhika Sanjeev Shirgaokar & Shri. Sohan Sanjeev Shirgaokar",
+     "pct": 4.93
+    },
+    {
+     "name": "Ms. Radhika Sanjeev Shirgaokar & Shri. Chandan Sanjeev Shirgaokar",
      "pct": 4.93
     }
    ]
@@ -770,19 +818,19 @@
     },
     {
      "name": "Sachin R. Shirgaokar",
-     "role": "Chairman & Managing Director"
+     "role": "Chairman & Managing Director (DIN: 00254442)"
     },
     {
      "name": "Sohan S. Shirgaokar",
-     "role": "Non Executive Director"
+     "role": "Non Executive Director (DIN: 00217631)"
     },
     {
-     "name": "Subhash G. Kutte",
-     "role": "Independent Director, Chairman of Audit Committee, Member of Nomination and Remuneration Committee and Stakeholder Relationship Committee"
+     "name": "Mr. Subhash G. Kutte",
+     "role": "Independent Director (DIN: 00233322), Chairman of Audit Committee, Member of Nomination and Remuneration Committee and Stakeholder Relationship Committee"
     },
     {
      "name": "Mr. Sohan S. Shirgaokar",
-     "role": "Joint Managing Director (re-designated as Non-Executive Director w.e.f. April 01, 2026)"
+     "role": "Joint Managing Director (until March 31, 2026); Non-Executive Director (w.e.f. April 1, 2026)"
     },
     {
      "name": "Mr. Chandan S. Shirgaokar",
@@ -790,7 +838,7 @@
     },
     {
      "name": "Mr. Niraj S. Shirgaokar",
-     "role": "Non-Executive Director"
+     "role": "Non-Executive Director (w.e.f. April 2, 2025)"
     },
     {
      "name": "Mr. V. S. Reddy",
@@ -798,7 +846,7 @@
     },
     {
      "name": "Mrs. Meghana A. Mulye",
-     "role": "Independent Woman Director (w.e.f. April 01, 2026)"
+     "role": "Independent Woman Director (w.e.f. April 1, 2026)"
     },
     {
      "name": "Mr. Dattaram P. Kamat",
@@ -806,7 +854,7 @@
     },
     {
      "name": "Mr. Deepak V. Dhadoti",
-     "role": "Independent Director (w.e.f. April 01, 2026)"
+     "role": "Independent Director (w.e.f. April 1, 2026)"
     },
     {
      "name": "Mr. Meyyappan Shanmugam",
@@ -823,6 +871,10 @@
     {
      "name": "Mr. Nilesh M. Mankar",
      "role": "Company Secretary"
+    },
+    {
+     "name": "Sachin R. Shirgaokar",
+     "role": "Chairman & Managing Director"
     },
     {
      "name": "Sohan S. Shirgaokar",
@@ -849,6 +901,10 @@
      "role": "Executive Director"
     },
     {
+     "name": "Mr. Niraj S. Shirgaokar",
+     "role": "Non-Executive Director"
+    },
+    {
      "name": "Mrs. Meghana A. Mulye",
      "role": "Independent Director"
     },
@@ -859,10 +915,6 @@
     {
      "name": "Vendavagali Srinivasa Reddy",
      "role": "Whole-time Director"
-    },
-    {
-     "name": "Sachin R. Shirgaokar",
-     "role": "Chairman & Managing Director (DIN: 00254442)"
     },
     {
      "name": "Sohan S. Shirgaokar",
@@ -905,83 +957,107 @@
      "role": "Company Secretary"
     },
     {
+     "name": "Shri Sachin Rajendra Shirgaokar",
+     "role": "Chairman & Managing Director"
+    },
+    {
+     "name": "Shri Sohan Sanjeev Shirgaokar",
+     "role": "Jt. Managing Director"
+    },
+    {
+     "name": "Shri V. S. Reddy",
+     "role": "Key Management Personnel"
+    },
+    {
+     "name": "Shri Pratik Pradipkumar Dukande",
+     "role": "Chief Financial Officer"
+    },
+    {
      "name": "Sohan S. Shirgaokar",
      "role": "Jt. Managing Director"
+    },
+    {
+     "name": "Shri Shishir Suresh Shirgaokar",
+     "role": "Non Executive Director"
+    },
+    {
+     "name": "Shri Niraj Shishir Shirgaokar",
+     "role": "Non Executive Director"
     }
    ]
   },
   "other_notable": [
-   "AGM scheduled for Thursday, July 23, 2026 at 11:00 A.M. through Video Conferencing/Other Audio-Visual Means.",
-   "Proposal to increase borrowing limits under Section 180(1)(c) and 180(1)(a) of the Companies Act, 2013 from Rs. 200.00 Crores to Rs. 250.00 Crores.",
-   "Ratification of remuneration of Rs. 2,50,000/- plus applicable taxes and out-of-pocket expenses for M/s. Dhananjay V. Joshi & Associates, Cost Accountants for FY 2025-26.",
-   "Revised Annual Report for FY 2025-26 issued on July 3, 2026 to correct typographical errors; financial statements unchanged.",
-   "Zero TRIR maintained for four consecutive years.",
-   "Developed 12 new products across major OEM customers for turbines up to 5 MW capacity.",
-   "Targeting 50% green production by 2030.",
-   "98% sand recycling through thermal and mechanical reclamation.",
-   "AGM to be held via VC/OAVM on July 23, 2026; remote e-voting from July 20, 2026 (9:00 AM) to July 22, 2026 (5:00 PM); cut-off date July 17, 2026",
-   "Unsecured deposits from members up to aggregate of paid-up capital and free reserves as per latest audited accounts (March 31, 2026) approved for acceptance/renewal to fund expansion project and long-term working capital",
+   "16th AGM scheduled for July 23, 2026 at 11:00 A.M. via VC/OAVM",
+   "Revised Annual Report issued on July 3, 2026 due to typographical errors in original report dated July 1, 2026; financial statements unaffected",
+   "Company listed on BSE (Scrip Code: 541929) and NSE (Security ID: SGIL)",
+   "Zero TRIR maintained for four consecutive years",
+   "Developed 12 new products across major OEM customers for turbines up to 5 MW capacity",
+   "Targeting 50% green production by 2030",
+   "98% sand recycling through thermal and mechanical reclamation",
+   "AGM scheduled for July 23, 2026 via VC/OAVM; remote e-voting July 20\u201322, 2026; cut-off date July 17, 2026",
    "Cost Auditor remuneration of Rs.2,50,000 plus taxes and out-of-pocket expenses for FY 2026-27 proposed for ratification",
+   "Acceptance/renewal of unsecured deposits from members up to limits of paid-up capital and free reserves as per latest audited accounts (March 31, 2026) approved by Board on May 19, 2026 for funding expansion project and long-term working capital",
    "No amount transferred to reserves during FY 2025-26",
-   "No change in issued and subscribed capital during the year",
+   "No change in issued and subscribed capital during FY 2025-26",
    "Consolidated financial statements prepared including ESOP Trust as controlled entity",
-   "Export revenue increased by 8.05% to Rs.10,564.63 Lakhs in FY 2025-26",
-   "Total income grew 3.49% to Rs.37,637.36 Lakhs in FY 2025-26; PAT declined to Rs.465.83 Lakhs from Rs.1,688.82 Lakhs",
+   "Export revenue Rs.10,564.63 Lakhs in FY 2025-26 (8.05% increase YoY)",
+   "Total income Rs.37,637.36 Lakhs in FY 2025-26 (3.49% growth YoY)",
+   "PBDIT Rs.4,932.18 Lakhs (down 8.15% YoY); PAT Rs.465.83 Lakhs (down from Rs.1,688.82 Lakhs)",
+   "Exceptional item: Statutory impact of New Labour Code Rs.65.42 Lakhs",
    "India added ~6.34 GW wind capacity in FY 2025-26 (85% increase); total installed onshore wind capacity 54.5 GW as of end 2025",
-   "Global wind industry added record 165 GW in 2025; renewables projected 70% share of world electricity by 2050",
    "Preference Dividend of Rs.10/- per Preference Share of Rs.100/- each on 10% Redeemable Cumulative Preference Shares recommended by Board on May 19, 2026",
    "No buyback of shares, no Bonus Shares, no Sweat Equity Shares, no Equity with differential voting rights issued during FY2025-26",
-   "ESOP 2025 approved by shareholders via postal ballot on April 22, 2025; total options: 22,980 (0.50% of paid-up equity capital); Exercise price: Rs.70 per option (87% discount to market price); Fair value of options: INR 468.26; Diluted EPS: INR 3.00",
-   "ESOP Trust acquired 8,000 shares (0.05% of paid-up equity capital) via secondary acquisition at INR 41.10 lakhs",
-   "Deposits accepted: Rs.60.00 lakhs; Repaid: Rs.190.00 lakhs; Unmatured deposits: Rs.507.50 lakhs",
-   "Credit Rating: Crisil Ratings assigned 'BBB-/Stable' for deposits on May 29, 2025",
-   "Foreign Exchange Outgo: Rs.7,170.86 lakhs; Foreign Exchange Earned: Rs.10,564.63 lakhs",
-   "CSR Report attached as Annexure III",
+   "ESOP 2025 approved by shareholders via postal ballot on April 22, 2025; total options not to exceed 0.50% of paid-up equity capital (77,715 shares); 22,980 options approved (0.15% of paid-up capital); exercise price Rs.70 per option (87% discount to market price); fair value of options granted: INR 468.26; 22,980 options granted to 30 eligible employees on August 21, 2025 (Tranche-I); no options exercised or vested as of March 31, 2026",
+   "ESOP administered through Synergy Green Industries Limited ESOP Trust; Trust acquired 8,000 shares (0.05% of paid-up equity capital) via secondary acquisition; loan of INR 41,10,000 disbursed by Company to Trust",
+   "Credit rating from Crisil Ratings (May 29, 2025): BBB-/Stable for deposits",
+   "Foreign exchange outgo: Rs.7,170.86 lakhs; Foreign exchange earned: Rs.10,564.63 lakhs",
+   "CSR report attached as Annexure III",
    "Secretarial Audit Report attached as Annexure II",
-   "Vigil Mechanism / Whistle Blower Policy in place; no personnel denied access to Audit Committee",
-   "Internal Complaints Committee constituted under Sexual Harassment Act; zero complaints received during year",
-   "6 Board Meetings held during FY2025-26",
-   "Risk Management Policy in place; Board does not foresee any risk threatening company existence",
-   "Company does not fall under applicability of Risk Management Committee under Regulation 21 of SEBI LODR",
-   "CSR obligation for FY 2025-26: Rs.25.93 Lakhs; Total CSR spent: Rs.26.50 Lakhs; Excess spent: Rs.0.57 Lakhs available for set off in succeeding financial years",
-   "CSR projects included: Setting up homes for old age persons (Rs.5.00 Lakh), Contribution to promote Sports (Rs.0.25 Lakh), Skill Development Centre (Rs.10.00 Lakh), Contribution to promote Education (Rs.0.25 Lakh), Skill Development Centre (Rs.10.00 Lakh), Contribution to promote Education (Rs.1.00 Lakh)",
-   "Company has adopted Nomination and Remuneration Policy based on recommendations of Nomination and Remuneration Committee",
-   "Company has formulated policy on materiality of Related Party Transactions and on dealing with Related Party Transactions",
-   "Omnibus approval for all related party transactions obtained in Audit Committee Meeting and Board Meeting held on May 09, 2025",
-   "Company has passed Special Resolution for approval of Synergy Green Industries Ltd. (SGIL) Employee Stock Option Plan 2025 through Postal Ballot on 22nd March 2026",
-   "Company has complied with Secretarial Standards issued by Institute of Company Secretaries of India",
-   "Company has paid annual listing fees for FY 2026-27",
-   "Company has a Compliance Management System installed and running effectively for Compliances of General Laws",
+   "Particulars of employees under Section 197 attached as Annexure IV",
+   "Vigil Mechanism/Whistle Blower Policy in place; no personnel denied access to Audit Committee",
+   "Risk Management Policy in place; Board does not foresee any risk threatening company existence; not required to form Risk Management Committee under Regulation 21 of SEBI LODR",
+   "Internal Complaints Committee constituted under Sexual Harassment of Women at Workplace Act; no complaints received during year",
+   "6 Board Meetings held during FY2025-26: May 9, Aug 8, Aug 21, Sep 24, Nov 13, 2025 and Feb 11, 2026",
+   "Committees reconstituted w.e.f. April 1, 2026: Audit Committee, Nomination & Remuneration Committee, Stakeholders Relationship Committee",
+   "Independent Directors meeting held on January 29, 2026",
+   "Technology absorption initiatives: de-risering hammer technology, Industry 4.0 shopfloor digitization via IoT, state-of-the-art machining and surface treatment facility, Infrared Oven, thermal reclamation plant (sand reclamation improved from 90% to 98%)",
+   "Energy conservation: captive solar increased from 2 MW to 10 MW (supports ~14,000 MT production); additional 6 MW wind energy via PPA planned (supports up to 20,000 MT); VFD drives with smart meters on major equipment; brownfield foundry expansion expected to reduce power consumption ~5%; ISO 50001:2018 certification obtained",
+   "Company shares listed on BSE Ltd. and National Stock Exchange of India Ltd.",
+   "100% shares in dematerialised form",
+   "Annual listing fees paid for FY 2026-27",
+   "CSR obligation for FY 2025-26: Rs. 25.93 Lakhs, actual spent: Rs. 26.50 Lakhs",
+   "CSR activities focused on Health, Education, Community Development, Natural Calamities, Sports Development and Cultural Activities",
+   "CSR projects include setting up homes for old age persons, sports promotion, skill development centres, education promotion",
+   "Internal Audit System covers various functional areas as per audit program drawn in consultation with Audit Committee",
    "No frauds reported by Auditors to Audit Committee or Board under Section 143(12) of Companies Act, 2013",
-   "All Directors are non-disqualified; certificate obtained from Practicing Company Secretary",
-   "Company does not fall under Top 1000 listed entities as per Market Capitalization; Business Responsibility Report not enclosed",
-   "Company has not made any valuation for one-time settlement with banks and financial institutions",
-   "Annual Return in Form MGT-7 available on company website: https://synergygreenind.com/investors-relations/",
-   "Familiarisation programmes for Independent Directors posted on company website",
-   "Board evaluation carried out pursuant to Companies Act, 2013 and Regulation 17(10) of SEBI LODR",
-   "Internal Audit System covers various functional areas as per audit program drawn up in consultation with Audit Committee",
-   "Mr. Jitendra M. Patil, Chartered Accountant and Senior Officer - Accounts, appointed as Internal Auditor for FY 2026-27",
-   "M/s. Dhananjay V. Joshi & Associates, Cost Accountants (FRN 000030) newly appointed as Cost Auditor for FY 2026-27",
-   "M/s. DVD & Associates, Company Secretaries (FRN S2016MH35900D, Peer review No. 1164/2021) appointed as Secretarial Auditors for 5 years from FY ended March 31, 2026 to FY ended March 31, 2030",
-   "Board met 6 times during FY 2025-26 on May 09,2025, August 08,2025, August 21,2025, September 24,2025, November 13,2025 and February 11,2026.",
+   "All Directors non-disqualified, certificate obtained from Practicing Company Secretary",
+   "Company does not fall under Top 1000 listed entities by market capitalization, hence Business Responsibility Report not required",
+   "Secretarial Audit conducted by DVD & Associates, Company Secretaries for 5 years from FY ended March 31, 2026 to FY ended March 31, 2030",
+   "Cost Auditor: M/s. Dhananjay V. Joshi & Associates, Cost Accountants (FRN 000030) appointed for FY 2026-27",
+   "Internal Auditor: Mr. Jitendra M. Patil, Chartered Accountant and Senior Officer - Accounts appointed for FY 2026-27",
+   "Company maintains cost records as specified under Section 148(1) of Companies Act, 2013",
+   "IND AS adopted applicable to the Company",
+   "Compliance Management System installed and running effectively for General Laws compliance",
+   "Board evaluation conducted pursuant to Companies Act, 2013 and Regulation 17(10) of SEBI LODR",
+   "Familiarisation programs for Independent Directors include briefings on domestic and global business, new projects, expansion plans, regulatory changes",
+   "Board met 6 times during FY 2025-26 on May 09, 2025, August 08, 2025, August 21, 2025, September 24, 2025, November 13, 2025 and February 11, 2026.",
    "Previous AGM held on September 23, 2025.",
-   "Sitting fees to Non-Executive and Independent Directors at Rs.5,000 per meeting of Board and Committees.",
-   "No employee drew remuneration exceeding limits under Section 197(12) read with Rule 5(2) & (3) during FY 2025-26.",
-   "Special Resolutions passed via Postal Ballot on April 22, 2025 and March 21, 2026 including approval of ESOP 2025, Trust route implementation, and appointment of Mr. Niraj Shirgaokar as Director.",
+   "Sitting fees paid to Non-Executive and Independent Directors at Rs.5,000 per meeting of Board and Committees attended.",
+   "No employee drew remuneration exceeding limits under Section 197(12) read with Rule 5(2) & (3) of Companies (Appointment and Remuneration of Managerial Personnel) Rules, 2014 during FY 2025-26.",
+   "Special Resolutions passed through Postal Ballot on April 22, 2025 and March 21, 2026 including approval of Employee Stock Option Plan 2025, Trust Route implementation, acquisition of equity shares from secondary market, provision of money for purchase of own shares by Trust, and appointment of Mr. Niraj Shirgaokar as Director w.e.f. April 02, 2025.",
    "Next AGM scheduled for July 23, 2026 at 11.00 a.m. through Video Conferencing.",
-   "Dividend payment date: July 28, 2026; Book Closure: July 17, 2026.",
-   "Quarterly results published in Business Standard (English) and Tarun Bharat (Marathi)."
+   "Dividend payment date: July 28, 2026."
   ],
   "subsidiaries": [
    {
     "name": "Synergy Green Industries Limited ESOP Trust",
     "holding_pct": null,
-    "business": "Vehicle for distributing shares to employees under Employee Stock Option Plan 2025; treated as controlled entity for consolidated financial statements"
+    "business": "Vehicle for distributing shares to employees under Employee Stock Option Plan 2025; treated as controlled entity for consolidation"
    },
    {
     "name": "Synergy Green Industries Ltd. (SGIL)",
     "holding_pct": null,
-    "business": "Employee Stock Option Plan 2025 administered through SGIL ESOP Trust; options granted to employees of Company and its Subsidiary Company(ies)"
+    "business": "Employee Stock Option Plan 2025 administered through SGIL ESOP Trust; eligible employees of Company and its Subsidiary Company(ies) in India or outside India can receive grants"
    },
    {
     "name": "",
@@ -999,51 +1075,56 @@
     "business": "Enterprise where control exists"
    },
    {
-    "name": "controlled entity",
+    "name": "Controlled entity",
     "holding_pct": null,
-    "business": ""
+    "business": "Not specified"
    },
    {
     "name": "Synergy Green Industries Limited ESOP Trust",
     "holding_pct": 100,
     "business": "Controlled entity"
+   },
+   {
+    "name": "Synergy Green Industries Limited ESOP Trust",
+    "holding_pct": 0,
+    "business": "Controlled Entity"
    }
   ],
   "related_party": [
    {
-    "party": "Related Parties as defined under Section 2(76) of Companies Act, 2013",
-    "nature": "Transactions in ordinary course of business at arm's length pricing",
+    "party": "Related Parties as defined under Section 2(76) of the Companies Act, 2013",
+    "nature": "Transactions in ordinary course of business at arm's length pricing basis",
     "amount_cr": null
    },
    {
     "party": "S. B. Reshellers Pvt. Ltd.",
-    "nature": "Company with common Director's Directorship",
+    "nature": "Company with common Directorship",
     "amount_cr": 3.4926713
    },
    {
     "party": "S. B. Reshellers Pvt. Ltd.",
-    "nature": "Company with common Director's Directorship",
+    "nature": "Company with common Directorship",
     "amount_cr": 0.016501
    },
    {
     "party": "S. B. Reshellers Pvt. Ltd.",
-    "nature": "Company with common Director's Directorship",
+    "nature": "Company with common Directorship",
     "amount_cr": 0.0330756
    },
    {
     "party": "S. B. Reshellers Pvt. Ltd.",
-    "nature": "Company with common Director's Directorship",
+    "nature": "Company with common Directorship",
     "amount_cr": 0.1408402
    },
    {
     "party": "S. B. Reshellers Pvt. Ltd.",
-    "nature": "Company with common Director's Directorship",
+    "nature": "Company with common Directorship",
     "amount_cr": -0.121482
    },
    {
     "party": "The Ugar Sugar Works Ltd.",
-    "nature": "Company holding>2% with common Director is a partner",
-    "amount_cr": 0.1717466
+    "nature": "Company with common Directorship holding >2%",
+    "amount_cr": 1.717466
    },
    {
     "party": "Tara Tiles Pvt. Ltd.",
@@ -1051,18 +1132,28 @@
     "amount_cr": 1.45704
    },
    {
-    "party": "Airochem Engineering Co.",
+    "party": "Tara Tiles Pvt. Ltd.",
     "nature": "Independent Director is a partner",
     "amount_cr": 4.8130375
    },
    {
-    "party": "Directors",
-    "nature": "All transactions entered into with related parties as defined under the Act, and Regulation 23 of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 during the financial year ended March 31, 2026 were in the ordinary course of business and on arm's length basis. There were no materially significant related party transactions, pecuniary transactions or relationship between the Company and its Directors during the financial year ended March 31, 2026 that may have potential conflict with the interest of the Company at large.",
+    "party": "Airochem Engineering Co.",
+    "nature": "Related party",
     "amount_cr": null
    },
    {
-    "party": "Directors and persons connected with them",
-    "nature": "Non-cash transactions",
+    "party": "Directors",
+    "nature": "No materially significant related party transactions, pecuniary transactions or relationship between the Company and its Directors during the financial year ended March 31, 2026 that may have potential conflict with the interest of the Company at large.",
+    "amount_cr": null
+   },
+   {
+    "party": "Related parties",
+    "nature": "Transactions in compliance with Sections 177 and 188 of the Act",
+    "amount_cr": null
+   },
+   {
+    "party": "S. B. Reshellers Pvt. Ltd.",
+    "nature": "Promoter shareholder / Trade payables / Preference shareholder",
     "amount_cr": null
    },
    {
@@ -1071,9 +1162,14 @@
     "amount_cr": 0.41
    },
    {
-    "party": "Directors, relatives of Directors, members and other body corporates",
-    "nature": "Deposits accepted",
-    "amount_cr": 6.38
+    "party": "Directors and relatives of Directors",
+    "nature": "Deposits accepted / Trade payables / Preference shareholders",
+    "amount_cr": null
+   },
+   {
+    "party": "The Ugar Sugar Works Ltd",
+    "nature": "Preference shareholder (44.35%)",
+    "amount_cr": null
    },
    {
     "party": "S. B. Reshellers Pvt. Ltd.",
@@ -1131,35 +1227,150 @@
     "amount_cr": 0.01
    },
    {
+    "party": "Shri Sachin Rajendra Shirgaokar",
+    "nature": "Salary to Key Management Personnel",
+    "amount_cr": 1.2586
+   },
+   {
+    "party": "Shri Sohan Sanjeev Shirgaokar",
+    "nature": "Salary to Key Management Personnel",
+    "amount_cr": 0.1518
+   },
+   {
+    "party": "Shri V. S. Reddy",
+    "nature": "Salary to Key Management Personnel",
+    "amount_cr": 0.975
+   },
+   {
+    "party": "Shri Pratik Pradipkumar Dukande",
+    "nature": "Salary to Key Management Personnel",
+    "amount_cr": 0.2352
+   },
+   {
+    "party": "Shri Nilesh Mohan Mankar",
+    "nature": "Salary to Key Management Personnel",
+    "amount_cr": 0.1146
+   },
+   {
+    "party": "Shri Sohan Sanjeev Shirgaokar",
+    "nature": "Post-employment benefits",
+    "amount_cr": 0.5576
+   },
+   {
+    "party": "Shri V. S. Reddy",
+    "nature": "Post-employment benefits",
+    "amount_cr": 0.0461
+   },
+   {
+    "party": "Shri Pratik Pradipkumar Dukande",
+    "nature": "Post-employment benefits",
+    "amount_cr": 0.0069
+   },
+   {
+    "party": "Shri Nilesh Mohan Mankar",
+    "nature": "Post-employment benefits",
+    "amount_cr": 0.0044
+   },
+   {
+    "party": "Ms. Shreya Sachin Shirgaokar",
+    "nature": "Salary to Relative of Key Management Personnel",
+    "amount_cr": 0.1946
+   },
+   {
+    "party": "Ms Manasa Reddy",
+    "nature": "Salary to Relative of Key Management Personnel",
+    "amount_cr": 0.12
+   },
+   {
+    "party": "SGIL ESOP Trust",
+    "nature": "Loan given",
+    "amount_cr": 0.411
+   },
+   {
     "party": "Shri Siddhivinayak Ganapati Cancer Hospital",
     "nature": "Contribution towards CSR",
     "amount_cr": 0.01
    },
    {
-    "party": "Directors and relatives of Directors",
-    "nature": "Deposits accepted during the year",
-    "amount_cr": null
+    "party": "Directors, relatives of Directors, members and other body corporates",
+    "nature": "Deposits accepted",
+    "amount_cr": 5.08
+   },
+   {
+    "party": "Related parties (Trade payables)",
+    "nature": "Trade payables",
+    "amount_cr": 0.8472
+   },
+   {
+    "party": "Related parties (Dues to MSME)",
+    "nature": "Dues to micro enterprises and small enterprises",
+    "amount_cr": 0.8472
+   },
+   {
+    "party": "Related parties (Acceptances)",
+    "nature": "Acceptances",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Related parties (Others)",
+    "nature": "Others",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "S. B. Reshellers Pvt. Ltd.",
+    "nature": "Enterprise having significant influence",
+    "amount_cr": 3.4927
+   },
+   {
+    "party": "V. S. Shirgaokar Enterprises LLP",
+    "nature": "CMD, Spouse of CMD, Father of CMD are Partners",
+    "amount_cr": 0.49848
+   },
+   {
+    "party": "D. M. Shirgaokar Enterprises LLP",
+    "nature": "CMD, Jt. MD are Partners",
+    "amount_cr": 0.0045
+   },
+   {
+    "party": "Suresh Shirgaokar Enterprises LLP",
+    "nature": "Brother of Jt. MD & Father of CMD are Partners",
+    "amount_cr": 0.033
+   },
+   {
+    "party": "Shishir Shirgaokar Enterprise LLP",
+    "nature": "Jt. MD is Partner",
+    "amount_cr": 0.0228
+   },
+   {
+    "party": "Prafulla Shirgaokar Enterprises LLP",
+    "nature": "Father of CMD is Partner",
+    "amount_cr": 0.0333
+   },
+   {
+    "party": "Shri Siddhivinayak Ganapati Cancer Hospital",
+    "nature": "Non-Executive Director is Chairman",
+    "amount_cr": 0.01
    }
   ],
   "litigation": [
    "No significant material orders passed by Regulators, Courts or Tribunals impacting going concern status",
-   "No application has been made / No proceeding is pending under the Insolvency and Bankruptcy Code, 2016 during the year under review.",
+   "No application has been made / No proceeding is pending under the Insolvency and Bankruptcy Code, 2016 during the year under review",
    "no investor grievances are pending for a period exceeding one month against the Company as per the records maintained by the Company",
    "Service Tax under Central Excise Duty: Rs 2.95 lakhs for 2012-13 & 2013-14 pending at Commissioner of Central GST (Appeals), Pune",
-   "Goods & Services Tax: Excess refund of GST Rs 503.45 lakhs for 2017-18 pending at Deputy Commissioner of GST State Tax (Appeals), Kolhapur",
+   "Goods & Services Tax - Excess refund: Rs 503.45 lakhs for 2017-18 pending at Deputy Commissioner of GST State Tax (Appeals), Kolhapur",
    "Pending litigations impact disclosed in Note 34 to Standalone Financial Statements",
+   "GST, Central Excise & Service Tax (Under protest) - `64.41 Lakhs as at March 31, 2026",
    "There is no transaction with struck off companies during current year & previous year.",
    "Pending litigations as at March 31, 2026 - impact disclosed in Note 34 to consolidated financial statements"
   ],
-  "dividend_per_share": "Preference Dividend of Rs.10/- per Preference Shares of Rs.100/- each on 10% Redeemable Cumulative Preference Shares for F.Y. 2025-26",
   "contingent_liabilities": [
    {
     "nature": "Service Tax under Central Excise Duty",
-    "amount_cr": 0.0295
+    "amount_cr": 0.03
    },
    {
-    "nature": "Goods & Services Tax - Excess refund of GST",
-    "amount_cr": 5.0345
+    "nature": "Goods & Services Tax - Excess refund",
+    "amount_cr": 5.03
    },
    {
     "nature": "GST, Central Excise & Service Tax (Under protest)",

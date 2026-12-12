@@ -6,7 +6,8 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 569502,
  "chunks": 15,
- "chunks_ok": 13,
+ "chunks_ok": 15,
+ "reread": 1,
  "facts": {
   "business": {
    "description": "NCL Industries Limited is a diversified building materials house with cement at its core. The Company's continuing operations span four businesses: Cement, Cement Bonded Particle Boards, Ready Mix Concrete and Renewable (Hydel) Energy.",
@@ -19,7 +20,7 @@
     {
      "name": "Bison Panel (Cement Bonded Particle Board)",
      "share_of_revenue_pct": null,
-     "note": "India's only manufacturer; technical collaboration with Bison Werke, Germany"
+     "note": "Only manufacturer in India; technical collaboration with Bison Werke, Germany"
     },
     {
      "name": "Ready Mix Concrete (Nagarjuna RMC)",
@@ -29,22 +30,22 @@
     {
      "name": "Renewable Energy (Hydel, Waste Heat Recovery, Solar)",
      "share_of_revenue_pct": null,
-     "note": "15.75 MW hydel + 8 MW waste heat recovery + 12.54 MW solar"
+     "note": "15.75 MW hydel, 8 MW waste heat recovery, 12.54 MW solar"
     },
     {
      "name": "Cement",
      "share_of_revenue_pct": 82,
-     "note": "Primary driver of performance; capacity increased from 3.30 MTPA to 4.00 MTPA with new grinding unit at Thallapalem"
+     "note": "Primary driver of performance; contributed ~82% of total net turnover and 90% of total EBITDA"
     },
     {
      "name": "Boards",
      "share_of_revenue_pct": 10,
-     "note": "Contributed 6% of total EBITDA"
+     "note": "Contributed ~10% of net turnover and 6% of total EBITDA"
     },
     {
      "name": "Ready Mixed Concrete (RMC)",
      "share_of_revenue_pct": 8,
-     "note": "Contributed 2% of total EBITDA"
+     "note": "Contributed 8% of net turnover and 2% of total EBITDA"
     },
     {
      "name": "Doors",
@@ -52,14 +53,29 @@
      "note": "Discontinued during the year; caused one-time loss of Rs. 28.36 crores"
     },
     {
-     "name": "RMC (Ready Mix Concrete)",
-     "share_of_revenue_pct": null,
-     "note": "Cost audit conducted for RMC division"
-    },
-    {
-     "name": "Ready Mix concrete (RMC)",
+     "name": "Ready Mix Concrete",
      "share_of_revenue_pct": null,
      "note": ""
+    },
+    {
+     "name": "Energy",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Cement Bonded Particle Boards (Bison Panel)",
+     "share_of_revenue_pct": 9.0,
+     "note": "Only manufacturer in India; installed capacity 90,000 MT per annum across three locations"
+    },
+    {
+     "name": "Ready Mix Concrete (RMC)",
+     "share_of_revenue_pct": 7.3,
+     "note": "Natural adjunct to cement business; eco-friendly; limited by short shelf life"
+    },
+    {
+     "name": "Energy (Hydel and Renewable)",
+     "share_of_revenue_pct": 0.4,
+     "note": "15.75 MW small hydro; 8 MW waste heat recovery; solar arrangements; 130 MW solar-wind hybrid under implementation"
     },
     {
      "name": "Cement Bonded Particle Boards (CBPB)",
@@ -72,19 +88,14 @@
      "note": ""
     },
     {
-     "name": "Finished goods (Cement)",
+     "name": "Finished goods (cement)",
      "share_of_revenue_pct": null,
-     "note": "Primary revenue source from sale of finished goods"
+     "note": "Revenue from sale of finished goods was Rs.1,98,146.73 lakhs in FY2026"
     },
     {
      "name": "Power",
      "share_of_revenue_pct": null,
-     "note": "Sale of power generated"
-    },
-    {
-     "name": "Ready Mix Concrete",
-     "share_of_revenue_pct": null,
-     "note": "Materials consumed in other divisions"
+     "note": "Revenue from sale of power was Rs.736.07 lakhs in FY2026"
     },
     {
      "name": "Ordinary Portland Cement (OPC)",
@@ -109,12 +120,12 @@
     {
      "name": "Hydel Power Generation",
      "share_of_revenue_pct": null,
-     "note": "Part of Energy segment"
+     "note": "Energy segment"
     },
     {
      "name": "Small Hydro Power (SHP)",
      "share_of_revenue_pct": null,
-     "note": ""
+     "note": "operates two Small Hydro Power (SHP) projects"
     },
     {
      "name": "Cement Bonded Particle Boards",
@@ -128,27 +139,28 @@
     }
    ],
    "customers": [
-    "Housing projects",
-    "Infrastructure projects (e.g., Polavaram Project)",
-    "Industrial projects",
-    "Dealers and distributors (2,400+ for cement, 500+ for boards)",
-    "Urban construction projects in Hyderabad and Visakhapatnam",
+    "Dealers and distributors across 9 states",
+    "Housing, infrastructure and industrial projects",
+    "Polavaram Project (Godavari) - over 8 lakh tonnes supplied",
     "Andhra Pradesh State Housing Corporation Limited (APSHCL)",
-    "dealers",
-    "stockists",
-    "consumers",
-    "depositors",
+    "Housing sector",
+    "Infrastructure sector",
+    "Pan India dealer network",
+    "Prefabricated structures",
+    "False ceilings, kitchen platforms, fixed furniture applications",
+    "Dealers",
+    "Stockists",
     "Agents",
     "Dealers/Stockists",
-    "Related parties (NCL Holdings Limited, NCL Buildtek Limited, etc.)"
+    "Related parties"
    ],
    "geographies": [
     {
-     "name": "PAN India (9 states for cement: Andhra Pradesh, Telangana, Karnataka, Tamil Nadu, Puducherry, Kerala, Maharashtra, Chhattisgarh, Odisha)",
+     "name": "PAN India",
      "share_pct": null
     },
     {
-     "name": "Hyderabad and Visakhapatnam (RMC)",
+     "name": "Andhra Pradesh, Telangana, Karnataka, Tamil Nadu, Puducherry, Kerala, Maharashtra, Chhattisgarh, Odisha",
      "share_pct": null
     },
     {
@@ -156,7 +168,27 @@
      "share_pct": null
     },
     {
+     "name": "Southern markets (core)",
+     "share_pct": null
+    },
+    {
+     "name": "Eastern Andhra Pradesh and Odisha (expanded via Vizag unit)",
+     "share_pct": null
+    },
+    {
+     "name": "Pan India dealer network",
+     "share_pct": null
+    },
+    {
      "name": "Domestic market (India)",
+     "share_pct": null
+    },
+    {
+     "name": "Within India",
+     "share_pct": null
+    },
+    {
+     "name": "Outside India",
      "share_pct": null
     },
     {
@@ -168,11 +200,15 @@
      "share_pct": null
     },
     {
-     "name": "Outside India",
+     "name": "Himachal Pradesh",
      "share_pct": null
     },
     {
-     "name": "Within India",
+     "name": "Karnataka",
+     "share_pct": null
+    },
+    {
+     "name": "Andhra Pradesh / Telangana",
      "share_pct": null
     }
    ],
@@ -186,56 +222,120 @@
      "capacity": "0.94 MTPA (cement grinding unit)"
     },
     {
-     "location": "Tallapalem (Anakapalli), Visakhapatnam, Andhra Pradesh",
+     "location": "Tallapalem, near Anakapalle, Visakhapatnam, Andhra Pradesh",
      "capacity": "0.66 MTPA (cement grinding unit)"
     },
     {
-     "location": "Simhapuri (two units), Suryapet district, Telangana",
-     "capacity": "Part of 90,000 MT/annum boards capacity"
+     "location": "Simhapuri, Mattampally Mandal, Suryapet district, Telangana (two plants)",
+     "capacity": "Boards capacity 90,000 MT per annum across three plants"
     },
     {
      "location": "Paonta Sahib, Sirmour district, Himachal Pradesh",
-     "capacity": "Part of 90,000 MT/annum boards capacity"
+     "capacity": "Boards capacity 90,000 MT per annum across three plants"
     },
     {
-     "location": "Hyderabad (6 plants) and Visakhapatnam (4 plants)",
-     "capacity": "10 RMC plants"
+     "location": "Six plants in and around Hyderabad, four in Visakhapatnam",
+     "capacity": "10 Ready Mix Concrete plants"
     },
     {
-     "location": "Srisailam Right Main Canal, Nandikotkur, Kurnool district, Andhra Pradesh",
-     "capacity": "7.5 MW mini hydel"
+     "location": "Srisailam Right Main Canal, Kurnool district, Andhra Pradesh",
+     "capacity": "7.5 MW mini hydel plant"
     },
     {
      "location": "Tungabhadra Dam Right Bank High Level Canal, Hospet, Karnataka",
-     "capacity": "8.25 MW mini hydel"
+     "capacity": "8.25 MW mini hydel plant"
     },
     {
-     "location": "Mattapally cement works",
-     "capacity": "8 MW waste heat recovery + 12.54 MW solar"
+     "location": "Cement works (Mattapally)",
+     "capacity": "8 MW waste heat recovery system"
+    },
+    {
+     "location": "Cement works (Mattapally)",
+     "capacity": "12.54 MW solar installations"
     },
     {
      "location": "Thallapalem, near Anakapalle, Visakhapatnam, Andhra Pradesh",
      "capacity": "0.66 MTPA cement grinding facility"
     },
     {
-     "location": "Mattapally",
+     "location": "Simhapuri, Mattampally Village, Mattampally Mandal, Suryapet Dist-508204, Telangana",
      "capacity": ""
     },
     {
-     "location": "Telangana, Andhra Pradesh, Himachal Pradesh (manufacturing); Andhra Pradesh, Karnataka (electricity generating)",
+     "location": "Kadimpothavaram, Sy.No.208-1,209-1&2, Tallapalem, Kondapalli Road, Krishna District-521228, Andhra Pradesh",
      "capacity": ""
     },
     {
-     "location": "Mattapalli Village, Mattampalli Mandal, Suryapet District, Telangana",
-     "capacity": "Line 1, Line 3, Waste Heat Recovery (WHR) Project"
+     "location": "Ugginapalem (V), Kasimkota (M), 531031 AP",
+     "capacity": ""
     },
     {
-     "location": "Visakhapatnam, Andhra Pradesh",
-     "capacity": "Grinding unit on leased land from Tern Distilleries Private Limited"
+     "location": "Bhothanwali, Paonta Sahib, Sirmour District 173025, Himachal Pradesh",
+     "capacity": ""
     },
     {
-     "location": "Vizag",
-     "capacity": "Grinding Unit"
+     "location": "Pothireddypadu Head Regulator, Chabolu Village, Pothulapadu Post, Nandikotkur TQ, Kurnool District 518402, AP",
+     "capacity": ""
+    },
+    {
+     "location": "Tungabhadra Dam, Tungabhadra Board, Amaravathi Village, Hospet-583225, Karnataka",
+     "capacity": ""
+    },
+    {
+     "location": "Plot No.11 A/2-IDA, Patancheru Mandal, Hyderabad-502319, Telangana",
+     "capacity": ""
+    },
+    {
+     "location": "Survey No.282 (P) Rampally (V), Keesara, Gandimysamma, Medchal Dist-501301, Telangana",
+     "capacity": ""
+    },
+    {
+     "location": "S/y 492,493 Keesara, Goudavalli, near Kotwalguda (V), Dandu Malkapur (V), Medchal Dist, 500043, Telangana",
+     "capacity": ""
+    },
+    {
+     "location": "Sy No.29/81,30/6 Sivadatta temple Road, Shamshabad, Hyderabad, RR Dist. 501218, Choutuppal (M), Yadadri dist 508252, Telangana",
+     "capacity": ""
+    },
+    {
+     "location": "Plot No 36. Sy No 460/2, 461, 462/2, 479 to 482, IDA, Mankhal (V), Maheswaram Mandal, Ranga Reddy Dist, 501359, Telangana",
+     "capacity": ""
+    },
+    {
+     "location": "Sy.No. 38-08,38-09 to 38-19, Kovvada (V), Kovvada Gram Panchayat, Pusapatirega, Vijayanagaram Dist 535204, AP",
+     "capacity": ""
+    },
+    {
+     "location": "Survey No.83 Plot No.91/ C,D-Block- IDA, Auto Nagar, Visakhapatnam-530026, AP",
+     "capacity": ""
+    },
+    {
+     "location": "Sy.No.208-1,209-1&2, Tallapalem Road, Vellanki (V), Ugginapalem (V), Kasimkota Mandal, Visakhapatnam-531031 AP",
+     "capacity": ""
+    },
+    {
+     "location": "Sy.No.228/1 & 228/5, Anandapuram (M), Visakhapatnam-531163 AP",
+     "capacity": ""
+    },
+    {
+     "location": "Vizag grinding unit, Thallapalem near Anakapalle, Vishakhapatnam district, Andhra Pradesh",
+     "capacity": "0.66 MTPA"
+    },
+    {
+     "location": "Three locations for Boards",
+     "capacity": "90,000 MT per annum total"
+    },
+    {
+     "location": "Kuppanpuram, Thoothukudi district, Tamil Nadu",
+     "capacity": "130 MW Solar and Wind Hybrid (under implementation)"
+    },
+    {
+     "location": "Small hydro",
+     "capacity": "15.75 MW"
+    },
+    {
+     "location": "Waste heat recovery",
+     "capacity": "8 MW"
     },
     {
      "location": "Telangana, Andhra Pradesh and Himachal Pradesh",
@@ -243,6 +343,26 @@
     },
     {
      "location": "Andhra Pradesh and Karnataka",
+     "capacity": ""
+    },
+    {
+     "location": "Mattapalli Village, Mattampalli Mandal, Suryapet District, Telangana",
+     "capacity": "Line 1 modernisation, Line 3, Waste Heat Recovery Project"
+    },
+    {
+     "location": "Visakhapatnam (grinding unit on land leased from Tern Distilleries Private Limited)",
+     "capacity": "Grinding unit capitalised during the year upon commencement of commercial operations"
+    },
+    {
+     "location": "Vizag",
+     "capacity": "Grinding Unit"
+    },
+    {
+     "location": "Telangana, Andhra Pradesh, Himachal Pradesh",
+     "capacity": ""
+    },
+    {
+     "location": "Andhra Pradesh, Karnataka",
      "capacity": ""
     },
     {
@@ -261,11 +381,12 @@
    "raw_materials": [
     "OPC 53 grade cement (own production)",
     "IS conforming aggregates",
-    "Cement and wood particles (for boards)",
-    "limestone",
+    "Limestone",
     "Coal",
+    "Petcoke",
+    "Steel",
+    "Freight/transportation",
     "Pet Coke",
-    "Limestone (implied)",
     "Limestone and Clinker",
     "Al. Laterite",
     "Gypsum",
@@ -283,36 +404,46 @@
     "Housing",
     "Infrastructure",
     "Industrial projects",
-    "Urban construction",
     "Prefabricated structures",
-    "False ceilings, flooring, kitchen panelling, exterior cladding, acoustic insulation",
-    "construction",
+    "False ceilings",
+    "Flooring platforms",
+    "Kitchen panelling",
+    "Exterior cladding",
+    "Acoustic insulation",
+    "Urban construction",
+    "Construction",
     "building materials",
-    "power",
+    "Airports",
+    "Kitchen platforms",
+    "Fixed furniture",
     "domestic market",
     "allied activities"
    ],
    "brands_or_certifications": [
     "Nagarjuna Cement",
     "Bison Panel",
-    "Bison Werke technology (Germany)",
-    "Efficient Unit under Health & Safety Award category (QCFI Hyderabad Chapter)",
-    "CSR Excellence Award (QCFI Hyderabad Chapter)",
-    "Best Energy Efficient Unit, Mattapally (26th CII National Award for Excellence in Energy Management 2025)"
+    "Bison Werke technology (Germany)"
+   ],
+   "competitors_named": [
+    "Large players (consolidation mentioned)"
    ]
   },
   "outlook": [
    {
-    "statement": "Phase I of 130 MW solar-wind hybrid project (50 MW) at Kuppanpuram, Thoothukudi, Tamil Nadu, scheduled for commissioning by February 2028 to meet bulk of Mattapally plant power requirement through captive consumption.",
-    "period": "by February 2028"
+    "statement": "Phase I of 50 MW solar and wind hybrid project at Kuppanpuram, Thoothukudi district, Tamil Nadu, scheduled for commissioning by February 2028; full 130 MW project at estimated cost of \u20b9 919 crore to structurally lower power cost and raise renewable share of energy mix",
+    "period": "2028 (Phase I), full build out in phases"
    },
    {
-    "statement": "Continued urban construction in Hyderabad and Visakhapatnam underpins steady medium-term growth for RMC.",
-    "period": "medium term"
+    "statement": "New cement grinding unit near Visakhapatnam extends reach into eastern Andhra Pradesh and Odisha, where public investment in ports, industry and housing is accelerating",
+    "period": "Ongoing"
    },
    {
-    "statement": "Growing awareness and new applications continue to expand demand potential for Bison Panel.",
-    "period": "ongoing"
+    "statement": "Continued urban construction in Hyderabad and Visakhapatnam underpins steady medium term growth for RMC",
+    "period": "Medium term"
+   },
+   {
+    "statement": "Growing awareness and new applications continue to expand demand potential for Bison Panel",
+    "period": "Ongoing"
    },
    {
     "statement": "The Board remains confident that the Company's strategic initiatives, disciplined execution, and focus on its core businesses will support sustainable growth and create long-term value for all stakeholders.",
@@ -321,23 +452,62 @@
    {
     "statement": "The Company continues to focus on strengthening Boards business through enhanced branding initiatives, expanded market outreach, improved customer engagement, and operational excellence to drive sustainable growth.",
     "period": "ongoing"
+   },
+   {
+    "statement": "Solar & Wind\u2013Hybrid Project 130 MW at Tuticorin to be implemented in a phased manner by FY 2027\u201328; Phase I envisages installation of 50 MW renewable energy capacity.",
+    "period": "by FY 2027\u201328"
+   },
+   {
+    "statement": "Medium term outlook for cement and building materials industry remains highly encouraging; industry demand projected to grow in mid to high single digits for FY 2026-27 driven by sustained public capex and resilient housing demand",
+    "period": "FY 2026-27"
+   },
+   {
+    "statement": "Company well positioned to leverage market recovery; focus on core operations after doors exit; performance accelerated by cost efficiency measures and expanded deployment of low-cost renewable power; boards, RMC and energy divisions expected to deliver steady revenue contributions",
+    "period": "Medium term"
+   },
+   {
+    "statement": "Favourable demand environment and pan India dealer network support positive medium term outlook for cement division",
+    "period": "Medium term"
+   },
+   {
+    "statement": "RMC segment expected to record steady growth on back of continued urban construction",
+    "period": "Coming years"
+   },
+   {
+    "statement": "Growing awareness and new applications continue to expand demand potential for Boards; company evaluating opportunities to add capacity",
+    "period": "Ongoing"
    }
   ],
   "capex_plans": [
    {
     "item": "130 MW solar and wind hybrid renewable project at Kuppanpuram, Thoothukudi district, Tamil Nadu",
     "amount_cr": 919,
-    "timeline": "Phased; Phase I (50 MW) by February 2028"
+    "timeline": "Phased implementation; Phase I (50 MW) commissioning by February 2028"
+   },
+   {
+    "item": "New cement grinding facility of 0.66 MTPA at Tallapalem, Visakhapatnam, Andhra Pradesh",
+    "amount_cr": null,
+    "timeline": "Capitalized during FY26"
    },
    {
     "item": "130 MW Solar and Wind Power Project at Tuticorin",
     "amount_cr": null,
-    "timeline": "Phased implementation by FY 2027-28; Phase I envisages 50 MW"
+    "timeline": "Phased implementation by FY 2027\u201328; Phase I: 50 MW"
    },
    {
-    "item": "Cement grinding facility at Thallapalem (commissioned)",
+    "item": "130 MW Solar and Wind Hybrid project at Kuppanpuram, Thoothukudi district, Tamil Nadu",
+    "amount_cr": 919,
+    "timeline": "Phased implementation; Phase I: 50 MW by FY28 at Rs. 392 crores"
+   },
+   {
+    "item": "Vizag Grinding Unit (completed)",
     "amount_cr": null,
     "timeline": "Commissioned November 2025"
+   },
+   {
+    "item": "Boards capacity expansion (evaluating)",
+    "amount_cr": null,
+    "timeline": "Under evaluation"
    },
    {
     "item": "Grinding unit at Visakhapatnam",
@@ -345,19 +515,19 @@
     "timeline": "Capitalised during the year upon commencement of commercial operations"
    },
    {
-    "item": "Waste Heat Recovery (WHR) Project at Mattapally",
-    "amount_cr": 67.25,
-    "timeline": "Term loan sanctioned Rs.6,725 lakhs, repayable in 20 structured quarterly instalments from September 2021"
+    "item": "Line 3 at Mattapally",
+    "amount_cr": 75.0,
+    "timeline": "Sanctioned loan amount Rs.7,500.00 lakhs; repayable in 78 quarterly instalments commencing from May 2023"
    },
    {
     "item": "Modernisation of Line 1 at Mattapally",
     "amount_cr": 39.0,
-    "timeline": "Term loan sanctioned Rs.3,900 lakhs, repayable in 24 equal quarterly instalments from December 2021"
+    "timeline": "Sanctioned loan amount Rs.3,900.00 lakhs; repayable in 24 equal quarterly instalments from December 2021"
    },
    {
-    "item": "Line 3 at Mattapally",
-    "amount_cr": 75.0,
-    "timeline": "Term loan sanctioned Rs.7,500 lakhs, repayable in 78 quarterly instalments from May 2023"
+    "item": "Waste Heat Recovery (WHR) Project at Mattapally",
+    "amount_cr": 67.25,
+    "timeline": "Sanctioned loan amount Rs.6,725.00 lakhs; repayable in 20 structured quarterly instalments from September 2021"
    },
    {
     "item": "Estimated amount of contracts remaining to be executed on capital account (net of capital advance)",
@@ -367,92 +537,93 @@
    {
     "item": "Vizag Grinding Unit",
     "amount_cr": 90.0,
-    "timeline": "Loan sanctioned Rs.9,000 lakhs, repayable in 28 quarterly instalments commencing from June 2026 with 2-year moratorium"
+    "timeline": "Loan sanctioned Rs.9,000 lakhs, repayable in 28 quarterly instalments commencing from June 2026"
    },
    {
     "item": "Line 3 at Mattapally",
     "amount_cr": 75.0,
-    "timeline": "Loan sanctioned Rs.7,500 lakhs, repayable in 78 quarterly instalments from May 2023 with 1.5-year moratorium"
+    "timeline": "Loan sanctioned Rs.7,500 lakhs, repayable in 78 quarterly instalments commencing from May 2023"
    },
    {
     "item": "Modernisation of Line 1 at Mattapally",
     "amount_cr": 39.0,
-    "timeline": "Loan sanctioned Rs.3,900 lakhs, repayable in 24 equal quarterly instalments from December 2021 with 1-year moratorium"
+    "timeline": "Loan sanctioned Rs.3,900 lakhs, repayable in 24 equal quarterly instalments from December 2021"
    },
    {
     "item": "Waste Heat Recovery (WHR) Project at Mattapally",
     "amount_cr": 67.25,
-    "timeline": "Loan sanctioned Rs.6,725 lakhs, repayable in 20 structured quarterly instalments from September 2021 with 2-year moratorium"
+    "timeline": "Loan sanctioned Rs.6,725 lakhs, repayable in 20 structured quarterly instalments from September 2021"
+   },
+   {
+    "item": "Estimated amount of contracts remaining to be executed on capital account and not provided for (net of capital advance)",
+    "amount_cr": 5.74,
+    "timeline": "As at 31 March 2026"
    }
   ],
   "orders_or_contracts": [
    {
-    "statement": "Over 8 lakh tonnes of cement supplied to Polavaram Project on the Godavari.",
+    "statement": "Over 8 lakh tonnes of cement supplied to Polavaram Project on the Godavari",
     "value_cr": null
    },
    {
-    "statement": "Joint venture with NCL Buildtek Ltd secured order valued at Rs. 1863 Crores from APSHCL for supply of pre-painted GI steel window frames and GI powder-coated door frames; only Rs. 46.07 Crores executed to date",
+    "statement": "JV with NCL Buildtek Ltd secured order valued at Rs. 1863 Crores from APSHCL for supply of pre-painted GI steel window frames with glazed shutters and GI powder-coated door frames; orders aggregating Rs. 46.07 Crores received and executed to date.",
     "value_cr": 1863
    }
   ],
   "risks": [
-   "Doors Division discontinued due to unviable business, resulting in one-time charge of \u20b928.36 crore (impairment and inventory write-downs)",
-   "Hydel generation dependent on water releases in reservoirs",
-   "Competitive market for Boards and RMC segments",
-   "The Board is of the opinion that there are no elements of risks that may threaten the existence of the Company.",
-   "Financial risks detailed in Point No. 40 of notes to financial statements",
-   "Regulatory compliance delays leading to fines from stock exchanges",
-   "Procedural delays in appointment of Committee members and related regulatory filings",
-   "Delay in filing of Form DIR-12 with Ministry of Corporate Affairs",
-   "Fines levied by Stock Exchanges (BSE & NSE) for delayed compliance with Regulation 17(1E) of SEBI LODR Regulations, 2015 relating to delay in constitution of Board Committees during August 2025",
+   "Doors Division discontinued due to inability to achieve business viability, resulting in one-time charge of \u20b9 28.36 crore including impairment and inventory write-downs",
+   "Hydel power generation dependent on water releases in reservoirs",
+   "Competitive market conditions for Boards and RMC divisions",
+   "No elements of risks that may threaten the existence of the Company, as per Board's opinion",
+   "Financial risks referenced in Note No. 40 of notes to financial statements",
+   "Risk Management Committee reviews various risks on half yearly basis and steps taken to manage risks",
+   "Company did not figure in Top 1000 listed companies, provisions of constitution of Risk Management Committee not applicable during year under review",
+   "Volatility in prices of key inputs: coal, petcoke, steel, freight",
+   "Limited pricing power during large industry capacity additions and consolidation",
+   "Availability of new limestone mines at reasonable cost",
+   "Regional demand and monsoon variability",
+   "Steep movements in input costs creating uncertainty",
+   "Global events affecting market stability",
+   "Competition and emergence of substitute products in Boards business",
+   "Delay in filing of one Form DIR-12 with the Ministry of Corporate Affairs",
+   "Fines levied by Stock Exchanges (BSE & NSE) for delayed compliance with Regulation 17(1E) of SEBI (LODR) Regulations, 2015 relating to delay in constitution of Board Committees during August 2025",
    "Fine of \u20b946,000 by NSE for delay in submission of Shareholding pattern for quarter ended December 2025",
-   "Prior period fines reflected as outstanding in BSE records for non-compliance with Regulation 44(3) and Regulation 29(2) & 29(3) of SEBI LODR Regulations, 2015",
-   "Audit trail (edit log) facility was not enabled at the database level to log any direct data changes",
-   "Discrepancies noticed during physical verification of Property, Plant and Equipment are under reconciliation",
-   "Pending litigations and disputed statutory dues across multiple tax authorities",
-   "Impairment loss of Rs.1,467.86 lakhs on Plant and Machinery relating to Doors Division",
-   "Physical verification of PPE results under reconciliation with consequential adjustments pending",
-   "Trade receivables credit risk with allowance for expected credit loss of Rs.393.07 lakhs",
-   "Public deposits unclaimed amounting to Rs.10 lakhs",
-   "Foreign currency risk from import transactions (USD, EUR)",
+   "Prior period fines reflected as outstanding in BSE records for non-compliance with Regulation 44(3) and Regulation 29(2) & 29(3) of SEBI (LODR) Regulations, 2015",
+   "Discrepancies in physical verification of Property, Plant and Equipment under reconciliation",
+   "Pending litigations for statutory dues (Sales Tax, Service Tax, Excise Duty, Customs Duty, Entry Tax, GST, Income Tax)",
+   "Audit trail (edit log) facility not enabled at database level for accounting software",
+   "Impairment loss on Doors Division plant and machinery",
+   "Physical verification of PPE under reconciliation; consequential adjustments pending",
+   "Trade receivables credit risk; allowance for expected credit loss",
+   "Unclaimed matured public deposits",
+   "Provision for decommissioning expenses increasing",
+   "Foreign currency risk from import transactions (USD and EUR)",
    "Credit risk from trade receivables",
    "Liquidity risk in meeting financial obligations",
    "Interest rate risk on borrowings",
-   "Disputed tax demands (Income tax, Indirect taxes, Mines and Geology)",
+   "Disputed tax demands (Income tax Rs.22.54 crores, Mines and Geology Rs.91.43 crores)",
    "Revenue recognition risk due to discounts and rebates varying based on customer categories and market conditions with manual interventions in computation",
    "Audit trail not enabled at certain master tables of database level",
-   "Impact of Labour Codes notified by Government of India on 21 November 2025",
-   "Continued losses and sub-optimal capacity utilisation in Doors division leading to discontinuance",
-   "Joint venture incurring continuous operating losses since commencement with closure and dissolution process initiated",
-   "Mine closure, site restoration and decommissioning obligations",
-   "Changes in tax laws and rates",
-   "Uncertainty in tax audits and appeals",
-   "Actuarial assumption changes for defined benefit plans",
-   "Goodwill impairment risk",
-   "Revenue recognition timing and measurement uncertainty",
-   "Property, plant and equipment impairment risk",
-   "Inventory obsolescence and net realisable value changes",
-   "Borrowing cost fluctuations",
-   "Foreign exchange rate fluctuations",
-   "Lease liability remeasurement risk",
-   "Contingent liabilities not recognized but disclosed",
-   "Prior period errors requiring restatement",
-   "Reconciliation of physical verification of assets pending, consequential adjustments to be accounted upon completion",
-   "Trade receivables include credit impaired amounts (Rs.393.07 lakhs as at March 31, 2026)",
-   "Differences between book debts/stocks and quarterly returns submitted to banks (up to Rs.5,276.52 lakhs difference in Sept'25)",
-   "Provision for decommissioning expenses increasing (Rs.274.51 lakhs as at March 31, 2026 vs Rs.205.88 lakhs prior year)",
-   "Dependence on public deposits (unsecured) carrying interest 8-10% p.a.",
+   "Impact of Labour Codes notified by Government of India on 21 November 2025 (assessed as not material but monitoring continues)",
+   "Continued losses and sub-optimal capacity utilisation in Doors Division leading to discontinuance",
+   "Joint venture incurring continuous operating losses since commencement, closure and dissolution process initiated",
+   "Trade receivables credit risk - allowance for expected credit loss of Rs.393.07 lakhs as at March 31, 2026",
+   "Inventory valuation differences with bank reporting due to exclusion of certain overheads",
+   "Provision for decommissioning expenses increasing (Rs.274.51 lakhs as at March 31, 2026)",
+   "Market risk primarily on account of foreign currency fluctuations arising from import transactions",
+   "Credit risk arising from trade receivables, bank balances, deposits and other financial assets",
+   "Liquidity risk",
+   "Liquidity risk: the risk that the Company may encounter difficulty in meeting its financial obligations as they fall due.",
    "Joint venture incurred continuous operating losses since commencement and has not taken off as envisaged",
-   "Partners have initiated process for closure and dissolution of the partnership firm",
-   "Provision for Mineral Bearing Cess pursuant to Supreme Court judgment",
-   "Impairment loss recognised on Plant and Machinery of discontinued operations",
-   "Write-down of inventories of discontinued operations"
+   "Partners initiated process for closure and dissolution of partnership firm",
+   "Supreme Court judgment relating to levy of Mineral Bearing Cess",
+   "Discontinued operations (Doors segment) recognised impairment loss of Rs.1,467.86 lakhs on Plant and Machinery and write-down of inventories amounting to Rs.1,107.51 lakhs"
   ],
   "subsidiaries": [
    {
     "name": "NCL Energy Ltd",
     "holding_pct": null,
-    "business": "Renewable Energy (mini hydel plants)"
+    "business": "Renewable energy (mini hydel plants)"
    },
    {
     "name": "Tern Distilleries Private Ltd",
@@ -467,17 +638,32 @@
    {
     "name": "NCL Buildtek Limited",
     "holding_pct": null,
-    "business": "Building materials (associated company)"
+    "business": "Building materials (referenced via director association)"
    },
    {
     "name": "Tern Distilleries Private Limited (TDPL)",
     "holding_pct": 100,
-    "business": "Wholly owned subsidiary; owns land where new 0.66 MTPA cement grinding unit was commissioned near Visakhapatnam"
+    "business": "Wholly owned subsidiary; owns land where new 0.66 MTPA cement grinding unit was commissioned in November 2025"
    },
    {
     "name": "Vishwamber Cements Limited (VCL)",
     "holding_pct": 100,
     "business": "Wholly owned subsidiary; acquired primarily for its mining lease covering 322.06 acres of limestone-bearing land; no business operations during the year"
+   },
+   {
+    "name": "Group company",
+    "holding_pct": null,
+    "business": "Inter Corporate loans granted during year were repaid, no Inter-Corporate Loans/advances outstanding as on 31st March 2026 covered under section 186"
+   },
+   {
+    "name": "TERN DISTILLERIES PRIVATE LIMITED",
+    "holding_pct": 100,
+    "business": ""
+   },
+   {
+    "name": "VISHWAMBER CEMENTS LIMITED",
+    "holding_pct": 99.99,
+    "business": ""
    },
    {
     "name": "Tern Distilleries Pvt Limited",
@@ -492,12 +678,12 @@
    {
     "name": "Tern Distilleries Private Limited",
     "holding_pct": 100,
-    "business": "Leased land to Company for grinding unit at Visakhapatnam"
+    "business": "Wholly owned subsidiary; land leased to company for grinding unit at Visakhapatnam"
    },
    {
     "name": "Vishwamber Cements Limited",
     "holding_pct": null,
-    "business": "Subsidiary per investment of 77,67,030 equity shares of Rs.10 each"
+    "business": "Subsidiary; investment of 77,67,030 equity shares of Rs.10 each"
    },
    {
     "name": "Tern Distilleries Private Limited",
@@ -537,7 +723,12 @@
    {
     "name": "NCL Buildtek & NCL Industries JV",
     "holding_pct": 50,
-    "business": "Joint venture partnership firm; total capital Rs.674.53 lakhs as at March 31, 2026"
+    "business": "Joint venture partnership firm"
+   },
+   {
+    "name": "Tern Distilleries Private Limited",
+    "holding_pct": 100,
+    "business": "Distilleries"
    },
    {
     "name": "Joint Venture (partnership firm)",
@@ -547,46 +738,58 @@
   ],
   "auditor": {
    "name": "M Bhaskara Rao & Co, Chartered Accountants",
-   "opinion": "Unqualified - The Auditor's report does not contain any qualification, reservation, or adverse remark.",
+   "opinion": "The Auditor's report does not contain any qualification, reservation, or adverse remark. The Notes on the financial statements referred to in the Independent Auditor's Report are self-explanatory.",
    "key_audit_matters": [
-    "Revenue Recognition - Risk of material misstatement in revenue arising from incorrect determination of discounts and rebates due to diverse marketing regions, competitive industry, varying customer categories, market conditions, and manual interventions in computation and recognition",
+    "Revenue Recognition - Risk of material misstatement in revenue arising from incorrect determination of discounts and rebates due to diverse marketing regions, competitive industry, varying quantum based on customer categories and market conditions, and manual interventions in computation and recognition",
     "Impact of pending litigations on financial position (Note 36)",
     "No material foreseeable losses on long-term contracts including derivatives",
     "No delays in transferring amounts to Investor Education and Protection Fund",
-    "Management representations on fund advances/loans to intermediaries and funding parties",
-    "Proposed final dividend for year ended March 31, 2026 subject to AGM approval",
-    "Audit trail (edit log) facility not enabled at database level",
+    "Management representations on fund advances/loans/investments and receipt of funds",
+    "Proposed final dividend for year ended March 31, 2026 subject to member approval",
+    "Audit trail (edit log) facility not enabled at database level for accounting software",
     "Revenue Recognition - discounts and rebates varying based on customer categories and market conditions with manual interventions in computation and recognition"
    ],
    "qualifications_or_emphasis": [
-    "Proper books of account maintained except for audit trail (edit log) facility not enabled at database level (Rule 11(g))",
+    "Proper books of account maintained except for matter on reporting under Rule 11(g) regarding audit trail at database level",
     "Discrepancies in physical verification of PPE under reconciliation",
-    "Undisputed statutory dues generally regular; disputed dues detailed in Annexure A",
-    "Audit trail was not enabled at certain master tables of database level to log any direct data changes",
-    "audit trail (edit log) facility was not enabled at the database level to log any direct data changes"
+    "Differences between quarterly statements submitted to bank and books of account (Note 21.3)",
+    "Audit trail was not enabled at certain master tables of database level to log any direct data changes; Company is in process of system upgradation to meet audit trail requirements",
+    "audit trail (edit log) facility was not enabled at the database level to log any direct data changes",
+    "Audit trail was not enabled at certain master tables of database level to log any direct data changes. The Company is in the process of system upgradation to meet the audit trail requirements."
    ]
   },
   "governance": {
    "director_changes": [
-    "Mrs. Renu Challu appointed as Chairperson & Independent Director (August 2025), succeeding Dr. R. Kalidas",
-    "Mr. K. Gautam and Mrs. Pooja Kalidindi appointed as Non-Executive Directors (from 03.12.2025)",
-    "Mr. Utkal B. Goradia appointed as Executive Director (w.e.f. 27/09/2022)",
-    "Dr. R. Kalidas and Lt.General T.A.Dcunha (Retd) completed second term as Independent Directors w.e.f 13th August 2025",
+    "Mrs. Renu Challu joined Board as Independent Director in August 2025, succeeding Dr. R. Kalidas",
+    "Mr. K. Gautam and Mrs. Pooja Kalidindi appointed as Non-Executive Directors from 03.12.2025",
+    "Mr. Utkal B. Goradia appointed as Executive Director w.e.f 27/09/2022",
+    "Dr. R. Kalidas and Lt. General T.A. Dcunha (Retd) completed second term as Independent Directors w.e.f. 13th August 2025",
     "Mrs. P. Sudha Reddy's first term as Independent Director ended 3rd January 2026; did not seek re-appointment",
-    "Mrs. Renu Challu appointed as Independent Director for first term of five years w.e.f 8th August 2025; approved by shareholders at AGM on 25th September 2025; appointed Chairperson of Board w.e.f 14th August 2025",
-    "Dr. A S Durga Prasad inducted as Independent Director w.e.f 22nd January 2026; approved by shareholders via Postal Ballot in March 2026",
+    "Mrs. Renu Challu appointed as Independent Director for first term of five years w.e.f. 8th August 2025; approved by shareholders at AGM on 25th September 2025; appointed Chairperson of Board w.e.f. 14th August 2025",
+    "Dr. A.S. Durga Prasad inducted as Independent Director w.e.f. 22nd January 2026; approved by shareholders via Postal Ballot in March 2026",
     "Mr. K. Gautam resigned as Managing Director; appointed as Non-Executive Director",
     "Mrs. Roopa Bhupatiraju resigned as Executive Director; appointed as Non-Executive Director",
-    "Mr. K. Ravi appointed as Vice Chairman & Managing Director w.e.f 3rd December 2025",
-    "Mr. NGVSG Prasad re-appointed as Executive Director & CFO w.e.f 1st October 2025 for 5 years with upward revision in remuneration",
-    "Mr. T. Arun Kumar, Company Secretary & Compliance Officer, retired w.e.f 1st October 2025",
-    "Mrs. M. Divya Bharathi appointed as Company Secretary & Compliance Officer and Nodal Officer under IEPF Rules w.e.f 1st October 2025",
+    "Mr. K. Ravi appointed as Vice Chairman & Managing Director w.e.f. 3rd December 2025",
+    "Mr. NGVSG Prasad re-appointed as Executive Director & CFO w.e.f. 1st October 2025 for 5 years with upward revision in remuneration",
+    "Mr. T. Arun Kumar, Company Secretary & Compliance Officer, retired upon superannuation w.e.f. 1st October 2025",
+    "Mrs. M. Divya Bharathi appointed as Company Secretary & Compliance Officer and Nodal Officer under IEPF Rules w.e.f. 1st October 2025",
     "Dr. R Kalidas & Lt. Gen. (Retd.) T.A.D Cunha, Independent Directors tenure completed on 13th August 2025",
     "Mrs. P. Sudha Reddy Independent Director first term completed on 03rd January 2026",
     "Mrs. Renu Challu and Dr. A S Durga Prasad inducted as Independent Directors w.e.f 08th August 2025 and 22nd January 2026 respectively",
     "Mr. K. Gautam, Managing Director & Mrs. Roopa Bhupatiraju, Executive Director resigned from Executive positions w.e.f 02nd December 2025, appointed as Non-Executive Directors w.e.f 03rd December 2025",
     "Mr. K Ravi, Vice Chairman appointed as Vice Chairman & Managing Director w.e.f 03rd December 2025",
-    "Mr. T. Arun Kumar, Company Secretary & Compliance Officer retired w.e.f 1st October 2025",
+    "Mr. T. Arun Kumar, Company Secretary & Compliance Officer retired on 1st October 2025, Mrs. M. Divya Bharathi appointed as Company Secretary & Compliance Officer and Nodal Officer under IEPF Rules w.e.f 1st October 2025",
+    "Dr.R.Kalidas (Independent) upto 13/08/2025",
+    "Lt.Gen (Retd) T A DCunha (Independent) upto 13/08/2025",
+    "Mrs.P.Sudha Reddy (Woman Independent) upto 03/01/2026",
+    "Mrs.Renu Challu (w.e.f. 08/08/2025)",
+    "Dr. A S Durga Prasad (Independent) (W.e.f 22/01/2026)",
+    "Mr. K Gautam - Resigned as MD w.e.f 02/12/2025 and appointed as Non-executive Director w.e.f 03/12/2025",
+    "Mrs. Roopa Bhupatiraju - Resigned as ED w.e.f 02/12/2025 and appointed as Non-Executive Director w.e.f 03/12/2025",
+    "Mr. K Ravi - Vice Chairman & Managing Director (Promoter\u2013 Executive) w.e.f. 03/12/2025",
+    "Mrs. P. Sudha Reddy (Independent Director) upto 03rd January 2026",
+    "Mr. S.K. Subramanian (Independent Director) w.e.f 03rd December 2025",
+    "Mr. K. Ravi (Vice Chairman & Managing Director) w.e.f 03rd December 2025",
     "Mrs. Renu Challu appointed as Independent Director w.e.f. 08/08/2025",
     "Dr. A.S. Durga Prasad appointed as Independent Director w.e.f. 22/01/2026",
     "Dr. Kalidas Raghavapudi ceased as Independent Director on 13/08/2025",
@@ -599,18 +802,29 @@
     "Mrs. M. Divya Bharathi appointed as Company Secretary w.e.f. 01/10/2025",
     "None of the directors is disqualified as on 31 March 2026 from being appointed as a director in terms of Section 164(2) of the Act",
     "Mr. K Ravi appointed Vice Chairman & Managing Director w.e.f. 03/12/2025",
-    "Mr. K Gautam ceased as Managing Director up to 02/12/2025, appointed Director w.e.f. 03/12/2025",
-    "Mrs. Roopa Bhoopathiraju ceased as Executive Director up to 02/12/2025, appointed Director w.e.f. 03/12/2025",
+    "Mr. K Gautam ceased as Managing Director up to 02/12/2025, appointed as Director w.e.f. 03/12/2025",
+    "Mrs. Roopa Bhoopathiraju ceased as Executive Director up to 02/12/2025, appointed as Director w.e.f. 03/12/2025",
     "Dr. R Kalidas ceased as Director-Chairman upto 13th August 2025",
-    "Mrs. Renu Challu appointed Chairperson w.e.f. 14th August 2025",
+    "Mrs. Renu Challu appointed Director-Chairperson w.e.f. 14th August 2025",
     "Lt. Gen. T A Dcunha (Retd) ceased as Director upto 13th August 2025",
     "Mrs. P Sudha Reddy ceased as Independent Director upto 03/01/2026",
-    "Mr. A.S. Durga Prasad appointed Independent Director w.e.f. 22/01/2026",
+    "Mr. A.S.Durga Prasad appointed Independent Director w.e.f. 22/01/2026",
     "Mr. T Arun Kumar ceased as Company Secretary upto 30/09/2025",
-    "Mrs. M. Divya Bharathi appointed Company Secretary w.e.f. 01/10/2025"
+    "Mrs. M.Divya Bharathi appointed Company Secretary w.e.f. 01/10/2025",
+    "none of the directors of the Group companies incorporated in India are disqualified as on 31 March 2026 from being appointed as a director in terms of Section 164 (2) of the Act",
+    "Mr. K Ravi appointed as Vice Chairman & Managing Director w.e.f. 03/12/2025",
+    "Dr. R Kalidas ceased as Director - Chairman upto 13th August 2025, appointed as Director w.e.f. 08th August 2025, Chairperson w.e.f. 14th August 2025",
+    "Mrs. Renu Challu appointed as Chairperson w.e.f. 14th August 2025",
+    "Mrs P Sudha Reddy ceased as Independent Director upto 03/01/2026",
+    "Mr. A.S.Durga Prasad appointed as Independent Director w.e.f. 22/01/2026",
+    "Mrs.M.Divya Bharathi appointed as Company Secretary w.e.f. 01/10/2025"
    ],
    "auditor_change": "M/s. S R and Associates, Cost Accountants appointed as Cost Auditors for FY 2026-27 for Cement and Ready Mixed Concrete at remuneration of Rs. 1,20,000",
    "top_shareholders": [
+    {
+     "name": "Mrs. K. Pooja",
+     "pct": null
+    },
     {
      "name": "Mr. K. Gautam",
      "pct": null
@@ -620,8 +834,40 @@
      "pct": null
     },
     {
-     "name": "Mrs. K. Pooja",
-     "pct": null
+     "name": "Indian Promoters & Promoter Group - Individual",
+     "pct": 37.26
+    },
+    {
+     "name": "Indian Promoters & Promoter Group - Bodies Corporates",
+     "pct": 4.23
+    },
+    {
+     "name": "Foreign Portfolio Investors \u2013 Individual Category I",
+     "pct": 3.87
+    },
+    {
+     "name": "Individual shareholders holding nominal share capital up to Rs.2 Lakh",
+     "pct": 24.15
+    },
+    {
+     "name": "Individual shareholders holding nominal share capital in excess of Rs. 2 Lakhs",
+     "pct": 14.39
+    },
+    {
+     "name": "Bodies Corporates",
+     "pct": 8.86
+    },
+    {
+     "name": "IEPF Authority",
+     "pct": 2.28
+    },
+    {
+     "name": "HUF",
+     "pct": 2.36
+    },
+    {
+     "name": "Non Resident Indians (NRIs)",
+     "pct": 1.66
     },
     {
      "name": "K. Ravi",
@@ -635,7 +881,8 @@
      "name": "Roopa Bhupatiraju",
      "pct": 5.98
     }
-   ]
+   ],
+   "promoter_holding_pct": 41.56
   },
   "people": {
    "employees": 825,
@@ -661,32 +908,60 @@
      "role": "Company Secretary & Compliance Officer"
     },
     {
-     "name": "Mr. K Ravi",
-     "role": "Vice Chairman & Managing Director"
-    },
-    {
      "name": "Mr. NGVSG Prasad",
      "role": "Executive Director & CFO"
     },
     {
-     "name": "Mr. Utkal B Goradia",
+     "name": "Mr. P. Rajagopal Reddy",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Mr. S. K. Subramanian",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Dr. A.S. Durga Prasad",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Mr. K. Ravi",
+     "role": "Vice Chairman & Managing Director (w.e.f 03/12/2025)"
+    },
+    {
+     "name": "Mrs. M. Divya Bharathi",
+     "role": "Company Secretary & Compliance Officer (w.e.f 01/10/2025)"
+    },
+    {
+     "name": "Mr. K Ravi",
+     "role": "Vice Chairman & Managing Director"
+    },
+    {
+     "name": "Mr. K. Gautam",
+     "role": "Non-Executive Director (former Managing Director)"
+    },
+    {
+     "name": "Mrs. Roopa Bhupatiraju",
+     "role": "Non-Executive Director (former Executive Director)"
+    },
+    {
+     "name": "Mr. Utkal B.Goradia",
      "role": "Executive Director"
     },
     {
-     "name": "Mr. P Rajagopal Reddy",
-     "role": "Independent Director"
+     "name": "Mr. P. Rajagopal Reddy",
+     "role": "Independent Director, Chairman of CSR Committee"
     },
     {
-     "name": "Mr. S K Subramanian",
-     "role": "Independent Director"
+     "name": "Mr. K. Gautam",
+     "role": "Director, Member of CSR Committee"
     },
     {
-     "name": "Dr. AS Durga Prasad",
-     "role": "Independent Director"
+     "name": "Mr. S.K. Subramanian",
+     "role": "Independent Director, Member of CSR Committee (w.e.f 03rd December 2025)"
     },
     {
-     "name": "Mrs. Renu Challu",
-     "role": "Chairperson (Independent Director)"
+     "name": "Mr. K. Ravi",
+     "role": "Vice Chairman & Managing Director, Member of CSR Committee (w.e.f 03rd December 2025)"
     },
     {
      "name": "Mr. K. Ravi",
@@ -745,11 +1020,19 @@
      "role": "Executive Director (up to 02/12/2025), Director (w.e.f. 03/12/2025)"
     },
     {
+     "name": "Mr. Utkal B Goradia",
+     "role": "Executive Director"
+    },
+    {
      "name": "Mrs. Renu Challu",
-     "role": "Chairperson (w.e.f. 14th August 2025)"
+     "role": "Director - Chairperson (w.e.f. 14th August 2025)"
     },
     {
      "name": "Mrs. Pooja Kalidindi",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Mr. P Rajagopal Reddy",
      "role": "Independent Director"
     },
     {
@@ -757,104 +1040,186 @@
      "role": "Independent Director"
     },
     {
-     "name": "Mr. A.S. Durga Prasad",
+     "name": "Mr. A.S.Durga Prasad",
      "role": "Independent Director (w.e.f. 22/01/2026)"
     },
     {
-     "name": "Managing Director",
-     "role": "CODM"
+     "name": "Mrs. M.Divya Bharathi",
+     "role": "Company Secretary (w.e.f. 01/10/2025)"
     },
     {
-     "name": "Executive Director & Chief Financial Officer",
-     "role": "CODM"
+     "name": "Dr. R Kalidas",
+     "role": "Director - Chairman (upto 13th August 2025), Director (w.e.f. 08th August 2025), Chairperson (w.e.f. 14th August 2025)"
     },
     {
-     "name": "K. Ravi",
-     "role": "Promoter/Director (6.84% holding)"
+     "name": "Mrs. Renu Challu",
+     "role": "Chairperson (w.e.f. 14th August 2025)"
     },
     {
-     "name": "K Gautam",
-     "role": "Promoter/Director (6.15% holding)"
+     "name": "Lt. Gen. T A Dcunha (Retd)",
+     "role": "Director (upto 13th August 2025)"
     },
     {
-     "name": "Roopa Bhupatiraju",
-     "role": "Promoter/Director (5.98% holding)"
+     "name": "Mrs Pooja Kalidindi",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Mrs P Sudha Reddy",
+     "role": "Independent Director (upto 03/01/2026)"
+    },
+    {
+     "name": "Mr. T Arun Kumar",
+     "role": "Company Secretary (upto 30/09/2025)"
+    },
+    {
+     "name": "Mrs.M.Divya Bharathi",
+     "role": "Company Secretary (w.e.f. 01/10/2025)"
     }
    ]
   },
   "dividend_per_share": 3.5,
   "other_notable": [
-   "CSR outlay of \u20b9507.13 lakhs in FY26 focused on education, healthcare, rural development, and community safety",
-   "Dealer Welfare Trust established in 1986 for dealer household support",
-   "Cost Auditor: S R and Associates, remuneration \u20b91.20 lakh for FY27",
-   "Secretarial Auditor: AJ Sharma & Associates",
-   "Registrar: Venture Capital & Corporate Investments (P) Ltd",
-   "Consolidated Financial Statements prepared under Ind AS",
-   "Authorised share capital: Rs. 62 crores (6.2 crore equity shares of Rs. 10 each)",
-   "Paid-up share capital: Rs. 45.23 crores (4.52 crore equity shares of Rs. 10 each); no change during year",
+   "CSR outlay of \u20b9 507.13 lakhs in FY26 focused on education, healthcare, rural development, and community safety",
+   "Dealer Welfare Trust established in 1986 funds education, health cover, and family support for dealer households",
+   "Cost Auditor remuneration ratified at \u20b9 1,20,000 for FY27",
+   "45th AGM scheduled for 18th September 2026 at 11:00 AM IST through VC/OAVM",
+   "Register of Members and Share Transfer Registers closed from 11th to 18th September 2026 for AGM and final dividend record date",
+   "Total cement production capacity increased from 3.30 MTPA to 4.00 MTPA after commissioning of 0.66 MTPA grinding unit at Thallapalem in November 2025",
+   "Doors Division discontinued during the year; one-time loss of Rs. 28.36 crores absorbed",
+   "Provision for diminution in value of investment in JV with NCL Buildtek Ltd of Rs. 4.14 crores recognized as Exceptional Item",
+   "Company evaluating amalgamation of wholly owned subsidiaries (TDPL and VCL) with the Company, subject to statutory approvals",
+   "Authorised share capital: Rs. 62,00,00,000 (6,20,00,000 equity shares of Rs. 10 each)",
+   "Paid-up share capital: Rs. 45,23,27,900 (4,52,32,790 equity shares of Rs. 10 each); no change during the year",
    "Rs. 30 crores transferred to General Reserve",
-   "Provision for diminution in value of investment in JV with NCL Buildtek Ltd: Rs. 4.14 crores recognized as Exceptional Item",
-   "Company evaluating amalgamation of wholly owned subsidiaries (TDPL and VCL) subject to statutory approvals",
-   "No material subsidiaries for the year under review",
+   "Consolidated Financial Statements prepared under Ind AS",
+   "Seven Board meetings held during the year",
+   "Risk Management Committee headed by Independent Director; includes one Executive Director, two Independent Directors, and two Non-Executive Directors",
+   "Internal financial controls assessed during the year; no reportable material weakness observed",
    "Company not in top 1000 listed entities by market cap as on 31st December 2025; BRSR not applicable",
-   "Seven Board meetings held during FY 2025-26",
-   "Risk Management Committee headed by Independent Director",
-   "Internal financial controls assessed; no reportable material weakness observed",
    "Compliance with Secretarial Standards confirmed",
    "Registrar and Share Transfer Agent: Venture Capital & Corporate Investments (P) Ltd, Hyderabad",
-   "Company CIN: L33130TG1979PLC002521",
-   "CSR expenditure: Required Rs. 1.89 crores, incurred Rs. 5.07 crores, balance Rs. 3.18 crores eligible for set-off",
-   "Fixed Deposits: Opening Rs. 58.88 crores, accepted Rs. 14.29 crores, repaid Rs. 9.99 crores, outstanding Rs. 63.18 crores as on 31/03/2026",
-   "IEPF transfers: Rs. 28.94 Lakhs dividends, Rs. 12.47 Lakhs unclaimed dividend, 26,542 equity shares",
-   "No frauds reported by auditors under Section 143(12)",
-   "No complaints under Sexual Harassment of Women at Workplace Act",
-   "No one-time settlement with banks/financial institutions",
+   "Company Secretary address: #10-3-162, NCL Pearl, 7th Floor, Opp. Hyderabad Bhavan, East Marredpally, Secunderabad-500026",
+   "CIN: L33130TG1979PLC002521",
+   "CSR expenditure: Required Rs. 1.89 crores, incurred Rs. 5.07 crores, balance Rs. 3.18 crores eligible for set off",
+   "Fines levied by BSE & NSE: Rs. 3.39 lakhs each (incl. GST) for delayed compliance with Regulation 17(1E) during August 2025; Rs. 46,000 by NSE for delay in shareholder pattern submission for Dec 2025 quarter; prior period fines reflected in BSE records for Regulation 44(3) and 29(2)&29(3) matters from 2019-2020, paid under protest",
+   "Investor Education & Protection Fund: Transferred Rs. 28.94 Lakhs dividends, Rs. 12.47 Lakhs unclaimed dividend, 26,542 equity shares",
+   "No Demat Suspense/Unclaimed Suspense Account",
+   "No binding agreements impacting management or control",
+   "Cost Auditor: M/s S.R. and Associates reappointed for Cement and RMC for 2025-26 and 2026-27",
+   "Secretarial Auditor: M/s A J Sharma & Associates appointed for five years from FY 2025-26 to FY 2029-30",
+   "Awards: Mattapally plant 'Efficient Unit' Health & Safety Award, CSR Excellence Award, Best Energy Efficient Unit Mattapally at 26th CII National Award for Excellence in Energy Management 2025",
    "Technology procured for operating divisions fully absorbed",
-   "Credit rating for Fixed Deposits: CRISIL A/Stable",
-   "Cost auditors: M/s S.R. and Associates reappointed for FY 2026-27",
-   "Secretarial auditors: M/s A J Sharma & Associates appointed for 5 years (FY 2025-26 to FY 2029-30)",
-   "Board composition as on 31st March 2026: 10 Directors (Chairman is Independent Director)",
-   "Fines paid: BSE & NSE Rs. 3.39 lakhs each (Regulation 17(1E)), NSE Rs. 46,000 (shareholding pattern), prior period fines remitted under protest",
-   "CSR Activity: Acquired 1.67 acres of land and constructed approach road of approximately 1.92 km for public/community access at Village Kondapalli (Pin code 521228) during FY 2025-26 at cost of Rs. 220.80 Lakhs. Transfer to Gram Panchayat under process per Rule 7(4) of Companies (CSR Policy) Rules, 2014.",
-   "Company has spent 2% of net profits for FY 2025-26 as per Section 135(5).",
-   "Foreign Exchange Earnings: Nil for FY 2025-26 (Rs. 184.67 Lakhs for FY 2024-25). Foreign Exchange Outgo: Rs. 5,816.68 Lakhs for FY 2025-26 (Rs. 2,471.72 Lakhs for FY 2024-25).",
-   "Energy Conservation measures: Improvement of raw mix design, reduction in specific power consumption of cement mills, improvement of Raw Mill output, installation of high efficiency process fans, VFDs for process fans, LED lights replacement, waste heat recovery power project, solar power systems installation.",
-   "Technology Absorption: Continuous technology upgradation through in-house R&D for improving quality and reducing cost of production.",
-   "Secretarial Audit conducted by A.J. Sharma & Associates, Company Secretaries for FY ended March 31, 2026.",
-   "Certificate of Non-Disqualification of Directors issued by A.J. Sharma & Associates as on 31st March 2026.",
-   "Secretarial Compliance Report for FY ended 31st March 2026 by A.J. Sharma & Associates.",
-   "Final dividend proposed for year ended March 31, 2026 subject to AGM approval",
-   "Interim dividend declared and paid during the year in accordance with Section 123 of Companies Act, 2013",
-   "Company has not incurred cash losses in current and immediately preceding financial year",
-   "No unspent CSR amounts requiring transfer to specified funds",
-   "Company is not a Nidhi Company, not required to register under RBI Act 1934, not a Core Investment Company",
-   "No material fraud noticed or reported during the year",
-   "No whistle blower complaints received during the year",
-   "Discontinued operations loss of Rs. 2,835.84 lakhs (after tax) for year ended March 31, 2026",
-   "Assets held for sale of Rs. 3,178.64 lakhs as at 31 March 2026",
-   "Cost records maintained as per Section 148(1) of Companies Act, 2013",
-   "Dividends paid: Rs 1,583.15 lakhs in both FY2026 and FY2025",
-   "Impairment charge of Rs 1,467.86 lakhs in FY2026",
-   "Transfer to General Reserve: Rs 3,000 lakhs in both FY2026 and FY2025",
-   "First year of material lease arrangement recognition under Ind AS 116",
-   "Financial statements approved by Board on May 29, 2026",
-   "CSR expenditure of Rs.507.14 lakhs incurred vs requirement of Rs.189.01 lakhs, excess Rs.318.12 lakhs carried forward",
-   "Compensated absences provision: non-current Rs.582.17 lakhs",
-   "Gratuity provision: non-current Rs.227.10 lakhs",
-   "Decommissioning expenses provision: Rs.274.51 lakhs",
-   "Deferred tax liability net: Rs.11,172.71 lakhs",
-   "Right-of-Use assets: Land Rs.145.76 lakhs, Building Rs.115.04 lakhs"
+   "No frauds reported by auditors under Section 143(12)",
+   "No complaints under Sexual Harassment of Women at Workplace Act, 2013",
+   "Maternity Benefit Act compliance: 825 employees (807 male, 18 female), no women employee availed maternity leave/benefits during year",
+   "Vigil Mechanism/Whistle Blower Policy: No complaints received during FY 2025-26",
+   "Annual Return available on website www.nclind.com",
+   "45th AGM scheduled for 18th September 2026 at 11.00 AM through Video Conferencing",
+   "Record Date: 11/09/2026, Final Dividend payment within 30 days of AGM (on or before 17th October 2026)",
+   "Listed on BSE (502168) and NSE (NCLIND), ISIN INE 732C01016, CIN L33130TG1979PLC002521",
+   "Credit Rating: Long Term Rating CRISIL A / Stable, Short Term Rating CRISIL A1, Fixed Deposits CRISIL A/ Stable",
+   "As on 31st March 2026, 98.33% of shares were held in Dematerialized form",
+   "No outstanding GDRs, ADRs or convertible instruments",
+   "Board approved discontinuance of Doors Division during the year",
+   "CEO/CFO Certification issued under Regulation 17(8) of SEBI (LODR) Regulations, 2015",
+   "No unclaimed shares as per Regulation 39(4) SEBI (LODR) Regulations, 2015",
+   "Doors division discontinued during the year due to continued losses and sub-optimal capacity utilisation; results presented as discontinued operations per Ind AS 105",
+   "Loss after tax from discontinued operations: Rs. 28.36 crores",
+   "Exceptional item of Rs. 9.77 crores for provision for diminution in value of investment in Joint Venture NCL Industries & NCL Buildtek JV and provision towards Mineral Bearing Cess",
+   "Capital work in progress reduced from Rs. 148.34 crores to Rs. 2.29 crores reflecting capitalisation of Vizag Grinding unit",
+   "CSR obligation for FY 2025-26: Rs. 189.01 lakhs; actual spent: Rs. 507.13 lakhs; excess for set-off: Rs. 318.12 lakhs",
+   "One capital asset created through CSR spending",
+   "CSR projects in education, healthcare, village infrastructure, community surveillance",
+   "Internal financial controls adequate and periodically reviewed",
+   "Cautionary statement: forward-looking statements subject to market uncertainties",
+   "CSR Programme: Acquired 1.67 acres of land and constructed approach road of approximately 1.92 km for public/community access at Village Kondapalli (Pin code 521228) at cost of Rs. 220.80 Lakhs during FY 2025-26; transfer to Gram Panchayat under process per Rule 7(4) of Companies (CSR Policy) Rules, 2014",
+   "Company has spent 2% of net profits for FY 2025-26 as per Section 135(5)",
+   "Foreign Exchange Earnings: Nil for FY 2025-26 (Rs. 184.67 Lakhs for FY 2024-25); Foreign Exchange Outgo: Rs. 5,816.68 Lakhs for FY 2025-26 (Rs. 2,471.72 Lakhs for FY 2024-25)",
+   "Energy Conservation measures: Improvement of raw mix design, reduction in specific power consumption, installation of high efficiency fans, VFDs, LED lights, waste heat recovery power project, solar power systems",
+   "Technology Absorption: Continuous upgradation through in-house R&D for improving quality and reducing cost of production",
+   "Secretarial Audit observations: Delay in filing Form DIR-12, fines for delayed compliance with Regulation 17(1E) and shareholding pattern submission",
+   "Secretarial Compliance Report: Compliance with Secretarial Standards, policies, website maintenance, director disqualification, subsidiary requirements, document preservation, performance evaluation, related party transactions, disclosure of events, insider trading prohibition; no actions by SEBI/Stock Exchanges; statutory auditors continue in office"
   ],
   "related_party": [
    {
     "party": "NCL Buildtek Limited",
-    "nature": "Joint venture partner for supply of window and door frames to APSHCL",
-    "amount_cr": 46.07
+    "nature": "Joint venture partner for supply of pre-painted GI steel window frames and GI powder-coated door frames to APSHCL",
+    "amount_cr": 4.14
    },
    {
-    "party": "Group company",
-    "nature": "Inter-Corporate loans granted and repaid during the year",
+    "party": "Related parties",
+    "nature": "Transactions in ordinary course of business and at arm's length basis",
     "amount_cr": null
+   },
+   {
+    "party": "NCL Buildtek Ltd",
+    "nature": "Sale of Finished Goods",
+    "amount_cr": 19.5285
+   },
+   {
+    "party": "NCL Homes Ltd",
+    "nature": "Sale of Finished Goods",
+    "amount_cr": 1.7111
+   },
+   {
+    "party": "Kakatiya Industries (P) Ltd",
+    "nature": "Sale of Finished Goods",
+    "amount_cr": 0.0004
+   },
+   {
+    "party": "NCL Buildtek Ltd",
+    "nature": "Purchase of Goods/Services",
+    "amount_cr": 0.7468
+   },
+   {
+    "party": "Kakatiya Industries (P) Ltd",
+    "nature": "Purchase of Goods/Services",
+    "amount_cr": 2.1691
+   },
+   {
+    "party": "Viswamber Cements Ltd",
+    "nature": "Interest Paid",
+    "amount_cr": 0.35
+   },
+   {
+    "party": "Tern Distilleries (P) Ltd",
+    "nature": "Interest Paid",
+    "amount_cr": 0.3556
+   },
+   {
+    "party": "NCL Holdings (A&S) Ltd",
+    "nature": "Reimbursement of Expenses",
+    "amount_cr": 0.0663
+   },
+   {
+    "party": "NCL Buildtek Ltd",
+    "nature": "Reimbursement of Expenses",
+    "amount_cr": 0.3013
+   },
+   {
+    "party": "NCL Holdings (A&S) Ltd",
+    "nature": "Interest Received",
+    "amount_cr": 1.1639
+   },
+   {
+    "party": "NCL Holdings (A&S) Ltd",
+    "nature": "ICDs Received Back",
+    "amount_cr": 18.85
+   },
+   {
+    "party": "NCL Holdings Ltd",
+    "nature": "ICD Paid",
+    "amount_cr": 9.35
+   },
+   {
+    "party": "Tern Distilleries (P) Ltd",
+    "nature": "Advances Given",
+    "amount_cr": 0.3939
+   },
+   {
+    "party": "Viswamber Cements Ltd",
+    "nature": "Advances Given",
+    "amount_cr": 0.0613
    },
    {
     "party": "NCL Holdings Limited",
@@ -863,22 +1228,22 @@
    },
    {
     "party": "NCL Holdings Limited",
-    "nature": "Loan granted",
-    "amount_cr": 9.35
-   },
-   {
-    "party": "NCL Buildtek & NCL Industries JV",
-    "nature": "Investment in partnership firm",
-    "amount_cr": 4.2
+    "nature": "Loan granted and repaid",
+    "amount_cr": 9.5
    },
    {
     "party": "Tern Distilleries Private Limited",
-    "nature": "Land lease for grinding unit",
+    "nature": "Land leased for grinding unit at Visakhapatnam",
     "amount_cr": null
    },
    {
-    "party": "Directors and related entities",
-    "nature": "Public deposits accepted",
+    "party": "NCL Buildtek & NCL Industries JV",
+    "nature": "Joint venture partnership firm; capital contribution and share of loss",
+    "amount_cr": 4.2
+   },
+   {
+    "party": "Directors and promoter group entities",
+    "nature": "Public deposits accepted; trade receivables in ordinary course",
     "amount_cr": null
    },
    {
@@ -928,58 +1293,23 @@
    },
    {
     "party": "TERN Distilleries Pvt Ltd",
-    "nature": "Related party",
+    "nature": "Subsidiary",
     "amount_cr": 5.07
    },
    {
     "party": "Vishwamber Cements Ltd",
-    "nature": "Related party",
+    "nature": "Subsidiary",
     "amount_cr": 4.9
    },
    {
     "party": "Mrs. Roopa Bhoopathiraju",
     "nature": "Close member of Key Management Personnel",
-    "amount_cr": 0.13
+    "amount_cr": 0.68
    },
    {
     "party": "Tern Distilleries Private Limited",
-    "nature": "Related party",
+    "nature": "Subsidiary",
     "amount_cr": 0.01
-   },
-   {
-    "party": "NCL Holdings Limited",
-    "nature": "Enterprises controlled by Key Management Personnel / Close members of Key Management Personnel",
-    "amount_cr": 1.16
-   },
-   {
-    "party": "Hampi Energy Limited",
-    "nature": "Enterprises controlled by Key Management Personnel / Close members of Key Management Personnel",
-    "amount_cr": 0.01
-   },
-   {
-    "party": "Tern Distilleries Private Limited",
-    "nature": "Related party",
-    "amount_cr": 0.36
-   },
-   {
-    "party": "Vishwamber Cements Ltd",
-    "nature": "Related party",
-    "amount_cr": 0.35
-   },
-   {
-    "party": "Mrs. Roopa Bhoopathiraju",
-    "nature": "Close member of Key Management Personnel",
-    "amount_cr": 0.55
-   },
-   {
-    "party": "Master Arjun Bhupatiraju",
-    "nature": "Close member of Key Management Personnel",
-    "amount_cr": 0.02
-   },
-   {
-    "party": "Ms. Anika Bhupatiraju",
-    "nature": "Close member of Key Management Personnel",
-    "amount_cr": 0.0
    },
    {
     "party": "Mr. K Ravi",
@@ -994,7 +1324,7 @@
    {
     "party": "Ms N Suchitra Katyayani",
     "nature": "Close member of Key Management Personnel",
-    "amount_cr": 0.0
+    "amount_cr": 0.3
    },
    {
     "party": "Mrs Sita Maha Lakshmi",
@@ -1002,24 +1332,24 @@
     "amount_cr": 0.15
    },
    {
-    "party": "Mrs. Rani Raghavapudi",
-    "nature": "Close member of Key Management Personnel",
-    "amount_cr": 0.0
-   },
-   {
     "party": "Trevor Alosius D'cunha",
-    "nature": "Related party",
+    "nature": "Close member of Key Management Personnel",
     "amount_cr": 0.45
    },
    {
+    "party": "Mrs. Rani Raghavapudi",
+    "nature": "Close member of Key Management Personnel",
+    "amount_cr": 0.3
+   },
+   {
     "party": "Mrs Payal Sanjay Desai",
-    "nature": "Related party",
+    "nature": "Close member of Key Management Personnel",
     "amount_cr": 0.04
    },
    {
-    "party": "Mr. K Ravi",
-    "nature": "Key Management Personnel",
-    "amount_cr": 0.0
+    "party": "Mr. Arun Raghavapudi",
+    "nature": "Close member of Key Management Personnel",
+    "amount_cr": 0.18
    },
    {
     "party": "Mrs. K Sarojini",
@@ -1027,99 +1357,229 @@
     "amount_cr": 0.01
    },
    {
-    "party": "Mrs. V Sailaja",
+    "party": "Master Arjun Bhupatiraju",
     "nature": "Close member of Key Management Personnel",
     "amount_cr": 0.02
    },
    {
+    "party": "Ms. Anika Bhupatiraju",
+    "nature": "Close member of Key Management Personnel",
+    "amount_cr": 0.22
+   },
+   {
+    "party": "EVC, MD, ED, CFO and CS",
+    "nature": "Key Managerial Personnel - Short-term benefits",
+    "amount_cr": 11.26
+   },
+   {
+    "party": "Non Executive Directors",
+    "nature": "Key Managerial Personnel - Short-term benefits",
+    "amount_cr": 0.3
+   },
+   {
+    "party": "Chairman and Directors",
+    "nature": "Key Managerial Personnel - Sitting fee",
+    "amount_cr": 0.35
+   },
+   {
+    "party": "NCL Holdings Limited",
+    "nature": "Loan granted",
+    "amount_cr": 9.35
+   },
+   {
+    "party": "NCL Buildtek & NCL Industries JV",
+    "nature": "Investment in partnership firm",
+    "amount_cr": 4.2
+   },
+   {
+    "party": "Directors and related entities",
+    "nature": "Public deposits accepted",
+    "amount_cr": null
+   },
+   {
+    "party": "Companies in which Directors are interested",
+    "nature": "Trade receivables outstanding",
+    "amount_cr": 7.49
+   },
+   {
+    "party": "NCL Buildtek Limited",
+    "nature": "Sale of Finished Goods",
+    "amount_cr": 19.5285
+   },
+   {
+    "party": "NCL Buildtek Limited",
+    "nature": "Purchases / Services",
+    "amount_cr": 0.7468
+   },
+   {
+    "party": "NCL Buildtek Limited",
+    "nature": "Reimbursement of Expenses",
+    "amount_cr": 0.3013
+   },
+   {
+    "party": "NCL Homes Limited",
+    "nature": "Sale of Finished Goods",
+    "amount_cr": 1.7111
+   },
+   {
+    "party": "Kakatiya Industries (P) Limited",
+    "nature": "Sale of Finished Goods",
+    "amount_cr": 0.0004
+   },
+   {
+    "party": "Kakatiya Industries (P) Limited",
+    "nature": "Purchases / Services",
+    "amount_cr": 2.1691
+   },
+   {
+    "party": "TERN Distilleries Pvt Ltd",
+    "nature": "Advances received",
+    "amount_cr": 0
+   },
+   {
+    "party": "Vishwamber Cements Ltd",
+    "nature": "Advances received",
+    "amount_cr": 0
+   },
+   {
+    "party": "TERN Distilleries Pvt Ltd",
+    "nature": "Advances given",
+    "amount_cr": 0.3939
+   },
+   {
+    "party": "Vishwamber Cements Ltd",
+    "nature": "Advances given",
+    "amount_cr": 0.0613
+   },
+   {
+    "party": "NCL Holdings Limited",
+    "nature": "ICD paid",
+    "amount_cr": 9.35
+   },
+   {
+    "party": "Hampi Energy Limited",
+    "nature": "ICD paid",
+    "amount_cr": 0
+   },
+   {
+    "party": "NCL Holdings Limited",
+    "nature": "ICD received back",
+    "amount_cr": 18.85
+   },
+   {
+    "party": "Hampi Energy Limited",
+    "nature": "ICD received back",
+    "amount_cr": 0
+   },
+   {
     "party": "Mrs. Roopa Bhoopathiraju",
-    "nature": "Close member of Key Management Personnel",
-    "amount_cr": 0.1
+    "nature": "Rent Paid",
+    "amount_cr": 0.1258
    },
    {
-    "party": "Ms B Anika",
-    "nature": "Close member of Key Management Personnel",
-    "amount_cr": 0.0
+    "party": "TERN Distilleries Pvt Ltd",
+    "nature": "Rent Paid",
+    "amount_cr": 0.0142
    },
    {
-    "party": "Master B Arjun",
-    "nature": "Close member of Key Management Personnel",
-    "amount_cr": 0.0
+    "party": "NCL Holdings Limited",
+    "nature": "Interest Received",
+    "amount_cr": 1.1639
    },
    {
-    "party": "Ms N Suchitra Katyayani",
-    "nature": "Close member of Key Management Personnel",
-    "amount_cr": 0.1
+    "party": "Tern Distilleries Private Limited",
+    "nature": "Interest Paid",
+    "amount_cr": 0.3556
+   },
+   {
+    "party": "Vishwamber Cements Ltd",
+    "nature": "Interest Paid",
+    "amount_cr": 0.35
+   },
+   {
+    "party": "Mrs. Roopa Bhoopathiraju",
+    "nature": "Public Deposits Received",
+    "amount_cr": 0.55
+   },
+   {
+    "party": "Master Arjun Bhupatiraju",
+    "nature": "Public Deposits Received",
+    "amount_cr": 0.02
+   },
+   {
+    "party": "Mr. K Ravi",
+    "nature": "Public Deposits Received",
+    "amount_cr": 0.34
+   },
+   {
+    "party": "Mrs. V Sailaja",
+    "nature": "Public Deposits Received",
+    "amount_cr": 0.05
    },
    {
     "party": "Mrs Sita Maha Lakshmi",
-    "nature": "Close member of Key Management Personnel",
-    "amount_cr": 0.07
+    "nature": "Public Deposits Received",
+    "amount_cr": 0.15
+   },
+   {
+    "party": "Mr. K Ravi",
+    "nature": "Public Deposits Repaid",
+    "amount_cr": 0.34
    },
    {
     "party": "Trevor Alosius D'cunha",
-    "nature": "Related party",
-    "amount_cr": 0.01
+    "nature": "Public Deposits Repaid",
+    "amount_cr": 0.45
+   },
+   {
+    "party": "Ms N Suchitra Katyayani",
+    "nature": "Public Deposits Repaid",
+    "amount_cr": 0.3
+   },
+   {
+    "party": "Mrs. K Sarojini",
+    "nature": "Interest Paid on Public Deposits",
+    "amount_cr": 0.006
+   },
+   {
+    "party": "Mrs. V Sailaja",
+    "nature": "Interest Paid on Public Deposits",
+    "amount_cr": 0.023
+   },
+   {
+    "party": "Mrs. Roopa Bhoopathiraju",
+    "nature": "Interest Paid on Public Deposits",
+    "amount_cr": 0.0956
+   },
+   {
+    "party": "Ms N Suchitra Katyayani",
+    "nature": "Interest Paid on Public Deposits",
+    "amount_cr": 0.1019
+   },
+   {
+    "party": "Mrs Sita Maha Lakshmi",
+    "nature": "Interest Paid on Public Deposits",
+    "amount_cr": 0.0676
+   },
+   {
+    "party": "Trevor Alosius D'cunha",
+    "nature": "Interest Paid on Public Deposits",
+    "amount_cr": 0.0098
    },
    {
     "party": "Mrs. Rani Raghavapudi",
-    "nature": "Close member of Key Management Personnel",
+    "nature": "Interest Paid on Public Deposits",
     "amount_cr": 0.03
    },
    {
     "party": "Mr. Arun Raghavapudi",
-    "nature": "Close member of Key Management Personnel",
-    "amount_cr": 0.02
-   },
-   {
-    "party": "NCL Buildtek Limited",
-    "nature": "Enterprises controlled by Key Management Personnel / Close members of Key Management Personnel",
-    "amount_cr": 0.3
+    "nature": "Interest Paid on Public Deposits",
+    "amount_cr": 0.018
    },
    {
     "party": "NCL Holdings Limited",
-    "nature": "Enterprises controlled by Key Management Personnel / Close members of Key Management Personnel",
-    "amount_cr": 0.07
-   },
-   {
-    "party": "NCL Holdings Limited",
-    "nature": "Loan granted during year Rs.935.00 lakhs (previous year Rs.735.00 lakhs); outstanding balance nil as at March 31, 2026 (Rs.950.00 lakhs as at March 31, 2025); unsecured, repayable on demand with interest",
-    "amount_cr": 0.0
-   },
-   {
-    "party": "NCL Buildtek Limited",
-    "nature": "Partner in JV (50% share); capital contributed Rs.357.07 lakhs as at March 31, 2026",
-    "amount_cr": 3.57
-   },
-   {
-    "party": "NCL Buildtek Limited",
-    "nature": "Shareholder holding 1.08% (4,90,545 shares) as at March 31, 2026",
-    "amount_cr": null
-   },
-   {
-    "party": "NCL Holdings (A&S) Limited",
-    "nature": "Promoter group shareholder holding 0.66% (3,00,000 shares) as at March 31, 2026",
-    "amount_cr": null
-   },
-   {
-    "party": "Kakatiya Industries Private Limited",
-    "nature": "Promoter group shareholder holding 1.34% (6,05,572 shares) as at March 31, 2026",
-    "amount_cr": null
-   },
-   {
-    "party": "NCL Homes Limited",
-    "nature": "Promoter group shareholder holding 0.65% (2,96,088 shares) as at March 31, 2026",
-    "amount_cr": null
-   },
-   {
-    "party": "Blue Valley Developers Private Limited",
-    "nature": "Promoter group shareholder holding 0.49% (2,19,485 shares) as at March 31, 2026",
-    "amount_cr": null
-   },
-   {
-    "party": "Directors and their relatives",
-    "nature": "Public deposits accepted from directors and related parties under deposit scheme; details in Note 42",
-    "amount_cr": null
+    "nature": "Reimbursement of Expenses",
+    "amount_cr": 0.0663
    }
   ],
   "borrowings": [
@@ -1131,27 +1591,17 @@
    {
     "lender_or_type": "Fixed Deposits from public and shareholders",
     "amount_cr": 63.18,
-    "note": "Outstanding as on 31st March 2026, within prescribed limits, rated CRISIL A/Stable"
+    "note": "Deposits accepted aggregated to Rs. 63.18 crores as of 31st March 2026, within prescribed limits. Credit rating CRISIL A / Stable from CRISIL Ratings Limited. No defaults in repayment of principal or interest."
    },
    {
-    "lender_or_type": "Axis Bank",
+    "lender_or_type": "Axis Bank, HDFC Bank, State Bank of India, Kotak Mahindra Bank",
     "amount_cr": null,
-    "note": "Financial institution providing support"
+    "note": "Financial institutions and bankers providing support"
    },
    {
-    "lender_or_type": "HDFC Bank",
-    "amount_cr": null,
-    "note": "Financial institution providing support"
-   },
-   {
-    "lender_or_type": "State Bank of India",
-    "amount_cr": null,
-    "note": "Financial institution providing support"
-   },
-   {
-    "lender_or_type": "Kotak Mahindra Bank",
-    "amount_cr": null,
-    "note": "Financial institution providing support"
+    "lender_or_type": "Debt and internal accruals (for 50 MW Phase I of hybrid project)",
+    "amount_cr": 392,
+    "note": "Phase I of 130 MW solar-wind hybrid project"
    },
    {
     "lender_or_type": "Banks/Financial Institutions (working capital)",
@@ -1189,139 +1639,194 @@
     "note": "As at March 31, 2026"
    },
    {
-    "lender_or_type": "Axis Bank Limited - WHR Project",
+    "lender_or_type": "Axis Bank Limited - Term Loan for WHR Project",
     "amount_cr": 1.98,
-    "note": "MCLR-linked 8.70% p.a., 20 quarterly instalments from Sep 2021, sanctioned Rs.6,725 lakhs"
+    "note": "MCLR-linked 8.70% p.a.; 20 structured quarterly instalments from Sep 2021; sanctioned Rs.6,725 lakhs"
    },
    {
-    "lender_or_type": "Axis Bank Limited - Line 1 Modernisation",
+    "lender_or_type": "Axis Bank Limited - Term Loan for Line 1 Modernisation",
     "amount_cr": 9.75,
-    "note": "MCLR-linked 8.70% p.a., 24 quarterly instalments of Rs.162.50 lakhs from Dec 2021, sanctioned Rs.3,900 lakhs"
+    "note": "MCLR-linked 8.70% p.a.; 24 equal quarterly instalments of Rs.162.50 lakhs from Dec 2021; sanctioned Rs.3,900 lakhs"
    },
    {
-    "lender_or_type": "Kotak Mahindra Bank Limited - Line 3",
+    "lender_or_type": "Kotak Mahindra Bank Limited - Term Loan for Line 3",
     "amount_cr": 37.51,
-    "note": "MCLR-linked 9.00% p.a., 78 quarterly instalments from May 2023, sanctioned Rs.7,500 lakhs"
+    "note": "MCLR-linked 9.00% p.a.; 78 quarterly instalments from May 2023; sanctioned Rs.7,500 lakhs"
    },
    {
-    "lender_or_type": "Public Deposits (Non-current)",
-    "amount_cr": 41.04,
-    "note": "Unsecured deposits under Companies Act 2013, 4% interest per annum"
+    "lender_or_type": "Axis Bank Limited - ECLGS 2.0",
+    "amount_cr": 0,
+    "note": "Fully repaid; was 48 EMI after 24-month moratorium; interest 8.00% and 7.85% repo-linked"
    },
    {
-    "lender_or_type": "Public Deposits (Current)",
-    "amount_cr": 22.14,
-    "note": "Includes Rs.10 lakhs matured unclaimed deposits"
+    "lender_or_type": "HDFC Bank - ECLGS",
+    "amount_cr": 0,
+    "note": "Fully repaid; was 48 EMI after 12-month moratorium; interest 9.00% repo-linked"
    },
    {
-    "lender_or_type": "Cash Credit from Banks",
-    "amount_cr": 32.14,
-    "note": "Secured, repayable on demand"
+    "lender_or_type": "Public Deposits (Unsecured)",
+    "amount_cr": 63.18,
+    "note": "Non-current Rs.4,104.25 lakhs + Current Rs.2,213.75 lakhs; includes matured unclaimed Rs.10 lakhs; interest 4% p.a. on dealer deposits"
    },
    {
     "lender_or_type": "Vehicle & Equipment Finance Loans",
     "amount_cr": 2.01,
-    "note": "Secured, from banks"
+    "note": "Non-current Rs.85.64 lakhs + Current Rs.115.06 lakhs"
    },
    {
-    "lender_or_type": "HDFC Bank Limited - Term Loan for Vizag Grinding Unit",
+    "lender_or_type": "Cash Credit from Banks (Secured)",
+    "amount_cr": 32.14,
+    "note": "Loans payable on demand"
+   },
+   {
+    "lender_or_type": "HDFC Bank Limited - Term loan for Vizag Grinding Unit",
     "amount_cr": 90.0,
-    "note": "Sanctioned Rs.9,000 lakhs, outstanding Rs.9,000 lakhs (March 31, 2026), 1M T-Bill linked 7.00% p.a., 28 quarterly instalments from June 2026, 2-year moratorium"
+    "note": "Sanctioned Rs.9,000 lakhs, interest at 1M T-Bill linked 7.00% p.a., repayable in 28 quarterly instalments from June 2026, 2-year moratorium"
    },
    {
-    "lender_or_type": "Axis Bank Limited - Cash Credit",
+    "lender_or_type": "Axis Bank Limited - Cash credit facility",
     "amount_cr": 0.0,
-    "note": "Sanctioned limit Rs.2,000 lakhs, MCLR-linked 8.70% p.a., outstanding Nil"
+    "note": "Sanctioned limit Rs.2,000 lakhs, interest at MCLR-linked 8.70% p.a., outstanding Nil"
    },
    {
-    "lender_or_type": "HDFC Bank Limited - Cash Credit",
+    "lender_or_type": "HDFC Bank Limited - Cash credit facility",
     "amount_cr": 32.58,
-    "note": "Sanctioned limit Rs.7,500 lakhs, MCLR-linked 8.70% p.a., outstanding Rs.3,258.04 lakhs"
+    "note": "Sanctioned limit Rs.7,500 lakhs, interest at MCLR-linked 8.70% p.a."
    },
    {
-    "lender_or_type": "State Bank of India - Cash Credit",
+    "lender_or_type": "State Bank of India - Cash credit facility",
     "amount_cr": 0.0,
-    "note": "Sanctioned limit Rs.2,500 lakhs, MCLR-linked 8.60% p.a., outstanding Nil"
+    "note": "Sanctioned limit Rs.2,500 lakhs, interest at MCLR-linked 8.60% p.a., outstanding Nil"
    },
    {
-    "lender_or_type": "Kotak Mahindra Bank Limited - Cash Credit",
+    "lender_or_type": "Kotak Mahindra Bank Limited - Cash credit facility",
     "amount_cr": 0.0,
-    "note": "Sanctioned limit Rs.6,000 lakhs, MCLR-linked 8.35% p.a., outstanding Nil"
+    "note": "Sanctioned limit Rs.6,000 lakhs, interest at MCLR-linked 8.35% p.a., outstanding Nil"
    },
    {
-    "lender_or_type": "Vehicle & Equipment Loans (various banks)",
+    "lender_or_type": "Vehicle & Equipment Loans from various banks",
     "amount_cr": null,
     "note": "Secured by hypothecation of respective assets, tenure 35-47 months, interest 8.25%-9.00% p.a."
    },
    {
     "lender_or_type": "Public Deposits",
     "amount_cr": null,
-    "note": "Unsecured, interest 8.00%-10.00% p.a., repayable on maturity dates"
+    "note": "Unsecured deposits from public, interest 8.00%-10.00% p.a., repayable on various maturity dates"
    },
    {
-    "lender_or_type": "Axis Bank Limited - Term Loan (WHR Project, Mattapally)",
+    "lender_or_type": "Total Borrowings (Non-current + Current)",
+    "amount_cr": 236.57,
+    "note": "As at 31 March 2026: Non-current Rs.14,932.87 lakhs, Current Rs.8,723.96 lakhs"
+   },
+   {
+    "lender_or_type": "Public Deposits",
+    "amount_cr": 3.76,
+    "note": "Outstanding as at 31 March 2026 from various related parties"
+   },
+   {
+    "lender_or_type": "Lease Liabilities",
+    "amount_cr": 2.91,
+    "note": "Current: Rs 0.71 cr, Non-current: Rs 2.20 cr as at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Advances from subsidiaries",
+    "amount_cr": 10.78,
+    "note": "TERN Distilleries Pvt Ltd: Rs 5.31 cr, Vishwamber Cements Ltd: Rs 5.47 cr as at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Axis Bank Limited - Term Loan (WHR Project)",
     "amount_cr": 1.98,
-    "note": "Outstanding Rs.198.08 lakhs; MCLR-linked 8.70% p.a.; 20 structured quarterly instalments from Sept 2021; sanctioned Rs.6,725 lakhs; 2-year moratorium"
+    "note": "MCLR-linked 8.70% p.a., 20 quarterly instalments from Sep 2021, sanctioned Rs.6,725 lakhs"
    },
    {
-    "lender_or_type": "Axis Bank Limited - Term Loan (Line 1 Modernisation, Mattapally)",
+    "lender_or_type": "Axis Bank Limited - Term Loan (Line 1 Modernisation)",
     "amount_cr": 9.75,
-    "note": "Outstanding Rs.975.00 lakhs; MCLR-linked 8.70% p.a.; 24 equal quarterly instalments of Rs.162.50 lakhs from Dec 2021; sanctioned Rs.3,900 lakhs; 1-year moratorium"
+    "note": "MCLR-linked 8.70% p.a., 24 quarterly instalments of Rs.162.50 lakhs from Dec 2021, sanctioned Rs.3,900 lakhs"
    },
    {
-    "lender_or_type": "Kotak Mahindra Bank Limited - Term Loan (Line 3, Mattapally)",
+    "lender_or_type": "Kotak Mahindra Bank Limited - Term Loan (Line 3)",
     "amount_cr": 37.51,
-    "note": "Outstanding Rs.3,751.24 lakhs; MCLR-linked 9.00% p.a.; 78 quarterly instalments from May 2023; sanctioned Rs.7,500 lakhs; 1.5-year moratorium"
+    "note": "MCLR-linked 9.00% p.a., 78 quarterly instalments from May 2023, sanctioned Rs.7,500 lakhs"
    },
    {
     "lender_or_type": "HDFC Bank Limited - Term Loan (Vizag Grinding Unit)",
     "amount_cr": 90.0,
-    "note": "Outstanding Rs.9,000.00 lakhs; 1M T-Bill linked 7.00% p.a.; 28 quarterly instalments from June 2026; sanctioned Rs.9,000 lakhs; 2-year moratorium"
+    "note": "1M T-Bill linked 7.00% p.a., 28 quarterly instalments from June 2026, sanctioned Rs.9,000 lakhs"
    },
    {
     "lender_or_type": "HDFC Bank Limited - Cash Credit",
     "amount_cr": 32.58,
-    "note": "Outstanding Rs.3,258.04 lakhs; MCLR-linked 8.70% p.a.; sanctioned limit Rs.7,500 lakhs"
+    "note": "MCLR-linked 8.70% p.a., sanctioned limit Rs.7,500 lakhs"
    },
    {
     "lender_or_type": "Axis Bank Limited - Cash Credit",
     "amount_cr": 0.0,
-    "note": "Outstanding nil; MCLR-linked 8.70% p.a.; sanctioned limit Rs.2,000 lakhs"
+    "note": "MCLR-linked 8.70% p.a., sanctioned limit Rs.2,000 lakhs"
    },
    {
     "lender_or_type": "State Bank of India - Cash Credit",
     "amount_cr": 0.0,
-    "note": "Outstanding nil as at March 31, 2026 (Rs.243.93 lakhs prior year); MCLR-linked 8.60% p.a.; sanctioned limit Rs.2,500 lakhs"
+    "note": "MCLR-linked 8.60% p.a., sanctioned limit Rs.2,500 lakhs"
    },
    {
     "lender_or_type": "Kotak Mahindra Bank Limited - Cash Credit",
     "amount_cr": 0.0,
-    "note": "Outstanding nil; MCLR-linked 8.35% p.a.; sanctioned limit Rs.6,000 lakhs"
+    "note": "MCLR-linked 8.35% p.a., sanctioned limit Rs.6,000 lakhs"
    },
    {
     "lender_or_type": "Public Deposits (Non-current)",
     "amount_cr": 41.04,
-    "note": "Unsecured deposits from public, shareholders, directors; interest 8-10% p.a.; repayable on various maturity dates"
+    "note": "Unsecured, interest 8.00%-10.00% p.a., repayable on various maturity dates"
    },
    {
     "lender_or_type": "Public Deposits (Current)",
     "amount_cr": 22.14,
-    "note": "Includes matured unclaimed deposits Rs.10 lakhs (previous year Rs.29 lakhs)"
+    "note": "Includes matured unclaimed deposits Rs.10 lakhs"
    },
    {
     "lender_or_type": "Vehicle & Equipment Finance Loans (Non-current)",
     "amount_cr": 0.86,
-    "note": "Secured by hypothecation of respective assets; tenure 35-47 months; interest 8.25-9.00% p.a."
+    "note": "Secured by hypothecation, 35-47 months tenure, 8.25%-9.00% p.a."
    },
    {
     "lender_or_type": "Vehicle & Equipment Finance Loans (Current)",
     "amount_cr": 1.15,
-    "note": "Secured by hypothecation of respective assets; tenure 35-47 months; interest 8.25-9.00% p.a."
+    "note": "Secured by hypothecation, 35-47 months tenure, 8.25%-9.00% p.a."
+   },
+   {
+    "lender_or_type": "Borrowings - Non-Current",
+    "amount_cr": 149.33,
+    "note": "As at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Borrowings - Current",
+    "amount_cr": 87.24,
+    "note": "As at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Current borrowings",
+    "amount_cr": 54.2823,
+    "note": "As at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Current maturities of non-current borrowings",
+    "amount_cr": 32.9573,
+    "note": "As at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Non-current borrowings",
+    "amount_cr": 149.3287,
+    "note": "As at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Total Borrowings",
+    "amount_cr": 236.5683,
+    "note": "As at 31 March 2026"
    }
   ],
   "contingent_liabilities": [
    {
-    "nature": "Fines reflected as outstanding in BSE records for prior period non-compliances (Regulation 44(3), Regulation 29(2) & 29(3))",
+    "nature": "Disclosures under Corporate Governance report and statement on contingent liabilities and commitments in notes forming part of financial statements",
     "amount_cr": null
    },
    {
@@ -1333,8 +1838,8 @@
     "amount_cr": 17.41
    },
    {
-    "nature": "Central Excise Duty disputes",
-    "amount_cr": 12.79
+    "nature": "Excise Duty disputes",
+    "amount_cr": 12.8
    },
    {
     "nature": "Customs Duty disputes",
@@ -1353,20 +1858,24 @@
     "amount_cr": 22.54
    },
    {
-    "nature": "Taxes paid under protest",
+    "nature": "Taxes paid under protest (Balances with Government Authorities)",
     "amount_cr": 4.97
    },
    {
-    "nature": "Income tax demand for AY 2024-25",
+    "nature": "Income tax demand for AY 2024-25 (disallowances and additions)",
     "amount_cr": 22.54
    },
    {
-    "nature": "Indirect taxes disputed",
-    "amount_cr": 46.4
+    "nature": "Demand from Department of Mines and Geology",
+    "amount_cr": 91.43
    },
    {
-    "nature": "Department of Mines and Geology demand",
-    "amount_cr": 91.43
+    "nature": "Disputed income tax claims",
+    "amount_cr": 22.54
+   },
+   {
+    "nature": "Disputed indirect taxes",
+    "amount_cr": 46.4
    },
    {
     "nature": "Other disputed claims",
@@ -1377,32 +1886,50 @@
     "amount_cr": null
    },
    {
-    "nature": "Mine closure, site restoration and decommissioning obligations",
-    "amount_cr": null
+    "nature": "Taxes paid under protest",
+    "amount_cr": 4.97
+   },
+   {
+    "nature": "Income tax - Claims against the Company not acknowledged as debt",
+    "amount_cr": 22.54
+   },
+   {
+    "nature": "Indirect taxes - Claims against the Company not acknowledged as debt",
+    "amount_cr": 46.4
+   },
+   {
+    "nature": "Others - Claims against the Company not acknowledged as debt",
+    "amount_cr": 91.86
+   },
+   {
+    "nature": "Demand notice from Department of Mines and Geology",
+    "amount_cr": 91.43
    }
   ],
   "litigation": [
    "No significant or material orders passed by regulators/courts/tribunals impairing going concern status",
    "No proceeding pending under Insolvency and Bankruptcy Code, 2016",
-   "Fines levied by BSE and NSE for delayed compliances (Regulation 17(1E), shareholding pattern submission, prior period matters)",
-   "Fines levied by BSE and NSE for delayed compliance with Regulation 17(1E) of SEBI LODR Regulations, 2015 - \u20b93.39 lakhs each (inclusive of GST) for delay in constitution of Board Committees during August 2025",
+   "No one-time settlement with banks or financial institutions",
+   "Fines levied by BSE and NSE for delayed compliance with Regulation 17(1E) of SEBI (LODR) Regulations, 2015 - \u20b93.39 lakhs each (inclusive of GST)",
    "Fine of \u20b946,000 by NSE for delay in submission of Shareholding pattern for quarter ended December 2025",
-   "Prior period fines of \u20b910,000 plus GST each for non-compliance with Regulation 44(3) and Regulation 29(2) & 29(3) of SEBI LODR Regulations, 2015 reflected as outstanding in BSE records",
-   "Sales Tax and VAT disputes pending at Sales Tax Appellate Tribunal and Dy Commissioner (Rs. 177.21 lakhs)",
-   "Service Tax disputes pending at CESTAT, Hyderabad (Rs. 1,740.83 lakhs)",
-   "Central Excise Duty disputes pending at CESTAT and Commissioner (Appeals) (Rs. 1,279.67 lakhs)",
-   "Customs Duty disputes pending at Appellate Commissioner and CESTAT (Rs. 129.98 lakhs)",
-   "Entry Tax disputes pending at Addl. Commissioner, Joint Commissioner, and High Court (Rs. 535.85 lakhs)",
-   "GST disputes pending at Appellate Authorities across Telangana, Andhra Pradesh, Tamilnadu, Karnataka (Rs. 279.67 lakhs)",
-   "Income Tax disputes pending at Appellate Authority (Rs. 2,253.62 lakhs)",
-   "Income tax appeal filed against assessment order for AY 2024-25 (demand Rs.22.54 crores)",
-   "Writ petition filed before Hon'ble High Court of Telangana against Department of Mines and Geology demand (Rs.91.43 crores), interim order with pre-deposit of Rs.18.28 crores",
-   "Disputed indirect tax demands (Rs.46.40 crores)",
-   "Other disputed claims (Rs.91.86 crores)",
-   "Provision towards Mineral Bearing Cess pursuant to judgment of Hon'ble Supreme Court relating to levy of Mineral Bearing Cess",
-   "pending litigations (Refer Note 36 to the financial statements)",
-   "Balances with Government Authorities (Taxes paid under protest) - Refer note 36: Rs.496.61 lakhs as at March 31, 2026 (Rs.446.77 lakhs prior year)",
-   "Mineral Bearing Cess provision pursuant to judgment of the Hon'ble Supreme Court"
+   "Prior period fines of \u20b910,000 plus GST each for non-compliance with Regulation 44(3) and Regulation 29(2) & 29(3) of SEBI (LODR) Regulations, 2015 reflected as outstanding in BSE records",
+   "Sales Tax and VAT disputes pending at various forums (Sales Tax Appellate Tribunal, Dy Commissioner) for periods 1996-97, 2010-2012, 2013-14",
+   "Service Tax disputes pending at CESTAT, Hyderabad for period 2007-2018",
+   "Excise Duty disputes pending at CESTAT and Commissioner of Customs & Central Excise for periods 2008-2010, 2009-2011, 2011-2016, 2015-16, 2016-18",
+   "Customs Duty disputes pending at Appellate Commissioner and CESTAT for period 2013-14",
+   "Entry Tax disputes pending at Addl. Commissioner, Appellate Joint Commissioner, and High Court for periods 2011-2014, 2014-2018",
+   "GST disputes pending at Appellate Authorities in Telangana, Andhra Pradesh, Tamilnadu, Karnataka for periods 2017-18 to 2021-22",
+   "Income Tax disputes pending at Appellate Authority for period 2023-24",
+   "Income tax appeal filed against assessment order for AY 2024-25 with demand of Rs.22.54 crores",
+   "Writ petition filed before Hon'ble High Court of Telangana against demand of Rs.91.43 crores from Department of Mines and Geology, interim order granted subject to pre-deposit of Rs.18.28 crores",
+   "Disputed income tax claims of Rs.22.54 crores (paid under protest: Nil)",
+   "Disputed indirect taxes of Rs.46.40 crores (paid under protest: Rs.4.97 crores)",
+   "Other disputed claims of Rs.91.86 crores (paid under protest: Rs.18.29 crores)",
+   "Mineral Bearing Cess provision of Rs 563.03 Lakhs pursuant to judgment of Hon'ble Supreme Court relating to levy of Mineral Bearing Cess at Rs 3 per metric tonne of limestone extracted for period FY 2018-19 to FY 2024-25",
+   "pending litigations disclosed in Note 36 to the financial statements",
+   "Income tax assessment order for AY 2024-25 resulting in tax demand of Rs.22.54 crores; appeal filed",
+   "Demand notice from Department of Mines and Geology amounting to Rs.91.43 crores; writ petition filed before Hon'ble High Court of Telangana with interim order subject to pre-deposit of Rs.18.28 crores",
+   "Supreme Court judgment relating to levy of Mineral Bearing Cess"
   ]
  }
 }
