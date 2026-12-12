@@ -6,7 +6,8 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 888246,
  "chunks": 23,
- "chunks_ok": 22,
+ "chunks_ok": 23,
+ "reread": 1,
  "facts": {
   "business": {
    "description": "Hariom Pipe Industries Limited is a vertically integrated steel manufacturer with capabilities spanning sponge iron, billets, pipes, tubes, cold rolled products, galvanised products, and scaffolding systems. The company serves infrastructure, construction, renewable energy, agriculture, automotive, engineering, and industrial sectors.",
@@ -62,23 +63,23 @@
      "note": "Durable, corrosion-resistant pipes for outdoor and moisture-intensive environments"
     },
     {
-     "name": "HR Strips",
-     "share_of_revenue_pct": 1,
-     "note": "FY26 revenue share"
-    },
-    {
      "name": "MS Tubes",
      "share_of_revenue_pct": 28,
      "note": "FY26 revenue share"
     },
     {
-     "name": "Scaffolding",
-     "share_of_revenue_pct": 0,
+     "name": "GP Pipe, GP Coil & Others",
+     "share_of_revenue_pct": 70,
      "note": "FY26 revenue share"
     },
     {
-     "name": "GP Pipe, GP Coil & Others",
-     "share_of_revenue_pct": 70,
+     "name": "Scaffolding",
+     "share_of_revenue_pct": 0,
+     "note": "FY26 revenue share <1%"
+    },
+    {
+     "name": "HR Strips",
+     "share_of_revenue_pct": 1,
      "note": "FY26 revenue share"
     },
     {
@@ -100,6 +101,11 @@
      "name": "Others",
      "share_of_revenue_pct": 6.9,
      "note": "Share of production and consumption trend"
+    },
+    {
+     "name": "steel pipes",
+     "share_of_revenue_pct": null,
+     "note": "manufactured using hot charge technique for round rolling"
     },
     {
      "name": "MS/GP/GI/CR Steel Pipes & Tubes",
@@ -127,17 +133,7 @@
      "note": "NIC Code 25112"
     },
     {
-     "name": "Steel products",
-     "share_of_revenue_pct": null,
-     "note": "Produced using recycled materials, particularly scrap, in steel production processes"
-    },
-    {
-     "name": "Steel pipes",
-     "share_of_revenue_pct": null,
-     "note": "Industrial product used by qualified professionals"
-    },
-    {
-     "name": "Coils",
+     "name": "Steel coils",
      "share_of_revenue_pct": null,
      "note": "Industrial product used by qualified professionals"
     },
@@ -157,9 +153,9 @@
      "note": ""
     },
     {
-     "name": "Goods",
+     "name": "Pipes",
      "share_of_revenue_pct": null,
-     "note": "Revenue from sale of goods"
+     "note": "Referenced as 'Ultra Pipes' in plant location"
     },
     {
      "name": "Plant & machinery",
@@ -195,23 +191,26 @@
      "name": "Other Steel Products",
      "share_of_revenue_pct": null,
      "note": "Revenue of Rs 4,007.30 lakhs in FY2026"
+    },
+    {
+     "name": "Steel Products",
+     "share_of_revenue_pct": null,
+     "note": "Revenue from sale of steel and steel products represents a significant portion of the financial statement."
     }
    ],
    "customers": [
     "Dealers and B2B clients across India",
     "Fabricators",
-    "Engineering companies",
-    "Infrastructure customers",
-    "Industrial consumers",
+    "Institutional customers",
     "OEM segments",
+    "Infrastructure customers",
+    "Engineering companies",
     "Dealers",
     "B2B Customers",
-    "Institutional Customers",
     "OEMs",
-    "End-users",
+    "Over 900 dealers and B2B customers across key markets in Southern and Western India",
     "Dealers/traders (approx. 80% of sales)",
     "Direct B2B/institutional customers (approx. 20% of sales) across steel distribution, fabrication, construction, infrastructure, engineering and other industrial applications",
-    "Customers and Value Chain Partners",
     "Bulk customers",
     "Channel partners",
     "construction and infrastructure sectors",
@@ -255,16 +254,12 @@
      "share_pct": null
     },
     {
+     "name": "Southern and Western India",
+     "share_pct": null
+    },
+    {
      "name": "National (India)",
      "share_pct": 100
-    },
-    {
-     "name": "International",
-     "share_pct": 0
-    },
-    {
-     "name": "India",
-     "share_pct": null
     },
     {
      "name": "India",
@@ -275,8 +270,20 @@
      "share_pct": null
     },
     {
+     "name": "India",
+     "share_pct": null
+    },
+    {
      "name": "Thailand",
      "share_pct": null
+    },
+    {
+     "name": "Domestic (India)",
+     "share_pct": 100
+    },
+    {
+     "name": "Domestic",
+     "share_pct": 100
     }
    ],
    "plants": [
@@ -302,19 +309,19 @@
     },
     {
      "location": "Mahabubnagar",
-     "capacity": "GP Unit 1,20,000 MTPA; 2.6 MW Solar"
+     "capacity": "GP Unit 1,20,000 MTPA; Pipe Mill 1,32,000 MTPA; Solar 2.6 MW"
     },
     {
      "location": "Perundurai",
-     "capacity": "GP Unit 1,80,000 MTPA; 1.4 MW Solar"
+     "capacity": "GP Unit 1,80,000 MTPA; Solar 1.4 MW"
     },
     {
      "location": "Ananthapur",
-     "capacity": "Sponge Iron facility; Rolling Mill 1,24,000 MTPA"
+     "capacity": "Sponge Iron facility; Rolling Mill 1,24,000 MTPA; Furnace 1,04,232 MTPA"
     },
     {
-     "location": "Integrated Facilities (5)",
-     "capacity": "Total Installed Capacity 7,85,232 MTPA (FY26)"
+     "location": "Ultra Pipes",
+     "capacity": "84,000 MTPA (99-year lease)"
     },
     {
      "location": "Telangana, Andhra Pradesh and Tamil Nadu",
@@ -322,34 +329,30 @@
     },
     {
      "location": "Tamil Nadu unit",
-     "capacity": ""
-    },
-    {
-     "location": "Telangana manufacturing unit",
-     "capacity": ""
+     "capacity": "uses Compressed Bio-Gas (CBG) as fuel"
     },
     {
      "location": "Perundurai Unit",
-     "capacity": ""
+     "capacity": "operations resumed following suspension of closure order and restoration of power supply"
     },
     {
-     "location": "Perundurai, Tamil Nadu",
-     "capacity": ""
-    },
-    {
-     "location": "Hyderabad",
-     "capacity": ""
+     "location": "Telangana manufacturing unit",
+     "capacity": "to avail Mega Project subsidy benefits including GST reimbursement"
     },
     {
      "location": "National (5 plants)",
      "capacity": ""
     },
     {
-     "location": "Designated industrial zones",
-     "capacity": "Integrated steel plant with 4.0 MW rooftop solar plant operational and 60 MW solar project under development"
+     "location": "integrated steel plant",
+     "capacity": ""
     },
     {
      "location": "Mahabubnagar, Telangana",
+     "capacity": ""
+    },
+    {
+     "location": "Perundurai, Tamil Nadu",
      "capacity": ""
     },
     {
@@ -401,19 +404,17 @@
     "Iron ore",
     "Steel inputs",
     "Recycled steel (~30k MT used)",
-    "Steel Scrap (Recycled Steel)",
+    "Steel Scrap (33K MT recycled)",
     "Hot Rolled Coils (purchased)",
     "Sponge Iron (in-house)",
     "steel",
     "sponge iron",
     "scrap",
-    "agro-waste (for CBG)",
-    "Steel-making raw materials (specific materials not listed)",
-    "Raw materials for steel production",
+    "billets",
+    "Compressed Bio-Gas (CBG) derived from agro-waste",
     "HR coils",
     "Zinc",
-    "Lead",
-    "billets"
+    "Lead"
    ],
    "value_chain_position": "manufacturer",
    "end_markets": [
@@ -430,11 +431,10 @@
     "Lifestyle & Fitness",
     "Water & Irrigation Infrastructure",
     "industrial applications",
-    "Steel distribution",
-    "Fabrication",
-    "Other industrial applications",
-    "Industrial",
-    "Iron & Steel"
+    "steel distribution",
+    "fabrication",
+    "other industrial applications",
+    "Industrial"
    ],
    "brands_or_certifications": [
     "HARIOM PIPES",
@@ -465,7 +465,6 @@
     "ISO 9001:2015",
     "ISO 14001:2015",
     "ISO 45001:2018",
-    "BIS-compliant",
     "ISO 9001:2015 (Quality Management System)",
     "ISO 14001:2015 (Environmental Management System)",
     "ISO 45001:2018 (Occupational Health & Safety Management System)",
@@ -481,14 +480,15 @@
     "ISO 9001: 2015",
     "ISO 14001: 2015",
     "ISO 45001: 2018",
-    "ISO certifications implied by management systems",
     "Occupational Health and Safety Management System",
+    "Zero Liquid Discharge (ZLD) system",
+    "4.0 MW rooftop solar plant",
     "ISO-certified suppliers"
    ]
   },
   "outlook": [
    {
-    "statement": "Prioritise sustainable, quality growth over pure volume, supported by disciplined working capital management, healthy cash flows and a strong integrated manufacturing platform. Optimising capacity utilisation and expanding value-added product mix, particularly galvanised and specialised steel products, will remain key priorities.",
+    "statement": "Focus on sustainable, quality growth over pure volume, supported by disciplined working capital management, healthy cash flows and strong integrated manufacturing platform. Optimising capacity utilisation and expanding value-added product mix, particularly galvanised and specialised steel products, will remain key priorities.",
     "period": "FY 2026-27 and beyond"
    },
    {
@@ -496,24 +496,20 @@
     "period": "FY 2026-27 and beyond"
    },
    {
-    "statement": "Advance 60 MW AC solar power project across Maharashtra under MSKVY \u2013 PM-KUSUM Feeder Level Solarisation Scheme. Project expected to provide revenue visibility upon commissioning and broaden Group's participation in India's renewable energy ecosystem.",
-    "period": "Ongoing, commissioning expected in future periods"
+    "statement": "60 MW AC solar power project under implementation across 13 locations in Maharashtra under MSKVY 2.0 \u2013 PM-KUSUM Feeder Level Solarisation Scheme, with land acquisition completed for 8 locations covering ~123 acres and capacity tied up at 38 MW AC. Work commenced at 6 locations.",
+    "period": "Ongoing, expected commissioning in phases"
    },
    {
-    "statement": "India's structural growth opportunity remains substantial with National Steel Policy targeting 300 million tonnes steelmaking capacity by FY 2030-31; demand evolving beyond traditional construction into industrial manufacturing, logistics, warehousing, pipes, tubes, galvanised products and structural solutions; represents structural transformation favouring companies with integrated supply chains and strong value-added capabilities.",
-    "period": "Long-term (towards FY 2030-31)"
+    "statement": "India's structural growth opportunity remains substantial with National Steel Policy targeting 300 million tonnes capacity by FY 2030-31. Demand evolving beyond traditional construction towards industrial manufacturing, logistics, warehousing, driving pipes, tubes, galvanised products and structural solutions. This represents a structural transformation favouring companies with integrated supply chains and strong value-added capabilities.",
+    "period": "long-term"
    },
    {
-    "statement": "Going forward, will deepen geographic footprint, strengthen channel partnerships and expand presence across high-growth end-use sectors.",
-    "period": "Future"
+    "statement": "Technology adoption, sustainability imperatives, evolving customer expectations and supply chain realignments will reshape manufacturing value chains. Agility, continuous capability building and innovation critical to creating lasting value.",
+    "period": "coming decade"
    },
    {
-    "statement": "Technology adoption, sustainability imperatives, evolving customer expectations and supply chain realignments will reshape manufacturing value chains over the coming decade; agility, continuous capability building and innovation critical to creating lasting value.",
-    "period": "Coming decade"
-   },
-   {
-    "statement": "Strategic priorities remain focused on enhancing value addition, optimising capacity utilisation and strengthening operational excellence across the value chain; well-positioned to benefit from emerging opportunities and accelerate profitable growth.",
-    "period": "Future"
+    "statement": "Strategic priorities focused on enhancing value addition, optimising capacity utilisation and strengthening operational excellence across the value chain. Vertically integrated manufacturing platform, expanding portfolio of high-value products and sustainability-driven initiatives position company to benefit from emerging opportunities and accelerate profitable growth.",
+    "period": "forward-looking"
    },
    {
     "statement": "The outlook for the Indian steel and steel tubes industry remains favourable, supported by sustained economic growth, robust public infrastructure investments, expanding manufacturing activity, and rapid urbanisation. Government initiatives such as the National Infrastructure Pipeline, PM Gati Shakti, Jal Jeevan Mission, and continued investments in railways, roads, renewable energy, and industrial corridors are expected to sustain steel demand over the medium to long term.",
@@ -532,36 +528,36 @@
     "period": "FY 2025-26 and beyond"
    },
    {
+    "statement": "commitment to renewable energy, reduction of carbon footprint, sustainable manufacturing practices and its long-term vision of green steel manufacturing and sustainable value creation",
+    "period": "long-term"
+   },
+   {
     "statement": "We remain committed to advancing sustainable growth through responsible environmental stewardship, strong governance and meaningful social impact. As our business continues to grow, we recognise the evolving ESG challenges associated with reducing emissions, strengthening climate resilience, optimising resource efficiency and adapting to an increasingly dynamic regulatory landscape. Our ESG strategy is guided by clearly defined short-, medium- and long-term priorities. In the near term, we remain focused on improving energy and resource efficiency, reducing emissions, enhancing water and waste management practices and creating positive outcomes for the communities in which we operate. Over the medium to long term, we will continue investing in cleaner technologies, operational excellence and responsible business practices to create enduring value.",
-    "period": "Near term, medium to long term"
+    "period": "short-, medium- and long-term"
    },
    {
-    "statement": "60 MW solar project is under development to reduce GHG emissions",
-    "period": "Future"
-   },
-   {
-    "statement": "Continued focus on energy efficiency measures, hot charging of billets, and higher scrap utilisation",
-    "period": "Ongoing"
+    "statement": "a 60 MW solar project is under development",
+    "period": "future"
    },
    {
     "statement": "The Company will evaluate participation in the Green Credit Programme, including eligible tree-plantation and eco-restoration activities, based on business requirements and applicable regulatory framework.",
     "period": "Future"
    },
    {
-    "statement": "The Company continues to focus on capacity expansion, operational efficiency, product diversification, market expansion, backward integration, renewable energy initiatives and other strategic measures to support sustainable growth and profitability.",
+    "statement": "The Company has initiated necessary corrective measures and is taking appropriate steps for restoration of operations at the earliest. Further, the Company is mitigating the impact through alternate operations at its Telangana unit and, based on the present assessment, the impact is expected to be temporary in nature.",
+    "period": "FY2026-27"
+   },
+   {
+    "statement": "Based on the present assessment, the Group does not expect any significant impact on its consolidated financial results. The Group will continue to evaluate the impact based on further notifications, rules and clarifications issued by the Central and State Governments.",
+    "period": "FY2026-27"
+   },
+   {
+    "statement": "The Group has evaluated the impact of the Labour Codes introduced effective November 21, 2025 and does not expect any significant impact on its consolidated financial results. The Group will continue to evaluate the impact based on further notifications, rules and clarifications issued by the Central and State Governments.",
     "period": "ongoing"
    },
    {
-    "statement": "With the ongoing implementation of lean manufacturing techniques, and expansion into new markets, the Company is poised to achieve higher productivity and improved profits.",
-    "period": "future"
-   },
-   {
-    "statement": "The Company continues to focus on improving productivity and operational efficiency through optimization of manufacturing processes, cost rationalisation, capacity utilisation, product diversification, strengthening of sales and distribution channels and other strategic initiatives aimed at improving margins and profitability.",
-    "period": "ongoing"
-   },
-   {
-    "statement": "The Company is continuously undertaking measures to improve operational efficiency, productivity, capacity utilisation and cost effectiveness. These initiatives are expected to contribute to improvement in productivity and profitability over the coming years.",
-    "period": "coming years"
+    "statement": "The Holding Company received directions dated April 01, 2026 from the Tamil Nadu Pollution Control Board for temporary closure of operations and disconnection of power supply at its Perundurai unit. The Holding Company has initiated necessary corrective measures and is taking appropriate steps for restoration of operations at the earliest. The Group is mitigating the impact through alternate operations at the Holding Company's Telangana unit and, based on the present assessment, the impact is expected to be temporary in nature.",
+    "period": "temporary"
    },
    {
     "statement": "The Company continue to undertake measures to improve operational efficiency, productivity, capacity utilisation and cost effectiveness. These initiatives are expected to contribute to improved productivity and profitability over the coming years.",
@@ -572,7 +568,7 @@
    {
     "item": "60 MW AC solar power project",
     "amount_cr": null,
-    "timeline": "Under implementation, land acquisition completed for 8 locations covering ~123 acres, capacity tied up at 38 MW AC, work commenced at 6 locations"
+    "timeline": "Under implementation, land acquisition completed for 8 locations (~123 acres), capacity tied up 38 MW AC, work commenced at 6 locations"
    },
    {
     "item": "Expansion of MS Tubes capacity at Mahabubnagar from 1,32,000 to 2,16,000 MTPA",
@@ -587,12 +583,12 @@
    {
     "item": "60 MW AC (72 MW DC) solar power project",
     "amount_cr": null,
-    "timeline": "Under development; 25-Year PPA"
+    "timeline": "under development, 25-year PPA"
    },
    {
     "item": "Future expansion opportunities",
     "amount_cr": null,
-    "timeline": "Aligned with evolving market requirements; available land and established infrastructure provide flexibility"
+    "timeline": "aligned with evolving market requirements, available land and established infrastructure provide flexibility"
    },
    {
     "item": "Capacity expansion, modernisation and strategic growth initiatives",
@@ -603,6 +599,11 @@
     "item": "5 MW AC (6 MW DC) Solar PV Power Project at Rupur Tanda, Hingoli District, Maharashtra",
     "amount_cr": null,
     "timeline": "commissioned on July 8, 2026"
+   },
+   {
+    "item": "existing 4.0 MW rooftop solar power capacity",
+    "amount_cr": null,
+    "timeline": "continued to contribute towards meeting the Company's energy requirements"
    },
    {
     "item": "Solar power plant of 1.4 MW at Perundurai unit",
@@ -622,12 +623,7 @@
    {
     "item": "60 MW solar project",
     "amount_cr": null,
-    "timeline": "Under development"
-   },
-   {
-    "item": "4.0 MW rooftop solar plant",
-    "amount_cr": null,
-    "timeline": "Operational"
+    "timeline": "under development"
    }
   ],
   "orders_or_contracts": [
@@ -644,35 +640,40 @@
     "value_cr": null
    },
    {
-    "statement": "Performance bank guarantee issued by HDFC Bank Limited in favour of Maharashtra State Electricity Distribution Company Limited (MSEDCL) on behalf of its subsidiary, Hariom Power and Energy Private Limited, for implementation of the 60 MW solar power project under the Mukhyamantri Saur Krushi Vahini Yojana 2.0 / PM-KUSUM Scheme.",
+    "statement": "Material Related Party Transaction with Hariom Power and Energy Private Limited (HPEPL) to support the development of the solar power project",
+    "value_cr": null
+   },
+   {
+    "statement": "Material Related Party Transactions with Metal Mart Private Limited (MMPL) to improve operational efficiency, enhance profitability, expand market penetration, support the Company's new product portfolio, and enable the Telangana manufacturing unit to avail the Mega Project subsidy benefits, including GST reimbursement",
+    "value_cr": null
+   },
+   {
+    "statement": "The Company has provided counter indemnity / support to the bank in respect of a performance bank guarantee issued by HDFC Bank Limited in favour of Maharashtra State Electricity Distribution Company Limited (MSEDCL) on behalf of its subsidiary, Hariom Power and Energy Private Limited, for implementation of the 60 MW solar power project under the Mukhyamantri Saur Krushi Vahini Yojana 2.0 / PM-KUSUM Scheme.",
     "value_cr": 3.0
    }
   ],
   "risks": [
    "Volatility in steel prices and input costs",
-   "Global headwinds and geopolitical shifts",
-   "Evolving market conditions",
+   "Evolving market conditions and geopolitical shifts",
+   "Regulatory approvals for backward integration",
    "Dependence on external sources for Hot Rolled Coils",
    "Cyclical nature of steel industry",
    "Environmental and regulatory compliance requirements",
    "Raw material price volatility",
-   "Global trade and supply chain realignment uncertainties",
-   "Cyclical Nature of the Steel Industry: Demand and profitability remain susceptible to economic slowdowns and fluctuations in end-user industries.",
-   "Intense Market Competition: Competition from large integrated steel producers and regional manufacturers may exert pressure on pricing and market share.",
-   "Regulatory and Environmental Compliance: Evolving environmental regulations, emissions norms and policy changes may increase compliance and operating costs.",
-   "Volatility in Input Costs: Fluctuations in raw material, energy and logistics costs can impact margins and working capital requirements.",
-   "Global Trade Dynamics: Changes in import policies, tariffs and international steel prices may affect domestic market competitiveness.",
-   "Financial Risk: Profitability remains influenced by fluctuations in the prices of steel, sponge iron, scrap and other key raw materials.",
-   "Liquidity Risk: Managed through disciplined financial planning, maintaining adequate cash balances and access to sanctioned credit facilities.",
+   "Global trade and supply chain realignment risks",
+   "Cyclical nature of the steel industry: Demand and profitability remain susceptible to economic slowdowns and fluctuations in end-user industries.",
+   "Intense market competition: Competition from large integrated steel producers and regional manufacturers may exert pressure on pricing and market share.",
+   "Regulatory and environmental compliance: Evolving environmental regulations, emissions norms and policy changes may increase compliance and operating costs.",
+   "Volatility in input costs: Fluctuations in raw material, energy and logistics costs can impact margins and working capital requirements.",
+   "Global trade dynamics: Changes in import policies, tariffs and international steel prices may affect domestic market competitiveness.",
+   "Financial risk: Profitability remains influenced by fluctuations in the prices of steel, sponge iron, scrap and other key raw materials.",
+   "Liquidity risk: Managed through disciplined financial planning, maintaining adequate cash balances and access to sanctioned credit facilities.",
+   "Geographical concentration: Business largely concentrated in Southern and Western India, limiting exposure to other high-growth regions.",
+   "Limited global presence: Export contribution remains relatively modest compared with larger integrated steel manufacturers.",
+   "Working capital intensive business: Inventory and receivable requirements remain relatively high due to the nature of steel manufacturing and distribution.",
    "Market Risk: Interest rate movements, liquidity, foreign currency exposure",
    "Human Resource Risk: Recruitment, job allocation, employee welfare, learning and development",
    "Environmental and Legal Risk: Environmental protection systems, compliance monitoring, legal guidance",
-   "financial risks",
-   "operational risks",
-   "sectoral risks",
-   "sustainability (particularly, ESG related risks)",
-   "information risks",
-   "cyber security risks",
    "The Company is exposed to fluctuations in the prices of key raw materials used in its manufacturing operations, which constitute a significant portion of its operating costs. Variations in commodity prices may impact the Company's cost of production, profitability and cash flows.",
    "As on March 31, 2026, the Company had not undertaken any commodity hedging activities.",
    "Supply Chain Management & Raw Material Price Volatility",
@@ -682,11 +683,15 @@
    "Occupational Health & Safety",
    "Employee Retention, Training & Skill Development",
    "Business Ethics, Corporate Governance & Regulatory Compliance",
-   "Work-related hazards in steel manufacturing",
-   "Environmental compliance risks",
-   "Water stress in operational areas",
-   "Human rights compliance in value chain",
-   "Climate change and GHG emission regulations",
+   "work-related hazards",
+   "safety-related incidents",
+   "environmental compliance",
+   "water stress",
+   "GHG emissions",
+   "hazardous waste generation",
+   "air emissions (NOx, SOx, PM)",
+   "human rights violations in value chain",
+   "statutory non-compliance by value chain partners",
    "Temporary closure notice issued to Perundurai plant by Tamil Nadu Pollution Control Board, impact not ascertained",
    "Potential risks in raw material sourcing and logistics",
    "Interest Rate Risk: The plan exposes the Company to the rise or fall in interest rates. A fall in interest rates will result in an increase in the ultimate cost of providing the above benefit and will thus result in an increase in the value of the liability as shown in financial statements.",
@@ -701,43 +706,45 @@
    "Liquidity risk",
    "Foreign currency risk",
    "Interest rate risk",
-   "Temporary closure notice issued by Tamil Nadu Pollution Control Board for Perundurai plant"
+   "Temporary closure of operations and disconnection of power supply at its unit located at SIPCOT Industrial Growth Centre, Perundurai, Erode District, Tamil Nadu by Tamil Nadu Pollution Control Board",
+   "Temporary closure of operations and disconnection of power supply at Perundurai unit by Tamil Nadu Pollution Control Board",
+   "Impact of Labour Codes introduced effective November 21, 2025"
   ],
   "subsidiaries": [
    {
     "name": "Hariom Power & Energy Private Limited (HPEPL)",
     "holding_pct": null,
-    "business": "Renewable energy SPV focused on solar power generation. Executing 60 MW AC solar power project under LOA and PPA with MSEDCL across 13 locations in Maharashtra."
+    "business": "Renewable energy SPV executing 60 MW AC solar power project under LOA and PPA with MSEDCL across 13 locations in Maharashtra"
    },
    {
     "name": "Metal Mart Private Limited",
     "holding_pct": 70,
-    "business": "Dedicated platform for trading and distribution of steel, metal and allied products. Incorporated January 22, 2026. Remained in incorporation/initial setup stage as of March 31, 2026 with no commercial operations commenced during FY 2025-26."
+    "business": "Trading and distribution of metals, steel and allied products; incorporated January 22, 2026; remained in initial setup stage as of March 31, 2026 with no commercial operations commenced"
    },
    {
     "name": "Hariom Power & Energy Private Limited (HPEPL)",
     "holding_pct": null,
-    "business": "Dedicated platform for developing and pursuing renewable energy projects; 60 MW AC solar power project under development"
+    "business": "Dedicated platform for developing and pursuing renewable energy projects, 60 MW AC solar power project under development"
    },
    {
     "name": "Hariom Power and Energy Private Limited",
     "holding_pct": null,
-    "business": "Not specified in this part"
+    "business": "Subsidiary incorporated on March 19, 2025"
    },
    {
     "name": "Metal Mart Private Limited",
     "holding_pct": null,
-    "business": "Not specified in this part"
+    "business": "Subsidiary incorporated on January 22, 2026"
    },
    {
     "name": "Hariom Power and Energy Private Limited",
     "holding_pct": 77.42,
-    "business": "Solar power project development (5 MW AC / 6 MW DC commissioned July 8, 2026)"
+    "business": "solar power project development; commissioned a 5 MW AC (6 MW DC) Solar PV Power Project at Rupur Tanda, Hingoli District, Maharashtra on July 8, 2026"
    },
    {
     "name": "Metal Mart Private Limited",
     "holding_pct": 70.0,
-    "business": "Yet to commence operations as on March 31, 2026"
+    "business": "yet to commence operations as on March 31, 2026"
    },
    {
     "name": "Hariom Power and Energy Private Limited",
@@ -782,7 +789,12 @@
    {
     "name": "Hariom Power and Energy Private Limited",
     "holding_pct": null,
-    "business": "Implementation of 60 MW solar power project under Mukhyamantri Saur Krushi Vahini Yojana 2.0 / PM-KUSUM Scheme"
+    "business": "implementation of the 60 MW solar power project under the Mukhyamantri Saur Krushi Vahini Yojana 2.0 / PM-KUSUM Scheme"
+   },
+   {
+    "name": "Hariom Power and Energy Private Limited",
+    "holding_pct": 100,
+    "business": ""
    },
    {
     "name": "Ansh Commerce Private Limited",
@@ -798,74 +810,54 @@
   "auditor": {
    "name": "M/s. R Kabra & Co., LLP Chartered Accountants",
    "opinion": "unmodified",
-   "qualifications_or_emphasis": [
-    "The Independent Auditors' Reports on the Standalone and Consolidated Financial Statements for the financial year ended March 31, 2026, issued by M/s. R Kabra & Co. LLP, Chartered Accountants, Statutory Auditors are unmodified and do not contain any qualification, reservation, adverse remark, or disclaimer.",
-    "Emphasis of Matter: Temporary closure notice issued to the company for its Perundurai plant by the Tamil Nadu Pollution Control Board authorities, impact of which is not ascertained (Note no 41)",
-    "Internal audit system requires to be strengthened further",
-    "Emphasis of Matter: Temporary closure notice issued to the company for its Perundurai plant by the Tamil Nadu Pollution Control Board authorities, impact of which is not ascertained. Opinion is not modified in this regard.",
-    "Liaison office in Thailand not audited by them; financial information unaudited (total assets Rs 0.19 lakhs, total revenue Rs 0).",
-    "Subsidiary Hariom Power and Energy Private Limited audited by other auditors (total assets Rs 4699.63 lakhs, total revenue Rs 0, comprehensive loss Rs 8.22 lakh, net cash outflow Rs 234.22 lakhs).",
-    "Subsidiary Metal Mart Private Limited audited by other auditors (total assets Rs 10 lakhs, total revenue Rs 0, comprehensive loss Rs 0.32 lakh, net cash outflow Rs 10 lakhs)."
-   ],
    "key_audit_matters": [
-    "Revenue from Operation: Sale of Steel and Steel product of Rs 1,66,695.39 lakhs (Note no 23)",
-    "Lease liabilities of Rs 2255.01 lakhs (Note no 2C)",
     "Revenue from Operation: Sale of Steel and Steel product of Rs 1,66,695.39 lakhs (Note no 23) - risk of revenue being recognised in an incorrect accounting period",
-    "Lease liabilities (Note no 2c) - significant judgements and estimates in measurement of lease liabilities"
+    "Lease liabilities of Rs 2255.01 lakhs (Note no 2C) - significant judgements and estimates in measurement of lease liabilities",
+    "Revenue from Operation: Sale of Steel and Steel product of Rs 1,66,695.39 lakhs (Note no 23) - Revenue recognition was considered to be a key audit matter considering the significance of the revenue to the company's financial performance, the high volume of sales transactions, and the risk of revenue being recognised in an incorrect accounting period.",
+    "Lease liabilities (Note no 2c) - The accounting for lease involves significant judgements and estimates, and error in the measurement of lease liabilities and could have a material impact on the financial statements. Accordingly, the recognition and measurement of lease liabilities were considered a key audit matter."
+   ],
+   "qualifications_or_emphasis": [
+    "Emphasis of Matter: Temporary closure notice issued to the company for its Perundurai plant by the Tamil Nadu Pollution Control Board authorities, impact of which is not ascertained (Note no 41). Opinion not modified.",
+    "Internal audit system requires to be strengthened further",
+    "Undisputed ESI dues of Rs 0.30 lakhs outstanding since February/March 2020",
+    "Disputed Income Tax and GST demands as detailed in contingent liabilities",
+    "Emphasis of Matters: Your attention is drawn to note no 39 in respect of temporary closure notice issued to the company for its Perundurai plant by the Tamil Nadu Pollution Control Board authorities, impact of which is not ascertained. Our opinion is not modified in this regards.",
+    "Liaison office in Thailand not audited by them; financial information unaudited (total assets Rs 0.19 lakhs, total revenue Rs 0).",
+    "Subsidiary Hariom Power and Energy Private Limited audited by other auditors (total assets Rs 4,699.63 lakhs, total revenue Rs 0, comprehensive loss Rs 8.22 lakh, net cash outflow Rs 234.22 lakhs).",
+    "Subsidiary Metal Mart Private Limited audited by other auditors (total assets Rs 10 lakhs, total revenue Rs 0, comprehensive loss Rs 0.32 lakh, net cash outflow Rs 10 lakhs)."
    ]
   },
   "governance": {
    "director_changes": [
-    "Appointment of Mr. Ansh Golas (DIN: 11225536) as Additional Director and Whole-time Director for a term of three years with effect from August 08, 2025, approved by Members at 18th AGM on September 30, 2025",
-    "Re-appointment of Mr. Rajender Reddy Gankidi (DIN: 09165223) as Non-Executive Independent Director for a second term of five consecutive years with effect from May 14, 2026, approved by Members via Postal Ballot on April 07, 2026",
-    "Mrs. Sunita Gupta (DIN: 02981707), Non-Executive Director, retires by rotation at ensuing AGM and has offered herself for re-appointment",
-    "Re-appointment of Mr. Rajender Reddy Gankidi (DIN: 09165223) as Non-Executive Independent Director for second term of five years effective May 14, 2026 (approved via postal ballot April 7, 2026)",
-    "Appointment of Mr. Ansh Golas (DIN: 11225536) as Director and Whole-time Director (AGM dated 30/09/2025)",
-    "Appointment of Mr. Soumen Bose (DIN: 09608922) as Director liable to retire by rotation (AGM dated 30/09/2025)",
-    "Mr. Ansh Golas was appointed as Whole-time Director of the Company with effect from August 08, 2025",
-    "Mr. Sanjay Madanlalji Bhansali was appointed as the Chief Operation Officer (COO) of the Company with effect from December 12, 2025. His resignation from the position of COO was effective from August 10, 2026.",
-    "Mr. Ramavtar Sharma was appointed as Vice President \u2013 Sales & Marketing and designated as Senior Management Personnel with effect from January 1, 2026",
-    "Mr. Ashish Agarwal and Mr. Gangadharan Sathyan were designated as Senior Management Personnel with effect from May 09, 2025",
-    "Re-appointment of Mr. Rajender Reddy Gankidi (DIN: 09165223) as a Non-Executive Independent Director of the Company for a second term of five years approved by Members on April 07, 2026",
-    "Approval of revision in remuneration of Mr. Rupesh Kumar Gupta (DIN: 00540787), Managing Director of the Company at 18th AGM on September 30, 2025",
-    "Approval of revision in remuneration of Mr. Sailesh Gupta (DIN: 00540862), Whole-time Director of the Company at 18th AGM on September 30, 2025",
-    "Approval of appointment and remuneration of Mr. Rupesh Kumar Gupta, Managing Director of the Company at 16th AGM on September 22, 2023",
-    "Approval of appointment and remuneration of Mr. Sailesh Gupta, Whole Time Director of the Company at 16th AGM on September 22, 2023",
+    "Appointment of Mr. Ansh Golas (DIN: 11225536) as Additional Director and Whole-time Director for 3 years w.e.f. August 08, 2025, approved by Members at 18th AGM on September 30, 2025",
+    "Re-appointment of Mr. Rajender Reddy Gankidi (DIN: 09165223) as Non-Executive Independent Director for second term of 5 years w.e.f. May 14, 2026, approved by Members via Postal Ballot on April 07, 2026",
+    "Mrs. Sunita Gupta (DIN: 02981707), Non-Executive Director, retires by rotation at ensuing AGM and is eligible for re-appointment",
+    "Re-appointment of Mr. Rajender Reddy Gankidi (DIN: 09165223) as a Non-Executive Independent Director for a second term of five consecutive years with effect from May 14, 2026",
+    "Appointment of Mr. Ansh Golas (DIN: 11225536) as a Director and Whole-time Director (Designated as Executive Director)",
+    "Appointment of Mr. Soumen Bose (DIN: 09608922) as a Director of the Company, liable to retire by rotation",
+    "Mr. Ansh Golas was appointed as Whole-time Director of the Company with effect from August 08, 2025, pursuant to the approval of the Board of Directors and the Members of the Company",
+    "Mr. Ashish Agarwal and Mr. Gangadharan Sathyan were designated as Senior Management Personnel with effect from May 09, 2025, pursuant to the approval of the Board of Directors at its Meeting held on the same date",
+    "Mr. Sanjay Madanlalji Bhansali was appointed as the Chief Operation Officer (COO) of the Company with effect from December 12, 2025, pursuant to a Circular Resolution passed by the Board on the same date. His resignation from the position of COO was effective from August 10, 2026",
+    "Mr. Ramavtar Sharma was appointed as Vice President \u2013 Sales & Marketing and designated as Senior Management Personnel with effect from January 1, 2026, pursuant to a Circular Resolution passed by the Board on December 29, 2025",
+    "Re-appointment of Mr. Rajender Reddy Gankidi (DIN: 09165223) as a Non-Executive Independent Director for a second term of five years approved via Postal Ballot on April 07, 2026",
+    "Revision in remuneration of Mr. Rupesh Kumar Gupta (DIN: 00540787), Managing Director approved at 18th AGM on September 30, 2025",
+    "Revision in remuneration of Mr. Sailesh Gupta (DIN: 00540862), Whole-time Director approved at 18th AGM on September 30, 2025",
+    "Soumen Bose (Non-Executive Director w.e.f January 03, 2024)",
     "Re-appointment of Mrs. Sunita Gupta (DIN: 02981707) as Director liable to retire by rotation",
     "Re-appointment of Mr. Rupesh Kumar Gupta (DIN: 00540787) as Managing Director for 3 years from January 08, 2027 to January 07, 2030",
     "Appointment of Mr. Shailesh Kumar Gupta (DIN: 00540862) as Joint Managing Director (JMD), designated as Executive Director, for 3 years from September 02, 2026 to September 01, 2029",
     "Revision in remuneration of Mr. Ansh Golas (DIN: 11225536), Whole-time Director, to Rs 1.20 crore per annum effective October 01, 2026",
     "Approval of remuneration of Rs 48 Lakh per annum to Mrs. Sunita Gupta (DIN: 02981707), Non-Executive Non-Independent Director, effective October 01, 2026",
     "Re-appointment of M/s. R. Kabra & Co. LLP as Statutory Auditors for a second term of 5 years from conclusion of 19th AGM until conclusion of 24th AGM (FY 2030-31).",
-    "Re-appointment of Mr. Rupesh Kumar Gupta as Managing Director for 3 years w.e.f. January 08, 2027.",
-    "Appointment of Mr. Shailesh Kumar Gupta as Joint Managing Director for 3 years w.e.f. September 02, 2026.",
-    "Revision in remuneration of Mr. Ansh Golas, Whole-time Director, to Rs 1.20 Crore per annum w.e.f. October 01, 2026.",
-    "Mrs. Sunita Gupta re-appointment as Non-Executive Director",
-    "Mr. Ansh Golas revision in remuneration as Whole-time Director",
-    "Mrs. Sunita Gupta payment of remuneration as Non-Executive Director"
+    "Re-appointment of Mr. Rupesh Kumar Gupta as Managing Director for 3 years effective January 08, 2027.",
+    "Appointment of Mr. Shailesh Kumar Gupta as Joint Managing Director for 3 years effective September 02, 2026 to September 01, 2029.",
+    "Revision in remuneration of Mr. Ansh Golas, Whole-time Director, to Rs 1.20 Crore per annum effective October 01, 2026.",
+    "Mrs. Sunita Gupta appointed as Non-Executive Director on September 23, 2024 (Original Appointment Date: October 01, 2014)",
+    "Mr. Rupesh Kumar Gupta appointed as Managing Director on January 08, 2024 (Original Appointment Date: June 21, 2007)",
+    "Mr. Shailesh Kumar Gupta appointed as Joint Managing Director on January 08, 2024 (Original Appointment Date: January 09, 2010)"
    ],
-   "auditor_change": "Re-appointment of M/s. R Kabra & Co. LLP as Statutory Auditors for a second term of five consecutive years from conclusion of 19th AGM until conclusion of 24th AGM, subject to Member approval",
+   "auditor_change": "Re-appointment of M/s. R Kabra & Co. LLP as Statutory Auditors for second term of 5 years from conclusion of 19th AGM until conclusion of 24th AGM, subject to Member approval",
    "top_shareholders": [
-    {
-     "name": "Rupesh Kumar Gupta",
-     "pct": null
-    },
-    {
-     "name": "Shailesh Kumar Gupta",
-     "pct": null
-    },
-    {
-     "name": "Sunita Gupta",
-     "pct": null
-    },
-    {
-     "name": "Ansh Golas",
-     "pct": null
-    },
-    {
-     "name": "Sneha Sankla",
-     "pct": null
-    },
     {
      "name": "Promoters & Promoter Group",
      "pct": 57.26
@@ -877,22 +869,6 @@
     {
      "name": "Individuals",
      "pct": 27.84
-    },
-    {
-     "name": "Non-Resident Indians (NRIs)",
-     "pct": 2.18
-    },
-    {
-     "name": "Bodies Corporate",
-     "pct": 1.43
-    },
-    {
-     "name": "Any Other",
-     "pct": 1.74
-    },
-    {
-     "name": "Alternate Investment Funds",
-     "pct": 0.06
     },
     {
      "name": "Rupesh Kumar Gupta",
@@ -917,6 +893,14 @@
     {
      "name": "Ansh Commerce Private Limited",
      "pct": 6.4
+    },
+    {
+     "name": "Bombay Stock Exchange (BSE)",
+     "pct": null
+    },
+    {
+     "name": "National Stock Exchange (NSE)",
+     "pct": null
     },
     {
      "name": "Mr. Rupesh Kumar Gupta",
@@ -992,28 +976,24 @@
      "role": "Whole-time Director (appointed w.e.f. August 08, 2025)"
     },
     {
-     "name": "Ansh Golas",
-     "role": "Whole-time Director (designated as Executive Director)"
+     "name": "Mr. Ansh Golas",
+     "role": "Whole-time Director (Designated as Executive Director)"
     },
     {
-     "name": "Amitabha Bhattacharya",
-     "role": "Chief Financial Officer"
-    },
-    {
-     "name": "Rekha Singh",
-     "role": "Company Secretary & Compliance Officer"
-    },
-    {
-     "name": "Yash Gupta",
+     "name": "Mr. Yash Gupta",
      "role": "Senior Management Personnel (re-designated effective May 22, 2026)"
     },
     {
-     "name": "Sanjay Madanlalji Bhansali",
-     "role": "Chief Operating Officer (COO), Senior Management Personnel (resigned effective August 10, 2026)"
+     "name": "Mr. Sanjay Madanlalji Bhansali",
+     "role": "Chief Operating Officer (COO), designated as Senior Management Personnel (resigned effective August 10, 2026)"
     },
     {
      "name": "Ansh Golas",
      "role": "Whole-time Director"
+    },
+    {
+     "name": "Amitabha Bhattacharya",
+     "role": "Chief Financial Officer"
     },
     {
      "name": "Rekha Singh",
@@ -1064,7 +1044,7 @@
      "role": "Non-Executive Director"
     },
     {
-     "name": "Board of Directors",
+     "name": "Board of Directors (BoD)",
      "role": "6 members (4 male, 2 female)"
     },
     {
@@ -1084,6 +1064,10 @@
      "role": "Independent Director"
     },
     {
+     "name": "Rekha Singh",
+     "role": "Company Secretary & Compliance Officer"
+    },
+    {
      "name": "Rupesh Kumar Gupta",
      "role": "Managing Director (DIN 00540787)"
     },
@@ -1096,11 +1080,71 @@
      "role": "Company Secretary (Membership No: A33986)"
     },
     {
-     "name": "Mr. Shailesh Kumar Gupta",
+     "name": "CODM",
+     "role": "Chief Operating Decision Maker"
+    },
+    {
+     "name": "Rupesh Kumar Gupta",
+     "role": "Key Management Personnel"
+    },
+    {
+     "name": "Shailesh Kumar Gupta",
+     "role": "Key Management Personnel"
+    },
+    {
+     "name": "Soumen Bose",
+     "role": "Non-Executive Director (w.e.f January 03, 2024)"
+    },
+    {
+     "name": "Parul Gupta",
+     "role": "Key Management Personnel"
+    },
+    {
+     "name": "Isha Gupta",
+     "role": "Key Management Personnel"
+    },
+    {
+     "name": "Rakesh Kumar Gupta",
+     "role": "Key Management Personnel"
+    },
+    {
+     "name": "Ansh Golas",
+     "role": "Key Management Personnel"
+    },
+    {
+     "name": "Amitabha Bhattacharya",
+     "role": "Key Management Personnel"
+    },
+    {
+     "name": "Chirag Partani",
+     "role": "Key Management Personnel"
+    },
+    {
+     "name": "Rekha Singh",
+     "role": "Key Management Personnel"
+    },
+    {
+     "name": "Sunita Gupta",
+     "role": "Director"
+    },
+    {
+     "name": "Pramod Kumar Kapoor",
+     "role": "Director"
+    },
+    {
+     "name": "Rajender Reddy Gankidi",
+     "role": "Director"
+    },
+    {
+     "name": "Sneha Sankla",
+     "role": "Director"
+    },
+    {
+     "name": "Shailesh Kumar Gupta",
      "role": "Joint Managing Director (JMD), designated as Executive Director"
     },
     {
-     "name": "Mrs. Sunita Gupta",
+     "name": "Sunita Gupta",
      "role": "Non-Executive Non-Independent Director"
     },
     {
@@ -1124,69 +1168,261 @@
      "role": "Joint Managing Director"
     }
    ],
-   "employees": 148
+   "employees": 1096
   },
   "other_notable": [
-   "Brand mascot PIPPO introduced as Product Integrity, Performance & Partnership Officer",
-   "True Green Initiative for sustainability",
-   "Hot charging process enables direct transfer of billets into rolling operations, improving productivity and energy efficiency",
+   "Revenue from operations: Rs 1,667 crore (22.8% y-o-y growth)",
+   "EBITDA: Rs 209.43 crore (19.4% y-o-y growth)",
+   "Profit After Tax: Rs 75.83 crore (22.8% y-o-y growth)",
+   "Sales Volume: 2.89 Lakh MT (18% y-o-y growth)",
+   "EBITDA per MT: Rs 7,258 (2% y-o-y growth)",
+   "Revenue from Value-added Products: 98% (96% of sales volumes)",
+   "Total Installed Capacity: 7,85,232 MTPA (increased from 7,01,232 MTPA)",
+   "Operating Cash Flow: Rs 192 crore (92% EBITDA-to-cash conversion)",
+   "Net Worth: Rs 647 crore",
+   "ROCE: 20.7%, ROE: 11.7%",
+   "Debt-to-Equity: 0.54x, Net Debt-to-EBITDA: 1.65x",
+   "900+ Dealers and B2B clients across India",
    "~80% sales through dealer network, ~20% direct B2B sales",
-   "900+ dealers and B2B clients across India",
-   "30+ years of promoters' domain expertise",
-   "Zero whistleblower complaints",
-   "4.00 MW renewable energy capacity",
-   "CSR expenditure of Rs 1.51 Cr in FY 2025-26",
-   "Sales volume of 2.89 Lakh MT achieved in FY 2025-26",
-   "Revenue from operations of Rs 1,667 Cr in FY 2025-26",
-   "EBITDA of Rs 209.43 Cr in FY 2025-26",
-   "Profit After Tax of Rs 75.83 Cr in FY 2025-26",
-   "EBITDA per MT of Rs 7,258 in FY 2025-26",
-   "ROCE of 20.7% and ROE of 11.7% in FY 2025-26",
-   "Debt-to-Equity ratio of 0.54x and Net Debt-to-EBITDA of 1.65x",
-   "Operating cash flow of Rs 192 Cr with 92% EBITDA-to-cash conversion",
-   "Net worth increased to Rs 647 Cr",
-   "98% revenue from value-added products",
-   "96% of total sales volumes from value-added products",
-   "Total installed capacity of 7,85,232 MTPA across 5 facilities",
-   "~115 acres manufacturing infrastructure with ~65 acres available for future expansion",
-   "Revenue grew from Rs 431 Cr (FY22) to Rs 1,667 Cr (FY26); EBITDA from Rs 56 Cr to Rs 209 Cr; PAT from Rs 32 Cr to Rs 76 Cr",
-   "Net production increased from 68,170 MT (FY22) to 2,82,941 MT (FY26); Net sales from 65,845 MT to 2,88,517 MT",
-   "Value-added product sales grew from 43,310 MT (FY22) to 2,78,207 MT (FY26); now 98% of revenue from value-added products",
-   "Net worth grew from Rs 101 Cr (FY22) to Rs 647 Cr (FY26); Gross block from Rs 97 Cr to Rs 631 Cr",
-   "Net Debt/Equity improved from 0.8x (FY22) to 0.5x (FY26); RoCE 20.7% (FY26)",
-   "Installed capacity expanded from 4,01,232 MTPA (FY22) to 7,85,232 MTPA (FY26); Capacity utilisation 60% (FY26)",
-   "33% recycled steel usage in production; 33K MT steel scrap recycled (FY26)",
-   "Cost of power as % of revenue reduced from 13.0% (FY22) to 4.0% (FY26)",
-   "Total installed solar capacity 4.0 MW; Mahabubnagar pipe facility transitioned to solar energy",
-   "100% coverage under safety education and training; LTIFR 2.89; Zero workplace discrimination complaints",
-   "CSR spend Rs 1.51 Cr (FY26); Focus areas: Education (28.16%), Children Welfare (17.47%), Animal Welfare",
-   "15 Trademarks; Capability to produce pipes as thin as 0.4 mm",
-   "900+ Dealers & B2B Customers; ~80% sales through dealer network, ~20% direct B2B",
-   "Hot charging process eliminates reheating, reducing fuel consumption and processing time",
-   "Zero Liquid Discharge (ZLD) system for water conservation and reuse",
-   "100% waste recovered/reused/recycled; 14.69 TJ renewable energy generation",
-   "3 ISO certifications (9001, 14001, 45001); 800+ product SKUs",
+   "4.00 MW Renewable Energy Capacity",
+   "ZERO Whistleblower Complaints",
+   "~30k MT Recycled Steel Used",
+   "21% Customers associated for 5+ years",
+   "CSR Expenditure: Rs 1.51 Cr",
+   "30+ Years of Promoters' Domain Expertise",
+   "60 MW Solar Power Project across 13 locations in Maharashtra under MSKVY 2.0 \u2013 PM-KUSUM Feeder Level Solarisation Scheme",
+   "Revenue grew from Rs 431 Cr (FY22) to Rs 1,667 Cr (FY26)",
+   "EBITDA grew from Rs 56 Cr (FY22) to Rs 209 Cr (FY26)",
+   "PAT grew from Rs 32 Cr (FY22) to Rs 76 Cr (FY26)",
+   "Net production grew from 68,170 MT (FY22) to 2,82,941 MT (FY26)",
+   "Net sales grew from 65,845 MT (FY22) to 2,88,517 MT (FY26)",
+   "Value-added product sales grew from 43,310 MT (FY22) to 2,78,207 MT (FY26)",
+   "Installed capacity expanded from 4,01,232 MTPA (FY22) to 7,85,232 MTPA (FY26)",
+   "Capacity utilisation 60% in FY26",
+   "ROCE 20.7% in FY26",
+   "Net Debt/Equity 0.5x in FY26",
+   "Cost of power reduced from 13.0% of revenue (FY22) to 4.0% (FY26)",
+   "33% recycled steel usage in production",
+   "100% waste recovered/reused/recycled",
+   "Zero workplace discrimination complaints",
+   "100% safety education and training coverage",
+   "LTIFR 2.89",
+   "CSR spend Rs 1.51 Cr in FY26",
+   "900+ dealers & B2B customers",
+   "800+ product SKUs",
+   "Capability to produce pipes as thin as 0.4 mm",
+   "15 trademarks",
+   "20% institutional/B2B contribution",
+   "~33% revenue from value-added products (GP Pipe, GP Coil & Others 70% + others)",
+   "Hot charging process for energy efficiency",
+   "Zero Liquid Discharge (ZLD) system",
+   "Integrated manufacturing with backward integration (Sponge Iron -> MS Billets -> HR Strips -> MS Pipes & Tubes -> Scaffolding, Galvanised products)",
    "Total installed manufacturing capacity increased from 7,01,232 MTPA in FY 2024-25 to 7,85,232 MTPA in FY 2025-26.",
    "Sales volume reached 2.89 lakh MT, registering 18% YoY growth.",
    "Value-added products contributed 96% of total sales volume.",
    "EBITDA per MT increased from Rs 7,147 in FY 2024-25 to Rs 7,258 in FY 2025-26.",
-   "Dealer and B2B customer network expanded to over 900 across key markets in Southern and Western India.",
-   "Revenue from operations grew by 23% to Rs 1,666.95 crore, while EBITDA increased by 19% to Rs 209.42 crore, with the EBITDA margin remaining broadly stable at 12.56%.",
+   "Revenue from operations grew by 23% to Rs 1,666.95 crore.",
+   "EBITDA increased by 19% to Rs 209.42 crore, with EBITDA margin at 12.56%.",
    "Profit after tax increased by 23% to Rs 75.83 crore.",
-   "Operating cash flow rising to Rs 192.08 crore, reflecting stronger working capital discipline and improved capital efficiency.",
-   "Net Working Capital Rs 25,753.59 Lakhs in FY26 vs Rs 23,371.50 Lakhs in FY25.",
-   "Total Debt Rs 34,670.62 Lakhs in FY26 vs Rs 40,032.19 Lakhs in FY25.",
-   "Cash and Equivalents Rs 45.14 Lakhs in FY26 vs Rs 2,601.28 Lakhs in FY25.",
-   "Net Worth Rs 64,664.25 Lakhs in FY26 vs Rs 57,267.42 Lakhs in FY25.",
-   "Current Ratio 1.67 in FY26 vs 1.45 in FY25.",
-   "Interest Coverage Ratio 2.94 in FY26 vs 2.85 in FY25.",
-   "Debt to Equity Ratio 0.54 in FY26 vs 0.70 in FY25.",
-   "ROCE 20.71% in FY26 vs 19.26% in FY25.",
-   "RoE 11.73% in FY26 vs 10.78% in FY25.",
-   "Final dividend recommended @7.5% i.e. Rs 0.75 per Equity Share of face value Rs 10 each for FY 2025-26, subject to Member approval at ensuing AGM",
-   "Dividend cash outflow: Rs 2,32,25,466.75 (Rs 2.32 crore)",
-   "No amount proposed to be transferred to reserves during FY 2025-26",
-   "No change in Authorized Share Capital (Rs 50 crore) or Paid-up Share Capital (Rs 33.92 crore) during FY 2025-26"
+   "Operating cash flow rose to Rs 192.08 crore.",
+   "Net Working Capital: Rs 257.54 crore (FY26) vs Rs 233.72 crore (FY25).",
+   "Total Debt: Rs 346.71 crore (FY26) vs Rs 400.32 crore (FY25).",
+   "Net Worth: Rs 646.64 crore (FY26) vs Rs 572.67 crore (FY25).",
+   "Current Ratio: 1.67 (FY26) vs 1.45 (FY25).",
+   "Interest Coverage Ratio: 2.94 (FY26) vs 2.85 (FY25).",
+   "Debt to Equity Ratio: 0.54 (FY26) vs 0.70 (FY25)."
+  ],
+  "borrowings": [
+   {
+    "lender_or_type": "HDFC Bank",
+    "amount_cr": null,
+    "note": "Listed as banker"
+   },
+   {
+    "lender_or_type": "State Bank of India (SBI)",
+    "amount_cr": null,
+    "note": "Listed as banker"
+   },
+   {
+    "lender_or_type": "outstanding debt/loan",
+    "amount_cr": null,
+    "note": "approval for conversion of debt into equity obtained at EGM on June 16, 2026"
+   },
+   {
+    "lender_or_type": "Long Term Borrowings",
+    "amount_cr": null,
+    "note": "CRISIL A-/Watch Developing (revised from CRISIL A-/Stable)"
+   },
+   {
+    "lender_or_type": "Short Term Borrowings",
+    "amount_cr": null,
+    "note": "CRISIL A2+/Watch Developing (revised from CRISIL A2+)"
+   },
+   {
+    "lender_or_type": "Term loans from banks and others (Non-current)",
+    "amount_cr": 114.7574,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Lease liabilities (Non-current)",
+    "amount_cr": 21.3456,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Working capital loans (Current)",
+    "amount_cr": 231.9489,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Lease liabilities (Current)",
+    "amount_cr": 1.2044,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Canara Bank",
+    "amount_cr": null,
+    "note": "Collateral against loan (previous year)"
+   },
+   {
+    "lender_or_type": "State Bank of India",
+    "amount_cr": null,
+    "note": "Collateral against loan"
+   },
+   {
+    "lender_or_type": "HDFC Bank",
+    "amount_cr": null,
+    "note": "Collateral against loan"
+   },
+   {
+    "lender_or_type": "Maharashtra State Electricity Distribution Limited",
+    "amount_cr": null,
+    "note": "Bank guarantee"
+   },
+   {
+    "lender_or_type": "Canara Bank / State Bank of India (Term Loans)",
+    "amount_cr": 53.0785,
+    "note": "Secured by primary charge on equitable mortgage of land, building, plant & machinery (except Perundurai and leasehold assets), pari passu charge on current assets, guaranteed by two directors and family members. Taken over by SBI during FY2026. Repayable in 48 monthly installments from Jan 2024 to Dec 2027 at 8.75% interest."
+   },
+   {
+    "lender_or_type": "Canara Bank / State Bank of India (Term Loans)",
+    "amount_cr": 86.8992,
+    "note": "Secured by primary charge on equitable mortgage of land, building, plant & machinery (except Perundurai and leasehold assets), pari passu charge on current assets, guaranteed by two directors and family members. Taken over by SBI during FY2026. Repayable in 84 monthly installments at 8.95% interest."
+   },
+   {
+    "lender_or_type": "HDFC Bank (Term Loans - Perundurai)",
+    "amount_cr": 21.5673,
+    "note": "Secured by primary charge on equitable mortgage of factory land, building, plant & machinery at Perundurai, pari passu charge on current assets with SBI, guaranteed by two directors and family members. Repayable in 72 monthly installments at 7.29% interest."
+   },
+   {
+    "lender_or_type": "HDFC Bank (Term Loans - Perundurai & Telangana)",
+    "amount_cr": 23.7807,
+    "note": "Secured by primary charge on equitable mortgage of factory land, building, plant & machinery at Perundurai and mortgage of leasehold rights at Telangana, pari passu charge on current assets with SBI, guaranteed by two directors and family members. Repayable till October 2033 at 8.23% interest."
+   },
+   {
+    "lender_or_type": "HDFC Bank (Term Loans - Perundurai)",
+    "amount_cr": 25.7678,
+    "note": "Secured by primary charge on equitable mortgage of factory land, building, plant & machinery at Perundurai, pari passu charge on current assets with SBI, guaranteed by two directors and family members. Repayable till October 2033 at 8.58% interest."
+   },
+   {
+    "lender_or_type": "HDFC Bank (Vehicle Loans)",
+    "amount_cr": 2.677,
+    "note": "Secured by primary charge on vehicles purchased. Various loans repayable in 48-60 monthly installments till 2026-2030 at interest rates 7.35%-8.70%."
+   },
+   {
+    "lender_or_type": "Compound financial instruments - Preference shares",
+    "amount_cr": 1.4313,
+    "note": "0% Redeemable Non-Cumulative Preference Shares issued in FY2015-16, terms modified in FY2021-22 to remove redemption premium and extend maturity to 20 years from issue date."
+   },
+   {
+    "lender_or_type": "Cash Credit facilities (Banks)",
+    "amount_cr": 202.6202,
+    "note": "Secured by hypothecation of inventories and receivables, secondary charge on other PPE, guaranteed by personal guarantees of two directors and relatives."
+   },
+   {
+    "lender_or_type": "Total Borrowings (Non-Current + Current)",
+    "amount_cr": 346.71,
+    "note": "As at March 31, 2026: Non-Current Borrowings Rs 114.76 cr, Current Borrowings Rs 231.95 cr"
+   },
+   {
+    "lender_or_type": "Fixed rate borrowings",
+    "amount_cr": 4.11,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Floating rate borrowings",
+    "amount_cr": 342.6,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "HDFC Bank Limited",
+    "amount_cr": 3.0,
+    "note": "Performance bank guarantee issued in favour of MSEDCL on behalf of subsidiary Hariom Power and Energy Private Limited"
+   },
+   {
+    "lender_or_type": "Term loans from banks and others (Long term borrowings)",
+    "amount_cr": 144.56,
+    "note": "Non-current borrowings as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Working capital loans (Short term borrowings)",
+    "amount_cr": 231.95,
+    "note": "Current borrowings as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Canara Bank / State Bank of India (Term Loans)",
+    "amount_cr": 143.13,
+    "note": "Non-current portion Rs 14,313.17 lakhs as at March 31, 2026; Current maturities Rs 2,932.87 lakhs. Secured by equitable mortgage of land, building, plant & machinery (except Perundurai and leasehold rights mortgaged to HDFC Bank), pari passu charge on current assets, guaranteed by two directors and family members. Loans taken over by SBI during FY2026. Interest rates 8.75%-8.95%."
+   },
+   {
+    "lender_or_type": "HDFC Bank (Term Loans)",
+    "amount_cr": 71.12,
+    "note": "Non-current portion Rs 7,111.58 lakhs as at March 31, 2026; Current maturities Rs 1,578.34 lakhs. Secured by equitable mortgage of factory land, building, plant & machinery at Perundurai, pari passu charge on current assets, guaranteed by two directors and family members. Includes mortgage of leasehold rights at Sheriguda, Telangana. Interest rates 7.29%-8.58%."
+   },
+   {
+    "lender_or_type": "HDFC Bank (Vehicle Loans)",
+    "amount_cr": 1.85,
+    "note": "Non-current portion Rs 184.93 lakhs as at March 31, 2026; Current maturities Rs 82.77 lakhs. Secured by primary charge on vehicles purchased. Repayable in 48-60 monthly instalments till 2030. Interest rates 7.35%-8.70%."
+   },
+   {
+    "lender_or_type": "State Bank of India (Project Term Loan)",
+    "amount_cr": 29.81,
+    "note": "Non-current portion Rs 2,980.57 lakhs as at March 31, 2026. Secured by first charge on immovable properties/leasehold rights, movable fixed assets, all rights under PPA, project documents, insurance contracts, receivables, cash flows, revenues. Repayable over 20 years. Interest rate 8.75% p.a."
+   },
+   {
+    "lender_or_type": "Cash Credit Facilities (Banks)",
+    "amount_cr": 202.62,
+    "note": "Secured by hypothecation of inventories and receivables, secondary charge on other PPE, personal guarantees of two directors and relatives. Outstanding Rs 20,262.02 lakhs as at March 31, 2026."
+   },
+   {
+    "lender_or_type": "0% Redeemable Non-Cumulative Preference Shares (Compound Financial Instrument)",
+    "amount_cr": 1.43,
+    "note": "Classified as compound financial instrument per Ind AS 32. 33,16,200 shares of Rs 10 each. Redeemable at par within 20 years from issue. Put option available to shareholders. Non-participating, preferential right in winding up. Terms modified in FY2022 to remove redemption premium and extend maturity to 20 years. Outstanding Rs 143.13 lakhs as at March 31, 2026."
+   },
+   {
+    "lender_or_type": "Floating rate borrowings",
+    "amount_cr": 400.3,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Total borrowings",
+    "amount_cr": 404.41,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Secured - Term loan (Non-Current)",
+    "amount_cr": 172.46,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Current maturities of Term loan",
+    "amount_cr": 29.33,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Other Loan (Current)",
+    "amount_cr": 202.62,
+    "note": "As at March 31, 2026"
+   }
   ],
   "dividend_per_share": 0.75,
   "related_party": [
@@ -1206,8 +1442,8 @@
     "amount_cr": 0.002
    },
    {
-    "party": "All Related Party Transactions",
-    "nature": "ordinary course of business and on an arm's length basis",
+    "party": "Not specified",
+    "nature": "All Related Party Transactions were in the ordinary course of business and on an arm's length basis",
     "amount_cr": null
    },
    {
@@ -1252,7 +1488,7 @@
    },
    {
     "party": "Hariom Power and Energy Private Limited",
-    "nature": "Loans to related party",
+    "nature": "Loans to Related Party",
     "amount_cr": 0.3316
    },
    {
@@ -1372,7 +1608,7 @@
    },
    {
     "party": "Ultra Pipes",
-    "nature": "Related party transaction for proposed asset acquisition arrangement; lease arrangement of 99 years",
+    "nature": "Proposed asset acquisition arrangement cancelled; replaced by long-term lease arrangement of 99 years",
     "amount_cr": 30.1438
    },
    {
@@ -1459,21 +1695,209 @@
     "party": "Ultra Pipes",
     "nature": "Enterprises owned or significantly influenced by key managerial personnel",
     "amount_cr": null
+   },
+   {
+    "party": "Rupesh Kumar Gupta",
+    "nature": "Short term employee benefits (Salaries)",
+    "amount_cr": 2.1
+   },
+   {
+    "party": "Shailesh Kumar Gupta",
+    "nature": "Short term employee benefits (Salaries)",
+    "amount_cr": 1.82
+   },
+   {
+    "party": "Soumen Bose",
+    "nature": "Short term employee benefits (Salaries)",
+    "amount_cr": 0.23
+   },
+   {
+    "party": "Parul Gupta",
+    "nature": "Short term employee benefits (Salaries)",
+    "amount_cr": 0.36
+   },
+   {
+    "party": "Isha Gupta",
+    "nature": "Short term employee benefits (Salaries)",
+    "amount_cr": 0.36
+   },
+   {
+    "party": "Rakesh Kumar Gupta",
+    "nature": "Short term employee benefits (Salaries)",
+    "amount_cr": 0.48
+   },
+   {
+    "party": "Ansh Golas",
+    "nature": "Short term employee benefits (Salaries)",
+    "amount_cr": 0.5
+   },
+   {
+    "party": "Amitabha Bhattacharya",
+    "nature": "Short term employee benefits (Salaries)",
+    "amount_cr": 0.6
+   },
+   {
+    "party": "Chirag Partani",
+    "nature": "Short term employee benefits (Salaries)",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Rekha Singh",
+    "nature": "Short term employee benefits (Salaries)",
+    "amount_cr": 0.21
+   },
+   {
+    "party": "Rupesh Kumar Gupta",
+    "nature": "Keymen insurance premium paid",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Shailesh Kumar Gupta",
+    "nature": "Keymen insurance premium paid",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Sunita Gupta",
+    "nature": "Director's sitting fees",
+    "amount_cr": 0.02
+   },
+   {
+    "party": "Pramod Kumar Kapoor",
+    "nature": "Director's sitting fees",
+    "amount_cr": 0.04
+   },
+   {
+    "party": "Rajender Reddy Gankidi",
+    "nature": "Director's sitting fees",
+    "amount_cr": 0.04
+   },
+   {
+    "party": "Sneha Sankla",
+    "nature": "Director's sitting fees",
+    "amount_cr": 0.04
+   },
+   {
+    "party": "Rupesh Kumar Gupta",
+    "nature": "Rent Paid",
+    "amount_cr": 0.89
+   },
+   {
+    "party": "Ultra Pipes",
+    "nature": "Sales of Goods",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Ultra Pipes",
+    "nature": "Purchase of Goods",
+    "amount_cr": 54.64
+   },
+   {
+    "party": "Rupesh Kumar Gupta",
+    "nature": "Money Received on Issue of Share Warrants",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Shailesh Kumar Gupta",
+    "nature": "Money Received on Issue of Share Warrants",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Rakesh Kumar Gupta",
+    "nature": "Money Received on Issue of Share Warrants",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Rupesh Kumar Gupta",
+    "nature": "Issue of Equity Shares (incl. Premium) on Conversion of Share Warrants",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Shailesh Kumar Gupta",
+    "nature": "Issue of Equity Shares (incl. Premium) on Conversion of Share Warrants",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Rakesh Kumar Gupta",
+    "nature": "Issue of Equity Shares (incl. Premium) on Conversion of Share Warrants",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Ansh Golas",
+    "nature": "Advance Recovery From Employees",
+    "amount_cr": 0.04
+   },
+   {
+    "party": "Amitabha Bhattacharya",
+    "nature": "Advance Recovery From Employees",
+    "amount_cr": 0.03
+   },
+   {
+    "party": "Rupesh Kumar Gupta",
+    "nature": "Unsecured Loans repaid",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Rupesh Kumar Gupta",
+    "nature": "Expenses payable (Rent and Remuneration Payable)",
+    "amount_cr": 0.91
+   },
+   {
+    "party": "Shailesh Kumar Gupta",
+    "nature": "Expenses payable (Rent and Remuneration Payable)",
+    "amount_cr": 0.44
+   },
+   {
+    "party": "Parul Gupta",
+    "nature": "Expenses payable (Remuneration Payable)",
+    "amount_cr": 0.09
+   },
+   {
+    "party": "Isha Gupta",
+    "nature": "Expenses payable (Remuneration Payable)",
+    "amount_cr": 0.09
+   },
+   {
+    "party": "Rakesh Kumar Gupta",
+    "nature": "Expenses payable (Remuneration Payable)",
+    "amount_cr": 0.11
+   },
+   {
+    "party": "Ultra Pipes",
+    "nature": "Expenses payable (Rent Payable)",
+    "amount_cr": 0.09
+   },
+   {
+    "party": "Ultra Pipes",
+    "nature": "Rent Deposit Payable",
+    "amount_cr": 5.21
+   },
+   {
+    "party": "Ansh Golas",
+    "nature": "Advance to Employees",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Amitabha Bhattacharya",
+    "nature": "Advance to Employees",
+    "amount_cr": 0.05
    }
   ],
   "litigation": [
-   "No significant and/or material orders passed by any Court, Tribunal or Regulatory Authority impacting going concern status or future operations",
-   "No application made under Insolvency and Bankruptcy Code, 2016",
-   "Operations at Perundurai Unit resumed following suspension of closure order and restoration of power supply by Tamil Nadu Pollution Control Board on July 13, 2026",
-   "No penalties or strictures have been imposed on the Company by the Stock Exchanges, the Securities and Exchange Board of India (SEBI) or any statutory authority on any matter relating to the capital markets during the last three financial years.",
+   "no significant and/or material orders passed by any Court, Tribunal or Regulatory Authority which may impact the going concern status or future operations",
+   "no application made under the Insolvency and Bankruptcy Code, 2016",
    "Pending litigations as on March 31, 2026 disclosed in financial statements (Refer note no. 34)",
-   "Income Tax disputes for A.Y 2009-10, 2021-22, 2024-25",
-   "GST disputes for A.Y 2019-20, 2023-24, 2024-25, 2025-26, 2026-27",
-   "Employee State Insurance dues dispute for February/March 2020",
-   "Disputed tax demands of Rs 719.07 lakhs (ITAT decided appeal in company's favour for Rs 35.05 lakhs, pending appellate order effect)",
-   "Civil Cases (nil as at March 31, 2026)",
-   "Directions dated April 01, 2026 from Tamil Nadu Pollution Control Board under Section 33A of the Water (Prevention and Control of Pollution) Act, 1974, for temporary closure of operations and disconnection of power supply at Perundurai plant",
-   "Pending litigations as on March 31, 2026 disclosed in consolidated financial statements (Refer note no. 34)"
+   "Income Tax appeal for A.Y 2009-10 at ITAT Hyderabad (demand dropped but appellate order effect pending)",
+   "Income Tax appeals for A.Y 2021-22 and A.Y 2024-25 before AO",
+   "GST appeals for A.Y 2019-20, 2023-24, 2024-25, 2025-26, 2026-27 before GST Commissioner",
+   "ESI dues dispute for February/March 2020",
+   "Disputed tax demands of Rs 719.07 lakhs (previous year Rs 703.08 lakhs) - ITAT has decided the appeal in company's favour by allowing the company's claim against the disputed demand of Rs 35.05 Lakhs included in the above amount as per its order dated October 5, 2016, pending appellate order effect as at the year end.",
+   "Civil Cases - Nil as at March 31, 2026 (previous year Rs 61.12 lakhs)",
+   "The Company received directions dated April 01, 2026 from the Tamil Nadu Pollution Control Board under Section 33A of the Water (Prevention and Control of Pollution) Act, 1974, for temporary closure of operations and disconnection of power supply at its unit located at SIPCOT Industrial Growth Centre, Perundurai, Erode District, Tamil Nadu.",
+   "Pending litigations as on March 31, 2026 disclosed in consolidated financial statements (Refer note no. 34)",
+   "Disputed tax demands of Rs 719.07 lakhs (previous year Rs 703.08 lakhs)",
+   "Civil Cases of Rs 61.12 lakhs (previous year)",
+   "Bank Guarantees of Rs 300.00 lakhs",
+   "Directions dated April 01, 2026 from Tamil Nadu Pollution Control Board under Section 33A of the Water (Prevention and Control of Pollution) Act, 1974 for temporary closure of operations and disconnection of power supply at Perundurai unit"
   ],
   "plants": [
    {
@@ -1497,183 +1921,7 @@
     "capacity": ""
    }
   ],
-  "borrowings": [
-   {
-    "lender_or_type": "Long Term Borrowings",
-    "amount_cr": null,
-    "note": "CRISIL A-/Watch Developing (previous: CRISIL A-/Stable)"
-   },
-   {
-    "lender_or_type": "Short Term Borrowings",
-    "amount_cr": null,
-    "note": "CRISIL A2+/Watch Developing (previous: CRISIL A2+)"
-   },
-   {
-    "lender_or_type": "Term loans from banks and others (Non-current)",
-    "amount_cr": 114.7574,
-    "note": ""
-   },
-   {
-    "lender_or_type": "Lease liabilities (Non-current)",
-    "amount_cr": 21.3456,
-    "note": ""
-   },
-   {
-    "lender_or_type": "Working capital loans (Current)",
-    "amount_cr": 231.9489,
-    "note": ""
-   },
-   {
-    "lender_or_type": "Lease liabilities (Current)",
-    "amount_cr": 1.2044,
-    "note": ""
-   },
-   {
-    "lender_or_type": "Canara Bank",
-    "amount_cr": null,
-    "note": "Collateral against loan (previous year)"
-   },
-   {
-    "lender_or_type": "State Bank of India",
-    "amount_cr": null,
-    "note": "Collateral against loan"
-   },
-   {
-    "lender_or_type": "HDFC Bank",
-    "amount_cr": null,
-    "note": "Collateral against loan"
-   },
-   {
-    "lender_or_type": "Maharashtra State Electricity Distribution Limited",
-    "amount_cr": null,
-    "note": "Bank guarantee"
-   },
-   {
-    "lender_or_type": "Canara Bank / State Bank of India (Term Loans)",
-    "amount_cr": 53.0785,
-    "note": "Secured by primary charge on equitable mortgage of land, building, plant & machinery (except Perundurai and Telangana assets), pari passu charge on current assets, guaranteed by two directors and family members. Loan taken over by SBI during FY2026. Repayable in 48 monthly installments from Jan 2024 to Dec 2027 at 8.75% interest."
-   },
-   {
-    "lender_or_type": "Canara Bank / State Bank of India (Term Loans)",
-    "amount_cr": 48.7819,
-    "note": "Secured by primary charge on equitable mortgage of land, building, plant & machinery (except Perundurai and Telangana assets), pari passu charge on current assets, guaranteed by two directors and family members. Loan taken over by SBI during FY2026. Repayable in 84 monthly installments at 8.95% interest."
-   },
-   {
-    "lender_or_type": "HDFC Bank (Term Loans - Perundurai)",
-    "amount_cr": 29.5827,
-    "note": "Secured by primary charge on equitable mortgage of factory land, building, plant & machinery at Perundurai, pari passu charge with SBI on current assets, guaranteed by two directors and family members. Repayable in 72 monthly installments at 7.29% interest."
-   },
-   {
-    "lender_or_type": "HDFC Bank (Term Loans - Perundurai)",
-    "amount_cr": 27.4953,
-    "note": "Secured by primary charge on equitable mortgage of factory land, building, plant & machinery at Perundurai and mortgage of leasehold rights at Telangana property, pari passu charge with SBI on current assets, guaranteed by two directors and family members. Repayable till October 2033 at 8.23% interest."
-   },
-   {
-    "lender_or_type": "HDFC Bank (Term Loans - Perundurai)",
-    "amount_cr": 29.8213,
-    "note": "Secured by primary charge on equitable mortgage of factory land, building, plant & machinery at Perundurai, pari passu charge with SBI on current assets, guaranteed by two directors and family members. Repayable till October 2033 at 8.58% interest."
-   },
-   {
-    "lender_or_type": "HDFC Bank (Vehicle Loans)",
-    "amount_cr": 2.677,
-    "note": "Secured by primary charge on vehicles purchased. Various loans repayable in 48-60 monthly installments till 2026-2030 at interest rates 7.35%-8.70%."
-   },
-   {
-    "lender_or_type": "Compound financial instruments - Preference shares",
-    "amount_cr": 1.4313,
-    "note": "0% Redeemable Non-Cumulative Preference Shares issued in FY2015-16, terms modified in FY2021-22 to remove redemption premium and extend maturity to 20 years from issue date."
-   },
-   {
-    "lender_or_type": "Cash Credit facilities (Banks)",
-    "amount_cr": 202.6202,
-    "note": "Secured by hypothecation of inventories and receivables, secondary charge on other PPE, guaranteed by personal guarantees of two directors and their relatives."
-   },
-   {
-    "lender_or_type": "Non-Current Borrowings (Secured - Term loan)",
-    "amount_cr": 113.33,
-    "note": "As at March 31, 2026"
-   },
-   {
-    "lender_or_type": "Current Borrowings (Current maturities of Term loan)",
-    "amount_cr": 29.33,
-    "note": "As at March 31, 2026"
-   },
-   {
-    "lender_or_type": "Current Borrowings (Other Loan)",
-    "amount_cr": 202.62,
-    "note": "As at March 31, 2026"
-   },
-   {
-    "lender_or_type": "Total Borrowings",
-    "amount_cr": 345.27,
-    "note": "As at March 31, 2026"
-   },
-   {
-    "lender_or_type": "Fixed rate borrowings",
-    "amount_cr": 4.11,
-    "note": "As at March 31, 2026"
-   },
-   {
-    "lender_or_type": "Floating rate borrowings",
-    "amount_cr": 342.6,
-    "note": "As at March 31, 2026"
-   },
-   {
-    "lender_or_type": "Term loans from banks and others (Long term)",
-    "amount_cr": 144.56,
-    "note": "Non-current borrowings as at March 31, 2026"
-   },
-   {
-    "lender_or_type": "Working capital loans (Short term)",
-    "amount_cr": 231.95,
-    "note": "Current borrowings as at March 31, 2026"
-   },
-   {
-    "lender_or_type": "Secured term loans",
-    "amount_cr": null,
-    "note": "All PPE and CWIP secured as primary securities against secured term loans and as collateral securities for working capital finance"
-   },
-   {
-    "lender_or_type": "Working capital finance",
-    "amount_cr": null,
-    "note": "Inventories and trade receivables secured as primary security against working capital finance and as collateral securities against PPE (except vehicle loans from other banks)"
-   },
-   {
-    "lender_or_type": "Lease liabilities",
-    "amount_cr": 27.579,
-    "note": "Current lease liability Rs 1.2044 cr, Non-current lease liability Rs 26.3746 cr as at March 31, 2026"
-   },
-   {
-    "lender_or_type": "Canara Bank / State Bank of India (Term Loans)",
-    "amount_cr": 143.13,
-    "note": "Non-current portion Rs 14,313.17 lakhs as at March 31, 2026; Current portion Rs 2,932.87 lakhs; Secured by equitable mortgage of land, building, plant & machinery; Pari passu charge on current assets; Guaranteed by two directors and family members; Interest rates 8.60%-8.95%"
-   },
-   {
-    "lender_or_type": "HDFC Bank (Term Loans)",
-    "amount_cr": 71.12,
-    "note": "Non-current portion Rs 7,111.58 lakhs as at March 31, 2026; Current portion Rs 1,578.34 lakhs; Secured by equitable mortgage of factory land, building, plant & machinery at Perundurai and leasehold rights at Telangana; Pari passu charge on current assets; Guaranteed by two directors and family members; Interest rates 7.29%-8.58%"
-   },
-   {
-    "lender_or_type": "HDFC Bank (Vehicle Loans)",
-    "amount_cr": 1.85,
-    "note": "Non-current portion Rs 184.93 lakhs as at March 31, 2026; Current portion Rs 82.77 lakhs; Secured by primary charge on vehicles; Interest rates 7.35%-8.70%"
-   },
-   {
-    "lender_or_type": "Cash Credit Facilities (Banks)",
-    "amount_cr": 202.62,
-    "note": "Secured by hypothecation of inventories and receivables; Secondary charge on other PPE; Personal guarantees of two directors and relatives; Outstanding Rs 20,262.02 lakhs as at March 31, 2026"
-   },
-   {
-    "lender_or_type": "0% Redeemable Non-Cumulative Preference Shares (Compound Financial Instrument)",
-    "amount_cr": 1.43,
-    "note": "Classified as compound financial instrument per Ind AS 32; 33,16,200 shares of Rs 10 each; Redeemable at par within 20 years from issue; Put option for shareholders; Non-participating; Preferential right on winding up; Outstanding Rs 143.13 lakhs as at March 31, 2026"
-   }
-  ],
   "contingent_liabilities": [
-   {
-    "nature": "Pending litigations as on March 31, 2026",
-    "amount_cr": null
-   },
    {
     "nature": "Income Tax demand for A.Y 2009-10 (ITAT Hyderabad)",
     "amount_cr": 0.3505
@@ -1721,8 +1969,15 @@
    {
     "nature": "Civil Cases",
     "amount_cr": 0.0
+   },
+   {
+    "nature": "Pending litigations as on March 31, 2026",
+    "amount_cr": null
+   },
+   {
+    "nature": "Title deeds of immovable property not held in name of the Company",
+    "amount_cr": null
    }
-  ],
-  "value_chain_position": "manufacturer"
+  ]
  }
 }
