@@ -1,0 +1,40 @@
+name: bse-result-events
+on:
+  schedule:
+    - cron: "50 19 * * *"
+  workflow_dispatch:
+    inputs:
+      budget_min:
+        default: "120"
+      start:
+        description: "first day (YYYY-MM-DD); days already done are skipped"
+        default: "2024-04-01"
+concurrency:
+  group: bse-result-events
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - env:
+          BUDGET_MIN: ${{ github.event.inputs.budget_min || '120' }}
+          START: ${{ github.event.inputs.start || '2024-04-01' }}
+          MAX_DAYS: "0"
+          NEWEST_FIRST: "1"
+        run: python -u scripts/bse_result_events.py
+      - name: Save
+        if: always()
+        run: |
+          git config user.name market-content-bot && git config user.email bot@users.noreply.github.com
+          git add store/result_events 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "BSE result filings list"
+          for i in 1 2 3 4; do git pull --rebase -q -X theirs --autostash origin main && git push -q origin main && break; sleep 4; done
