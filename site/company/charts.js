@@ -22,7 +22,7 @@
   function build(el, PD, P) {
     var T = PD.t, N = T.length;
     if (!document.getElementById('fgcss')) { var st = document.createElement('style'); st.id = 'fgcss'; st.textContent = css; document.head.appendChild(st); }
-    el.innerHTML = '<div class="fgr" id="fgR"></div><div class="fgr"><button class="fgb on" id="fgL">Line</button><button class="fgb" id="fgC">Candles</button><button class="fgb on" id="fgV">Volume</button><button class="fgb" id="fg50">50-day avg</button><button class="fgb" id="fg200">200-day avg</button></div><div class="fgl" id="fgG">Touch or hover the chart for daily values. Dots mark result filings.</div><div id="fgX" style="width:100%;height:340px"></div>';
+    el.innerHTML = '<div class="fgr" id="fgR"></div><div class="fgr"><button class="fgb on" id="fgL">Line</button><button class="fgb" id="fgC">Candles</button><button class="fgb on" id="fgV">Volume</button><button class="fgb" id="fg50">50-day avg</button><button class="fgb" id="fg200">200-day avg</button></div><div class="fgl" id="fgG">Touch the chart for daily values. Tap a dot to see how the price moved after that result filing.</div><div id="fgX" style="width:100%;height:340px"></div>';
     var box = el.querySelector('#fgX'), ink = cv('--ink', '#222'), mut = cv('--mut', '#777'), line = cv('--line', '#ddd'), panel = cv('--panel', '#fff'), acc = cv('--acc', '#0f6b6e'), up = cv('--up', '#2e8b57'), dn = cv('--dn', '#c0392b');
     var ch = LightweightCharts.createChart(box, { width: box.clientWidth, height: 340, layout: { background: { color: panel }, textColor: mut }, grid: { vertLines: { color: line }, horzLines: { color: line } }, rightPriceScale: { borderColor: line, scaleMargins: { top: .06, bottom: .24 } }, timeScale: { borderColor: line }, crosshair: { mode: 0 } });
     var bars = T.map(function (t, i) { return { time: t, open: PD.o[i], high: PD.h[i], low: PD.l[i], close: PD.c[i] }; });
@@ -36,7 +36,7 @@
     var idx = {}; T.forEach(function (t, i) { idx[t] = i; });
     // result filing markers: first trading day on or after the filing date
     var mk = [], seen = {};
-    (P.ev || []).forEach(function (d) { for (var i = 0; i < N; i++) { if (T[i] >= d) { if (!seen[T[i]]) { seen[T[i]] = 1; mk.push({ time: T[i], position: 'aboveBar', color: acc, shape: 'circle', size: 0.6 }); } break; } } });
+    (P.ev || []).forEach(function (d) { for (var i = 0; i < N; i++) { if (T[i] >= d) { if (!seen[T[i]]) { seen[T[i]] = 1; mk.push({ time: T[i], position: 'aboveBar', color: acc, shape: 'circle', size: 1.4 }); } break; } } });
     mk.sort(function (a, b) { return a.time < b.time ? -1 : 1; });
     var rxBy = {}; (P.rx || []).forEach(function (r) { for (var i = 0; i < N; i++) { if (T[i] >= r.d) { rxBy[T[i]] = r; break; } } });
     var main = null, style = 'L';
@@ -47,14 +47,23 @@
       main.setMarkers(mk);
     }
     mkS();
-    ch.subscribeCrosshairMove(function (p) {
-      if (!p.time) return;
-      var key = typeof p.time === 'string' ? p.time : p.time.year + '-' + String(p.time.month).padStart(2, '0') + '-' + String(p.time.day).padStart(2, '0'), i = idx[key];
-      if (i == null) return;
-      var pr = i > 0 ? PD.c[i - 1] : null, chg = pr ? (PD.c[i] / pr - 1) * 100 : null, r = rxBy[key];
+    var mkIdx = mk.map(function (m) { return idx[m.time]; });
+    function show(i, tag) {
+      var pr = i > 0 ? PD.c[i - 1] : null, chg = pr ? (PD.c[i] / pr - 1) * 100 : null, r = rxBy[T[i]];
       el.querySelector('#fgG').innerHTML = '<b>' + fd(T[i]) + '</b> &nbsp; O ' + n2(PD.o[i]) + ' &nbsp; H ' + n2(PD.h[i]) + ' &nbsp; L ' + n2(PD.l[i]) + ' &nbsp; C <b>' + n2(PD.c[i]) + '</b> &nbsp; <span class="' + cl(chg) + '">' + f1(chg) + '</span> &nbsp; Vol ' + n0(PD.v[i]) +
-        (r ? '<br>Results filed this day: <span class="' + cl(r.r1) + '">+1d ' + f1(r.r1) + '</span> &nbsp; <span class="' + cl(r.r5) + '">+5d ' + f1(r.r5) + '</span> &nbsp; <span class="' + cl(r.r20) + '">+20d ' + f1(r.r20) + '</span>' : '');
+        (r ? '<br><b>Results filed ' + fd(r.d) + '</b> (price before ' + n2(r.b) + '): <span class="' + cl(r.r1) + '">+1d ' + f1(r.r1) + '</span> &nbsp; <span class="' + cl(r.r5) + '">+5d ' + f1(r.r5) + '</span> &nbsp; <span class="' + cl(r.r20) + '">+20d ' + f1(r.r20) + '</span>' : '');
+    }
+    function keyOf(t) { return typeof t === 'string' ? t : t.year + '-' + String(t.month).padStart(2, '0') + '-' + String(t.day).padStart(2, '0'); }
+    ch.subscribeCrosshairMove(function (p) { if (!p.time) return; var i = idx[keyOf(p.time)]; if (i != null) show(i); });
+    // a finger is wider than a dot: snap a tap to the nearest result-filing dot within 18 px
+    ch.subscribeClick(function (p) {
+      if (!p.point) return;
+      var ts = ch.timeScale(), best = -1, bd = 18;
+      mkIdx.forEach(function (j) { var x = ts.timeToCoordinate(T[j]); if (x != null && Math.abs(x - p.point.x) < bd) { bd = Math.abs(x - p.point.x); best = j; } });
+      if (best >= 0) { show(best); return; }
+      if (p.time) { var i = idx[keyOf(p.time)]; if (i != null) show(i); }
     });
+    el._fg = { ch: ch, T: T, mk: mkIdx, show: show };
     var RG = [['1M', 30], ['3M', 91], ['6M', 182], ['1Y', 365], ['3Y', 1095], ['5Y', 1825], ['All', 0]], rb = el.querySelector('#fgR');
     function setR(days, btn) {
       [].forEach.call(rb.children, function (b) { b.classList.toggle('on', b === btn); });
