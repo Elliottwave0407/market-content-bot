@@ -113,6 +113,7 @@ const f1=v=>v==null?'–':(v>0?'+':'')+v.toFixed(1)+'%';
 const rxrows=(P.rx||[]).map(r=>`<tr><th scope="row">Results filed<br><small>${esc(fdate(r.d))}</small></th><td>₹${r.b.toLocaleString('en-IN')}</td>${[r.r1,r.r5,r.r20].map(v=>`<td class="${v==null?'':v>0?'up':'dn'}">${v==null?'–':f1(v)}</td>`).join('')}</tr>`).join('');
 h+=`<section><h2>The stock${P.n<400?' since listing':', weekly'}</h2><div id="pxw">${sv}</div><p class="note">Closing price on ${esc(P.ex)}, adjusted for splits and bonuses, to ${esc(fdate(P.date))}. 52-week low ₹${P.lo.toLocaleString('en-IN')}, high ₹${P.hi.toLocaleString('en-IN')}. Returns: 1 month ${f1(P.r1m)}, 3 months ${f1(P.r3m)}, 6 months ${f1(P.r6m)}, 1 year ${f1(P.r1y)}${P.mkt1y!=null?' (all stocks, 1 year '+f1(P.mkt1y)+')':''}.${(P.ev||[]).length?' Dashed lines mark result filings.':''}</p>
 ${rxrows?`<div class="scroll" style="margin-top:12px"><table><thead><tr><th></th><th>Before</th><th>+1d</th><th>+5d</th><th>+20d</th></tr></thead><tbody>${rxrows}</tbody></table></div><p class="note">Absolute moves after each result filing, with no market benchmark.</p>`:''}</section>`}
+if(P&&P.ev&&P.ev.length)h+=`<section><h2>Result reaction replay</h2><div id="rr"></div></section>`;
 // ---------- peers
 if(D.peers){const Pe=D.peers,R0=R||{rev_g:Pe.me[0],em:Pe.me[1],nm:Pe.me[2],pe:Pe.me[3]},gg=v=>v==null?'–':(v>0?'+':'')+v.toFixed(0)+'%',p=v=>v==null?'–':v.toFixed(1)+'%',x=v=>v==null?'–':v.toFixed(0)+'x';
 const rows=[`<tr class="me"><th>${esc(D.name)}</th><td>${n0(D.mcap)}</td><td>${gg(R0.rev_g)}</td><td>${p(R0.em)}</td><td>${p(R0.nm)}</td><td>${x(R0.pe)}</td></tr>`,`<tr class="md"><th>Median of ${Pe.n} in group</th><td>–</td><td>${gg(Pe.med.rev_g)}</td><td>${p(Pe.med.em)}</td><td>${p(Pe.med.nm)}</td><td>${x(Pe.med.pe)}</td></tr>`].concat(Pe.rows.map(r=>`<tr><th><a href="c.html?i=${r[0]}">${esc(r[1])}</a></th><td>${n0(r[2])}</td><td>${gg(r[3])}</td><td>${p(r[4])}</td><td>${p(r[5])}</td><td>${x(r[6])}</td></tr>`));
@@ -157,5 +158,6 @@ h+=`<section id="held"><h2>What we hold for this company</h2><div class="scroll"
 h+=`<footer><span>Sources: exchange result filings, concall transcripts, investor presentations, annual reports, exchange price files and surveillance lists. Data built ${esc(D.asof)}.</span><span>For educational purpose only. Not an investment advice.</span><span>FinGod research desk · machine-read sources; check figures against the filings.</span></footer></main>`;
 document.getElementById('app').innerHTML=h;
 if(P&&window.FGprice)FGprice.mount(document.getElementById('pxw'),id,P);
+if(P&&window.FGprice&&FGprice.replay)FGprice.replay(document.getElementById('rr'),id,D);
 }).catch(e=>{console.error(e);document.getElementById('app').innerHTML='<main><p>Company not found.</p></main>'});
 </script></body></html>

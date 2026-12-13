@@ -90,4 +90,122 @@
         .catch(function () { /* keep the static chart */ });
     }
   };
+
+  /* ---------- result reaction replay ---------- */
+  var MNs = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  function qEnd(lbl) { var m = /^([A-Za-z]{3})-(\d\d)$/.exec(lbl || ''); if (!m) return null; var mo = MNs.indexOf(m[1]); if (mo < 0) return null; var y = 2000 + +m[2]; return new Date(Date.UTC(y, mo + 1, 0)).toISOString().slice(0, 10); }
+  function daysBetween(a, b) { return (Date.parse(b) - Date.parse(a)) / 864e5; }
+  function crore(v) { return v == null ? '–' : '₹' + (Math.abs(v) >= 100 ? Math.round(v).toLocaleString('en-IN') : v.toFixed(1)) + ' Cr'; }
+  function yoy(a, b) { return (a == null || b == null || b <= 0) ? null : (a / b - 1) * 100; }
+  function quarterFor(d, rows) {
+    var best = null;
+    (rows || []).forEach(function (r) { var e = qEnd(r.q); if (e && e < d && daysBetween(e, d) <= 140 && (!best || e > best.e)) best = { r: r, e: e }; });
+    if (!best) return null;
+    var py = best.r.q.slice(0, 4) + String(+best.r.q.slice(4) - 1).padStart(2, '0'), prev = null;
+    rows.forEach(function (r) { if (r.q === py) prev = r; });
+    return { r: best.r, prev: prev };
+  }
+  var rcss = '.rrp{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 8px}.rrk{font:12.5px var(--fm);color:var(--mut);margin:4px 0;min-height:20px;font-variant-numeric:tabular-nums}.rrf{margin:10px 0 2px;font-size:14px;line-height:1.5}.rrs svg{width:100%;height:auto;display:block}';
+  function seriesFor(PD, nif, d) {
+    var T = PD.t, N = T.length, b = -1;
+    for (var i = 0; i < N; i++) { if (T[i] < d) b = i; else break; }
+    if (b < 3) return null;
+    var lo = Math.max(0, b - 10), hi = Math.min(N - 1, b + 30), pts = [];
+    function nval(date) {
+      if (!nif || !nif.t || !nif.t.length) return null;
+      var t = nif.t, l = 0, h = t.length - 1, r = -1;
+      while (l <= h) { var m = (l + h) >> 1; if (t[m] <= date) { r = m; l = m + 1; } else h = m - 1; }
+      return r < 0 || daysBetween(t[r], date) > 7 ? null : nif.c[r];
+    }
+    var nb = nval(T[b]);
+    for (var j = lo; j <= hi; j++) { var nv = nval(T[j]); pts.push({ k: j - b, date: T[j], s: PD.c[j] / PD.c[b] * 100, n: (nv != null && nb) ? nv / nb * 100 : null }); }
+    return { b: b, pts: pts, base: PD.c[b] };
+  }
+  function pctTxt(v) { return v == null ? '–' : (v > 0 ? '+' : '') + v.toFixed(1) + '%'; }
+  function replay(el, id, D) {
+    var P = D.price; if (!el || !P || !P.ev || !P.ev.length) return;
+    if (!document.getElementById('fgcss2')) { var st = document.createElement('style'); st.id = 'fgcss2'; st.textContent = rcss; document.head.appendChild(st); }
+    if (!document.getElementById('fgcss')) { var st1 = document.createElement('style'); st1.id = 'fgcss'; st1.textContent = css; document.head.appendChild(st1); }
+    var Q = D.q || [], Hf = D.half || [], rows = (Q.length >= 2 || !Hf.length) ? Q : Hf;
+    Promise.all([fetch('prices/' + id + '.json').then(function (r) { if (!r.ok) throw 0; return r.json(); }), fetch('nifty.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })]).then(function (a) {
+      var PD = a[0], nif = a[1];
+      if (!PD || !PD.t || PD.t.length < 40) return;
+      var evs = P.ev.slice().sort().reverse().filter(function (d) { return seriesFor(PD, nif, d); });
+      if (!evs.length) return;
+      // scoreboard over all listed filings
+      var sc = { n: 0, up5: 0, up20: 0, n20: 0, bt5: 0, bt20: 0, nb5: 0, nb20: 0 };
+      evs.forEach(function (d) {
+        var S = seriesFor(PD, nif, d), at = function (k) { for (var i = 0; i < S.pts.length; i++) if (S.pts[i].k === k) return S.pts[i]; return null; }, p5 = at(5), p20 = at(20);
+        sc.n++; if (p5) { if (p5.s > 100) sc.up5++; if (p5.n != null) { sc.nb5++; if (p5.s > p5.n) sc.bt5++; } }
+        if (p20) { sc.n20++; if (p20.s > 100) sc.up20++; if (p20.n != null) { sc.nb20++; if (p20.s > p20.n) sc.bt20++; } }
+      });
+      el.innerHTML = '<div class="rrp" id="rrP"></div><div class="rrs" id="rrS"></div><div class="rrk" id="rrK">Tap the chart to read a day.</div><div class="fgr"><button class="fgb" id="rrPlay">▶ Replay</button></div><div class="rrf" id="rrF"></div><p class="note" id="rrSc"></p><p class="note">Price is re-based to 100 on the last close before the result was filed; the dashed line is the Nifty 500 over the same days. Day 1 is the first close on or after the filing date. Facts only, not a forecast or advice.</p>';
+      var pills = el.querySelector('#rrP'), cur = null, timer = null;
+      function draw(d, upto) {
+        var S = seriesFor(PD, nif, d), W = 340, H = 210, x0 = 34, x1 = 330, y0 = 16, y1 = 176, pts = S.pts;
+        var vals = []; pts.forEach(function (p) { vals.push(p.s); if (p.n != null) vals.push(p.n); });
+        var mn = Math.min.apply(null, vals.concat([100])), mx = Math.max.apply(null, vals.concat([100])), pad = Math.max(1.5, (mx - mn) * 0.12); mn -= pad; mx += pad;
+        var kmin = pts[0].k, kmax = Math.max(30, pts[pts.length - 1].k);
+        function X(k) { return x0 + (k - kmin) / (kmax - kmin) * (x1 - x0); }
+        function Y(v) { return y1 - (v - mn) / (mx - mn) * (y1 - y0); }
+        var step = (mx - mn) > 40 ? 10 : (mx - mn) > 16 ? 5 : 2, g = '', v;
+        for (v = Math.ceil(mn / step) * step; v <= mx; v += step) g += '<line x1="' + x0 + '" x2="' + x1 + '" y1="' + Y(v).toFixed(1) + '" y2="' + Y(v).toFixed(1) + '" stroke="var(--line)" stroke-width="' + (v === 100 ? 1.2 : 0.6) + '"/><text x="' + (x0 - 4) + '" y="' + (Y(v) + 3).toFixed(1) + '" text-anchor="end" font-size="9" style="fill:var(--mut)">' + v + '</text>';
+        [kmin, 0, 5, 20, 30].forEach(function (k) { if (k >= kmin && k <= kmax) g += '<text x="' + X(k).toFixed(1) + '" y="' + (y1 + 14) + '" text-anchor="middle" font-size="9" style="fill:var(--mut)">' + (k > 0 ? '+' + k + 'd' : k + 'd') + '</text>'; });
+        var fx = X(0.5);
+        g += '<line x1="' + fx.toFixed(1) + '" x2="' + fx.toFixed(1) + '" y1="' + y0 + '" y2="' + y1 + '" stroke="var(--acc)" stroke-width="1.2" stroke-dasharray="4 3"/><text x="' + (fx + 3).toFixed(1) + '" y="' + (y0 + 8) + '" font-size="9" style="fill:var(--acc)">result filed</text>';
+        var vis = pts.filter(function (p) { return p.k <= upto; });
+        var ln = vis.map(function (p) { return X(p.k).toFixed(1) + ',' + Y(p.s).toFixed(1); }).join(' ');
+        var nl = vis.filter(function (p) { return p.n != null; }).map(function (p) { return X(p.k).toFixed(1) + ',' + Y(p.n).toFixed(1); }).join(' ');
+        var last = vis[vis.length - 1];
+        var svg = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Price after the result filing">' + g +
+          (nl ? '<polyline points="' + nl + '" fill="none" style="stroke:var(--mut)" stroke-width="1.4" stroke-dasharray="3 3"/>' : '') +
+          '<polyline points="' + ln + '" fill="none" style="stroke:var(--acc)" stroke-width="2.2" stroke-linejoin="round"/>' +
+          (last ? '<circle cx="' + X(last.k).toFixed(1) + '" cy="' + Y(last.s).toFixed(1) + '" r="4" style="fill:var(--acc)"/>' : '') +
+          '<text x="' + x1 + '" y="' + (H - 4) + '" text-anchor="end" font-size="9" style="fill:var(--mut)">days after the last close before filing</text></svg>';
+        el.querySelector('#rrS').innerHTML = svg;
+        if (last) el.querySelector('#rrK').innerHTML = (last.k === 0 ? 'Last close before filing ' : 'Day +' + last.k + ' (' + fd(last.date) + ')') + ': stock <b class="' + cl(last.s - 100) + '">' + pctTxt(last.s - 100) + '</b>' + (last.n != null ? ' &nbsp; Nifty 500 <b>' + pctTxt(last.n - 100) + '</b>' : '');
+        return S;
+      }
+      function facts(d, S) {
+        var q = quarterFor(d, rows), at = function (k) { for (var i = 0; i < S.pts.length; i++) if (S.pts[i].k === k) return S.pts[i]; return null; };
+        var bits = [];
+        if (q) {
+          var r = q.r, p = q.prev, ry = p ? yoy(r.revenue, p.revenue) : null, py = p ? yoy(r.pat, p.pat) : null;
+          bits.push('<b>' + r.q + ' results, filed ' + fd(d) + '.</b> Revenue ' + crore(r.revenue) + (ry != null ? ' (' + pctTxt(ry) + ' YoY)' : '') + ', profit after tax ' + crore(r.pat) + (py != null ? ' (' + pctTxt(py) + ' YoY)' : (p && p.pat != null && p.pat <= 0 ? ' (year-ago quarter was a loss or zero)' : '')) + '.');
+        } else bits.push('<b>Results filed ' + fd(d) + '.</b> The quarter could not be matched to a figure we hold.');
+        var p1 = at(1), p5 = at(5), p20 = at(20), t = [];
+        [[p1, '+1d'], [p5, '+5d'], [p20, '+20d']].forEach(function (x) { if (x[0]) t.push(x[1] + ' <span class="' + cl(x[0].s - 100) + '">' + pctTxt(x[0].s - 100) + '</span>' + (x[0].n != null ? ' (Nifty ' + pctTxt(x[0].n - 100) + ')' : '')); });
+        if (t.length) bits.push('Stock after filing: ' + t.join(' · ') + '.');
+        if (!p20) bits.push('Fewer than 20 trading days have passed since this filing.');
+        el.querySelector('#rrF').innerHTML = bits.join('<br>');
+      }
+      function stop() { if (timer) { cancelAnimationFrame(timer); timer = null; } }
+      function play(animate) {
+        stop(); var S = seriesFor(PD, nif, cur), kmin = S.pts[0].k, kmax = S.pts[S.pts.length - 1].k;
+        facts(cur, S);
+        var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!animate || reduce) { draw(cur, kmax); return; }
+        var t0 = null, dur = 3000;
+        function frame(ts) { if (t0 == null) t0 = ts; var f = Math.min(1, (ts - t0) / dur), k = Math.round(kmin + f * (kmax - kmin)); draw(cur, k); if (f < 1) timer = requestAnimationFrame(frame); else timer = null; }
+        timer = requestAnimationFrame(frame);
+      }
+      evs.forEach(function (d, i) {
+        var b = document.createElement('button'); b.className = 'fgb'; b.textContent = MNs[+d.slice(5, 7) - 1] + ' ' + d.slice(0, 4);
+        b.onclick = function () { cur = d; [].forEach.call(pills.children, function (x) { x.classList.toggle('on', x === b); }); play(true); };
+        pills.appendChild(b); if (i === 0) { b.classList.add('on'); cur = d; }
+      });
+      el.querySelector('#rrPlay').onclick = function () { play(true); };
+      el.querySelector('#rrS').addEventListener('click', function (e) {
+        var S = seriesFor(PD, nif, cur), svg = el.querySelector('#rrS svg'), r = svg.getBoundingClientRect(), vx = (e.clientX - r.left) / r.width * 340, kmin = S.pts[0].k, kmax = Math.max(30, S.pts[S.pts.length - 1].k), k = Math.round(kmin + (vx - 34) / (296) * (kmax - kmin));
+        stop(); var q = S.pts.filter(function (p) { return p.k === k; })[0]; if (!q) return;
+        draw(cur, S.pts[S.pts.length - 1].k);
+        el.querySelector('#rrK').innerHTML = (k === 0 ? 'Last close before filing' : 'Day ' + (k > 0 ? '+' : '') + k) + ' (' + fd(q.date) + '): stock <b class="' + cl(q.s - 100) + '">' + pctTxt(q.s - 100) + '</b>' + (q.n != null ? ' &nbsp; Nifty 500 <b>' + pctTxt(q.n - 100) + '</b>' : '');
+      });
+      var txt = 'Across the last ' + sc.n + ' result filings we hold: the stock was higher after 5 trading days ' + sc.up5 + ' times' + (sc.n20 ? ' and higher after 20 days ' + sc.up20 + ' of ' + sc.n20 + ' times' : '') + '.';
+      if (sc.nb20) txt += ' It did better than the Nifty 500 over the same 20 days ' + sc.bt20 + ' of ' + sc.nb20 + ' times.';
+      el.querySelector('#rrSc').textContent = txt + ' Plain counts of what happened, not a pattern to rely on.';
+      play(false);
+    }).catch(function (e) { console.error(e); });
+  }
+  window.FGprice.replay = replay;
 })();
