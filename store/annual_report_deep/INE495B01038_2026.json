@@ -6,8 +6,8 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 673041,
  "chunks": 17,
- "chunks_ok": 16,
- "reread": 0,
+ "chunks_ok": 17,
+ "reread": 1,
  "facts": {
   "business": {
    "description": "Suven Life Sciences Limited is a clinical-stage biopharmaceutical company focused on the discovery and development of novel therapies for Central Nervous System (CNS) disorders. The company has a pipeline of 13 molecules developed over two decades, with 5 in clinical stages and 2 in Phase 3 trials.",
@@ -25,17 +25,17 @@
     {
      "name": "Ropanicant (SUVN-911)",
      "share_of_revenue_pct": null,
-     "note": "\u03b14\u03b22 nAChR antagonist for Major Depressive Disorder (MDD); Successfully completed Phase 2b proof-of-concept trial; Phase 3 initiation targeted H1 2027; End-of-Phase 2 interactions planned with regulatory authorities."
+     "note": "\u03b14\u03b22 nAChR antagonist for Major Depressive Disorder (MDD); Successfully completed Phase 2b proof-of-concept trial; End-of-Phase 2 interactions planned; Phase 3 initiation targeted H1 2027."
     },
     {
      "name": "Usmarapride (SUVN-D4010)",
      "share_of_revenue_pct": null,
-     "note": "5-HT4 partial agonist for cognitive dysfunction; Phase 1 completed; Phase 2 study initiation likely Q3/Q4 2026."
+     "note": "5-HT4 receptor partial agonist for cognitive impairment in psychiatric disorders; Completed Phase 1; Phase 2 PoC study design being finalised; Study initiation likely Q3/Q4 2026."
     },
     {
      "name": "Tenaclidine (SUVN-I6107)",
      "share_of_revenue_pct": null,
-     "note": "Muscarinic M1 positive allosteric modulator (M1 PAM) for cognitive disorders and schizophrenia; Phase 1 completed; Preparing for Phase 2; Drug substance availability for Phase 2 enabling safety studies (Jul 2026); GLP toxicity studies (Q3 2026)."
+     "note": "Muscarinic M1 Positive Allosteric Modulator for cognitive disorders and schizophrenia; Completed Phase 1 (single and multiple ascending dose); Preparing for Phase 2; Drug substance availability for Phase 2 enabling safety studies Jul 2026; GLP toxicity studies Q3 2026."
     },
     {
      "name": "SUVN-I6107",
@@ -50,7 +50,12 @@
     {
      "name": "Scientific research and development",
      "share_of_revenue_pct": 100,
-     "note": "Accounting for 90% of turnover as per business activity disclosure"
+     "note": "Professional, scientific and technical activities - Scientific research and development"
+    },
+    {
+     "name": "Analytical services",
+     "share_of_revenue_pct": null,
+     "note": "Contracts may include multiple stages or milestones; revenue recognized over time based on progress of work"
     },
     {
      "name": "Contract research services",
@@ -60,22 +65,12 @@
     {
      "name": "Software development",
      "share_of_revenue_pct": null,
-     "note": "Capitalised development costs recorded as intangible assets; amortised over 6-10 years for computer software"
-    },
-    {
-     "name": "Analytical Services",
-     "share_of_revenue_pct": null,
-     "note": "Revenue recognised over time as services are performed based on progress of work under each contract"
+     "note": "Capitalised development costs recorded as intangible assets and amortised from point asset is available for use"
     },
     {
      "name": "Software products",
      "share_of_revenue_pct": null,
-     "note": "Identifiable and unique software products controlled by the Group"
-    },
-    {
-     "name": "Inventories",
-     "share_of_revenue_pct": null,
-     "note": "Raw materials, stores, work-in-progress, traded and finished goods"
+     "note": "Development costs for identifiable and unique software products controlled by the Group are recognised as intangible assets when criteria are met."
     }
    ],
    "geographies": [
@@ -84,12 +79,12 @@
      "share_pct": null
     },
     {
-     "name": "Global",
+     "name": "Global (major markets)",
      "share_pct": null
     },
     {
      "name": "National",
-     "share_pct": 30
+     "share_pct": null
     },
     {
      "name": "International",
@@ -118,8 +113,8 @@
      "capacity": "New state-of-the-art R&D facility; operations commenced during the year"
     },
     {
-     "location": "National (3 plants, 1 office across 2 states)",
-     "capacity": ""
+     "location": "National",
+     "capacity": "3 plants, 1 office"
     },
     {
      "location": "Plot No.18, Phase III, IDA Jeedimetla, Hyderabad \u2013 500 055, Telangana",
@@ -132,10 +127,6 @@
     {
      "location": "Genome Valley, Plot No 1, Survey No 101/2, Lalgadi, Malakpet (Village), Shamirpet (Mandal), Medchal Malkajgiri Dist., Telangana -500101",
      "capacity": ""
-    },
-    {
-     "location": "Genome Valley, Shamirpet, Hyderabad",
-     "capacity": "New R&D centre being developed"
     },
     {
      "location": "Plot No.18, Phase III, IDA Jeedimetla, Hyderabad, Telangana \u2013 500055",
@@ -153,14 +144,12 @@
    "value_chain_position": "manufacturer",
    "end_markets": [
     "Central Nervous System (CNS) disorders",
-    "Alzheimer's disease (agitation/aggression)",
-    "Narcolepsy (excessive daytime sleepiness, cataplexy)",
+    "Alzheimer's disease agitation/aggression",
+    "Narcolepsy with/without cataplexy",
+    "Idiopathic Hypersomnia",
     "Major Depressive Disorder (MDD)",
-    "Cognitive disorders",
+    "Cognitive impairment in psychiatric disorders",
     "Schizophrenia",
-    "Treatment-resistant depression",
-    "Gastrointestinal disorders",
-    "Pain and inflammation",
     "CNS disorders",
     "Alzheimer's disease",
     "Major depressive disorder",
@@ -169,7 +158,8 @@
     "Neuro-degenerative diseases",
     "Parkinson's disease",
     "Pain disorders",
-    "Global unmet medical needs",
+    "Gastrointestinal disorders",
+    "global unmet medical needs",
     "Pharmaceutical",
     "Life Sciences",
     "Central Nervous System (CNS)",
@@ -180,8 +170,14 @@
     "Neurodegenerative diseases",
     "pain"
    ],
+   "raw_materials": [
+    "specialised raw materials, reagents and consumables sourced globally",
+    "Raw materials and stores",
+    "Work-in-progress",
+    "Traded and finished goods"
+   ],
    "customers": [
-    "Providing services to pharmaceutical/biotech companies engaged in CNS drug development",
+    "Suven Life Sciences is primarily engaged in providing services to",
     "Pharmaceutical Companies",
     "Life Sciences Companies",
     "pharmaceutical clients"
@@ -190,21 +186,58 @@
     "NABL Accreditation",
     "Good Laboratory Practices (GLP)",
     "Good Clinical Practices (GCP)",
-    "National Guidelines on Responsible Business Conduct (NGRBC)"
-   ],
-   "raw_materials": [
-    "Raw materials",
-    "Stores"
+    "ISO/IEC 17025",
+    "NABL"
    ]
   },
   "outlook": [
    {
-    "statement": "Masupirdine Phase 3 topline data expected Q1/Q2 2027; Samelisant Phase 3 data readout expected Q2 2028; Ropanicant Phase 3 initiation targeted H1 2027; Usmarapride Phase 2 initiation likely Q3/Q4 2026; Tenaclidine Phase 2 preparation underway with GLP toxicity studies Q3 2026.",
+    "statement": "Masupirdine (SUVN-502): Anticipated last Patient In (Sep-2026); Anticipated Last Patient Last Visit (Jan-2027); Topline data (Q2-2027).",
+    "period": "2026-2027"
+   },
+   {
+    "statement": "Samelisant (SUVN-G3031): Phase 3 Study initiated April 2026; First patient in July 2026 (anticipated); Last patient in December 2027 (anticipated); Expected data readout (Q2-2028).",
     "period": "2026-2028"
    },
    {
-    "statement": "Company raised Rs 857 crore through convertible warrants (fully subscribed) convertible into equity within 18 months per SEBI regulations to fund pipeline advancement over next three years.",
-    "period": "Next 3 years"
+    "statement": "Ropanicant (SUVN-911): End-of-Phase 2 (EOP2) interactions planned with regulatory authorities; Phase 3 initiation targeted for H1-2027; Global multicenter registration program under planning.",
+    "period": "2026-2027"
+   },
+   {
+    "statement": "Usmarapride (SUVN-D4010): Phase 2 PoC study design being finalised for cognitive impairment in a psychiatric disorder; Phase 2 study initiation likely by Q3/4-2026.",
+    "period": "2026"
+   },
+   {
+    "statement": "Tenaclidine (SUVN-I6107): Drug Substance (under cGMP) availability for Phase 2 enabling safety studies (Jul-2026); GLP toxicity studies (Q3-2026); Advancing into preparation for Phase 2 clinical study.",
+    "period": "2026"
+   },
+   {
+    "statement": "SUVN-M8036: GLP toxicology studies anticipated to commence by December 2026.",
+    "period": "2026"
+   },
+   {
+    "statement": "SUVN-D1044: GLP toxicology studies anticipated to commence by December 2026.",
+    "period": "2026"
+   },
+   {
+    "statement": "P2X7 Receptor Antagonist: GLP toxicology studies anticipated to commence by March 2027.",
+    "period": "2027"
+   },
+   {
+    "statement": "Dual 5-HT2A Antagonist & Serotonin Reuptake Inhibitor: Expect to identify lead like compound by December 2026.",
+    "period": "2026"
+   },
+   {
+    "statement": "5-HT1A Agonists (SUN-N1910032): Chemistry optimisation and scale-up ongoing; Proposed toxicology studies by August 2026.",
+    "period": "2026"
+   },
+   {
+    "statement": "M1 PAM (SUVN-2206043): Identification of lead compound targeted by January 2027.",
+    "period": "2027"
+   },
+   {
+    "statement": "RBI projects real GDP growth at 6.9% for FY27; Inflation projected to rise moderately toward the 4% target band.",
+    "period": "FY27"
    },
    {
     "statement": "The long-term outlook for the CNS therapeutics industry remains highly promising, supported by rising disease prevalence, strong innovation momentum, improving scientific understanding of brain disorders and increasing investments in advanced therapeutics.",
@@ -219,8 +252,8 @@
     "period": "2025-2035"
    },
    {
-    "statement": "Regulatory momentum reinforcing innovation trajectory with USFDA CDER approving 46 novel drugs in 2025, with notable advances in neurology including expanded indications for tenecteplase in stroke, novel paediatric migraine prevention and Alzheimer's therapies.",
-    "period": "2025-2026"
+    "statement": "Regulatory momentum reinforcing innovation trajectory with FDA's commitment to high-unmet-need areas, particularly neurological conditions, carrying into early 2026.",
+    "period": "FY26 and early 2026"
    },
    {
     "statement": "The efforts in drug discovery for CNS therapies lead to clinical development of 5 molecules for Agitation and aggression, Excessive Day time sleepiness, Major depressive disorders, cognition in depression which are global unmet medical needs.",
@@ -231,11 +264,11 @@
     "period": "FY 2025-26"
    },
    {
-    "statement": "The company stay focused on clinical development of NCEs targeting various Neurodegenerative diseases under Central Nervous System disorders and keep developing protocols for continuing the studies on clinical development programs for various indications",
-    "period": "ongoing"
+    "statement": "The Company remains conscious of its environmental impact and is committed to maintaining low-emission operations while evaluating opportunities to further integrate sustainability measures in its infrastructure and future planning.",
+    "period": "future"
    },
    {
-    "statement": "The company stays focused on clinical development of NCEs targeting various Neurodegenerative diseases under Central Nervous System disorders and keeps developing protocols for continuing the studies on clinical development programs for various indications.",
+    "statement": "The company stay focused on clinical development of NCEs targeting various Neurodegenerative diseases under Central Nervous System disorders and keep developing protocols for continuing the studies on clinical development programs for various indications",
     "period": "ongoing"
    }
   ],
@@ -243,21 +276,22 @@
    {
     "item": "New R&D centre in Genome Valley near Hyderabad",
     "amount_cr": null,
-    "timeline": "Relocated and commenced operations during FY26"
+    "timeline": "Relocated and commenced operations during the year (FY26)"
    },
    {
     "item": "Expenses towards new R&D center with all requisite infrastructure and equipments (CAPEX)",
-    "amount_cr": 125,
-    "timeline": "Revised allocation based on revised estimates"
+    "amount_cr": 125.0,
+    "timeline": "Revised allocation based on revised estimates, optimisation of facility design, improved utilisation of available infrastructure, and efficiencies identified during project planning and execution"
    }
   ],
   "risks": [
-   "CNS drug development has high failure rates (binary outcomes 0 or 1)",
-   "Previous Phase 2 failure for SUVN-502 in Alzheimer's disease",
-   "Long development timelines (2+ decades) with significant capital requirements",
-   "No revenue from commercial products; widening net losses (Rs 276.34 crore in FY26 vs Rs 160.75 crore in FY25)",
-   "Dependence on clinical trial success for value creation",
-   "Global geopolitical tensions, trade policy shifts, commodity price volatility",
+   "Binary outcome risk in drug discovery (0 or 1 outcome)",
+   "High chances of failure greater than chances of success in CNS drug development",
+   "Long development timelines (decades) requiring sustained capital and patience",
+   "No earnings guidance published",
+   "Dependence on clinical trial outcomes for value creation",
+   "Global factors including trade policy shifts, geopolitical tensions, commodity price volatility",
+   "Regulatory and clinical trial execution risks",
    "High dependence on successful clinical trial outcomes and regulatory approvals",
    "Long gestation period and high costs associated with innovative drug development",
    "Limited commercialised products and revenue visibility compared to large pharmaceutical companies",
@@ -267,11 +301,11 @@
    "High clinical failure rates in CNS drug development",
    "Rapid technological changes and competitive innovation landscape",
    "Geopolitical uncertainties, supply chain disruptions and macroeconomic volatility",
-   "Absence of audit trail feature for Property, Plant and Equipment records due to relocation of lab operations and migration to upgraded record management system",
-   "Penalty levied by Stock Exchanges for prior period non-compliance under Regulation 19 of SEBI LODR (BSE granted waiver, NSE application under consideration)",
-   "Clinical trial risk: significant financial investment, inherent uncertainties in R&D, long duration of trials, trial failures, unforeseen disruptions, non-compliance, financial losses, delays in product launch, impact on brand reputation, legal liabilities, missed revenue opportunities",
-   "Drug safety risk: adverse events or medication safety issues can significantly impact the company, loss of public and healthcare professionals' trust, increased regulatory scrutiny, potential legal action or litigation, regulatory consequences including product recalls, label changes, market withdrawal",
-   "Environmental impact: challenges to mitigate environmental impact by controlling use of chemicals that are pollutant",
+   "absence of an audit trail feature for Property, Plant and Equipment records due to relocation of lab operations and ongoing migration to an upgraded record management system",
+   "penalty levied by the Stock Exchanges for prior period for non-compliance under Regulation 19 of the SEBI (LODR) Regulations",
+   "Clinical trial failures, unforeseen disruptions, or non-compliance leading to financial losses, delays in product launch, impact on brand reputation, legal liabilities, missed revenue opportunities",
+   "Drug safety risk: Occurrence of adverse events or medication safety issues can significantly impact the company, leading to loss of public and healthcare professionals' trust, increased regulatory scrutiny, potential legal action or litigation, regulatory consequences including product recalls, label changes, market withdrawal",
+   "Human capital risk: Challenges in attracting and retaining skilled workforce comprising researchers, scientists, and medical professionals",
    "business risks",
    "financial risks",
    "foreign exchange risks",
@@ -292,43 +326,47 @@
    "Inflation risk: In the pension plans, the pensions in payment are not linked to inflation, so this is a less material risk.",
    "Life expectancy: The pension obligation are to provide benefits for the life of the member, so increase in life expectancy will result in an increase in the plan's liabilities.",
    "Interest Rate: A decrease in bond yields will increase plan liabilities, although this will be partially off-set by an increase in the value of the plan's bond holdings.",
-   "Investment Risk: If actual return on plan assets as below this rate, it will create a plan deficit.",
-   "Salary Risk: Higher than expected increase in salaries increases the defined benefit obligations.",
-   "Demographic Risk: The present value of defined benefit plan liability is calculated by reference to the best estimate of the mortality of plan participants both during and after their employment. An increase in the life expectancy of the plan participants will increase the plans liability.",
+   "Investment Risk: If actual return on plan assets as below this rate, it will create a plan deficit",
+   "Salary Risk: Higher than expected increase in salaries increases the defined benefit obligations",
+   "Demographic Risk: The present value of defined benefit plan liability is calculated by reference to the best estimate of the mortality of plan participants both during and after their employment. An increase in the life expectancy of the plan participants will increase the plans liability",
    "Credit risk from cash and cash equivalents, trade receivables, financial assets measured at amortised cost",
    "Liquidity risk from borrowings and other liabilities",
    "Market risk from foreign currency exchange rates (primarily US Dollars)",
    "Market risk from interest rate risk",
    "Market risk from security prices (investments in mutual funds)",
    "potential development by third parties of new technological innovations that may compete with the Group's products",
-   "Tax regulations are subject to interpretation and uncertain tax treatment",
-   "Climate-related development impact on business such as increased cost of production as a result of measures to reduce carbon emission",
+   "Uncertain tax treatments subject to interpretation",
    "Impairment of non-financial assets",
    "Credit risk on financial assets",
-   "Interest rate risk on borrowings",
-   "Investment Risk: If actual return on plan assets as below this rate, it will create a plan deficit",
-   "Salary Risk: Higher than expected increase in salaries increases the defined benefit obligations",
-   "Demographic Risk: The present value of defined benefit plan liability is calculated by reference to the best estimate of the mortality of plan participants both during and after their employment. An increase in the life expectancy of the plan participants will increase the plans liability",
+   "Interest Rate Risk: A decrease in bond yields will increase plan liabilities",
+   "Investment Risk: If actual return on plan assets is below discount rate, it will create a plan deficit",
+   "Demographic Risk: Increase in life expectancy of plan participants will increase the plan's liability",
+   "Asset Volatility: Plan assets underperforming bond yields will create a deficit",
    "Inflation risk in pension plans (less material as pensions not linked to inflation)",
    "Life expectancy risk increasing pension liabilities",
    "Credit risk on cash equivalents, trade receivables, financial assets",
    "Liquidity risk managed via committed credit lines and rolling forecasts",
    "Foreign currency risk primarily from USD revenues/expenses",
    "Interest rate risk (no variable rate borrowings, fixed rate only)",
-   "Market risk on mutual fund investments (security prices)",
-   "Claims from disputes not acknowledged as debts - Direct taxes",
-   "Actual utilisation of funds and benefits expected from the proposed reallocation may vary based on clinical trial outcomes, regulatory approvals, development timelines, market conditions, business requirements, availability of resources and other external factors beyond the Company's control."
+   "Market risk on mutual fund investments",
+   "Actual utilisation of funds and benefits expected from the proposed reallocation may vary based on clinical trial outcomes, regulatory approvals, development timelines, market conditions, business requirements, availability of resources and other external factors beyond the Company's control",
+   "There can be no assurance that the anticipated benefits of the proposed reallocation will be realised within the expected timeframe or to the extent currently envisaged"
   ],
   "borrowings": [
    {
-    "lender_or_type": "Convertible warrants",
+    "lender_or_type": "Convertible Warrants",
     "amount_cr": 857,
-    "note": "Fully subscribed; convertible into equity within 18 months per SEBI regulations; raised for pipeline funding not survival"
+    "note": "Fully subscribed; convertible into equity within 18 months in accordance with SEBI regulations; raised for preparation for next three years' demands, not for survival"
    },
    {
     "lender_or_type": "No debt",
     "amount_cr": 0,
-    "note": "Debt-Equity Ratio 0, Interest Coverage Ratio 0 - No debt"
+    "note": "Debt-Equity Ratio 0, Interest Coverage Ratio 0 - Company has no borrowings"
+   },
+   {
+    "lender_or_type": "Government",
+    "amount_cr": null,
+    "note": "The Company has not defaulted in the repayment of loan or interest thereon to the government. There are no dues to banks or financial institutions."
    },
    {
     "lender_or_type": "Lease Liabilities",
@@ -353,7 +391,12 @@
    {
     "lender_or_type": "Loans and borrowings",
     "amount_cr": null,
-    "note": "Includes government loan at lower market rate treated as government grant"
+    "note": "Includes financial liabilities at amortised cost"
+   },
+   {
+    "lender_or_type": "Government loan at lower market rate",
+    "amount_cr": null,
+    "note": "Treated as Government grant, measured as the difference between proceeds received and the fair value of loan based on prevailing market interest rates"
    },
    {
     "lender_or_type": "Variable rate borrowings",
@@ -375,21 +418,36 @@
    "name": "M/s. KARVY & Co., Chartered Accountants (Firm Registration No. 001757S)",
    "opinion": "The Report of the Statutory Auditors does not contain any qualifications, reservation or adverse remark except one comment on audit trail.",
    "key_audit_matters": [
-    "Absence of audit trail feature for Property, Plant and Equipment records due to relocation of lab operations and ongoing migration to upgraded record management system",
+    "absence of an audit trail feature for Property, Plant and Equipment records",
+    "Investment in Subsidiary: The carrying value of investment in the subsidiary as at 31st March, 2026 is Rs 91,284.63 Lakhs. Assessment of impairment indicators and resultant provision, if any, in respect of investment in subsidiary.",
+    "Revenue Recognition: The Company earns revenue by providing analytical services to pharmaceutical clients. Revenue is recognised over time as the services are performed, based on the progress of work under each contract. Due to the number of contracts, variation in terms, and the judgment required, revenue recognition was considered a key audit matter.",
     "Revenue Recognition - The Holding Company earns revenue by providing analytical services to pharmaceutical clients. Revenue is recognised over time as the services are performed, based on the progress of work under each contract. Applying Ind AS 115 involves management judgment in identifying performance obligations, choosing how to measure progress, and deciding when to recognise revenue."
    ],
    "qualifications_or_emphasis": [
-    "Comment on audit trail for Property, Plant and Equipment records",
-    "Proper books of account have been kept except for matters stated in paragraph 143(3)(h)(vi) on reporting under Rule 11(vi) of the Companies (Audit and Auditors) Rules, 2014",
-    "The records in respect of Property, Plant and Equipment are being maintained manually, which does not have the feature of recording audit trail."
+    "comment on audit trail due to relocation of lab operations and ongoing migration to an upgraded record management system",
+    "The Company has used accounting software for maintaining its books of account for the financial year ended March 31, 2026 which has a feature of recording audit trail (edit log) facility and the same has operated throughout the year for all relevant transactions recorded in the software. However, the records in respect of Property, Plant and Equipment are maintained manually, which does not have the feature of recording audit trail. The Company has retained such records in accordance with the statutory requirements for record retention. No instance of the audit trail feature being tampered with in the accounting software used for other books of account.",
+    "The Holding Company has used accounting software for maintaining its books of account for the financial year ended March 31, 2026 which has a feature of recording audit trail (edit log) facility and the same has operated throughout the year for all relevant transactions recorded in the software. However, the records in respect of Property, Plant and Equipment are being maintained manually, which does not have the feature of recording audit trail. The Company has retained such records in accordance with the statutory requirements for record retention. We did not come across any instance of the audit trail feature being tampered with in the accounting software used for other books of accounts.",
+    "There are no qualifications or adverse remarks in the Companies (Auditors Report) Order (CARO) report of the Holding Company included in the Consolidated Financial Statements. Reporting under this clause is not applicable for the wholly owned subsidiary company (located outside India) included in the consolidated Ind AS financial statements since CARO 2020 is not applicable to it."
    ]
   },
   "governance": {
+   "director_changes": [
+    "Smt. Sudharani Jasti (DIN: 00277998) re-appointed as Whole-time Director and KMP for a further period of five years commencing from 01st November, 2025 to 31st October, 2030",
+    "Mr. Shrenik Soni resigned as Company Secretary and Compliance Officer w.e.f. end of working hours of January 30, 2026",
+    "Ms. K. Sangeetha Laxmi (M. No. A40736) appointed as Company Secretary and Compliance Officer w.e.f. 02nd February, 2026",
+    "Prof. Seyed E. Hasnain, Non-Executive Director (DIN: 02205199) retires by rotation at the ensuing AGM and offers himself for re-appointment",
+    "Mr. Shrenik Soni, Company Secretary & Compliance Officer has resigned w.e.f. 30th January, 2026",
+    "Ms. K. Sangeetha Laxmi was appointed as Company Secretary & Compliance Officer w.e.f. 2nd February, 2026",
+    "Re-appointment of Prof. Seyed E Hasnain (DIN: 02205199) as Director liable to retire by rotation",
+    "Re-appointment of Dr. Vajja Sambasiva Rao (DIN: 09233939) as Independent Director for second term of 5 years from Jan 21, 2027 to Jan 20, 2032",
+    "Approval for Dr. Madhavi Jasti to hold office/place of profit in overseas subsidiaries from Sep 1, 2026",
+    "Re-appointment of Dr. Vajja Sambasiva Rao (DIN: 09233939) as Independent Director for a second consecutive term of five years from January 21, 2027 to January 20, 2032",
+    "Dr. Vajja Sambasiva Rao proposed to be reappointed as Independent Director for second term of five consecutive years w.e.f. 21st January, 2027",
+    "Resigned from Cohance Lifesciences Limited (Formerly, Suven Pharmaceuticals Limited) w.e.f. September 29, 2023"
+   ],
+   "auditor_change": "M/s. DVM & Associates LLP appointed as Secretarial Auditors for a term of 5 years commencing from FY 2025-26 to 2029-30",
+   "promoter_holding_pct": 70.15,
    "top_shareholders": [
-    {
-     "name": "Dr. N.V.S. Ramakrishna",
-     "pct": 0.16
-    },
     {
      "name": "Promoters",
      "pct": 70.15
@@ -438,24 +496,7 @@
      "name": "Mrs. Sudha Rani Jasti",
      "pct": null
     }
-   ],
-   "director_changes": [
-    "Smt. Sudharani Jasti (DIN: 00277998) re-appointed as Whole-time Director and KMP for a further period of five years commencing from 01st November, 2025 to 31st October, 2030",
-    "Prof. Seyed E. Hasnain, Non-Executive Director (DIN: 02205199) retires by rotation at the ensuing AGM and offers himself for re-appointment",
-    "Mr. Shrenik Soni resigned as Company Secretary and Compliance Officer w.e.f. end of working hours of January 30, 2026",
-    "Ms. K. Sangeetha Laxmi (M. No. A40736) appointed as Company Secretary and Compliance Officer w.e.f. 02nd February, 2026",
-    "Mr. Shrenik Soni, Company Secretary & Compliance Officer resigned w.e.f. 30th January, 2026",
-    "Ms. K. Sangeetha Laxmi appointed as Company Secretary & Compliance Officer w.e.f. 2nd February, 2026",
-    "Re-appointment of Prof. Seyed E Hasnain (DIN: 02205199) as Director liable to retire by rotation",
-    "Re-appointment of Dr. Vajja Sambasiva Rao (DIN: 09233939) as Independent Director for second term of 5 years from Jan 21, 2027 to Jan 20, 2032",
-    "Approval for appointment of Dr. Madhavi Jasti to office/place of profit in overseas wholly owned subsidiaries from Sep 1, 2026",
-    "Re-appointment of Dr. Vajja Sambasiva Rao as Independent Director for second term of five years from January 21, 2027 to January 20, 2032",
-    "Prof. Seyed E Hasnain liable to retire by rotation at ensuing AGM and offers himself for re-appointment",
-    "Dr. Vajja Sambasiva Rao proposed to be reappointed as Independent Director for second term of five consecutive years w.e.f. 21st January, 2027",
-    "Resigned from Cohance Lifesciences Limited (Formerly, Suven Pharmaceuticals Limited) w.e.f. September 29, 2023"
-   ],
-   "auditor_change": "M/s. KARVY & Co. appointed as statutory auditors for 5 years from conclusion of 33rd AGM (2022) till conclusion of 38th AGM (2027). M/s. DVM & Associates LLP appointed as Secretarial Auditors for 5 years from FY 2025-26 to 2029-30.",
-   "promoter_holding_pct": 70.15
+   ]
   },
   "people": {
    "employees": 142,
@@ -467,6 +508,22 @@
     {
      "name": "K. Sangeetha Laxmi",
      "role": "Company Secretary"
+    },
+    {
+     "name": "Dr. Vajja Sambasiva Rao",
+     "role": "Chairperson, CSR Committee"
+    },
+    {
+     "name": "Prof. Seyed E. Hasnain",
+     "role": "Member, CSR Committee"
+    },
+    {
+     "name": "Shri Venkateswarlu Jasti",
+     "role": "Member, CSR Committee"
+    },
+    {
+     "name": "Smt. J.A.S. Padmaja",
+     "role": "Member, CSR Committee"
     },
     {
      "name": "Venkateswarlu Jasti",
@@ -505,12 +562,12 @@
      "role": "Non-Executive Director"
     },
     {
-     "name": "Ms. K Sangeetha Laxmi",
-     "role": "Company Secretary"
-    },
-    {
      "name": "Shri Venkateswarlu Jasti",
      "role": "Chairman & Managing Director"
+    },
+    {
+     "name": "Ms. K Sangeetha Laxmi",
+     "role": "Company Secretary"
     },
     {
      "name": "Shri Venkateswarlu Jasti",
@@ -620,81 +677,86 @@
   },
   "other_notable": [
    "Portfolio exceeds 3,056 global product patents for 62 inventions",
-   "Team of 142 employees including 102 research scientists",
-   "Presented at 5 major global CNS forums in the year: ASCP Annual Meeting, SLEEP 2025, AAIC Toronto, World Sleep 2025 Singapore, CTAD San Diego",
-   "R&D investment increased from Rs 172.43 crore (FY25) to Rs 291.62 crore (FY26)",
-   "Revenue remained insignificant at Rs 17.55 crore (FY25) to Rs 21.05 crore (FY26)",
-   "Net loss widened from Rs 160.75 crore (FY25) to Rs 276.34 crore (FY26)",
-   "Company publishes no earnings guidance; publishes molecule status",
-   "Research-stage assets: SUVN-M8036, SUVN-D1044, P2X7 antagonist, Dual 5-HT2A antagonist/SRI, SUVN-2206043, M1 PAM for GI, 5-HT1A agonists",
-   "Preferential issue of 6,40,02,999 warrants at Rs 134 per warrant approved May 13, 2025, allotted July 3, 2025; 25% subscription money received, balance 75% payable within 18 months",
-   "4,54,32,866 equity shares allotted upon conversion of warrants as of report date",
-   "Authorised share capital increased from Rs 30 crore to Rs 50 crore",
-   "R&D expenditure: Rs 2,797.24 lakhs (standalone), Rs 24,818.81 lakhs (consolidated) in FY26",
-   "Revenue from operations: Rs 711.47 lakhs (standalone and consolidated) in FY26",
-   "Loss for FY26: Rs 5,486.28 lakhs (standalone), Rs 27,634.41 lakhs (consolidated)",
-   "EPS: Rs (2.41) per share in FY26 vs Rs (2.16) in FY25",
-   "Current Ratio increased from 7.52 to 39.66 (427% change) due to increase in current assets",
-   "Operating Profit Margin: -774.24% in FY26 vs -708.25% in FY25",
-   "Return on Net Worth: -6.89% in FY26 vs -5.9% in FY25",
-   "Company has 8 projects in research pipeline across multiple potential indications",
-   "Suven owns all intellectual property rights for its assets in all major markets",
+   "Team of 142 employees, of whom 102 are research scientists",
+   "Presented at 5 major global CNS forums in the year: ASCP Annual Meeting, SLEEP 2025 Seattle, AAIC Toronto, World Sleep 2025 Singapore, CTAD San Diego",
+   "No earnings guidance published; publishes molecule status instead",
+   "FY26 financial highlights: Revenue Rs 17.55 crore (FY25) to Rs 21.05 crore (FY26); R&D Investment Rs 172.43 crore (FY25) to Rs 291.62 crore (FY26); Net Loss Rs 160.75 crore (FY25) to Rs 276.34 crore (FY26)",
+   "37th AGM scheduled for August 25, 2026 at 11:30 a.m. IST via VC/OAVM",
+   "E-voting: Cut-off date August 18, 2026; Start August 21, 2026 9:00 a.m. IST; End August 24, 2026 5:00 p.m. IST",
+   "Registered Office: 8-2-334, SDE Serene Chambers, 6th Floor, Road No.5, Avenue 7, Banjara Hills, Hyderabad \u2013 500 034, Telangana, India",
+   "CIN: L24110TG1989PLC009713",
+   "Preferential issue of 6,40,02,999 warrants at Rs 134/- per warrant approved May 13, 2025; 25% (Rs 33.50/warrant) received upfront, balance 75% (Rs 100.50/warrant) payable within 18 months",
+   "As of report date, 4,54,32,866 equity shares allotted upon conversion of warrants",
+   "Authorised Share Capital increased from Rs 30 Crore to Rs 50 Crore",
+   "Standalone R&D expenditure: Rs 2,797.24 Lakhs; Consolidated R&D expenditure: Rs 24,818.81 Lakhs",
+   "Standalone loss: Rs 5,486.28 Lakhs; Consolidated loss: Rs 27,634.41 Lakhs",
+   "EPS: Rs (2.41) per share (FY26) vs Rs (2.16) per share (FY25)",
+   "Current Ratio increased 427% due to increase in current assets (funds from preferential issue temporarily invested in fixed deposits)",
+   "Operating Profit Margin: -774.24% (FY26) vs -708.25% (FY25)",
+   "Return on Net Worth: -6.89% (FY26) vs -5.90% (FY25)",
+   "Company owns all intellectual property rights for its assets in all major markets",
    "Patent updates accessible at http://www.suven.com/Patentupdates.aspx",
-   "CSR Committee composed of Dr. Vajja Sambasiva Rao (Chairperson), Prof. Seyed E. Hasnain, Shri Venkateswarlu Jasti and Smt. J.A.S. Padmaja",
-   "Company continues to incur losses and has not made any CSR expenditure",
-   "No loans, guarantees or securities provided under Section 186 of Companies Act, 2013",
-   "Internal control systems reviewed by dedicated team, Auditor and Cost Auditor",
-   "NFRA Circular compliance: Company has substantially aligned governance and audit communication practices",
-   "Risk Management Committee oversees enterprise risk management framework",
-   "Succession depth and functional backups built for key positions",
-   "Efficient inventory and supply chain management for specialised raw materials, reagents and consumables sourced globally",
+   "Subsidiary accounts available at http://www.suven.com/subsidiaryaccounts.aspx",
+   "No loans, guarantees or securities given under Section 186 of Companies Act, 2013",
+   "No amount transferred to general reserve",
+   "NFRA Circular compliance: Company substantially aligned governance and audit communication practices; TCWG constituted, auditor-TCWG interactions scheduled",
    "Paid-up equity share capital increased from Rs 2180.74 Lakhs to Rs 2637.21 Lakhs as on March 31, 2026",
-   "CSR spending obligation not applicable as no profits during three immediately preceding financial years",
+   "SLSL ESOP 2020: Total options to be granted 10,00,000 of face value Rs 1/- each; 345,000 options granted during year ended March 31, 2026; Employee Compensation Expenses (Share based payment expenses) Rs 178.69 Lakhs",
+   "R&D Expenditure FY 2025-26: Standalone Total Rs 5487.36 Lakhs (Capital Rs 149.71 Lakhs, Recurring Rs 5337.65 Lakhs); Consolidated Total Rs 27508.92 Lakhs (Capital Rs 149.71 Lakhs, Recurring Rs 27359.21 Lakhs)",
+   "Foreign Exchange Earnings: Rs 427.01 Lakhs; Foreign Exchange Outgo: Rs 23,669.28 Lakhs",
    "No fixed deposits accepted during FY 2025-26",
-   "Cost Audit not applicable to the Company",
-   "Suven Life Employee Stock Option Scheme 2020 (SLSL ESOP 2020): Total options 10,00,000 of face value Rs 1/- each; 345,000 options granted during year ended March 31, 2026; Employee Compensation Expenses Rs 178.69 Lakhs",
-   "Foreign Exchange Earnings: Rs 427.01 Lakhs; Outgo: Rs 23,669.28 Lakhs",
-   "R&D Expenditure (Standalone) FY 2025-26: Capital Rs 149.71 Lakhs, Recurring Rs 5337.65 Lakhs, Total Rs 5487.36 Lakhs",
-   "R&D Expenditure (Consolidated) FY 2025-26: Capital Rs 149.71 Lakhs, Recurring Rs 27359.21 Lakhs, Total Rs 27508.92 Lakhs",
-   "Business Responsibility and Sustainability Report forms part of Annual Report as Annexure-F",
-   "Secretarial Audit Report does not contain any qualifications, reservation or adverse remark except comment on penalty levied by Stock Exchanges for prior period non-compliance under Regulation 19 of SEBI LODR",
-   "Company complied with all applicable Secretarial Standards issued by ICSI",
+   "Cost Audit not applicable",
+   "Business Responsibility and Sustainability Report forms part of Annual Report as Annexure F",
+   "Compliance with Secretarial Standards issued by ICSI",
+   "No equity shares transferred to IEPF during the year",
+   "No cases filed under Sexual Harassment of Women at Workplace Act, 2013",
+   "Compliance with Maternity Benefits Act, 1961",
    "Paid-up Capital: Rs 26,37,20,583",
-   "Stock Exchanges: BSE Limited and National Stock Exchange of India Limited",
-   "Reporting boundary: Standalone basis",
-   "Financial year: FY 2025-26",
    "Turnover: Rs 7,11,46,912",
    "Net worth: Rs 15,03,36,72,067",
-   "CSR applicable: No",
+   "CSR not applicable as per section 135 of Companies Act, 2013",
    "Number of days of accounts payable: 40 (FY 2025-26), 48 (FY 2024-25)",
    "Cost incurred on well-being measures as % of total revenue: 16.47% (FY 2025-26), 13.03% (FY 2024-25)",
-   "Sustainable sourcing: 90% of inputs sourced sustainably",
-   "No fines, penalties, or enforcement actions related to corruption or conflict of interest",
-   "Anti-corruption and anti-bribery policy implemented as part of Code of Business Conduct and Ethics",
-   "Whistle-blower mechanism, Anti-Sexual Harassment Committee, and Grievance Redressal Policy in place",
-   "Occupational health and safety management system implemented",
-   "Employee development target: 100% access to professional development opportunities by 2027 (achieved 65% in FY 2025-26)",
-   "Employee well-being target: 95% participation in health and wellness programs by 2027",
-   "Clinical trials: No adverse events reported, all trial sites monitored periodically, Data Safety Monitoring Board reviews data",
-   "Drug safety: No pharmacovigilance study conducted during the year",
-   "Human capital: Learning/training programs implemented for 65% of employees",
-   "Zero Lost Time Injury Frequency Rate (LTIFR) and zero fatalities for employees and workers in FY 2025-26 and FY 2024-25."
+   "90% of inputs sourced sustainably",
+   "100% investments in related parties",
+   "No fines/penalties/punishment/award/compounding fees/settlement amount paid in proceedings",
+   "No complaints received in relation to conflict of interest of Directors or KMPs",
+   "No disciplinary action taken against Directors/KMPs/employees/workers for bribery/corruption",
+   "Independent assessment by J. Sundharesan & Associates (limited assurance on working of policies)",
+   "Board of Directors oversee sustainability related issues, authority delegated to Chairman for BRSR report related matters",
+   "Zero Lost Time Injury Frequency Rate (LTIFR) and zero fatalities for employees and workers in FY 2025-26 and FY 2024-25.",
+   "100% of plants and offices assessed for health and safety practices and working conditions.",
+   "No complaints filed for sexual harassment, discrimination, child labour, forced labour, or wages in FY 2025-26 and FY 2024-25.",
+   "Total energy consumption from non-renewable sources: 6635.70 GJ (FY 2025-26), 5606.06 GJ (FY 2024-25).",
+   "Total water withdrawal: 2007.50 KL (FY 2025-26), 1825 KL (FY 2024-25).",
+   "Total waste generated: 11.347 MT (FY 2025-26), 11.265 MT (FY 2024-25), all disposed via incineration.",
+   "Scope 1 GHG emissions: 45.00 tCO2e (FY 2025-26), 32.09 tCO2e (FY 2024-25). Scope 2 GHG emissions: 1295.76 tCO2e (FY 2025-26), 883.51 tCO2e (FY 2024-25).",
+   "No independent external assurance for ESG data.",
+   "Member of 3 trade/industry associations: Pharmexcil, DSIR, NABL.",
+   "Directly sourced from MSMEs/small producers: 21% (FY 2025-26), 20% (FY 2024-25).",
+   "Job creation in smaller towns (wages %): Semi-Urban 46%, Urban 44%, Metropolitan 10%, Rural 0% (FY 2025-26).",
+   "Cyber security policy (ITSP) in place, accessible at https://www.suven.com/pdf/BRSR_Policies_Suven-Life.pdf"
   ],
   "subsidiaries": [
    {
     "name": "Suven Neurosciences, Inc.",
     "holding_pct": 100,
-    "business": "Clinical development of CNS drug candidates"
+    "business": "Clinical development of CNS molecules; incurred consolidated loss of Rs 27,634.41 Lakhs in FY26 mainly due to clinical development expenditure"
    },
    {
     "name": "",
     "holding_pct": null,
-    "business": "There are no Companies which become or ceased to be your Company's subsidiaries, joint ventures or associate Companies during the year."
+    "business": "There are no Companies which become or ceased to be your Company's subsidiaries, joint ventures or associate Companies"
    },
    {
     "name": "Suven Neurosciences Inc.",
     "holding_pct": 100,
     "business": "Subsidiary"
+   },
+   {
+    "name": "Wholly owned subsidiary company",
+    "holding_pct": 100,
+    "business": ""
    },
    {
     "name": "Suven Neurosciences, Inc.",
@@ -719,12 +781,12 @@
    {
     "name": "Investments in subsidiaries",
     "holding_pct": null,
-    "business": "Carried at cost less accumulated impairment losses"
+    "business": "Carried at cost less accumulated impairment losses, if any"
    },
    {
     "name": "Suven Neurosciences, Inc.",
     "holding_pct": 100,
-    "business": "Clinical development of NCEs targeting Neurodegenerative diseases under Central Nervous System disorders in USA and Singapore"
+    "business": "Clinical development of NCEs targeting Neurodegenerative diseases under Central Nervous System disorders"
    },
    {
     "name": "Suven Neurosciences, Inc.",
@@ -741,42 +803,42 @@
   "related_party": [
    {
     "party": "",
-    "nature": "There are no contracts/arrangements/transactions entered into by the company with related parties referred to in sub-section (1) of Section 188 of the Companies Act, 2013 which are not at arm's length basis. No contracts/arrangements/transactions at arm's length basis reported.",
+    "nature": "There are no contracts/arrangements/transactions entered into by the company with related parties referred to in sub-section (1) of Section 188 of the Companies Act, 2013 which are not at arm's length basis- Nil.",
     "amount_cr": null
    },
    {
     "party": "Related parties",
     "nature": "Purchases",
-    "amount_cr": 0
+    "amount_cr": null
    },
    {
     "party": "Related parties",
     "nature": "Sales",
-    "amount_cr": 0
+    "amount_cr": null
    },
    {
     "party": "Related parties",
     "nature": "Loans & advances",
-    "amount_cr": 0
+    "amount_cr": null
    },
    {
     "party": "Related parties",
     "nature": "Investments",
-    "amount_cr": 0
-   },
-   {
-    "party": "Jasti Property and Equity Holdings Private Limited",
-    "nature": "Holding company",
     "amount_cr": null
    },
    {
     "party": "Jasti Property and Equity Holdings Private Limited",
-    "nature": "Trustee Company (Immediate and Ultimate parent entity)",
+    "nature": "Holding company / Promoter",
+    "amount_cr": null
+   },
+   {
+    "party": "Jasti Property and Equity Holdings Private Limited (Trustee Company)",
+    "nature": "Immediate and Ultimate parent entity",
     "amount_cr": null
    },
    {
     "party": "Suven Neurosciences Inc.",
-    "nature": "Subsidiary",
+    "nature": "Wholly owned subsidiary",
     "amount_cr": 912.85
    },
    {
@@ -791,7 +853,7 @@
    },
    {
     "party": "Dr. Madhavi Jasti (MD, daughter of Chairman & MD and WTD)",
-    "nature": "Appointment to office/place of profit in overseas wholly owned subsidiaries for medical affairs, regulatory coordination, medical monitoring of clinical development activities",
+    "nature": "Appointment to office/place of profit in overseas wholly owned subsidiaries (USA, Singapore) for medical affairs, regulatory coordination, medical monitoring of clinical development; remuneration USD 400,000 p.a. initially, max USD 1,000,000 p.a., borne by subsidiaries in USD",
     "amount_cr": null
    },
    {
@@ -801,18 +863,32 @@
    },
    {
     "party": "Dr. Madhavi Jasti",
-    "nature": "Daughter of Promoter Directors (Mr. Venkateswarlu Jasti and Mrs. Sudha Rani Jasti); appointment to oversee Medical Affairs in Wholly Owned Subsidiaries in USA and Singapore",
-    "amount_cr": 3.35
+    "nature": "Daughter of Promoter Directors (Mr. Venkateswarlu Jasti, Chairman & MD and Mrs. Sudha Rani Jasti, Whole Time Director); holds 1000 equity shares in listed entity; appointment to oversee Medical Affairs in Wholly Owned Subsidiaries in USA and Singapore",
+    "amount_cr": 3.36
    }
   ],
   "litigation": [
-   "Company paid fines levied by Stock Exchanges under SEBI Master Circular dated November 11, 2024 in relation to Regulation 19 of SEBI LODR for a prior period. BSE granted waiver; NSE waiver request under consideration.",
+   "Company paid fines levied by the Stock Exchanges under SEBI Master Circular dated November 11, 2024 in relation to Regulation 19 of the SEBI LODR for a prior period. BSE Limited granted waiver of the fines, while the waiver request before National Stock Exchange of India Limited remains under consideration.",
    "demand notices/orders received from Income Tax Authority for which Company preferred an appeal before the appellate authority",
-   "Claims arising from disputes not acknowledged as debts - Direct taxes: Rs 616.69 lakhs",
+   "TDS dispute for AY 2018-19, AY 2019-20, AY 2020-21 pending at Commissioner (Appeals) - Rs 391.24 Lakhs",
+   "Income Tax Penalty dispute for AY 2020-21 pending at Commissioner (Appeals) - Rs 225.45 Lakhs",
+   "Direct tax disputes not acknowledged as debts amounting to Rs 616.69 lakhs",
    "The Consolidated Ind AS financial statements disclose the impact of pending litigations on the Consolidated financial position of the Group in its Consolidated Ind AS financial statements- Refer Note 28 to the Consolidated Ind AS financial statements.",
-   "Claims arising from disputes not acknowledged as debts - Direct taxes: Rs 616.69 lakhs (both years)"
+   "Direct tax disputes not acknowledged as debts: Rs 616.69 lakhs (both years)"
   ],
   "contingent_liabilities": [
+   {
+    "nature": "demand notices/orders received from Income Tax Authority for which Company preferred an appeal before the appellate authority",
+    "amount_cr": null
+   },
+   {
+    "nature": "TDS dispute",
+    "amount_cr": 3.9124
+   },
+   {
+    "nature": "Income Tax Penalty dispute",
+    "amount_cr": 2.2545
+   },
    {
     "nature": "Claims arising from disputes not acknowledged as debts - Direct taxes",
     "amount_cr": 6.17
@@ -824,6 +900,12 @@
    {
     "nature": "Claims arising from disputes not acknowledged as debts - Direct taxes",
     "amount_cr": 6.1669
+   }
+  ],
+  "orders_or_contracts": [
+   {
+    "statement": "As per the notice to shareholders dated 13th May 2025, the warrant holders have the option to convert their warrants into equity shares within 18 months from the date of allotment of the share warrants.",
+    "value_cr": null
    }
   ]
  }
