@@ -6,8 +6,8 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 986443,
  "chunks": 25,
- "chunks_ok": 24,
- "reread": 0,
+ "chunks_ok": 25,
+ "reread": 1,
  "facts": {
   "business": {
    "description": "VA Tech WABAG is one of the world's leading pure-play water technology companies dedicated exclusively to creating sustainable water ecosystems, delivering end-to-end solutions across the entire water value chain from technology development and engineering to project execution and long-term operations.",
@@ -78,9 +78,64 @@
      "note": "Converts organic waste and sludge into clean renewable energy"
     },
     {
-     "name": "Water and Wastewater Treatment Plants",
+     "name": "Water and Wastewater Treatment Plants (EPC)",
      "share_of_revenue_pct": null,
-     "note": "Includes municipal and industrial treatment, desalination, tertiary treatment reverse osmosis (TTRO), zero liquid discharge (ZLD), and sludge-to-energy solutions"
+     "note": "Includes desalination, sewage treatment, tertiary treatment reverse osmosis (TTRO), zero liquid discharge (ZLD), and water reuse projects"
+    },
+    {
+     "name": "Operations & Maintenance (O&M)",
+     "share_of_revenue_pct": null,
+     "note": "Long-term O&M contracts for water and wastewater facilities"
+    },
+    {
+     "name": "Water Treatment Plants (WTP)",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Wastewater Treatment Plants (WWTP/STP)",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Desalination Plants (SWRO/BWRO)",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Industrial Water Solutions (DM, CPU, ETP, TTP)",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Operation & Maintenance (O&M) Services",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Municipal Sewage Treatment Plant (STP)",
+     "share_of_revenue_pct": null,
+     "note": "Includes MBR, Nereda, activated sludge technologies"
+    },
+    {
+     "name": "Sea Water Reverse Osmosis (SWRO) Desalination Plant",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Industrial Water Solutions (Ultra-Pure Water for semiconductors, data centers, PV solar)",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Wastewater Treatment Plant O&M Services",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Developer / PPP Project Participation",
+     "share_of_revenue_pct": null,
+     "note": "LTOM 11 program with NWC"
     },
     {
      "name": "Desalination plants",
@@ -98,9 +153,9 @@
      "note": "Solutions for oil and gas, pharmaceuticals, food and beverage, power generation"
     },
     {
-     "name": "Water reuse and resource recovery",
+     "name": "Municipal water supply and sanitation",
      "share_of_revenue_pct": null,
-     "note": "Circular economy solutions including biogas recovery and manufactured water"
+     "note": "Includes projects under Jal Jeevan Mission, AMRUT 2.0, Namami Gange"
     },
     {
      "name": "Operations and maintenance (O&M)",
@@ -108,9 +163,14 @@
      "note": "Long-term operations under multiple business models"
     },
     {
+     "name": "Engineering and Procurement (EP) projects",
+     "share_of_revenue_pct": null,
+     "note": "Strategic shift towards higher-margin EP projects"
+    },
+    {
      "name": "EPC of Water and Waste water treatment Plants including Desalination, Reuse and recycle of waste water, industrial effluent treatment, Sewage treatment and handling of sludge for production of green power and resource recovery",
      "share_of_revenue_pct": 83,
-     "note": "PPP projects under HAM and BOOT Models"
+     "note": ""
     },
     {
      "name": "O&M of above facilities",
@@ -118,24 +178,29 @@
      "note": ""
     },
     {
-     "name": "Zero liquid discharge",
+     "name": "Zero Liquid Discharge",
      "share_of_revenue_pct": null,
-     "note": "R&D technology"
+     "note": "Specific technology for environmental and social impact improvement"
     },
     {
      "name": "Ceramic Membranes",
      "share_of_revenue_pct": null,
-     "note": "R&D technology"
+     "note": "Specific technology for environmental and social impact improvement"
     },
     {
      "name": "Compressed Bio Gas",
      "share_of_revenue_pct": null,
-     "note": "R&D technology"
+     "note": "Specific technology for environmental and social impact improvement"
     },
     {
      "name": "Ultra-Pure Water Treatment",
      "share_of_revenue_pct": null,
-     "note": "R&D technology"
+     "note": "Specific technology for environmental and social impact improvement"
+    },
+    {
+     "name": "Water and wastewater treatment infrastructure services",
+     "share_of_revenue_pct": null,
+     "note": "EPC projects, O&M sites, Desalination and Reuse technologies"
     },
     {
      "name": "Construction contracts (EPC and EP contracts for water treatment facilities)",
@@ -160,12 +225,7 @@
     {
      "name": "Construction contracts (EPC and EP)",
      "share_of_revenue_pct": null,
-     "note": "Design, supply, construction, installation and commissioning of water treatment facilities and associated infrastructure on turnkey basis"
-    },
-    {
-     "name": "Service Concession Arrangements",
-     "share_of_revenue_pct": null,
-     "note": "Construction and operation/maintenance of infrastructure for public sector entities over a specified period"
+     "note": "Design, supply, construction, installation and commissioning of water treatment facilities on turnkey basis"
     }
    ],
    "customers": [
@@ -189,22 +249,43 @@
     "Bihar Urban Infrastructure Development Corporation (BUIDCO)",
     "GAIL (India) Limited",
     "RenewSys",
-    "National Mission for Clean Ganga (NMCG)",
     "Kolkata Metropolitan Development Authority (KMDA)",
     "NMDC",
+    "Bangalore Water Supply and Sewerage Board (BWSSB)",
+    "City and Industrial Development Corporation (CIDCO)",
+    "Chennai Petroleum Corporation Limited (CPCL)",
+    "Indian Oil Corporation Limited (IOCL)",
+    "Reliance Industries Limited (RIL)",
+    "Ghaziabad Nagar Nigam (GNN)",
+    "Saudi Water Authority (SWA)",
+    "Ministry of Works, Bahrain",
+    "SEPCO III",
+    "Miahona",
+    "Technip Energies (Consultant)",
+    "Development Consultant Private Limited (DCPL)",
+    "Miahona (Al Haer Environmental Services Company)",
+    "Nama Water Services",
+    "BAPCO (Bahrain Petroleum Company)",
+    "Qatar Energy",
+    "Saudi Water Partnership Company (SWPC)",
+    "National Water Company (NWC)",
+    "Saudi Aramco",
+    "Ajman Sewage (UAE)",
+    "HEISCO (Kuwait)",
+    "ONAS (Tunisia)",
+    "SONEDE (Tunisia)",
+    "NOPWASD (Egypt)",
+    "United Water Supply Company of Georgia LLC (UWSCG)",
+    "European Investment Bank (EIB) - financier",
     "Municipal bodies",
     "Industrial clients (oil and gas, pharmaceuticals, food and beverage, power generation)",
-    "Government agencies",
-    "Multilateral funded projects",
+    "Government agencies (central and state)",
+    "Multilateral funded projects (World Bank, ADB)",
     "Municipalities seeking reliable public water infrastructure",
     "Industries like refineries, power plants requiring specialized processes and effluent treatments focused on sustainable development",
-    "municipal clients",
-    "industrial customers",
+    "Industrial clients",
     "Industrial",
-    "Municipal",
-    "Public sector entities (grantors in Service Concession Arrangements)",
-    "Customers for water treatment facility construction",
-    "Customers for operation and maintenance of water treatment facilities"
+    "Municipal"
    ],
    "geographies": [
     {
@@ -260,6 +341,74 @@
      "share_pct": null
     },
     {
+     "name": "Saudi Arabia",
+     "share_pct": null
+    },
+    {
+     "name": "Bahrain",
+     "share_pct": null
+    },
+    {
+     "name": "Qatar",
+     "share_pct": null
+    },
+    {
+     "name": "Oman",
+     "share_pct": null
+    },
+    {
+     "name": "UAE",
+     "share_pct": null
+    },
+    {
+     "name": "Kuwait",
+     "share_pct": null
+    },
+    {
+     "name": "Tunisia",
+     "share_pct": null
+    },
+    {
+     "name": "Egypt",
+     "share_pct": null
+    },
+    {
+     "name": "Georgia",
+     "share_pct": null
+    },
+    {
+     "name": "Zambia",
+     "share_pct": null
+    },
+    {
+     "name": "Senegal",
+     "share_pct": null
+    },
+    {
+     "name": "Morocco",
+     "share_pct": null
+    },
+    {
+     "name": "Angola",
+     "share_pct": null
+    },
+    {
+     "name": "Namibia",
+     "share_pct": null
+    },
+    {
+     "name": "Uzbekistan",
+     "share_pct": null
+    },
+    {
+     "name": "Azerbaijan",
+     "share_pct": null
+    },
+    {
+     "name": "CIS Region",
+     "share_pct": null
+    },
+    {
      "name": "Singapore",
      "share_pct": null
     },
@@ -276,18 +425,6 @@
      "share_pct": null
     },
     {
-     "name": "Oman",
-     "share_pct": null
-    },
-    {
-     "name": "Bahrain",
-     "share_pct": null
-    },
-    {
-     "name": "Qatar",
-     "share_pct": null
-    },
-    {
      "name": "Austria",
      "share_pct": null
     },
@@ -296,24 +433,16 @@
      "share_pct": null
     },
     {
-     "name": "Tunisia",
-     "share_pct": null
-    },
-    {
      "name": "Turkey",
      "share_pct": null
     },
     {
-     "name": "Namibia",
-     "share_pct": null
-    },
-    {
-     "name": "International (40-50% revenue)",
-     "share_pct": 45
+     "name": "International",
+     "share_pct": 40
     },
     {
      "name": "India",
-     "share_pct": 55
+     "share_pct": 60
     },
     {
      "name": "South East Asia",
@@ -324,32 +453,12 @@
      "share_pct": null
     },
     {
-     "name": "Europe (R&D centres)",
-     "share_pct": null
-    },
-    {
-     "name": "National (India)",
+     "name": "National",
      "share_pct": 57
     },
     {
      "name": "International",
      "share_pct": 43
-    },
-    {
-     "name": "Zambia",
-     "share_pct": null
-    },
-    {
-     "name": "India",
-     "share_pct": 56.9
-    },
-    {
-     "name": "Rest of the World",
-     "share_pct": 43.1
-    },
-    {
-     "name": "Overseas entities",
-     "share_pct": null
     },
     {
      "name": "Rest of the World",
@@ -374,6 +483,70 @@
      "capacity": ""
     },
     {
+     "location": "400 MLD Perur SWRO Plant, Chennai, Tamil Nadu",
+     "capacity": "400 MLD"
+    },
+    {
+     "location": "255 MLD Water Grid Melamchi WTP, Nepal",
+     "capacity": "255 MLD"
+    },
+    {
+     "location": "45 MLD Kodungaiyur TTRO Plant, Chennai, India",
+     "capacity": "45 MLD"
+    },
+    {
+     "location": "200 MLD Al Haer ISTP, Riyadh, KSA",
+     "capacity": "200 MLD"
+    },
+    {
+     "location": "UPW & ZLD Project for RenewSys, Hyderabad, India",
+     "capacity": ""
+    },
+    {
+     "location": "RODM & ZLD Water Package for Bina Petchem and Refinery Expansion Project, Madhya Pradesh, India",
+     "capacity": ""
+    },
+    {
+     "location": "Ring Main, Chennai, India",
+     "capacity": ""
+    },
+    {
+     "location": "State-of-Art Energy-Efficient Water Reuse Facilities, Bengaluru, India",
+     "capacity": ""
+    },
+    {
+     "location": "Islamia WTP, Egypt",
+     "capacity": ""
+    },
+    {
+     "location": "40 MLD GNN TTRO Plant, Ghaziabad, India",
+     "capacity": "40 MLD"
+    },
+    {
+     "location": "Chennai, India",
+     "capacity": "TTRO facilities (pilot projects)"
+    },
+    {
+     "location": "Ghaziabad, India",
+     "capacity": "TTRO Plant"
+    },
+    {
+     "location": "Kodungaiyur, India",
+     "capacity": "TTRO Plant with 18.5-year O&M contract"
+    },
+    {
+     "location": "Koyambedu, India",
+     "capacity": "TTRO Plant"
+    },
+    {
+     "location": "Madinat Salman, Bahrain",
+     "capacity": "Water reclamation plant"
+    },
+    {
+     "location": "Dundaheda, Ghaziabad, Uttar Pradesh, India",
+     "capacity": "70 MLD STP with Bio-CNG"
+    },
+    {
      "location": "Takelsa, Tunisia",
      "capacity": "WWTP"
     },
@@ -382,96 +555,116 @@
      "capacity": "WWTP"
     },
     {
-     "location": "Digha, Patna, India",
-     "capacity": "100 MLD WWTP"
+     "location": "Perur, Chennai, India",
+     "capacity": "400 MLD SWRO Desalination Plant"
     },
     {
-     "location": "Dundaheda, Ghaziabad, Uttar Pradesh, India",
-     "capacity": "70 MLD STP (Bio-CNG project)"
+     "location": "Kodungaiyur, Chennai, India",
+     "capacity": "45 MLD TTRO Plant"
     },
     {
-     "location": "Madinat Salman, Bahrain",
-     "capacity": "Water reclamation plant"
+     "location": "Pagla, Dhaka, Bangladesh",
+     "capacity": "200 MLD STP"
     },
     {
-     "location": "Yanbu Al-Bahr, KSA",
-     "capacity": "300 MLD SWA Desalination"
+     "location": "Digha & Kankarbagh, Patna, India",
+     "capacity": "150 MLD combined wastewater treatment"
     },
     {
-     "location": "Chennai, India",
-     "capacity": "Ring Main system DBO, 45 MLD TTRO Plant (RFOMT), Kodungaiyur TTRO Plant, Koyambedu TTRO Plant"
+     "location": "K&C Valley, Bengaluru, India",
+     "capacity": "150 MLD WWTP"
     },
     {
-     "location": "Bengaluru, India",
-     "capacity": "WWTP DBO"
-    },
-    {
-     "location": "Al Madina Al Shamaliya, Bahrain",
-     "capacity": "STP O&M"
-    },
-    {
-     "location": "Hyderabad, India",
-     "capacity": "UPW/ZLD/ETP for RenewSys India Pvt. Ltd."
-    },
-    {
-     "location": "Uttar Pradesh, India",
-     "capacity": "Compressed Bio-Gas Production BOT"
-    },
-    {
-     "location": "Melamchi, Nepal",
-     "capacity": "255 MLD WTP DBO"
-    },
-    {
-     "location": "Aljouf, KSA",
-     "capacity": "50 MLD SWA BWRO Plant"
-    },
-    {
-     "location": "Bina, MP, India",
-     "capacity": "Water Block Package RWTP/RODMP/ZLD for BPCL"
-    },
-    {
-     "location": "Koyambedu, Chennai",
+     "location": "Koyambedu, Chennai, India",
      "capacity": "TTRO Plant"
     },
     {
-     "location": "Ghaziabad",
+     "location": "Ghaziabad, India",
      "capacity": "40 MLD TTRO Plant"
     },
     {
-     "location": "Bengaluru",
-     "capacity": "150 MLD K&C Valley WWTP"
+     "location": "Pappankalan, New Delhi, India",
+     "capacity": "WWTP"
     },
     {
-     "location": "Perur, Chennai",
-     "capacity": "400 MLD SWRO Desalination Plant (under construction)"
+     "location": "Pata, Uttar Pradesh, India",
+     "capacity": "450 m\u00b3/hr UF-RO Effluent Recycle Plant (ZLD)"
     },
     {
-     "location": "Pagla, Dhaka",
-     "capacity": "200 MLD STP (under construction)"
+     "location": "Hyderabad, Telangana, India",
+     "capacity": "RenewSys ZLD facility (90-94% recycle with MVR)"
     },
     {
-     "location": "Digha & Kankarbagh, Patna",
-     "capacity": "150 MLD combined WWTP"
+     "location": "FabCity, Maheshwaram, Hyderabad",
+     "capacity": "2 GW Solar PV Cell Manufacturing Facility (RenewSys India Pvt. Ltd.)"
     },
     {
-     "location": "Pata, Uttar Pradesh",
-     "capacity": "450 m\u00b3/hr UF-RO Effluent Recycle Plant, ZLD facility, new WWTP (under construction)"
+     "location": "Al Haer (near Riyadh), Saudi Arabia",
+     "capacity": "200 MLD Municipal Sewage Treatment Plant (ISTP)"
     },
     {
-     "location": "Hyderabad (Telangana)",
-     "capacity": "RenewSys Effluent Recycle Plant with ZLD (under construction)"
+     "location": "Duqm, Oman",
+     "capacity": "6 MLD Sea Water Desalination Plant (SWRO)"
     },
     {
-     "location": "Global (1,500+ plants executed since 1995)",
-     "capacity": "Producing 28.8 million m3 clean water per day, Recycling >3.1 million m3 water per day, Purifying 28.9 million m3 wastewater per day"
+     "location": "Bahrain (BAPCO)",
+     "capacity": "24 MLD Wastewater Treatment Plant (MBR based)"
     },
     {
-     "location": "Koyambedu, India",
-     "capacity": "45 MLD TTRO (India's most technologically advanced reuse plant)"
+     "location": "Qatar (MIC)",
+     "capacity": "Sewerage Systems and Treatment Facilities"
     },
     {
-     "location": "WABAG House (Headquarters, Chennai)",
-     "capacity": "100% Renewable Energy procured"
+     "location": "Kutaisi, Georgia",
+     "capacity": "19,067 m3/d (Phase 1), expandable to 56,400 m3/d"
+    },
+    {
+     "location": "El Amraya, Minya Governorate, Egypt",
+     "capacity": "5/10 MLD WWTP"
+    },
+    {
+     "location": "El Badraman, Minya Governorate, Egypt",
+     "capacity": "5/10 MLD WWTP"
+    },
+    {
+     "location": "El Atyate, Egypt",
+     "capacity": "40/60 MLD WWTP"
+    },
+    {
+     "location": "El Kalabat, Asyut Governorate, Egypt",
+     "capacity": "20/40 MLD WWTP"
+    },
+    {
+     "location": "Awaga, Asyut Governorate, Egypt",
+     "capacity": "Booster Pumping Station"
+    },
+    {
+     "location": "Ben Arous, Tunisia",
+     "capacity": "Wastewater treatment project"
+    },
+    {
+     "location": "Kasseb, Taklisah, Thibar, Nefta, Tunisia",
+     "capacity": "Water and wastewater projects under '3 STEPs' contract"
+    },
+    {
+     "location": "Zambia",
+     "capacity": "Energy-neutral plant transformation (no grid power)"
+    },
+    {
+     "location": "Senegal",
+     "capacity": "Mechanical completion, trial operations"
+    },
+    {
+     "location": "Chennai (Headquarters)",
+     "capacity": ""
+    },
+    {
+     "location": "Europe (R&D centres)",
+     "capacity": ""
+    },
+    {
+     "location": "India (R&D centres)",
+     "capacity": ""
     },
     {
      "location": "National",
@@ -483,7 +676,7 @@
     },
     {
      "location": "WABAG House, Chennai",
-     "capacity": "Corporate Office, Platinum-rated Green Building by IGBC, 50 KLD STP for Zero Liquid Discharge"
+     "capacity": "50 KLD Sewage Treatment Plant"
     },
     {
      "location": "Perur",
@@ -491,11 +684,15 @@
     },
     {
      "location": "Ajmer",
-     "capacity": "Pumping stations under ESCO-based O&M services"
+     "capacity": "Pumping stations (3 nos.)"
     },
     {
      "location": "Zambia",
-     "capacity": "Two international EPC projects with 7 kW rooftop solar installations on porta cabins"
+     "capacity": "7 kW rooftop solar on porta cabins across two EPC projects"
+    },
+    {
+     "location": "Several strategic locations across India",
+     "capacity": ""
     },
     {
      "location": "Ghaziabad",
@@ -516,41 +713,43 @@
     "Solar PV",
     "Green Hydrogen",
     "Data Centres",
-    "Oil and Gas",
-    "Steel",
-    "Food and Beverage",
-    "Fertilizer",
     "water infrastructure",
     "wastewater reuse",
     "digital monitoring",
     "sustainable urban development",
-    "Municipal water and wastewater",
-    "Industrial water treatment",
-    "Water reuse / Manufactured Water",
-    "Zero Liquid Discharge (ZLD)",
-    "Sludge-to-energy / Bio-CBG",
+    "Municipal water supply and sanitation",
+    "Industrial water treatment and reuse",
+    "River rejuvenation (Namami Gange)",
     "Renewable energy manufacturing (solar PV)",
+    "Municipal water supply",
+    "Municipal wastewater treatment",
+    "Industrial water treatment (Oil, Gas, Petrochemical, Refining)",
+    "Water reuse/recycling",
+    "Municipal water & wastewater",
+    "Industrial water (semiconductors, data centers, PV solar, pharmaceuticals, energy)",
+    "Irrigation reuse",
     "municipal water",
     "industrial water",
-    "wastewater treatment",
-    "Municipal water supply and sanitation",
-    "Wastewater recycling and reuse",
-    "Zero-liquid discharge (ZLD)",
-    "Sewage treatment",
+    "agriculture",
+    "Municipal water and wastewater",
+    "Industrial water treatment",
+    "Water reuse and recycling",
+    "Zero liquid discharge (ZLD)",
     "Municipal water infrastructure",
     "Industrial water treatment (refineries, power plants)",
+    "Wastewater recycling and reuse",
+    "Sewage treatment",
     "Sludge management and resource recovery",
     "water treatment",
     "pollution control",
-    "municipal infrastructure",
-    "reuse technologies",
+    "Municipal water and wastewater treatment",
+    "Industrial water and wastewater treatment",
     "drinking water treatment",
     "waste water treatment",
     "energy from biogas",
     "sludge management",
-    "Water treatment infrastructure",
-    "Public sector water services",
-    "Recycle and reuse"
+    "wastewater treatment",
+    "public service infrastructure"
    ],
    "brands_or_certifications": [
     "ISO 9001",
@@ -558,47 +757,47 @@
     "Great Place to Work (Feb 2026-Feb 2027)",
     "Platinum Award at Arogya Healthy Workplace Awards",
     "IGBC Platinum Rating for WABAG House",
-    "CII-SR EHS Excellence Awards",
-    "Most Preferred Workplace 2026",
-    "Global Water Awards 2026",
-    "Water Digest World Water Awards 2025-26",
-    "ET NOW Champion of Global Sustainability & Circular Revolution 2025",
-    "CII-SR Climate Action Award 2026",
-    "NOCIL Award 2026-IIChE Competition Awards 2026",
-    "Smart Manufacturing & Enterprises Award 2026",
-    "Asia's Most Promising Business Leaders 2025-26",
-    "CSR Times Awards 2025",
-    "World CSR Congress 2026",
-    "SEA ESH Excellence Award 2026",
-    "Construction Academy Awards",
-    "CII-IGBC Green Buildings Excellence Award 2025",
-    "CII-IGBC Near Net Zero Energy Certification",
+    "125+ Proprietary Technologies/IP Rights",
+    "CII-IGBC Near Net Zero Energy Certification (WABAG House)",
     "CII-IGBC Platinum Green Building Certification",
     "CII-IGBC Platinum Employee Health & Wellbeing Certification",
     "AROGYA World Healthy Workplace Platinum Certification",
-    "CDP Water Security A- rating",
-    "CDP Climate Change B rating",
-    "Global Water Awards - Water Reuse Project of the Year (Ghaziabad TTRO)",
+    "CDP A- rating (Water Security), B rating (Climate Change)",
+    "Water Digest World Water Awards 2025-26",
     "Global Sustainability & Innovation Awards 2026",
     "ET Edge Global Sustainability Alliance \u2013 Transformation Series",
-    "CII-SR Sustainability Award",
-    "Most Preferred Workplace 2025 (Team Marksman, India Today, Business Standard)",
-    "AA-/Stable & A1+ Credit Rating",
+    "Global Water Awards (Water Reuse Project of the Year)",
+    "Most Preferred Workplace 2025 (Team Marksman)",
+    "CII-SR Sustainability Awards",
+    "CII-IGBC Best Performing Green Building Excellence Award 2025",
+    "CII-IGBC Best Workplace Award for Health & Wellbeing",
+    "ISO certifications (implied by QHSE references)",
+    "Sequential Batch Reactor (SBR) technology",
+    "SCADA-based automation systems",
+    "Ceramic membrane filtration technology",
+    "Hybrid Annuity Model (HAM) execution",
+    "Design-Build-Operate (DBO) model",
+    "Nereda technology",
+    "Five Star Certificate in Safety & Environment (Qatar Energy)",
+    "SWPC Developer Qualification",
+    "Saudi Aramco Registration",
+    "NWC LTOM Technical & Financial Qualification",
+    "AA-/Stable credit rating",
+    "A1+ credit rating",
     "125+ Intellectual Property Rights (IPRs)",
-    "ISO 46001 alignment (exploring)",
+    "ISO 46001 principles alignment (exploring)",
     "Great Place to Work",
     "Most Preferred Workplace",
-    "Among World's Top 3 Largest Private Water Operator & Desalination Plant Suppliers",
     "IGBC Platinum-Green Building Performance Excellence Award",
     "IGBC Net Zero in Water Award",
     "IGBC Near Net Zero in Energy Award",
     "IGBC Platinum-Health and Well-Being Award",
-    "CII SR Industrial Climate Action Competition awards",
-    "Great Place to Work Certified (Feb 2026 - Feb 2027)",
+    "CII SR Industrial Climate Action Competition awards for Water Stewardship, Energy Efficiency and Renewable Energy",
+    "Great Place to Work certified (Feb 2026 - Feb 2027)",
     "Most Preferred Workplace 2025-26",
     "Arogya Healthy Workplace Platinum Award",
-    "CII-EHS Excellence Awards 2025 (Gold and Bronze)",
-    "CDP Ratings: A- (Water Security), B (Climate Change), A (Supplier Engagement)",
+    "CII-EHS Excellence Awards 2025: Gold Award for 400 MLD Perur SWRO project, Bronze Award for 52 MLD RIL Jamnagar SWRO project",
+    "CDP ratings: A- in Water Security, B in Climate Change, A in Supplier Engagement Assessment",
     "ISO 45001:2018",
     "ISO 9001:2015",
     "ISO 14001",
@@ -609,84 +808,121 @@
     "Near Net Zero in Energy",
     "Net Zero in Water",
     "Cybersecurity Compliance Certificate (equivalent to ISO27001)",
-    "IGBC Platinum-rated Green Building",
+    "IGBC Platinum-rated Green Building (WABAG House)",
     "UN Global Compact alignment",
-    "ISO certifications implied by EHS and quality systems",
     "ISO 14001:2015"
    ],
    "raw_materials": [
+    "Ultrapure Water (UPW)",
+    "Silicon wafers",
     "Steel",
     "Speciality chemicals",
-    "Membranes",
-    "Equipments, fabricated items & specialised items for construction of water treatment facilities"
-   ],
-   "competitors_named": [
-    "Global and domestic players in water infrastructure sector"
+    "Membranes"
    ]
   },
   "outlook": [
    {
-    "statement": "The global water sector is entering a defining phase with unprecedented investment in water infrastructure; water reuse, desalination, and digital technologies are reshaping the industry; the company estimates an addressable market of US$75\u2013100 billion over the next five to seven years across core geographies.",
+    "statement": "The global water sector is entering a defining phase with unprecedented investment in water infrastructure. Water reuse, desalination, and digital technologies are reshaping the industry. The company estimates an addressable market of US$75\u2013100 billion over the next five to seven years across core geographies.",
     "period": "Next 5-7 years"
    },
    {
-    "statement": "India continues to witness significant investments in drinking water, wastewater management and river rejuvenation programmes.",
+    "statement": "India continues to witness significant investments in drinking water, wastewater management and river rejuvenation programmes. The Middle East represents one of the world's most dynamic water markets with sustained investment in desalination, wastewater treatment and water reuse. Africa offers significant opportunities as governments and multilateral institutions accelerate investments in water infrastructure.",
     "period": "Ongoing"
    },
    {
-    "statement": "The global water sector is no longer shaped by discretionary expenditure. It is being driven by structural imperatives including stricter environmental regulations, rapid industrialisation, increasing water scarcity and the rise of next-generation manufacturing industries.",
-    "period": "ongoing"
+    "statement": "Global water sector driven by structural imperatives including stricter environmental regulations, rapid industrialisation, increasing water scarcity and rise of next-generation manufacturing industries",
+    "period": "Medium to long term"
    },
    {
-    "statement": "WABAG is well-positioned to benefit from the increasing global focus on water security, sustainability and climate resilience. Backed by its asset-light strategy, technology expertise and ESG-driven solutions, the Company continues to address evolving water challenges while delivering sustainable growth and long-term stakeholder value.",
-    "period": "ongoing"
+    "statement": "Company remains focused on investing in high-growth emerging economies while scaling down exposure to European region",
+    "period": "Ongoing"
    },
    {
-    "statement": "Your Company remains focused on investing in high-growth emerging economies while scaling down its exposure to the European region, in line with our long-term strategy, with the objective of maximising capital returns.",
-    "period": "ongoing"
+    "statement": "Expects upward trajectory of Return on Equity (RoE) to sustain and continue growing",
+    "period": "Years to come"
    },
    {
-    "statement": "As the water sector evolves, we are investing in technologies, partnerships and capabilities that will define the future of water management. Through a culture of innovation and collaboration, we are developing solutions that help communities and industries secure, treat, recycle and recover one of the world's most valuable resources.",
-    "period": "ongoing"
+    "statement": "Well-positioned to benefit from increasing global focus on water security, sustainability and climate resilience",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "Long-term aspirations: Expand presence to 30+ countries, strengthen position among world's leading desalination players, establish as preferred EP and O&M partner for multilateral funding institutions, increase O&M annuity revenues to >20% of overall revenue, maintain net cash-positive position, sustain RoE above 15%",
+    "period": "Long-term"
    },
    {
     "statement": "The International Monetary Fund projects global growth of 3.1% in 2026, reflecting cautious optimism amid an environment of persistent but manageable economic challenges. India maintained its position as one of the world's fastest-growing major economies in FY 2025-26, with GDP growth estimated at 7.4%, supported by strong domestic consumption, public investment and improving private sector participation. Government-led programmes such as Jal Jeevan Mission, AMRUT 2.0 and Namami Gange continued to drive investments in water infrastructure, wastewater reuse, digital monitoring and sustainable urban development, reinforcing long-term opportunities across the water sector value chain.",
     "period": "FY 2025-26 and 2026"
    },
    {
-    "statement": "As cities and industries increasingly seek sustainable water and climate solutions, the Company remains committed to scaling circular economy practices that create new water sources, recover valuable resources, reduce emissions, and strengthen environmental resilience.",
+    "statement": "Company remains committed to scaling circular economy practices that create new water sources, recover valuable resources, reduce emissions, and strengthen environmental resilience. Integrating water, energy, and sustainability to build infrastructure that powers economies while preserving resources for future generations.",
     "period": "Future"
    },
    {
-    "statement": "The 400 MLD SWRO desalination plant at Perur will significantly strengthen Chennai's water security, taking the city's total desalination capacity to around 750 MLD, with the Company managing nearly 70% of Chennai's desalinated water supply.",
-    "period": "Project completion timeline"
+    "statement": "Expanding circularity into clean energy through Bio-CBG segment, converting biogas from sewage sludge into renewable fuel.",
+    "period": "Future"
    },
    {
-    "statement": "Commissioning of RenewSys Effluent Recycle Plant with ZLD expected to be completed by November 2026.",
-    "period": "November 2026"
+    "statement": "Advancing Manufactured Water concept by converting treated wastewater into dependable alternate water sources for industrial and municipal use.",
+    "period": "Future"
    },
    {
-    "statement": "GAIL Pata project to be completed within 24 months, followed by 6-month O&M period.",
-    "period": "24 months + 6 months O&M"
+    "statement": "Targeted Mechanical Completion by January 2027 for BWSSB WBS-III Project.",
+    "period": "January 2027"
    },
    {
-    "statement": "Global economic growth is expected to remain tepid and projected at around 3.0% in CY 2026. Accelerated non-oil infrastructure investments and regional diversification initiatives are expected to buffer the impact. Economies worldwide are expected to follow a cautious growth trajectory. Sustained long-term growth and stability will depend on deeper trade integration, timely structural reforms and investment-led expansion across emerging markets.",
-    "period": "CY 2026"
+    "statement": "CIDCO 270 MLD WTP construction phase scheduled for completion within 42 months from commencement.",
+    "period": "42 months from commencement"
    },
    {
-    "statement": "India's economy demonstrated resilience. Real GDP registered growth at 7.7%. Growth is backed by resilient domestic demand, steady service activity and expanding digital and IT investment. Consumer price inflation is estimated at 5.1%. Amid ongoing geopolitical disruptions, services exports have emerged as a key stabilising force. RBI is expected to manage liquidity proactively. India's expanding network of trade agreements continues to enhance market access for its services sector.",
-    "period": "FY 2025-26 and near term"
+    "statement": "CPCL desalinated water pipeline project slated for completion within 12 months.",
+    "period": "12 months"
    },
    {
-    "statement": "The Global Water Market is projected to reach around $524 Billion by 2033, reflecting sustained growth. The Asia-Pacific region is the fastest-growing market, supported by major infrastructure development in countries such as China and India. The industry is increasingly oriented towards sustainability, with greater emphasis on water reuse, desalination and digital water management.",
-    "period": "by 2033"
+    "statement": "IOCL Panipat DM/CPU/ETP EPC phase scheduled for completion within 12 months, followed by one-month commissioning and PGTR.",
+    "period": "12 months + 1 month"
    },
    {
-    "statement": "Strategic shift towards higher-margin Engineering and Procurement (EP) projects expected to enhance profitability, improve cash flows and reduce working capital intensity",
+    "statement": "IOCL Panipat DM Plant 2 Chain: First DM plant within 10 months, second within 12 months, followed by two-month commissioning.",
+    "period": "10-12 months + 2 months"
+   },
+   {
+    "statement": "RIL DMD DM CPU mechanical completion targeted by August 2026; NMD DM-CPU by October 2026; DMD ETP mechanical completion planned by November 2026; SSF projects supply completion by July 2026.",
+    "period": "2026"
+   },
+   {
+    "statement": "BUIDCO Patna STP project: O&M phase successfully begun for both STPs early in Q4 FY2025-26.",
+    "period": "Q4 FY2025-26"
+   },
+   {
+    "statement": "The Middle East market is experiencing a significant shift toward Public-Private Partnerships (PPP); WABAG has strategically pivoted to meet this demand and secured qualification as a Developer with SWPC.",
+    "period": "Ongoing / FY 2025-26"
+   },
+   {
+    "statement": "Growing expansion of industries such as semiconductors, data centers, photovoltaic (PV) solar, pharmaceuticals, and energy is driving increased demand for specialized high-performance water treatment solutions, particularly Ultra-Pure Water (UPW) projects.",
+    "period": "Future"
+   },
+   {
+    "statement": "WABAG is actively pursuing opportunities in key growth markets across Southeast Asia, the UAE, and KSA with focus on UPW projects.",
+    "period": "Future"
+   },
+   {
+    "statement": "Registrations in emerging markets such as Uzbekistan and Azerbaijan are expected to strengthen business development efforts across the Middle East and CIS regions.",
+    "period": "Future"
+   },
+   {
+    "statement": "Engagement with international financial institutions (ADB, EBRD, SFD, AFD, IsDB, World Bank) enhances visibility into upcoming opportunities in the CIS region.",
     "period": "Ongoing"
    },
    {
-    "statement": "Expansion through strategic partnerships under asset-light framework enables balance sheet optimisation while retaining long-term O&M and technology-driven revenue streams",
+    "statement": "Global economic growth is expected to remain tepid and projected at around 3.0% in CY 2026. India's economy demonstrated resilience with real GDP growth at 7.7%. The global water market is projected to reach around $524 Billion by 2033, reflecting sustained growth.",
+    "period": "CY 2026 / FY 2025-26"
+   },
+   {
+    "statement": "Strategic shift towards higher-margin Engineering and Procurement (EP) projects expected to enhance profitability, improve cash flows and reduce working capital intensity",
+    "period": "FY 2026-27 onwards"
+   },
+   {
+    "statement": "Expansion through strategic partnerships under an asset-light framework enables balance sheet optimisation while retaining long-term O&M and technology-driven revenue streams",
     "period": "Ongoing"
    },
    {
@@ -694,64 +930,40 @@
     "period": "Ongoing"
    },
    {
-    "statement": "Rising water scarcity and increasing industrial and municipal demand are driving growth in desalination and water treatment, creating significant opportunities",
+    "statement": "Growing global water market driven by rising water scarcity and increasing industrial and municipal demand creating significant opportunities in desalination and water treatment",
     "period": "Long-term"
-   },
-   {
-    "statement": "Target to achieve 50% Circular Water Management & Resource Efficiency by 2030 (32% achieved in 2026)",
-    "period": "2030"
    },
    {
     "statement": "Climate-driven water stress is increasing demand for treated and climate-resilient solutions such as desalination and water reuse. Deployment of energy-efficient, low-carbon technologies enhances sustainability and operational efficiency. Integration of renewable energy and circular water solutions further supports long-term value creation and market positioning.",
-    "period": "Long-term"
+    "period": "long-term"
    },
    {
     "statement": "Growing global demand for sustainable water infrastructure, wastewater recycling, desalination, industrial water reuse, Zero Liquid Discharge (ZLD), and circular water solutions presents significant business opportunities. Increasing focus by governments and industries on water security, resilience, and water-positive strategies is accelerating investments in advanced treatment technologies and integrated water management solutions, strengthening WABAG's market position and long-term growth potential.",
-    "period": "Long-term"
+    "period": "long-term"
    },
    {
     "statement": "Recovery of treated water, sludge-to-energy (biogas), and resource recovery from wastewater aligns with WABAG's technology capabilities, reducing resource dependency and enhancing lifecycle efficiency.",
-    "period": "Long-term"
+    "period": "long-term"
    },
    {
     "statement": "Timely execution capability enhances credibility in protecting project results and strengthens repeat business.",
-    "period": "Ongoing"
+    "period": "ongoing"
    },
    {
     "statement": "Innovation and digitization in water management are strategic enablers to enhance sustainability, meet evolving regulatory requirements, and drive economic value. Adoption of advanced and digital technologies (SCADA, remote monitoring, AI-based optimization) improves plant efficiency, optimizes resource utilization, and reduces environmental impact.",
-    "period": "Long-term"
+    "period": "long-term"
    },
    {
     "statement": "Continuous learning and skill development are prioritized to enhance employee engagement and productivity, while ensuring alignment with industry best practices. Investing in individual growth strengthens organizational resilience and enables adaptability in a dynamic business environment.",
-    "period": "Ongoing"
+    "period": "ongoing"
    },
    {
-    "statement": "Upholding ethics, transparency, and accountability is essential for protecting WABAG's reputation and enabling sustainable long-term value creation. Strong ethical practices enhance stakeholder trust, customer loyalty, investor confidence, and regulatory compliance.",
-    "period": "Ongoing"
-   },
-   {
-    "statement": "Intellectual property is a key enabler of WABAG's competitive advantage, with innovations protected through patents, trademarks, and proprietary know-how. Effective IP management supports differentiation, innovation-led growth, and long-term value creation.",
-    "period": "Ongoing"
-   },
-   {
-    "statement": "Business success is closely linked to community well-being, creating opportunities through active engagement and inclusive development initiatives. Strategic project siting and initiatives in education, employability, livelihood, and health contribute to local upliftment while driving mutual growth and long-term development.",
-    "period": "Ongoing"
-   },
-   {
-    "statement": "Improving energy efficiency and optimizing processes can significantly enhance cost competitiveness and operational performance. Renewable energy integration, including solar hybrid systems and biogas utilization, is leveraged to reduce dependence on conventional energy sources.",
-    "period": "Ongoing"
+    "statement": "WABAG recognizes that business success is closely linked to community well-being, creating opportunities through active engagement and inclusive development initiatives. By focusing on sustainable water management, local participation, and regular stakeholder interactions, the Company fosters community ownership and trust.",
+    "period": "ongoing"
    },
    {
     "statement": "Looking ahead, we remain committed to transparent disclosures, continuous improvement, and innovation-led sustainability. By integrating ESG into our business strategy and decision-making, we aim to address global water challenges while delivering sustainable and inclusive growth for all the stakeholders.",
     "period": "future"
-   },
-   {
-    "statement": "The Company is progressing towards 100% renewable power usage at the 400 MLD Desalination Project, Perur, reinforcing its commitment to low-carbon and sustainable project execution.",
-    "period": "FY 2026 onwards"
-   },
-   {
-    "statement": "Power optimisation studies have been initiated across multiple O&M sites to enhance energy efficiency and reduce emissions, supporting efficient resource utilisation, cost reduction, and broader decarbonisation objectives.",
-    "period": "Ongoing"
    },
    {
     "statement": "In FY27, the Investor Relations team will continue to convey key developments and update the capital market participants on the factors driving WABAG's unique moat and sustainability goals through a proactive, transparent, and accessible communication approach.",
@@ -762,69 +974,61 @@
     "period": "Future periods"
    },
    {
-    "statement": "Construction contracts are progressively executed over a period of upto 3.5 years and based on specific project schedules. Operation and maintenance contracts are expected to be executed over a period of 1 to 20 years, primarily invoiced on a monthly basis.",
-    "period": "Future periods"
-   },
-   {
     "statement": "Revenues expected to be recognised in the future relating to performance obligations that are unsatisfied or partially unsatisfied as at 31 March 2026 amount to Rs 166,234 Millions (31 March 2025: Rs 124,837 Millions).",
     "period": "Future periods"
    },
    {
-    "statement": "The GCC Region has emerged as a significant growth market for WABAG, reflecting focused and consistent leadership efforts.",
-    "period": "ongoing"
+    "statement": "Construction contracts are progressively executed over a period of upto 3.5 years and based on specific project schedules. Operation and maintenance contracts are expected to be executed over a period of 1 to 20 years, primarily invoiced on a monthly basis.",
+    "period": "Future periods"
    }
   ],
   "orders_or_contracts": [
    {
-    "statement": "Order book crossed Rs 17,200 crore during the year, providing strong multi-annual revenue visibility.",
+    "statement": "Order book crossed Rs 17,235 crore during FY 2025-26, providing strong multi-annual revenue visibility. Order intake for the year was Rs 7,471 crore. 26% backlog growth.",
     "value_cr": 17235
    },
    {
-    "statement": "Order intake for FY 2025-26 was Rs 7,471 crore.",
-    "value_cr": 7471
-   },
-   {
-    "statement": "Major orders under execution include: 400 MLD RODM & Perur SWRO Plant Block (Chennai, India) funded by JICA; ZLD Water Package for Bina Petchem and Refinery Expansion Project (Madhya Pradesh, India); 255 MLD Ring Main Water Grid Melamchi WTP (Nepal) funded by ADB; 45 MLD Kodungaiyur TTRO Plant (Chennai, India); RFBOT State-of-Art Energy-Efficient Water Reuse Facilities (Bengaluru, India) funded by World Bank; 200 MLD Al Haer ISTP (Riyadh, KSA); UPW & ZLD Project for RenewSys (Hyderabad, India).",
+    "statement": "Major orders under execution include: 400 MLD RODM & Perur SWRO Plant Block funded by JICA, Chennai, India; 255 MLD Water Grid Melamchi WTP funded by ADB, Nepal; 45 MLD Kodungaiyur TTRO Plant RFBOT, Chennai, India; 200 MLD Al Haer ISTP, Riyadh, KSA; UPW & ZLD Project for RenewSys, Hyderabad, India; RODM & ZLD Water Package for Bina Petchem and Refinery Expansion Project, Madhya Pradesh, India; Ring Main, Chennai, India; State-of-Art Energy-Efficient Water Reuse Facilities, Bengaluru, India.",
     "value_cr": null
    },
    {
-    "statement": "300 MLD SWA, Yanbu Al-Bahr, KSA \u2013 Desalination EPC Mega",
+    "statement": "300 MLD SWA, Yanbu Al-Bahr, KSA \u2013 Desalination EPC",
     "value_cr": null
    },
    {
-    "statement": "CMWSSB- Chennai Ring Main system DBO Mega",
+    "statement": "CMWSSB- Chennai Ring Main system DBO",
     "value_cr": null
    },
    {
-    "statement": "CMWSSB- 45 MLD TTRO Plant in Chennai (RFOMT) PPP Mega",
+    "statement": "CMWSSB- 45 MLD TTRO Plant in Chennai (RFOMT) PPP",
     "value_cr": null
    },
    {
-    "statement": "BWSSB, Bengaluru \u2013 WWTP DBO Large",
+    "statement": "BWSSB, Bengaluru \u2013 WWTP DBO",
     "value_cr": null
    },
    {
-    "statement": "Al Madina Al Shamaliya (AMAS), Bahrain - STP O&M Medium",
+    "statement": "Al Madina Al Shamaliya (AMAS), Bahrain - STP O&M",
     "value_cr": null
    },
    {
-    "statement": "RenewSys India Pvt. Ltd., Hyderabad \u2013 UPW/ZLD/ETP EP Small",
+    "statement": "RenewSys India Pvt. Ltd., Hyderabad \u2013 UPW/ZLD/ETP EP",
     "value_cr": null
    },
    {
-    "statement": "Compressed Bio-Gas Production, Uttar Pradesh BOT Small",
+    "statement": "Compressed Bio-Gas Production, Uttar Pradesh BOT",
     "value_cr": null
    },
    {
-    "statement": "255 MLD, Melamchi Water Supply Development Board, Nepal - WTP DBO Large",
+    "statement": "255 MLD, Melamchi Water Supply Development Board, Nepal - WTP DBO",
     "value_cr": null
    },
    {
-    "statement": "50 MLD SWA, Aljouf, KSA - BWRO Plant EPC Large",
+    "statement": "50 MLD SWA, Aljouf, KSA - BWRO Plant EPC",
     "value_cr": null
    },
    {
-    "statement": "Water Block Package from BPCL, Bina, MP \u2013 RWTP/RODMP/ZLD EPC Large",
+    "statement": "Water Block Package from BPCL, Bina, MP \u2013 RWTP/RODMP/ZLD EPC",
     "value_cr": null
    },
    {
@@ -832,23 +1036,111 @@
     "value_cr": null
    },
    {
-    "statement": "Letter of Award dated March 11, 2026 from CMWSSB for 45 MLD TTRO Plant at Kodungaiyur, Chennai on RFOMT basis for 20 years",
-    "value_cr": null
-   },
-   {
-    "statement": "400 MLD Desalination Project worth INR 4,400 Crores for CMWSSB at Perur, Chennai (largest order in Company's history) with METITO Overseas Limited",
+    "statement": "400 MLD SWRO Desalination Plant at Perur, Chennai for CMWSSB (jointly with METITO Overseas Limited)",
     "value_cr": 4400
    },
    {
-    "statement": "200 MLD STP at Pagla, Dhaka for DWASA (jointly funded by World Bank, AIIB, Government of Bangladesh)",
+    "statement": "45 MLD TTRO Plant at Kodungaiyur, Chennai for CMWSSB (RFOMT basis, 20 years) - Letter of Award received March 11, 2026",
     "value_cr": null
    },
    {
-    "statement": "Turnkey EPC contract from RenewSys for Effluent Recycle Plant with ZLD in Hyderabad (awarded August 2025)",
+    "statement": "200 MLD STP at Pagla for Dhaka Water Supply and Sewerage Authority (jointly funded by World Bank, AIIB, Government of Bangladesh)",
     "value_cr": null
    },
    {
-    "statement": "Prestigious contract from GAIL (India) Limited for 450 m\u00b3/hr UF-RO Effluent Recycle Plant, ZLD facility with evaporator, new WWTP, and upgrades at Pata, Uttar Pradesh",
+    "statement": "Digha & Kankarbagh Wastewater Infrastructure Project, Patna (150 MLD combined) for BUIDCO under Namami Gange",
+    "value_cr": null
+   },
+   {
+    "statement": "RenewSys ZLD facility with MVR technology (90-94% recycle) in Hyderabad, Telangana",
+    "value_cr": null
+   },
+   {
+    "statement": "GAIL (India) Limited - 450 m\u00b3/hr UF-RO Effluent Recycle Plant, ZLD facility with evaporator, new WWTP, and upgrades at Pata, Uttar Pradesh",
+    "value_cr": null
+   },
+   {
+    "statement": "Bio-CNG project in partnership with Peak Sustainability Ventures at 70 MLD Dundaheda STP, Ghaziabad",
+    "value_cr": null
+   },
+   {
+    "statement": "CIDCO 270 MLD WTP project at Jite, Raigad (DBO model, 15-year O&M)",
+    "value_cr": null
+   },
+   {
+    "statement": "CPCL desalinated water pipeline project connecting Manali Refinery to Kattupalli desalination plant",
+    "value_cr": null
+   },
+   {
+    "statement": "IOCL Panipat EPCC Package for DM Plant, CPU, and ETP for PBR Plant Project",
+    "value_cr": null
+   },
+   {
+    "statement": "IOCL Panipat repeat order for EPC Package for DM Plant 2 Chains, Degasser, RO Feed Tank & MB Vessel, Conversion of DMF Tank",
+    "value_cr": null
+   },
+   {
+    "statement": "RIL repeat orders for advanced Water Treatment Systems at Dahej and Nagothane (DM-CPU, ETP, TTP, ETP augmentation)",
+    "value_cr": null
+   },
+   {
+    "statement": "BUIDCO Patna 150 MLD STP & 453 km sewerage network under Namami Gange (HAM model)",
+    "value_cr": null
+   },
+   {
+    "statement": "Ghaziabad Nagar Nigam 40 MLD TTP under HAM (DBO, 15-year O&M) via SPV Ghaziabad Water Solutions Private Limited",
+    "value_cr": null
+   },
+   {
+    "statement": "Saudi Water Authority (SWA) repeat order for EPC of 50 MLD BWRO plant at Al Jouf",
+    "value_cr": null
+   },
+   {
+    "statement": "Saudi Water Authority (SWA) Yanbu 300 MLD SWRO project (L1 bidder in all three tender calls)",
+    "value_cr": null
+   },
+   {
+    "statement": "Ministry of Works, Bahrain repeat order for 5-year O&M of 40 MLD Madinat Salman STP and long sea outfall",
+    "value_cr": null
+   },
+   {
+    "statement": "SEPCO III work order for engineering and procurement for 20 MLD Industrial Wastewater Treatment Plant at Ras Tanura Refinery Complex, Saudi Arabia",
+    "value_cr": null
+   },
+   {
+    "statement": "Work order from Miahona (Al Haer Environmental Services Company) for EPC of 200 MLD Municipal Sewage Treatment Plant (ISTP) at Al Haer, Saudi Arabia using Nereda technology; 30-month schedule; 75% physical progress in 16 months; commissioning expected early 2027.",
+    "value_cr": null
+   },
+   {
+    "statement": "5-year O&M contract from Nama Water Services for 6 MLD SWRO Desalination Plant at Duqm, Oman; operated via WABAG Muscat LLC; payments received within 30 days of invoicing.",
+    "value_cr": null
+   },
+   {
+    "statement": "Work order from BAPCO (Bahrain Petroleum Company) for O&M of 24 MLD MBR-based Wastewater Treatment Plant; 84-month (7-year) period; managed by WABAG Belhasa JV WLL; breakthrough order in Middle East.",
+    "value_cr": null
+   },
+   {
+    "statement": "EPC contract from United Water Supply Company of Georgia LLC (UWSCG) for Design & Build of Kutaisi Municipal WWTP (19,067 m3/d Phase 1, expandable to 56,400 m3/d); financed by EIB; consortium leader WABAG Austria; 36-month execution + 12-month O&M supervision; start-up 2029.",
+    "value_cr": null
+   },
+   {
+    "statement": "New orders from NOPWASD (Egypt) for small/middle municipal WWTPs: El Amraya (5/10 MLD), El Badraman (5/10 MLD), El Atyate (40/60 MLD), El Kalabat (20/40 MLD), and Awaga Booster Pumping Station.",
+    "value_cr": null
+   },
+   {
+    "statement": "Repeat award from ONAS for Ben Arous wastewater treatment project in Tunisia.",
+    "value_cr": null
+   },
+   {
+    "statement": "Additional orders in Zambia to transform plant into energy-neutral facility operating without grid power.",
+    "value_cr": null
+   },
+   {
+    "statement": "Ajman Sewage Bio Refinery Plant awarded in UAE as Lead Partner after nearly eight years of effort.",
+    "value_cr": null
+   },
+   {
+    "statement": "Entry into Kuwait market via Doha 60 MIGD SWRO opportunity with local partner HEISCO.",
     "value_cr": null
    },
    {
@@ -860,19 +1152,19 @@
     "value_cr": 6451.18
    },
    {
-    "statement": "Project to rehabilitate sewerage system in Singtam Town, Sikkim approved at cost of \u20b939.03 crore including 3 MLD sewage treatment capacity",
+    "statement": "Project to rehabilitate sewerage system in Singtam Town, Sikkim approved at a cost of \u20b939.03 crore including creation of 3 MLD sewage treatment capacity",
     "value_cr": 39.03
    },
    {
-    "statement": "Fresh orders / Change in orders received, net during FY2026",
+    "statement": "Fresh orders / Change in orders received, net of Rs 64,465 million during FY2026",
     "value_cr": 6446.5
    },
    {
-    "statement": "Order backlog as at 31 March 2026",
+    "statement": "Order backlog (closing contract price of orders) of Rs 147,618 million as at 31 March 2026",
     "value_cr": 14761.8
    },
    {
-    "statement": "Total orders received during the year 2025-26: Rs 74,708 Millions (2024-25: Rs 56,918 Millions). Closing contract price of orders as at 31 March 2026: Rs 166,234 Millions (31 March 2025: Rs 124,837 Millions). Excludes framework contracts amounting to Rs 6,114 Millions (31 March 2025: Rs 11,830 Millions).",
+    "statement": "Total orders received during the year 2025-26: Rs 74,708 Millions (2024-25: Rs 56,918 Millions). Closing contract price of orders (order backlog) as at 31 March 2026: Rs 166,234 Millions (31 March 2025: Rs 124,837 Millions). Excludes framework contracts amounting to Rs 6,114 Millions (31 March 2025: Rs 11,830 Millions).",
     "value_cr": 16623.4
    },
    {
@@ -880,130 +1172,131 @@
     "value_cr": null
    },
    {
-    "statement": "Played a critical role in the successful execution of the Koyambedu TTRO project, one of India's largest TTRO plants and in securing the 400 MLD Perur SWRO project, South-East Asia's largest desalination plant.",
+    "statement": "Successful execution of the Koyambedu TTRO project, one of India's largest TTRO plants and securing the 400 MLD Perur SWRO project, South-East Asia's largest desalination plant.",
     "value_cr": null
    }
   ],
   "risks": [
    "Geopolitical and market conditions",
+   "Project execution risks",
    "Payment security and contractual discipline",
-   "Climate-related disruptions",
-   "Changing consumption patterns placing pressure on finite freshwater resources",
    "Geopolitical conflicts",
    "Supply chain disruptions",
    "Trade policy uncertainties",
    "Commodity price volatility",
    "Heightened trade tensions",
    "Evolving monetary policy conditions",
-   "Water-stressed regions affecting freshwater supply",
-   "Hazardous chemical effluent management in semiconductor/solar manufacturing",
-   "Regulatory compliance across multiple geographies",
-   "Project execution risks in complex marine works (e.g., intake/outfall pipelines, caissons)",
-   "Dependence on multilateral funding for international projects",
-   "Climate change impacts on water security",
-   "global trade tensions and policy uncertainty",
+   "Operational, financial, and compliance risks mitigated through internal control framework",
+   "Project execution risks in large EPC contracts",
+   "Regulatory and statutory compliance risks",
+   "Foreign exchange and overseas investment risks",
+   "Climate change and water security risks",
+   "Cybersecurity and data integrity risks (implied by ERP/IFS systems)",
+   "Pipeline laying through marshy terrain, across canals, and railway crossings (CPCL project)",
+   "Complex water chemistry with rare elements requiring advanced treatment (Al Jouf BWRO project)",
+   "Project re-tendering multiple times (Yanbu 300 MLD SWRO project)",
+   "Execution challenges in densely populated urban areas (BUIDCO Patna project)",
+   "Force majeure conditions impacting operations (referenced in Bahrain BAPCO appreciation)",
+   "Highly competitive markets for water infrastructure projects",
+   "Execution risks in new geographies (CIS, Africa, new GCC markets)",
+   "Dependence on local partners for market entry (e.g., HEISCO in Kuwait)",
+   "Regulatory and compliance risks across multiple jurisdictions",
+   "Project delays and cost overruns in EPC execution",
+   "evolving trade policies creating uncertainty",
+   "geopolitical disruptions",
    "sector-specific disruptions",
    "materialisation of broader structural risks",
-   "geopolitical unrest",
-   "evolving trade policies creating uncertainty",
    "Elongated contract award cycles due to long project gestation in water infrastructure sector",
-   "Exposure to cyclical sector and forex risk - profitability sensitive to raw material price fluctuations and foreign exchange movements",
+   "Exposure to cyclical sector and forex risk - profitability sensitive to fluctuations in raw material prices and foreign exchange movements",
    "Raw material price volatility - fluctuations in key input costs including steel, speciality chemicals and membranes, along with supply chain disruptions",
    "Intense industry competition from global and domestic players exerting pressure on margins and market share",
    "Stricter environmental compliance - increasingly stringent discharge norms, zero-liquid-discharge requirements and micro-pollutant standards",
-   "High dependence on municipal segment exposing company to public-sector risks including procurement delays, extended payment timelines and policy/budgetary shifts",
+   "High dependence on municipal segment exposing company to public-sector risks including procurement delays, extended payment timelines and policy or budgetary shifts",
    "Interest rate volatility and foreign exchange fluctuations",
-   "Increasing extreme weather events (cyclones, floods, heat waves) can disrupt projects, causing asset damage and safety risks, leading to delays, cost escalations, and supply chain disruptions",
-   "Evolving climate regulations and decarbonization expectations may increase compliance requirements and influence technology and financing decisions",
+   "Climate change and water scarcity risks",
+   "Increasing extreme weather events (cyclones, floods, heat waves) can disrupt projects, causing asset damage and safety risks, leading to delays, cost escalations, and supply chain disruptions affecting project timelines",
+   "Evolving climate regulations and decarbonization expectations may further increase compliance requirements and influence technology and financing decisions",
    "Delays in EPC execution or O&M performance can impact cash flows, LD exposure, client relationships, and profitability",
    "Ensuring a safe workplace is critical for operational continuity across all functions",
    "Maintaining and exceeding committed water quality standards is critical, as any deviation may pose risks to reputation, project timelines, and client assurance",
+   "Upholding ethics, transparency, and accountability is essential for protecting WABAG's reputation and enabling sustainable long-term value creation",
    "Intellectual property risks such as leakage of confidential information and potential infringement by competitors may impact business value and market position",
-   "Reliance on global suppliers for specialized materials and equipment exposes the company to ESG risks, including supply disruptions, regulatory non-compliance, and environmental or social issues within the value chain",
+   "WABAG's reliance on global suppliers for specialized materials and equipment exposes it to ESG risks, including supply disruptions, regulatory non-compliance, and environmental or social issues within the value chain",
    "Energy-intensive processes increase operating costs and exposure to emissions-related risks, particularly in treatment and desalination operations. Fluctuations in energy prices and regulatory pressures on emissions may impact project viability and margins",
-   "Projects, particularly desalination plants, STPs, and discharge systems, may impact marine and freshwater ecosystems",
-   "managing energy intensity",
-   "resource efficiency",
-   "ensuring responsible practices across a diverse project and supply chain footprint",
+   "WABAG's projects, particularly desalination plants, STPs, and discharge systems, may impact marine and freshwater ecosystems",
+   "scaling global operations brings evolving ESG challenges\u2014particularly in managing energy intensity, resource efficiency, and ensuring responsible practices across a diverse project and supply chain footprint",
    "advancing safety performance towards a zero-incident culture",
    "improving diversity across workforce",
-   "regulatory, operational, and reputational risks from water intake, discharge, and land use changes",
-   "Exposure to biological hazards and gases at STP facilities",
-   "Confined space safety risks at EPC and O&M sites",
-   "Workforce safety during wastewater and sludge handling",
-   "Compliance with statutory dues by value chain partners",
-   "Human rights violations in operations and value chain",
-   "Environmental non-compliance including water discharge and air emissions",
-   "Climate change and ESG regulatory compliance",
+   "regulatory, operational, and reputational risks from water discharge changes",
+   "exposure to biological hazards and gases at STP facilities",
+   "confined space safety",
+   "contractor safety compliance",
+   "Natural calamities",
+   "Major fires",
+   "Industrial accidents",
+   "Toxic gas or chemical releases",
+   "Disease outbreaks",
+   "Foreign exchange risks are managed/hedged to the extent deemed necessary.",
+   "Commodity risk is not applicable as the Company did not engage in commodity business during the financial year ended March 31, 2026.",
    "Pending litigations impacting financial position (Note 41)",
    "Foreseeable losses on long-term contracts (Note 18)",
-   "Tax disputes across multiple states and central acts (VAT, CST, GST, Service Tax, Customs, Income Tax)",
-   "Loans to subsidiaries and associates renewed during the year (Ganga STP Project Private Limited, DK Sewage Project Private Limited, Ghaziabad Water Solutions Private Limited)",
-   "Material uncertainty regarding future viability and ability to meet liabilities within one year from balance sheet date",
+   "Disputed tax liabilities across multiple states and central acts (VAT, CST, GST, Customs, Income Tax)",
+   "Loans to subsidiaries and associates renewed during the year (Ganga STP, DK Sewage, Ghaziabad Water Solutions)",
+   "Material uncertainty regarding going concern not identified but future events may affect viability",
+   "impairment of non-financial assets based on future cash flows and discount rate assumptions",
+   "inventory net realizable value affected by future technology or market-driven changes",
+   "defined benefit obligation sensitive to attrition rate, mortality, discount rate, and salary increase assumptions",
+   "useful lives of depreciable assets subject to technological obsolescence",
+   "fair value measurement uncertainty for financial instruments and non-financial assets where active market quotes are not available",
+   "recoverability of deferred tax assets dependent on future taxable income generation",
    "Market risk through currency risk, interest rate risk and other price risks",
    "Credit risk",
    "Liquidity risk",
    "Interest rate risk on floating rate debt obligations",
-   "Warranty claims on construction contracts completed",
-   "Liquidated damages for project delays or performance shortfalls",
-   "Foreseeable losses on contracts where total cost may exceed economic benefits",
    "Interest rate risk on floating rate borrowings",
    "Foreign currency risk from USD and EUR denominated transactions",
    "Credit risk from trade receivables and other financial assets",
    "Liquidity risk in meeting obligations",
-   "Variable consideration (penalties, damages, claims, bonus) in construction contracts",
-   "Estimation uncertainty in construction contract revenue recognition",
-   "Credit risk on trade receivables and financial instruments",
-   "Impairment risk on property, plant and equipment and intangible assets",
-   "Foreign currency exchange risk on sales and purchase orders",
-   "Estimation uncertainties in defined benefit obligations (medical cost trends, mortality, salary increases)",
-   "Warranty and legal dispute provisions",
-   "Market risk through currency risk, interest rate risk and price risks",
-   "Foreign currency risk from transactions in EUR and USD",
-   "Liquidated damages for delay in project completion or performance shortfall",
-   "Foreseeable losses on contracts where total cost exceeds economic benefits",
-   "Credit risk on trade receivables, deposits etc.",
-   "Liquidity risk of not being able to meet obligations",
-   "Foreign currency risk on USD/H and EUR/H exchange rates",
-   "Concentration risk: 18 customers owed more than Rs 500 million each accounting for 74% of receivables (FY 2025-26)",
-   "Revenue concentration: Revenue from one customer in Indian segment and one customer in rest of world segment individually exceed 10% of total consolidated revenue"
+   "Market risk: currency risk (major currencies EUR and USD), interest rate risk (floating rate borrowings), and other price risks",
+   "Foreign currency risk on financial instruments denominated in foreign currency",
+   "Interest rate sensitivity: +/-1% change impacts profit before tax and equity by Rs 18 million (FY2026) and Rs 20 million (FY2025)",
+   "Credit risk on trade receivables, deposits, and other financial assets",
+   "Foreign exchange risk on USD and EUR exposures",
+   "Concentration risk: 18 customers owed more than \u20b9500 million each and accounted for ~74% of receivables (FY26)",
+   "Contingent liabilities on income tax and indirect tax matters"
   ],
   "auditor": {
    "name": "M/s Sharp & Tannan, Chartered Accountants, Chennai (Firm Regn. No. 003792S)",
    "opinion": "unmodified opinion",
    "qualifications_or_emphasis": [
     "The Auditors' Report on both the Standalone and Consolidated Financial Statements of the Company contains an unmodified opinion and does not feature any qualification, reservation or adverse remark.",
-    "Emphasis on pending litigations impact (Note 41)",
+    "no other specific observations requiring any qualification on non-compliances",
+    "assurance on energy consumption, water withdrawal/consumption/discharge, GHG emissions (Scope 1 & 2), air emissions",
+    "No audit qualification on Company's financial statements (both standalone and consolidated)",
+    "Emphasis on pending litigations (Note 41)",
     "Emphasis on foreseeable losses on long-term contracts (Note 18)",
-    "Emphasis on loan renewals to subsidiaries and associates (Ganga STP, DK Sewage, Ghaziabad Water Solutions)",
-    "Emphasis on audit trail compliance (Note 44, 45(f))",
-    "No material uncertainty regarding going concern, but no assurance on future viability",
-    "CARO 2020 qualification: paragraph iii (e) of the CARO report of the Holding Company",
-    "Reporting under Rule 11(g) of Companies (Audit and Auditors) Rules, 2014 regarding maintenance of accounts",
+    "Emphasis on loan renewals to subsidiaries (Note 44)",
+    "Emphasis on audit trail compliance (Note 45(f))",
+    "CARO report paragraph iii(e) qualification for Holding Company",
+    "Reporting under Rule 11(g) on audit trail maintenance",
     "audit trail was not preserved for the previous year for one subsidiary and one associate"
    ],
    "key_audit_matters": [
-    "Energy consumption and intensity",
-    "Water withdrawal, consumption, and discharge",
-    "GHG emissions (Scope 1 and 2) and intensity",
-    "Air emissions (NOx, SOx, PM)",
-    "Revenue recognition",
-    "Dues from customers (unbilled) and Trade receivables",
-    "Impact of pending litigations on financial position (Note 41)",
+    "Revenue recognition - percentage of completion method with significant judgement in estimating total contract costs",
+    "Dues from customers (unbilled) and Trade receivables - significant management judgement in recoverability assessment and expected credit loss allowance",
+    "Pending litigations and their impact on financial position (Note 41)",
     "Foreseeable losses on long-term contracts (Note 18)",
-    "Compliance with sections 185 and 186 of Companies Act, 2013 regarding loans, investments, guarantees, and security",
-    "Related party transactions compliance with sections 177 and 188 of the Act",
-    "Internal financial controls adequacy and operating effectiveness",
-    "Audit trail feature in accounting software operating throughout the year",
-    "Revenue recognition under percentage of completion method involving significant management judgement in estimating total contract costs",
-    "Valuation of Dues from customers (unbilled) and Trade receivables involving significant management judgement in recoverability assessment and expected credit loss allowance"
+    "Loans to subsidiaries and associates renewed during the year",
+    "Audit trail (edit log) facility in accounting software operated throughout the year",
+    "Revenue recognition under percentage of completion method involving significant judgement in estimating total contract costs",
+    "Valuation of Dues from customers (unbilled) and Trade receivables involving significant management judgement in recoverability and expected credit loss allowance"
    ]
   },
   "governance": {
    "director_changes": [
     "During the FY 2025-26 and up to the date of this report, there has been no change in the composition of the Board of Directors.",
-    "Mr. S. Varadarajan (DIN:02353065), Whole Time Director & Chief Growth Officer, retires by rotation at the ensuing 31st AGM and offers himself for re-appointment.",
-    "Board approved appointments effective May 21, 2026: Mr. Bhupesh Chowdary Nagineni as Deputy Managing Director (KMP & Senior Management Personnel); Mr. Rohan Mittal as Head - Strategy & Business Growth - GCC (KMP & Senior Management Personnel).",
+    "Mr. S. Varadarajan (DIN:02353065), Whole Time Director & Chief Growth Officer, retires by rotation at the ensuing 31st Annual General Meeting (AGM) pursuant to the provisions of Section 152 of the Act. Being eligible, Mr. S. Varadarajan offers himself for re-appointment and the Board of Directors recommends his re-appointment.",
+    "The Board of Directors on the recommendations of the NRC, has approved the following appointments effective from May 21, 2026: i) Mr. Bhupesh Chowdary Nagineni - Key Managerial Personnel & Senior Management Personnel, in the capacity of the Deputy Managing Director of the Company; and ii) Mr. Rohan Mittal - Key Managerial Personnel & Senior Management Personnel of the Company, in the capacity of Head - Strategy & Business Growth - GCC.",
     "There was no change in the composition of the Board of Directors during the period under review.",
     "None of the Independent Director of the Company have resigned during the FY 2025-26.",
     "Mr. Bhupesh Chowdary Nagineni appointed as Deputy Managing Director effective May 21, 2026.",
@@ -1011,16 +1304,16 @@
     "Mr. Bhupesh Chowdhary Nagineni appointed as Deputy Managing Director w.e.f 21 May 2026",
     "Mr. Rohan Mittal appointed as Head - Strategy & Business Growth - GCC w.e.f 21 May 2026 (Relative of Chairman and Managing Director)",
     "Mr. Bhupesh Chowdhary Nagineni appointed as Deputy Managing Director (w.e.f 21 May 2026)",
-    "Mr. Rohan Mittal appointed as Head \u2013 Strategy & Business Growth \u2013 GCC (w.e.f 21 May 2026)",
-    "Ms. Shamali Chavan identified as Senior Engineer (w.e.f 14 February 2025)",
+    "Mr. Rohan Mittal appointed as Head \u2013 Strategy & Business Growth \u2013 GCC (w.e.f 21 May 2026) (Relative of Chairman & Managing Director)",
     "Ms. Ruchi Mittal appointed as Consultant (w.e.f 02 June 2025)",
-    "Mr. S. Varadarajan (DIN:02353065) retires by rotation and seeks re-appointment",
-    "Mr. Samaresh Parida (DIN:01853823) appointed as Additional Director in capacity of Independent Director effective June 26, 2026",
-    "Mr. S. Varadarajan (DIN: 02353065) retires by rotation and offers himself for re-appointment as Whole Time Director & Chief Growth Officer.",
-    "Mr. Samaresh Parida (DIN: 01853823) appointed as Additional Director in capacity of Independent Director with effect from June 26, 2026, subject to approval at 31st AGM for a term of three years till June 25, 2029.",
-    "Mr. Rohan Mittal nominated as Key Managerial Personnel and re-designated as Head - Strategy & Business Growth, GCC (KMP & Senior Management Personnel) effective September 1, 2026."
+    "Ms. Shamali Chavan identified as Senior Engineer (w.e.f 14 February 2025) (Relative of Chairman & Managing Director)",
+    "Mr. S. Varadarajan (DIN:02353065) re-appointed as Director liable to retire by rotation",
+    "Mr. Samaresh Parida (DIN:01853823) appointed as Additional Director (Independent Director) effective June 26, 2026, for a period of 3 years up to June 25, 2029",
+    "Mr. S. Varadarajan (DIN: 02353065), Whole Time Director & Chief Growth Officer, retires by rotation and is eligible for re-appointment at the 31st AGM.",
+    "Mr. Samaresh Parida (DIN: 01853823) appointed as Additional Director in the capacity of Independent Director with effect from June 26, 2026, subject to approval of Members at the 31st AGM for a term of three years from June 26, 2026 to June 25, 2029.",
+    "Mr. Rohan Mittal nominated as Key Managerial Personnel (KMP) and re-designated as Head - Strategy & Business Growth, GCC (KMP & Senior Management Personnel) effective September 1, 2026."
    ],
-   "auditor_change": "Statutory Auditors M/s Sharp & Tannan re-appointed at 28th AGM (August 11, 2023) for 5 years until 33rd AGM (2028). Cost Auditor Mr. K. Suryanarayanan appointed for FY 2025-26. Secretarial Auditors M/s M. Damodaran & Associates LLP appointed at 30th AGM (August 12, 2025) for 5 years (FY 2025-26 to FY 2029-30). Internal Auditors: M/s PKF Sridhar & Santhanam LLP (external) and Corporate Assurance Department (internal) for FY 2025-26.",
+   "auditor_change": "The Members of the Company at the 28th AGM held on August 11, 2023 had approved the re-appointment of M/s Sharp & Tannan, Chartered Accountants, Chennai (Firm Regn. No. 003792S) as the Statutory Auditors of the Company to hold office for a term of five (5) years from the conclusion of the 28th AGM until the conclusion of the 33rd AGM of the Company to be convened during the calendar year 2028.",
    "promoter_holding_pct": 19.1,
    "top_shareholders": [
     {
@@ -1102,23 +1395,23 @@
     },
     {
      "name": "Mr. Bhupesh Chowdary Nagineni",
-     "role": "Deputy Managing Director (KMP & Senior Management Personnel) - effective May 21, 2026"
+     "role": "Deputy Managing Director (effective May 21, 2026)"
     },
     {
      "name": "Mr. Rohan Mittal",
-     "role": "Head - Strategy & Business Growth - GCC (KMP & Senior Management Personnel) - effective May 21, 2026"
-    },
-    {
-     "name": "Milin Mehta",
-     "role": "Independent Director"
+     "role": "Head - Strategy & Business Growth - GCC (effective May 21, 2026)"
     },
     {
      "name": "S. Varadarajan",
      "role": "Whole Time Director & Chief Growth Officer"
     },
     {
+     "name": "Milin Mehta",
+     "role": "Independent Director"
+    },
+    {
      "name": "Vijaya Sampath",
-     "role": "Independent Director (Woman Director) \u2013 Chairperson CSR Committee"
+     "role": "Independent Director"
     },
     {
      "name": "Ranjit Singh",
@@ -1127,6 +1420,10 @@
     {
      "name": "Amit Goela",
      "role": "Non-Executive Non-Independent Director"
+    },
+    {
+     "name": "Vijaya Sampath",
+     "role": "Independent Director (Woman Director) \u2013 Chairperson CSR Committee"
     },
     {
      "name": "S Varadarajan",
@@ -1154,7 +1451,7 @@
     },
     {
      "name": "Human Resource Department Head",
-     "role": "Focal point for human rights impacts, supervised by Whole Time Director"
+     "role": "focal point for human rights impacts"
     },
     {
      "name": "Mrs. Vijaya Sampath",
@@ -1174,11 +1471,11 @@
     },
     {
      "name": "Mr. Rajiv Mittal",
-     "role": "CMD"
+     "role": "Chairman & Managing Director (CMD)"
     },
     {
      "name": "Mr. S. Varadarajan",
-     "role": "WTD & CGO"
+     "role": "Whole-time Director & CGO (WTD & CGO)"
     },
     {
      "name": "Mr. Bhupesh Chowdary Nagineni",
@@ -1314,7 +1611,7 @@
     },
     {
      "name": "Mr. Rohan Mittal",
-     "role": "Head \u2013 Strategy & Business Growth \u2013 GCC (w.e.f 21 May 2026)"
+     "role": "Head \u2013 Strategy & Business Growth \u2013 GCC (w.e.f 21 May 2026) (Relative of Chairman & Managing Director)"
     },
     {
      "name": "Rajiv Mittal",
@@ -1334,15 +1631,15 @@
     },
     {
      "name": "Samaresh Parida",
-     "role": "Additional Director (Independent Director) (DIN:01853823)"
+     "role": "Independent Director (DIN:01853823)"
     },
     {
      "name": "Mr. M. Damodaran",
-     "role": "Managing Partner, M/s. M. Damodaran & Associates, LLP (Scrutiniser)"
+     "role": "Managing Partner, M/s. M. Damodaran & Associates, LLP, Practicing Company Secretaries, Chennai (Scrutiniser)"
     },
     {
      "name": "Mrs. J. Kalaiyarasi",
-     "role": "Partner, M/s. M. Damodaran & Associates, LLP (Scrutiniser)"
+     "role": "Partner, M/s. M. Damodaran & Associates, LLP, Practicing Company Secretaries, Chennai (Scrutiniser)"
     },
     {
      "name": "Mr. Rajiv Mittal",
@@ -1358,78 +1655,78 @@
     },
     {
      "name": "Mr. Samaresh Parida",
-     "role": "Independent Director (appointed June 26, 2026)"
+     "role": "Additional Director (Independent Director) effective June 26, 2026"
     }
    ]
   },
   "dividend_per_share": 5,
   "other_notable": [
+   "Ranked 3rd largest desalination plant supplier globally by GWI in 2024",
+   "Ranked 3rd globally among World's Top 50 Private Water Operators by GWI in 2024",
+   "125+ proprietary technologies/IPRs",
    "Credit rating reaffirmed at IND AA- with Stable Outlook and A1+ for short-term facilities",
-   "Sixth consecutive year of net cash-positive position",
-   "Ranked 3rd globally among world's top private water operators and desalination plant suppliers by GWI in 2024",
-   "125+ proprietary technologies/IPRs developed in-house",
-   "Asset-light business model",
+   "Sixth consecutive year net cash positive",
    "Revenue of Rs 3,944 crore, EBITDA of Rs 524 crore, PAT of Rs 371 crore for FY 2025-26",
-   "Revenue growth of 19.7%, EBITDA margin of 13.3%, PAT margin of 9.4%, ROCE of 19.4%, ROE of 15.7%",
+   "Revenue growth 19.7%, EBITDA margin 13.3%, PAT margin 9.4%, ROCE 19.4%, ROE 15.7%",
    "Cash position of Rs 950 crore",
    "Net working capital of 104 days",
-   "Board recommended final dividend of Rs 5 per equity share for FY 2025-26",
-   "Global water investment funds grown nearly 60% since 2020 to approximately US$94 billion",
-   "Global desalination market projected to expand from US$18 billion to US$30 billion by 2031 at 8.8% CAGR",
-   "India's Jal Jeevan Mission 2.0 investment of Rs 8.69 lakh crores (US$90 billion)",
-   "Saudi Arabia estimated annual water infrastructure investment of US$38-42 billion under Vision 2030",
-   "Africa water infrastructure investment of US$30 billion",
-   "Consolidated Revenue FY 2025-26: Rs 3,944 Cr (Rs 40,385 Million)",
-   "Consolidated PAT FY 2025-26: Rs 370 Cr (Rs 3,698 Million)",
-   "Consolidated EBITDA FY 2025-26: Rs 524 Cr (Rs 5,241 Million)",
-   "Order Book FY 2025-26: Rs 17,234 Cr (INR 172,000 Million)",
-   "Net Worth FY 2025-26: Rs 2,108 Cr",
+   "Presence in 25+ countries across 3 continents",
+   "1,500+ water and wastewater plants delivered globally in 3 decades",
+   "2,000+ Wabagites driving global operations",
+   "100+ years of water expertise",
+   "Operating in municipal, industrial, desalination and water reuse segments",
+   "Asset-light business model",
+   "Strong R&D capabilities with centres in India and Europe",
+   "Focus on circular water management and resource recovery",
+   "Waste water plants recover over 40 MW of green energy from Bio-gas",
+   "Consolidated Revenue FY 2025-26: Rs 3,944 crore (from INR 40,385 million)",
+   "Consolidated PAT FY 2025-26: Rs 370 crore (from INR 3,698 million)",
+   "Consolidated EBITDA FY 2025-26: Rs 524 crore (from INR 5,241 million)",
+   "Order Book FY 2025-26: Rs 17,234 crore (from INR 172,000 million)",
+   "Net Worth FY 2025-26: Rs 2,108 crore",
    "ROE FY 2025-26: 15.7%",
-   "R&D Spend FY 2025-26: Rs 47 Million",
-   "125+ Proprietary Technologies / IP Rights",
-   "Operates in 25+ countries",
-   "186 trainees onboarded across India (35% female)",
-   "Young Entrepreneur Programme (YEP): 32 participants, 128 GETs/JETs/ETs/DETs/MTs",
+   "Market Cap: >$1 Bn",
+   "Dividend recommended: 250% of face value (Rs 5 per share of Rs 2 face value)",
+   "Revenue visibility: Over 4 times",
+   "R&D Spend FY 2025-26: Rs 47 million",
+   "125+ Proprietary Technologies/IP Rights",
+   "Global innovation ecosystem with R&D hubs in India and Europe",
+   "Key partnerships: Johannes Kepler University Linz, Vienna University of Technology, IIT Madras, ICT Mumbai, EAWAG, IWW Water Centre, TU Dresden, Anna University, Istanbul Technical University, Technical University of Construction Bucharest",
+   "BLUE SEED initiative for water innovation start-ups; first co-investment in Nimble Vision (AI/IoT sensor-based start-up) with IIM Calcutta Innovation Park and SIDBI",
+   "MoUs with IITs and IIMs for innovation acceleration",
+   "Digital transformation: AI/ML deployment with Pani Energy at Ghaziabad TTRO, Kodungaiyur TTRO, Koyambedu TTRO plants",
+   "SmartTerra collaboration for 'One City, One Operator' and Water Supply Network initiatives",
+   "Young Executive Program (YEP) for leadership pipeline; 186 trainees onboarded across India (35% female)",
    "WABAG Gurukool digital learning portal launched with Tesseract Learning",
    "Accent Leadership Program (Hi-Pot under 40) and Entrepreneurship Masterclass",
-   "BLUE SEED innovation platform with first co-investment in Nimble Vision (AI/IoT water infrastructure start-up) alongside IIM Calcutta Innovation Park and SIDBI",
-   "MoUs with IITs and IIMs for innovation acceleration",
-   "Partnerships with Pani Energy (AI/ML operational intelligence), Peak Sustainability Ventures (100 Bio-CNG plants globally), SmartTerra (AI-powered data analytics for water utilities)",
-   "AI pilots at Ghaziabad TTRO, Kodungaiyur TTRO, Koyambedu TTRO plants",
-   "Digital transformation through Chennai NOC centralised plant monitoring and AI-based optimisation",
-   "Strategic focus on Future Energy Solutions: ultra-pure water, Bio-CNG, green hydrogen, digital water technologies",
-   "Target: O&M annuity revenue >20% of overall revenue, RoE >15%, female workforce 12% by 2030, zero lost-time injuries, 20% emission reduction by 2035, 50% water positivity by 2030",
-   "Dividend recommended: 250% of face value (Rs 5.00 per equity share of Rs 2/- each) for FY 2025-26",
-   "Record date for dividend: July 17, 2026; Dispatch by September 10, 2026",
-   "31st AGM upcoming",
-   "Market Cap > $1 Bn",
-   "Revenue visibility > 4 times",
-   "Global-Local (GLOCAL) delivery model",
-   "Wriddhi long-term strategy driving RoE from ~7.9% (FY2021) to ~15.7% (FY2026)",
-   "Transfer to Reserves: The Board decided to retain the balance of profits in the profit and loss account; no amount transferred to Reserves for FY ended March 31, 2026.",
-   "Share Capital: Paid-up capital stands at INR 12,46,19,190 (12.46 Crore) consisting of 6,23,09,595 equity shares of face value INR 2/- each, changed pursuant to exercise of stock options.",
-   "Credit Rating: India Ratings & Research reaffirmed credit ratings for NCDs as 'IND AA-/Stable' and Bank Loan facilities as 'IND AA-/Stable/IND A1+'.",
-   "Unpaid/Unclaimed Dividend: Transferred INR 3,00,932 (unclaimed dividend for FY 2017-18) and 5,839 equity shares (161 Members) to IEPF Authority in October/November 2025.",
-   "WABAG Centenary Stock Option Scheme 2023 (ESOS 2023): Approved at EGM Jan 30, 2024 for up to 25,00,000 options. Initial grant of 15,00,000 options approved March 21, 2024. Exercise price INR 513/- per option. As of March 31, 2026: Options granted 15,00,000; vested 6,00,000; exercised 1,19,167; lapsed 1,70,060; in force 25,00,000. Money realized INR 6,11,32,671. KMPs granted 52,150 options (except Executive Directors/Promoters).",
-   "Depository: 99.99% paid-up capital (6,23,09,595 shares) held in dematerialized mode; only 111 shares (0.01%) in physical mode.",
-   "Registrar: Cameo Corporate Services Limited (equity shares); Integrated Registry Management Services Private Limited (NCDs).",
-   "Board Composition (as of March 31, 2026): 6 Directors - 2 Executive (Promoters), 3 Independent (including 1 Woman), 1 Non-Executive Non-Independent.",
-   "Board Meetings: 5 meetings held in FY 2025-26 (May 21, 2025; Aug 12, 2025; Nov 7, 2025; Feb 4, 2026; Mar 27, 2026).",
-   "Committees: Audit, Stakeholders Relationship, Nomination & Remuneration, Risk Management & Monitoring, CSR, Capital Allocation, Sustainability.",
-   "POSH: 1 complaint received and resolved in FY 2025-26; no case pending >90 days. ICC comprises 6 members (4 women including 1 external).",
-   "Industrial Relations: Healthy, cordial and harmonious industrial relations maintained.",
-   "Cost Audit: Audit of cost records for FY 2025-26 in progress; report to be submitted within prescribed time.",
-   "Secretarial Audit: No qualification, reservation or adverse remark for FY 2025-26.",
-   "Internal Audit: No instance of fraud reported by any Auditor to Audit Committee or Board under Section 143(12).",
-   "Consolidated Financial Statements prepared per Ind AS; subsidiary financial statements available for inspection.",
-   "19 Subsidiaries, Associates and Joint Venture entities worldwide as on report date",
-   "Over 125 Intellectual Property (IP) Rights leveraged across Group"
+   "Order classification: Domestic (Small \u2264100 Cr, Medium 100-250 Cr, Large 250-600 Cr, Major 600-1000 Cr, Mega >1000 Cr); International (Small \u2264$10M, Medium $10-30M, Large $30-75M, Major $75-150M, Mega >$150M)",
+   "The Board of Directors has decided to retain the balance of profits in the profit and loss account. Consequently, the Company has not transferred any amount to the Reserves for the financial year ended March 31, 2026.",
+   "During the FY 2025-26, there were changes to the paid-up share capital of the Company pursuant to the exercise of stock options granted to the employees and the paid-up capital stands at INR 12,46,19,190/- (Indian Rupees Twelve Crores Forty-Six Lakhs Nineteen Thousand One Hundred and Ninety only) consisting of 6,23,09,595 (Six Crores Twenty-three Lakhs Nine Thousand Five Hundred and Ninety-Five) equity shares of face value of INR 2/- each.",
+   "During the FY 2025-26, India Ratings & Research (a Fitch Group Company) reaffirmed the credit ratings for the Company's borrowing arrangements i.e., Non-Convertible Debentures as 'IND AA-/Stable' and Bank Loan facilities as 'IND AA-/Stable/IND A1+'.",
+   "During the FY 2025-26, the Company has transferred a sum of INR 3,00,932/- being the unclaimed dividend for the FY 2017-18 pertaining to 878 Members, to the IEPF Authority in October 2025. Also, 5839 equity shares belonging to 161 Members, in respect of which dividends had remained unpaid or unclaimed for seven (7) consecutive years, were also transferred to the IEPF Authority in November 2025.",
+   "WABAG Centenary Stock Option Scheme 2023: Members at the 15th Extraordinary General Meeting (EGM) held on January 30, 2024 approved implementation of ESOS 2023 to create and grant, in one or more tranches, upto 25,00,000 (twenty-five lakhs) Stock Options exercisable into an equivalent number of fully paid-up equity shares of face value of INR 2/- each. NRC at their meeting held on March 21, 2024 considered and approved the initial grant of 15,00,000 (fifteen lakhs) Stock Options under the said Scheme to the eligible employees. Exercise price: INR 513/- per option. As of March 31, 2026: Options granted: 15,00,000; Options vested: 6,00,000; Options exercised: 1,19,167; Total number of shares arising as a result of exercise of option: 1,19,167 Equity Shares; Options lapsed: 1,70,060; Money realized by exercise of options: INR 6,11,32,671/-; Total number of options in force: 25,00,000 Stock options. All KMPs were granted a total of 52,150 Stock Options (except the Executive Directors cum Promoters who shall not be eligible).",
+   "As of March 31, 2026, the total paid-up capital consisting of 6,23,09,595 equity shares of face value of INR 2/- each with 99.99% held in dematerialized mode connected with both the depositories viz. NSDL and CDSL. As on the date of this report, only 111 equity shares (0.01%) are held in physical mode by three (3) Members.",
+   "Board of Directors comprises six (6) Directors as of March 31, 2026: 1. Mr. Rajiv Mittal, Chairman and Managing Director; 2. Mr. S. Varadarajan, Whole Time Director & Chief Growth Officer; 3. Mrs. Vijaya Sampath, Independent Director; 4. Mr. Milin Mehta, Independent Director; 5. Mr. Ranjit Singh, Independent Director; 6. Mr. Amit Goela, Non-Executive Non-Independent Director. During the FY 2025-26 and up to the date of this report, there has been no change in the composition of the Board of Directors.",
+   "The Independent Directors of the Company have confirmed that they continue to meet the 'Independence criteria' laid down under Section 149(6) of the Act and Regulation 16(1)(b) of SEBI LODR.",
+   "During the FY 2025-26, the Board of Directors met five (5) times on May 21, 2025, August 12, 2025, November 07, 2025, February 04, 2026 and March 27, 2026.",
+   "The Company has implemented a Policy on Prevention of Sexual Harassment in line with the Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013. During the year, the Company had received one (1) complaint regarding sexual harassment which was resolved after due enquiry. There is no case pending for more than ninety (90) days.",
+   "During the FY 2025-26, none of the Company's Auditors have reported any instance of frauds to the Audit Committee or to the Board of Directors under Section 143(12) of the Act.",
+   "The Secretarial Audit Report for the FY 2025-26 was placed before the Board and it does not contain any qualification, reservation or adverse remark.",
+   "CSR spend: 2% of average net profits of three preceding years; no unspent amount for FY 2025-26",
+   "CSR focus areas: water/wastewater/sanitation, project neighbourhoods, apprenticeship training, other Board-approved projects",
+   "DK Sewage Project Private Limited contributed INR 4.32 Lakhs for local community welfare near project sites",
+   "Apprenticeship Training Programme under Industry Partnership Model implemented",
+   "125+ Intellectual Property Rights generated across Group",
+   "Global ERP platform (IFS) for financial reporting and consolidation",
+   "Whistle Blower Policy / Vigil Mechanism operational with dedicated confidential email channel",
+   "Secretarial Standards (ICSI) complied with",
+   "No public deposits accepted under Sections 73/74 of Companies Act"
   ],
   "subsidiaries": [
    {
     "name": "Ghaziabad Bioenergy Private Limited",
     "holding_pct": null,
-    "business": "Bio-CNG project at 70 MLD STP in Dundaheda, Ghaziabad, Uttar Pradesh (BOT model SPV)"
+    "business": "Bio-CNG project at 70 MLD STP in Dundaheda, Ghaziabad, Uttar Pradesh (SPV for BOT model)"
    },
    {
     "name": "GHAZIABAD BIOENERGY PRIVATE LIMITED",
@@ -1439,32 +1736,72 @@
    {
     "name": "VA Tech Wabag GmbH, Austria",
     "holding_pct": null,
-    "business": "Material Subsidiary; key international entity for global operations and R&D"
+    "business": "Material Subsidiary; key overseas entity for global operations and R&D"
    },
    {
-    "name": "North Chennai TRU Water Private Limited",
+    "name": "NORTH CHENNAI TRU WATER PRIVATE LIMITED",
     "holding_pct": 100,
-    "business": "Wholly Owned Subsidiary incorporated April 1, 2026 to execute 45 MLD TTRO Plant at Kodungaiyur, Chennai on RFOMT basis for 20 years; paid-up capital INR 1 lakh; yet to commence operations"
+    "business": "Wholly Owned Subsidiary incorporated April 1, 2026 for 45 MLD TTRO project at Kodungaiyur, Chennai (RFOMT, 20 years); yet to commence operations"
    },
    {
-    "name": "DK Sewage Project Private Limited",
-    "holding_pct": null,
-    "business": "Group company implementing wastewater treatment projects at Digha & Kankarbagh for BUIDCO under Namami Gange with World Bank funding; conducted CSR activities contributing INR 4.32 Lakhs in FY 2025-26"
-   },
-   {
-    "name": "WABAG and PEAK Sustainability Partners LLP Joint Venture",
+    "name": "WABAG and PEAK SUSTAINABILITY PARTNERS LLP JV",
     "holding_pct": 51,
-    "business": "Joint venture incorporated February 16, 2026 with PEAK Sustainability Partners LLP (49%); paid-up capital INR 1 lakh; for Bio-CBG project at 70 MLD Dundaheda STP, Ghaziabad; yet to commence operations"
+    "business": "Joint Venture incorporated February 16, 2026 with PEAK (49%); initial paid-up capital INR 1 lakh; yet to commence operations"
+   },
+   {
+    "name": "DK SEWAGE PROJECT PRIVATE LIMITED",
+    "holding_pct": null,
+    "business": "Group company implementing wastewater projects at Digha & Kankarbagh for BUIDCO under Namami Gange with World Bank funding"
+   },
+   {
+    "name": "19 Subsidiaries, Associates and Joint Venture entities worldwide",
+    "holding_pct": null,
+    "business": "Global network supporting project delivery, R&D, and IP development (125+ IP rights)"
+   },
+   {
+    "name": "Ghaziabad Water Solutions Private Limited",
+    "holding_pct": null,
+    "business": "SPV entity for 40 MLD TTP project under HAM with Ghaziabad Nagar Nigam"
+   },
+   {
+    "name": "RenewSys India Pvt. Ltd.",
+    "holding_pct": null,
+    "business": "Part of global Enpee Group, building 2 GW Solar PV Cell Manufacturing Facility at FabCity, Hyderabad"
+   },
+   {
+    "name": "WABAG Muscat LLC",
+    "holding_pct": null,
+    "business": "O&M of 6 MLD SWRO Desalination Plant at Duqm, Oman"
+   },
+   {
+    "name": "WABAG Belhasa JV WLL",
+    "holding_pct": null,
+    "business": "O&M of 24 MLD MBR-based WWTP for BAPCO in Bahrain"
+   },
+   {
+    "name": "VA TECH WABAG GmbH",
+    "holding_pct": null,
+    "business": "Step-down wholly owned subsidiary; awarded EPC contract for Kutaisi WWTP in Georgia; consortium leader with WABAG Austria"
+   },
+   {
+    "name": "WABAG Austria",
+    "holding_pct": null,
+    "business": "Consortium leader for Kutaisi WWTP project in Georgia"
+   },
+   {
+    "name": "Wabag India branch office",
+    "holding_pct": null,
+    "business": "Local execution of Al Haer ISTP project in Saudi Arabia in conjunction with engineering offices in India, Turkey, and Saudi Arabia"
    },
    {
     "name": "VA Tech Wabag (Singapore) Pte. Ltd.",
     "holding_pct": 100,
-    "business": "Water and wastewater treatment"
+    "business": "Water/wastewater solutions"
    },
    {
     "name": "VA Tech Wabag (Philippines) Inc.",
     "holding_pct": 100,
-    "business": "Water and wastewater treatment"
+    "business": "Water/wastewater solutions"
    },
    {
     "name": "VA Tech Wabag Limited Pratibha Industries Limited JV",
@@ -1474,22 +1811,22 @@
    {
     "name": "Wabag Muhibbah JV SDN. BHD.",
     "holding_pct": 70,
-    "business": "Water and wastewater treatment"
+    "business": "Water/wastewater solutions"
    },
    {
     "name": "VA Tech Wabag Muscat LLC.",
     "holding_pct": 70,
-    "business": "Water and wastewater treatment"
+    "business": "Water/wastewater solutions"
    },
    {
     "name": "Wabag Belhasa JV WLL",
     "holding_pct": 49,
-    "business": "Water and wastewater treatment"
+    "business": "Water/wastewater solutions"
    },
    {
     "name": "VA Tech Wabag and Roots Contracting L.L.C.",
     "holding_pct": 60,
-    "business": "Water and wastewater treatment"
+    "business": "Water/wastewater solutions"
    },
    {
     "name": "DK Sewage Project Private Limited",
@@ -1509,22 +1846,22 @@
    {
     "name": "VA Tech Wabag GmbH.",
     "holding_pct": 100,
-    "business": "Water and wastewater treatment"
+    "business": "Water/wastewater solutions"
    },
    {
     "name": "VA Tech Wabag Deutschland, GmbH.",
     "holding_pct": 100,
-    "business": "Water and wastewater treatment"
+    "business": "Water/wastewater solutions"
    },
    {
     "name": "VA Tech Wabag Tunisie S.A.R.L.",
     "holding_pct": 100,
-    "business": "Water and wastewater treatment"
+    "business": "Water/wastewater solutions"
    },
    {
     "name": "VA Tech Wabag Su Teknolojisi Ve Tic. A.S.",
     "holding_pct": 100,
-    "business": "Water and wastewater treatment"
+    "business": "Water/wastewater solutions"
    },
    {
     "name": "Ghaziabad Bioenergy Private Limited",
@@ -1532,159 +1869,154 @@
     "business": "Bioenergy"
    },
    {
-    "name": "North Chennai Tru Water Private Limited",
+    "name": "NORTH CHENNAI TRU WATER PRIVATE LIMITED",
     "holding_pct": 100,
-    "business": "Water treatment (incorporated April 01, 2026, yet to commence operations)"
+    "business": "Water solutions (incorporated April 01, 2026, yet to commence operations)"
    },
    {
-    "name": "VA TECH WABAG (SINGAPORE) PTE LTD",
+    "name": "VA TECH WABAG (SINGAPORE) PTE LTD, SINGAPORE",
     "holding_pct": 100,
-    "business": "Subsidiary"
+    "business": ""
    },
    {
-    "name": "VA TECH WABAG (PHILIPPINES) INC.",
+    "name": "VA TECH WABAG (PHILIPPINES) INC., PHILIPPINES",
     "holding_pct": 100,
-    "business": "Subsidiary"
+    "business": ""
    },
    {
-    "name": "VA TECH WABAG LIMITED PRATIBHA INDUSTRIES LIMITED JV",
+    "name": "VA TECH WABAG LIMITED PRATIBHA INDUSTRIES LIMITED JV, NEPAL",
     "holding_pct": null,
-    "business": "Subsidiary (Nepal)"
+    "business": ""
    },
    {
-    "name": "WABAG MUHIBBAH JV SDN BHD",
+    "name": "WABAG MUHIBBAH JV SDN BHD, MALAYSIA",
     "holding_pct": 70,
-    "business": "Subsidiary (Malaysia)"
+    "business": ""
    },
    {
-    "name": "VA TECH WABAG MUSCAT LLC",
+    "name": "VA TECH WABAG MUSCAT LLC, OMAN",
     "holding_pct": 70,
-    "business": "Subsidiary (Oman)"
+    "business": ""
    },
    {
-    "name": "WABAG BELHASA JV WLL",
+    "name": "WABAG BELHASA JV WLL, BAHRAIN",
     "holding_pct": 49,
-    "business": "Subsidiary (Bahrain)"
+    "business": ""
    },
    {
-    "name": "VA TECH WABAG AND ROOTS CONTRACTING LLC",
+    "name": "VA TECH WABAG AND ROOTS CONTRACTING LLC, QATAR",
     "holding_pct": 60,
-    "business": "Subsidiary (Qatar)"
+    "business": ""
    },
    {
-    "name": "GANGA STP PROJECT PRIVATE LIMITED",
+    "name": "GANGA STP PROJECT PRIVATE LIMITED, INDIA",
     "holding_pct": 51,
-    "business": "Associate (India) - Economic interest held by the Company is 26%"
+    "business": ""
    },
    {
-    "name": "DK SEWAGE PROJECT PRIVATE LIMITED",
+    "name": "DK SEWAGE PROJECT PRIVATE LIMITED, INDIA",
     "holding_pct": 100,
-    "business": "Subsidiary (India) - Economic interest held by the Company is 49.80%"
+    "business": ""
    },
    {
-    "name": "GHAZIABAD WATER SOLUTIONS PRIVATE LIMITED",
+    "name": "GHAZIABAD WATER SOLUTIONS PRIVATE LIMITED, INDIA",
     "holding_pct": 100,
-    "business": "Subsidiary (India)"
+    "business": ""
    },
    {
-    "name": "KOPRI BIO ENGINEERING PRIVATE LIMITED",
+    "name": "KOPRI BIO ENGINEERING PRIVATE LIMITED, INDIA",
     "holding_pct": 51,
-    "business": "Subsidiary (India)"
+    "business": ""
    },
    {
     "name": "GHAZIABAD BIOENERGY PRIVATE LIMITED",
     "holding_pct": 51,
-    "business": "Subsidiary (India)"
+    "business": ""
    },
    {
     "name": "NORTH CHENNAI TRU WATER PRIVATE LIMITED",
     "holding_pct": 100,
-    "business": "Subsidiary (India) - Incorporated on April 01, 2026"
+    "business": ""
    },
    {
-    "name": "VA TECH WABAG GmbH",
+    "name": "VA TECH WABAG GmbH, AUSTRIA",
     "holding_pct": 100,
-    "business": "Subsidiary (Austria)"
+    "business": ""
    },
    {
-    "name": "VA TECH WABAG DEUTSCHLAND GmbH",
+    "name": "VA TECH WABAG DEUTSCHLAND GmbH, GERMANY",
     "holding_pct": 100,
-    "business": "Subsidiary (Germany)"
+    "business": ""
    },
    {
-    "name": "VA TECH WABAG TUNISIE S.A.R.L",
+    "name": "VA TECH WABAG TUNISIE S.A.R.L, TUNISIA",
     "holding_pct": 100,
-    "business": "Subsidiary (Tunisia)"
+    "business": ""
    },
    {
-    "name": "VA TECH WABAG SU TEKNOLOJISI VE TIC. A.S.",
+    "name": "VA TECH WABAG SU TEKNOLOJISI VE TIC, A.S. TURKEY",
     "holding_pct": 100,
-    "business": "Subsidiary (Turkey)"
+    "business": ""
    },
    {
-    "name": "WINDHOEK GOREANGAB OPERATING COMPANY (PTY) LIMITED",
+    "name": "WINDHOEK GOREANGAB OPERATING COMPANY (PTY) LIMITED, NAMIBIA",
     "holding_pct": 33,
-    "business": "Associate (Namibia)"
-   },
-   {
-    "name": "WABAG Group has nineteen (19) Subsidiaries / Associates / Joint Ventures spread across diverse geographies.",
-    "holding_pct": null,
     "business": ""
    },
    {
     "name": "VA TECH WABAG GmbH",
     "holding_pct": null,
-    "business": "Material subsidiary"
+    "business": ""
    },
    {
     "name": "Ganga STP Project Private Limited",
     "holding_pct": null,
-    "business": "Subsidiary company"
+    "business": "Subsidiary to which unsecured loans were granted; loan renewed during the year"
    },
    {
     "name": "DK Sewage Project Private Limited",
     "holding_pct": null,
-    "business": "Subsidiary company"
+    "business": "Subsidiary to which unsecured loans were granted; loan renewed during the year"
    },
    {
     "name": "Ghaziabad Water Solutions Private Limited",
     "holding_pct": null,
-    "business": "Subsidiary company"
+    "business": "Subsidiary to which unsecured loans were granted; loan renewed during the year"
    },
    {
     "name": "VA Tech Wabag (Singapore) Pte Ltd",
     "holding_pct": 100.0,
-    "business": ""
+    "business": "Water and wastewater treatment projects"
    },
    {
     "name": "VA Tech Wabag Muscat LLC (Oman)",
     "holding_pct": 70.0,
-    "business": ""
+    "business": "Water and wastewater treatment projects"
    },
    {
     "name": "VA Tech Wabag (Philippines) Inc.",
     "holding_pct": 100.0,
-    "business": ""
+    "business": "Water and wastewater treatment projects"
    },
    {
     "name": "VA Tech Wabag and Roots Contracting LLC, (Qatar)",
     "holding_pct": 0.0,
-    "business": ""
+    "business": "Water and wastewater treatment projects (reclassified as associate)"
    },
    {
     "name": "Wabag Muhibbah JV SDN BHD, (Malaysia)",
     "holding_pct": 70.0,
-    "business": ""
+    "business": "Water and wastewater treatment projects"
    },
    {
     "name": "Wabag Belhasa JV WLL,(Bahrain)",
     "holding_pct": 49.0,
-    "business": ""
+    "business": "Water and wastewater treatment projects"
    },
    {
     "name": "Ghaziabad Water Solutions Private Limited",
     "holding_pct": 100.0,
-    "business": ""
+    "business": "DBFOT project implementation"
    },
    {
     "name": "VA Tech Wabag (Singapore) Pte Ltd",
@@ -1747,9 +2079,14 @@
     "business": "Subsidiary company, Qatar"
    },
    {
-    "name": "Eleven subsidiaries (unnamed)",
+    "name": "Ghaziabad Water Solutions Private Limited",
     "holding_pct": null,
-    "business": "Water and wastewater treatment"
+    "business": "Subsidiary company"
+   },
+   {
+    "name": "VA Tech Wabag (Singapore) Pte Ltd",
+    "holding_pct": 100,
+    "business": ""
    },
    {
     "name": "VA Tech Wabag (Philippines) Inc",
@@ -1807,29 +2144,19 @@
     "business": ""
    },
    {
-    "name": "Windhoek Goreangab Operating Company (Pty) Limited, Namibia",
-    "holding_pct": 33.0,
-    "business": ""
+    "name": "VA Tech Wabag (Philippines) Inc.",
+    "holding_pct": null,
+    "business": "Water treatment plants"
    },
    {
-    "name": "VA Tech Wabag and Roots Contracting L.L.C, Qatar- Project-II and Project-III",
-    "holding_pct": 49.0,
-    "business": ""
+    "name": "VA Tech Wabag GmbH, Austria",
+    "holding_pct": null,
+    "business": "Water treatment plants"
    },
    {
-    "name": "DK Sewage Project Private Limited",
-    "holding_pct": 49.8,
-    "business": ""
-   },
-   {
-    "name": "Ganga STP Project Private Limited",
-    "holding_pct": 26.0,
-    "business": ""
-   },
-   {
-    "name": "Ghaziabad Bioenergy Private Limited",
-    "holding_pct": 51.0,
-    "business": ""
+    "name": "Ghaziabad Water Solutions Private Limited",
+    "holding_pct": null,
+    "business": "Water treatment plants"
    },
    {
     "name": "Ghaziabad Water Solutions Private Limited (Formerly known as Digha STP Projects Private Limited)",
@@ -1839,7 +2166,7 @@
    {
     "name": "Ghaziabad Water Solutions Private Limited",
     "holding_pct": null,
-    "business": "Indian Subsidiary"
+    "business": "Indian subsidiary"
    },
    {
     "name": "VA Tech Wabag (Philippines) Inc",
@@ -1874,7 +2201,7 @@
    {
     "name": "Va Tech Wabag Limited Pratibha Industries Limited JV",
     "holding_pct": null,
-    "business": "Foreign subsidiary"
+    "business": "Joint venture"
    },
    {
     "name": "VA Tech Wabag Gmbh",
@@ -1900,13 +2227,18 @@
     "name": "VA Tech Wabag Deutschland Gmbh",
     "holding_pct": null,
     "business": "Foreign subsidiary"
+   },
+   {
+    "name": "VA Tech Wabag And Roots Contracting LLC- Project-II and Project-III",
+    "holding_pct": null,
+    "business": "Foreign subsidiary"
    }
   ],
   "borrowings": [
    {
-    "lender_or_type": "Net Cash Position",
-    "amount_cr": 950,
-    "note": "Net Cash Positive of INR 9,500 Million (approx 950 Cr) as of FY 2025-26, sixth consecutive year net cash positive"
+    "lender_or_type": "Group",
+    "amount_cr": null,
+    "note": "Net Cash Positive of INR 9,500 Million (approx Rs 950 crore) as of FY 2025-26; sixth consecutive year net cash positive"
    },
    {
     "lender_or_type": "Non-Convertible Debentures (NCDs) - Asian Development Bank (ADB)",
@@ -1919,49 +2251,54 @@
     "note": "Supported by a financial consortium comprising over fourteen (14) Banks and Financial Institutions for various banking and financing arrangements. Company has promptly met all its debt and payment obligations to its lenders."
    },
    {
-    "lender_or_type": "Overseas Direct Investment (ODI) entities",
+    "lender_or_type": "Overseas Direct Investment (ODI) framework",
     "amount_cr": 65.4,
-    "note": "Total equity investment in Group entities stood at INR 654 Million (INR 605 Million equity + INR 49 Million guarantees); no new capital allocations, guarantees, or loans during FY 2025-26; outstanding corporate guarantees successfully closed upon project completion"
+    "note": "Total equity investment in group entities: INR 654 Million (INR 605 Million equity + INR 49 Million guarantees) as of March 31, 2026; no new guarantees or loans extended during FY 2025-26"
    },
    {
     "lender_or_type": "Debt (consolidated)",
     "amount_cr": null,
-    "note": "Debt Equity Ratio 0.04 in FY 2025-26 vs 0.13 in FY 2024-25 (69.2% reduction); Net Cash position (excluding HAM) \u20b99,500 Million in FY 2025-26 vs \u20b97,056 Million in FY 2024-25"
+    "note": "Considerable reduction in debt in current year compared to previous year; Debt Equity Ratio 0.04 in FY 2025-26 vs 0.13 in FY 2024-25; Net Cash position (excluding HAM) \u20b99,500 million in FY 2025-26 vs \u20b97,056 million in FY 2024-25"
    },
    {
-    "lender_or_type": "Banks (working capital limits)",
+    "lender_or_type": "Banks (working capital limits secured by current assets)",
     "amount_cr": null,
-    "note": "Sanctioned working capital limits in excess of Rs 5 crore, secured by current assets; quarterly returns filed with banks agree with books of account"
+    "note": "Quarterly returns filed with banks agree with books of account in material respects"
    },
    {
     "lender_or_type": "Non-current borrowings",
-    "amount_cr": 37.9,
-    "note": "As per Balance Sheet as at 31 March 2026"
+    "amount_cr": 3.79,
+    "note": "As at 31 March 2026"
    },
    {
     "lender_or_type": "Current borrowings",
-    "amount_cr": 54.1,
-    "note": "As per Balance Sheet as at 31 March 2026"
+    "amount_cr": 5.41,
+    "note": "As at 31 March 2026"
    },
    {
     "lender_or_type": "long-term borrowings",
     "amount_cr": -2.16,
-    "note": "Repayment during year ended 31 March 2026"
+    "note": "Repayment of long-term borrowings"
    },
    {
     "lender_or_type": "short term borrowings",
     "amount_cr": -13.03,
-    "note": "Net repayment during year ended 31 March 2026"
+    "note": "Repayment of short term borrowings, net"
+   },
+   {
+    "lender_or_type": "Term loans in SPVs (Ganga STP, DK Sewage, Ghaziabad Water Solutions)",
+    "amount_cr": null,
+    "note": "Secured by charge over assets and securities of respective SPVs, including investments held by the Company"
    },
    {
     "lender_or_type": "Debentures (Asian Development Bank)",
     "amount_cr": 37.9,
-    "note": "Secured by first pari-passu charge on entire current assets except MRPL Project and BUIDCO Bhagalpur Project, repayable over 18 quarterly instalments from August 2024, interest rate 6.61% p.a."
+    "note": "Secured by first pari-passu charge on entire current assets except MRPL Project and BUIDCO Bhagalpur Project, repayable over 18 quarterly instalments from August 2024, interest rate repriced to 6.61% p.a."
    },
    {
     "lender_or_type": "Foreign currency packing credit and demand loan (Banks)",
     "amount_cr": 31.9,
-    "note": "Interest rates 2.86% to 6.83% p.a., repayable within 180 days, secured against foreign currency receivables"
+    "note": "Interest rates ranging from 2.86% p.a to 6.83% p.a, repayable within 180 days, secured against foreign currency receivables"
    },
    {
     "lender_or_type": "Current maturities of long term borrowings",
@@ -1969,44 +2306,44 @@
     "note": ""
    },
    {
-    "lender_or_type": "Borrowings (current within 6 months)",
+    "lender_or_type": "Borrowings (current, within 6 months)",
     "amount_cr": 45.4,
     "note": "As at 31 March 2026"
    },
    {
-    "lender_or_type": "Borrowings (current 6 to 12 months)",
+    "lender_or_type": "Borrowings (current, 6 to 12 months)",
     "amount_cr": 12.7,
     "note": "As at 31 March 2026"
    },
    {
-    "lender_or_type": "Borrowings (non-current 1 to 5 years)",
+    "lender_or_type": "Borrowings (non-current, 1 to 5 years)",
     "amount_cr": 41.5,
     "note": "As at 31 March 2026"
    },
    {
-    "lender_or_type": "Debentures",
+    "lender_or_type": "Debentures (Asian Development Bank)",
     "amount_cr": 37.9,
-    "note": "Secured, non-current"
+    "note": "Secured by first pari-passu charge on entire current assets except MRPL Project and BUIDCO Bhagalpur Project; repayable over 18 quarterly instalments from August 2024; interest rate repriced to 6.61% p.a."
    },
    {
     "lender_or_type": "Term loans from others",
     "amount_cr": 115.5,
-    "note": "Secured, non-current"
+    "note": "Includes VA Tech Wabag (Philippines) Inc. at 6.00%-8.50% p.a. and Ghaziabad Water Solutions Private Limited at 9.25% p.a. (repriced from 10.85%)"
    },
    {
     "lender_or_type": "Current maturities of long term borrowings",
     "amount_cr": 29.4,
-    "note": "Secured, current"
+    "note": ""
    },
    {
     "lender_or_type": "Working capital demand loan",
     "amount_cr": 10.8,
-    "note": "Secured, current"
+    "note": "VA Tech Wabag GmbH, Austria at 3.25% p.a. + EURIBOR"
    },
    {
-    "lender_or_type": "Foreign currency packing credit and demand loan/ cash credit",
+    "lender_or_type": "Foreign currency packing credit and demand loan/cash credit",
     "amount_cr": 31.9,
-    "note": "Secured, current"
+    "note": "Parent: packing credit in USD/EUR at 2.86%-6.83% p.a., repayable within 180 days, secured against foreign currency receivables"
    },
    {
     "lender_or_type": "Fixed rate borrowings",
@@ -2046,54 +2383,39 @@
   ],
   "capex_plans": [
    {
-    "item": "400 MLD SWRO Desalination Plant at Perur, Chennai",
-    "amount_cr": 4400,
-    "timeline": "42-month DBO contract + 20 years O&M"
-   },
-   {
-    "item": "200 MLD STP at Pagla, Dhaka",
-    "amount_cr": null,
-    "timeline": "40 months execution + 5 years O&M"
-   },
-   {
-    "item": "RenewSys Effluent Recycle Plant with ZLD, Hyderabad",
-    "amount_cr": null,
-    "timeline": "Commissioning by November 2026"
-   },
-   {
-    "item": "GAIL (India) Limited - Pata, Uttar Pradesh water treatment infrastructure",
-    "amount_cr": null,
-    "timeline": "24 months + 6 months O&M"
-   },
-   {
-    "item": "North Chennai TRU Water Private Limited - 45 MLD TTRO Plant at Kodungaiyur",
-    "amount_cr": null,
-    "timeline": "20 years RFOMT"
-   },
-   {
-    "item": "Capex investments aligned with pollution control business focus",
+    "item": "No new capital allocations made in ODI entities during FY 2025-26",
     "amount_cr": null,
     "timeline": "FY 2025-26"
    },
    {
-    "item": "Solar Power Installation \u2013 International Projects (Zambia)",
+    "item": "RenewSys India Pvt. Ltd. 2 GW Solar PV Cell Manufacturing Facility at FabCity, Hyderabad",
     "amount_cr": null,
-    "timeline": "FY 2025-26"
-   },
-   {
-    "item": "Energy Efficiency Improvements \u2013 Pumping Stations, Ajmer (ESCO-based O&M)",
-    "amount_cr": null,
-    "timeline": "Ongoing, 2 out of 3 stations upgraded"
+    "timeline": "Engineering 95%, Material ordering 99%, Manufacturing & Supply 50%, Construction & Commissioning 23%"
    },
    {
     "item": "Renewable Power Procurement \u2013 Global Head Office (WABAG House)",
     "amount_cr": null,
-    "timeline": "Completed in FY 2026"
+    "timeline": "FY 2026"
    },
    {
     "item": "Renewable Power \u2013 400 MLD Desalination Project, Perur",
     "amount_cr": null,
-    "timeline": "Ongoing, progressing towards 100% renewable power"
+    "timeline": "ongoing"
+   },
+   {
+    "item": "Solar Power Installation \u2013 International Projects (Zambia)",
+    "amount_cr": null,
+    "timeline": "installed"
+   },
+   {
+    "item": "Energy Efficiency Improvements \u2013 Pumping Stations, Ajmer",
+    "amount_cr": null,
+    "timeline": "2 out of 3 upgraded"
+   },
+   {
+    "item": "Power Optimization Studies \u2013 O&M Sites",
+    "amount_cr": null,
+    "timeline": "initiated"
    },
    {
     "item": "Capital expenditure",
@@ -2111,11 +2433,6 @@
     "party": "Promoters, Directors, Key Managerial Personnel, Senior Management, other designated persons",
     "nature": "Transactions in ordinary course of business at arm's length basis",
     "amount_cr": null
-   },
-   {
-    "party": "DK Sewage Project Private Limited (group company)",
-    "nature": "CSR contribution",
-    "amount_cr": 0.0432
    },
    {
     "party": "Related parties",
@@ -2138,19 +2455,24 @@
     "amount_cr": null
    },
    {
+    "party": "Related parties (Promoters, Directors or their relatives, management, its subsidiaries etc.)",
+    "nature": "Transactions with related parties are mentioned in the financial statements",
+    "amount_cr": null
+   },
+   {
     "party": "Ganga STP Project Private Limited",
-    "nature": "Unsecured loans granted and renewed",
-    "amount_cr": 1.2
+    "nature": "Unsecured loan granted and renewed during the year",
+    "amount_cr": 1.17
    },
    {
     "party": "DK Sewage Project Private Limited",
-    "nature": "Unsecured loans granted and renewed",
-    "amount_cr": 12.2
+    "nature": "Unsecured loan granted and renewed during the year",
+    "amount_cr": 0.14
    },
    {
     "party": "Ghaziabad Water Solutions Private Limited",
-    "nature": "Unsecured loans granted and renewed",
-    "amount_cr": 5.0
+    "nature": "Unsecured loan granted and renewed during the year",
+    "amount_cr": 0.01
    },
    {
     "party": "inter company",
@@ -2158,18 +2480,18 @@
     "amount_cr": -0.81
    },
    {
-    "party": "Related parties",
+    "party": "Trade receivables from related parties",
     "nature": "Trade receivables",
     "amount_cr": 10.95
    },
    {
-    "party": "Related parties",
-    "nature": "Dues from related parties (Other financial assets)",
+    "party": "Dues from related parties (Other financial assets)",
+    "nature": "Other financial assets",
     "amount_cr": 1.98
    },
    {
-    "party": "Related parties",
-    "nature": "Loans to related parties",
+    "party": "Loans to related parties",
+    "nature": "Loans",
     "amount_cr": 2.2
    },
    {
@@ -2194,7 +2516,7 @@
    },
    {
     "party": "Subsidiaries",
-    "nature": "Other income",
+    "nature": "Other Income",
     "amount_cr": 1.3
    },
    {
@@ -2219,7 +2541,7 @@
    },
    {
     "party": "Associates",
-    "nature": "Other income",
+    "nature": "Other Income",
     "amount_cr": 2.0
    },
    {
@@ -2229,23 +2551,13 @@
    },
    {
     "party": "Joint venture",
-    "nature": "Investments",
+    "nature": "Creditors/Payables",
     "amount_cr": 0
    },
    {
     "party": "KMP and other related party",
-    "nature": "Remuneration - Salaries including bonus",
-    "amount_cr": 14.3
-   },
-   {
-    "party": "KMP and other related party",
-    "nature": "Remuneration - Post employment and termination benefits",
-    "amount_cr": 1.0
-   },
-   {
-    "party": "KMP and other related party",
-    "nature": "Remuneration - Commission",
-    "amount_cr": 0.8
+    "nature": "Creditors/Payables",
+    "amount_cr": 1.2
    },
    {
     "party": "Related parties",
@@ -2254,11 +2566,11 @@
    },
    {
     "party": "Related parties",
-    "nature": "Loans to related parties",
+    "nature": "Loans",
     "amount_cr": 22.0
    },
    {
-    "party": "Associates (Windhoek Goreangab Operating Company (Pty) Limited, VA Tech Wabag and Roots Contracting LLC, DK Sewage Project Private Limited, Ganga STP Project Private Limited)",
+    "party": "Associates (Windhoek Goreangab Operating Company (Pty) Limited, Namibia; VA Tech Wabag and Roots Contracting LLC, Qatar; DK Sewage Project Private Limited, India; Ganga STP Project Private Limited, India)",
     "nature": "Sales of goods and services",
     "amount_cr": 13.8
    },
@@ -2283,11 +2595,6 @@
     "amount_cr": 1.2
    },
    {
-    "party": "Joint Venture (Ghaziabad Bio Energy Private Limited)",
-    "nature": "Investments",
-    "amount_cr": 0.0
-   },
-   {
     "party": "KMP and other related parties",
     "nature": "Remuneration - Salaries including bonus",
     "amount_cr": 14.3
@@ -2304,7 +2611,7 @@
    },
    {
     "party": "Mr. Rohan Mittal",
-    "nature": "Promoter Group, relative of Promoter and Chairman & Managing Director, holding office or place of profit as Head - Strategy & Business Growth, GCC Region",
+    "nature": "Promoter Group, relative of Chairman & Managing Director, holding office or place of profit as Head - Strategy & Business Growth, GCC Region",
     "amount_cr": 1.5
    },
    {
@@ -2319,131 +2626,11 @@
     "amount_cr": 4.9
    },
    {
-    "nature": "Telangana Value Added Tax Act - Tax dispute",
-    "amount_cr": 2.3
+    "nature": "Disputed tax demands under various state VAT, CST, GST, Customs, and Income Tax acts",
+    "amount_cr": 21.47
    },
    {
-    "nature": "Central Sales Tax Act, 1956 read with Gujarat Value Added Tax Act, 2003 - Tax & Penalty",
-    "amount_cr": 11.4
-   },
-   {
-    "nature": "Central Sales Tax Act, 1956 read with Gujarat Value Added Tax Act, 2003 - Tax, interest & penalty",
-    "amount_cr": 15.2
-   },
-   {
-    "nature": "Central Sales Tax Act, 1956 read with West Bengal Value Added Tax Act, 2003 - Tax & Penalty",
-    "amount_cr": 6.3
-   },
-   {
-    "nature": "Chattisgarh VAT entry Tax and CST - Tax",
-    "amount_cr": 0.2
-   },
-   {
-    "nature": "Delhi Value Added Tax Act, 2004 - Tax",
-    "amount_cr": 0.5
-   },
-   {
-    "nature": "Gujarat Value Added Tax Act, 2003 - Tax & Penalty",
-    "amount_cr": 8.1
-   },
-   {
-    "nature": "Haryana Value Added Tax - Tax",
-    "amount_cr": 0.1
-   },
-   {
-    "nature": "Haryana Value Added Tax - Tax & penalty",
-    "amount_cr": 0.3
-   },
-   {
-    "nature": "Kerala Value Added Tax Act, 2003 - Tax & Penalty",
-    "amount_cr": 0.9
-   },
-   {
-    "nature": "Maharashtra Value Added Tax Act, 2005 - Tax & Penalty",
-    "amount_cr": 0.8
-   },
-   {
-    "nature": "Odisha Value Added Tax Act, 2005 - Tax & Penalty",
-    "amount_cr": 8.9
-   },
-   {
-    "nature": "Odisha Value Added Tax Act, 2005 - Tax",
-    "amount_cr": 0.2
-   },
-   {
-    "nature": "Uttar Pradesh Entry Tax Act - Tax",
-    "amount_cr": 0.4
-   },
-   {
-    "nature": "Uttar Pradesh Value Added Tax Act - Tax",
-    "amount_cr": 22.5
-   },
-   {
-    "nature": "Gujarat Value Added Tax Act, 2003 - Tax, Interest & penalty",
-    "amount_cr": 6.1
-   },
-   {
-    "nature": "Service tax under Finance Act, 1994 - Tax",
-    "amount_cr": 0.1
-   },
-   {
-    "nature": "West Bengal Value Added Tax Act, 2003 - Tax & Penalty",
-    "amount_cr": 3.5
-   },
-   {
-    "nature": "West Bengal Entry Tax Act - Tax, Interest & Penalty",
-    "amount_cr": 1.2
-   },
-   {
-    "nature": "Assam GST Act - Tax, Interest & Penalty",
-    "amount_cr": 0.7
-   },
-   {
-    "nature": "Chattisgarh GST Act - Tax Interest & Penalty",
-    "amount_cr": 1.2
-   },
-   {
-    "nature": "Gujarat GST Act - Tax Interest & Penalty",
-    "amount_cr": 18.0
-   },
-   {
-    "nature": "Karnataka GST Act - Tax Interest & Penalty",
-    "amount_cr": 8.9
-   },
-   {
-    "nature": "Odisha GST Act - Tax & Penalty",
-    "amount_cr": 7.8
-   },
-   {
-    "nature": "Punjab GST Act - Tax",
-    "amount_cr": 2.3
-   },
-   {
-    "nature": "Rajasthan GST Act - Tax & Penalty",
-    "amount_cr": 1.4
-   },
-   {
-    "nature": "Uttar Pradesh - GST Act - Tax Interest & Penalty",
-    "amount_cr": 7.1
-   },
-   {
-    "nature": "West Bengal GST Act - Tax Interest & Penalty",
-    "amount_cr": 4.2
-   },
-   {
-    "nature": "Customs Act - Tax & Interest",
-    "amount_cr": 87.2
-   },
-   {
-    "nature": "Income Tax Act, 1961 - Tax & Penalty",
-    "amount_cr": 9.2
-   },
-   {
-    "nature": "Income Tax Act, 1961 - Tax & Interest",
-    "amount_cr": 9.4
-   },
-   {
-    "nature": "Corporate guarantee for securing banking lines of subsidiaries",
+    "nature": "Corporate guarantee for securing banking lines",
     "amount_cr": 4.9
    },
    {
@@ -2455,10 +2642,6 @@
     "amount_cr": 227.9
    },
    {
-    "nature": "Guarantees issued by the Company for subsidiaries",
-    "amount_cr": 4.9
-   },
-   {
     "nature": "Shares of contingent liabilities in subsidiaries with respect of income tax matters",
     "amount_cr": 0.3
    },
@@ -2468,16 +2651,14 @@
    }
   ],
   "litigation": [
-   "No Corporate Insolvency Resolution Process initiated under IBC, 2016 during the year",
+   "No Corporate Insolvency Resolution Process initiated under IBC 2016",
    "No significant or material orders passed by regulators, courts or tribunals impacting going concern status or future operations",
-   "Multiple tax disputes pending across various forums (High Courts, Tribunals, Commissioner Appeals) for VAT, CST, GST, Service Tax, Customs, and Income Tax",
-   "Customs Act dispute of Rs 872 million pending at Bombay High Court",
+   "No one-time settlement with any bank or financial institution",
+   "Multiple disputed tax cases pending at various forums (High Courts, Tribunals, Commissioner Appeals) under VAT, CST, GST, Customs, and Income Tax acts across Telangana, Gujarat, West Bengal, Chhattisgarh, Delhi, Haryana, Kerala, Maharashtra, Odisha, Uttar Pradesh, Assam, Karnataka, Punjab, Rajasthan, and Bombay High Court for Customs",
    "Income Tax disputes for AY 2010-11, 2014-15, 2015-16 to 2018-19, 2020-21 to 2023-24 pending at High Court and Commissioner of Income Tax (Appeals)",
-   "No benami property proceedings initiated or pending",
    "Income tax demands contested in appeal for various assessment years",
    "Indirect tax matters under dispute contested in appeal for various years",
    "the Group, as detailed in Note 46 to the consolidated financial statements, has disclosed the impact of pending litigations on its consolidated financial position of the Group",
-   "Provisions for legal disputes recognized when present obligation exists and outflow is probable",
    "Income tax demand including interest contested in appeal for various assessment years",
    "Indirect tax matters under dispute including interest contested in appeal for various years"
   ]

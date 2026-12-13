@@ -6,11 +6,11 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 1108280,
  "chunks": 25,
- "chunks_ok": 24,
- "reread": 0,
+ "chunks_ok": 25,
+ "reread": 1,
  "facts": {
   "business": {
-   "description": "Godrej Agrovet Limited is a diversified agri-business company deeply connected to India's agricultural economy, operating across Animal Nutrition, Crop Care, Vegetable Oil (Oil Palm), Dairy, and Poultry & Processed Foods segments. The company focuses on improving farmer productivity and helping feed the nation.",
+   "description": "Godrej Agrovet Limited is a diversified agri-business company operating in Animal Nutrition, Crop Care, Vegetable Oil (Oil Palm), Dairy, Poultry and Processed Food, and other businesses. It is part of the Godrej Industries Group.",
    "products": [
     {
      "name": "Animal Nutrition",
@@ -23,7 +23,7 @@
      "note": "Segment revenue share FY26"
     },
     {
-     "name": "Vegetable Oil (Oil Palm)",
+     "name": "Vegetable Oil",
      "share_of_revenue_pct": 18.8,
      "note": "Segment revenue share FY26"
     },
@@ -45,32 +45,47 @@
     {
      "name": "Animal Nutrition (cattle feed, layer feed, aqua feed, specialty nutrition)",
      "share_of_revenue_pct": null,
-     "note": "Largest contributor to revenues; launched Dhanalaxmi G premium cattle feed and Bypro Plus protein formulation"
+     "note": "Largest contributor to revenues; launched Dhanalaxmi G (premium cattle feed) and Bypro Plus (enhanced protein formulation)"
     },
     {
      "name": "Crop Care (agrochemicals, herbicides, insecticides)",
      "share_of_revenue_pct": null,
-     "note": "Operated in challenging environment; launched Ashitaka in maize and Takai in paddy; expanded crop coverage"
+     "note": "Launched Ashitaka in maize and Takai in paddy; expanded crop coverage beyond traditional focus areas"
     },
     {
      "name": "Oil Palm (crude palm oil, allied products, palm kernel oil)",
      "share_of_revenue_pct": null,
-     "note": "Strong performance; PKO refinery under construction expected to commence FY 2026-27"
+     "note": "Strong performance; PKO refinery under construction, expected to commence FY 2026-27"
     },
     {
      "name": "Dairy (milk, paneer, badam milk, value-added products)",
      "share_of_revenue_pct": null,
-     "note": "Faced challenging environment; launched \u20b999 paneer and \u20b920 Badam Milk affordable packs"
+     "note": "Launched \u20b999 paneer and \u20b920 Badam Milk; focused on branded and value-added strategy"
     },
     {
      "name": "Poultry & Processed Foods (ready-to-cook, ready-to-eat)",
      "share_of_revenue_pct": null,
-     "note": "Strategic shift towards branded value-added processed foods; resilience amid feed cost volatility"
+     "note": "Strategic shift towards branded and value-added processed foods"
+    },
+    {
+     "name": "Vegetable Oil (Oil Palm)",
+     "share_of_revenue_pct": null,
+     "note": "Crude palm oil and allied products; Fresh Fruit Bunch (FFB) processing; Samadhan Center network for farmer engagement"
     },
     {
      "name": "Poultry and Processed Foods",
      "share_of_revenue_pct": null,
-     "note": "through subsidiary Godrej Foods Limited (formerly Godrej Tyson Foods Limited) under brands 'Real Good Chicken' and 'Yummiez'"
+     "note": "Through subsidiary Godrej Foods Limited (formerly Godrej Tyson Foods Limited) under brands 'Real Good Chicken' and 'Yummiez'"
+    },
+    {
+     "name": "Cattle Genetics",
+     "share_of_revenue_pct": null,
+     "note": "Through subsidiary Godrej Cattle Genetics Private Limited; in-vitro production of high-quality cows"
+    },
+    {
+     "name": "Agrochemical Active Ingredients",
+     "share_of_revenue_pct": null,
+     "note": "Through subsidiary Astec LifeSciences Limited; technical, bulk, formulations, intermediate products; exports to ~17 countries"
     },
     {
      "name": "Ashitaka",
@@ -85,27 +100,22 @@
     {
      "name": "Animal Feeds",
      "share_of_revenue_pct": 64,
-     "note": "Manufacture and marketing of Animal Feeds"
-    },
-    {
-     "name": "Vegetable Oil",
-     "share_of_revenue_pct": 10,
-     "note": "Manufacture and marketing of Vegetable Oils"
+     "note": "Manufacture and marketing of Animal Feeds including Cattle Feed, Poultry Feed, Aqua Feed and Specialty Feed"
     },
     {
      "name": "Animal Nutrition (Cattle Feed)",
      "share_of_revenue_pct": null,
-     "note": "BIS certified plants, direct procurement from farmers/mandis"
+     "note": "Pan-India manufacturing presence; directly procures majority of grains input from farmers/mandis near manufacturing locations"
     },
     {
      "name": "Vegetable Oils (Oil Palm)",
      "share_of_revenue_pct": null,
-     "note": "IPOS Framework verification certification, procures FFB from farmers across government-allocated districts"
+     "note": "Procures Fresh Fruit Bunches from farmers across Government-allocated districts accounting for >90% of input costs; IPOS Framework verification certification"
     },
     {
      "name": "Godrej Cattle Genetics",
      "share_of_revenue_pct": null,
-     "note": "Breeding and production of high genetic potential animals, daily performance monitoring using state-of-the-art software"
+     "note": "Specializes in breeding and production of highest genetic potential animals; invests in procuring best donors from across India"
     },
     {
      "name": "Animal Feed",
@@ -118,9 +128,19 @@
      "note": "Oil Palm business with cogeneration plant"
     },
     {
+     "name": "Aqua",
+     "share_of_revenue_pct": null,
+     "note": "Aqua business"
+    },
+    {
      "name": "Crop Protection",
      "share_of_revenue_pct": null,
-     "note": "Agrochemical products"
+     "note": "Crop Protection business"
+    },
+    {
+     "name": "Crop protection products",
+     "share_of_revenue_pct": null,
+     "note": "Involves significant judgement in estimation of accrual for sales returns"
     },
     {
      "name": "crop care & agricultural inputs",
@@ -133,14 +153,9 @@
      "note": ""
     },
     {
-     "name": "Computer Software",
+     "name": "Oil palm saplings",
      "share_of_revenue_pct": null,
-     "note": "Amortized over 6 years"
-    },
-    {
-     "name": "Non-Compete",
-     "share_of_revenue_pct": null,
-     "note": "Amortized over the period of the agreement i.e. 10 years"
+     "note": "Trading operations: purchased 29,95,000 saplings in 2026, 22,39,381 in 2025"
     },
     {
      "name": "poultry",
@@ -153,37 +168,32 @@
      "note": ""
     },
     {
-     "name": "Oil palm saplings",
+     "name": "Poultry (PS Birds, Hatching eggs, Broilers)",
      "share_of_revenue_pct": null,
-     "note": "Trading operations: purchases saplings and sells once desired growth achieved"
-    },
-    {
-     "name": "PS Birds / Hatching eggs / Broilers",
-     "share_of_revenue_pct": null,
-     "note": "Biological assets - poultry"
+     "note": "Biological assets measured at fair value; price management by diverting live birds for processing when prices fall"
     },
     {
      "name": "Cattle",
      "share_of_revenue_pct": null,
-     "note": "Biological assets - cattle for milk"
+     "note": "Biological assets measured at fair value; milk sales through marketing tie-ups"
     }
    ],
    "customers": [
     "farmers",
-    "dairy farmers",
-    "aqua farmers",
-    "cotton farmers",
-    "bamboo farmers",
     "consumers",
     "rural consumers",
     "urban consumers",
     "livestock sector",
     "agriculture sector",
+    "Farmers (for Animal Nutrition, Crop Care, Oil Palm, Aqua Feed)",
     "Aquaculture industry",
     "Dealers/Distributors",
+    "Dairy farmers",
     "Oil palm farmers",
+    "distributors",
     "smallholder farmers",
-    "distributors"
+    "marginal farmers",
+    "Large number of customers"
    ],
    "geographies": [
     {
@@ -207,11 +217,7 @@
      "share_pct": null
     },
     {
-     "name": "exports to approximately 17 countries",
-     "share_pct": null
-    },
-    {
-     "name": "National",
+     "name": "National (India)",
      "share_pct": 99.78
     },
     {
@@ -223,24 +229,12 @@
      "share_pct": null
     },
     {
-     "name": "Andhra Pradesh (Oil Palm)",
+     "name": "Andhra Pradesh",
      "share_pct": null
-    },
-    {
-     "name": "Ariyalur & Varanavasi",
-     "share_pct": null
-    },
-    {
-     "name": "Gujarat Industrial Development Corporation (GIDC)",
-     "share_pct": null
-    },
-    {
-     "name": "India",
-     "share_pct": 99.8
     },
     {
      "name": "Outside India",
-     "share_pct": 0.2
+     "share_pct": null
     }
    ],
    "plants": [
@@ -254,18 +248,6 @@
     },
     {
      "location": "Varanavasi (Ariyalur, Tamil Nadu)",
-     "capacity": ""
-    },
-    {
-     "location": "Chintalapudi (Andhra Pradesh)",
-     "capacity": ""
-    },
-    {
-     "location": "Seethanagaram (West Godavari District, Andhra Pradesh)",
-     "capacity": ""
-    },
-    {
-     "location": "Ch. Pothepalli (West Godavari District, Andhra Pradesh)",
      "capacity": ""
     },
     {
@@ -285,31 +267,19 @@
      "capacity": ""
     },
     {
-     "location": "Khanna (Ludhiana - Punjab)",
+     "location": "Chintalapudi (Andhra Pradesh)",
      "capacity": ""
     },
     {
-     "location": "Ikolaha (Ludhiana - Punjab)",
+     "location": "Seethanagaram (West Godavari District, Andhra Pradesh)",
      "capacity": ""
     },
     {
-     "location": "Kharagpur (West Bengal)",
-     "capacity": ""
-    },
-    {
-     "location": "Khurda (Orissa)",
-     "capacity": ""
-    },
-    {
-     "location": "Chandauli (Uttar Pradesh)",
+     "location": "Ch. Pothepalli (West Godavari District, Andhra Pradesh)",
      "capacity": ""
     },
     {
      "location": "Unnao (Uttar Pradesh)",
-     "capacity": ""
-    },
-    {
-     "location": "Erode (Tamil Nadu)",
      "capacity": ""
     },
     {
@@ -337,6 +307,34 @@
      "capacity": ""
     },
     {
+     "location": "Khanna (Ludhiana - Punjab)",
+     "capacity": ""
+    },
+    {
+     "location": "Ikolaha (Ludhiana - Punjab)",
+     "capacity": ""
+    },
+    {
+     "location": "Kharagpur (West Bengal)",
+     "capacity": ""
+    },
+    {
+     "location": "Khurda (Orissa)",
+     "capacity": ""
+    },
+    {
+     "location": "Chandauli (Uttar Pradesh)",
+     "capacity": ""
+    },
+    {
+     "location": "Hajipur (Bihar)",
+     "capacity": ""
+    },
+    {
+     "location": "Erode (Tamil Nadu)",
+     "capacity": ""
+    },
+    {
      "location": "strategically located manufacturing facilities across India",
      "capacity": "not specified"
     },
@@ -345,35 +343,7 @@
      "capacity": "not specified"
     },
     {
-     "location": "Adi Godrej Centre for Chemical Research and Development (Astec LifeSciences)",
-     "capacity": "not specified"
-    },
-    {
-     "location": "Miraj (Sangli - Maharashtra), Khanna (Ludhiana - Punjab), Dhule (Maharashtra), Khurda (Orissa), Kondapalli (Andhra Pradesh), Chandauli (Uttar Pradesh), Kharagpur (West Bengal), Erode (Tamil Nadu), Hajipur (Bihar), Tumkur (Karnataka), Ikolaha (Ludhiana, Punjab), Unnao (Uttar Pradesh), Medchal (Andhra Pradesh)",
-     "capacity": ""
-    },
-    {
-     "location": "Hanuman Junction (Andhra Pradesh), Barabanki (Uttar Pradesh)",
-     "capacity": ""
-    },
-    {
-     "location": "Samba (Jammu) and Lote Parshuram (Ratnagiri, Maharashtra)",
-     "capacity": ""
-    },
-    {
-     "location": "Valpoi (Sattari, Goa), Ch. Pothepalli (West Godavari District, Andhra Pradesh), Varanavasi (Ariyalur, Tamil Nadu), Chintalapudi (Andhra Pradesh), Kolasib (Mizoram), Seethanagaram (West Godavari District, Andhra Pradesh)",
-     "capacity": ""
-    },
-    {
-     "location": "Bani unit",
-     "capacity": "Originally designed for poultry feed manufacturing; aqua feed production commenced"
-    },
-    {
      "location": "Kondapalli (Andhra Pradesh)",
-     "capacity": ""
-    },
-    {
-     "location": "Hajipur (Bihar)",
      "capacity": ""
     },
     {
@@ -385,19 +355,159 @@
      "capacity": ""
     },
     {
+     "location": "Bani unit",
+     "capacity": "Aqua feed production commenced at plant originally designed for poultry feed manufacturing"
+    },
+    {
      "location": "Pan-India manufacturing locations",
-     "capacity": "Not specified"
-    },
-    {
-     "location": "Kondapalli, Barabanki, Hanuman Junction, Ariyalur, Chintampalli-AP2, Kolasib, Pothepalli-AP1, Seethanagaram-AP3 (Aqua)",
      "capacity": ""
     },
     {
-     "location": "Erode, Pollachi New CF F727, Pollachi PF F726, Tumkur, Kondapalli, Medchal, Miraj, Dhule, Sarsa, Anand, Vaghasi, Baramati 3, Baramati new B2, Khanna, Ikolaha, New Ajmer, Hajipur, Varanasi-Chandauli, Kharagpur, Purnia, Bani, Raipur New, Unnao, Varanasi, Bundi, Miraj, Nashik, Sachin, Hubli, Chiplun (Animal Feed)",
+     "location": "Cattle feed plants",
+     "capacity": "BIS certified"
+    },
+    {
+     "location": "Kondapalli",
      "capacity": ""
     },
     {
-     "location": "Jammu (Crop Protection)",
+     "location": "Barabanki",
+     "capacity": ""
+    },
+    {
+     "location": "Hanuman Junction",
+     "capacity": ""
+    },
+    {
+     "location": "Ariyalur",
+     "capacity": ""
+    },
+    {
+     "location": "Chintampalli-AP2",
+     "capacity": ""
+    },
+    {
+     "location": "Kolasib",
+     "capacity": ""
+    },
+    {
+     "location": "Pothepalli-AP1",
+     "capacity": ""
+    },
+    {
+     "location": "Seethanagaram-AP3",
+     "capacity": ""
+    },
+    {
+     "location": "Erode",
+     "capacity": ""
+    },
+    {
+     "location": "Pollachi New CF F727",
+     "capacity": ""
+    },
+    {
+     "location": "Pollachi PF F726",
+     "capacity": ""
+    },
+    {
+     "location": "Tumkur",
+     "capacity": ""
+    },
+    {
+     "location": "Medchal",
+     "capacity": ""
+    },
+    {
+     "location": "Miraj",
+     "capacity": ""
+    },
+    {
+     "location": "Dhule",
+     "capacity": ""
+    },
+    {
+     "location": "Sarsa, Anand",
+     "capacity": ""
+    },
+    {
+     "location": "Vaghasi",
+     "capacity": ""
+    },
+    {
+     "location": "Baramati 3",
+     "capacity": ""
+    },
+    {
+     "location": "Baramati new B2",
+     "capacity": ""
+    },
+    {
+     "location": "Khanna",
+     "capacity": ""
+    },
+    {
+     "location": "Ikolaha",
+     "capacity": ""
+    },
+    {
+     "location": "New Ajmer",
+     "capacity": ""
+    },
+    {
+     "location": "Hajipur",
+     "capacity": ""
+    },
+    {
+     "location": "Varanasi-Chandauli",
+     "capacity": ""
+    },
+    {
+     "location": "Kharagpur",
+     "capacity": ""
+    },
+    {
+     "location": "Purnia",
+     "capacity": ""
+    },
+    {
+     "location": "Bani",
+     "capacity": ""
+    },
+    {
+     "location": "Raipur New",
+     "capacity": ""
+    },
+    {
+     "location": "Unnao",
+     "capacity": ""
+    },
+    {
+     "location": "Varanasi",
+     "capacity": ""
+    },
+    {
+     "location": "Bundi",
+     "capacity": ""
+    },
+    {
+     "location": "Nashik",
+     "capacity": ""
+    },
+    {
+     "location": "Sachin",
+     "capacity": ""
+    },
+    {
+     "location": "Hubli",
+     "capacity": ""
+    },
+    {
+     "location": "Chiplun",
+     "capacity": ""
+    },
+    {
+     "location": "Jammu",
      "capacity": ""
     },
     {
@@ -410,25 +520,23 @@
     "agriculture",
     "animal husbandry",
     "dairy",
-    "aquaculture",
-    "food processing",
-    "consumer foods",
-    "animal nutrition",
-    "crop protection",
-    "edible oils",
-    "dairy products",
-    "poultry and processed foods",
     "poultry",
+    "aquaculture",
+    "consumer food",
+    "animal nutrition",
     "processed foods",
+    "edible oils",
+    "animal feed",
+    "oil palm",
     "Rice crops",
-    "Oil palm farmers",
     "agri",
-    "Crop Care",
-    "Vegetable Oils",
+    "Food processing",
     "Dairy farming",
     "Oil palm cultivation",
-    "Oil Palm",
-    "Vegetable Oil"
+    "Crop protection",
+    "Aqua",
+    "Vegetable Oil",
+    "Crop Care"
    ],
    "brands_or_certifications": [
     "RSPO",
@@ -445,13 +553,14 @@
     "Ashitaka",
     "Takai",
     "Samadhan centres",
+    "Adi Godrej Centre for Chemical Research and Development",
     "Godrej Jersey",
     "Real Good Chicken",
     "Yummiez",
     "Samadhan Center",
-    "BIS certification (cattle feed plants)",
+    "BIS certification for cattle feed plants",
     "ISO 27001:2021",
-    "IPOS Framework verification certification",
+    "Indian Palm Oil Sustainability (IPOS) Framework verification",
     "India Plastic Pact 2021 signatory",
     "ISO 45001:2018",
     "Extended Producer Responsibility (EPR) compliant",
@@ -467,14 +576,15 @@
     "chemical intermediates",
     "grains",
     "oilseeds",
-    "Commodities (imported or domestically procured)",
+    "Commodities (imported or domestically procured) utilized in manufacturing operations",
     "Processed commodities",
     "Fresh Fruit Bunches (FFB)",
     "Agri-commodities for feed business",
     "palm fruits",
     "shell",
     "cow dung",
-    "agro residue"
+    "agro residue",
+    "biomass"
    ]
   },
   "outlook": [
@@ -495,44 +605,44 @@
     "period": "ongoing"
    },
    {
-    "statement": "India's growth outlook remains structurally strong with IMF projecting GDP growth of 6.5% for FY27 and FY28, retaining India's position as fastest growing major economy globally",
-    "period": "FY27 and FY28"
+    "statement": "India's growth outlook remains structurally strong; IMF projects GDP growth of 6.5% for FY27 and FY28. Indian agricultural sector structurally well positioned over medium term despite near-term headwinds from weather uncertainty and geopolitical factors. Initial long range forecast for 2026 southwest monsoon indicates below normal rainfall, raising downside risks to kharif sowing.",
+    "period": "FY27, FY28, medium term"
    },
    {
-    "statement": "Indian agricultural sector structurally well positioned over medium term despite near-term headwinds from weather uncertainty and geopolitical factors; 2026 southwest monsoon forecast indicates below normal rainfall",
+    "statement": "Animal Nutrition: Underlying demand fundamentals remain strong; long term outlook for ACI GAVL (Bangladesh) positive driven by structural growth in livestock sector, increasing formalization of feed consumption.",
+    "period": "medium to long term"
+   },
+   {
+    "statement": "Crop Care: Focused on driving recovery and sustainable growth through innovation-led portfolio expansion, increased R&D investments, strategic collaborations and deeper penetration across wider range of crops.",
     "period": "medium term"
    },
    {
-    "statement": "Animal Nutrition: Underlying demand fundamentals remain strong; long term outlook for ACI GAVL positive driven by structural growth in livestock sector and increasing formalization of feed consumption",
+    "statement": "Astec LifeSciences: Accelerating CDMO business remains key strategic priority; well positioned to drive higher asset utilization, improve profitability, and build more resilient earnings profile over medium term.",
+    "period": "medium term"
+   },
+   {
+    "statement": "Oil Palm: Fully committed to further margin expansion through downstream integration and value-added opportunities; PKO refinery expected to commence operations in FY 2026-27. Well positioned to deliver sustained growth, superior margins, and attractive returns over medium to long-term.",
+    "period": "FY 2026-27, medium to long term"
+   },
+   {
+    "statement": "Dairy: Demand for branded dairy products remains structurally favorable; positioned to participate effectively in long term growth opportunities as operating conditions stabilize and input cost pressures moderate.",
     "period": "long term"
    },
    {
-    "statement": "Crop Care: Focused on driving recovery and sustainable growth through innovation-led portfolio expansion, increased R&D investments, strategic collaborations and deeper penetration across wider range of crops",
-    "period": "medium term"
-   },
-   {
-    "statement": "Astec LifeSciences: Accelerating CDMO business remains key strategic priority; well positioned to drive higher asset utilization, improve profitability and build more resilient earnings profile over medium term",
-    "period": "medium term"
-   },
-   {
-    "statement": "Oil Palm: Fully committed to further margin expansion through downstream integration and value-added opportunities; PKO refinery expected to commence operations in FY 2026-27; well positioned for sustained growth, superior margins and attractive returns over medium to long-term",
-    "period": "medium to long-term"
-   },
-   {
-    "statement": "Dairy: Demand for branded dairy products remains structurally favorable supported by rising urbanization, health awareness and shift towards organized players; positioned to participate in long term growth as conditions stabilize",
-    "period": "long term"
-   },
-   {
-    "statement": "Poultry & Processed Foods: Favorable consumption trends for protein-rich, convenient and branded foods expected to support growth over medium to long-term as input cost volatility moderates and operating leverage improves",
-    "period": "medium to long-term"
+    "statement": "Poultry & Processed Foods: Favorable consumption trends for protein-rich, convenient and branded foods expected to support growth over medium to long-term as input cost volatility moderates and operating leverage improves.",
+    "period": "medium to long term"
    },
    {
     "statement": "With the expansion of manufacturing capacity of certain existing products and introduction of certain new products as planned by the Company, it is likely to increase productivity and consequent increase in profits.",
     "period": "future"
    },
    {
+    "statement": "The Board of Directors of your Company is of the opinion that, at present, there are no elements of risks which may threaten the existence of your Company.",
+    "period": "present"
+   },
+   {
     "statement": "SBTi Commitment \u2013 Reduction in Scope 1 & 2 greenhouse gas emissions by 37.5% and Scope 3 emissions by 16% by FY 2034-35, aligning to climate science of well below 2-degree scenario. Commitment of net zero in Scope 1 & 2 by FY'35.",
-    "period": "By FY 2034-35 / FY 2035"
+    "period": "By FY 2034-35 / FY'35"
    },
    {
     "statement": "Transition towards Renewable Energy Portfolio - Targeting 90% of total energy consumption through renewable sources by installation of Solar PV panels, green power procurement and solar captive projects.",
@@ -541,38 +651,37 @@
    {
     "statement": "Consortium Approach to Value Chain Emission \u2013 Plan to create consortium of interested companies to develop programs based on regenerative agriculture framework, targeted at specific commodities in specific Indian states.",
     "period": "Not specified"
+   },
+   {
+    "statement": "The Company has built a sturdy Business Continuity Plan to further strengthen our business. Its Business Continuity Plan (BCP) consists of annual budgeting, long-term budgeting, a career development plan for employees and a succession plan for all the key positions.",
+    "period": "ongoing"
    }
   ],
   "capex_plans": [
    {
     "item": "SAP S/4HANA Wave 2 implementation",
     "amount_cr": null,
-    "timeline": "FY 2026-27"
+    "timeline": "FY 2026\u201327"
    },
    {
     "item": "Solar energy deployment across manufacturing footprint",
     "amount_cr": null,
-    "timeline": "phased deployment"
+    "timeline": "phased deployment program"
    },
    {
-    "item": "Biogas-powered renewable energy from cattle waste",
+    "item": "PKO (Palm Kernel Oil) refinery",
     "amount_cr": null,
-    "timeline": "ongoing"
-   },
-   {
-    "item": "Transition from conventional fossil fuels to cleaner alternatives (biomass and natural gas)",
-    "amount_cr": null,
-    "timeline": "ongoing"
-   },
-   {
-    "item": "Palm Kernel Oil (PKO) refinery",
-    "amount_cr": null,
-    "timeline": "expected to commence operations in FY 2026-27"
+    "timeline": "Expected to commence operations in FY 2026-27; work progressing well and in full swing"
    },
    {
     "item": "Samadhan centre network expansion",
     "amount_cr": null,
-    "timeline": "FY 2025-26: added 10 new centres (5 in North East), total 24 centres"
+    "timeline": "Added 10 new centres in FY 2025-26 (including 5 in North East), total 24 centres"
+   },
+   {
+    "item": "Milk sourcing infrastructure, quality assurance systems and processing capabilities (Dairy)",
+    "amount_cr": null,
+    "timeline": "Continued investment"
    },
    {
     "item": "Manufacturing and upstream innovation facilities (MOU with MoFPI)",
@@ -620,9 +729,9 @@
     "timeline": "FY 2025-26"
    },
    {
-    "item": "Capital Work-In-Progress additions during the year",
-    "amount_cr": 338.01,
-    "timeline": "FY 2025-26"
+    "item": "Estimated value of contracts remaining to be executed on capital account (net of Advances)",
+    "amount_cr": 78.61,
+    "timeline": "As at March 31, 2026"
    }
   ],
   "risks": [
@@ -634,7 +743,7 @@
    "Lower acreage in certain key crops",
    "Regulatory disruptions",
    "Elevated milk procurement costs",
-   "Temporary demand disruptions caused by unseasonal rainfall",
+   "Unseasonal rainfall",
    "Commodity shocks",
    "Tighter financial conditions",
    "Climate change and increasing weather volatility (unseasonal rainfall, heat stress, droughts, floods, shifting monsoon patterns)",
@@ -642,8 +751,11 @@
    "Raw material availability, price volatility and supplier dependency (maize, soya, oilcakes, milk, energy, packaging materials, chemical intermediates)",
    "Regulatory, policy and compliance risks (product approvals, pricing controls, environmental norms, sustainability disclosures, product safety, labelling, quality standards, ESG expectations)",
    "Capital allocation, execution and people risks (talent availability, succession planning, digital capability absorption, project execution, integration of new initiatives)",
-   "ever-changing domestic and international market conditions, the possibility of loss or inadequacy of profit cannot be ruled out",
-   "adverse weather conditions, acreage shifts and heightened competitive and regulatory intensity across certain crops such as cotton, chilies and grapes",
+   "ever-changing domestic and international market conditions",
+   "possibility of loss or inadequacy of profit",
+   "adverse weather conditions",
+   "acreage shifts",
+   "heightened competitive and regulatory intensity",
    "The Company has developed and implemented a Risk Management Policy and in the opinion of the Board of Directors, no risks have been identified which may threaten the existence of your Company.",
    "global and domestic demand and supply conditions affecting selling prices of finished goods",
    "input availability and prices",
@@ -653,43 +765,45 @@
    "political developments",
    "litigations",
    "industrial relations",
-   "Administrative Warning from SEBI for delayed disclosures under SAST Regulations in matter of Astec Lifesciences Limited (4 instances of delay ranging from 11 to 2,725 days); company advised to be careful in future; no material impact on financial operations",
+   "SEBI Administrative Warning for delayed disclosures under SAST Regulations in matter of Astec Lifesciences Limited (4 instances of delay ranging from 11 to 2,725 days)",
    "volatility in raw material input prices poses risk for the business",
-   "The Company is exposed to currency risk in respect of transactions in foreign currency",
+   "currency risk in respect of transactions in foreign currency",
    "Commodity price risk due to volatility in raw material input prices",
    "Foreign currency risk on import purchases and export sales",
    "Water risk stewardship due to rising population, urbanization, climate change, unpredictable monsoon, diminishing groundwater resources",
-   "Occupational Health and Safety (OHS) - negative implications including harm to employees, accidents, illnesses, costs associated with injuries and absenteeism",
-   "Energy and Emissions management - environmental impact, operational costs, corporate image",
+   "Occupational Health & Safety (OHS) - negative implications",
+   "Energy and Emissions management",
    "Water consumption and freshwater dependency",
-   "Human rights and labor welfare issues in operations and value chain",
-   "Animal health and welfare risks including disease spread",
-   "water stress in manufacturing locations",
-   "environmental compliance",
-   "climate change impacts",
+   "Human rights and labor welfare in value chain",
+   "Animal health and welfare",
+   "Plastic waste management compliance",
+   "Hazardous waste disposal",
+   "E-waste management",
+   "operational impacts include those related to life safety, customer service, revenue/ cash flow, public image, regulatory, product development, competitive advantage, financial control/ reporting, liability increase",
    "Revenue recognition risk due to focus on revenue as key performance indicator creating incentive for higher revenue recognition before control transfer",
    "Estimation of accrual for sales returns in crop protection segment involves significant judgement",
    "Impairment evaluation of investments in subsidiaries involves significant estimates and judgement due to uncertainty in forecasting and discounting future cash flows",
-   "Title deeds of certain immovable properties not held in company's name (Freehold land Rs 0.04 cr, Right of Use Assets Rs 12.05 cr, Factory Building Rs 1.57 cr, Office Building Rs 0.61 cr)",
-   "Statutory dues disputes: Income tax Rs 11.32 cr, Central Excise Rs 2.16 cr, Customs Rs 1.80 cr, GST Rs 1.27 cr",
-   "Delay of 102 days in transferring Rs 0.04 cr unpaid dividend to Investor Education and Protection Fund",
-   "Regulatory and environmental risks in oil palm business",
-   "Supply and demand risks from fluctuations in price and sales volume of plants",
-   "Climate and other risks including damage from climatic changes, diseases, forest fires and other natural forces",
+   "Regulatory and environmental risks",
+   "Supply and demand risks",
+   "Climate and other risks",
    "Credit risk",
    "Liquidity risk",
    "Market risk",
    "Currency risk",
    "Interest rate risk",
-   "Impairment evaluation of Goodwill and intangible assets with indefinite life involves significant estimates and judgement due to inherent uncertainty in forecasting and discounting future cash flows.",
-   "Unfavourable remarks, qualification or adverse remarks in CARO reports for Godrej Agrovet Limited (Clause iii(e) and vii(a)), Astec Lifesciences Limited (Clause iii(e), vii(a) and xvii), and Godrej Cattle Genetics Private Limited (Clause iii(c), (d) and xvii).",
-   "Instance of delay of 102 days in transferring unpaid dividend of Rs 0.04 crores to Investor Education and Protection Fund.",
-   "In respect of one subsidiary company, absence of reporting on audit trail feature at database level of third party accounting software, unable to comment on whether audit trail was enabled and operated during the year.",
-   "Regulatory and environmental risks",
-   "Supply and demand risks - fluctuations in price and sales volume of plants and milk",
-   "Climate and other risks - damage from climatic changes, diseases, forest fires, natural forces",
-   "Risks from fluctuations in yield and health of cattle",
-   "Risks from extreme climatic changes affecting livestock"
+   "Excise duty demands relating to disputed classification, assessable values, availment of credit etc. which the Company has contested and is in appeal at various levels.",
+   "Customs duty demands relating to disputed classification which the Company has contested and is in appeal at various levels.",
+   "Income Tax appeal before the Commissioner of Income Tax (Appeals) against the Order of the Assessing Officer in which they have disallowed against sec. 14A in respect of exempt income, Depreciation on Land/ rights in Land of Godrej One and cash deposited during demonetization period.",
+   "GST demand pertains to disallowance of input tax credit claimed in Trans 1 & 2. The Company shall be filing an appeal against the impugned order in the GST Appellate Tribunal as and when the same is constituted.",
+   "Surety Bond issued on behalf of related party.",
+   "Other claims against the Company not acknowledged as debt.",
+   "Provident Fund contribution matter based on Supreme Court order dated February 28, 2019 (Surya Roshani Limited & others v/s EPFO) - impact not ascertainable.",
+   "Impairment evaluation of goodwill and intangible assets with indefinite life involves significant estimates and judgement due to inherent uncertainty in forecasting and discounting future cash flows",
+   "Unfavourable remarks, qualification or adverse remarks in CARO reports for Holding Company (Clause iii(e) and vii(a)), Astec Lifesciences Limited (Clause iii(e), vii(a) and xvii), and Godrej Cattle Genetics Private Limited (Clause iii(c), (d) and xvii)",
+   "Instance of delay of 102 days in transferring unpaid dividend of Rs 0.04 crores to Investor Education and Protection Fund",
+   "Unable to comment on audit trail feature at database level for one subsidiary's third party accounting software",
+   "Supply and demand risks for oil palm plants, milk, hatching eggs, day-old chicks, and live birds",
+   "Climate and other risks: climatic changes, diseases, forest fires, natural forces for oil palm; yield and health fluctuations for cattle; extreme climatic changes for livestock"
   ],
   "subsidiaries": [
    {
@@ -703,19 +817,14 @@
     "business": "Poultry and Processed Food"
    },
    {
-    "name": "Joint venture business in Bangladesh",
+    "name": "ACI GAVL (Bangladesh operations)",
     "holding_pct": null,
     "business": "Animal Nutrition"
    },
    {
-    "name": "ACI GAVL (Bangladesh operations)",
-    "holding_pct": null,
-    "business": "Animal Nutrition - poultry and cattle feed"
-   },
-   {
     "name": "Astec LifeSciences Limited",
     "holding_pct": null,
-    "business": "Contract Development and Manufacturing (CDMO) and enterprise portfolio of agrochemical active ingredients"
+    "business": "Agrochemicals - Contract Development and Manufacturing (CDMO) and enterprise portfolio"
    },
    {
     "name": "ACI Godrej Agrovet Private Limited",
@@ -725,37 +834,37 @@
    {
     "name": "Godvet Agrochem Limited",
     "holding_pct": 100,
-    "business": "wholly-owned subsidiary"
+    "business": "Wholly-owned subsidiary; Profit Before Tax of \u20b91.29 Crore in FY2025-26"
    },
    {
     "name": "Astec LifeSciences Limited",
     "holding_pct": 67.03,
-    "business": "manufactures agrochemical active ingredients (technical), bulk and formulations, intermediate products; exports to approximately 17 countries"
+    "business": "Manufactures agrochemical active ingredients (technical), bulk and formulations, intermediate products; sells in India and exports to ~17 countries; consolidated total income \u20b9453.21 Crore in FY2025-26"
    },
    {
     "name": "Behram Chemicals Private Limited",
     "holding_pct": 65.63,
-    "business": "subsidiary of Astec LifeSciences Limited"
+    "business": "Subsidiary of Astec LifeSciences Limited; Profit Before Tax of \u20b90.16 Crore in FY2025-26"
    },
    {
-    "name": "Comercializadora Agricola Agroastrachem Cia Ltda (Bogota, Columbia)",
+    "name": "Comercializadora Agricola Agroastrachem Cia Ltda",
     "holding_pct": 100,
-    "business": "wholly-owned subsidiary of Astec LifeSciences Limited"
+    "business": "Wholly-owned subsidiary of Astec LifeSciences Limited (Bogota, Colombia); Nil Profit/Loss Before Tax in FY2025-26"
    },
    {
     "name": "Creamline Dairy Products Limited",
     "holding_pct": 99.78,
-    "business": "leading private dairy company in southern India; products sold under brand 'Godrej Jersey'; Unlisted Material Subsidiary"
+    "business": "Leading private dairy company in southern India; products sold under 'Godrej Jersey' brand; Profit Before Exceptional Items and Tax of \u20b913.86 Crore in FY2025-26; Unlisted Material Subsidiary"
    },
    {
-    "name": "Godrej Foods Limited (Formerly known as Godrej Tyson Foods Limited)",
+    "name": "Godrej Foods Limited (Formerly Godrej Tyson Foods Limited)",
     "holding_pct": 100,
-    "business": "protein-forward packaged foods business; manufacturing and marketing of packaged ready-to-cook chicken and value-added frozen cheese and chicken products under brands 'Real Good Chicken' and 'Yummiez'"
+    "business": "Protein-forward packaged foods business; manufactures and markets packaged ready-to-cook chicken and value-added frozen cheese and chicken products under brands 'Real Good Chicken' and 'Yummiez'; Profit Before Exceptional Items and Tax of \u20b927.62 Crore in FY2025-26"
    },
    {
     "name": "Godrej Cattle Genetics Private Limited",
     "holding_pct": 100,
-    "business": "engaged in in-vitro production of high-quality cows that aid dairy farmers produce top-quality milk"
+    "business": "Engaged in in-vitro production of high-quality cows for dairy farmers; Profit Before Exceptional Items and Tax of (\u20b91.03 Crore) in FY2025-26"
    },
    {
     "name": "Creamline Dairy Products Limited",
@@ -768,9 +877,9 @@
     "business": "dairy"
    },
    {
-    "name": "Creamline Dairy Products Limited",
+    "name": "Creamline Dairy Products Limited (CDPL)",
     "holding_pct": 99.32,
-    "business": "Dairy products"
+    "business": "Dairy processing"
    },
    {
     "name": "Creamline Dairy Products Limited",
@@ -801,12 +910,12 @@
    {
     "name": "Godrej Foods Limited",
     "holding_pct": 100,
-    "business": ""
+    "business": "Has its own business responsibility initiatives"
    },
    {
     "name": "Creamline Dairy Products Limited",
     "holding_pct": 99.78,
-    "business": ""
+    "business": "Material Subsidiary"
    },
    {
     "name": "Astec LifeSciences Limited",
@@ -816,12 +925,42 @@
    {
     "name": "Behram Chemicals Private Limited",
     "holding_pct": null,
-    "business": "step-down subsidiary"
+    "business": "Step-down subsidiary"
    },
    {
     "name": "Comercializadora Agricola Agroastrachem Cia Ltda (Bogota, Columbia)",
     "holding_pct": null,
-    "business": "step-down subsidiary"
+    "business": "Step-down subsidiary, foreign subsidiary"
+   },
+   {
+    "name": "Creamline Dairy Products Limited",
+    "holding_pct": 99.78,
+    "business": ""
+   },
+   {
+    "name": "Godrej Foods Limited",
+    "holding_pct": 100.0,
+    "business": ""
+   },
+   {
+    "name": "Godvet Agrochem Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Behram Chemicals Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Comercializadora Agricola Agroastrachem Cia Ltda (Bogota, Columbia)",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Godrej Foods Limited (Formerly known as Godrej Tyson Foods Limited)",
+    "holding_pct": 100,
+    "business": ""
    },
    {
     "name": "Astec Lifesciences Limited",
@@ -863,32 +1002,32 @@
    {
     "lender_or_type": "Commercial Paper Programme",
     "amount_cr": 1500,
-    "note": "increased from \u20b91,200 Crore; dual credit rating: ICRA A1+ and CRISIL A1+"
+    "note": "Increased from \u20b91,200 Crore; dual credit rating: ICRA A1+ and CRISIL A1+"
    },
    {
     "lender_or_type": "Bank limits Programme",
     "amount_cr": 1541.2,
-    "note": "increased from \u20b9643.45 Crore; credit ratings: ICRA A1+ for short term \u20b9721.20 Crore and ICRA AA for \u20b920.00 Crore; IND A1+ for short term \u20b950.00 Crore and IND AA for \u20b9750 Crore"
+    "note": "Increased from \u20b9643.45 Crore; ratings: ICRA A1+ for short term \u20b9721.20 Crore, ICRA AA for \u20b920 Crore; IND A1+ for short term \u20b950 Crore, IND AA for \u20b9750 Crore"
    },
    {
     "lender_or_type": "Commercial Papers",
     "amount_cr": 3525,
-    "note": "Issued and redeemed during FY 2025-26; nil outstanding as of March 31, 2026"
+    "note": "Issued and redeemed during FY 2025-26, nil outstanding as of March 31, 2026"
    },
    {
-    "lender_or_type": "Non-Convertible Debentures (Creamline Dairy Products Limited)",
+    "lender_or_type": "Non-Convertible Debentures (NCDs) - Creamline Dairy Products Limited",
     "amount_cr": 99,
-    "note": "9,900 Rated, Listed, Unsecured, Redeemable NCDs of \u20b91 lakh each outstanding as on March 31, 2026; listed on NSE"
+    "note": "9,900 Rated, Listed, Unsecured, Redeemable NCDs of Rs 1 lakh each outstanding as of March 31, 2026, listed on NSE"
    },
    {
     "lender_or_type": "Commercial Paper Programme",
     "amount_cr": 1500,
-    "note": "Increased from \u20b91,200 Crore during FY 2025-26"
+    "note": "Increased from \u20b91,200 Crore during FY 2025-26; rated ICRA A1+ and CRISIL A1+"
    },
    {
     "lender_or_type": "Bank limits Programme",
     "amount_cr": 1541.2,
-    "note": "Increased from \u20b9643.45 Crore during FY 2025-26"
+    "note": "Increased from \u20b9643.45 Crore during FY 2025-26; rated ICRA A1+ (short term \u20b9721.20 Crore), ICRA AA (\u20b920 Crore), IND A1+ (short term \u20b950 Crore), IND AA (\u20b9750 Crore)"
    },
    {
     "lender_or_type": "Long term borrowings (including current maturities)",
@@ -907,23 +1046,23 @@
    },
    {
     "lender_or_type": "Term Loans from Banks",
-    "amount_cr": 725.81,
-    "note": "Includes multiple loans with varying interest rates and repayment schedules"
-   },
-   {
-    "lender_or_type": "Cash Credit",
-    "amount_cr": 0.11,
-    "note": "Interest rate 8.25% to 9.20%, repayable on demand"
+    "amount_cr": 681.81,
+    "note": "Multiple loans with varying interest rates and repayment schedules"
    },
    {
     "lender_or_type": "Commercial Paper",
     "amount_cr": 0.0,
-    "note": "Previous year Rs 296.60 crore at 5.79% to 7.76%"
+    "note": "Interest rate 5.79% to 7.76%"
+   },
+   {
+    "lender_or_type": "Cash Credit",
+    "amount_cr": 0.11,
+    "note": "Interest rate 8.25% to 9.20%"
    },
    {
     "lender_or_type": "Working Capital Demand Loans",
     "amount_cr": 0.0,
-    "note": "Previous year Rs 77.88 crore"
+    "note": "Previous year Rs 77.40 crore"
    },
    {
     "lender_or_type": "Borrowings (Non-current)",
@@ -944,6 +1083,11 @@
     "lender_or_type": "Borrowings (Current)",
     "amount_cr": 455.15,
     "note": "As at March 31, 2025"
+   },
+   {
+    "lender_or_type": "Total borrowings",
+    "amount_cr": 758.48,
+    "note": "As at March 31, 2026"
    },
    {
     "lender_or_type": "Non-current borrowings",
@@ -971,85 +1115,68 @@
     "note": "As at March 31, 2026"
    },
    {
-    "lender_or_type": "Lease liabilities",
-    "amount_cr": 105.65,
-    "note": "Closing lease liabilities as at March 31, 2026"
-   },
-   {
     "lender_or_type": "Term loans from banks (secured)",
     "amount_cr": 4.96,
-    "note": "Current maturity of secured term loan from bank, interest 6.70%-7.52%, secured by negative lien on plant and machinery"
-   },
-   {
-    "lender_or_type": "Term loans from financial institutions (unsecured)",
-    "amount_cr": 42.0,
-    "note": "Non-current portion, interest 9.00% p.a., repayable March 2028"
+    "note": "Including current maturities of 4.96 crore; repayable in 16 quarterly instalments from 29 June 2023; interest 6.70%-7.52%; secured by negative lien on plant and machinery"
    },
    {
     "lender_or_type": "Term loans from banks (unsecured)",
     "amount_cr": 774.65,
-    "note": "Non-current portion, various facilities with interest rates ranging from 6.5% to Repo+6.50%, maturities 2026-2027"
+    "note": "Multiple facilities: 220 crore at 6.62% (15 quarterly instalments of 14.67 crore); 7.50 crore at Repo+1.55% (18 quarterly instalments of 0.42 crore); 50 crore at 7.85% (quarterly from Jan 2026); 40 crore (current maturity); 25 crore at 6.5% (12 quarterly from June 2026); 28.5 crore at 7.54% (16 quarterly from June 2025); 12.52 crore at 4.75%-7.40% (varied instalments); 150 crore at Repo+6.40% (principal July 2027); 200 crore at T-Bill+6.50% (principal July 2027); 150 crore at Repo+6.50% (principal June 2027)"
    },
    {
-    "lender_or_type": "Non Convertible Debentures (unsecured)",
+    "lender_or_type": "Term loans from financial institutions (unsecured)",
+    "amount_cr": 42.0,
+    "note": "30 crore at 9.00% (principal March 2028); 12 crore at 8.75% (payable within 15 months)"
+   },
+   {
+    "lender_or_type": "Non-Convertible Debentures",
     "amount_cr": 148.06,
-    "note": "Current maturity of NCDs issued 2023-2025 at 8.65%-8.90%, repayable 2026"
+    "note": "49 crore at 8.65% (maturity Aug 2026); 50 crore at 8.65% (maturity Oct 2026); 49 crore at 8.90% (maturity Mar 2028); current maturity 148.06 crore"
    },
    {
-    "lender_or_type": "Commercial Paper (unsecured)",
+    "lender_or_type": "Commercial Paper",
     "amount_cr": 100.0,
-    "note": "Interest rate 5.79% to 7.76%"
+    "note": "Interest rate 5.79%-7.76%"
    },
    {
-    "lender_or_type": "Cash credit (unsecured)",
+    "lender_or_type": "Cash Credit",
     "amount_cr": 7.65,
-    "note": "Repayable on demand, interest 7.00% to 9.20% and MCLR + 0.25%"
+    "note": "Repayable on demand; interest 7.00%-9.20% and MCLR+0.25%"
    },
    {
-    "lender_or_type": "Working Capital Demand Loans (unsecured)",
+    "lender_or_type": "Working Capital Demand Loans",
     "amount_cr": 244.68,
-    "note": "Interest 5.26% to 8.30%, Repo Rate + 1.55% to 1.85%, T Bill + 1.11%"
+    "note": "Interest 5.26%-8.30%, Repo+1.55% to 1.85%, T-Bill+1.11%; repayable on different dates"
    },
    {
-    "lender_or_type": "Buyers Credit (unsecured)",
+    "lender_or_type": "Buyers Credit",
     "amount_cr": 32.12,
-    "note": "Interest 6.65% to 7.30%"
-   },
-   {
-    "lender_or_type": "Current maturities of long term borrowings (unsecured)",
-    "amount_cr": 114.31,
-    "note": "Including interest accrued"
-   },
-   {
-    "lender_or_type": "Lease liabilities",
-    "amount_cr": 114.05,
-    "note": "Total lease liabilities as at March 31, 2026, weighted average interest rate 7%-9%"
+    "note": "Repayable on due dates; interest 6.65%-7.30%"
    }
   ],
   "auditor": {
    "name": "B S R & Co. LLP",
    "opinion": "There are no qualifications, reservations, adverse remarks and disclaimers of the Statutory Auditors in their Auditors' Reports (Standalone and Consolidated) on the Financial Statements for the Financial Year 2025-26.",
    "qualifications_or_emphasis": [
-    "Relied on management confirmation for compliance with specific laws (Food Safety, Legal Metrology, Boilers, Water/Air Pollution, Factories, Contract Labour, Plastic Waste Management)",
-    "Did not verify correctness of financial records and books of accounts",
-    "Secretarial Audit Report not an assurance of future viability or management efficacy",
-    "Assurance scope excludes any disclosures beyond those specified in the Scope section, data and information falling outside the defined reporting period, data pertaining to the Company's financial performance, strategy, and associated linkages articulated in the Report, assertions made by the Company encompassing expressions of opinion, belief, aspiration, expectation, forward-looking statements, and claims related to Intellectual Property Rights and other competitive issues.",
-    "Title deeds of certain immovable properties not held in company's name",
-    "Delay of 102 days in transferring Rs 0.04 cr unpaid dividend to IEPF",
-    "Slight delays in depositing Employees State Insurance and Profession Tax",
+    "SEBI Administrative Warning for violation of SAST Regulations (delayed disclosures in Astec Lifesciences matter)",
+    "Not verified correctness and appropriateness of financial records and Books of Accounts",
+    "Secretarial Audit Report is neither an assurance as to future viability nor efficacy of management",
+    "The assurance scope excludes: Any disclosures beyond those specified in the Scope section above; Data and information falling outside the defined reporting period; Data pertaining to the Company's financial performance, strategy, and associated linkages articulated in the Report; Assertions made by the Company encompassing expressions of opinion, belief, aspiration, expectation, forward-looking statements, and claims related to Intellectual Property Rights and other competitive issues.",
+    "Delay of 102 days in transferring Rs 0.04 crores of unpaid dividend to Investor Education and Protection Fund (paid prior to 31 March 2026)",
+    "Title deeds of certain immovable properties not held in company's name: Freehold land (Rs 0.04 cr), Right of Use Assets - Leasehold land (Rs 12.05 cr), Factory Building (Rs 1.57 cr), Office Building (Rs 0.61 cr) - all received on merger of erstwhile Cauvery Palm Oil Limited or from GIDC, pending title transfer",
     "Audit Fees (including limited reviews): 0.80 crore (2026), 0.84 crore (2025)",
     "Other services: 0.01 crore (2026), 0.01 crore (2025)",
     "Reimbursement of Expenses: 0.10 crore (2026), 0.02 crore (2025)",
-    "Emphasis on impairment evaluation of Goodwill involving significant estimates and judgement",
-    "Other Matters: Reliance on other auditors for three subsidiaries and one joint venture; reliance on management-certified unaudited financial information for one subsidiary and one joint venture",
-    "CARO unfavourable remarks for Holding Company and two subsidiaries",
+    "Unfavourable remarks in CARO reports for Holding Company and two subsidiaries",
     "Delay of 102 days in transferring unpaid dividend of Rs 0.04 crores to IEPF",
-    "Audit trail feature not reported at database level for one subsidiary's third party accounting software"
+    "Unable to comment on audit trail feature at database level for one subsidiary's third party accounting software"
    ],
    "key_audit_matters": [
     "Revenue Recognition",
-    "Revenue recognition from sale of products - risk of higher revenue recognition before control transfer and estimation of accrual for sales returns in crop protection segment",
-    "Assessment of recoverable value of investment in certain subsidiaries - impairment evaluation involves significant estimates and judgement",
+    "Recognition of revenue from sale of products",
+    "Assessment of recoverable value of investment in certain subsidiaries",
+    "Goodwill and intangible assets",
     "Impairment evaluation of Goodwill and intangible assets with indefinite life"
    ]
   },
@@ -1063,14 +1190,14 @@
     "Re-appointment of Mr. Pirojsha Godrej (DIN: 00432983) as Director liable to retire by rotation",
     "Approval of remuneration of Mr. Burjis Godrej as Chairperson & Executive Director effective August 14, 2026",
     "Mr. Burjis Godrej appointed as Chairperson & Executive Director effective August 14, 2026",
-    "Mr. Burjis Godrej appointed as Chairman \u2013 Designate effective April 13, 2026",
-    "Mr. Natarajan Srinivasan ceased to be Independent Director due to resignation w.e.f. closure of business hours on July 1, 2025",
-    "Mr. Balram Singh Yadav ceased to be Managing Director due to superannuation w.e.f. closure of business hours on August 31, 2025",
-    "Mr. Sunil Kataria appointed as CEO & Managing Director \u2013 Designate (May 5, 2025 to August 31, 2025) and as CEO & Managing Director (September 1, 2025 to August 31, 2030), approved by Shareholders via Postal Ballot concluded April 18, 2025",
-    "Dr. Ashok Gulati re-appointed as Independent Director for second term (May 7, 2026 to May 10, 2029), approved by Shareholders via Postal Ballot concluded April 27, 2026",
-    "Mr. Nadir Godrej to retire as Chairman and Non-Executive Director w.e.f. close of business hours on August 13, 2026; appointed as Chairman Emeritus w.e.f. August 14, 2026",
-    "Mr. Burjis Godrej appointed as Chairman \u2013 Designate w.e.f. April 13, 2026 and as Chairperson of the Board w.e.f. August 14, 2026",
-    "Ms. Nisaba Godrej and Mr. Pirojsha Godrej liable to retire by rotation at 35th AGM, offer themselves for re-appointment",
+    "Ms. Nisaba Godrej and Mr. Pirojsha Godrej seeking re-appointment at 35th AGM",
+    "Mr. Natarajan Srinivasan ceased as Independent Director due to resignation effective July 1, 2025",
+    "Mr. Balram Singh Yadav ceased as Managing Director due to superannuation effective August 31, 2025",
+    "Mr. Sunil Kataria appointed as CEO & Managing Director-Designate (May 5, 2025 - August 31, 2025) and CEO & Managing Director (September 1, 2025 - August 31, 2030) approved by shareholders via Postal Ballot concluded April 18, 2025",
+    "Dr. Ashok Gulati re-appointed as Independent Director for second term (May 7, 2026 - May 10, 2029) approved by shareholders via Postal Ballot concluded April 27, 2026",
+    "Mr. Nadir Godrej to retire as Chairman & Non-Executive Director effective close of business hours August 13, 2026; appointed as Chairman Emeritus effective August 14, 2026",
+    "Mr. Burjis Godrej appointed as Chairman-Designate effective April 13, 2026 and Chairperson effective August 14, 2026",
+    "Ms. Nisaba Godrej and Mr. Pirojsha Godrej liable to retire by rotation at 35th AGM",
     "Mr. Natarajan Srinivasan (DIN: 00123338) has ceased to be the Independent Director of the Company due to his resignation with effect from the closure of business hours on July 1, 2025.",
     "Mr. Balram Singh Yadav (DIN: 00294803) has ceased to be the Managing Director of the Company due to superannuation from the employment of the Company with effect from the closure of business hours on August 31, 2025.",
     "Mr. Sunil Kataria (DIN: 06863609), Chief Executive Officer & Managing Director of the Company has been appointed as the Member of the Audit Committee with effect from September 1, 2025.",
@@ -1081,47 +1208,77 @@
     "Mr. Sunil Kataria (DIN: 06863609), Chief Executive Officer & Managing Director of the Company has been appointed as the Member of the Risk Management Committee with effect from July 2, 2025.",
     "Mr. Sunil Kataria (DIN: 06863609), Chief Executive Officer & Managing Director of the Company has been appointed as the Member of the Corporate Social Responsibility Committee with effect from September 1, 2025.",
     "Mr. Sunil Kataria (DIN: 06863609), Chief Executive Officer & Managing Director of the Company has been appointed as the Member of the Management Committee with effect from September 1, 2025.",
-    "The Board of Directors on March 23, 2026, had approved the re-appointment of Dr. Ashok Gulati (DIN: 07062601) as the \"Non-Executive & Independent Director\" of the Company for a second term comprising of a period with effect from May 7, 2026 upto May 10, 2029, subject to approval of the Shareholders. The Shareholders of the Company through Special Resolutions passed by Postal Ballot concluded on April 27, 2026, have approved the aforementioned re-appointment.",
+    "The Board of Directors on March 23, 2026, had approved the re-appointment of Dr. Ashok Gulati (DIN: 07062601) as the Non-Executive & Independent Director of the Company for a second term comprising of a period with effect from May 7, 2026 upto May 10, 2029, subject to approval of the Shareholders. The Shareholders of the Company through Special Resolutions passed by Postal Ballot concluded on April 27, 2026, have approved the aforementioned re-appointment.",
     "Cessation of Directorship of Mr. Natarajan Srinivasan (DIN:00123338) as Non-Executive and Independent Director with effect from closure of business hours on July 1, 2025, due to resignation",
-    "Re-appointment of Mr. Nadir Godrej (DIN: 00066195), Non-Executive Director, liable to retire by rotation at 34th AGM held on August 6, 2025",
-    "Re-appointment of Ms. Tanya Dubash (DIN: 00026028), Non-Executive Director, liable to retire by rotation at 34th AGM held on August 6, 2025",
+    "Re-appointment of Mr. Nadir Godrej (DIN: 00066195), Non-Executive Director, at 34th AGM held on August 6, 2025",
+    "Re-appointment of Ms. Tanya Dubash (DIN: 00026028), Non-Executive Director, at 34th AGM held on August 6, 2025",
     "Re-appointment of Dr. Ashok Gulati (DIN: 07062601) as Non-Executive and Independent Director for second term from May 7, 2026 to May 10, 2029, approved by Board on March 23, 2026 and confirmed by Shareholders via Postal Ballot concluded April 27, 2026",
-    "Mr. Balram Singh Yadav (DIN: 00294803) ceased to be Managing Director due to superannuation from closure of business hours on August 31, 2025",
-    "Mr. Sunil Kataria (DIN: 06863609) appointed as Chief Executive Officer & Managing Director and Member of CSR Committee with effect from September 1, 2025",
-    "Resignation of Mr. Natarajan Srinivasan as Independent Director w.e.f. July 1, 2025",
-    "Superannuation of Mr. Balram S. Yadav as Managing Director w.e.f. August 31, 2025",
-    "Appointment of Mr. Sunil Kataria as CEO & Managing Director - Designate w.e.f. May 5, 2025 and as CEO & Managing Director w.e.f. September 1, 2025",
-    "Re-appointment of Dr. Ashok Gulati as Independent Director for second term w.e.f. May 7, 2026",
-    "Resignation of Mr. Bhasker Reddy as Managing Director of CDPL w.e.f. June 2, 2025",
-    "Resignation of Mr. D. Chandra Shekher Reddy as Executive Director of CDPL w.e.f. June 2, 2025",
-    "Resignation of Mrs. Manga Raj as Executive Director of CDPL w.e.f. June 2, 2025",
-    "Resignation of Mrs. Rama Kumari Mandava as Executive Director of CDPL w.e.f. June 2, 2025",
-    "Appointment of Mr. Sunil Kataria as Non-Executive Director of CDPL w.e.f. July 25, 2025",
-    "Appointment of Ms. Anjali Gupte as Independent Director of CDPL w.e.f. September 11, 2025",
-    "Resignation of Mr. Balram S. Yadav as Non-Executive Director of CDPL w.e.f. August 31, 2025",
-    "Resignation of Ms. Neha Pawar as Company Secretary of CDPL w.e.f. September 30, 2025",
-    "Resignation of Mr. Bhupendra Suri as Whole-Time Director & CEO of CDPL w.e.f. November 24, 2025",
-    "Appointment of Mr. Vinayak Nawale as Company Secretary of CDPL w.e.f. December 31, 2025",
-    "Re-appointment of Mr. Kannan Sitaram as Independent Director of CDPL for second term w.e.f. April 23, 2026",
-    "Appointment of Mr. Gaurav Pande as CEO of CDPL w.e.f. April 2, 2026",
-    "Mr. Natarajan Srinivasan ceased to be an Independent Director due to resignation with effect from closure of business hours on July 1, 2025",
-    "Mr. Balram S. Yadav ceased to be Managing Director due to superannuation with effect from closure of business hours on August 31, 2025",
+    "Mr. Balram Singh Yadav (DIN: 00294803) ceased to be Managing Director due to superannuation from August 31, 2025",
+    "Mr. Sunil Kataria (DIN: 06863609) appointed as Chief Executive Officer & Managing Director from September 1, 2025",
+    "Resignation of Mr. Bhasker Reddy as Managing Director w.e.f. 2nd June, 2025 (CDPL)",
+    "Resignation of Mr. D. Chandra Shekher Reddy as Executive Director w.e.f. 2nd June, 2025 (CDPL)",
+    "Resignation of Mrs. Manga Raj as Executive Director w.e.f. 2nd June, 2025 (CDPL)",
+    "Resignation of Mrs. Rama Kumari Mandava as Executive Director w.e.f. 2nd June, 2025 (CDPL)",
+    "Appointment of Mr. Sunil Kataria as Non-Executive, Non-Independent Director w.e.f. 25th July 2025 (CDPL)",
+    "Re-appointment of Mr. Nadir Godrej as director at 38th AGM on 25th July 2025 (CDPL)",
+    "Re-appointment of Mr. Balram S. Yadav as director at 38th AGM on 25th July 2025 (CDPL)",
+    "Appointment of Ms. Anjali Rajesh Gupte as Additional Director (Independent) w.e.f. 11th September 2025 (CDPL)",
+    "Resignation of Mr. Balram S. Yadav as Non-Executive Director w.e.f. 31st August 2025 (CDPL)",
+    "Resignation of Ms. Neha Pawar as Company Secretary w.e.f. 30th September 2025 (CDPL)",
+    "Resignation of Mr. Bhupendra Suri as Whole-Time Director & CEO w.e.f. 24th November 2025 (CDPL)",
+    "Appointment of Mr. Vinayak Nawale as Company Secretary & Compliance Officer w.e.f. 31st December 2025 (CDPL)",
+    "Re-appointment of Mr. Kannan Sitaram as Independent Director for second term w.e.f. 23rd April 2026 (CDPL)",
+    "Appointment of Mr. Gaurav Pande as CEO w.e.f. 2nd April 2026 (CDPL)",
+    "Resignation of Mr. Natarajan Srinivasan as Independent Director w.e.f. 1st July 2025 (GAVL)",
+    "Superannuation of Mr. Balram Singh Yadav as Managing Director w.e.f. 31st August 2025 (GAVL)",
+    "Appointment of Mr. Sunil Kataria as CEO & Managing Director - Designate w.e.f. 5th May 2025, then CEO & Managing Director w.e.f. 1st September 2025 (GAVL)",
+    "Re-appointment of Dr. Ashok Gulati as Independent Director for second term w.e.f. 7th May 2026 (GAVL)",
+    "Mr. Natarajan Srinivasan ceased to be an Independent Director due to resignation effective July 1, 2025",
+    "Mr. Balram S. Yadav ceased to be Managing Director due to superannuation effective August 31, 2025",
     "Mr. Sunil Kataria appointed as Chief Executive Officer & Managing Director \u2013 Designate from May 5, 2025 to August 31, 2025 and as Chief Executive Officer & Managing Director from September 1, 2025 to August 31, 2030",
     "Dr. Ashok Gulati re-appointed as Non-Executive & Independent Director for second term from May 7, 2026 to May 10, 2029",
     "Mr. Natarajan Srinivasan ceased to be Chairman of Audit Committee and Director with effect from closure of business hours on July 1, 2025",
     "Ms. Ritu Verma appointed as Member of Stakeholders' Relationship Committee with effect from July 2, 2025",
-    "Mr. Balram Singh Yadav ceased to be Managing Director due to superannuation with effect from closure of business hours on August 31, 2025 and consequently ceased as Member of Stakeholders' Relationship Committee",
     "Mr. Sunil Kataria appointed as Member of Stakeholders' Relationship Committee with effect from July 2, 2025",
-    "Mr. Natarajan Srinivasan (DIN: 00123338) resigned as an Independent Director with effect from the closure of business hours on July 1, 2025, due to his appointment at an executive position in a competing business, which could have been perceived as a potential conflict of interest.",
-    "Mr. Balram Singh Yadav (DIN: 00294803) ceased to be the Managing Director due to superannuation with effect from the closure of business hours on August 31, 2025.",
-    "Mr. Sunil Kataria (DIN: 06863609) appointed as Chief Executive Officer & Managing Director - Designate with effect from May 5, 2025 upto August 31, 2025, and as Chief Executive Officer & Managing Director for a term of 5 years with effect from September 1, 2025 upto August 31, 2030.",
+    "Mr. Balram Singh Yadav ceased to be Managing Director due to superannuation with effect from closure of business hours on August 31, 2025 and consequently ceased as Member of Stakeholders' Relationship Committee",
+    "Mr. Natarajan Srinivasan (DIN: 00123338) resigned as an Independent Director of the Company with effect from the closure of business hours on July 1, 2025, due to his appointment at an executive position in a competing business, which could have been perceived as a potential conflict of interest with his position on the Board of the Company.",
+    "Mr. Balram Singh Yadav (DIN: 00294803) ceased to be the Managing Director of the Company due to superannuation from the employment of the Company with effect from the closure of business hours on August 31, 2025.",
+    "Mr. Sunil Kataria (DIN: 06863609) appointed as Chief Executive Officer & Managing Director of the Company with effect from September 1, 2025.",
     "Dr. Ashok Gulati re-appointed as a Non-Executive & Independent Director for a second term comprising of a period with effect from May 7, 2026 upto May 10, 2029.",
-    "Ms. Roopa Purushothaman (DIN: 02846868) appointed as a Member of the Risk Management Committee with effect from July 2, 2025.",
-    "Mr. Natarajan Srinivasan ceased to be a Member of the Risk Management Committee consequent to cessation of his Directorship with effect from the closure of business hours on July 1, 2025.",
-    "Mr. Balram Singh Yadav ceased to be a Member of the Risk Management Committee, CSR Committee, and Managing Committee consequent to cessation of his Directorship with effect from the closure of business hours on August 31, 2025.",
-    "Mr. Sunil Kataria appointed as a Member of the Risk Management Committee with effect from July 2, 2025, as a Member of the CSR Committee with effect from September 1, 2025, and as a Member of the Managing Committee with effect from September 1, 2025.",
-    "The Company has separate positions for Chairman and Managing Director. Mr. Nadir Godrej is the Chairman of the Company. Mr. Sunil Kataria is the Chief Executive Officer & Managing Director and Mr. Burjis Godrej is the Executive Director of the Company.",
-    "Mr. Natarajan Srinivasan ceased to be Independent Director with effect from closure of business hours on July 1, 2025, due to resignation"
+    "Ms. Roopa Purushothaman appointed as a Member of the Risk Management Committee and CSR Committee with effect from July 2, 2025.",
+    "Mr. Natarajan Srinivasan ceased to be Independent Director with effect from closure of business hours on July 1, 2025, due to resignation",
+    "Mr. B. S. Yadav (Managing Director) upto 31.08.2025",
+    "Mr. Sunil Kataria (Chief Executive Officer & Managing Director) from 01.09.2025",
+    "Mr. N. Srinivasan (upto 01.07.2025)",
+    "Mr. J.N.Godrej (Upto 23rd January,2024)",
+    "Mr. Nitin Nabar (KMP of Holding Co.) (upto 1st May, 2024)",
+    "Ms. Tejal Jariwala (KMP of Holding Co.) (upto 14th August, 2024)",
+    "The Raika Godrej Family Trust (Upto 30th December, 2024)",
+    "JNG Family Trust (Upto 30th December, 2024)",
+    "PJG Family Trust (Upto 30th December, 2024)",
+    "RJG Family Trust (Upto 30th December, 2024)",
+    "NJG Family Trust (Upto 30th December, 2024)",
+    "SGC Family Trust (Upto 30th December, 2024)",
+    "VMC Family Trust (Upto 30th December, 2024)",
+    "FVC Family Trust (Upto 30th December, 2024)",
+    "FVC Children Trust (Upto 30th December, 2024)",
+    "NVC Family Trust (Upto 30th December, 2024)",
+    "NVC Children Trust (Upto 30th December, 2024)",
+    "Navroze Lineage Trust (Upto 30th December, 2024)",
+    "Raika Lineage Trust (Upto 30th December, 2024)",
+    "Ms. Smita Crishna Godrej (Upto 30th December, 2024)",
+    "Ms. Pheroza Jamshyd Godrej (Upto 30th December, 2024)",
+    "Ms. Freyan Crishna Bieri (Upto 30th December, 2024)",
+    "Ms. Nyrika Holkar (Upto 30th December, 2024)",
+    "Mr. Navroze Jamshyd Godrej (Upto 30th December, 2024)",
+    "Ms. Raika Jamshyd Godrej (Upto 30th December, 2024)",
+    "Mr. Rishad Kaikhushru Naoroji (Upto 30th December, 2024)",
+    "Mr. Zoran Mehta (from April 1, 2025)",
+    "Mr. Aidan Mehta (from April 1, 2025)",
+    "Godrej Wealth and Asset Management Limited (from February 04, 2026)",
+    "Godrej REDCO Consultancies LLC (from November 28, 2025)",
+    "Godrej Wealth Limited (from February 19, 2026)",
+    "Godrej Asset Management Limited (from February 20, 2026)"
    ],
    "promoter_holding_pct": 65.05,
    "top_shareholders": [
@@ -1198,79 +1355,11 @@
      "pct": 3.84
     },
     {
-     "name": "Promoter Group",
-     "pct": 2.69
-    },
-    {
-     "name": "Foreign Corporate Bodies",
-     "pct": 2.48
-    },
-    {
-     "name": "Bodies Corporates",
-     "pct": 1.62
-    },
-    {
-     "name": "Promoters Bodies Corporate",
-     "pct": 1.53
-    },
-    {
-     "name": "Employees",
-     "pct": 0.66
-    },
-    {
-     "name": "Alternative Investment Fund",
-     "pct": 0.33
-    },
-    {
-     "name": "Non Resident Indian Repatriable",
-     "pct": 0.37
-    },
-    {
-     "name": "Non Resident Indian Non Repatriable",
-     "pct": 0.25
-    },
-    {
-     "name": "HUF",
-     "pct": 0.24
-    },
-    {
-     "name": "Key Management Personnel",
-     "pct": 0.12
-    },
-    {
-     "name": "Directors and Their Relatives",
-     "pct": 0.02
-    },
-    {
-     "name": "Directors",
-     "pct": 0.0
-    },
-    {
-     "name": "Clearing Members",
-     "pct": 0.0
-    },
-    {
-     "name": "IEPF Authority",
-     "pct": 0.0
-    },
-    {
-     "name": "NBFC",
-     "pct": 0.0
-    },
-    {
-     "name": "Other Banks",
-     "pct": 0.0
-    },
-    {
-     "name": "Promoter Director",
-     "pct": 0.0
-    },
-    {
-     "name": "Promoter Trust",
-     "pct": 0.0
+     "name": "Godrej Industries Limited",
+     "pct": null
     }
    ],
-   "auditor_change": "M/s. R. Nanabhoy & Co., Cost Accountants, Mumbai have been appointed by the Board of Directors, at its Meeting held on April 30, 2026, as the \"Cost Auditors\" of the Company for the Financial Year 2026-27. M/s. BNP & Associates, Practicing Company Secretaries appointed as Secretarial Auditors for a term of 5 consecutive years from the conclusion of the 34th AGM till the conclusion of the 39th AGM (FY 2025-26 to FY 2029-30)."
+   "auditor_change": "M/s. R. Nanabhoy & Co., Cost Accountants, Mumbai have been appointed by the Board of Directors, at its Meeting held on April 30, 2026, as the Cost Auditors of the Company for the Financial Year 2026-27. M/s. BNP & Associates, Practicing Company Secretaries appointed as Secretarial Auditors for a term of 5 consecutive years from the conclusion of the 34th AGM till the conclusion of the 39th AGM (FY 2025-26 to FY 2029-30)."
   },
   "people": {
    "key_management": [
@@ -1311,10 +1400,6 @@
      "role": "Chairperson & Executive Director"
     },
     {
-     "name": "Mr. Burjis Godrej",
-     "role": "Chairperson & Executive Director (effective August 14, 2026), Chairman \u2013 Designate (effective April 13, 2026), Executive Director (since November 1, 2022)"
-    },
-    {
      "name": "Mr. Sunil Kataria",
      "role": "Chief Executive Officer & Managing Director"
     },
@@ -1336,22 +1421,62 @@
     },
     {
      "name": "Mr. V. Swaminathan",
-     "role": "Head \u2013 Corporate Audit & Assurance / Whistle Blowing Officer"
+     "role": "Head \u2013 Corporate Audit & Assurance (Whistle Blowing Officer)"
     },
     {
-     "name": "Ms. Mallika Mutreja",
-     "role": "Chairperson, Internal Complaints Committee (Head Office)"
+     "name": "Nadir Godrej",
+     "role": "Chairman, Non-Executive Director (DIN: 00066195)"
     },
     {
-     "name": "Mr. Burjis Nadir Godrej",
-     "role": "Executive Director"
+     "name": "Pirojsha Godrej",
+     "role": "Non-Executive, Non-Independent Director (DIN: 00432983)"
     },
     {
-     "name": "Mr. Varadaraj Subramaniam",
+     "name": "Tanya Dubash",
+     "role": "Non-Executive, Non-Independent Director (DIN: 00026028)"
+    },
+    {
+     "name": "Nisaba Godrej",
+     "role": "Non-Executive, Non-Independent Director (DIN: 00591503)"
+    },
+    {
+     "name": "Dr. Ritu Anand",
+     "role": "Independent Director (DIN: 00363699)"
+    },
+    {
+     "name": "Ms. Roopa Purushothaman",
+     "role": "Independent Director (DIN: 02846868)"
+    },
+    {
+     "name": "Ms. Aditi Kothari Desai",
+     "role": "Independent Director (DIN: 00426799)"
+    },
+    {
+     "name": "Mr. Kannan Sitaram",
+     "role": "Independent Director (DIN: 01038711)"
+    },
+    {
+     "name": "Ms. Ritu Verma",
+     "role": "Independent Director (DIN: 05262828)"
+    },
+    {
+     "name": "Dr. Ashok Gulati",
+     "role": "Independent Director (DIN: 07062601)"
+    },
+    {
+     "name": "Sunil Kataria",
+     "role": "Chief Executive Officer & Managing Director (DIN: 06863609)"
+    },
+    {
+     "name": "Burjis Nadir Godrej",
+     "role": "Executive Director (DIN: 08183082)"
+    },
+    {
+     "name": "Varadaraj Subramaniam",
      "role": "Chief Financial Officer"
     },
     {
-     "name": "Mr. Vivek Raizada",
+     "name": "Vivek Raizada",
      "role": "Company Secretary and Compliance Officer"
     },
     {
@@ -1361,6 +1486,14 @@
     {
      "name": "Mr. S. Varadaraj",
      "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Mr. Gaurav Pande",
+     "role": "Chief Executive Officer (CDPL) w.e.f. 2nd April 2026"
+    },
+    {
+     "name": "Mr. Vinayak Nawale",
+     "role": "Company Secretary & Compliance Officer (CDPL) w.e.f. 31st December 2025"
     },
     {
      "name": "Mr. Nadir Godrej",
@@ -1397,6 +1530,14 @@
     {
      "name": "Ms. Ritu Verma",
      "role": "Independent Director"
+    },
+    {
+     "name": "Mr. Natarajan Srinivasan",
+     "role": "Independent Director (ceased July 1, 2025)"
+    },
+    {
+     "name": "Mr. Balram S. Yadav",
+     "role": "Managing Director (ceased August 31, 2025)"
     },
     {
      "name": "Mr. Balram S. Yadav",
@@ -1447,14 +1588,6 @@
      "role": "Associate Vice President \u2013 Export"
     },
     {
-     "name": "Mr. Nadir Godrej",
-     "role": "Chairman"
-    },
-    {
-     "name": "Mr. V. Swaminathan",
-     "role": "Head - Corporate Audit & Assurance & Internal Auditor"
-    },
-    {
      "name": "Priyanka Agrawal",
      "role": "Manager - Sustainability"
     },
@@ -1485,87 +1618,200 @@
     {
      "name": "VIVEK RAIZADA",
      "role": "Company Secretary"
+    },
+    {
+     "name": "N. B. Godrej",
+     "role": "Chairman"
+    },
+    {
+     "name": "Vivek Raizada",
+     "role": "Company Secretary"
+    },
+    {
+     "name": "B. S. Yadav",
+     "role": "Managing Director (Upto 31.08.2025)"
     }
    ],
    "employees": 2776
   },
   "other_notable": [
-   "Crossed \u20b910,000 Crore consolidated revenues for the first time (\u20b910,233 Crore in FY2025-26)",
-   "Highest-ever profitability: PBT increased 20% to \u20b9602 Crore, PAT at \u20b9445 Crore",
-   "Animal Nutrition profitability grew 19% YoY with ~12% volume growth",
-   "Oil Palm segment profitability grew 68% YoY",
-   "Astec LifeSciences achieved EBITDA break-even",
-   "Average working capital days reduced to 25 from 39 days",
-   "ROCE improved from 16% to 20%",
-   "CDP 'A-' leadership band rating for Climate and Forest disclosures (second consecutive year)",
+   "Crossed \u20b910,000 Crore consolidated revenues for the first time (\u20b910,233 Crore in FY26)",
+   "Highest-ever profitability: PBT \u20b9602 Crore (+20% YoY), PAT \u20b9445 Crore in FY26",
+   "ROCE improved to 20% in FY26 from 16% in FY25",
+   "Average working capital days reduced to 25 days in FY26 from 39 days in FY25",
+   "Cash generated from operations: \u20b91,441 Crore in FY26",
+   "CDP Leadership Rating 'A-' for Climate and Forest disclosures (second consecutive year)",
    "78% renewable energy in overall energy consumption",
-   "Water-positive company conserving ~14x more water than consumed",
-   "Sequestered 29,750 MT CO\u2082 in FY2025-26",
+   "Water positive: conserving nearly 14 times more water than consumed",
+   "Sequestered 29,750 MT CO\u2082 in FY26",
    "~12% reduction in Scope 1 and Scope 2 GHG emissions",
-   "Science-based emission reduction targets aligned to 'Well Below 2\u00b0C' scenario",
-   "90% oil palm plantations geotagged",
-   "CSR impacted 14,000+ dairy farmer households, trained 16,000+ students, enabled \u20b91,000 Crore insurance coverage",
-   "Disha Programme trained 276 women, 92 placed",
-   "30+ manufacturing plants, 60+ pan-India manufacturing units",
-   "20,000+ farmers supported through CSR initiatives",
-   "ICRA AA (Stable) long-term rating",
-   "\u20b91,441 Crore cash generated from operations",
-   "10-year revenue CAGR 11%, EBITDA growth 13% YoY",
-   "Registered Office: Godrej One, 3rd Floor, Pirojshanagar, Eastern Express Highway, Vikhroli (East), Mumbai \u2013 400 079",
-   "CIN: L15410MH1991PLC135359",
+   "Science-based emission reduction targets aligned to 'Well Below 2\u00b0C' scenario approved",
+   "CSR: Positively impacted livelihoods of over 14,000 dairy farmer households",
+   "CSR: Trained more than 16,000 students in modern agriculture techniques",
+   "CSR: Enabled over \u20b91,000 Crore insurance coverage for farmers through government schemes",
+   "CSR: Disha Programme trained 276 women, 92 placed",
    "35th AGM scheduled for August 5, 2026 at 4:00 PM IST via VC/OAVM",
-   "Book closure: July 30, 2026 to August 4, 2026",
-   "Record date for dividend: July 29, 2026",
-   "Remote e-voting: August 1, 2026 (9:00 AM) to August 4, 2026 (5:00 PM)",
-   "R&D Centres: NGCARD, Nashik R&D, Hanuman Junction Aqua R&D, Adi Godrej Centre for Chemical R&D (Rabale), Oil Palm R&D (nurseries, 40-acre farm, labs, pilot plant)",
-   "Sustainability framework: Climate & Resources Stewardship, Sustainability Leadership, Responsible & Regenerative Value Chain, Sustainable Products & Innovation",
+   "Book closure: July 30, 2026 to August 4, 2026 (both days inclusive)",
+   "Final dividend record date: July 29, 2026",
+   "Remote e-voting period: August 1, 2026 (9:00 AM) to August 4, 2026 (5:00 PM)",
+   "ICRA Long-term rating: AA (Stable)",
+   "Largest Crude Palm Oil Producer in India",
+   "Largest Feed Manufacturer in India with 30+ plants",
+   "60+ Pan India manufacturing units",
+   "20,000+ farmers supported through CSR initiatives",
+   "Nadir Godrej Centre for Animal Research & Development (NGCARD)",
+   "Adi Godrej Centre for Chemical Research & Development",
+   "Aqua Feed Research & Development Centre at Hanuman Junction",
+   "R&D Centre at Nashik for Cattle, Broiler and Layer Feed Research",
+   "R&D Centre at Rabale, Maharashtra for Chemical Research",
+   "Oil Palm R&D Farm (40 acres) with Precision agriculture and Plant Nutrition Diagnostics Lab",
    "Consolidated Total Income: \u20b910,339 Crore (FY 2025-26) vs \u20b99,426 Crore (FY 2024-25)",
    "Profit Before Tax: \u20b9569 Crore (FY 2025-26) vs \u20b9485 Crore (FY 2024-25)",
    "Profit After Tax: \u20b9439 Crore (FY 2025-26) vs \u20b9386 Crore (FY 2024-25)",
    "EBITDA: \u20b9936 Crore (FY 2025-26) vs \u20b9845 Crore (FY 2024-25)",
-   "Final Dividend declared at 110% (\u20b911 per equity share of face value \u20b910)",
+   "Key financial ratios: Debtors Turnover 16.4, Inventory Turnover 7.8, Interest Coverage 5.4, Current Ratio 1.0, Debt Equity 0.7, Operating Profit Margin 8.4%, Net Profit Margin 4.4%, Return on Net Worth 18.7%",
    "35th AGM scheduled for August 5, 2026 at 4:00 PM IST through VC/OAVM",
-   "Cost Auditors: M/s. R. Nanabhoy & Co., remuneration \u20b91,75,000 plus taxes and out-of-pocket expenses for FY 2026-27",
+   "Final Dividend declared at 110% (\u20b911 per equity share of face value \u20b910)",
+   "Cost Auditor remuneration ratified at \u20b91,75,000 plus taxes and out-of-pocket expenses for FY ending March 31, 2027",
    "India's real GDP growth estimated at 7.6% for FY26 (RBI annual report)",
    "Agriculture GVA growth estimated at ~3.1% in FY 2025-26 (NSO First Advance Estimates)",
    "Foodgrain production reached record high in Agricultural Year 2024-25",
    "Tractor sales rose 19% in FY26, crossing one million units",
-   "Union Budget 2026-27 initiatives: 500 reservoirs and Amrit Sarovars, high-value agriculture programs, fisheries value chain strengthening, animal husbandry capital subsidy scheme, Bharat VISTAAR AI-enabled digital platform",
+   "Union Budget 2026-27 initiatives: 500 reservoirs and Amrit Sarovars, high-value agriculture programs, fisheries value chain strengthening, loan-linked capital subsidy for veterinary infrastructure, Bharat VISTAAR AI-enabled digital platform",
    "Basic Salary range: \u20b950,00,000 to \u20b91,22,00,000 per annum for Chairperson & Executive Director",
    "Flexible Remuneration range: \u20b91,20,00,000 to \u20b92,80,00,000 per annum",
    "Target PLVR range: \u20b940,00,000 to \u20b91,00,00,000 per annum",
-   "35th AGM scheduled via VC/OAVM; record date July 29, 2026; e-voting Aug 1\u20134, 2026",
-   "Final Dividend for FY 2025-26 recommended at 110% (\u20b911 per share), payable by Aug 10, 2026 if approved",
-   "Register of Members closed July 30 \u2013 Aug 4, 2026 for dividend entitlement",
-   "Unclaimed dividend for FY 2018-19 (\u20b94,21,767) due for transfer to IEPF by Aug 31, 2026",
-   "743 equity shares (nominal value \u20b97,430) and unpaid dividend \u20b94,23,878 for FY 2017-18 transferred to IEPF during FY 2025-26",
-   "TDS on dividend applicable per Income Tax Act; documents due by Aug 3, 2026",
-   "Dividend payment only via electronic mode post KYC and nomination compliance",
-   "NSDL provides e-voting facility; remote e-voting Aug 1\u20134, 2026",
-   "Registered Office: Godrej One, 3rd Floor, Pirojshanagar, Eastern Express Highway, Vikhroli (East), Mumbai \u2013 400079",
-   "RTA: Kfin Technologies Limited, Hyderabad",
-   "Scrutinizer: M/s. BNP & Associates, Practicing Company Secretaries",
-   "35th AGM scheduled for Wednesday, August 5, 2026 at 4.00 p.m. (IST)",
-   "EVEN Number for e-voting: 140151",
-   "Cut-off date for e-voting: Wednesday, July 29, 2026",
-   "Scrutinizer for e-voting: M/s. BNP & Associates, Practicing Company Secretaries (Firm Registration No. P2014MH037400)",
-   "Cost Auditor remuneration for FY 2026-27: \u20b91,75,000 plus applicable taxes and reimbursement of out-of-pocket expenses"
+   "35th AGM scheduled via VC/OAVM",
+   "Register of Members closed from July 30, 2026 to August 4, 2026 for final dividend entitlement",
+   "Final Dividend for FY 2025-26 recommended at 110% (\u20b911.00 per equity share), payable by August 10, 2026 if approved",
+   "Unclaimed dividend for FY 2018-19 (\u20b94,21,767) due for transfer to IEPF by August 31, 2026",
+   "743 equity shares (nominal value \u20b97,430) and unclaimed dividend of \u20b94,23,878 for FY 2017-18 transferred to IEPF during FY 2025-26",
+   "Remote e-voting period: August 1, 2026 (9:00 a.m. IST) to August 4, 2026 (5:00 p.m. IST)",
+   "Cut-off date for voting and dividend: July 29, 2026",
+   "TDS on dividend applicable per Income Tax Act; documents due by August 3, 2026",
+   "Dividend payment only through electronic mode post KYC compliance",
+   "SEBI mandated PAN, KYC, and nomination submission for physical shareholders",
+   "Online Dispute Resolution (ODR) Portal available for investor grievances",
+   "Company registered office: Godrej One, 3rd Floor, Pirojshanagar, Eastern Express Highway, Vikhroli (East), Mumbai \u2013 400079",
+   "CIN: L15410MH1991PLC135359",
+   "Registrar & Transfer Agent: Kfin Technologies Limited"
   ],
   "dividend_per_share": 11,
+  "litigation": [
+   "During the Financial Year 2025-26 and thereafter till the date of this Report, there were no significant and material orders passed by the regulators or Courts or Tribunals which can adversely impact on the going concern status of your Company and its operations in future.",
+   "Income Tax demand order of Rs 24 Crore passed by Assessing Officer dated March 31, 2025, which the Company believes has been erroneously levied",
+   "SEBI Administrative Warning dated September 29, 2025 for violation of SAST Regulations in matter of Astec Lifesciences Limited - 4 instances of delayed disclosure (09-Feb-2017, 20-Mar-2019, 28-Feb-2020, 27-Mar-2020)",
+   "The Company has received an Administrative Warning letter dated September 29, 2025 on the violation of provisions of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 in the matter of Astec Lifesciences Limited (Target Company). The Company had filed delayed disclosures of change in shareholding in respect of acquisition of shares in Target Company when such change exceeded 2% of total shareholding in the Target Company. Total four instances of delay in disclosure have been observed for acquisitions made on 09-Feb-2017, 20-Mar-2019, 28-Feb-2020 and 27-Mar-2020 (viz. delay of 2,725 days, 383 days, 39 days and 11 days respectively). The Company has been warned and advised to be careful in future to avoid recurrences of such lapses.",
+   "Pending tax disputes as detailed in contingent liabilities",
+   "Excise duty demands relating to disputed classification, assessable values, availment of credit etc. which the Company has contested and is in appeal at various levels.",
+   "Customs duty demands relating to disputed classification which the Company has contested and is in appeal at various levels.",
+   "Income Tax appeal before the Commissioner of Income Tax (Appeals) against the Order of the Assessing Officer in which they have disallowed against sec. 14A in respect of exempt income, Depreciation on Land/ rights in Land of Godrej One and cash deposited during demonetization period.",
+   "GST demand pertains to disallowance of input tax credit claimed in Trans 1 & 2. The Company shall be filing an appeal against the impugned order in the GST Appellate Tribunal as and when the same is constituted.",
+   "Surety Bond issued on behalf of related party.",
+   "Other claims against the Company not acknowledged as debt.",
+   "Provident Fund contribution matter based on Supreme Court order dated February 28, 2019 (Surya Roshani Limited & others v/s EPFO) - impact not ascertainable.",
+   "Pending litigations as at 31 March 2026 disclosed in Note 47 to consolidated financial statements"
+  ],
+  "contingent_liabilities": [
+   {
+    "nature": "Income Tax demand order",
+    "amount_cr": 24
+   },
+   {
+    "nature": "Central Excise duty (including interest) - FY 2014-2015",
+    "amount_cr": 0.04
+   },
+   {
+    "nature": "Central Excise duty (including interest) - December 2003 to September 2005",
+    "amount_cr": 2.01
+   },
+   {
+    "nature": "Central Excise duty (including interest) - April 2017 to June 2017",
+    "amount_cr": 0.11
+   },
+   {
+    "nature": "Custom duty (including interest) - FY 2012-2014",
+    "amount_cr": 0.97
+   },
+   {
+    "nature": "Custom duty (including interest) - FY 2011-2013",
+    "amount_cr": 0.83
+   },
+   {
+    "nature": "Income tax (including interest) - AY 2014-15",
+    "amount_cr": 1.32
+   },
+   {
+    "nature": "Income tax (including interest) - AY 2017-18",
+    "amount_cr": 1.06
+   },
+   {
+    "nature": "Income tax (including interest) - AY 2018-19",
+    "amount_cr": 2.78
+   },
+   {
+    "nature": "Income tax (including interest) - AY 2020-21",
+    "amount_cr": 6.16
+   },
+   {
+    "nature": "Central Goods and Services Tax (including interest and penalty) - FY 2017-18",
+    "amount_cr": 0.87
+   },
+   {
+    "nature": "Central Goods and Services Tax (including interest and penalty) - FY 2018-19",
+    "amount_cr": 0.23
+   },
+   {
+    "nature": "Central Goods and Services Tax (including interest and penalty) - FY 2019-20",
+    "amount_cr": 0.17
+   },
+   {
+    "nature": "Excise Matter",
+    "amount_cr": 2.16
+   },
+   {
+    "nature": "Customs Matter",
+    "amount_cr": 1.81
+   },
+   {
+    "nature": "Income Tax",
+    "amount_cr": 1.38
+   },
+   {
+    "nature": "GST matters",
+    "amount_cr": 1.28
+   },
+   {
+    "nature": "Surety Bond issued on behalf of related party",
+    "amount_cr": 1.21
+   },
+   {
+    "nature": "Other claims against the Company not acknowledged as debt",
+    "amount_cr": 5.2
+   },
+   {
+    "nature": "Pending litigations as at 31 March 2026 on consolidated financial position of the Group and its joint ventures",
+    "amount_cr": null
+   }
+  ],
+  "orders_or_contracts": [
+   {
+    "statement": "Transfer and sale leasehold rights of Land and Plot Nos. 247/1 & 247/2 in GIDC Sachin Industrial Estate, Surat, Gujarat",
+    "value_cr": 35
+   },
+   {
+    "statement": "Share Purchase Agreement with Kamal Spintex Private Limited (KSPL) under Group Captive Power Consumption Scheme - acquired 305 equity shares (3.05% stake)",
+    "value_cr": null
+   },
+   {
+    "statement": "Finance lease arrangement where manufacturing facilities are provided to a customer; material risks and rewards transferred to lessee",
+    "value_cr": null
+   }
+  ],
   "related_party": [
    {
-    "party": "Mr. Burjis Godrej",
-    "nature": "Son of Mr. Nadir Godrej, Chairman & Non-Executive Director; part of Promoter Group; receives salary as Chairman \u2013 Designate & Executive Director",
-    "amount_cr": null
-   },
-   {
-    "party": "Kamal Spintex Private Limited",
-    "nature": "Share Purchase Agreement under Group Captive Power Consumption Scheme; acquired 305 equity shares (3.05% stake)",
-    "amount_cr": null
-   },
-   {
-    "party": "Directors",
-    "nature": "Remuneration, Commission, Sitting Fees",
+    "party": "Related Parties",
+    "nature": "All transactions entered into by the Company with the Related Parties during the Financial Year 2025-26 were in the ordinary course of business and at arm's length price. No material significant transactions with Related Parties during the Financial Year 2025-26 that may have potential conflict with the interests of the Company at large.",
     "amount_cr": null
    },
    {
@@ -1580,17 +1826,17 @@
    },
    {
     "party": "Related Parties",
-    "nature": "Loans & Advances",
+    "nature": "Loans & Advances given",
     "amount_cr": null
    },
    {
     "party": "Related Parties",
-    "nature": "Investments",
+    "nature": "Investments in Related Parties",
     "amount_cr": null
    },
    {
     "party": "ACI Godrej Agrovet Private Limited",
-    "nature": "Joint Venture - Dividend received",
+    "nature": "Joint Venture",
     "amount_cr": 70.49
    },
    {
@@ -1599,56 +1845,69 @@
     "amount_cr": 12.41
    },
    {
-    "party": "Related parties",
-    "nature": "Loans and advances",
-    "amount_cr": 29.0
-   }
-  ],
-  "litigation": [
-   "During the Financial Year 2025-26, there was no application made and proceeding initiated / pending by any Financial and/or Operational Creditors against your Company under the Insolvency and Bankruptcy Code, 2016. As on the date of this Report, there is no application or proceeding pending against your Company under the Insolvency and Bankruptcy Code, 2016.",
-   "During the Financial Year 2025-26 and thereafter till the date of this Report, there were no significant and material orders passed by the regulators or Courts or Tribunals which can adversely impact on the going concern status of your Company and its operations in future.",
-   "Income Tax demand order of \u20b9 24 Crore passed by Assessing Officer dated March 31, 2025, which the Company considers erroneously levied with no material impact on financial operations",
-   "SEBI Administrative Warning dated September 29, 2025 for violation of SAST Regulations (Regulation 29(2) read with 29(3)) regarding delayed disclosures in Astec Lifesciences Limited matter; four instances of delay observed for acquisitions on 09-Feb-2017, 20-Mar-2019, 28-Feb-2020, and 27-Mar-2020",
-   "The Company has received an Administrative Warning letter dated September 29, 2025 on the violation of provisions of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 in the matter of Astec Lifesciences Limited (Target Company). The Company had filed delayed disclosures of change in shareholding in respect of acquisition of shares in Target Company when such change exceeded 2% of total shareholding in the Target Company. Total four instances of delay in disclosure have been observed for acquisitions made on 09-Feb-2017, 20-Mar-2019, 28-Feb-2020 and 27-Mar-2020 (viz. delay of 2,725 days, 383 days, 39 days and 11 days respectively). The Company has been warned and advised to be careful in future to avoid recurrences of such lapses.",
-   "No fines/penalties/punishment/award/compounding fees/settlement amounts paid in proceedings (Not Applicable)",
-   "No disciplinary action against Directors/KMPs/Employees/Workers for bribery/corruption charges",
-   "No complaints received regarding conflict of interest of Directors or KMPs",
-   "Income tax disputes totaling Rs 11.32 cr pending at various forums (AY 2014-15, 2017-18, 2018-19, 2020-21)",
-   "Central Excise disputes totaling Rs 2.16 cr pending at CESTAT and Commissioner Appeals (FY 2014-15, Dec 2003-Sep 2005, Apr 2017-Jun 2017)",
-   "Customs disputes totaling Rs 1.80 cr pending at Joint Commissioner and CESTAT (FY 2011-14)",
-   "GST disputes totaling Rs 1.27 cr pending at Additional Commissioner and Joint Commissioner Appeals (FY 2017-20)",
-   "Pending litigations as at 31 March 2026 disclosed in Note 47 to consolidated financial statements"
-  ],
-  "contingent_liabilities": [
-   {
-    "nature": "Income Tax demand order",
-    "amount_cr": 24
+    "party": "Godrej Industries Limited",
+    "nature": "Holding Company",
+    "amount_cr": 137.19
    },
    {
-    "nature": "Income tax disputes",
-    "amount_cr": 11.32
+    "party": "Godrej Foods Limited",
+    "nature": "Subsidiary",
+    "amount_cr": 332.47
    },
    {
-    "nature": "Central Excise disputes",
-    "amount_cr": 2.16
+    "party": "Creamline Dairy Products Limited",
+    "nature": "Subsidiary",
+    "amount_cr": 35.49
    },
    {
-    "nature": "Customs disputes",
-    "amount_cr": 1.8
+    "party": "Astec LifeSciences Limited",
+    "nature": "Subsidiary",
+    "amount_cr": 14.35
    },
    {
-    "nature": "GST disputes",
-    "amount_cr": 1.27
+    "party": "Godrej Cattle Genetics Private Limited",
+    "nature": "Subsidiary",
+    "amount_cr": 22.76
    },
    {
-    "nature": "Pending litigations as at 31 March 2026 on consolidated financial position of the Group and its joint ventures (Refer Note 47)",
-    "amount_cr": null
-   }
-  ],
-  "orders_or_contracts": [
+    "party": "Godrej Consumer Products Limited",
+    "nature": "Other Related Party",
+    "amount_cr": 3.19
+   },
    {
-    "statement": "Transfer and sale of leasehold rights of Land and Plot Nos. 247/1 & 247/2 in GIDC Sachin Industrial Estate, Surat, Gujarat",
-    "value_cr": 35
+    "party": "Godrej Industries Limited",
+    "nature": "Holding Company",
+    "amount_cr": 24.22
+   },
+   {
+    "party": "Godrej One Premises Management Private Limited",
+    "nature": "Fellow Subsidiary",
+    "amount_cr": 3.15
+   },
+   {
+    "party": "Astec LifeSciences Limited",
+    "nature": "Subsidiary",
+    "amount_cr": 7.28
+   },
+   {
+    "party": "Godvet Agrochem Limited",
+    "nature": "Subsidiary",
+    "amount_cr": 1.79
+   },
+   {
+    "party": "Creamline Dairy Products Limited",
+    "nature": "Subsidiary",
+    "amount_cr": 6.49
+   },
+   {
+    "party": "Godrej Foods Limited",
+    "nature": "Subsidiary",
+    "amount_cr": 4.13
+   },
+   {
+    "party": "Godrej Consumer Products Limited",
+    "nature": "Other Related Party",
+    "amount_cr": 1.21
    }
   ]
  }
