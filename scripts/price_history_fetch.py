@@ -17,6 +17,9 @@ for x in rows:
 if want == "ALL":
     L = json.load(open("store/coverage/ledger_v2.json"))["rows"]; isins = [r["isin"] for r in L if r["isin"].startswith("INE")]
 else: isins = [s for s in want.split(",") if s]
+SH = os.environ.get("SHARD", "")
+if SH:
+    k_, n_ = [int(z) for z in SH.split("/")]; isins = isins[k_::n_]
 today = dt.date.today(); frm = (today - dt.timedelta(days=3650)).isoformat(); ok = skip = bad = 0; t0 = time.time(); budget = float(os.environ.get("BUDGET_MIN") or "50")
 for i, isin in enumerate(isins):
     if (time.time() - t0) / 60 > budget: p("budget reached at", i); break
