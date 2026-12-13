@@ -6,8 +6,8 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 848576,
  "chunks": 22,
- "chunks_ok": 20,
- "reread": 0,
+ "chunks_ok": 21,
+ "reread": 1,
  "facts": {
   "business": {
    "description": "Indian Metals and Ferro Alloys Ltd is a fully integrated producer of ferro chrome in India, with operations spanning captive chromite mining, power generation, smelting, and exports.",
@@ -25,17 +25,22 @@
     {
      "name": "Ethanol",
      "share_of_revenue_pct": null,
-     "note": "120 KLD grain-based ethanol plant at Therubali under commissioning, expected Q2 FY27"
+     "note": "120 KLD grain-based ethanol plant at Therubali in final phase of commissioning, expected Q2 FY27"
     },
     {
      "name": "Chrome Ore",
      "share_of_revenue_pct": null,
-     "note": "Captive production from Sukinda and Mahagiri mines; 100% of requirements met internally"
+     "note": "Captive production from Sukinda and Mahagiri mines; 100% of requirements met through captive mines"
     },
     {
      "name": "Power",
      "share_of_revenue_pct": null,
-     "note": "Captive power generation (coal + solar) for ferro chrome production; total installed capacity ~204.5 MW"
+     "note": "Captive power generation (coal + solar) for ferro chrome production; total installed capacity ~204.5 MW with additional 135 MW hybrid renewable under execution"
+    },
+    {
+     "name": "Fly Ash Bricks / Low Density Aggregate",
+     "share_of_revenue_pct": null,
+     "note": "Waste-to-wealth products from power plant ash; brick manufacturing capacity 100,000 bricks/day each at two units, LDA plant 60,000 TPA"
     },
     {
      "name": "Ferro Chrome (HC-FeCr)",
@@ -45,7 +50,7 @@
     {
      "name": "Chromite",
      "share_of_revenue_pct": null,
-     "note": "Produced at Mahagiri and Sukinda mines"
+     "note": "Mined at Mahagiri and Sukinda mines"
     },
     {
      "name": "Ferro Alloys",
@@ -53,14 +58,9 @@
      "note": "Produced at Choudwar Unit-1"
     },
     {
-     "name": "Coal",
+     "name": "Ferro Chrome / Charge Chrome",
      "share_of_revenue_pct": null,
-     "note": "Raw material includes Coal"
-    },
-    {
-     "name": "Met Coke",
-     "share_of_revenue_pct": null,
-     "note": "Raw material includes met coke"
+     "note": "Produced at Choudwar and Therubali plants; supplied to stainless steel producers"
     },
     {
      "name": "Fly ash bricks",
@@ -75,7 +75,6 @@
    ],
    "customers": [
     "Stainless steel manufacturers across Asia, Europe, and other global markets",
-    "Domestic market (expected ~40% of output)",
     "Stainless steel industry",
     "Automotive sector",
     "Construction sector",
@@ -83,32 +82,28 @@
     "Industrial manufacturing",
     "Consumer durables",
     "Leading stainless steel producers globally",
-    "Domestic buyers in India",
+    "Domestic stainless steel producers",
+    "Oil Marketing Companies (OMCs) for ethanol blending",
+    "External brick, cement, and ready-mix concrete companies for fly ash",
     "Domestic stainless-steel producers \u2013 integrated steel manufacturers in India",
     "International stainless-steel mills \u2013 direct sales to leading stainless steel manufacturers across key geographies including East Asia and Europe",
     "International traders and distributors \u2013 reputed commodity trading houses for onward sale to smaller mills, foundries, and specialty alloy producers",
-    "Far East markets (China, South Korea, Japan, Taiwan)",
     "Stainless steel manufacturers",
-    "Stainless steel producers (export and domestic)",
+    "Far East markets (China, South Korea, Japan, Taiwan)",
+    "Stainless steel producers (domestic and export)",
     "Steel manufacturers",
-    "contract customers"
+    "Customer A",
+    "Customer B",
+    "Customer C"
    ],
    "geographies": [
     {
-     "name": "India (Odisha)",
-     "share_pct": null
+     "name": "India (domestic)",
+     "share_pct": 40
     },
     {
-     "name": "Asia",
-     "share_pct": null
-    },
-    {
-     "name": "Europe",
-     "share_pct": null
-    },
-    {
-     "name": "Other global markets",
-     "share_pct": null
+     "name": "Global exports (Asia, Europe, other markets)",
+     "share_pct": 60
     },
     {
      "name": "Asia-Pacific",
@@ -124,6 +119,10 @@
     },
     {
      "name": "South Korea",
+     "share_pct": null
+    },
+    {
+     "name": "Europe",
      "share_pct": null
     },
     {
@@ -143,11 +142,15 @@
      "share_pct": null
     },
     {
-     "name": "Export markets (Far East Asia region mentioned)",
+     "name": "Global (Export)",
      "share_pct": null
     },
     {
-     "name": "Domestic (India)",
+     "name": "India (Domestic)",
+     "share_pct": null
+    },
+    {
+     "name": "Far East Asia",
      "share_pct": null
     },
     {
@@ -163,7 +166,11 @@
      "share_pct": null
     },
     {
-     "name": "Far East export markets",
+     "name": "Far East exports",
+     "share_pct": null
+    },
+    {
+     "name": "India (Odisha)",
      "share_pct": null
     },
     {
@@ -186,19 +193,19 @@
    "plants": [
     {
      "location": "Therubali, Odisha",
-     "capacity": "Ferro alloys smelting; 120 KLD grain-based ethanol plant under commissioning (Q2 FY27); 30 MVA furnace upgraded from 10 MVA; 27 MVA furnace; captive power"
+     "capacity": "Ferro alloys smelting; 120 KLD grain-based ethanol plant (under commissioning); acquired Tata Steel's ferro chrome plant (KNR-2) 100,000 tpa"
     },
     {
      "location": "Choudwar, Odisha",
-     "capacity": "48 MVA furnace (3rd furnace); 30 MVA furnace (upgraded from 27 MVA); 120 MW captive coal-based thermal power plant; 4.55 MWp solar; biomass pellet co-firing infrastructure"
+     "capacity": "Ferro alloys smelting (48 MVA furnace); 120 MW captive coal-based thermal power plant; 4.55 MWp solar"
     },
     {
      "location": "Kalinganagar, Odisha",
-     "capacity": "KNR-1 greenfield: 100,000 MT ferro chrome (2 furnaces, 99 MVA under construction, commissioning H1 FY27); KNR-2 acquisition: 100,000 MT (4 furnaces operational from Feb 2026, scaling to 150,000 MT with partially built furnace completion)"
+     "capacity": "Greenfield expansion KNR-1: 100,000 tpa (2 furnaces, 99 MVA under construction, expected H1 FY27); Acquired KNR-2: 100,000 tpa (4 furnaces operational from Feb 2026); Total Kalinganagar capacity 200,000 tpa"
     },
     {
      "location": "Sukinda & Mahagiri, Odisha",
-     "capacity": "Captive chromite mines; Mahagiri transitioned to fully underground; Sukinda underground construction commenced Q2 FY24; Phase I expansion 900,000 MT in phases 2026 and 2027"
+     "capacity": "Captive chromite mines; Mahagiri underground mine ramp-up in phases 2026-2027; Sukinda underground construction commenced Q2 FY24"
     },
     {
      "location": "Choudwar",
@@ -229,36 +236,36 @@
      "capacity": ""
     },
     {
-     "location": "Choudwar, Cuttack, Odisha",
-     "capacity": "30MW, 50MW, and 120MW CFBC boilers; ferro chrome smelting"
-    },
-    {
-     "location": "Therubali, Odisha",
-     "capacity": "Ferro chrome smelting; Ethanol Plant under construction"
-    },
-    {
-     "location": "Kalinganagar, Odisha",
-     "capacity": "Greenfield Ferro Chrome Plant (KNR 1) under commissioning mid-2026; KNR 2 acquired"
-    },
-    {
      "location": "Sukinda, Odisha",
-     "capacity": "Captive chrome ore mine; underground mine expansion underway"
+     "capacity": "Chrome ore mine; production 273,802 tonnes (FY26); expansion to 1.2 million tpa by FY31"
     },
     {
      "location": "Mahagiri, Odisha",
-     "capacity": "Captive chrome ore mine"
-    },
-    {
-     "location": "Kalinganagar, Dist Jajpur, Odisha",
-     "capacity": "Ferro Alloys Plant: 150,000 MT (four furnaces of 16.5 MVA each and one 33 MVA furnace under construction); Greenfield expansion: 100,000 tpa (2x33 MVA) - first furnace pre-commissioning June 2026, second furnace September 2026"
+     "capacity": "Chrome ore mine; production 536,810 tonnes (FY26); expansion to 1.2 million tpa by FY31; underground mining transition"
     },
     {
      "location": "Therubali, Odisha",
-     "capacity": "Chrome ore mines (record raising 810,612 tonnes in FY2026)"
+     "capacity": "Ferro chrome plant; Ethanol plant under construction"
+    },
+    {
+     "location": "Choudwar, Cuttack, Odisha",
+     "capacity": "Power plant: 30MW, 50MW, 120MW CFBC boilers; Fly ash brick units (2 x 100,000 bricks/day); LDA plant (60,000 TPA)"
+    },
+    {
+     "location": "Kalinganagar, Odisha",
+     "capacity": "Greenfield ferro chrome plant (KNR 1) commissioning mid-2026; Acquired KNR 2 plant; Post-expansion total ferro chrome capacity ~534,000 tpa"
+    },
+    {
+     "location": "Kalinganagar, Dist Jajpur, Odisha",
+     "capacity": "Ferro Alloys Plant acquired from Tata Steel: 150,000 MT (four furnaces of 16.5 MVA each and one 33 MVA furnace under construction); Greenfield expansion: 100,000 tpa (2x33 MVA)"
+    },
+    {
+     "location": "Therubali, Odisha",
+     "capacity": "Chrome ore mines (record raising of 810,612 tonnes in FY26)"
     },
     {
      "location": "Choudwar, Odisha",
-     "capacity": "Captive power generation (1138 MUs in FY2026)"
+     "capacity": "Captive power generation (1138 MUs in FY26); 120 KLD ethanol plant under construction"
     },
     {
      "location": "Choudwar, Odisha",
@@ -286,19 +293,19 @@
     },
     {
      "location": "Choudwar, Odisha",
-     "capacity": "Charge chrome plant; 120 MW captive power plant; ETPs 240 m\u00b3/hr and 200 m\u00b3/hr; STPs 150 m\u00b3/day and 3 m\u00b3/day"
+     "capacity": "120 MW captive power plant; Charge Chrome Plant (CCP 1,2,3); Briquetting plant; ETPs (240 m\u00b3/hr and 200 m\u00b3/hr); STPs (150 m\u00b3/day and 3 m\u00b3/day); Brick manufacturing unit; LDA plant"
     },
     {
      "location": "Therubali, Odisha",
-     "capacity": "Charge chrome plant; designated water-positive unit with rainwater harvesting ponds recharging ~230,000 m\u00b3 annually"
+     "capacity": "Charge Chrome Plant; ETP; Rainwater harvesting ponds (~230,000 m\u00b3/year recharge); Designated water-positive unit"
     },
     {
      "location": "Sukinda Mines, Odisha",
-     "capacity": "Chrome ore mining, EC capacity 6.00 LTPA; ETP 1,260 m\u00b3/hr"
+     "capacity": "Chrome ore mining (EC capacity 6.00 LTPA); ETP (1,260 m\u00b3/hr); Real-time telemetry-based water quality monitoring"
     },
     {
      "location": "Mahagiri Mines, Odisha",
-     "capacity": "Chrome ore mining, EC capacity 6.0 LTPA"
+     "capacity": "Chrome ore mining (EC capacity 6.0 LTPA); Green facia (1,395 m\u00b2); Concrete Canvas garland drain; Slope stabilisation measures"
     },
     {
      "location": "Therubali, Odisha",
@@ -329,36 +336,44 @@
      "capacity": ""
     },
     {
-     "location": "Sukinda Chromite Mines, PO Kaliapani, Sukinda, Dist. Jajpur, Odisha",
-     "capacity": ""
+     "location": "underground mines",
+     "capacity": "ongoing development"
     },
     {
-     "location": "Mahagiri Chromite Mines, Sukinda, Dist. Jajpur, Odisha",
-     "capacity": ""
+     "location": "new plants for expansion",
+     "capacity": "construction of new plants"
     },
     {
-     "location": "Ferro chrome plant previously owned by Tata Steel Limited",
-     "capacity": ""
+     "location": "ferro chrome plant previously owned and operated by Tata Steel Limited",
+     "capacity": "acquired during the year"
     },
     {
-     "location": "Underground mines",
-     "capacity": ""
-    },
-    {
-     "location": "Yards and ports",
-     "capacity": ""
+     "location": "",
+     "capacity": "Furnaces, continuous process plants, railway sidings, mining assets"
     },
     {
      "location": "Kalinga Nagar",
-     "capacity": ""
+     "capacity": "Term loan for Kalinga Nagar-1 Project"
     },
     {
      "location": "Therubali",
-     "capacity": ""
+     "capacity": "Ethanol plant and Ferro Alloys plant"
+    },
+    {
+     "location": "Choudwar",
+     "capacity": "Ferro Alloys plant"
+    },
+    {
+     "location": "Kalinganagar, Odisha",
+     "capacity": "Ferro Chrome Plant acquired from Tata Steel Limited"
     },
     {
      "location": "Not specified",
      "capacity": "Not specified"
+    },
+    {
+     "location": "",
+     "capacity": "Furnaces with useful life of 8 years (technical advice) vs 25 years (Schedule II); Continuous process plant 26-42 years; Railway sidings 15-26 years"
     },
     {
      "location": "Therubali, District Rayagada, Odisha",
@@ -375,88 +390,78 @@
    ],
    "raw_materials": [
     "Chromite ore (captive from Sukinda and Mahagiri mines)",
-    "Power (captive generation 200MW + 4.55 MWp, plus 135 MW hybrid renewable PPAs)",
-    "Grain (for ethanol production)",
-    "Light Diesel Oil (LDO), LPG, biomass pellets",
+    "Power (captive generation 200 MW + 4.55 MWp solar; hybrid renewable PPAs 135 MW)",
+    "Grain (for ethanol production at Therubali)",
     "Chrome ore (~2.5 tonnes per tonne of ferro chrome)",
     "Metallurgical coke (~0.6 tonnes per tonne of ferro chrome)",
     "Power (~4000 units per tonne of ferro chrome)",
     "Chrome ore (captive)",
-    "Metcoke (imported from Indonesia, semi-coke from China)",
-    "Energy (coal, renewable hybrid)",
+    "Metcoke / Semi-coke (imported from China, Indonesia)",
+    "Coal (for power generation)",
+    "Solar energy (renewable)",
+    "Biomass pellets (co-firing)",
+    "LDO / LPG (fuel)",
     "Power (captive generation)",
-    "Chrome ore (captive mines)",
+    "Chrome ore (captive mines - 69% sustainably sourced)",
     "Bauxite",
     "Quartzite",
-    "Electricity (captive thermal and renewable)",
+    "Electricity (captive thermal + renewable)",
     "Chrome ore",
     "Coal",
+    "Coke",
+    "Quartz",
     "Light Diesel Oil (LDO)",
     "River sand",
     "Cement",
     "Molasses",
-    "Met Coke",
-    "Anthracite coal",
-    "Coke"
-   ],
-   "competitors_named": [
-    "Tata Steel (former owner of Kalinganagar plant acquired)",
-    "South African ferro chrome producers",
-    "Chinese stainless steel producers",
-    "Non-integrated Indian ferro chrome producers",
-    "Tata Steel Limited"
+    "met coke",
+    "Mineral reserves",
+    "Ore",
+    "Anthracite coal"
    ],
    "value_chain_position": "manufacturer",
    "end_markets": [
-    "Stainless steel production",
+    "Stainless steel industry",
     "Steel and metallurgical industry",
     "Fuel blending (ethanol)",
-    "Infrastructure and manufacturing",
+    "Other value-added applications (ethanol)",
+    "Stainless steel production",
     "Automotive",
     "Construction and infrastructure",
-    "Renewable energy",
+    "Renewable energy systems",
     "Industrial equipment",
     "Consumer durables",
-    "Transportation and railways",
-    "Architecture, building & construction",
+    "Railways",
+    "Urban infrastructure",
     "Infrastructure",
     "Manufacturing",
     "Transport",
     "Urban development",
+    "Biofuels / Ethanol blending",
+    "Construction (fly ash bricks, cement)",
     "Stainless steel manufacturing (flat and long products)",
     "Specialty alloy production",
-    "Steel industry"
+    "Foundries",
+    "Alloy steel production",
+    "Steel industry",
+    "Ferro chrome customers"
    ],
    "brands_or_certifications": [
     "ISO certification (earned 1990)",
-    "Bansidhar & Ila Panda Foundation (CSR)",
-    "Indian Metals Public Charitable Trust (IMPaCT)",
+    "PAT Cycle VII coverage (Choudwar plant)",
     "ISO 45001 (OHS Management System)",
-    "CBSE affiliation (The BIPF School)",
-    "5 Star and 4 Star ratings (Kalinga Environment Excellence National Award)",
-    "Shambhavi Puraskar",
-    "India CFO Award 2026",
-    "FICCI National HR Innovation Awards 2025",
-    "Hindustan Zinc Health and Safety Award 2024-25",
-    "SPCB Odisha Pollution Control Appreciation Award 2025",
-    "Energy Conservation Award (ENCON) 2025",
-    "37th Annual Flower Show 2026",
-    "10th CSR Excellence Awards",
-    "Annual Metalliferous Mines Safety Fortnight Awards 2025",
-    "42nd Annual Mines Safety Week 2024",
-    "26th Mines Environment and Mineral Conservation Week 2024-25",
-    "27th Mines Environment and Mineral Conservation Week 2025-26",
-    "54th All India Mines Rescue Competition 2025",
-    "Shakti Awards 2025 for Excellence in Philanthropy",
-    "ISO certifications implied by British Safety Council awards",
-    "Kalinga Env. Excellence Award 5-star",
+    "BIPF School (CBSE affiliated)",
+    "BIPF Skill India ITI Pvt Ltd",
+    "BIPF Sukinda ITI",
+    "ISO certifications implied by British Safety Council International Safety Award",
+    "Kalinga Environmental Excellence Award 5-star",
     "Odisha State Energy Conservation Award",
-    "CII Energy Conservation Award",
+    "CII Energy Conservation Award 4.25 Star",
     "FICCI Awards for Excellence in Safety Systems",
-    "MGMI Best Safety Practices Award",
     "FIMI Hindustan Zinc Health & Safety Award",
-    "British Safety Council International Safety Award",
-    "ISO 9001:2015 (Choudwar Ferro Alloys, Fly Ash Brick Unit, Low-Density Aggregate Unit at Choudwar, Ferro Alloys Business Unit at Therubali)",
+    "MGMI Best Safety Practices Award",
+    "Pollution Control Board Appreciation Awards",
+    "ISO 9001:2015 (Choudwar Ferro Alloys, Fly Ash Brick Unit, Low-Density Aggregate Unit at Choudwar, Ferro Alloys Unit at Therubali)",
     "Quality, Environment and Occupational Health & Safety Policy",
     "Occupational Safety and Health Policy",
     "Labour & Human Rights Policy",
@@ -467,45 +472,43 @@
     "Mines Environment & Mineral Conservation Week prizes",
     "Paryavaran Bandhu Award",
     "BEE-Certified Energy Auditor (for PAT scheme)",
-    "CII Eastern region Energy Conservation Award (ENCON) 2025 - First Runner-up in Energy Intensive Group",
-    "Material Safety Data Sheet (MSDS) provided for product safety"
+    "CII Eastern Region Energy Conservation Award (ENCON) 2025 - First Runner-up in Energy Intensive Group",
+    "Material Safety Data Sheet (MSDS)"
+   ],
+   "competitors_named": [
+    "South African ferro chrome producers",
+    "Chinese stainless steel producers",
+    "Non-integrated Indian ferro chrome producers",
+    "Tata Steel Limited"
    ]
   },
   "outlook": [
    {
-    "statement": "Expect to achieve cumulative monthly production run rate of more than 40,000 tonnes by end of calendar year 2026; KNR-1 both furnaces operational within H1 FY27; KNR-2 scaling to 150,000 tpa with partially built furnace completion next year; ethanol plant commissioning Q2 FY27; hybrid renewable energy to account for ~40% of total energy consumption by next year; expect to supply around 40% of output to domestic market; long-term outlook for ferro chrome positive supported by growing stainless steel demand globally and India's large outlay on public infrastructure",
+    "statement": "Expect to achieve cumulative monthly production run rate of more than 40,000 tonnes by end of calendar year 2026; KNR-1 both furnaces operational within H1 FY27; KNR-2 furnace construction started, operational next year scaling to 150,000 tpa; Ethanol plant commissioning expected Q2 FY27; Hybrid renewable energy to account for ~40% of total energy consumption by next year; Expect to supply around 40% of output to domestic market",
     "period": "FY27 and beyond"
    },
    {
-    "statement": "India maintained position as world's fastest growing large economy; growing domestic per capita stainless steel consumption, infrastructure-led development and rising manufacturing activity provide strong foundation",
-    "period": "Current and forward-looking"
+    "statement": "Growing domestic per capita stainless steel consumption, infrastructure-led development and rising manufacturing activity provide a strong foundation. With expanded capacity, integrated operations, captive resource security, a diversified portfolio of green initiatives and a disciplined approach to capital allocation, IMFA is well positioned to participate in India's growth momentum and create sustainable value for all stakeholders.",
+    "period": "Long term"
    },
    {
-    "statement": "India's GDP growth is expected to remain robust at approximately 6.8% to 7.2% in FY 2026-27, despite global trade uncertainties and external demand fluctuations, which augurs well for the manufacturing sector including ferro chrome.",
-    "period": "FY 2026-27"
+    "statement": "India's GDP growth is expected to remain robust at approximately 6.8% to 7.2% in FY 2026\u201327, despite global trade uncertainties and external demand fluctuations, which augurs well for the manufacturing sector including ferro chrome.",
+    "period": "FY 2026\u201327"
    },
    {
-    "statement": "Global ferro chrome supply landscape continues to reshape, creating opportunities for cost-competitive and integrated producers in India with captive ore and access to power.",
+    "statement": "Global ferro chrome supply landscape is expected to continue reshaping, creating opportunities for cost-competitive and integrated producers in India with captive ore and access to power.",
     "period": "Medium-term"
    },
    {
-    "statement": "China's continued infrastructure investment, industrial modernisation programs, and stimulus measures are expected to support long-term stainless steel demand across the region, benefiting the broader ferro alloys value chain.",
+    "statement": "China's continued infrastructure investment, industrial modernisation programs, and stimulus measures are expected to support long-term stainless steel demand across the region, thereby benefiting the broader ferro alloys value chain.",
     "period": "Long-term"
    },
    {
-    "statement": "India's stainless steel demand continues to grow faster than the global average, offering strong domestic market potential.",
-    "period": "Ongoing"
+    "statement": "India's stainless steel demand is estimated to have grown by approximately 9% in FY 2025\u201326, significantly above the global average, driven by broad-based rise in demand across infrastructure, transportation, industrial manufacturing, and urban development.",
+    "period": "FY 2025\u201326"
    },
    {
-    "statement": "Demand for green metal, low-carbon alloys and traceable sourcing offers a long-term strategic opportunity.",
-    "period": "Long-term"
-   },
-   {
-    "statement": "Nationwide implementation of E20-compliant fuel supply and vehicle transition is expected to further support long-term ethanol demand growth.",
-    "period": "Long-term"
-   },
-   {
-    "statement": "Grain-based ethanol and next-generation biofuel applications are emerging as important strategic opportunities.",
+    "statement": "Ethanol industry: Blending-led demand continues to provide long-term growth visibility; grain-based ethanol and next-generation biofuel applications are emerging as important strategic opportunities.",
     "period": "Long-term"
    },
    {
@@ -513,52 +516,68 @@
     "period": "Medium term"
    },
    {
-    "statement": "Industry expected to be shaped by: i) Raw Material Security and Supply Chain Localisation, ii) Low-Carbon and Sustainable Production, iii) Rising Domestic Industrial Demand in India, iv) Shift Toward Value-Added and Specialised Products, v) Operating Leverage from capacity expansion, vi) Strategic Relevance of Transition Materials.",
-    "period": "Looking ahead"
-   },
-   {
-    "statement": "Post expansion, total ferro chrome capacity is expected to increase to ~534,000 tonnes per annum, strengthening the Company's global positioning.",
-    "period": "Post expansion"
-   },
-   {
-    "statement": "Chrome ore production is being scaled up in line with smelting capacity expansion, with plans to increase output to 1.2 million tonnes per annum, ensuring continued captive sourcing.",
-    "period": "By FY31"
-   },
-   {
-    "statement": "Kalinganagar Ferro Chrome plant (KNR 1) commissioning expected in mid-2026.",
-    "period": "Mid-2026"
-   },
-   {
-    "statement": "Ferro Chrome Expansion Project (100,000 tpa, 2x33 MVA) at Kalinganagar: pre-commissioning of first furnace scheduled for June 2026, second furnace shortly thereafter in September 2026",
-    "period": "FY2027"
-   },
-   {
-    "statement": "Ethanol plant (120 KLD) commissioning delayed to Q2 FY27 due to equipment delivery slippages and geopolitical developments; no material financial impact expected",
-    "period": "Q2 FY27"
-   },
-   {
-    "statement": "Hybrid renewable power projects: JSW Renew Energy Twelve Limited (70 MW) - Solar commissioning expected July 2026, Wind October 2026; EG URJA STROT PRIVATE LIMITED (65 MW) - 29-year PPA signed May 2026",
-    "period": "FY2027"
-   },
-   {
-    "statement": "Company entered into long-term agreement to source 70 MWp hybrid renewable energy and is exploring additional sourcing options; committed to improve ESG performance through responsible resource utilisation, enhanced stakeholder engagement, adoption of cleaner technologies, and alignment with sustainability frameworks.",
-    "period": "Going forward"
-   },
-   {
-    "statement": "Strategic Market Focus: Maintaining long-term trade relationships in the Far East and utilizing eastern Indian ports (Paradip and Vizag) to avoid western belt disruptions.",
+    "statement": "Raw Material Security and Supply Chain Localisation: Producers likely to increasingly focus on backward integration and resource security to reduce dependence on volatile global supply chains.",
     "period": "Ongoing"
    },
    {
-    "statement": "70 MW hybrid renewable power purchase agreement with JSW Energy expected to become operational in FY 2026-27 to support efforts to reduce specific energy consumption and meet future PAT targets.",
+    "statement": "Low-Carbon and Sustainable Production: Decarbonisation, renewable energy integration, and cleaner industrial processes expected to become increasingly important for competitiveness and export relevance.",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "Rising Domestic Industrial Demand in India: Infrastructure, manufacturing, transport, and urban development sectors expected to continue supporting long-term demand growth across metals and materials ecosystem.",
+    "period": "Long-term"
+   },
+   {
+    "statement": "Shift Toward Value-Added and Specialised Products: Demand expected to increasingly move toward higher-grade, application-specific, and premium products across stainless steel and allied materials.",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "Operating Leverage from capacity expansion: Increasing scale and higher capacity utilisation expected to improve cost efficiency and margins through better absorption of fixed costs.",
+    "period": "Post expansion"
+   },
+   {
+    "statement": "Strategic Relevance of Transition Materials: Chrome, ferro alloys, stainless steel, and selected energy-transition materials expected to remain structurally important in evolving global industrial landscape.",
+    "period": "Long-term"
+   },
+   {
+    "statement": "Ferro Chrome Expansion Project (100,000 tpa, 2x33 MVA) in Kalinganagar at advanced stage; pre-commissioning of first furnace scheduled for June 2026, second furnace by September 2026.",
+    "period": "FY2027"
+   },
+   {
+    "statement": "Ethanol plant (120 KLD) commissioning delayed to Q2 FY27 due to equipment delivery slippages and geopolitical developments; no material financial impact expected.",
+    "period": "Q2 FY27"
+   },
+   {
+    "statement": "Hybrid renewable power projects: JSW Renew Energy Twelve Limited (70 MW, solar 55 MW AC & wind 108 MW) commissioning expected July 2026 (solar) and October 2026 (wind); EG URJA STROT PRIVATE LIMITED (65 MW, solar 81.4 MW, wind 102.6 MW, BESS 25 MWh) under captive consumer structure.",
+    "period": "FY2027"
+   },
+   {
+    "statement": "Company entered into long-term agreement to source 70 MWp hybrid renewable energy and is exploring additional sourcing options to increase green energy share",
+    "period": "FY 2025-26 and going forward"
+   },
+   {
+    "statement": "Committed to improve ESG performance through responsible resource utilisation, enhanced stakeholder engagement, adoption of cleaner technologies, and alignment with sustainability frameworks",
+    "period": "Going forward"
+   },
+   {
+    "statement": "70 MW hybrid renewable power purchase agreement with JSW Energy expected to become operational in FY 2026-27 to support reduction in specific energy consumption and meet future PAT targets",
     "period": "FY 2026-27"
    },
    {
-    "statement": "Continued focus on circular economy principles through targeted waste recovery and reuse initiatives including flue gas cleaning residues recovery through briquette manufacturing, biodegradable waste composting, and single-use plastic reduction.",
+    "statement": "Continued focus on circular economy principles through targeted waste recovery and reuse initiatives including flue gas cleaning residues recovery through briquette manufacturing, biodegradable waste composting, and single-use plastic reduction",
     "period": "Ongoing"
    },
    {
     "statement": "Commitment to reduce carbon footprint through equity investments in green energy (solar and wind) companies and Power Purchase Agreements",
     "period": "FY 2025-26"
+   },
+   {
+    "statement": "The judgement of the Hon'ble Supreme Court upholding the right of States to impose levy on mineral bearing land is significant and has financial implications for the mining sector at large as well as downstream industries. Further clarity is awaited to determine financial liability, if any.",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "The Company has taken necessary steps for surrender of Nuasahi Chromite Mines. The Surrender Order is pending from Government of Odisha.",
+    "period": "Pending"
    },
    {
     "statement": "The Board of Directors of the Holding Company have proposed final dividend for the year ended 31 March 2026 which is subject to the approval of the members at the ensuing Annual General Meeting.",
@@ -567,34 +586,39 @@
   ],
   "capex_plans": [
    {
-    "item": "Kalinganagar greenfield expansion (KNR-1) - 100,000 tpa ferro chrome, 2 furnaces (99 MVA)",
+    "item": "Kalinganagar greenfield expansion (KNR-1) - 100,000 tpa, 2 furnaces, 99 MVA",
     "amount_cr": null,
-    "timeline": "Commissioning H1 FY27"
+    "timeline": "Both furnaces expected operational within H1 FY27"
    },
    {
-    "item": "Kalinganagar acquisition (KNR-2) - 100,000 tpa (4 furnaces), scaling to 150,000 tpa with partially built furnace",
-    "amount_cr": 707.27,
-    "timeline": "Acquisition completed Feb 2026; furnace completion next year"
+    "item": "Kalinganagar acquired plant (KNR-2) - complete partially built furnace to scale to 150,000 tpa",
+    "amount_cr": null,
+    "timeline": "Construction started, operational next year (FY27)"
    },
    {
     "item": "120 KLD grain-based ethanol plant at Therubali",
     "amount_cr": null,
-    "timeline": "Commissioning Q2 FY27"
+    "timeline": "Advanced stage of execution, commissioning expected Q2 FY27"
    },
    {
-    "item": "135 MW hybrid renewable energy (solar, wind, battery storage) - PPAs with JSW Green Energy (70 MW) and EG URJA STROT P Ltd (65 MW)",
+    "item": "135 MW hybrid renewable energy (solar, wind, battery storage) under long-term PPAs",
     "amount_cr": null,
-    "timeline": "By next year (FY27)"
+    "timeline": "70 MW PPA with JSW Green Energy (25-year); 65 MW PPA with EG URJA STROT P Ltd (25-year + 29-year for additional); expected ~40% of energy consumption by next year"
    },
    {
-    "item": "Sukinda underground mine construction; Mahagiri Phase I expansion 900,000 MT in phases 2026 and 2027",
+    "item": "Sukinda underground mine construction",
+    "amount_cr": null,
+    "timeline": "Commenced Q2 FY24"
+   },
+   {
+    "item": "Mahagiri underground mine ramp-up",
     "amount_cr": null,
     "timeline": "Phases in 2026 and 2027"
    },
    {
-    "item": "70 KL/day Water Treatment Plant at Mahagiri Mines",
+    "item": "70 MW hybrid renewable energy (additional)",
     "amount_cr": null,
-    "timeline": "Completed"
+    "timeline": "Agreement signed"
    },
    {
     "item": "Biomass pellet co-firing infrastructure at Choudwar boiler briquetting plants",
@@ -607,29 +631,34 @@
     "timeline": "Ongoing"
    },
    {
-    "item": "Greenfield project of Ferro Chrome Plant in Kalinganagar (KNR 1)",
+    "item": "Greenfield Ferro Chrome Plant Kalinganagar (KNR 1)",
     "amount_cr": 470,
-    "timeline": "Commissioning mid-2026"
+    "timeline": "Commissioning mid-2026; loan sanctioned H470 crores, partially drawn"
    },
    {
-    "item": "Underground Mine in Sukinda",
+    "item": "Underground Mine Sukinda",
     "amount_cr": null,
-    "timeline": "Ongoing; transition to underground mining for long-term resource sustainability"
+    "timeline": "Transition to underground mining; supports long-term resource sustainability; expansion to 1.2 million tpa by FY31"
    },
    {
-    "item": "Ethanol Plant in Therubali",
+    "item": "Ethanol Plant Therubali",
     "amount_cr": null,
-    "timeline": "Under execution"
+    "timeline": "Under construction; part of diversification"
    },
    {
-    "item": "135 MW hybrid renewable energy",
+    "item": "135 MW Hybrid Renewable Energy (PPA)",
     "amount_cr": null,
-    "timeline": "Under execution; 25-year and 29-year PPAs signed"
+    "timeline": "25-year and 29-year PPAs signed; under execution"
    },
    {
-    "item": "Chrome ore production expansion to 1.2 million tpa",
+    "item": "Chrome Ore capacity expansion",
     "amount_cr": null,
-    "timeline": "By FY31"
+    "timeline": "Raising to 1 million tpa in FY27; further expansion to 1.2 million tpa by FY31"
+   },
+   {
+    "item": "Kalinganagar Ferro Chrome Plant Acquisition (KNR 2)",
+    "amount_cr": null,
+    "timeline": "Strategic acquisition completed FY26; positioned as largest ferro chrome producer in India"
    },
    {
     "item": "Ferro Chrome Expansion Project (100,000 tpa, 2x33 MVA) at Kalinganagar",
@@ -642,11 +671,6 @@
     "timeline": "Completed 27th February 2026"
    },
    {
-    "item": "Hybrid renewable power project with JSW Renew Energy Twelve Limited (70 MW)",
-    "amount_cr": 85.38,
-    "timeline": "Solar July 2026, Wind October 2026"
-   },
-   {
     "item": "Hybrid renewable power project with EG URJA STROT PRIVATE LIMITED (65 MW)",
     "amount_cr": 110.18,
     "timeline": "29-year PPA signed 25th May 2026"
@@ -657,24 +681,24 @@
     "timeline": "Commissioning expected Q2 FY27"
    },
    {
-    "item": "Metallix Aviation Private Limited (wholly owned subsidiary)",
+    "item": "Investment in Metallix Aviation Private Limited (wholly owned subsidiary)",
     "amount_cr": 5,
-    "timeline": "Incorporated 23rd July 2025; initial investment of \u20b95 crore for 50,00,000 equity shares"
+    "timeline": "Incorporated 23rd July 2025"
    },
    {
-    "item": "Renewable energy procurement and energy efficiency",
+    "item": "Renewable energy procurement - 70 MWp hybrid renewable energy long-term agreement",
     "amount_cr": null,
-    "timeline": "Ongoing; long-term agreement for 70 MWp hybrid renewable energy signed"
+    "timeline": "FY 2025-26"
    },
    {
-    "item": "Capital investments to reduce emissions and save natural water",
+    "item": "Capital investments to reduce emissions and save natural water, increasing operational efficiency and energy optimisation",
     "amount_cr": null,
     "timeline": "Ongoing"
    },
    {
-    "item": "Solar capacity",
+    "item": "Solar capacity of 4.55 MWp",
     "amount_cr": null,
-    "timeline": "Existing 4.55 MWp solar capacity"
+    "timeline": "Existing"
    },
    {
     "item": "70 MW hybrid renewable power purchase agreement with JSW Energy",
@@ -682,18 +706,8 @@
     "timeline": "Operational in FY 2026-27"
    },
    {
-    "item": "Energy conservation equipment (efficient motors, compressors, BLDC fans, solar installations)",
-    "amount_cr": 1.74,
-    "timeline": "FY 2025-26"
-   },
-   {
-    "item": "Air compressor installation at Therubali Mines",
-    "amount_cr": 1.2,
-    "timeline": "FY 2025-26"
-   },
-   {
-    "item": "BLDC ceiling fan installation at Therubali",
-    "amount_cr": 0.0552,
+    "item": "Energy conservation equipment",
+    "amount_cr": 0.5267,
     "timeline": "FY 2025-26"
    },
    {
@@ -702,12 +716,12 @@
     "timeline": "FY 2025-26"
    },
    {
-    "item": "Acquisition of Ferro Alloys Plant of Tata Steel Limited at Kalinganagar, Jajpur, Odisha",
+    "item": "Acquisition of Ferro Alloys Plant from Tata Steel Limited at Kalinganagar, Jajpur, Odisha",
     "amount_cr": null,
     "timeline": "Completed during FY 2025-26"
    },
    {
-    "item": "Incorporation of wholly-owned subsidiary Metallix Aviation Private Limited for aviation assets transfer",
+    "item": "Incorporation of wholly-owned subsidiary Metallix Aviation Private Limited for transfer of aviation assets",
     "amount_cr": null,
     "timeline": "During FY 2025-26"
    },
@@ -717,9 +731,19 @@
     "timeline": "During FY 2025-26"
    },
    {
-    "item": "Ongoing development of underground mines and construction of new plants for expansion of business operations",
+    "item": "ongoing development of underground mines",
     "amount_cr": null,
-    "timeline": "Past few years, substantial increase in CWIP outstanding as at year-end 31 March 2026"
+    "timeline": "past few years"
+   },
+   {
+    "item": "construction of new plants for expansion of business operations",
+    "amount_cr": null,
+    "timeline": "past few years"
+   },
+   {
+    "item": "acquisition of ferro chrome plant from Tata Steel Limited",
+    "amount_cr": 610,
+    "timeline": "Asset Transfer Agreement dated 4 November 2025"
    },
    {
     "item": "Capital commitment towards acquisition of property, plant and equipment",
@@ -735,6 +759,11 @@
     "item": "Estimated amount of capital contracts remaining to be executed and not provided for",
     "amount_cr": 645.3,
     "timeline": "As at 31 March 2026"
+   },
+   {
+    "item": "Acquisition of Ferro Chrome Plant of Tata Steel Limited at Kalinganagar, Odisha",
+    "amount_cr": 610,
+    "timeline": "Transaction consummated on 27 February 2026"
    },
    {
     "item": "Purchase of property, plant and equipment and additions to capital work-in-progress (including intangible assets under developments and adjusted for capital advances and capital creditors)",
@@ -754,19 +783,23 @@
   ],
   "orders_or_contracts": [
    {
+    "statement": "Strategic acquisition of Tata Steel's ferro chrome plant in Kalinganagar (KNR-2) concluded February 2026, production commenced within two weeks",
+    "value_cr": 707.27
+   },
+   {
     "statement": "25-year PPA with JSW Green Energy for 70 MW captive clean power",
     "value_cr": null
    },
    {
-    "statement": "25-year PPA with EG URJA STROT P Ltd for 70 MW renewable power for captive consumption plus 29-year agreement for 65 MW hybrid renewable energy",
+    "statement": "25-year PPA with EG URJA STROT P Ltd for 65 MW hybrid renewable energy, plus additional 29-year agreement for 65 MW",
     "value_cr": null
    },
    {
-    "statement": "Asset Transfer Agreement signed for strategic acquisition of Tata Steel's ferro chrome plant in Kalinganagar (KNR-2)",
-    "value_cr": 707.27
+    "statement": "Asset Transfer Agreement signed for strategic acquisition of Tata Steel's ferro chrome plant in Therubali (KNR-2)",
+    "value_cr": null
    },
    {
-    "statement": "Agreement signed for 65 MW hybrid renewable energy with EG URJA STROT P Ltd",
+    "statement": "Agreement signed for 65 MW hybrid renewable energy",
     "value_cr": null
    },
    {
@@ -774,23 +807,23 @@
     "value_cr": null
    },
    {
-    "statement": "25-year and 29-year Power Purchase Agreements (PPAs) signed to procure 135 MWp of clean energy for captive use.",
+    "statement": "Long-term PPAs signed for 135 MWp hybrid renewable energy for captive use (25-year and 29-year terms)",
     "value_cr": null
    },
    {
-    "statement": "Long-term PPAs signed to support low-carbon transition.",
-    "value_cr": null
+    "statement": "H470 crores loan sanctioned for greenfield project at Kalinganagar and Ethanol Plant at Therubali",
+    "value_cr": 470
    },
    {
-    "statement": "Power Purchase Agreement with EG URJA STROT PRIVATE LIMITED for 29 years to supply hybrid renewable power of 65 MW Contracted Demand (Solar 81.4 MW, Wind 102.6 MW, BESS 25 MWh) under Captive Consumer structure",
+    "statement": "Power Purchase Agreement with EG URJA STROT PRIVATE LIMITED for 29 years to supply hybrid renewable power of 65 MW Contracted Demand (Solar 81.4 MW, Wind 102.6 MW, BESS 25 MWh) under Captive Consumer structure.",
     "value_cr": 110.18
    },
    {
-    "statement": "Power Purchase Agreement and Share Subscription Agreement with JSW Renew Energy Twelve Limited for 70 MW Contracted Demand (Solar 55 MW AC, Wind 108 MW)",
+    "statement": "Power Purchase Agreement and Share Subscription & Shareholders Agreement with JSW Renew Energy Twelve Limited for 70 MW Contracted Demand (Solar 55 MW AC, Wind 108 MW) in new location.",
     "value_cr": 85.38
    },
    {
-    "statement": "Asset Transfer Agreement to acquire Ferro Alloys Plant of Tata Steel Limited at Kalinganagar (150,000 MT capacity)",
+    "statement": "Asset Transfer Agreement to acquire Ferro Alloys Plant of Tata Steel at Kalinganagar for base purchase consideration of \u20b9610 crores plus applicable GST along with net working capital.",
     "value_cr": 610
    },
    {
@@ -814,11 +847,11 @@
     "value_cr": null
    },
    {
-    "statement": "Asset Transfer Agreement dated 4 November 2025 for acquisition of 'Acquired Interests' relating to a ferro chrome plant previously owned and operated by Tata Steel Limited, for a base purchase consideration of \u20b9 610 crores along with net working capital of \u20b9 25.03 crores",
+    "statement": "Asset Transfer Agreement dated 4 November 2025 for acquisition of ferro chrome plant from Tata Steel Limited for base purchase consideration of \u20b9610 crores along with net working capital of \u20b925.03 crores",
     "value_cr": 610
    },
    {
-    "statement": "Asset Transfer Agreement dated 4 November 2025 for acquisition of ferro chrome plant from Tata Steel Limited for base purchase consideration of \u20b9610 crores along with net working capital of \u20b925.03 crores",
+    "statement": "Asset Transfer Agreement dated 4 November 2025 for acquisition of Ferro Chrome Plant of Tata Steel Limited",
     "value_cr": 610
    }
   ],
@@ -828,86 +861,114 @@
    "Cyclical industry nature",
    "Regulatory landscape changes",
    "Land acquisition, displacement of people, and Resettlement and Rehabilitation challenges",
-   "Environmental compliance (emissions, water, waste)",
+   "Carbon footprint and environmental compliance",
+   "Water scarcity and management",
    "Cybersecurity and IT-OT convergence risks",
-   "Execution risk on multiple simultaneous large projects",
-   "Changing ore quality profiles increasing beneficiation and processing requirements",
-   "Elevated energy costs, particularly for non-integrated producers",
-   "Volatility in input costs and selling prices impacting profitability",
-   "Supply concentration across limited ore-producing geographies creating exposure to disruptions and price spikes",
-   "Environmental regulations, carbon trade mechanisms and compliance costs increasingly affecting competitiveness",
-   "Periodic demand-supply imbalance putting pressure on margins",
-   "Feedstock economics, agricultural variability, and pricing pressures in ethanol",
-   "Weather volatility, food vs fuel concerns, and potential policy recalibration in ethanol",
-   "South Africa's elevated electricity tariffs and operating costs leading to smelter shutdowns",
-   "Global supply chain vulnerability to regional disruptions (rail/logistics bottlenecks in South Africa)",
+   "Changing ore quality profiles in some geographies increasing beneficiation and processing requirements",
+   "Elevated energy costs remain a significant operating challenge, particularly for non-integrated producers",
+   "Volatility in input costs and selling prices impact profitability",
+   "Supply concentration across a limited number of ore-producing geographies creates exposure to disruptions and price spikes",
+   "Environmental regulations, carbon trade mechanisms and compliance costs will increasingly affect competitiveness",
+   "Periodic demand-supply imbalance can put pressure on margins",
+   "Feedstock economics, agricultural variability, and pricing pressures remain important challenges for ethanol",
+   "Weather volatility, food vs fuel concerns, and potential policy recalibration remain sector risks for ethanol",
+   "South Africa's elevated electricity tariffs and operating costs leading to large-scale smelter shutdowns",
+   "Global supply chain vulnerability to regional disruptions (e.g., South African rail and logistics bottlenecks)",
    "Industry risk: Demand volatility driven by global stainless steel cycles and pricing fluctuations",
-   "Raw Material Security risk: Dependence on chrome ore quality and availability",
-   "Power & Energy risk: High energy intensity of ferro chrome production",
+   "Raw Material Security risk: Dependence on chrome ore quality and availability; dependence on sources for metcoke/semi-coke",
+   "Power & Energy Risk: High energy intensity of ferro chrome production",
    "Regulatory risk: Non-compliance with regulatory requirements",
-   "Regulatory and compliance risk: Changes in laws and government policies could negatively affect business and strategy execution",
-   "Operational risk: Equipment efficiency and plant utilisation; mitigated through technology upgradation, process optimisation, predictive maintenance, and HSE policies",
-   "Exchange rate risk: Export-oriented revenue exposure; mitigated through derivative strategies for net exposure",
-   "Information technology & security risk: Addressed through IT & digital transformation including Oracle Cloud Infrastructure, SDWAN, Oracle Fusion Enterprise system, IFC exception monitoring tool, and centralised HSE management",
+   "Geopolitical developments impacting global ferro chrome industry",
+   "Power costs and supply disruptions",
+   "Structural challenges in key producing regions (e.g., South Africa)",
+   "Regulatory and compliance risk: Changes in laws and government policies could negatively affect business and strategy execution.",
+   "Operational risk: Equipment efficiency and plant utilisation; mitigated through technology upgradation, process optimisation, predictive maintenance, and strong HSE policies.",
+   "Exchange rate risk: Export-oriented revenue exposure; mitigated through derivative strategies for net exposure.",
+   "Information technology & security risk: IT & digital transformation including cloud adoption (Oracle Cloud Infrastructure), SDWAN, Oracle Fusion Enterprise system with EPM, IFC exception monitoring tool, and centralised HSE management.",
    "GHG Emissions / Climate Change: Increased frequency of extreme weather events (heat, floods, droughts) may disrupt mining activities, damage infrastructure, reduce water availability",
-   "Air Quality Risk: Poor ambient air quality may attract penalties, lead to cessation of operations, negative community health impacts",
-   "Water Management Risk: Release of wastewater may lead to statutory violations and adverse impacts on local community",
+   "Air Quality Risk: Poor ambient air quality may attract penalties, cessation of operations, negative community health impacts",
+   "Water Management Risk: Release of wastewater may lead to statutory violations and adverse community impacts",
    "Solid Waste Management Risk: Ash and slag produced during operations may become environmental pollutants",
-   "Human Rights Risk: Violation of human rights could lead to reputational damage, legal liabilities, workforce unrest",
    "Occupational Health and Safety Risk: Inadequate redressal of safety concerns may lead to employee dissatisfaction, regulatory issues, operational risks",
+   "Human Rights Risk: Violation of human rights could lead to reputational damage, legal liabilities, workforce unrest",
    "Indigenous People and Cultural Heritage Risk: Industrial activity without culturally sensitive engagement may impact local heritage and social license to operate",
-   "Geopolitical and Trade Risks: Global volatility (West Asian conflicts, US tariffs) poses threat to international trade",
-   "Energy Management: Inherently energy-intensive operations requiring significant power consumption",
+   "Geopolitical and Trade Risks: Global volatility (West Asian conflicts, US tariffs) poses threat though company is insulated with exports primarily to Far East",
+   "Energy Management: Operations inherently energy-intensive requiring significant power consumption",
    "PAT scheme target shortfall: Choudwar unit achieved 1.2595 toe/tonne vs target of 1.2287 toe/tonne in target year 2024-25",
    "Water stress risk: Company states it does not operate in areas of water stress",
-   "Ecological sensitivity: Operations near ecologically sensitive areas with impacts on biodiversity from mining activities",
-   "Climate change: GHG emissions intensity and need for reduction projects",
-   "Waste generation increase: Higher overburden removal/mining activity/production levels leading to increased waste",
+   "Ecological sensitivity: Operations near forest areas with wildlife displacement, habitat disturbance, pollution risks",
+   "Climate change: GHG emissions intensity (Scope 1+2: 4.23 tCO2e/MT production in FY2025-26)",
+   "Waste generation increase: Significant increase in waste generation (3.27M MT in FY2025-26 vs 2.00M MT in FY2024-25) primarily from higher overburden removal/mining activity",
+   "Regulatory compliance: Ongoing compliance with Water Act, Air Act, Environment Protection Act, Hazardous Waste Rules",
+   "Community relations: Operations in aspirational district (Rayagada) requiring CSR investment",
    "Cyber security and data privacy risks",
-   "Regulatory penalties for non-disclosure under Section 197 of Companies Act (Rs 20 lakhs for FY 2018-19, 2019-20, 2020-21)",
-   "Compounding of offences under Section 441 read with Section 134 (Rs 33 lakhs for FY 2018-19 and 2019-20)",
+   "Regulatory penalties for non-disclosure under Section 197 of Companies Act, 2013",
+   "Compounding of offences under Section 441 read with Section 134 of Companies Act, 2013",
    "Fire safety risks in plant operations",
    "Environmental compliance risks (CPCB 4+ norms)",
-   "Operational risks in mining (ground fault, ventilation, cage free fall)",
-   "Ferro chrome price is normally set by South African and Chinese producers being the largest producers of ferro chrome in the world. Hence other ferro chrome producers are basically followers and have no control as far as prices are concerned.",
-   "Complexity in determining physical quantities of inventories involving volumetric measurements, surface area, density, and moisture content",
-   "Significant management judgement required for capitalisation of costs under Ind AS 16 and Ind AS 23",
-   "Judgement involved in assessing whether acquired assets constitute a business combination under Ind AS 103",
-   "Foreign currency risk on trade payables and receivables",
-   "Interest rate risk on floating rate borrowings",
-   "Price risk on investments in mutual funds, bonds and alternate investment funds",
-   "Commodity price risk mainly on coke and anthracite coal",
-   "Credit risk on trade receivables, investments, fixed deposits and bank balances",
-   "Liquidity risk on borrowings and other liabilities",
-   "Contingent liabilities for income tax (\u20b972.15 crore), excise duty (\u20b90.29 crore), custom duty (\u20b90.23 crore), GST (\u20b95.01 crore), provisional duty bonds (\u20b90.34 crore), entry tax (\u20b915.02 crore), VAT (\u20b99.26 crore), state government/local authority rent/duties/levies/cess (\u20b917.83 crore), legal suits (\u20b90.35 crore), and demand notices for excess extraction of minerals (\u20b9122.90 crore) and differential stamp duty (\u20b945.20 crore)",
-   "Classification of liabilities as current or non-current with covenants - Amendments to Ind AS 1",
-   "Supplier Finance Arrangements - Amendments to Ind AS 7 and Ind AS 107",
-   "International Tax Reform - Pillar Two Model Rules - Amendments to Ind AS 12",
-   "Lack of exchangeability - Amendments to Ind AS 21",
+   "Operational risks in underground mining",
+   "Commodity price risk",
+   "Foreign Exchange risk",
+   "complexity involved in determining physical quantities of inventories",
+   "significant management judgement in determination of costs eligible for capitalisation under Ind AS 16",
+   "significant judgement involved to assess appropriate accounting treatment for asset acquisition",
+   "evaluation of a 'business' under Ind AS 103",
+   "Estimation uncertainty in useful life of property, plant and equipment",
+   "Estimation of obligations relating to employee benefits",
+   "Fair value measurement uncertainty",
+   "Estimated impairment of financial and non-financial assets",
+   "Recognition and estimation of tax expense including deferred tax",
+   "Recognition and measurement of provisions and contingencies",
+   "Measurement of lease liabilities and right-of-use assets",
+   "Market risk: foreign currency risk, interest rate risk, price risk (investment risk, commodity risk)",
+   "Credit risk: trade receivables, investments, fixed deposits and bank balances",
+   "Liquidity risk: borrowings and other liabilities",
+   "Contingent liabilities: income tax, excise duty, custom duty, GST, provisional duty bonds, entry tax, VAT, state government/local authority rent/duties/levies/cess, legal suits, demand notices under Mines and Minerals Act, stamp duty and registration fee on mining lease deeds",
+   "Investment risk: Return on plan assets below discount rate creates plan deficit",
+   "Interest risk: Decrease in bond interest rate increases plan liability",
+   "Longevity risk: Increase in life expectancy of plan participants increases plan liability",
+   "Salary risk: Increase in salary of plan participants increases plan liability",
+   "Legal risk: Pending matters before Coal Tribunal, Talcher regarding compensation for land",
+   "Legal risk: Appeal by GRIDCO before Hon'ble High Court of Orissa challenging arbitral award",
+   "Regulatory risk: Financial implications from Supreme Court judgement on States' right to impose levy on mineral bearing land",
+   "Impairment of financial and non-financial assets",
+   "Estimation of tax expense including deferred tax",
+   "Stripping costs accounting for surface mining",
+   "Foreign currency exchange rate risks",
+   "Interest rate risks",
+   "Credit risk on trade receivables",
+   "Liquidity risk on borrowings",
+   "Compliance with Ind AS amendments",
+   "Amendments to Ind AS 1 regarding classification of liabilities as current or non-current with covenants effective from 1 April 2026",
+   "Supplier finance arrangement disclosure requirements under amendments to Ind AS 7 and Ind AS 107",
+   "Lack of exchangeability assessment under amendments to Ind AS 21",
+   "Pillar Two Model Rules implementation under amendments to Ind AS 12",
    "Foreign currency risk from trade payables and receivables",
    "Interest rate risk from borrowings at variable rates",
    "Price risk from investments in mutual funds, bonds, and alternate investment funds",
    "Commodity price risk mainly for met coke and anthracite coal",
    "Credit risk from trade receivables, investments, and bank balances",
    "Liquidity risk from borrowings and other liabilities",
-   "Investment risk from alternate investment funds, mutual funds, and bonds",
+   "Investment risk from alternate investment funds (Rs 21.99 crore at FVTPL)",
+   "Investment risk from mutual funds (Rs 248.28 crore at FVTPL)",
+   "Investment risk from bonds (Rs 99.42 crore at FVTOCI)",
    "Actuarial risks: investment risk, interest rate risk, longevity risk, salary risk for gratuity plans"
   ],
   "borrowings": [
    {
     "lender_or_type": "Long-term debt",
     "amount_cr": null,
-    "note": "Long-term debt to equity ratio 0.11 in FY25-26; negligible long-term debt position in prior years; FY25-26 closing balance after payment of Rs 707.27 crores to Tata Steel Ltd against acquisition of Kalinganagar plant"
+    "note": "Long-term debt to equity ratio 0.11 as of FY25-26; closing balance after payment of Rs 707.27 crores to Tata Steel Ltd against acquisition of Kalinganagar plant"
    },
    {
-    "lender_or_type": "Long-term loans for greenfield project at Kalinganagar and Ethanol Plant at Therubali",
+    "lender_or_type": "Long-term loans (greenfield project Kalinganagar & Ethanol Plant Therubali)",
     "amount_cr": 470,
-    "note": "Partially drawn down; loan sanctioned for greenfield project"
+    "note": "Loan sanctioned; partially drawn down; maintaining adequate cash reserves"
    },
    {
     "lender_or_type": "Long-term borrowings",
     "amount_cr": 296.35,
-    "note": "As on 31st March 2026; up from Rs 0.21 Crore as on 31st March 2025"
+    "note": "As on 31st March 2026 (vs H0.21 Crore as on 31st March 2025)"
    },
    {
     "lender_or_type": "Current maturities of long-term obligations",
@@ -960,6 +1021,16 @@
     "note": "Vehicle loans \u20b90.02 crore, Term loans \u20b92.92 crore"
    },
    {
+    "lender_or_type": "Borrowings (including current maturities)",
+    "amount_cr": 923.69,
+    "note": "As at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Lease liabilities",
+    "amount_cr": 58.2,
+    "note": "As at 31 March 2026"
+   },
+   {
     "lender_or_type": "Borrowings-non current",
     "amount_cr": 293.41,
     "note": "As at 31 March 2026"
@@ -970,50 +1041,63 @@
     "note": "As at 31 March 2026"
    },
    {
+    "lender_or_type": "Interest bearing loans and borrowings",
+    "amount_cr": null,
+    "note": "Measured at amortised cost using EIR method; borrowing costs on qualifying assets capitalised"
+   },
+   {
     "lender_or_type": "Banks",
     "amount_cr": null,
     "note": "Property, plant and equipment provided as security against borrowings availed by the Holding Company (refer note 17.1)"
    },
    {
-    "lender_or_type": "Working Capital Loans",
-    "amount_cr": 870.38,
-    "note": "Undrawn facilities expiring within one year as at 31 March 2026"
-   },
-   {
-    "lender_or_type": "Term Loans",
-    "amount_cr": 140.16,
-    "note": "Undrawn facilities expiring within one year as at 31 March 2026"
-   },
-   {
     "lender_or_type": "Total Debt",
     "amount_cr": 957.54,
+    "note": "As at 31 March 2026; Debt-equity ratio 0.35"
+   },
+   {
+    "lender_or_type": "Fixed rate borrowings",
+    "amount_cr": 923.69,
     "note": "As at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Floating rate borrowings",
+    "amount_cr": 627.34,
+    "note": "As at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Undrawn fund based borrowing facilities - Working Capital Loans",
+    "amount_cr": 870.38,
+    "note": "Expiring within one year as at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Undrawn fund based borrowing facilities - Term Loans",
+    "amount_cr": 140.16,
+    "note": "Expiring within one year as at 31 March 2026"
    }
   ],
   "auditor": {
    "name": "M/s Walker Chandiok & Co. LLP, Chartered Accountants (FRN: 001076N/N500013), member firm of Grant Thornton International Limited",
-   "opinion": "No qualifications, reservations or adverse remarks or disclaimers in audit report",
+   "opinion": "No qualifications, reservations, adverse remarks or disclaimers in audit report.",
    "key_audit_matters": [
-    "Scheme of Merger with Utkal Coal Limited approved by Regional Director, Eastern Region, Kolkata on 27.05.2025",
+    "Scheme of Merger with Utkal Coal Limited approved by Regional Director on 27.05.2025",
     "Acquisition of Ferro Alloys Plant of Tata Steel Limited at Kalinganagar, Jajpur, Odisha",
     "Incorporation of wholly-owned subsidiary Metallix Aviation Private Limited",
     "Equity investments in two green energy companies with Power Purchase Agreements",
-    "Regional Director order for compounding of offences (Rs 33 lakhs)",
-    "Registrar of Companies adjudication of penalties (Rs 20 lakhs)",
-    "Existence of inventories (\u20b9 815.34 crore, 18.93% of total assets as at 31 March 2026)",
-    "Capital work in progress (CWIP) - significant capital expenditure towards underground mines and new plants",
-    "Asset acquisition - acquisition of ferro chrome plant from Tata Steel Limited for \u20b9 610 crores base purchase consideration",
+    "Adjudication of penalties by ROC Odisha amounting to Rs 20 lakhs",
+    "Compounding of offences by Regional Director amounting to Rs 33 lakhs",
     "Existence of inventories",
     "Capital work in progress (CWIP)",
     "Asset acquisition"
    ],
    "qualifications_or_emphasis": [
-    "Secretarial audit report is neither an assurance of future viability nor of efficacy of management",
-    "Financial records and Books of Accounts not verified",
+    "Secretarial Audit Report is neither an assurance as to future viability nor efficacy of management",
+    "Verification done on test basis; financial records and Books of Accounts not verified",
     "Compliance responsibility lies with management",
     "Title deeds of freehold land (Gross carrying value \u20b90.02 crore) not held in name of the Company since 2018; deed of conveyance in erstwhile name of subsidiary which had amalgamated with the Company.",
-    "Lease agreement for right-of-use asset (NFAC Lease hold Land, value \u20b9121.59 crore) not executed as at 31 March 2026; Company has initiated process of execution.",
-    "Statutory dues disputed and not deposited: Income Tax \u20b972.15 crore, Central Excise \u20b90.29 crore, Orissa Entry Tax \u20b915.02 crore, Customs \u20b90.57 crore, Odisha VAT \u20b99.26 crore, GST \u20b95.01 crore.",
+    "Lease agreement for right-of-use asset (NFAC Lease hold Land, Value \u20b9121.59 crore) not executed; Company has initiated process of execution of the lease agreement.",
+    "Statutory dues disputed and not deposited: Income Tax (\u20b90.16 crore, \u20b99.92 crore, \u20b932.22 crore, \u20b929.85 crore), Central Excise (\u20b90.01 crore, \u20b90.28 crore), Orissa Entry Tax (\u20b915.02 crore), Customs (\u20b90.09 crore, \u20b90.08 crore, \u20b90.06 crore, \u20b90.34 crore), Odisha VAT (\u20b98.72 crore, \u20b90.54 crore), GST (\u20b95.01 crore).",
+    "One associate's financial statement not audited by their auditor; net loss of \u20b90.00 crore for year ended 31 March 2026; financial statement furnished by management and not material to Group",
     "The audit of internal financial controls with reference to financial statements of the aforementioned associate, which is a company covered under the Act, and reporting under Section 143(3)(i) is exempted vide MCA notification no. G.S.R. 583(E) dated 13 June 2017 read with corrigendum dated 14 July 2017.",
     "We did not audit the internal financial controls with reference to financial statements in so far as it relates to two subsidiary companies, which are companies covered under the Act, whose financial statements reflect total assets of \u20b9 42.32 crore as at 31 March 2026, total revenues of \u20b9 2.49 crore and net cash inflows amounting to \u20b9 1.90 crore for the year ended on that date, as considered in the consolidated financial statements. The internal financial controls with reference to financial statements in so far as it relates to such subsidiary companies, have been audited by other auditors whose reports have been furnished to us by the management and our report on the adequacy and operating effectiveness of the internal financial controls with reference to financial statements for the Holding Company and its subsidiary companies, as aforesaid, under Section 143(3)(i) of the Act in so far as it relates to such subsidiary companies is based solely on the reports of the auditors of such companies."
    ]
@@ -1070,11 +1154,11 @@
      "pct": 2.25
     },
     {
-     "name": "Mr Subhrakant Panda - managing director",
+     "name": "Mr Baijayant Panda - vice chairman",
      "pct": 1.2
     },
     {
-     "name": "Mr Baijayant Panda - vice chairman",
+     "name": "Mr Subhrakant Panda - managing director",
      "pct": 1.2
     },
     {
@@ -1101,19 +1185,28 @@
    "director_changes": [
     "Mr Nalini Ranjan Mohanty retired as Director and Chairman w.e.f. close of business hours 30th July 2025",
     "Dr Barada Kanta Mishra appointed as Non-Executive Chairman w.e.f. 31st July 2025",
-    "Mr Bijoy Kumar Das retired as Non-Executive Independent Director w.e.f. close of business hours 08th February 2026",
-    "Ms Kiran Dhingra appointed as Non-Executive Independent Director for 5 years effective 04th February 2026 (approved by Postal Ballot 12th March 2026)",
+    "Mr Bijoy Kumar Das retired as Non-Executive Independent Director w.e.f. close of business hours 8th February 2026",
+    "Ms Kiran Dhingra appointed as Non-Executive Independent Director for 5 years w.e.f. 4th February 2026 (approved by postal ballot 12th March 2026)",
     "Mr Bijayananda Mohapatra retires by rotation at forthcoming AGM, eligible for re-appointment",
     "Ms. Kiran Dhingra appointed as Chairperson of CSR Committee w.e.f. 9th February 2026",
-    "Mr. Bijayananda Mohapatra ceased as CSR Committee member w.e.f. 8th February 2026",
+    "Mr. Bijayananda Mohapatra ceased to be CSR Committee member w.e.f. 8th February 2026",
     "Mr Nalini Ranjan Mohanty retired w.e.f close of the business hour of 30/07/2025",
     "Mr Bijoy Kumar Das retired w.e.f close of the business hour of 8th February 2026",
     "Ms Kiran Dhingra appointed w.e.f 4th February 2026",
-    "Dr. Barada Kanta Mishra appointed 22/03/2024",
     "Mr. Bijayananda Mohapatra appointed 31/01/2025",
-    "Ms. Kiran Dhingra appointed 04/02/2026"
+    "Ms. Kiran Dhingra appointed 04/02/2026",
+    "Dr. Barada Kanta Mishra appointed 22/03/2024",
+    "Mr. Nalini Ranjan Mohanty (until 30 July 2025) - Non Executive Chairman",
+    "Dr. Barada Kanta Mishra (w.e.f. 31 July 2025) - Non Executive Independent Director and Chairman",
+    "Mr. Bijayananda Mohapatra (w.e.f. 31 January 2025) - Whole Time Director and Chief Operating Officer",
+    "Mr. Bijoy Kumar Das (until 8 February 2026) - Non-Executive Independent Director",
+    "Ms. Kiran Dhingra (w.e.f. 4 February 2026) - Non-Executive Independent Director",
+    "Mr. Saunak Gupta (w.e.f. 8 March 2025) - Chief Financial Officer (CFO)",
+    "Mr. Smurti Ranjan Ray (w.e.f. 8 March 2025) - Company Secretary and compliance officer",
+    "Mr. Chitta Ranjan Ray (until 30 January 2025) - Whole Time Director",
+    "Mr. Prem Khandelwal (until 7 March 2025) - Chief Financial Officer (CFO) and Company Secretary"
    ],
-   "auditor_change": "M/s Walker Chandiok & Co. LLP appointed as Statutory Auditors at 62nd AGM (26th July 2024) for 5 years till 67th AGM"
+   "auditor_change": "M/s Walker Chandiok & Co. LLP appointed as Statutory Auditors at 62nd AGM (26th July 2024) for 5 years till 67th AGM; confirmed not disqualified."
   },
   "people": {
    "employees": 1368,
@@ -1124,7 +1217,7 @@
     },
     {
      "name": "Bijayananda Mohapatra",
-     "role": "Whole-time Director & COO"
+     "role": "Whole-time Director and COO"
     },
     {
      "name": "Saunak Gupta",
@@ -1179,7 +1272,7 @@
      "role": "Independent Director"
     },
     {
-     "name": "Ms Shaifalika Panda",
+     "name": "Shaifalika Panda",
      "role": "Founder & CEO, BIPF"
     },
     {
@@ -1187,15 +1280,19 @@
      "role": "Non-Executive Chairman"
     },
     {
-     "name": "Bijayananda Mohapatra",
+     "name": "Mr Subhrakant Panda",
+     "role": "Managing Director"
+    },
+    {
+     "name": "Mr Bijayananda Mohapatra",
      "role": "Whole-time Director and Chief Operating Officer"
     },
     {
-     "name": "Saunak Gupta",
+     "name": "Mr Saunak Gupta",
      "role": "Chief Financial Officer (appointed 8th March 2025)"
     },
     {
-     "name": "Smruti Ranjan Ray",
+     "name": "Mr Smruti Ranjan Ray",
      "role": "Company Secretary & Compliance Officer (appointed 8th March 2025)"
     },
     {
@@ -1203,16 +1300,20 @@
      "role": "Managing Director (highest authority responsible for Business Responsibility policy implementation)"
     },
     {
-     "name": "Board of Directors (BoD)",
-     "role": "Executive Directors (3), Non-Executive Non-Independent Directors (1), Non-Executive Independent Directors (1)"
+     "name": "",
+     "role": "Board of Directors (BoD) - Executive Directors"
     },
     {
-     "name": "Key Managerial Personnel",
-     "role": "2"
+     "name": "",
+     "role": "Board of Directors (BoD) - Non-Executive Non-Independent Directors"
     },
     {
-     "name": "Mr Subhrakant Panda",
-     "role": "Managing Director"
+     "name": "",
+     "role": "Board of Directors (BoD) - Non-Executive Independent Directors"
+    },
+    {
+     "name": "",
+     "role": "Key Managerial Personnel"
     },
     {
      "name": "Mr Baijayant Panda",
@@ -1220,7 +1321,7 @@
     },
     {
      "name": "Mr Bijayananda Mohapatra",
-     "role": "Whole Time Director & Chief Operating Officer"
+     "role": "Whole Time Director and Chief Operating Officer"
     },
     {
      "name": "Mr Saunak Gupta",
@@ -1256,15 +1357,15 @@
     },
     {
      "name": "Mr Baijayant Panda",
-     "role": "Vice Chairman, Promoter, Non-Executive"
+     "role": "Vice Chairman, Promoter Non-Executive Director"
     },
     {
      "name": "Mr Subhrakant Panda",
-     "role": "Managing Director, Promoter, Executive"
+     "role": "Managing Director, Promoter Executive Director"
     },
     {
      "name": "Mr Bijayananda Mohapatra",
-     "role": "Whole-time Director & COO, Executive"
+     "role": "Whole-time Director & COO, Executive Director"
     },
     {
      "name": "Mr Stefan Georg Amrein",
@@ -1283,18 +1384,6 @@
      "role": "Company Secretary & Compliance Officer"
     },
     {
-     "name": "Mr Ch.S.V Ch. Suresh Babu",
-     "role": "Vice President, Head-Ferro Alloys Business Unit"
-    },
-    {
-     "name": "Mr Binoy Agarwalla",
-     "role": "Vice President, Head-Power Business Unit & EIC Choudwar"
-    },
-    {
-     "name": "Mr Sandeep Bapuraojee Narade",
-     "role": "Vice President, Head of Mining Business Unit"
-    },
-    {
      "name": "Barada Kanta Mishra",
      "role": "Chairman"
     },
@@ -1303,12 +1392,64 @@
      "role": "Company Secretary and Compliance Officer"
     },
     {
+     "name": "Mr Baijayant Panda",
+     "role": "vice chairman"
+    },
+    {
+     "name": "Mr Subhrakant Panda",
+     "role": "managing director"
+    },
+    {
      "name": "Mr. Subhrakant Panda",
      "role": "Managing Director"
     },
     {
      "name": "Mr. Baijayant Panda",
      "role": "Vice Chairman"
+    },
+    {
+     "name": "Mr. Nalini Ranjan Mohanty",
+     "role": "Non Executive Chairman (until 30 July 2025)"
+    },
+    {
+     "name": "Dr. Barada Kanta Mishra",
+     "role": "Non Executive Independent Director and Chairman (w.e.f. 31 July 2025)"
+    },
+    {
+     "name": "Mr. Bijayananda Mohapatra",
+     "role": "Whole Time Director and Chief Operating Officer (w.e.f. 31 January 2025)"
+    },
+    {
+     "name": "Mr. Bijoy Kumar Das",
+     "role": "Non-Executive Independent Director (until 8 February 2026)"
+    },
+    {
+     "name": "Ms. Kiran Dhingra",
+     "role": "Non-Executive Independent Director (w.e.f. 4 February 2026)"
+    },
+    {
+     "name": "Mrs. Latha Ravindran",
+     "role": "Non-Executive Independent Director"
+    },
+    {
+     "name": "Mr. Stefan Georg Amrein",
+     "role": "Non-Executive Non-Independent Director"
+    },
+    {
+     "name": "Mr. Saunak Gupta",
+     "role": "Chief Financial Officer (CFO) (w.e.f. 8 March 2025)"
+    },
+    {
+     "name": "Mr. Smurti Ranjan Ray",
+     "role": "Company Secretary and compliance officer (w.e.f. 8 March 2025)"
+    },
+    {
+     "name": "Mr. Chitta Ranjan Ray",
+     "role": "Whole Time Director (until 30 January 2025)"
+    },
+    {
+     "name": "Mr. Prem Khandelwal",
+     "role": "Chief Financial Officer (CFO) and Company Secretary (until 7 March 2025)"
     },
     {
      "name": "Mr. Subhrakant Panda",
@@ -1343,64 +1484,64 @@
   "other_notable": [
    "Market Capitalisation (30th March, 2026): Rs 6,487.98 Crore",
    "NSE: IMFA, BSE: 533047",
-   "Revenue FY25-26: Rs 2,826.31 Crore; EBITDA: Rs 587.23 Crore; PAT: Rs 424.36 Crore; EPS: Rs 78.65; Net worth: Rs 2,691.73 Crore; ROE: 17%; Liquid Assets: Rs 405.44 Crore",
-   "CSR: Bansidhar & Ila Panda Foundation serves 420 villages across six districts of Odisha, impacting over 25 lakh lives cumulatively since 2011; CSR beneficiaries 27,11,170",
-   "Environmental: 11% reduction in scope 1&2 emission/ton of product; 1.88% reduction in water consumption; 100% fly ash utilisation; Zero liquid discharge maintained across all manufacturing sites; 16,745 trees planted in 2025-26",
-   "Social: 23% increase in female employees; 99% employees trained on Code of Conduct and human rights; 100% employees trained for safety and well-being; Zero fatalities in current and previous reporting year; Zero incidents of child labour & modern slavery; Zero cases of human rights breaches",
-   "Governance: Board comprises 1/3 independent directors; Zero instances of Code of Conduct breaches; Zero incidents of data breaches; Zero ethical investment policy cases; Zero anti-competitive practices; Zero fraud & money laundering cases",
-   "Choudwar plant covered under PAT Cycle VII and surpassed specific energy consumption target set under Cycle II",
-   "Therubali: Replaced bag filters in GCPs with high-efficiency systems; reduced carbon emissions via lower LDO consumption and LDO-to-LPG substitution; installed low-capacity water-efficient cistern flush tanks (10L to 6L per flush); converted canteen food waste to organic manure; developed biomass pellet co-firing infrastructure",
-   "Mining: Installed 3 CAAQMS for real-time air quality monitoring; 70 KL/day Water Treatment Plant at Mahagiri Mines for underground seepage water treatment; installed STPs (80, 40, 50 KL/day) for domestic wastewater; wheel-washing systems with hydraulic press filters at railway siding",
-   "Digital: Modernising network architecture, integrating IT-OT systems, centralised monitoring, predictive insights, energy optimisation, AI-driven efficiencies",
+   "Revenue FY25-26: Rs 2,826.31 Crore; EBITDA: Rs 587.23 Crore; PAT: Rs 424.36 Crore; EPS: Rs 78.65; Net worth: Rs 2,691.73 Crore; ROE: 17%",
+   "Liquid Assets FY25-26: Rs 405.44 Crore (includes mutual funds, FDs, bonds, cash & bank balances)",
+   "Total installed furnace capacity: 256 MVA (384,000 tpa); with Kalinganagar greenfield commissioning, total will be 355 MVA (534,000 tpa)",
+   "Captive power generation: 200 MW + 4.55 MWp solar; 135 MW hybrid renewable PPAs signed",
+   "CSR through Bansidhar & Ila Panda Foundation: serves 420 villages across 6 districts of Odisha, impacting over 25 lakh lives cumulatively since 2011; beneficiaries in FY25-26: 27,11,170",
+   "Zero liquid discharge maintained across all manufacturing sites",
+   "100% fly ash utilisation achieved",
+   "16,745 trees planted in FY25-26",
+   "23% increase in female employees compared to previous reporting year",
+   "99% employees trained on Code of Conduct and human rights",
+   "Zero fatalities in current and previous reporting year",
+   "Zero incidents of data breaches, code of conduct breaches, human rights breaches, discrimination & harassment, child labour & modern slavery, anti-competitive practices, fraud & money laundering",
+   "Choudwar plant covered under PAT Cycle VII, surpassed specific energy consumption target set under Cycle II",
+   "Biomass pellet co-firing infrastructure developed at Choudwar boiler briquetting plants",
+   "Transition from LDO to LPG at briquetting plants ongoing",
+   "Energy efficiency measures: IE3 premium-efficiency motors, BLDC fans, LED lighting, VFDs on RA fan motors",
+   "Digital transformation: modernising network architecture, integrating IT-OT systems, centralised monitoring, predictive insights, energy optimisation, AI-driven efficiencies",
    "Governance embedded across operations through compliance, risk management and oversight with dedicated Board committees overseeing audit, risk management, CSR, stakeholder engagement and whistleblower matters",
-   "Environmental initiatives: governance policy generation, water consumption management, cleaner fuels, rooftop rainwater harvesting, Retrofit Emission Control Devices (RECDs) on diesel generators, geofencing and tracking system for ash transportation",
-   "Safety: zero fatalities during FY 2025-26, entire workforce covered under OHS programmes, 9,000+ person-hours of safety training, emergency preparedness drills across all sites",
-   "Labour practices: framework prohibiting child labour, forced labour and discrimination; structured grievance redressal mechanisms; no human rights violations reported",
-   "CSR through BIPF: 27,11,170 beneficiaries reached across 690 villages in 6 districts of Odisha over 15 years (2011-2026)",
-   "CSR Budget Allocation: Adhyayan (Education) 26.92%, Arogyadhara (Health) 24.03%, Women Empowerment 19.94%, Others 18.43%, Water & Sanitation 5.70%, Sports & Culture 4.68%",
-   "Key CSR programmes: Adhyayan (Education), Arogyadhara (Healthcare), Sakshyam (Livelihood), Su-Swasthya (Water & Sanitation), Krishya (Climate-resilient agriculture)",
-   "Kanya Express: 78,746 adolescent girls reached for anaemia and healthcare awareness",
-   "Poshan Abhiyan: 11,217 adolescent girls for backyard nutrition gardens",
-   "Yuva Sakshyam: 666 rural youth trained in vocational trades",
-   "Unnati: 3,669 women in 343 SHGs, 1,580 micro-enterprises developed",
-   "Community infrastructure: 6,010 beneficiaries",
-   "Su-Swasthya: 4,300 beneficiaries for safe drinking water, 1,503 for sanitation, 11,206 for WASH awareness",
-   "Environment protection: 18,100 beneficiaries for solar lighting/plantation",
-   "Sports promotion: 3,600 youths",
-   "Awards: Multiple recognitions for safety, environment, CSR, HR, finance, and mining practices",
-   "Global chrome ore output estimated at 40.50 million tonnes in CY 2025",
-   "South Africa accounts for ~60% of global chrome ore output but faces rail/logistics bottlenecks and power tariff challenges",
-   "Global stainless steel production reached record 66.8 million metric tonnes in CY 2025",
-   "India's stainless steel demand grew ~9% in FY 2025-26, significantly above global average",
-   "India's per capita stainless steel consumption remains materially lower than global average, indicating substantial headroom",
+   "Environmental initiatives: Governance policy generation, water consumption management, use of cleaner fuels, rooftop rainwater harvesting systems across mining locations, Retrofit Emission Control Devices (RECDs) on diesel generator sets, geofencing and tracking system for ash transportation and dispatch",
+   "Safety: No fatalities recorded during the year; entire workforce covered under OHS programmes; 9,000+ person-hours of safety training conducted; periodic emergency preparedness drills across all sites; OHS Management System aligned with ISO 45001",
+   "Labour practices: Framework prohibits child labour, forced labour and discrimination; structured grievance redressal mechanisms; no human rights violations reported; compliance monitored through periodic reviews",
+   "CSR through BIPF (established 2011) aligned with 11 SDGs under SAAnS framework across five pillars: Education & Skill Development (Adhyayan), Healthcare & Sanitation (Arogyadhara), Women Empowerment & Livelihood (Sakshyam), Water & Sanitation (Su-Swasthya), Environmental Sustainability & Rural Infrastructure",
+   "CSR Budget Allocation FY 2025-26: Adhyayan 26.92%, Arogyadhara 24.03%, Women Empowerment 19.94%, Others 18.43%, Water & Sanitation 5.70%, Sports & Culture 4.68%",
+   "27,11,170 beneficiaries reached across 690 villages in 6 districts of Odisha over 15 years (2011-2026)",
+   "Key CSR programmes: Adhyayan (Education) - 1,454 women in Community Learning Centres, 2,148 youths in Digital Learning Centres, 12,954 children with teaching materials, 3,536 children in educational infrastructure, 7,970 beneficiaries in other educational initiatives; Arogyadhara (Healthcare) - 78,746 girls in Kanya Express, 47,539 beneficiaries in dispensaries/camps, 63,111 in health awareness, 11,217 adolescent girls in Poshan Abhiyan, 2,466 in vision care, 871 in other health initiatives; Sakshyam (Livelihood) - 666 youths in Yuva Sakshyam, 3,669 women in Unnati, 1,580 women in micro-enterprises, 6,010 beneficiaries in community infrastructure; Su-Swasthya (Water & Sanitation) - 4,300 beneficiaries in safe drinking water, 1,503 in sanitation facilities, 11,206 in WASH awareness; Other - 3,600 youths in sports, 18,100 beneficiaries in environment protection",
+   "Awards: 42nd Annual Mines Safety Week 2024 (Mahagiri and Sukinda mines top positions), Kalinga Environment Excellence National Award 2024 (5 Star and 4 Star ratings), 26th Mines Environment and Mineral Conservation Week 2024-25, Shakti Awards 2025 for Excellence in Philanthropy, Hindustan Zinc Health and Safety Award 2024-25, Pollution Control Appreciation Award 2025, India CFO Award 2026, FICCI National HR Innovation Awards 2025, 11th FICCI Awards for Excellence in Safety Systems, 27th Mines Environment and Mineral Conservation Week 2025-26, 54th All India Mines Rescue Competition 2025, Energy Conservation Award (ENCON) 2025 (First runner-up), 37th Annual Flower Show 2026, 10th CSR Excellence Awards, Annual Metalliferous Mines Safety Fortnight Awards 2025",
+   "Global chrome ore output estimated at 40.50 million tonnes in CY 2025; South Africa accounts for ~60% of global output; South Africa facing structural challenges in ferro chrome smelting due to elevated electricity tariffs; Indian ferro chrome industry resilient with integrated producers taking lead",
+   "Global stainless steel production reached record 66.8 million metric tonnes in CY 2025; China produced 42.40 MT (+7.5%), Asia ex-China/Korea 7.90 MT (+7.9%), Europe 6.20 MT (+2.0%), USA 2.10 MT (+7.7%), Others 8.20 MT (+4.7%)",
    "Ferro chrome production requires ~2.5 tonnes chrome ore, ~0.6 tonnes metallurgical coke, ~4000 units power per tonne",
-   "Ethanol industry: strong policy support, blending roadmap, OMC-led offtake, shift toward grain-based ethanol",
-   "Net worth stood at Rs 2,691.73 Crore as on 31st March 2026 (vs Rs 2,322.29 Crore as on 31st March 2025)",
-   "Reserves stood at Rs 2,637.76 Crore as on 31st March 2026 (vs Rs 2,268.33 Crore as on 31st March 2025); free reserves constituted 95.30% of total reserves",
-   "Gross block of fixed assets at Rs 2,563.56 Crore as on 31st March 2026 (vs Rs 1,993.78 Crore as on 31st March 2025)",
-   "Capital work-in-progress at Rs 794.46 Crore as on 31st March 2026 (vs Rs 74.52 Crore as on 31st March 2025)",
-   "Ferro chrome production: 267,301 tonnes in FY26 (vs 260,190 tonnes in FY25, +2.73%)",
-   "Domestic sales: 48,769 tonnes in FY26 (vs 34,066 tonnes in FY25, +43.16%)",
-   "International sales: 221,355 tonnes in FY26 (vs 225,801 tonnes in FY25, -1.97%)",
-   "Chrome ore production: Sukinda 273,802 tonnes, Mahagiri 536,810 tonnes in FY26",
-   "Power generation: 1,138 million units in FY26 (vs 1,092 million units in FY25, +4.21%)",
-   "Total installed power capacity: ~204.5 MW (coal + solar); additional 135 MW hybrid renewable under execution",
-   "Revenue from operations: Rs 2,826.31 Crore in FY26 (vs Rs 2,564.57 Crore in FY25)",
-   "EBITDA (before exceptional items): Rs 587.23 Crore in FY26 (vs Rs 530.51 Crore in FY25)",
-   "Profit after tax: Rs 424.36 Crore in FY26 (vs Rs 378.09 Crore in FY25)",
-   "Earnings per share: Rs 78.65 in FY26 (vs Rs 70.08 in FY25)",
-   "Debt-equity ratio: 0.36 times in FY26 (vs 0.18 times in FY25)",
-   "Current ratio: 1.42 times in FY26 (vs 2.67 times in FY25)",
-   "Operating profit margin: 20.83% in FY26 (vs 21.23% in FY25)",
-   "Net profit margin: 15.19% in FY26 (vs 14.92% in FY25)",
-   "Return on Net Worth: 15.77% in FY26 (vs 16.25% in FY25)",
-   "23,078 training man-hours recorded in FY26 (15,702 executive, 7,376 non-executive)",
+   "India's per capita stainless steel consumption remains materially lower than global average, indicating substantial headroom for demand expansion",
+   "Ethanol industry: Strong policy support and visible blending roadmap; OMC-led offtake provides demand certainty; regulatory momentum toward expanded ethanol usage including E85/E100 proposals; nationwide E20-compliant fuel supply and vehicle transition expected",
+   "Net worth H2691.73 Crore as on 31st March 2026 (vs H2322.29 Crore)",
+   "Reserves H2637.76 Crore (95.30% free reserves)",
+   "Gross block H2563.56 Crore; CWIP H794.46 Crore",
+   "Revenue from operations H2826.31 Crore (FY26) vs H2564.57 Crore (FY25)",
+   "EBITDA H587.23 Crore (FY26) vs H530.51 Crore (FY25)",
+   "PAT H424.36 Crore (FY26) vs H378.09 Crore (FY25)",
+   "Ferro chrome production 267,301 tonnes (FY26) vs 260,190 tonnes (FY25)",
+   "Domestic sales up 43.16% to 48,769 tonnes; International sales down 1.97% to 221,355 tonnes",
+   "Chrome ore production: Sukinda 273,802 t (-4.22%), Mahagiri 536,810 t (+29.04%)",
+   "Power generation 1,138 MU (FY26) vs 1,092 MU (FY25), +4.21%",
+   "Total installed power capacity ~204.5 MW (coal + solar); additional 135 MW hybrid renewable under execution",
    "HRMS (Darwinbox) and LMS implemented for digital HR transformation",
-   "100% fly ash utilisation achieved at Choudwar since start of plant operation",
-   "Acquisition of Kalinganagar Ferro Chrome Plant (KNR 2) positioned company as largest ferro chrome producer in India and amongst foremost globally",
-   "Highest ever revenue from operations: \u20b92,826.31 crore (FY2026) vs \u20b92,564.57 crore (FY2025)",
-   "Record ferro chrome production: 267,301 tonnes (FY2026) vs 260,190 tonnes (FY2025)",
-   "Record chrome ore raising: 810,612 tonnes (FY2026) vs 701,863 tonnes (FY2025)"
+   "23,078 training man-hours (15,702 executive, 7,376 non-executive)",
+   "100% fly ash utilisation since start of power plant operation",
+   "Multiple safety and environmental awards received across locations",
+   "Strong financial position: net term debt-free balance sheet, robust cash reserves",
+   "Debt-equity ratio 0.36 (FY26) vs 0.18 (FY25) due to higher term loan for expansion",
+   "Current ratio 1.42 (FY26) vs 2.67 (FY25) due to utilisation of cash reserves in business acquisition",
+   "Interest coverage ratio 15.59x (FY26) vs 17.73x (FY25)",
+   "Return on Net Worth 15.77% (FY26) vs 16.25% (FY25)",
+   "Highest ever revenue from operations: \u20b92,826.31 crore (FY26) vs \u20b92,564.57 crore (FY25)",
+   "Highest ever ferro chrome production: 267,301 tonnes (FY26) vs 260,190 tonnes (FY25)",
+   "Record chrome ore raising: 810,612 tonnes (FY26) vs 701,863 tonnes (FY25)",
+   "Captive power generation: 1,138 MUs (FY26) vs 1,092 MUs (FY25)",
+   "Export earnings: \u20b92,396.21 crore (85.47% of turnover)",
+   "Interim dividend: \u20b95 per share (50%) paid November 2025; Final dividend recommended: \u20b97.50 per share (75%) subject to AGM approval; Total dividend \u20b912.50 per share for FY26",
+   "Entire FY26 profit retained in distributable retained earnings"
   ],
   "subsidiaries": [
    {
@@ -1414,29 +1555,29 @@
     "business": "Vocational training through BIPF Sukinda ITI"
    },
    {
-    "name": "BIPF School, Choudwar",
+    "name": "BIPF School",
     "holding_pct": null,
-    "business": "CBSE-affiliated school combining academic learning with practical exposure and experiential pedagogy"
+    "business": "CBSE-affiliated school at Choudwar combining academic learning with practical exposure"
    },
    {
     "name": "Metallix Aviation Private Limited",
     "holding_pct": 100,
-    "business": "Incorporated to transfer existing aviation assets of the Company to this wholly owned subsidiary"
+    "business": "Incorporated as wholly owned subsidiary to transfer existing aviation assets of the Company; incorporated on 23rd July 2025 with initial investment of \u20b95 crore (50,00,000 equity shares of \u20b910 each)."
    },
    {
     "name": "IMFA Alloys Finlease Limited",
     "holding_pct": 76.0,
-    "business": "Not specified; does not participate in Business Responsibility initiatives of listed entity"
+    "business": "Subsidiary - does not participate in Business Responsibility initiatives of listed entity"
    },
    {
     "name": "Metallix Aviation Pvt Ltd",
     "holding_pct": 100.0,
-    "business": "Wholly owned subsidiary; does not participate in Business Responsibility initiatives"
+    "business": "Wholly owned Subsidiary - does not participate in Business Responsibility initiatives"
    },
    {
     "name": "Ferro Chrome Producers Pvt Ltd",
     "holding_pct": 33.33,
-    "business": "Associate company; does not participate in Business Responsibility initiatives"
+    "business": "Associate - does not participate in Business Responsibility initiatives"
    },
    {
     "name": "Metallix Aviation Private Limited",
@@ -1486,7 +1627,18 @@
    {
     "name": "Indmet Mining Pte Limited",
     "holding_pct": null,
-    "business": "Held investment in PT Sumber Rahayu Indah, an Indonesian subsidiary with a coal mining concession; dissolved on 20 February 2025"
+    "business": "Held an investment in PT Sumber Rahayu Indah, which possessed a coal mining concession critical to IMFA's operations. Indmet has been dissolved as of 20 February 2025."
+   },
+   {
+    "name": "IMFA Alloys Finlease Ltd.",
+    "holding_pct": null,
+    "business": "Not specified"
+   },
+   {
+    "name": "Metallix Aviation Private Limited",
+    "holding_pct": null,
+    "business": "Not specified",
+    "note": "w.e.f. 23 July 2025"
    },
    {
     "name": "Not specified in text",
@@ -1504,14 +1656,14 @@
     "business": "Air transportation and aviation related activities"
    },
    {
-    "name": "Indian Metal Carbide Limited (IMCL)",
+    "name": "Indian Metals and Carbide Limited (IMCL)",
     "holding_pct": null,
-    "business": "Erstwhile subsidiary of the Holding Company which had amalgamated with the Holding Company in the previous years"
+    "business": "Erstwhile subsidiary of the Holding Company which had amalgamated with the Holding Company in the previous years."
    },
    {
     "name": "Indmet Mining Pte. Ltd.",
     "holding_pct": null,
-    "business": "Foreign subsidiary; consolidation adjustments shown"
+    "business": "Foreign subsidiary; accounted for as asset acquisition as acquired set does not qualify as a business"
    }
   ],
   "related_party": [
@@ -1521,70 +1673,135 @@
     "amount_cr": 610
    },
    {
+    "party": "AmpIn Energy Utility One Private Limited",
+    "nature": "Share Subscription and Shareholders Agreement for hybrid renewable power (terminated 14th May 2026); investment of \u20b912.32 crore refunded",
+    "amount_cr": 12.32
+   },
+   {
     "party": "JSW Green Energy One Limited and JSW Green Energy Seven Limited",
-    "nature": "Earlier PPA and SSHA for 70 MW hybrid renewable power (cancelled due to location change)",
+    "nature": "Earlier PPA and SSHA for 70 MW hybrid renewable power cancelled due to location change",
     "amount_cr": 83.26
    },
    {
     "party": "JSW Renew Energy Twelve Limited",
-    "nature": "Fresh PPA and SSHA for 70 MW hybrid renewable power at new location",
+    "nature": "Fresh PPA and SSHA signed for 70 MW hybrid renewable power (Solar 55 MW AC, Wind 108 MW) in new location; investment increased to \u20b985.38 crore",
     "amount_cr": 85.38
    },
    {
-    "party": "AmpIn Energy Utility One Private Limited",
-    "nature": "Share Subscription and Shareholders Agreement for power project (terminated 14th May 2026); investment refunded",
-    "amount_cr": 12.32
-   },
-   {
     "party": "EG URJA STROT PRIVATE LIMITED",
-    "nature": "Power Purchase Agreement for 29 years for 65 MW hybrid renewable power under Captive Consumer structure",
+    "nature": "PPA signed for 29 years for 65 MW hybrid renewable power (Solar 81.4 MW, Wind 102.6 MW, BESS 25 MWh) under captive consumer structure; total investment \u20b9110.18 crore",
     "amount_cr": 110.18
    },
    {
-    "party": "Related parties (aggregate)",
+    "party": "Related parties (trading houses)",
     "nature": "Purchases",
     "amount_cr": null
    },
    {
-    "party": "Related parties (aggregate)",
-    "nature": "Sales",
+    "party": "B. Panda Trust (through Mr. Subhrakant Panda, Trustee)",
+    "nature": "Parent entity",
     "amount_cr": null
    },
    {
-    "party": "Related parties (aggregate)",
-    "nature": "Loans & advances given",
+    "party": "IMFA Alloys Finlease Ltd.",
+    "nature": "Subsidiary",
     "amount_cr": null
    },
    {
-    "party": "Related parties (aggregate)",
-    "nature": "Investments in related parties",
+    "party": "Metallix Aviation Private Limited",
+    "nature": "Subsidiary (w.e.f. 23 July 2025)",
     "amount_cr": null
    },
    {
-    "party": "Subsidiary company",
-    "nature": "Dividend income",
-    "amount_cr": 1.51
+    "party": "Indmet Mining Pte. Ltd.",
+    "nature": "Subsidiary (until 20 February 2025)",
+    "amount_cr": null
+   },
+   {
+    "party": "Ferro Chrome Producers Private Limited",
+    "nature": "Associate",
+    "amount_cr": null
+   },
+   {
+    "party": "Key Management Personnel",
+    "nature": "Remuneration including commission",
+    "amount_cr": 62.73
+   },
+   {
+    "party": "Key Management Personnel",
+    "nature": "Gratuity and leave encashment",
+    "amount_cr": 27.02
+   },
+   {
+    "party": "Close family members of KMP",
+    "nature": "Remuneration including commission",
+    "amount_cr": 0.85
+   },
+   {
+    "party": "Close family members of KMP",
+    "nature": "Gratuity and leave encashment",
+    "amount_cr": 0.28
+   },
+   {
+    "party": "Entities controlled or jointly controlled or under significant influence of KMP and/or close family members of KMP",
+    "nature": "Services received",
+    "amount_cr": 59.09
+   },
+   {
+    "party": "Entities controlled or jointly controlled or under significant influence of KMP and/or close family members of KMP",
+    "nature": "Service rendered",
+    "amount_cr": 0.12
+   },
+   {
+    "party": "Entities controlled or jointly controlled or under significant influence of KMP and/or close family members of KMP",
+    "nature": "Donations given",
+    "amount_cr": 6.12
+   },
+   {
+    "party": "Entities controlled or jointly controlled or under significant influence of KMP and/or close family members of KMP",
+    "nature": "Corporate social responsibility expenses",
+    "amount_cr": 9.45
+   },
+   {
+    "party": "Entities controlled or jointly controlled or under significant influence of KMP and/or close family members of KMP",
+    "nature": "Lease rentals paid - Interest",
+    "amount_cr": 2.65
+   },
+   {
+    "party": "Entities controlled or jointly controlled or under significant influence of KMP and/or close family members of KMP",
+    "nature": "Lease rentals paid - Principal",
+    "amount_cr": 1.3
+   },
+   {
+    "party": "Entities controlled or jointly controlled or under significant influence of KMP and/or close family members of KMP",
+    "nature": "Reimbursement of expenses",
+    "amount_cr": 0.06
+   },
+   {
+    "party": "Holding Company",
+    "nature": "Discounts and rebates offered",
+    "amount_cr": null
    }
   ],
   "contingent_liabilities": [
    {
-    "nature": "Compensation disputes for leasehold and forest land before Coal Tribunal at Talcher (erstwhile UCL)",
+    "nature": "Compensation for leasehold and forest land challenged by successful allottee before Coal Tribunal at Talcher (\u20b9328.52 crore out of \u20b9389.22 crore total compensation received by erstwhile UCL)",
     "amount_cr": 328.52
    },
    {
-    "nature": "Challenged deductions from Provisional Compensation Order for leasehold and forest land before Coal Tribunal at Talcher",
+    "nature": "Deductions made from Provisional Compensation Order for leasehold and forest land challenged before Coal Tribunal at Talcher",
     "amount_cr": null
    },
    {
-    "nature": "Utkal 'C' Compensation: R&R assets settled with successful allottee for \u20b97.00 Crore against claim of \u20b98,52,86,388",
-    "amount_cr": 7
+    "nature": "R&R assets compensation for Utkal 'C' settled mutually with successful allottee for \u20b97.00 crore against claim of \u20b98.53 crore; amount received during year",
+    "amount_cr": 7.0
    },
    {
-    "nature": "Penalties for non-disclosure under Section 197 of Companies Act, 2013",
+    "nature": "Penalties adjudicated by Registrar of Companies, Odisha for FY 2018-19, 2019-20, 2020-21 for non-disclosure under Section 197",
     "amount_cr": 0.2
    },
    {
-    "nature": "Compounding of offences under Section 441 read with Section 134 of Companies Act, 2013",
+    "nature": "Compounding of offences by Regional Director, Eastern Region, Kolkata for FY 2018-19 and 2019-20 under Section 441 read with Section 134",
     "amount_cr": 0.33
    },
    {
@@ -1684,35 +1901,59 @@
     "amount_cr": 0.35
    },
    {
-    "nature": "Demand notices for alleged excess extraction of minerals over quantity permitted under environment clearance (\u20b9122.90 crore)",
+    "nature": "Demand notices under Section 21(5) of Mines and Minerals Act for alleged excess extraction of minerals (\u20b9122.90 crore)",
     "amount_cr": 122.9
    },
    {
-    "nature": "Demand notices for differential stamp duty and registration fee on revised mining lease deeds (\u20b945.20 crore)",
+    "nature": "Differential stamp duty and registration fee on mining lease deeds (Mahagiri mine and Sukinda Chromite mine)",
     "amount_cr": 45.2
+   },
+   {
+    "nature": "Compensation for land contested by successful allottee of Utkal 'C' Coal Mines, matter pending before Coal Tribunal, Talcher",
+    "amount_cr": null
+   },
+   {
+    "nature": "Appeal by GRIDCO before Hon'ble High Court of Orissa challenging arbitral award of \u20b90.57 crores plus interest and \u20b90.30 crore costs",
+    "amount_cr": 0.87
+   },
+   {
+    "nature": "Financial implications from Supreme Court judgement on States' right to impose levy on mineral bearing land under ORISED Act",
+    "amount_cr": null
+   },
+   {
+    "nature": "Possible obligation from past events, existence confirmed by uncertain future events not wholly within Group's control",
+    "amount_cr": null
+   },
+   {
+    "nature": "Present obligation from past events not recognized due to improbable outflow or unreliable measurement",
+    "amount_cr": null
    }
   ],
   "litigation": [
-   "Compensation disputes for leasehold and forest land before Coal Tribunal at Talcher (erstwhile UCL) - \u20b9328.52 crore challenged",
-   "Challenged deductions from Provisional Compensation Order for leasehold and forest land before Coal Tribunal at Talcher",
-   "Utkal 'C' Compensation: R&R assets settled with successful allottee for \u20b97.00 Crore against claim of \u20b98,52,86,388",
+   "Compensation disputes for leasehold and forest land before Coal Tribunal at Talcher (erstwhile UCL matters)",
+   "Challenge to deductions from Provisional Compensation Order for land before Coal Tribunal at Talcher",
    "Violation of Section 197 of Companies Act, 2013 - Penalty Rs 20,00,000 by Registrar of Companies, Cuttack (appeal not preferred)",
    "Violation of Section 134 of Companies Act, 2013 for FY 2018-19 and FY 2019-20 - Penalty Rs 33,00,000 by Regional Director, Eastern Region, Ministry of Corporate Affairs (appeal not preferred)",
    "Registrar of Companies, Odisha adjudicated penalties of Rs 20 lakhs on Company and KMPs for FY 2018-19, 2019-20, 2020-21 for non-disclosure under Section 197",
    "Regional Director, Eastern Region, Kolkata passed compounding order for aggregate Rs 33 lakhs on Company and KMPs for FY 2018-19 and 2019-20 under Section 441 read with Section 134",
-   "Impact of pending litigations on financial position as at 31 March 2026 disclosed in note 39",
-   "Income Tax disputes pending at Orissa High Court, Commissioner of Income-tax (Appeals)-I, ITAT Cuttack for AY 2010-11, 2014-15, 2015-16, 2017-18, 2018-19, 2021-22, 2023-24.",
-   "Central Excise disputes pending at Revisional Authority New Delhi and Commissioner (Appeal) Bhubaneswar for FY 2006-07 and June 2017.",
-   "Orissa Entry Tax dispute pending at Orissa High Court for periods 2007-2018.",
-   "Customs disputes pending at CESTAT Kolkata for November 2023, June 2024, December 2025, FY 2004-05.",
-   "Odisha VAT disputes pending at Odisha Sales Tax Tribunal and High Court for periods 2007-2020.",
-   "GST dispute pending filing before GST tribunal for October-November 2018.",
-   "Writ petitions filed before Hon'ble High Court of Orissa challenging demand notices for alleged excess extraction of minerals (\u20b9122.90 crore)",
+   "1 complaint filed on 27th March 2026 under Sexual Harassment of Women at Workplace Act, pending as on 31.03.2026 (disposed on 10th April 2026)",
+   "pending litigations on financial position as at 31 March 2026 (note 39)",
+   "Income Tax disputes pending at Orissa High Court, Commissioner of Income-tax (Appeals)-I, ITAT Cuttack",
+   "Central Excise disputes pending at Revisional Authority New Delhi, Commissioner (Appeal) Bhubaneswar",
+   "Orissa Entry Tax dispute pending at Orissa High Court",
+   "Customs disputes pending at CESTAT Kolkata",
+   "Odisha VAT disputes pending at Odisha Sales Tax Tribunal, High Court",
+   "GST dispute awaiting filing before GST tribunal",
+   "Writ petitions filed before Hon'ble High Court of Orissa challenging demand notices under Section 21(5) of Mines and Minerals Act for alleged excess extraction of minerals (\u20b9122.90 crore)",
    "Writ petitions filed before Hon'ble High Court of Orissa challenging Final Order dated 14 September 2021 passed by Revisionary Authority, Ministry of Mines",
-   "Writ petitions filed before Hon'ble High Court of Orissa challenging demand notices for differential stamp duty and registration fee (\u20b945.20 crore)",
-   "Various tax litigations for income tax, excise duty, custom duty, GST, entry tax, VAT, and state government/local authority dues",
-   "The consolidated financial statements disclose the impact of pending litigations on the consolidated financial position of the Group as detailed in Note 38",
-   "Title deeds of immovable properties held in name of Holding Company except for land amounting to Rs.0.02 crore where deed of conveyance is in erstwhile name of a subsidiary company which had amalgamated with the Holding Company in previous years"
+   "Writ petitions filed before Hon'ble High Court of Orissa challenging demand notices for differential stamp duty and registration fee on mining lease deeds (\u20b945.20 crore)",
+   "Various tax litigations: income tax, excise duty, custom duty, GST, entry tax, VAT, state government/local authority dues",
+   "Petition before Hon'ble Orissa High Court under Section 392 of Companies Act, 1956 to modify Scheme of Arrangement and Amalgamation - interim stay granted by Supreme Court on subscription/cancellation of 3,49,466 shares",
+   "Compensation for R&R assets of Utkal 'C' Coal Mines mutually agreed at \u20b97.00 crore and received; compensation for land contested by successful allottee, counterclaim filed, matter pending before Coal Tribunal, Talcher",
+   "Disputes with GRIDCO relating to billing methodology for power drawn during grid disturbance - arbitral award in Company's favour for \u20b90.57 crores plus interest and \u20b90.30 crore costs; GRIDCO appeal pending before Hon'ble High Court of Orissa",
+   "Appeal by State Government before Hon'ble Supreme Court regarding Orissa Rural Infrastructure and Socio-Economic Development Act, 2004 - matter sub-judice",
+   "Pending litigations disclosed in Note 38 to consolidated financial statements",
+   "Title deeds of immovable properties held in the name of the Holding Company except for land amounting to Rs.0.02 crore where the deed of conveyance is in the erstwhile name of a subsidiary (IMCL) which had amalgamated with the Holding Company in the previous years."
   ],
   "dividend_per_share": 12.5
  }
