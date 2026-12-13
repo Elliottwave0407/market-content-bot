@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Interactive charts test</title>
+<style>
+:root{--bg:#0d1117;--card:#131a23;--ln:#1f2937;--tx:#e6edf3;--mu:#8b949e;--up:#2ea36b;--dn:#d1495b;--ac:#d4a63c;--c1:#5b9bd5;--c2:#d4a63c;--c3:#2ea36b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.45 -apple-system,Segoe UI,Roboto,sans-serif;padding:12px max(14px,env(safe-area-inset-left)) 40px}
+h1{font-size:19px;margin:6px 0 2px}h2{font-size:15px;margin:0 0 8px}.mu{color:var(--mu)}.sm{font-size:12px}
+section{background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:12px;margin:12px 0}
+.row{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+button{background:#0d1117;color:var(--tx);border:1px solid var(--ln);border-radius:7px;padding:6px 10px;font-size:13px}
+button.on{background:var(--ac);color:#111;border-color:var(--ac);font-weight:600}
+#leg{min-height:38px;font-variant-numeric:tabular-nums;margin:2px 0 4px}
+#chart{width:100%;height:370px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px;margin-top:8px}
+.stats div{background:#0d1117;border:1px solid var(--ln);border-radius:8px;padding:6px 8px}.stats b{display:block;font-size:15px}
+.up{color:var(--up)}.dn{color:var(--dn)}
+#fin svg{width:100%;height:230px;display:block}#tip{min-height:40px;margin-top:4px}
+.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:middle}
+</style></head><body>
+<div class="mu sm">Test page, not linked from the site. Charts only state facts; no grades, scores or signals.</div>
+<h1 id="nm">Loading…</h1><div class="mu sm" id="sub"></div>
+
+<section><h2>Price</h2>
+<div class="row" id="ranges"></div>
+<div class="row"><button id="bLine" class="on">Line</button><button id="bCan">Candles</button><button id="bVol" class="on">Volume</button><button id="b50">50-day avg</button><button id="b200">200-day avg</button></div>
+<div id="leg" class="mu sm">Tap or hover on the chart for values.</div>
+<div id="chart"></div>
+<div class="stats" id="stats"></div>
+<p class="mu sm" id="psrc"></p></section>
+
+<section><h2>Financials</h2>
+<div class="row" id="mets"></div><div class="row" id="per"></div>
+<div id="fin"></div><div id="tip" class="mu sm">Tap a bar for the value and year-on-year change.</div>
+<p class="mu sm">₹ Crore, from exchange filings. Consolidated where filed, otherwise standalone. EBITDA excludes other income.</p></section>
+
+<script src="https://cdn.jsdelivr.net/npm/lightweight-charts@4.1.3/dist/lightweight-charts.standalone.production.js"></script>
+<script>
+const id=(new URLSearchParams(location.search).get('id'))||'INE0NT901020';
+const $=s=>document.getElementById(s);
+const n0=v=>v==null?'–':Math.round(v).toLocaleString('en-IN');
+const n2=v=>v==null?'–':v.toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2});
+const pc=v=>v==null?'–':(v>=0?'+':'')+v.toFixed(1)+'%';
+const cls=v=>v==null?'':v>=0?'up':'dn';
+Promise.all([
+ fetch('prices/'+id+'.json').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>null),
+ fetch('data/'+id+'.json').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>null)
+]).then(([P,D])=>{
+ $('nm').textContent=(D&&(D.name||D.n))||id;
+ $('sub').textContent=id;
+ if(P)price(P);else $('leg').textContent='No price file for this company yet.';
+ if(D)fin(D);else $('tip').textContent='No financial data file found for this company.';
+});
+
+function sma(c,n){const o=[];let s=0;for(let i=0;i<c.length;i++){s+=c[i].v;if(i>=n)s-=c[i-n].v;if(i>=n-1)o.push({time:c[i].time,value:+(s/n).toFixed(2)})}return o}
+function price(P){
+ const T=P.t,N=T.length;
+ const bars=T.map((t,i)=>({time:t,open:P.o[i],high:P.h[i],low:P.l[i],close:P.c[i]}));
+ const line=T.map((t,i)=>({time:t,value:P.c[i]}));
+ const vol=T.map((t,i)=>({time:t,value:P.v[i],color:(i>0&&P.c[i]<P.c[i-1])?'#d1495b55':'#2ea36b55'}));
+ const cv=T.map((t,i)=>({time:t,v:P.c[i]}));
+ const el=$('chart');
+ const ch=LightweightCharts.createChart(el,{width:el.clientWidth,height:370,layout:{background:{color:'#131a23'},textColor:'#8b949e'},grid:{vertLines:{color:'#1b222c'},horzLines:{color:'#1b222c'}},rightPriceScale:{borderColor:'#1f2937',scaleMargins:{top:.06,bottom:.24}},timeScale:{borderColor:'#1f2937'},crosshair:{mode:0}});
+ let main=null,style='L',showVol=true;
+ const vs=ch.addHistogramSeries({priceFormat:{type:'volume'},priceScaleId:'vol',lastValueVisible:false,priceLineVisible:false});
+ ch.priceScale('vol').applyOptions({scaleMargins:{top:.8,bottom:0}});vs.setData(vol);
+ const m50=ch.addLineSeries({color:'#d4a63c',lineWidth:1.5,priceLineVisible:false,lastValueVisible:false,visible:false});m50.setData(sma(cv,50));
+ const m200=ch.addLineSeries({color:'#b07cc6',lineWidth:1.5,priceLineVisible:false,lastValueVisible:false,visible:false});m200.setData(sma(cv,200));
+ function mk(){if(main)ch.removeSeries(main);
+  if(style==='C'){main=ch.addCandlestickSeries({upColor:'#2ea36b',downColor:'#d1495b',borderVisible:false,wickUpColor:'#2ea36b',wickDownColor:'#d1495b'});main.setData(bars)}
+  else{main=ch.addLineSeries({color:'#e6edf3',lineWidth:2});main.setData(line)}}
+ mk();
+ const idx={};T.forEach((t,i)=>idx[t]=i);
+ ch.subscribeCrosshairMove(p=>{
+  if(!p.time||!p.seriesData){return}
+  const i=idx[typeof p.time==='string'?p.time:(()=>{const d=new Date(p.time.year,p.time.month-1,p.time.day);return p.time.year+'-'+String(p.time.month).padStart(2,'0')+'-'+String(p.time.day).padStart(2,'0')})()];
+  if(i==null)return;const pr=i>0?P.c[i-1]:null,chg=pr?(P.c[i]/pr-1)*100:null;
+  $('leg').innerHTML='<b>'+T[i]+'</b> &nbsp; O '+n2(P.o[i])+' &nbsp; H '+n2(P.h[i])+' &nbsp; L '+n2(P.l[i])+' &nbsp; C <b>'+n2(P.c[i])+'</b> &nbsp; <span class="'+cls(chg)+'">'+pc(chg)+'</span> &nbsp; Vol '+n0(P.v[i]);
+ });
+ const R=[['1M',30],['3M',91],['6M',182],['1Y',365],['3Y',1095],['5Y',1825],['All',0]];
+ function setR(days,btn){document.querySelectorAll('#ranges button').forEach(b=>b.classList.toggle('on',b===btn));
+  if(!days){ch.timeScale().fitContent();return}
+  const last=new Date(T[N-1]);last.setDate(last.getDate()-days);let f=last.toISOString().slice(0,10);if(f<T[0])f=T[0];
+  ch.timeScale().setVisibleRange({from:f,to:T[N-1]})}
+ R.forEach(([l,d])=>{const b=document.createElement('button');b.textContent=l;b.onclick=()=>setR(d,b);$('ranges').appendChild(b);if(l==='1Y')setR(d,b)});
+ $('bLine').onclick=()=>{style='L';$('bLine').classList.add('on');$('bCan').classList.remove('on');mk()};
+ $('bCan').onclick=()=>{style='C';$('bCan').classList.add('on');$('bLine').classList.remove('on');mk()};
+ $('bVol').onclick=e=>{showVol=!showVol;vs.applyOptions({visible:showVol});e.target.classList.toggle('on',showVol)};
+ $('b50').onclick=e=>{const on=!e.target.classList.contains('on');e.target.classList.toggle('on',on);m50.applyOptions({visible:on})};
+ $('b200').onclick=e=>{const on=!e.target.classList.contains('on');e.target.classList.toggle('on',on);m200.applyOptions({visible:on})};
+ new ResizeObserver(()=>ch.applyOptions({width:el.clientWidth})).observe(el);
+ // facts row
+ const last=P.c[N-1],back=d=>{const t=new Date(T[N-1]);t.setDate(t.getDate()-d);const s=t.toISOString().slice(0,10);let j=0;for(let i=0;i<N;i++){if(T[i]<=s)j=i;else break}return T[0]>s?null:(last/P.c[j]-1)*100};
+ const yr=P.c.slice(-250);const hi=Math.max(...yr),lo=Math.min(...yr);
+ const S=[['Last close','₹'+n2(last),''],['1 month',pc(back(30)),cls(back(30))],['6 months',pc(back(182)),cls(back(182))],['1 year',pc(back(365)),cls(back(365))],['3 years',pc(back(1095)),cls(back(1095))],['52-week high','₹'+n2(hi),''],['52-week low','₹'+n2(lo),''],['From 52-wk high',pc((last/hi-1)*100),cls((last/hi-1)*100)]];
+ $('stats').innerHTML=S.map(([a,b,c])=>'<div><span class="mu sm">'+a+'</span><b class="'+c+'">'+b+'</b></div>').join('');
+ $('psrc').textContent='Daily prices from Upstox, '+P.from+' to '+P.to+' ('+N.toLocaleString('en-IN')+' trading days); adjusted for splits and bonuses. Returns are price only, without dividends.';
+}
+
+function fin(D){
+ const Q=D.q||[],H=D.half||[];
+ let per=Q.length>=2?'Q':(H.length?'H':null);
+ if(!per){$('tip').textContent='No results are held for this company yet.';return}
+ let met='revenue';
+ const MET=[['revenue','Revenue',v=>n0(v),'#5b9bd5'],['ebitda','EBITDA',v=>n0(v),'#d4a63c'],['pat','Net profit',v=>n0(v),'#2ea36b'],['em','EBITDA margin',v=>v==null?'–':v.toFixed(1)+'%','#d4a63c'],['nm','Net margin',v=>v==null?'–':v.toFixed(1)+'%','#2ea36b']];
+ function series(){const S=(per==='Q'?Q:H).slice(-(per==='Q'?12:8));return S.map(x=>({q:x.q,revenue:x.revenue,ebitda:x.ebitda,pat:x.pat,em:(x.ebitda!=null&&x.revenue)?x.ebitda/x.revenue*100:null,nm:(x.pat!=null&&x.revenue)?x.pat/x.revenue*100:null}))}
+ function yoyOf(S,i){const full=per==='Q'?Q:H,cur=S[i];const k=full.findIndex(z=>z.q===cur.q),b=full[k-(per==='Q'?4:2)];if(!b)return null;const a=cur[met],c=met==='em'||met==='nm'?(()=>{const bb=met==='em'?(b.ebitda!=null&&b.revenue?b.ebitda/b.revenue*100:null):(b.pat!=null&&b.revenue?b.pat/b.revenue*100:null);return bb==null||a==null?null:{pp:a-bb}})():(()=>{const bb=b[met];if(a==null||bb==null||bb<=0)return null;return{pct:(a/bb-1)*100}})();return c}
+ function draw(){const S=series(),m=MET.find(z=>z[0]===met),W=340,Hh=230,pad={l:8,r:8,t:16,b:34};
+  const vals=S.map(x=>x[met]),nv=vals.filter(v=>v!=null);if(!nv.length){$('fin').innerHTML='<p class="mu">Not reported in these filings.</p>';return}
+  const mx=Math.max(0,...nv),mn=Math.min(0,...nv),rg=(mx-mn)||1,iw=W-pad.l-pad.r,ih=Hh-pad.t-pad.b,bw=Math.min(36,iw/S.length*.66),st=iw/S.length;
+  const y=v=>pad.t+ih*(1-(v-mn)/rg),y0=y(0);
+  let g='<line x1="0" x2="'+W+'" y1="'+y0+'" y2="'+y0+'" stroke="#2b3441"/>';
+  S.forEach((x,i)=>{const v=x[met],cx=pad.l+st*i+st/2;if(v==null){g+='<text x="'+cx+'" y="'+(y0-4)+'" fill="#8b949e" font-size="9" text-anchor="middle">–</text>'}else{const yy=y(v),top=Math.min(yy,y0),h=Math.max(1,Math.abs(yy-y0));g+='<rect data-i="'+i+'" x="'+(cx-bw/2)+'" y="'+top+'" width="'+bw+'" height="'+h+'" rx="2" fill="'+(v<0?'#d1495b':m[3])+'"/><text x="'+cx+'" y="'+(v<0?top+h+11:top-3)+'" fill="#c9d1d9" font-size="9" text-anchor="middle">'+m[2](v)+'</text>'}
+   g+='<text x="'+cx+'" y="'+(Hh-18)+'" fill="#8b949e" font-size="9" text-anchor="middle">'+x.q.split('-')[0]+'</text><text x="'+cx+'" y="'+(Hh-7)+'" fill="#6b7686" font-size="8" text-anchor="middle">'+x.q.split('-')[1]+'</text>';
+   g+='<rect data-i="'+i+'" x="'+(cx-st/2)+'" y="0" width="'+st+'" height="'+Hh+'" fill="transparent"/>'});
+  $('fin').innerHTML='<svg viewBox="0 0 '+W+' '+Hh+'" preserveAspectRatio="xMidYMid meet">'+g+'</svg>';
+  $('fin').querySelectorAll('rect[fill="transparent"]').forEach(r=>{r.onclick=r.onmouseenter=()=>{const i=+r.dataset.i,x=S[i],yy=yoyOf(S,i);
+    $('tip').innerHTML='<b>'+x.q+'</b> &nbsp; '+m[1]+' <b>'+m[2](x[met])+(met==='em'||met==='nm'?'':' Cr')+'</b>'+(yy?(' &nbsp; <span class="'+cls(yy.pct!=null?yy.pct:yy.pp)+'">'+(yy.pct!=null?pc(yy.pct)+' vs year ago':(yy.pp>=0?'+':'')+yy.pp.toFixed(1)+' pp vs year ago')+'</span>'):' &nbsp; <span class="mu">year-ago comparison n.m.</span>')}})}
+ MET.forEach(([k,l])=>{const b=document.createElement('button');b.textContent=l;b.className=k===met?'on':'';b.onclick=()=>{met=k;document.querySelectorAll('#mets button').forEach(z=>z.classList.toggle('on',z===b));draw()};$('mets').appendChild(b)});
+ [['Q','Quarterly',Q.length>=2],['H','Half-yearly',H.length>0]].filter(z=>z[2]).forEach(([k,l])=>{const b=document.createElement('button');b.textContent=l;b.className=k===per?'on':'';b.onclick=()=>{per=k;document.querySelectorAll('#per button').forEach(z=>z.classList.toggle('on',z===b));draw()};$('per').appendChild(b)});
+ draw();
+}
+</script></body></html>
