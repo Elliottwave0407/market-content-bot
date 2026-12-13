@@ -6,21 +6,21 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 601097,
  "chunks": 16,
- "chunks_ok": 15,
- "reread": 1,
+ "chunks_ok": 16,
+ "reread": 2,
  "facts": {
   "business": {
-   "description": "Piccadily Agro Industries Limited is India's largest independent producer of malt spirit, operating an integrated distillery campus at Indri, Haryana, and a greenfield distillery at Mahasamund, Chhattisgarh. The company manufactures premium and luxury spirits including single malt whisky (Indri), pure cane juice rum (Camikara), blended malt whisky (Whistler), and vodka (Cashmir).",
+   "description": "Piccadily Agro Industries Limited is India's largest independent producer of malt spirit, operating an integrated distillery campus producing premium spirits including single malt whisky (Indri), pure cane juice rum (Camikara), blended malt whisky (Whistler), and vodka (Cashmir). The company has transitioned from industrial alcohol manufacturing to branded premium IMFL with a focus on premiumisation and international expansion.",
    "products": [
     {
      "name": "Indri Single Malt Whisky",
      "share_of_revenue_pct": null,
-     "note": "India's leading single malt whisky brand; portfolio includes Diwali Collector's Editions, City Series Editions, Agneya, Rudhira, Founder's Reserve, Dru 3-Year-Old"
+     "note": "India's leading single malt whisky brand; portfolio includes Agneya, Rudhira, Founder's Reserve, Diwali Collector's Editions, City Series Editions"
     },
     {
      "name": "Camikara Rum",
      "share_of_revenue_pct": null,
-     "note": "India's premium pure cane juice aged rum; portfolio includes 3-Year, 8-Year, and 12-Year expressions"
+     "note": "India's premium pure cane juice aged rum; portfolio includes 3-Year, 8-Year and 12-Year expressions"
     },
     {
      "name": "Whistler",
@@ -33,19 +33,24 @@
      "note": "Premium vodka crafted using heritage Sona Moti wheat; launched in FY26"
     },
     {
+     "name": "Indri Agneya",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
      "name": "Sugar",
      "share_of_revenue_pct": null,
      "note": "Produced 4,58,800 quintals in season 2025-26 at 9.56% recovery"
     },
     {
-     "name": "Country Liquor",
+     "name": "Country Liquor (Malta & other brands)",
      "share_of_revenue_pct": null,
      "note": "Produced 71,78,753 cases of Malta and 7155.157 other brands in 2025-26"
     },
     {
      "name": "Indian Made Foreign Liquor (IMFL)",
      "share_of_revenue_pct": null,
-     "note": "Produced 170,497 cases of Indri Single Malt Whisky, 9,574 cases of Camikara Rum, 1,72,077 cases of Whistler Whisky, 6,443 cases of Cashmir Vodka in 2025-26"
+     "note": "Produced 170,497 cases Indri Single Malt Whisky, 9,574 cases Camikara Rum, 1,72,077 cases Whistler Whisky, 6,443 cases Cashmir Vodka in 2025-26"
     },
     {
      "name": "Malt Spirit",
@@ -63,9 +68,9 @@
      "note": "Produced at Chhattisgarh distillery (200 KLPD capacity)"
     },
     {
-     "name": "DDGS, CO2 & Ash",
+     "name": "By-products (DDGS, CO2, Ash)",
      "share_of_revenue_pct": null,
-     "note": "By-products from Chhattisgarh distillery"
+     "note": "Produced at Chhattisgarh distillery"
     },
     {
      "name": "Whistler Blended Whisky",
@@ -81,6 +86,11 @@
      "name": "Premium spirits",
      "share_of_revenue_pct": null,
      "note": "Expanding premium spirits portfolio"
+    },
+    {
+     "name": "COUNTRY LIQUOR",
+     "share_of_revenue_pct": 35.16,
+     "note": "NIC Code 15511"
     },
     {
      "name": "IMFL",
@@ -143,28 +153,23 @@
      "note": "Distillery segment"
     },
     {
-     "name": "Alcoholic beverages (distillery)",
+     "name": "Alcoholic beverages / Distillery products",
      "share_of_revenue_pct": null,
-     "note": "Excise duty on sale of goods reported separately"
-    },
-    {
-     "name": "Sugar and allied products",
-     "share_of_revenue_pct": null,
-     "note": "Inferred from associate company name and raw materials"
+     "note": "Revenue from operations Rs 1,13,506.24 lakhs for FY2026; excise duty on sale of goods Rs 9,715.81 lakhs indicates liquor business"
     }
    ],
    "customers": [
-    "Retail consumers",
-    "On-trade outlets",
-    "Travel retail / duty-free consumers",
+    "Retail consumers across premium and luxury segments",
+    "On-trade establishments",
+    "Travel retail / duty-free channels",
+    "International distributors",
     "Canteen Stores Department (CSD)",
-    "Oil marketing companies (for ethanol)",
     "Oil manufacturing companies (for ethanol)",
     "General public in Haryana (for country liquor)",
-    "International markets (for Indri, Cashmir Vodka, Camikara Rum)",
+    "Domestic and international markets (for IMFL brands)",
     "Third-party beverage manufacturers",
-    "Government of India (Ethanol Blended Petrol programme)",
-    "Canteen Stores Department (CSD) network",
+    "Government of India's Ethanol Blended Petrol (EBP) programme",
+    "CSD network",
     "Domestic consumers across states and union territories",
     "International markets",
     "contractors",
@@ -181,11 +186,7 @@
      "share_pct": 25
     },
     {
-     "name": "Haryana",
-     "share_pct": null
-    },
-    {
-     "name": "Chhattisgarh",
+     "name": "India",
      "share_pct": null
     },
     {
@@ -193,19 +194,24 @@
      "share_pct": null
     },
     {
-     "name": "Scotland (via subsidiary)",
+     "name": "Haryana, India",
      "share_pct": null
     },
     {
-     "name": "India (domestic)",
+     "name": "Chhattisgarh, India",
+     "share_pct": null
+    },
+    {
+     "name": "International markets",
+     "share_pct": null,
+     "note": "Overwhelming response for Indri, Cashmir Vodka & Camikara Rum from international markets"
+    },
+    {
+     "name": "Domestic (India)",
      "share_pct": null
     },
     {
      "name": "International",
-     "share_pct": null
-    },
-    {
-     "name": "Domestic",
      "share_pct": null
     },
     {
@@ -217,11 +223,11 @@
      "share_pct": 7.48
     },
     {
-     "name": "Exports",
+     "name": "Domestic",
      "share_pct": null
     },
     {
-     "name": "India",
+     "name": "Exports",
      "share_pct": null
     },
     {
@@ -236,11 +242,15 @@
     },
     {
      "location": "Mahasamund, Chhattisgarh",
-     "capacity": "26 acres integrated distillery campus; 200 KLPD ENA and ethanol capacity (greenfield facility commissioned December 2025)"
+     "capacity": "26 acres integrated distillery campus; 200 KLPD ENA and ethanol capacity (greenfield distillery commissioned December 2025)"
     },
     {
-     "location": "Portavadie, Scotland",
-     "capacity": "Proposed malt distillery (first overseas distillery); board approval, land acquisition, statutory approvals and funding arrangements completed"
+     "location": "Village Bhadson, Umri-Indri Road, Tehsil Indri, District Karnal, Haryana-132117",
+     "capacity": "60 MW captive power generation from biomass-fuelled plant; Two 3MW turbines; Two boilers at 25 TPH and 35 TPH capacity"
+    },
+    {
+     "location": "Village Achholi (near Beltukri), Tehsil Arang, Mahasamund district, near Raipur, Chhattisgarh Pin Code: 493445",
+     "capacity": ""
     },
     {
      "location": "Haryana",
@@ -251,12 +261,16 @@
      "capacity": "200 KLPD grain-based distillery (ENA, Country Liquor, Ethanol, IMFL, Malt, DDGS, CO2, Ash)"
     },
     {
-     "location": "Scotland (via Portavadie Distillers & Blenders Limited)",
-     "capacity": "Distillery under establishment"
+     "location": "Scotland, United Kingdom",
+     "capacity": "Distillery (via subsidiary Portavadie Distillers & Blenders Limited)"
+    },
+    {
+     "location": "Village Bhadson, Umri-Indri Road, Teh. Indri, Dist. Karnal, Haryana, India- 132117",
+     "capacity": ""
     },
     {
      "location": "Indri, District Karnal, Haryana",
-     "capacity": "220 KLPD for ENA and ethanol; 30 KLPD for malt spirit"
+     "capacity": "220 KLPD for ENA and ethanol, 30 KLPD for malt spirit"
     },
     {
      "location": "Mahasamund, Chhattisgarh",
@@ -264,14 +278,10 @@
     },
     {
      "location": "Portavadie, Scotland",
-     "capacity": "Proposed malt distillery (greenfield)"
+     "capacity": "Proposed malt distillery"
     },
     {
      "location": "Village Bhadson, Umri-Indri Road, Tehsil-Indri, District Karnal, Haryana-132117",
-     "capacity": ""
-    },
-    {
-     "location": "Village Achholi (near Beltukri), Tehsil Arang, Mahasamund district, near Raipur, Chhattisgarh Pin Code: 493445",
      "capacity": ""
     },
     {
@@ -283,7 +293,7 @@
      "capacity": "1 plant"
     },
     {
-     "location": "District Karnal, Haryana",
+     "location": "Karnal, Haryana",
      "capacity": ""
     },
     {
@@ -297,29 +307,21 @@
     {
      "location": "Village Bhadson, Umri-Indri Road, Karnal, Haryana",
      "capacity": ""
-    },
-    {
-     "location": "Existing distillery unit",
-     "capacity": "90 KLPD to 150 KLPD (expansion)"
-    },
-    {
-     "location": "Chhattisgarh Unit",
-     "capacity": "Under implementation"
     }
    ],
    "raw_materials": [
-    "Six-row non-GMO barley (rain-fed, from Bundi, Rajasthan)",
-    "Sugarcane / cane juice (for Camikara rum)",
-    "Sona Moti wheat (for Cashmir vodka)",
-    "Molasses (for ENA/ethanol)",
+    "Six-row non-GMO barley from Bundi, Rajasthan",
+    "Sugarcane / molasses",
+    "Sona Moti wheat",
+    "Bagasse (agricultural by-product for biomass fuel)",
+    "Groundwater (for manufacturing process)",
     "Sugarcane",
     "Barley (for malt)",
     "Grain/ENA (for ethanol)",
-    "Grains (for Chhattisgarh distillery)",
-    "Grains (for malt spirit and ENA)",
-    "Sugarcane juice (for Camikara Rum)",
-    "Sugarcane (for sugar and ethanol)",
-    "Casks (Virgin American Oak, ex-Bourbon, French Wine, Oloroso Sherry, PX Sherry)",
+    "bagasse",
+    "Grains",
+    "Sugarcane juice",
+    "B-heavy molasses",
     "Grain",
     "Biomass-based fuel",
     "Raw Materials",
@@ -329,7 +331,9 @@
     "molasses",
     "rice",
     "wheat",
-    "Raw Materials (inventory reported)",
+    "other agricultural inputs",
+    "Raw Materials (inventory Rs 1,272.65 lakhs)",
+    "Stores & Spares (inventory Rs 3,383.69 lakhs)",
     "Chemicals",
     "Oil & Lubricants"
    ],
@@ -339,27 +343,27 @@
     "Super premium spirits",
     "Ultra luxury spirits",
     "Travel retail / duty-free",
-    "Defence / CSD",
-    "Alcoholic beverages (country liquor, IMFL)",
-    "Ethanol blending (oil companies)",
+    "International premium spirits markets",
+    "Premium spirits category",
+    "Single malt whisky market",
+    "Rum market",
+    "Vodka market",
+    "Alcoholic beverages (Country liquor, IMFL)",
     "Sugar",
-    "International spirits market",
-    "Blended whisky",
-    "Premium rum",
-    "Premium vodka",
-    "Industrial alcohol (ENA)",
-    "Fuel ethanol (EBP programme)",
+    "Ethanol (fuel blending)",
+    "Malt spirit",
+    "Alcoholic beverages",
+    "Fuel ethanol",
+    "Industrial alcohol",
     "Animal feed (DDGS)",
-    "Premium spirits market",
+    "Premium spirits",
     "International markets",
-    "Domestic markets",
-    "alcohol",
-    "alcoholic beverages",
-    "whisky",
-    "ethanol",
+    "alcohol products",
     "Distillery/Liquor",
+    "Ethanol",
     "Power",
-    "Industrial Alcohol",
+    "Alcoholic beverages market",
+    "Liquor industry",
     "Carbon Dioxide Gas"
    ],
    "brands_or_certifications": [
@@ -368,66 +372,78 @@
     "Whistler",
     "Cashmir",
     "Indri Experience Centre",
-    "Malta (Country Liquor)",
+    "Indri Agneya",
+    "Zero Liquid Discharge system",
+    "Haryana Water Resources Authority authorised groundwater extraction",
     "Indri (Single Malt Whisky)",
-    "Camikara (Rum)",
-    "Whistler (Whisky)",
-    "Cashmir (Vodka)",
-    "ISO/Quality certifications implied by 'modern technology, emphasizing operational excellence, resource efficiency, sustainability and compliance with applicable environmental standards'",
-    "Indri Single Malt Whisky",
     "Camikara Rum",
-    "Whistler Blended Whisky",
+    "Whistler Whisky",
     "Cashmir Vodka",
-    "occupational health and safety management systems certification"
+    "Malta (Country liquor)",
+    "Peer Review Certificate Number 014929 (Auditor)",
+    "Indri Single Malt Whisky",
+    "Whistler Blended Whisky"
    ]
   },
   "outlook": [
    {
-    "statement": "Continue to build premium and luxury IMFL brands while investing in quality, innovation and ageing inventory and expanding presence across India and international markets",
-    "period": "Ongoing"
-   },
-   {
-    "statement": "Pursue opportunities, both organic and inorganic, that strengthen portfolio and enhance long-term shareholder value",
-    "period": "Ongoing"
-   },
-   {
-    "statement": "Target barrel maturation inventory of over 100,000 barrels by March 2027",
-    "period": "By March 2027"
-   },
-   {
-    "statement": "Expanded Indri facility expected to contribute meaningfully from FY 2026-27 onwards",
+    "statement": "Will continue to build premium and luxury IMFL brands while continuing to invest in quality, innovation and ageing inventory while expanding presence across India and international markets. Will pursue opportunities, both organic and inorganic, that strengthen portfolio and enhance long-term shareholder value.",
     "period": "FY 2026-27 onwards"
    },
    {
-    "statement": "Chhattisgarh facility to ramp up IMFL production over coming years",
-    "period": "Coming years"
+    "statement": "Targeting an inventory of 100,000 barrels, supported by corresponding maturation halls by March 2027, to support future product launches and the planned expansion of the Indri portfolio.",
+    "period": "By March 2027"
    },
    {
-    "statement": "Evaluate opportunities across additional spirits categories as part of product development pipeline",
+    "statement": "The expanded Indri facility is expected to contribute meaningfully from FY 2026-27 onwards, while the Chhattisgarh facility, initially focused on ENA and ethanol, will ramp up IMFL production over the coming years.",
+    "period": "FY 2026-27 onwards"
+   },
+   {
+    "statement": "Evaluating opportunities across additional spirits categories as part of product development pipeline, with focus on creating premium and luxury segments that complement existing portfolio.",
     "period": "Ongoing"
    },
    {
-    "statement": "UK FTA getting operational expected to create more opportunities for Scotland distillery project",
-    "period": "Future"
+    "statement": "Proposed malt distillery in Portavadie, Scotland marks first international manufacturing investment; board approval, land acquisition, statutory approvals and funding arrangements completed; options being evaluated with UK FTA getting operational.",
+    "period": "Under active oversight"
    },
    {
-    "statement": "The new Chhattisgarh facility is expected to improve operational efficiencies, diversify the Company's product portfolio and contribute to its long-term growth and profitability.",
-    "period": "Ongoing from commercial operations commenced 31st December 2025"
+    "statement": "Potential implications of India\u2013UK Free Trade Agreement on the premium spirits category",
+    "period": "ongoing monitoring"
    },
    {
-    "statement": "The company is under process of making more Indian made foreign liquor (IMFL) products/brands.",
-    "period": "Future"
+    "statement": "Capacity utilisation and market absorption following recent expansion projects",
+    "period": "ongoing monitoring"
    },
    {
-    "statement": "Scheme of Arrangement for demerger of Sugar Business into wholly owned subsidiary Piccadily Food & Essentials Limited to create focused business entities, improve operational efficiencies, enable greater management focus, facilitate independent growth strategies, and unlock long-term value for stakeholders.",
-    "period": "Subject to receipt of all requisite approvals"
+    "statement": "Changing consumer preferences towards health, wellness and moderation",
+    "period": "ongoing monitoring"
+   },
+   {
+    "statement": "Evolving regulatory standards and product definitions for Indian spirits",
+    "period": "ongoing monitoring"
+   },
+   {
+    "statement": "Proposed Geographical Indication protection for Indian Single Malt Whisky",
+    "period": "ongoing monitoring"
+   },
+   {
+    "statement": "New Chhattisgarh facility expected to improve operational efficiencies, diversify product portfolio and contribute to long-term growth and profitability",
+    "period": "Ongoing from commercial operations effective 31st December 2025"
+   },
+   {
+    "statement": "Scheme of Arrangement for demerger of Sugar Business into wholly owned subsidiary Piccadily Food & Essentials Limited to create focused business entities, improve operational efficiencies, enable greater management focus, facilitate independent growth strategies, and unlock long-term value for stakeholders",
+    "period": "Subject to requisite approvals"
+   },
+   {
+    "statement": "Using of Solar electricity is under consideration. Energy audit will be done to further reduce steam and power consumption of the plant. Next year, we are planning to use treated water for distillery cooling towers also resulting in low ground water extraction in distillery also.",
+    "period": "next year"
    },
    {
     "statement": "India's economic outlook remains resilient despite global uncertainties. The Reserve Bank of India projects real GDP growth of 6.6% for FY2026-27. Growth is expected to be driven by resilient private consumption, strong capacity utilisation, sustained credit flows, robust services activity and continued government capital expenditure.",
     "period": "FY2026-27"
    },
    {
-    "statement": "The global alcoholic beverages market is projected to grow from US $2,723.94 billion in 2026 to US $4,325.99 billion by 2034, registering a CAGR of 5.95%. Growth will be driven by continued premiumisation, rising demand for quality spirits and deeper market penetration.",
+    "statement": "The global alcoholic beverages market is projected to grow from US $2,723.94 billion in 2026 to US $4,325.99 billion by 2034, registering a CAGR of 5.95% during the forecast period.",
     "period": "2026-2034"
    },
    {
@@ -459,34 +475,43 @@
     "period": "FY2025-26 and ongoing"
    },
    {
-    "statement": "The Company continues to build a high-performance organisation focused on sustainable growth, supported by a culture of accountability and excellence.",
-    "period": "Ongoing"
+    "statement": "The Company is putting its efforts towards conserving natural resources, reducing pollution, and sustaining the environment. The Company is taking various initiatives for reducing the carbon footprints, water conservation, usage of alternate source of energy etc. The Company continues to promote sustainable development through its business decisions and actions. Initiatives are being made towards ecological systems by growing more plants and trees.",
+    "period": "ongoing"
    },
    {
-    "statement": "we may do it in the future in order to address the health and safety concerns of our value chain partners",
-    "period": "future"
+    "statement": "The Company is socially responsible towards its employees and the community at large. The Company encourages to create and maintain a diverse, inclusive, and vibrant work environment that nurtures and motivates its employees through various insurance and health schemes. For the community, the Company's CSR policy intends to focus its efforts on socio economic backward groups of the society by innovatively supporting them through programmes designed in the domains of education, health, sports and environment.",
+    "period": "ongoing"
+   },
+   {
+    "statement": "The Company's philosophy in relation to Corporate Governance is to ensure transparent disclosures and reporting that conforms fully to laws, regulations, and guidelines and to promote ethical conduct throughout the organization with the primary objective of enhancing stakeholders' value while being a responsible corporate citizen.",
+    "period": "ongoing"
    }
   ],
   "capex_plans": [
    {
-    "item": "Indri, Haryana expansion (ENA/ethanol 78 to 220 KLPD, malt 12 to 30 KLPD)",
+    "item": "Indri facility expansion - ENA and ethanol capacity from 78 KLPD to 220 KLPD, malt spirit capacity from 12 KLPD to 30 KLPD",
     "amount_cr": null,
     "timeline": "Completed during FY26"
    },
    {
-    "item": "Mahasamund, Chhattisgarh greenfield distillery (200 KLPD ENA/ethanol)",
+    "item": "Greenfield distillery at Mahasamund, Chhattisgarh - 200 KLPD ENA and ethanol capacity",
     "amount_cr": null,
     "timeline": "Commissioned December 2025"
    },
    {
-    "item": "Portavadie, Scotland malt distillery (first overseas distillery)",
+    "item": "Maturation and warehousing infrastructure at Indri",
     "amount_cr": null,
-    "timeline": "Board approval, land acquisition, statutory approvals and funding completed; options being evaluated"
+    "timeline": "Commissioned to support future requirements"
    },
    {
-    "item": "Maturation infrastructure targeting 100,000 barrels by March 2027",
+    "item": "Indri Experience Centre at Haryana distillery",
     "amount_cr": null,
-    "timeline": "By March 2027"
+    "timeline": "Launched during FY26"
+   },
+   {
+    "item": "Proposed malt distillery at Portavadie, Scotland",
+    "amount_cr": null,
+    "timeline": "Board approval, land acquisition, statutory approvals and funding arrangements completed; options being evaluated"
    },
    {
     "item": "Subscription of 7,00,000 ordinary shares of GBP 1 in Portavadie Distillers & Blenders Limited",
@@ -494,9 +519,9 @@
     "timeline": "During the year 2025-26"
    },
    {
-    "item": "Chhattisgarh Distillery Unit (200 KLPD grain-based distillery)",
+    "item": "Chhattisgarh grain-based distillery (200 KLPD)",
     "amount_cr": null,
-    "timeline": "Commissioned during the year, commercial operations from 31st December 2025"
+    "timeline": "Commissioned, commercial operations from 31st December 2025"
    },
    {
     "item": "Expansion at Indri facility",
@@ -514,44 +539,50 @@
     "timeline": "Evaluating opportunities with UK FTA getting operational"
    },
    {
+    "item": "Chattisgarh Unit Plant & machinery",
+    "amount_cr": 126.0,
+    "timeline": "implementation period of 2 Years"
+   },
+   {
+    "item": "Existing distillery capacity expansion from 90 KLPD to 150 KLPD",
+    "amount_cr": 35.25,
+    "timeline": "to be repaid in 72 installments"
+   },
+   {
     "item": "Capital Work in Progress additions",
     "amount_cr": 242.39,
     "timeline": "FY 2025-26"
    },
    {
-    "item": "Term Loan for Chattisgarh Unit",
+    "item": "Chattisgarh Unit plant & machinery",
     "amount_cr": 126.0,
     "timeline": "Implementation period of 2 Years"
    },
    {
-    "item": "Term Loan for increasing distillery capacity from 90 KLPD to 150 KLPD",
+    "item": "Existing distillery capacity expansion from 90 KLPD to 150 KLPD",
     "amount_cr": 35.25,
-    "timeline": "Repaid in 72 installments"
+    "timeline": "Repayment in 72 installments"
    },
    {
-    "item": "Distillery capacity expansion from 90 KLPD to 150 KLPD",
-    "amount_cr": 35.25,
-    "timeline": "Repayment in 72 installments of Rs. 48.96 Lacs"
-   },
-   {
-    "item": "Chhattisgarh Unit plant & machinery",
-    "amount_cr": 126,
-    "timeline": "Implementation period of 2 Years"
-   },
-   {
-    "item": "Capital Expenditure (WIP) - Distillery",
+    "item": "Capital Expenditure (WIP) - Distillery Segment",
     "amount_cr": 247.35,
-    "timeline": "FY2026"
+    "timeline": "Year ended 31.03.2026"
    }
   ],
   "risks": [
-   "Raw material cost volatility (barley, sugarcane, molasses)",
-   "State excise policy and regulatory complexity",
-   "Talent and leadership scaling",
-   "Capital project execution risk",
-   "Brand integrity and counterfeiting",
-   "Company carries out periodical exercise to identify various risks involved in the business & operations; risks are assessed for degree and steps taken to mitigate",
-   "No specific risks enumerated in this part",
+   "Raw Material Cost Volatility - Variations in barley, sugarcane and molasses prices can affect production costs and margins",
+   "State Excise Policy and Regulatory Complexity - Variations in state regulations may affect pricing approvals, product label registrations, market access and product launches",
+   "Talent and Leadership Scaling - Business expansion increases demand for specialised manufacturing, commercial and leadership talent",
+   "Capital Project Execution - Large-scale capacity expansion projects involve construction, commissioning, regulatory and operational risks",
+   "Brand Integrity and Counterfeiting - As premium brands gain wider recognition, exposure to imitation, counterfeiting and reputational risk increases",
+   "Potential implications of India\u2013UK Free Trade Agreement on the premium spirits category",
+   "Capacity utilisation and market absorption following recent expansion projects",
+   "Changing consumer preferences towards health, wellness and moderation",
+   "Evolving regulatory standards and product definitions for Indian spirits",
+   "Proposed Geographical Indication protection for Indian Single Malt Whisky",
+   "Company carries out periodical exercise to identify various risks involved in business & operations; risks assessed for degree and steps taken to mitigate",
+   "Statutory Auditors resigned due to non-renewal of Peer Review Certificate and personal reasons",
+   "No significant & material orders passed by any regulatory authority or courts or Tribunals impacting going concern status",
    "Geopolitical tensions",
    "Supply-chain disruptions",
    "Commodity price volatility",
@@ -559,11 +590,9 @@
    "High excise duties varying across states",
    "Supply chain complexities across vast and diverse country",
    "Competition from international brands",
-   "Consumer education about Indian single malts",
-   "Regulatory hurdles (alcobev is a state subject with different regulations prone to changes)",
+   "Consumer education needs for Indian single malts",
+   "Regulatory hurdles with alcobev being a state subject with different regulations prone to changes",
    "Impact of E20 and other ethanol-blended petrol variants on vehicles",
-   "Lower sugarcane availability in key producing states",
-   "Changing weather patterns affecting sugar production",
    "Raw material availability",
    "Regulatory compliance",
    "Talent management",
@@ -576,9 +605,8 @@
    "FSSAI rules and standards",
    "Disruptions in distribution across domestic and international markets",
    "Fluctuations in raw material and power costs",
-   "water stress in area of operations (District Karnal, Haryana)",
    "Civil litigations and claims from third parties under dispute lying with various courts/appellate authorities",
-   "Balance of certain sundry debtors, loans & advances, creditors and other liabilities are in process of confirmation/reconciliation",
+   "Balance of certain sundry debtors, loans & advances (including capital advances), creditors and other liabilities are in process of confirmation/reconciliation",
    "Salary Increase Risk: The DBO is sensitive to projected salary increases because benefits are calculated on the basis of the final salary at retirement. If actual salaries grow at a higher rate than the assumed 5.50%, the liability will be underestimated, leading to a higher obligation than expected.",
    "Discount Rate Risk: The valuation of the DBO is highly dependent on the discount rate applied. A lower discount rate increases the present value of future benefits, and the report's sensitivity analysis indicates that even a 0.5% change can have a significant impact on the DBO. Variations in market conditions that affect government bond yields (used to determine the discount rate) represent a key risk.",
    "Mortality and Disability Risk: Assumptions around mortality (including disability provisions) are based on established mortality tables (100% of the IALM 2012\u201314 rates). Deviations from these assumptions\u2014such as employees living longer due to improved health outcomes\u2014would result in a higher DBO, as benefits accrue over a longer period.",
@@ -588,41 +616,60 @@
    "Projections of internal financial controls evaluation to future periods subject to risk of controls becoming inadequate due to changes in conditions or deterioration in compliance"
   ],
   "auditor": {
-   "name": "M/s Jain & Associates, Chartered Accountants (FRN: not fully stated in this part)",
+   "name": "M/s Jain & Associates, Chartered Accountants (current); M/s Rattan Kaur & Associates, Chartered Accountants (proposed for 5 years from 32nd AGM)",
    "opinion": "The Auditors Report does not contain any qualification, reservation or adverse remark.",
-   "key_audit_matters": [
-    "No key audit matters communicated",
-    "We have determined that there are no key audit matters to be communicated in our report."
-   ],
    "qualifications_or_emphasis": [
+    "Except filing of one form with MCA",
+    "This certificate is neither an assurance as to the future viability of the Company nor of the efficiency or effectiveness with which the management has conducted the affairs of the Company.",
     "No material weakness in internal financial controls",
     "No fraud noticed or reported",
     "No whistle-blower complaints received",
-    "No default in loan repayment",
-    "No Benami property proceedings",
-    "No revaluation of PPE/intangible assets",
     "Title deeds of immovable properties held in company's name",
+    "No benami property proceedings",
+    "No default in loan repayment",
+    "Not declared wilful defaulter",
+    "Term loans applied for intended purpose",
+    "No funds raised on short-term basis used for long-term purposes",
+    "No funds taken from entities to meet subsidiary obligations",
+    "No loans raised on pledge of securities held in subsidiary",
+    "No public offer during the year",
+    "Equity shares allotted via CCD conversion, warrant conversion, and ESOP exercise",
+    "Compliance with Sections 42 and 62 for fund raising",
+    "No non-cash transactions with directors",
+    "CSR unspent amounts: none for other than ongoing projects; none for ongoing projects",
+    "No cash losses in current or preceding financial year",
+    "No statutory auditor resignation",
+    "Company capable of meeting liabilities within one year from balance sheet date",
     "Reporting on internal financial controls not applicable to subsidiary SIX TREES DRINKS PRIVATE LIMITED per MCA notification GSR 583(E) dated 13 June 2017",
-    "Opinion on internal financial controls of one subsidiary and associate based on other auditors' reports",
-    "Cannot comment on maintenance of books of accounts using accounting software with audit trail feature for overseas subsidiary",
+    "Overseas subsidiary: cannot comment on maintenance of books of accounts using accounting software with audit trail feature",
     "The Company has not traded or invested in Crypto currency or Virtual Currency during the financial year.",
     "The Company has not received any funds from any person(s) or entity(ies), including foreign entities (Funding Party) with the understanding that the Company shall directly or indirectly lend or invest in other persons or entities identified in any manner or provide any guarantee, security or the like to or on behalf of the Ultimate Beneficiaries.",
     "As per the proviso to rule 3(1) of the Companies (Accounts) Rules, 2014 for maintaining books of account using accounting software which has a feature of recording audit trail (Edit Log) facility is complied by the company.",
     "The figures of the previous years have been regrouped / rearranged wherever necessary."
+   ],
+   "key_audit_matters": [
+    "No key audit matters communicated",
+    "We have determined that there are no key audit matters to be communicated in our report."
    ]
   },
   "governance": {
    "director_changes": [
-    "Mr. Harvinder Singh Chopra re-appointed as Managing Director w.e.f. 2nd August 2026 for one year till 1st August 2027, subject to shareholder approval",
-    "Mr. Dharmendra Kumar Batra re-appointed as Whole-time Director w.e.f. 29th June 2026 for one year till 28th June 2027, subject to shareholder approval",
+    "Strengthening of leadership capabilities through senior and middle level appointments across manufacturing, supply chain and human resources",
+    "Re-appointment of Mr. Harvinder Singh Chopra (DIN: 00129891) as Managing Director for 1 year from August 2, 2026",
+    "Re-appointment of Mr. Dharmendra Kumar Batra (DIN: 07947018) as Whole-time Director for 1 year from June 29, 2026",
+    "Mr. Jai Parkash Kaushik (DIN: 02354480) retires by rotation and offers himself for reappointment",
+    "Appointment of M/s Rattan Kaur & Associates as Statutory Auditors for 5 years from conclusion of 32nd AGM till 37th AGM (2031)",
+    "Mr. Harvinder Singh Chopra re-appointed as Managing Director w.e.f. 2nd August 2026 for one year till 1st August 2027",
+    "Mr. Dharmendra Kumar Batra re-appointed as Whole-time Director w.e.f. 29th June 2026 for one year till 28th June 2027",
     "Mr. Jai Parkash Kaushik retires by rotation at ensuing AGM, eligible for re-appointment",
-    "M/s Rattan Kaur & Associates recommended as Statutory Auditors for 5 years from conclusion of 32nd AGM till 37th AGM (2031), subject to shareholder approval",
-    "No Independent Director has resigned during the year",
+    "M/s Rattan Kaur & Associates recommended as Statutory Auditors for 5 years from conclusion of 32nd AGM till 37th AGM (2031)",
+    "Induction of experienced professionals across manufacturing, supply chain and human resources functions during FY2025-26",
+    "Mr. Rajan Talwar appointed on 15.05.2024 (DIN: 10620650)",
     "Sh. Akhil Dada (Ex-Director)",
     "Sh. Balinder Kumar (Ex-Chief Financial Officer upto 08.11.2024)",
     "Sh.Balinder Kumar (Ex-Chief Financial Officer upto 08.11.2024)"
    ],
-   "auditor_change": "M/s Rattan Kaur & Associates recommended to replace M/s Jain & Associates as Statutory Auditors for 5 years from conclusion of 32nd AGM (2026) till 37th AGM (2031)",
+   "auditor_change": "Proposed change from M/s Jain & Associates to M/s Rattan Kaur & Associates for 5 years from 32nd AGM (2026) to 37th AGM (2031)",
    "promoter_holding_pct": 68.57,
    "top_shareholders": [
     {
@@ -640,30 +687,6 @@
     {
      "name": "Bodies Corporate",
      "pct": 2.87
-    },
-    {
-     "name": "Foreign portfolio Investors \u2013 Category I",
-     "pct": 0.76
-    },
-    {
-     "name": "NRI",
-     "pct": 0.79
-    },
-    {
-     "name": "AIF",
-     "pct": 0.69
-    },
-    {
-     "name": "Mutual Funds",
-     "pct": 0.08
-    },
-    {
-     "name": "Clearing Members",
-     "pct": 0.04
-    },
-    {
-     "name": "NBFC registered with RBI",
-     "pct": 0.02
     },
     {
      "name": "Mr. Siddhartha Sharma",
@@ -696,6 +719,38 @@
     {
      "name": "Harvinder Singh Chopra",
      "role": "Chairman & Managing Director"
+    },
+    {
+     "name": "Sh. Harvinder Singh Chopra",
+     "role": "Chairman & Managing Director"
+    },
+    {
+     "name": "Sh. Jai Parkash Kaushik",
+     "role": "Director"
+    },
+    {
+     "name": "Sh. Dharmendra Kumar Batra",
+     "role": "Whole-time Director"
+    },
+    {
+     "name": "Ms. Heena Gera",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Sh. Rajeev Kumar Sanger",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Mr. Rajan Talwar",
+     "role": "Independent Director"
+    },
+    {
+     "name": "Sh. Natwar Aggarwal",
+     "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Sh. Niraj Kumar Sehgal",
+     "role": "Company Secretary"
     },
     {
      "name": "Mr. Harvinder Singh Chopra",
@@ -754,22 +809,6 @@
      "role": "Master of Casks"
     },
     {
-     "name": "Mr. Jai Parkash Kaushik",
-     "role": "Non-executive Non-Independent Director"
-    },
-    {
-     "name": "Ms. Heena Gera",
-     "role": "Non-executive Independent Director"
-    },
-    {
-     "name": "Mr. Rajeev Kumar Sanger",
-     "role": "Non-executive Independent Director"
-    },
-    {
-     "name": "Mr. Rajan Talwar",
-     "role": "Non-executive Independent Director"
-    },
-    {
      "name": "Mr. Niraj Kumar Sehgal",
      "role": "Company Secretary & Compliance Officer"
     },
@@ -810,10 +849,6 @@
      "role": "Ex-Director"
     },
     {
-     "name": "Sh. Jai Parkash Kaushik",
-     "role": "Director"
-    },
-    {
      "name": "Sh. Rajeev Kumar Sanger",
      "role": "Director"
     },
@@ -841,70 +876,71 @@
    "employees": 330
   },
   "other_notable": [
-   "Revenue crossed \u20b91,000 crore milestone in FY 2025-26",
+   "Crossed \u20b91,000 crore revenue milestone in FY 2025-26",
    "Total income \u20b91,142.9 crore (28% growth YoY)",
-   "EBITDA \u20b9243.3 crore (27.1% growth YoY) at 23.4% margin",
+   "EBITDA \u20b9243.3 crore (27.1% growth YoY) with 23.4% margins",
    "Profit after tax \u20b9139.6 crore (33.4% growth YoY)",
    "EPS \u20b914.42",
-   "IMFL revenue grew 41.7% to \u20b9902.1 crore with EBITDA margin 31.5%",
+   "IMFL revenue grew 41.7% to \u20b9902.1 crore with EBITDA margins at 31.5%",
    "IMFL volume growth 48% YoY; Whistler volume growth 98%; Indri and Camikara continued to scale",
    "Products available across 29 states/UTs in India through 25,000+ retail and on-trade outlets",
-   "International presence in 32 countries and 35 duty-free locations",
-   "Over 141 international awards won across portfolio",
+   "International presence across 32 countries and 35 duty-free locations",
+   "Barrel procurement increased to nearly 85,000 (target 100,000+ by March 2027)",
+   "Total distillery capacity increased to 450 KLPD",
    "Indri Diwali Collector's Edition 2025 won World's Best Whisky Award at Las Vegas Global Spirits Awards (score 99.1/100)",
-   "Indri Experience Centre inaugurated at Haryana distillery",
+   "Over 141 international awards won across portfolio",
    "Proposed demerger of sugar business into separate entity; scheme of arrangement filed with stock exchanges on April 28, 2026",
-   "Indian Single Malt market projected to grow ~8% CAGR through 2030",
+   "Indian Single Malt market projected to grow at ~8% CAGR through 2030",
    "More than 100 million consumers expected to reach legal drinking age over next five years",
-   "Indian spirits market estimated at 424 million cases, projected 560 million cases by 2030",
-   "Barrel maturation inventory increased to nearly 85,000 (83,800 as of FY26)",
-   "Total distillery capacity increased to 450 KLPD (220 KLPD Indri + 200 KLPD Chhattisgarh for ENA/ethanol; 30 KLPD malt at Indri)",
-   "Paid up Equity Share Capital as at March 31, 2026: Rs. 98,57,15,080 (9,85,71,508 equity shares of Rs.10 each)",
-   "Conversions during year: 6,72,041 Convertible Warrants to equity (12/06/2025); 28,49,448 CCDs to equity (10/09/2025); 6,36,942 Convertible Warrants to equity (24/09/2025); ESOP allotments of 71,705 (21/01/2026), 2,092 (26/02/2026), 636 (28/04/2026)",
-   "Shareholder approval obtained for issuance of 9,91,479 equity shares under Employees Stock Option Scheme-2024",
-   "Cost Auditors M/s Sanjeev K. Bansal & Associates appointed for Sugar & Distillery units at remuneration Rs. 36,000 per annum for FY ending 31st March 2026",
-   "Scrutinizer for e-voting: Mr. Prince Chadha (M.No.32856, C.P.No.12409) of M/s P. Chadha & Associates, Company Secretaries",
-   "8 Board meetings held during year, gap not exceeding 120 days",
-   "No deposits accepted from public during year",
-   "No fraud reported during year under Section 143(12)",
-   "No material changes affecting financial position subsequent to close of FY 2025-26 till date of report",
-   "Dividend Distribution Policy uploaded on website www.piccadily.com per Regulation 43A SEBI LODR",
-   "Scheme documents available on website www.piccadily.com",
-   "Equity shares listed on NSE with effect from 02nd July 2025; dual listing on BSE and NSE.",
-   "Annual Listing fee for BSE & NSE for FY 2026-2027 paid.",
-   "CSR obligation for FY 2025-26: Rs 2,06,09,135; amount spent: Rs 2,10,50,819 on healthcare, education, rural development in Haryana and Chhattisgarh.",
-   "Company has installed Zero Liquid Discharge (ZLD) facilities; effluent and emissions regularly monitored and treated.",
-   "Internal Complaints Committees constituted under Sexual Harassment of Women at Workplace Act, 2013; no complaints reported.",
-   "Secretarial Audit by P. Chadha & Associates: no qualification, reservation or adverse remark.",
-   "Cost Auditor: Mr. Sanjeev K. Bansal, Cost Accountant (FRN: 103128) appointed for Sugar & Distillery unit for FY 2026-27.",
-   "During FY 2025-26: converted 672,041 Convertible Warrants, 2,849,448 Compulsory Convertible Debentures, 636,942 Convertible Warrants into equity shares; ESOP allotment of 71,705 and 2,092 equity shares.",
-   "Dividend Distribution Policy available at https://www.piccadily.com/sites/default/files/2025-06/DIVIDEND-DISTRIBUTION-POLICY-AGRO.pdf",
-   "No one-time settlement with any Bank or Financial Institution.",
-   "CSR excess amount spent for FY2025-26: Rs 4,41,684 available for set off in succeeding financial years",
-   "No unspent CSR amount for preceding three financial years",
-   "No CSR amount spent on ongoing projects of preceding financial years",
-   "No capital asset created or acquired through CSR spend",
-   "Company has not failed to spend 2% of average net profit as per section 135(5)",
-   "Revenue from IMFL segment increased to INR 502 Crore during reporting year",
-   "Distillery segment revenue grew 41.7% to Rs 902.1 Cr in FY26",
-   "Share of revenue from IMFL was 42.6% in FY26 at Rs 483 Cr",
-   "EBITDA increased by 32.3% to Rs 254.3 Cr in FY26",
-   "EBITDA margin at 31.5% grew 130 bps in FY26",
-   "IMFL (Indri, Camikara, Cashmir and Whistler) sales volumes grew 48% in FY26",
-   "Standalone Revenue from Operations: Rs 1,135.1 Cr (FY2026) vs Rs 886.3 Cr (FY2025)",
-   "Standalone PAT: Rs 139.6 Cr (FY2026) vs Rs 104.7 Cr (FY2025)",
-   "Standalone EPS (excluding Exceptional Items): Rs 14.42 (FY2026) vs Rs 11.09 (FY2025)",
-   "Debt Equity Ratio increased to 0.59 in FY2026 from 0.45 in FY2025 due to increase in Total Debt compared to increase in Equity",
-   "Interest Coverage Ratio improved to 8.22 in FY2026 from 6.36 in FY2025",
-   "Current Ratio decreased to 1.72 in FY2026 from 1.95 in FY2025",
-   "Inventory Turnover Ratio decreased to 1.66 in FY2026 from 1.94 in FY2025",
-   "Debtors Turnover Ratio decreased to 5.98 in FY2026 from 6.48 in FY2025",
-   "Operating Profit Ratio stable at 23.23% in FY2026 vs 23.21% in FY2025",
-   "Net Profit Ratio improved to 12.30% in FY2026 from 11.81% in FY2025"
+   "Indian spirits market estimated at 424 million cases, projected to reach 560 million cases by 2030",
+   "Total 191 awards won as of June 30, 2026 across brands",
+   "Indri: 139 awards, Camikara: 41 awards, Cashmir: 8 awards, Whistler: 3 awards",
+   "60% reduction in groundwater consumption vs industry benchmark",
+   "Water usage ratio of 4L per litre of alcohol produced against 15L industry standard",
+   "Zero liquid discharge operations",
+   "6 MW biomass-based captive power plant, zero fossil fuel reliance",
+   "Rainwater harvesting infrastructure for groundwater recharge",
+   "Condensate Polishing Unit for water recovery and reuse",
+   "Flow meters for real-time water use visibility",
+   "32nd AGM scheduled for September 25, 2026 at 4:30 PM via VC/OAVM",
+   "Dividend of Rs.1 per equity share of Rs.10 each proposed for FY 2025-26",
+   "Record date for dividend: September 18, 2026",
+   "Dividend payment on or after October 3, 2026",
+   "Cost auditor M/s Sanjeev K Bansal & Associates appointed for FY 2025-26 at remuneration of Rs.36,000 p.a. plus GST",
+   "Registered office: Village Bhadson, Umri Indri-Road, Tehsil Indri, Distt. Karnal, Haryana-132117",
+   "Banker: Punjab National Bank, Large Corporate Bank (LCB), New Delhi",
+   "CIN: L01115HR1994PLC032244",
+   "Financial Results 2025-26 (Standalone): Revenue from operations Rs 1,13,506.24 lacs, Total Income Rs 1,14,284.21 lacs, Profit before Tax Rs 19,244.52 lacs, Net Profit Rs 13,955.86 lacs",
+   "Financial Results 2025-26 (Consolidated): Revenue from operations Rs 1,13,506.24 lacs, Total Income Rs 1,14,284.21 lacs, Profit before Tax Rs 19,028.76 lacs, Net Profit Rs 13,740.10 lacs",
+   "Dividend recommended: Rs 1 per equity share of face value Rs 10 for FY 2025-26, total outgo Rs 9,85,72,144",
+   "Share capital changes: Conversion of 6,72,041 Convertible Warrants (12/06/2025), 28,49,448 CCDs (10/09/2025), 6,36,942 Convertible Warrants (24/09/2025); ESOP allotments of 71,705 (21/01/2026), 2,092 (26/02/2026), 636 (28/04/2026)",
+   "Paid up Equity Share Capital as at March 31, 2026: Rs 98,57,15,080 (9,85,71,508 shares of Rs 10 each)",
+   "Cost Auditors M/s Sanjeev K. Bansal & Associates appointed for Sugar & Distillery units at remuneration Rs 36,000 per annum for FY ending 31st March 2026",
+   "Associate Company: Piccadily Sugar and Allied Industries Limited",
+   "No deposits accepted from public during the year",
+   "No instance of fraud reported during the year",
+   "8 Board meetings held during the year",
+   "Board committees: Audit Committee, Stakeholder Relationship Committee, Nomination & Remuneration Committee, Corporate Social Responsibility Committee, Risk Management Committee",
+   "Independent Directors: All provided declarations u/s 149(6) and Regulation 16(1) of SEBI LODR",
+   "Familiarization programme details for Independent Directors posted on www.picagro.com",
+   "Dividend Distribution Policy uploaded on www.piccadily.com",
+   "Scheme of Arrangement documents available on www.piccadily.com",
+   "Scrutinizer for e-voting: Mr. Prince Chadha (M.No.32856, C.P.No.12409) of M/s P. Chadha & Associates",
+   "E-voting platform: NSDL (www.evoting.nsdl.com)",
+   "AGM through VC/OAVM facility via NSDL",
+   "Statutory Audit fee proposed for M/s Rattan Kaur & Associates for FY 2026-27: Rs 2.50 lacs plus applicable taxes and reimbursement of out-of-pocket expenses",
+   "Equity shares listed on NSE with effect from 02nd July 2025, dual listing on BSE and NSE",
+   "Annual Listing fee for BSE & NSE for FY 2026-2027 already paid",
+   "Converted 672,041 Convertible Warrants into Equity Shares on 12/06/2025",
+   "Converted 2,849,448 Compulsory Convertible Debentures into Equity Shares on 10/09/2025",
+   "Converted 636,942 Convertible Warrants into Equity Shares on 24/09/2025",
+   "ESOP allotment of 71,705 & 2,092 Equity shares on 21/01/2026 & 26/02/2026",
+   "Installed Zero Liquid Discharge (ZLD) facilities"
   ],
+  "dividend_per_share": 1,
   "orders_or_contracts": [
    {
-    "statement": "Ethanol supply to various oil manufacturing companies",
+    "statement": "Ethanol supplied to various oil manufacturing companies",
     "value_cr": null
    },
    {
@@ -926,37 +962,37 @@
    {
     "name": "Piccadily Food & Essentials Limited",
     "holding_pct": 100,
-    "business": "Newly incorporated unlisted public company, wholly owned subsidiary; will house Sugar Business upon demerger scheme becoming effective"
+    "business": "Newly incorporated unlisted public company; will house Sugar Business upon demerger"
    },
    {
     "name": "Six Trees Drinks Private Limited",
     "holding_pct": 100,
-    "business": "Subsidiary with no turnover, loss of Rs 15,000 in FY 2025-26"
+    "business": ""
    },
    {
     "name": "Portavadie Distillers and Blenders Limited",
     "holding_pct": 100,
-    "business": "UK-based subsidiary (incorporated in Great Britain), loss of GBP 2,15,30,205 in FY 2025-26"
+    "business": "Distillers and Blenders"
    },
    {
     "name": "Piccadily Food & Essentials Limited",
     "holding_pct": 100,
-    "business": "Subsidiary with no turnover, loss of Rs 32,671 in FY 2025-26"
+    "business": ""
    },
    {
     "name": "Six Trees Drinks Private Limited",
     "holding_pct": 100.0,
-    "business": ""
+    "business": "Subsidiary participating in Business Responsibility initiatives"
    },
    {
     "name": "Portavadie Distillers and Blenders Limited",
     "holding_pct": 100.0,
-    "business": "Incorporated In United Kingdom"
+    "business": "Subsidiary incorporated in United Kingdom participating in Business Responsibility initiatives"
    },
    {
     "name": "Piccadily Food & Essentials Limited",
     "holding_pct": 100.0,
-    "business": ""
+    "business": "Subsidiary participating in Business Responsibility initiatives"
    },
    {
     "name": "Portvadie Distillers & Blenders Limited",
@@ -996,14 +1032,11 @@
    {
     "name": "SIX TREES DRINKS PRIVATE LIMITED",
     "holding_pct": null,
-    "business": "Subsidiary incorporated in India, reporting under clause (i) of sub section 3 of Section 143 of the Act not applicable pursuant to MCA notification GSR 583(E) dated 13 June 2017"
+    "business": "Subsidiary incorporated in India; reporting under clause (i) of sub section 3 of Section 143 of the Act not applicable pursuant to MCA notification GSR 583(E) dated 13 June 2017"
    }
   ],
   "contingent_liabilities": [
-   {
-    "nature": "Reference to statement on Contingent Liabilities and commitments in notes forming part of financial statement",
-    "amount_cr": null
-   },
+   "Members attention drawn to statement on Contingent Liabilities and commitments in notes forming part of financial statement",
    {
     "nature": "Pending litigations impact disclosed in standalone financial statements",
     "amount_cr": null
@@ -1020,26 +1053,22 @@
   "litigation": [
    "No significant material orders passed by regulators or Courts or Tribunal impacting going concern status and future operations",
    "There is no application made or proceedings pending under the Insolvency and Bankruptcy Code, 2016 during the financial year 2025-2026.",
-   "There are no significant & material orders passed by any regulatory authority or courts or Tribunals impacting on the going concern status & the company's operations in future.",
-   "No penalties from Stock Exchanges, SEBI & other statutory authorities on matters related to Capital markets during the last three years (2023-24, 2024-25, 2025-26)",
-   "Secretarial Audit confirmed compliance except filing of one form with MCA",
-   "Pending litigations impact disclosed in Note 32 to standalone Ind AS financial statements",
-   "Civil litigations and claims relate to various claims from third parties under dispute which are lying with various courts/appellate authorities",
+   "No material litigation mentioned; no penalties from Stock Exchanges, SEBI or other statutory authorities in last three years",
+   "Pending litigations impact disclosed in standalone financial statements (Refer Note 32)",
+   "Civil litigations and claims from third parties under dispute lying with various courts/appellate authorities",
    "Pending litigations disclosed in Note 33 to Consolidated Ind AS financial statements (impact on financial position disclosed)",
    "Civil litigations relate to various claims from third parties under dispute which are lying with various courts/ appellate authorities.",
    "The Company does not have any Benami property, where any proceeding has been initiated or pending against the Company for holding any Benami property.",
    "The Company has not been declared as a willful defaulter by any lender who has powers to declare a company as a willful defaulter at any time during the financial year or after the end of reporting period but before the date when the financial statements are approved.",
    "The Company does not have any transactions with struck-off companies.",
    "The Company does not have any charges or satisfaction which is yet to be registered with the Registrar of Companies (ROC) beyond the statutory period.",
-   "The Company has complied with the number of layers prescribed under clause (87) of section 2 of the Companies Act 2013 read with Companies (Restrictions on number of Layers) Rules, 2017.",
    "The company has not advanced or loaned or invested funds to any other person(s) or entity(ies), including foreign entities (intermediaries), with the understanding that the intermediary shall directly or indirectly lend or invest in other persons or entities identified in any manner whatsoever by or on behalf of the Company (Ultimate Beneficiaries) or provide any guarantee, security or the like to or on behalf of the Ultimate Beneficiaries.",
    "The Company does not have any transactions which is not recorded in the books of accounts but has been surrendered or disclosed as income during the year in the tax assessments under the Income Tax Act, 1961 (such as, search or survey or any other relevant provisions of the Income Tax Act, 1961)."
   ],
-  "dividend_per_share": 1,
   "related_party": [
    {
-    "party": "Piccadily Sugar & Allied Industries Ltd",
-    "nature": "Purchase and Sale of Goods",
+    "party": "Piccadily Sugar & Allied Industries Ltd.",
+    "nature": "Associate/Joint Venture - Purchase and Sale of Goods",
     "amount_cr": null
    },
    {
@@ -1049,43 +1078,28 @@
    },
    {
     "party": "Six Trees Drinks Private Limited",
-    "nature": "Rendering of Services, Receiving of Services (100% Subsidiary)",
+    "nature": "100% Subsidiary - Rendering of Services, Receiving of Services",
     "amount_cr": null
    },
    {
-    "party": "Piccadily Soon-N-Sure Holdings Ltd",
-    "nature": "Rendering of Services, Receiving of Services (100% Subsidiary)",
+    "party": "Piccadily Soon-N-Sure Holdings Ltd.",
+    "nature": "Rendering of Services, Receiving of Services",
     "amount_cr": null
    },
    {
     "party": "Portavadie Distillers and Blenders Limited",
-    "nature": "Rendering of Services, Receiving of Services (100% Subsidiary)",
+    "nature": "100% Subsidiary - Rendering of Services, Receiving of Services",
     "amount_cr": null
    },
    {
     "party": "Piccadily Food & Essentials Limited",
-    "nature": "Rendering of Services, Receiving of Services (100% Subsidiary)",
+    "nature": "100% Subsidiary - Rendering of Services, Receiving of Services",
     "amount_cr": null
    },
    {
     "party": "Promoters, Directors, KMPs or other designated persons",
     "nature": "All related party transactions were on arm's length basis, in the ordinary course of business",
     "amount_cr": null
-   },
-   {
-    "party": "Related parties",
-    "nature": "Purchases",
-    "amount_cr": 0.0553
-   },
-   {
-    "party": "Related parties",
-    "nature": "Sales",
-    "amount_cr": 15.9339
-   },
-   {
-    "party": "Related parties",
-    "nature": "Investments",
-    "amount_cr": 99.5521
    },
    {
     "party": "Piccadily Sugar and Allied Industries Limited",
@@ -1148,6 +1162,26 @@
     "amount_cr": 0.0676
    },
    {
+    "party": "Piccadily Sugar & Allied Industries Limited",
+    "nature": "Associate (Accounted for using equity method); Investment in equity and preference shares",
+    "amount_cr": 27.01
+   },
+   {
+    "party": "Good Morning India Media Pvt Ltd",
+    "nature": "Unquoted investment at cost",
+    "amount_cr": 3.0
+   },
+   {
+    "party": "Piccadily Hotels Private Limited",
+    "nature": "Unquoted investment at cost",
+    "amount_cr": 39.8
+   },
+   {
+    "party": "Promoters (Siddhartha Sharma, Soon N Sure Holdings Ltd, Piccadily Hotels Pvt Ltd)",
+    "nature": "Personal guarantee for borrowings",
+    "amount_cr": null
+   },
+   {
     "party": "Piccadily Sugar and Allied Industries Limited",
     "nature": "Sale of Goods/Services",
     "amount_cr": 15.92
@@ -1170,11 +1204,6 @@
   ],
   "borrowings": [
    {
-    "lender_or_type": "Bank borrowings rated by Infomerics Valuation and Ratings Private Limited",
-    "amount_cr": null,
-    "note": "IVR A/ STABLE rating"
-   },
-   {
     "lender_or_type": "Banks (working capital limits > Rs 5 crore)",
     "amount_cr": null,
     "note": "Quarterly returns filed with banks show differences from books due to estimates vs IND AS"
@@ -1185,12 +1214,12 @@
     "note": "Ranked second charge secured against Government Guarantee, to be repaid in 48 equal monthly installments amounting Rs 19.79 Lacs w.e.f. December 2021 along with interest @ 8.35% p.a"
    },
    {
-    "lender_or_type": "Punjab National Bank - Term Loan for distillery capacity expansion",
+    "lender_or_type": "Punjab National Bank - Term Loan for distillery expansion",
     "amount_cr": 15.15,
     "note": "Term Loan for 35.25 crore secured against mortgage of block of assets for increasing capacity of existing distillery from 90 KLPD to 150 KLPD at 9.55% to be repaid in 72 installments amounting Rs 48.96 Lacs"
    },
    {
-    "lender_or_type": "Punjab National Bank - Term Loan under PNB Sampati Scheme",
+    "lender_or_type": "Punjab National Bank - PNB Sampati Scheme",
     "amount_cr": 0.21,
     "note": "Term Loan of Rs 6.40 crore and 0.40 crore under PNB Sampati Scheme by way of takeover from Bank of Maharashtra at 10.75% in 41 and 17 installments respectively"
    },
@@ -1200,29 +1229,29 @@
     "note": "Vehicle Loans from banks are secured by hypothecation of vehicles under Hire purchase Agreement"
    },
    {
-    "lender_or_type": "Punjab National Bank - Term Loan for Chattisgarh Unit",
+    "lender_or_type": "Punjab National Bank - Chattisgarh Unit",
     "amount_cr": 110.5,
     "note": "Term Loan of 126 crore secured against mortgage of block of assets for Plant & machinery for Chattisgarh Unit, currently in implementation period of 2 Years"
    },
    {
-    "lender_or_type": "Indian Bank - Term Loan secured against Freehold Property at Okhla New Delhi",
+    "lender_or_type": "Indian Bank - Property at Okhla New Delhi (Plot 276)",
     "amount_cr": 8.53,
     "note": "Term Loan secured against Freehold Property having plot no 276 Situated at Fruit & Vegetable Market, Okhla New Delhi for Rs 15.00 crore at 9.60% to be repaid in 84 installments amounting Rs 17.86 Lacs"
    },
    {
-    "lender_or_type": "Indian Bank - Term Loan against Freehold Commercial Property at Okhla New Delhi",
+    "lender_or_type": "Indian Bank - Property at Okhla New Delhi (Plot 275)",
     "amount_cr": 5.94,
     "note": "Term Loan against Freehold Commercial Property having plot no 275 situated at Fruit and Vegetable Market Okhla New Delhi for Rs 10.00 crore at 12.50% to be repaid in 84 installments amounting Rs 11.91 Lacs"
    },
    {
     "lender_or_type": "Cash Credit Accounts",
     "amount_cr": 38.07,
-    "note": "Secured by first charge on present & future book debts, whole of current assets, third charge on fixed assets, personally guaranteed by promoters"
+    "note": "Secured by first charge on present & future book debts, whole of current assets, further secured by third charge on fixed assets and personally guaranteed by promoters"
    },
    {
     "lender_or_type": "Working Capital Demand Loan",
     "amount_cr": 145.0,
-    "note": "Secured by first charge on present & future book debts, whole of current assets, third charge on fixed assets, personally guaranteed by promoters, repayable on demand"
+    "note": "Secured by first charge on present & future book debts, whole of current assets, further secured by third charge on fixed assets and personally guaranteed by promoters, repayable on demand"
    },
    {
     "lender_or_type": "Bank Overdraft against FDR",
@@ -1230,7 +1259,7 @@
     "note": "Overdraft facility against FDR"
    },
    {
-    "lender_or_type": "Payable to Banks/Financial Institutions against invoices discounted under TReDS",
+    "lender_or_type": "TReDS - Payable to Banks/Financial Institutions against invoices discounted",
     "amount_cr": 127.66,
     "note": ""
    },
@@ -1240,59 +1269,59 @@
     "note": ""
    },
    {
-    "lender_or_type": "Punjab National Bank - Working Capital Term Loan",
+    "lender_or_type": "Punjab National Bank - Term Loan (Working Capital Term Loan)",
     "amount_cr": 1.28,
-    "note": "Ranked second charge secured against Government Guarantee, 48 equal monthly installments of Rs. 19.79 Lacs from Dec 2021, interest @ 8.35% p.a."
+    "note": "Second charge secured against Government Guarantee, 48 equal monthly installments of Rs 19.79 lakhs from Dec 2021, interest @ 8.35% p.a."
    },
    {
-    "lender_or_type": "Punjab National Bank - Term Loan for distillery expansion",
+    "lender_or_type": "Punjab National Bank - Term Loan (Distillery expansion 90 to 150 KLPD)",
     "amount_cr": 15.15,
-    "note": "Secured against mortgage of block of assets for increasing capacity from 90 KLPD to 150 KLPD at 9.55%, 72 installments of Rs. 48.96 Lacs"
+    "note": "Secured against mortgage of block of assets, 72 installments of Rs 48.96 lakhs, interest 9.55%"
    },
    {
-    "lender_or_type": "Punjab National Bank - Term Loan under PNB Sampati Scheme",
+    "lender_or_type": "Punjab National Bank - Term Loan (PNB Sampati Scheme)",
     "amount_cr": 0.21,
-    "note": "Takeover from Bank of Maharashtra at 10.75%, 41 and 17 installments of Rs. 15.45 Lacs and 2.35 Lacs respectively"
+    "note": "Takeover from Bank of Maharashtra, 10.75%, 41 and 17 installments of Rs 15.45 lakhs and 2.35 lakhs"
    },
    {
-    "lender_or_type": "Vehicle Loans from banks",
+    "lender_or_type": "Vehicle Loans",
     "amount_cr": 3.49,
-    "note": "Secured by hypothecation of vehicles under Hire Purchase Agreement"
+    "note": "Secured by hypothecation of vehicles under hire purchase agreement"
    },
    {
-    "lender_or_type": "Punjab National Bank - Term Loan for Chhattisgarh Unit",
+    "lender_or_type": "Punjab National Bank - Term Loan (Chattisgarh Unit)",
     "amount_cr": 110.5,
-    "note": "Secured against mortgage of block of assets for plant & machinery, implementation period of 2 years"
+    "note": "Secured against mortgage of block of assets for plant & machinery, implementation period 2 years"
    },
    {
-    "lender_or_type": "Indian Bank - Term Loan secured by Freehold Property at Okhla, New Delhi (Plot 276)",
+    "lender_or_type": "Indian Bank - Term Loan (Property plot 276, Okhla)",
     "amount_cr": 8.53,
-    "note": "Rs. 15 crore at 9.60%, 84 installments of Rs. 17.86 Lacs"
+    "note": "Secured against freehold property, Rs 15 crore at 9.60%, 84 installments of Rs 17.86 lakhs"
    },
    {
-    "lender_or_type": "Indian Bank - Term Loan secured by Freehold Commercial Property at Okhla, New Delhi (Plot 275)",
+    "lender_or_type": "Indian Bank - Term Loan (Property plot 275, Okhla)",
     "amount_cr": 5.94,
-    "note": "Rs. 10 crore at 12.50%, 84 installments of Rs. 11.91 Lacs"
+    "note": "Secured against freehold commercial property, Rs 10 crore at 12.50%, 84 installments of Rs 11.91 lakhs"
    },
    {
-    "lender_or_type": "Cash Credit Accounts (banks)",
+    "lender_or_type": "Cash Credit Accounts (Banks)",
     "amount_cr": 38.07,
-    "note": "Secured by first charge on current assets, third charge on fixed assets, personally guaranteed by promoters"
+    "note": "First charge on current assets, third charge on fixed assets, personally guaranteed by promoters"
    },
    {
-    "lender_or_type": "Working Capital Demand Loan (banks)",
+    "lender_or_type": "Working Capital Demand Loan",
     "amount_cr": 145.0,
-    "note": "Secured by first charge on current assets, third charge on fixed assets, personally guaranteed by promoters, repayable on demand"
+    "note": "First charge on current assets, third charge on fixed assets, personally guaranteed by promoters, repayable on demand"
    },
    {
-    "lender_or_type": "Bank Overdraft against FDR",
+    "lender_or_type": "Bank Overdraft (against FDR)",
     "amount_cr": 44.44,
-    "note": "Overdraft facility against Fixed Deposit Receipts"
+    "note": "Overdraft facility against fixed deposits"
    },
    {
-    "lender_or_type": "Payable to Banks/FIs against invoices discounted under TReDS",
+    "lender_or_type": "TReDS (Invoice discounting)",
     "amount_cr": 127.66,
-    "note": "Trade Receivables Discounting System"
+    "note": "Payable to Banks/Financial Institutions against invoices discounted under TReDS"
    },
    {
     "lender_or_type": "Current Maturities of Long Term Debt",
