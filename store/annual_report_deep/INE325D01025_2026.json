@@ -6,8 +6,8 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 580195,
  "chunks": 15,
- "chunks_ok": 14,
- "reread": 1,
+ "chunks_ok": 15,
+ "reread": 2,
  "facts": {
   "business": {
    "description": "The Company is engaged in the business of transportation, investment and finance, Petrol Pump Operations, Power Distribution and Engineering Projects and Overseas Mining and Trading of Coal. The Company is engaged in providing logistics, transportation and mining support services.",
@@ -38,24 +38,34 @@
      "note": "Generation of electricity through 12MW Bio-Mass power plant set up in Chhattisgarh with capability of electricity supply as per available opportunities and requirements. Set up in a power purchase agreement with the Chhattisgarh State Power Distribution Company."
     },
     {
-     "name": "FREIGHT TRANSPORT SERVICES",
-     "share_of_revenue_pct": 87.94,
-     "note": "NIC Code 9965"
+     "name": "Transportation, Logistics & Construction",
+     "share_of_revenue_pct": 89,
+     "note": "Principal segment contributing close to 89% of standalone revenue"
     },
     {
-     "name": "RETAIL TRADE SERVICES",
-     "share_of_revenue_pct": 7.56,
-     "note": "NIC Code 9962"
+     "name": "Oil, Lubricants & Spares",
+     "share_of_revenue_pct": null,
+     "note": "Grew 8.9% to Rs. 32.03 crore in FY2026"
     },
     {
-     "name": "OPERATIONS & MAINTENANCE INCOME",
-     "share_of_revenue_pct": 3.42,
-     "note": "NIC Code 9967"
+     "name": "Oil Drilling Operations",
+     "share_of_revenue_pct": null,
+     "note": "Results declined 45.5% in FY2026"
     },
     {
-     "name": "FINANCIAL AND RELATED SERVICES",
-     "share_of_revenue_pct": 1.08,
-     "note": "NIC Code 9971"
+     "name": "Finance Operations",
+     "share_of_revenue_pct": null,
+     "note": "Swung from profit of Rs. 12.01 crore to loss of Rs. 9.31 crore in FY2026"
+    },
+    {
+     "name": "Overseas Coal Mining & Trading",
+     "share_of_revenue_pct": null,
+     "note": "Revenue fell from Rs. 1,208.35 crore to Rs. 50.24 crore in FY2026 due to currency translation effect"
+    },
+    {
+     "name": "Biomass",
+     "share_of_revenue_pct": null,
+     "note": "Expected to benefit from government focus on renewable energy and biomass co-firing"
     },
     {
      "name": "transportation services",
@@ -80,22 +90,17 @@
     {
      "name": "Transportation & Logistics services",
      "share_of_revenue_pct": 88.9,
-     "note": "Includes transportation receipts, loading receipts, equipment hire, water sprinkle, support services"
+     "note": "Includes transportation receipts, loading receipts, equipment hire, water sprinkle, and support services"
     },
     {
      "name": "Trading of Oil, Lubricants & Spares",
      "share_of_revenue_pct": 7.6,
-     "note": "Sale of diesel, petrol, lubricants, spare parts, FOL transportation"
+     "note": "Sale of diesel, petrol, lubricants, spare parts, and FOL transportation"
     },
     {
      "name": "Finance & Investment operations",
      "share_of_revenue_pct": 1.1,
-     "note": "Interest income, other financial services, share of profit/loss from JV"
-    },
-    {
-     "name": "Oil Drilling Operations",
-     "share_of_revenue_pct": 2.5,
-     "note": "Oil drilling income"
+     "note": "Interest income, other financial services, profit on investment, share of profit/loss from JV"
     }
    ],
    "customers": [
@@ -117,8 +122,7 @@
     "Nova Iron & Steel Limited",
     "SAI KRUPA Logistics",
     "South Eastern Coalfield Ltd: NIT-350",
-    "Sainik Mining and Allied Services Ltd",
-    "Customers located in India"
+    "Sainik Mining and Allied Services Ltd"
    ],
    "value_chain_position": "service",
    "end_markets": [
@@ -133,14 +137,11 @@
     "logistics",
     "mining",
     "energy",
-    "coal trading",
-    "biomass",
-    "coal transportation",
-    "coal mining allied services",
-    "transportation",
-    "construction",
-    "oil drilling",
-    "trading"
+    "coal value chain",
+    "Coal transportation",
+    "Coal mining allied services",
+    "Transportation & Logistics",
+    "Oil & Gas"
    ],
    "geographies": [
     {
@@ -152,8 +153,8 @@
      "share_pct": null
     },
     {
-     "name": "National (India)",
-     "share_pct": 100
+     "name": "National",
+     "share_pct": null
     },
     {
      "name": "Chhattisgarh",
@@ -211,17 +212,17 @@
    },
    {
     "party": "ACB (India) Limited",
-    "nature": "Enterprise is a Related party / Group Company as per Companies Act, 2013; Contract involving sale, purchase or supply of any goods or materials, leasing property of any kind and availing or rendering of services (transportation and allied services)",
+    "nature": "Enterprise is a Related party / Group Company as per Companies Act, 2013; Mr. Rudra Sen Sindhu is a common Director, Mr. Saurabh Sindhu is relative of the Director, Mrs. Usha Sindhu is a common Director",
     "amount_cr": 350
    },
    {
     "party": "Aryavrat Labtech Private Limited",
-    "nature": "Enterprise is a Related party / Group Company as per Companies Act, 2013; Contract involving sale, purchase or supply of any goods or materials, leasing property of any kind and availing or rendering of services (transportation and allied services)",
+    "nature": "Enterprise is a Related party / Group Company as per Companies Act, 2013; Mr. Rudra Sen Sindhu is relative of the Director, Mr. Saurabh Sindhu is a common Director, Mrs. Usha Sindhu is relative of the Director",
     "amount_cr": 100
    },
    {
     "party": "Sindhu Farms Pvt. Ltd.",
-    "nature": "Enterprise is a Related party / Group Company as per Companies Act, 2013; Contract involving sale, purchase or supply of any goods or materials, leasing property of any kind and availing or rendering of services (transportation and allied services)",
+    "nature": "Enterprise is a Related party / Group Company as per Companies Act, 2013; Mr. Rudra Sen Sindhu is relative of the Director, Mr. Saurabh Sindhu is relative of the Director, Mrs. Usha Sindhu is relative of the Director",
     "amount_cr": 100
    },
    {
@@ -395,68 +396,778 @@
     "amount_cr": 21.75
    },
    {
-    "party": "Not specified in this part",
-    "nature": "Significant Related Party Transactions disclosed in Annual Report for year ending 31.03.2026",
-    "amount_cr": null
+    "party": "Shyam Indus Power Solutions Pvt Ltd",
+    "nature": "Loan given received back",
+    "amount_cr": 14.9
+   },
+   {
+    "party": "Indus Best Mega Food Park Private Limited",
+    "nature": "Loan given received back",
+    "amount_cr": 0.47
+   },
+   {
+    "party": "Param Mitra Resources Pte. Limited",
+    "nature": "Interest income received",
+    "amount_cr": 0.3313
+   },
+   {
+    "party": "Indus Best Mega Food Park Private Limited",
+    "nature": "Interest income received",
+    "amount_cr": 2.1828
+   },
+   {
+    "party": "Shyam Indus Power Solutions Pvt Ltd",
+    "nature": "Interest income received",
+    "amount_cr": 0.1261
    },
    {
     "party": "ACB(India) Limited",
-    "nature": "Approval Of Related Party Transactions",
+    "nature": "Loading receipts",
+    "amount_cr": 30.6738
+   },
+   {
+    "party": "Maruti Clean Coal & Power Limited",
+    "nature": "Loading receipts",
+    "amount_cr": 1.6265
+   },
+   {
+    "party": "M.S. & Sons",
+    "nature": "Loading Receipts",
+    "amount_cr": 2.794
+   },
+   {
+    "party": "Sainik Mining & Allied Services Limited",
+    "nature": "Loading Receipts",
+    "amount_cr": 0.2446
+   },
+   {
+    "party": "ACB(India) Limited",
+    "nature": "Transportation receipts",
+    "amount_cr": 174.7795
+   },
+   {
+    "party": "M.S. & Sons",
+    "nature": "Transportation receipts",
+    "amount_cr": 6.4199
+   },
+   {
+    "party": "Maruti Clean Coal & Power Limited",
+    "nature": "Transportation receipts",
+    "amount_cr": 44.0006
+   },
+   {
+    "party": "Param Mitter Ventures Private Limited",
+    "nature": "Transportation Receipts",
+    "amount_cr": 0.365
+   },
+   {
+    "party": "Sudha Bio Power Private Limited",
+    "nature": "Transportation Receipts",
+    "amount_cr": 0.7334
+   },
+   {
+    "party": "ACB(India) Limited",
+    "nature": "Water Sprinkle receipts",
+    "amount_cr": 4.3291
+   },
+   {
+    "party": "Maruti Clean Coal & Power Limited",
+    "nature": "Water Sprinkle receipts",
+    "amount_cr": 0.3231
+   },
+   {
+    "party": "Sainik Mining & Allied Services Limited",
+    "nature": "Support services",
+    "amount_cr": 0.4752
+   },
+   {
+    "party": "ACB(India) Limited",
+    "nature": "Equipment hire receipts",
+    "amount_cr": 23.599
+   },
+   {
+    "party": "Sainik Mining & Allied Services Limited",
+    "nature": "Sale of Fuel",
+    "amount_cr": 0.8991
+   },
+   {
+    "party": "Indus Automotives Private Limited",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.1123
+   },
+   {
+    "party": "V. V. Transport",
+    "nature": "Purchase of fuel",
+    "amount_cr": 0.5705
+   },
+   {
+    "party": "Rudra Sen Sindhu",
+    "nature": "Transportation Expense paid",
+    "amount_cr": 2.7976
+   },
+   {
+    "party": "Usha Sindhu",
+    "nature": "Transportation expense",
+    "amount_cr": 1.479
+   },
+   {
+    "party": "Saurabh Sindhu",
+    "nature": "Transportation expense",
+    "amount_cr": 1.0477
+   },
+   {
+    "party": "Abhimanyu Sindhu-HUF",
+    "nature": "Transportation expense",
+    "amount_cr": 1.082
+   },
+   {
+    "party": "Swahiba Ventures Private Limited",
+    "nature": "Transportation Expenses",
+    "amount_cr": 0.8399
+   },
+   {
+    "party": "Shyam Indus Solar Power Private Limited",
+    "nature": "Transportation Expenses",
+    "amount_cr": 0.8707
+   },
+   {
+    "party": "Param Mitter Ventures Private Limited",
+    "nature": "Transportation Expenses",
+    "amount_cr": 1.8635
+   },
+   {
+    "party": "Aryavrat Coal Benefications Private Limited",
+    "nature": "Transportation Expenses",
+    "amount_cr": 0.5365
+   },
+   {
+    "party": "Sainik Mining & Allied Services Limited",
+    "nature": "Transportation Expenses",
+    "amount_cr": 0.0016
+   },
+   {
+    "party": "Shishram Transport",
+    "nature": "Transportation Expenses",
+    "amount_cr": 0.6046
+   },
+   {
+    "party": "S S Transport",
+    "nature": "Transportation Expenses",
+    "amount_cr": 5.1792
+   },
+   {
+    "party": "M.S. & Sons",
+    "nature": "Transportation Expenses",
+    "amount_cr": 6.0919
+   },
+   {
+    "party": "Anika Sindhu",
+    "nature": "Transportation expense",
+    "amount_cr": 1.3098
+   },
+   {
+    "party": "Rachna Sindhu",
+    "nature": "Transportation expense",
+    "amount_cr": 1.086
+   },
+   {
+    "party": "Saroj Sindhu",
+    "nature": "Transportation expense",
+    "amount_cr": 2.0106
+   },
+   {
+    "party": "Sarvesh Sindhu",
+    "nature": "Transportation expense",
+    "amount_cr": 0.9256
+   },
+   {
+    "party": "Sarvesh Sindhu HUF",
+    "nature": "Transportation expense",
+    "amount_cr": 0.7016
+   },
+   {
+    "party": "Satvik Sindhu",
+    "nature": "Transportation expense",
+    "amount_cr": 0.9551
+   },
+   {
+    "party": "Satyapal Sindhu HUF",
+    "nature": "Transportation expense",
+    "amount_cr": 1.0869
+   },
+   {
+    "party": "Shaurya Sindhu",
+    "nature": "Transportation expense",
+    "amount_cr": 0.9893
+   },
+   {
+    "party": "Shaurya Sindhu HUF",
+    "nature": "Transportation expense",
+    "amount_cr": 0.3304
+   },
+   {
+    "party": "Shreya Sindhu",
+    "nature": "Transportation expense",
+    "amount_cr": 0.6416
+   },
+   {
+    "party": "Shweta Sindhu",
+    "nature": "Transportation expense",
+    "amount_cr": 1.9283
+   },
+   {
+    "party": "Somvir Sindhu",
+    "nature": "Transportation expense",
+    "amount_cr": 1.9102
+   },
+   {
+    "party": "Sonal Sindhu",
+    "nature": "Transportation expense",
+    "amount_cr": 0.246
+   },
+   {
+    "party": "Srijana Sindhu",
+    "nature": "Transportation expense",
+    "amount_cr": 0.1532
+   },
+   {
+    "party": "Sumedha Sindhu",
+    "nature": "Transportation expense",
+    "amount_cr": 1.2816
+   },
+   {
+    "party": "Vrit Pal Sindhu-HUF",
+    "nature": "Transportation expense",
+    "amount_cr": 1.0301
+   },
+   {
+    "party": "Shashwat Sindhu",
+    "nature": "Transportation expense",
+    "amount_cr": 0.5278
+   },
+   {
+    "party": "Smriti Sindhu",
+    "nature": "Transportation expense",
+    "amount_cr": 1.0618
+   },
+   {
+    "party": "Swasti Sindhu",
+    "nature": "Transportation expense",
+    "amount_cr": 1.182
+   },
+   {
+    "party": "Aayna Sindhu",
+    "nature": "Transportation expense",
+    "amount_cr": 0.4471
+   },
+   {
+    "party": "Sahiba Sindhu",
+    "nature": "Transportation expense",
+    "amount_cr": 0.0351
+   },
+   {
+    "party": "Dev Suman Sindhu-HUF",
+    "nature": "Transportation expense",
+    "amount_cr": 0.1053
+   },
+   {
+    "party": "Arpa Infrastructure Developers Private Limited",
+    "nature": "Inter Corporate Deposit received",
+    "amount_cr": 24.762
+   },
+   {
+    "party": "PM Fincap Limited",
+    "nature": "Inter Corporate Deposit received",
+    "amount_cr": 110.9905
+   },
+   {
+    "party": "Shyam Indus Solar Power Private Limited",
+    "nature": "Inter Corporate Deposit Received",
+    "amount_cr": 32.968
+   },
+   {
+    "party": "Indus Edumanagement Services Private Limited",
+    "nature": "Inter Corporate Deposit Received",
+    "amount_cr": 0.53
+   },
+   {
+    "party": "Sindhu Farms Private Limited",
+    "nature": "Inter Corporate Deposit Received",
+    "amount_cr": 24.8
+   },
+   {
+    "party": "Swahiba Ventures Private Limited",
+    "nature": "Inter Corporate Deposit Received",
+    "amount_cr": 5.48
+   },
+   {
+    "party": "Hari Bhoomi Communications Private Limited",
+    "nature": "Inter Corporate Deposit Received",
+    "amount_cr": 17.0608
+   },
+   {
+    "party": "Legend Travels Private Limited",
+    "nature": "Inter Corporate Deposit Received",
+    "amount_cr": 1.15
+   },
+   {
+    "party": "Aryavrat Coal Benefications Private Limited",
+    "nature": "Inter Corporate Deposit Received",
+    "amount_cr": 6.31
+   },
+   {
+    "party": "Paramitra Holdings Private Limited",
+    "nature": "Inter Corporate Deposit Received",
+    "amount_cr": 10.2
+   },
+   {
+    "party": "Purushottam Buildwell Private Limited",
+    "nature": "Inter Corporate Deposit Received",
+    "amount_cr": 13.08
+   },
+   {
+    "party": "Param Mitter Associates Private Limited",
+    "nature": "Inter Corporate Deposit Received",
+    "amount_cr": 0.2149
+   },
+   {
+    "party": "S.J. Finance and Consultants Private Limited",
+    "nature": "Inter Corporate Deposit Received",
+    "amount_cr": 7.128
+   },
+   {
+    "party": "Sanskardhani Developers Private Limited",
+    "nature": "Inter Corporate Deposit Received",
+    "amount_cr": 1.25
+   },
+   {
+    "party": "Sanskardhani Developers Private Limited",
+    "nature": "Inter Corporate Deposit Received",
+    "amount_cr": 48.79
+   },
+   {
+    "party": "Rudra Sen Sindhu",
+    "nature": "Unsecured loan received",
+    "amount_cr": 2.1
+   },
+   {
+    "party": "Rudra Sen Sindhu",
+    "nature": "Unsecured loan received",
+    "amount_cr": 0.4
+   },
+   {
+    "party": "Sindhu Farms Private Limited",
+    "nature": "Inter Corporate Deposit refunded",
+    "amount_cr": 56.3312
+   },
+   {
+    "party": "PM Fincap Limited",
+    "nature": "Inter Corporate Deposit refunded",
+    "amount_cr": 117.4958
+   },
+   {
+    "party": "Aryavrat Coal Benefications Private Limited",
+    "nature": "Inter Corporate Deposit refunded",
+    "amount_cr": 5.0
+   },
+   {
+    "party": "Shyam Indus Solar Power Private Limited",
+    "nature": "Inter Corporate Deposit refunded",
+    "amount_cr": 8.315
+   },
+   {
+    "party": "Sindhu Realtors Private Limited",
+    "nature": "Inter Corporate Deposit refunded",
+    "amount_cr": 1.705
+   },
+   {
+    "party": "Hari Bhoomi Communications Private Limited",
+    "nature": "Inter Corporate Deposit refunded",
+    "amount_cr": 16.6
+   },
+   {
+    "party": "Param Mitter Ventures Pvt Ltd",
+    "nature": "Inter Corporate Deposit refunded",
+    "amount_cr": 46.0
+   },
+   {
+    "party": "Param Mitter Associates Pvt Ltd",
+    "nature": "Inter Corporate Deposit refunded",
+    "amount_cr": 1.134
+   },
+   {
+    "party": "Arpa Infrastructure Developers Private Limited",
+    "nature": "Inter Corporate Deposit refunded",
+    "amount_cr": 5.8189
+   },
+   {
+    "party": "Param Mitra Holdings Private Limited",
+    "nature": "Inter Corporate Deposit refunded",
+    "amount_cr": 10.3045
+   },
+   {
+    "party": "Purushottam Buildwell Private Limited",
+    "nature": "Inter Corporate Deposit refunded",
+    "amount_cr": 7.86
+   },
+   {
+    "party": "Indus Infra Built Private Limited",
+    "nature": "Inter Corporate Deposit refunded",
+    "amount_cr": 0.2291
+   },
+   {
+    "party": "Swahiba Ventures Private Limited",
+    "nature": "Inter Corporate Deposit refunded",
+    "amount_cr": 3.834
+   },
+   {
+    "party": "Indus Edumanagement Services Private Limited",
+    "nature": "Inter Corporate Deposit refunded",
+    "amount_cr": 1.3
+   },
+   {
+    "party": "Aryavrat Labtech Private Limited",
+    "nature": "Inter Corporate Deposit refunded",
+    "amount_cr": 7.47
+   },
+   {
+    "party": "Vir Sen Sindhu",
+    "nature": "Unsecured Loan Refunded",
+    "amount_cr": 1.512
+   },
+   {
+    "party": "Vikas Singh Hooda",
+    "nature": "Salary Paid to CFO",
+    "amount_cr": 0.5772
+   },
+   {
+    "party": "Alok Gupta",
+    "nature": "Salary Paid to CEO",
+    "amount_cr": 0.196
+   },
+   {
+    "party": "Suchi Gupta",
+    "nature": "Salary Paid to CS",
+    "amount_cr": 0.1873
+   },
+   {
+    "party": "Rudra Sen Sindhu",
+    "nature": "Rent Paid",
+    "amount_cr": 0.012
+   },
+   {
+    "party": "Vrit Pal Sindhu",
+    "nature": "Rent Paid",
+    "amount_cr": 0.012
+   },
+   {
+    "party": "Vir Sen Sindhu",
+    "nature": "Rent Paid",
+    "amount_cr": 0.1473
+   },
+   {
+    "party": "Satya Pal Sindhu",
+    "nature": "Rent Paid",
+    "amount_cr": 0.1133
+   },
+   {
+    "party": "Abhimanyu Sindhu",
+    "nature": "Rent Paid",
+    "amount_cr": 0.012
+   },
+   {
+    "party": "Dev Suman Sindhu",
+    "nature": "Rent Paid",
+    "amount_cr": 0.1391
+   },
+   {
+    "party": "Param Mitra Manav Nirman Sansthan",
+    "nature": "CSR Expenses",
+    "amount_cr": 1.02
+   },
+   {
+    "party": "Indus Automotives Private Limited",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.0526
+   },
+   {
+    "party": "Rudra Sen Sindhu",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.2625
+   },
+   {
+    "party": "Saurabh Sindhu",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.0585
+   },
+   {
+    "party": "Usha Sindhu",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.1788
+   },
+   {
+    "party": "Aayna Sindhu",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.0848
+   },
+   {
+    "party": "Anika Sindhu",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.128
+   },
+   {
+    "party": "Dev Suman Sindhu HUF",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.0202
+   },
+   {
+    "party": "Rachna Sindhu",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.0887
+   },
+   {
+    "party": "Sahiba Sindhu",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.017
+   },
+   {
+    "party": "Saroj Sindhu",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.1355
+   },
+   {
+    "party": "Sarvesh Sindhu",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.1092
+   },
+   {
+    "party": "Sarvesh Sindhu HUF",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.1525
+   },
+   {
+    "party": "Satvik Sindhu",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.0637
+   },
+   {
+    "party": "Satya Pal Sindhu HUF",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.0635
+   },
+   {
+    "party": "Shashwat Sindhu",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.1074
+   },
+   {
+    "party": "Shaurya Sindhu",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.0737
+   },
+   {
+    "party": "Shaurya Sindhu HUF",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.0602
+   },
+   {
+    "party": "Shreya Sindhu",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.1381
+   },
+   {
+    "party": "Smriti Sindhu",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.0806
+   },
+   {
+    "party": "Somvir Sindhu",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.1703
+   },
+   {
+    "party": "Sonal Sindhu",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.0093
+   },
+   {
+    "party": "Srijana Sindhu",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.0554
+   },
+   {
+    "party": "Sumedha Sindhu",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.1228
+   },
+   {
+    "party": "Swasti Sindhu",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.0884
+   },
+   {
+    "party": "Sweta Sindhu",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.1322
+   },
+   {
+    "party": "Vrit Pal Sindhu HUF",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.0617
+   },
+   {
+    "party": "M. S. Sons",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.9837
+   },
+   {
+    "party": "Maruti Clean Coal & Power Limited",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.2281
+   },
+   {
+    "party": "V V Transport",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.0346
+   },
+   {
+    "party": "S S Transport",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.409
+   },
+   {
+    "party": "Shyam Indus Solar Power Private Limited",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.1755
+   },
+   {
+    "party": "ACB India Limited",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.3356
+   },
+   {
+    "party": "Param Mitra Manav Nirman Sansthan",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.0108
+   },
+   {
+    "party": "Param Mitter Ventures Private Limited",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.2834
+   },
+   {
+    "party": "Abhimanyu Sindhu-HUF",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.0554
+   },
+   {
+    "party": "Aryavrat Coal Benefications Private Limited",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.1092
+   },
+   {
+    "party": "Shishram Transport",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.0915
+   },
+   {
+    "party": "Swahiba Ventures Private Limited",
+    "nature": "Sale of Spares",
+    "amount_cr": 0.197
+   },
+   {
+    "party": "Sainik Mining India Private Limited",
+    "nature": "Purchase of Spares",
+    "amount_cr": 0.0767
+   },
+   {
+    "party": "Indus Shareshree Private Limited",
+    "nature": "Other services",
+    "amount_cr": 0.0075
+   },
+   {
+    "party": "Ajmer Singh",
+    "nature": "Sitting Fees",
+    "amount_cr": 0.02
+   },
+   {
+    "party": "Ramesh Shah",
+    "nature": "Sitting Fees",
+    "amount_cr": 0.018
+   },
+   {
+    "party": "Nishi A Sabharwal",
+    "nature": "Sitting Fees",
+    "amount_cr": 0.012
+   },
+   {
+    "party": "Aryan Clean Environment Technologies Private Limited",
+    "nature": "Advances paid",
+    "amount_cr": 0.4
+   },
+   {
+    "party": "ACB(India) Limited",
+    "nature": "Related Party Transactions",
     "amount_cr": 350
    },
    {
-    "party": "M/s Aryavrat Labtech Private Limited",
-    "nature": "Approval Of Related Party Transactions",
+    "party": "Aryavrat Labtech Private Limited",
+    "nature": "Related Party Transactions",
     "amount_cr": 100
    },
    {
-    "party": "M/s Sindhu Farms Pvt. Ltd.",
-    "nature": "Approval Of Related Party Transactions",
+    "party": "Sindhu Farms Pvt. Ltd.",
+    "nature": "Related Party Transactions",
     "amount_cr": 100
    },
    {
-    "party": "M/s PM Fincap Limited",
-    "nature": "Approval Of Related Party Transactions",
+    "party": "PM Fincap Limited",
+    "nature": "Related Party Transactions",
     "amount_cr": 100
    },
    {
-    "party": "related parties",
+    "party": "Related parties",
     "nature": "Purchases",
     "amount_cr": 0.0
    },
    {
-    "party": "related parties",
+    "party": "Related parties",
     "nature": "Sales",
     "amount_cr": 0.0
    },
    {
-    "party": "related parties",
+    "party": "Related parties",
     "nature": "Loans & advances given",
     "amount_cr": 0.0
    },
    {
-    "party": "related parties",
+    "party": "Related parties",
     "nature": "Investments in",
     "amount_cr": 0.0
    },
    {
-    "party": "Related parties (not individually named)",
+    "party": "Related parties (unspecified)",
     "nature": "Major portion of revenue generated and significant expenses incurred",
     "amount_cr": null
    },
    {
     "party": "Param Mitra Resources Pte Limited",
-    "nature": "Overseas subsidiary - Equity investment and loans",
-    "amount_cr": 819.4678
-   },
-   {
-    "party": "Related Parties (Loans & Advances)",
-    "nature": "Non-current loans",
+    "nature": "Loan & Advances",
     "amount_cr": 123.2205
    },
    {
-    "party": "Related Parties (Loans & ICD)",
-    "nature": "Current loans",
+    "party": "Param Mitra Resources Pte Limited",
+    "nature": "Equity Share Capital",
+    "amount_cr": 696.2473
+   },
+   {
+    "party": "Related Parties",
+    "nature": "Loan & Advances (Non-current)",
+    "amount_cr": 123.2205
+   },
+   {
+    "party": "Related Parties",
+    "nature": "Loan & ICD (Current)",
     "amount_cr": 41.9099
    }
   ],
@@ -465,51 +1176,63 @@
    "opinion": "unmodified opinion",
    "qualifications_or_emphasis": [
     "have not made any qualification in respect any item",
-    "Emphasis of Matter: Closing balance of trade payables to MSME of Rs. 741.89 lakhs as on 31 March 2026; issues with deliveries of material received (qualitative and time aspects) under review with creditors; no provision for consequential liability for interest and penalty made",
-    "Delays in depositing statutory dues, later deposited with penal/compensatory interest",
-    "Default in repayment of loans to banks and NBFCs during the year",
+    "No prosecution initiated against or show cause notice received by the Company and no fines or penalties or other punishment was imposed during the financial year.",
+    "No fraud on or by the Company was noticed or reported during the year.",
+    "The website of the Company is being updated regularly as per the provisions of the Companies Act, 2013.",
+    "During the period under review the Company has complied with the provisions of the Act, Rules, Regulations, Guidelines, Standards, etc.",
+    "There are no qualifications in the Standalone financial statements of the Company for the year 2025-26.",
+    "Emphasis of Matter: Closing balance of trade payables to MSME of Rs. 741.89 lakhs as on 31 March 2026; issues with deliveries of material received (qualitative and time aspects) under review with creditors; no provision for interest/penalty made",
+    "Company has defaulted in repayment of loans to banks and NBFCs during the year",
+    "Few delays in depositing statutory dues, later deposited with penal/compensatory interest",
     "Disputed tax dues pending at various forums",
-    "Emphasis of Matter: Oceania Resources Pty Limited (a step-down subsidiary incorporated in Australia) is currently under voluntary administration. The financial impact has been appropriately reflected in the consolidated financial statements. Report is not qualified in respect of this matter.",
+    "Emphasis of Matter: Oceania Resources Pty Limited (step-down subsidiary incorporated in Australia) is currently under voluntary administration. Financial impact appropriately reflected in consolidated financial statements. Report not qualified in respect of this matter.",
     "Reliance on other auditors for one subsidiary (point c) and two associates (point d)",
-    "One subsidiary's auditor did not audit few subsidiaries/associates of that entity; reliance on management certified financial statements",
-    "One stepdown associate's financial statements as at and for year ended 31 March 2026 are unaudited and management certified",
-    "Mr. Solomon Methusila (DIN 07228410), nominee director in one Associate Company, is disqualified as director under Section 164(2) as on 31 March 2026"
+    "One subsidiary's auditor did not audit few subsidiaries/associates of that entity; those components audited for calendar year ended 31 December 2025 except one stepdown associate unaudited as at 31 March 2026; management certified financial statements used",
+    "One associate's nominee director Mr. Solomon Methusila (DIN 07228410) disqualified under Section 164(2) as on 31 March 2026"
    ],
    "key_audit_matters": [
-    "The audit has been conducted by the statutory auditors on quarterly basis for statutory dues deduction and deposit by value chain partners.",
-    "Investments - valuation of equity, preference shares, government bonds and foreign investments in subsidiary (Rs. 69,627.96 Lakhs)",
-    "Evaluation of Uncertain Tax Positions & Other Contingent Liabilities",
-    "Related Party Transactions - major portion of revenue and significant expenses with related parties",
+    "Statutory dues deduction and deposit by value chain partners",
+    "Investments - valuation of equity, preference shares and government bonds per Ind AS 32, 107, 109; foreign investments in subsidiary of Rs. 69,627.96 Lakhs recorded at cost based on valuation of overseas assets",
+    "Evaluation of Uncertain Tax Positions & Other Contingent Liabilities - material uncertain tax positions and contingent liabilities including guarantees and claims under dispute",
+    "Related Party Transactions - major portion of revenue and significant expenses with related parties; determination of substance and transaction price",
     "Recoverability of Trade Receivables",
-    "Provisions (including litigations)",
-    "Investments - significant management judgment required in estimating diminution in value of investments",
+    "Provisions",
+    "Investments - significant management judgment in estimating diminution in value of investments",
     "Evaluation of Uncertain Tax Positions & Other Contingent Liabilities - material uncertain tax positions and contingent liabilities involving significant judgment",
-    "Related Party Transactions - major portion of revenue and significant expenses with related parties, determination of substance and transaction price involves significant judgments"
+    "Related Party Transactions - major portion of revenue and significant expenses with related parties, determination of substance and transaction price"
    ]
   },
   "governance": {
    "director_changes": [
-    "Re-appointment of Ms. Nishi Sabharwal as an Independent Director for a second consecutive term of three years commencing from September 26, 2026",
-    "Regularization of Mr. Ram Niwas Hooda as an Independent Director for a term of 3 years with effect from 34th AGM up to 37th AGM (appointed as Additional Director w.e.f. August 13, 2026)",
-    "Regularization of Mr. Bal Krishan Sharma as an Independent Director for a term of 3 years with effect from 34th AGM up to 37th AGM (appointed as Additional Director w.e.f. August 13, 2026)",
-    "Mr. Rudra Sen Sindhu retires by rotation and offers himself for re-appointment",
-    "Mrs. Usha Sindhu retires by rotation and offers herself for re-appointment",
-    "Re-appointment of Ms. Nishi Sabharwal (DIN: 06963293) as an Independent Director for a second term",
-    "Appointment of Mr. Ram Niwas Hooda (DIN: 05137074) as an Additional Independent Director w.e.f. August 13, 2026 for a term of three years",
-    "Appointment of Mr. Bal Krishan Sharma (DIN: 11684540) as an Additional Independent Director w.e.f. August 13, 2026 for a term of three years",
+    "Re-appointment of Ms. Nishi Sabharwal as Independent Director for a second term of three years from September 26, 2026",
+    "Regularization of Mr. Ram Niwas Hooda as Independent Director for a term of 3 years from 34th AGM up to 37th AGM (appointed as Additional Director w.e.f. August 13, 2026)",
+    "Regularization of Mr. Bal Krishan Sharma as Independent Director for a term of 3 years from 34th AGM up to 37th AGM (appointed as Additional Director w.e.f. August 13, 2026)",
+    "Re-appointment of Ms. Nishi Sabharwal (DIN: 06963293) as Independent Director for second term",
+    "Appointment of Mr. Ram Niwas Hooda (DIN: 05137074) as Additional Independent Director w.e.f. August 13, 2026 for three years",
+    "Appointment of Mr. Bal Krishan Sharma (DIN: 11684540) as Additional Independent Director w.e.f. August 13, 2026 for three years",
     "Re-appointment of Mr. Rudra Sen Sindhu (DIN: 00006999) as Non-Executive Director, liable to retire by rotation",
     "Re-appointment of Mrs. Usha Sindhu (DIN: 00033930) as Non-Executive Director, liable to retire by rotation",
-    "Re-appointment of Ms. Nishi Sabharwal (DIN: 06963293) as Independent Director for term of 3 years",
-    "Regularization of Mr. Ram Niwas Hooda (DIN: 05137074) as Additional Independent Director for term of 3 years",
-    "Regularization of Mr. Bal Krishan Sharma (DIN: 11684540) as Additional Independent Director for term of 3 years",
+    "Re-appointment of Ms. Nishi Sabharwal (DIN: 06963293) as Independent Director for a term of three years",
+    "Regularization of Mr. Ram Niwas Hooda (DIN: 05137074) as Additional Independent Director for a term of three years",
+    "Regularization of Mr. Bal Krishan Sharma (DIN: 11684540) as Additional Independent Director for a term of three years",
     "The changes in the composition of the Board of Directors that took place during the period under review were carried out in compliance with the provisions of the Act.",
-    "As on March 31, 2026, STLL's Board consists of 6 Members. Besides the Chairman, a Non-Executive Non Independent Director, the Board comprises of Two Non-Executive Promoter Director, Three Non-Executive Independent Director (including Mrs. Nishi Sabharwal, a Woman Director).",
+    "Independent Directors met virtually on 31st March, 2026 without the presence of Non-Independent Directors and Members of Management.",
+    "Board composition as on March 31, 2026: 6 Members including Chairman Mr. Rudra Sen Sindhu (Non-Executive Non Independent Director), Two Non-Executive Promoter Directors, Three Non-Executive Independent Directors (including Mrs. Nishi Sabharwal, Woman Director)",
+    "Five Board Meetings held during FY 2025-26 on 30.05.2025, 10.07.2025, 13.08.2025, 14.11.2025 & 13.02.2026",
+    "Board has access to annual operating plans, budgets, quarterly results, committee minutes, and other material information",
+    "Post-meeting follow-up system with action taken reports placed at succeeding meetings",
+    "Board periodically reviews compliance reports and rectification of non-compliance",
+    "Succession plan in place for Board Members and Senior Management Personnel",
+    "Code of Conduct available on website; all Board Members and Senior Management affirm compliance annually",
+    "CEO & CFO declaration on Code of Conduct compliance placed at end of report",
     "CEO stepped down in February 2026 for personal reasons",
-    "Re-appointment of Ms. Nishi Sabharwal (DIN: 06963293) as an Independent Director",
+    "Resignation of Chief Executive Officer",
+    "Re-appointment of Ms. Nishi Sabharwal (DIN: 06963293) as Independent Director",
     "Regularization of Mr. Ram Niwas Hooda (DIN: 05137074) as Additional Independent Director",
     "Regularization of Mr. Bal Krishan Sharma (DIN: 11684540) as Additional Independent Director",
-    "Resignation of the Chief Executive Officer (leadership transition)",
-    "Mr. Solomon Methusila (DIN 07228410), nominee director in one Associate Company, disqualified as director under Section 164(2) as on 31 March 2026"
+    "Mr. Rudra Sen Sindhu (DIN No. 00006999) retires by rotation and offers himself for re-appointment",
+    "Mrs. Usha Sindhu (DIN No. 00033930) retires by rotation and offers herself for re-appointment",
+    "Mr. Solomon Methusila (DIN 07228410), nominee director in one associate company, disqualified as on 31 March 2026 under Section 164(2)"
    ],
    "top_shareholders": [
     {
@@ -518,10 +1241,6 @@
     },
     {
      "name": "Mrs. Usha Sindhu",
-     "pct": null
-    },
-    {
-     "name": "Mr. Saurabh Sindhu",
      "pct": null
     },
     {
@@ -603,6 +1322,30 @@
      "role": "Chairman"
     },
     {
+     "name": "Mr. Saurabh Sindhu",
+     "role": "Non-Executive Non-Independent Director"
+    },
+    {
+     "name": "Mrs. Usha Sindhu",
+     "role": "Non-Executive Non-Independent Director"
+    },
+    {
+     "name": "Mr. Ramesh Shah",
+     "role": "Non-Executive Independent Director"
+    },
+    {
+     "name": "Mr. Ram Niwas Hooda",
+     "role": "Non-Executive Independent Director"
+    },
+    {
+     "name": "Mrs. Nishi Sabharwal",
+     "role": "Non-Executive Independent Director"
+    },
+    {
+     "name": "Mr. Bal Krishan Sharma",
+     "role": "Non-Executive Independent Director"
+    },
+    {
      "name": "Mr. Vikas Singh Hooda",
      "role": "Chief Executive Officer"
     },
@@ -651,16 +1394,32 @@
      "role": "CFO"
     },
     {
+     "name": "Saurabh Sindhu",
+     "role": "Director"
+    },
+    {
+     "name": "Rudra Sen Sindhu",
+     "role": "Chairman & Director"
+    },
+    {
+     "name": "Ramesh Shah",
+     "role": "Chairman of CSR Committee"
+    },
+    {
+     "name": "Usha Sindhu",
+     "role": "Member of CSR Committee"
+    },
+    {
+     "name": "Rudra Sen Sindhu",
+     "role": "Director"
+    },
+    {
      "name": "Mr. Alok Gupta",
      "role": "CEO"
     },
     {
      "name": "Mr. Vikas Singh Hooda",
      "role": "CFO"
-    },
-    {
-     "name": "Ms. Suchi Gupta",
-     "role": "CS"
     },
     {
      "name": "Saurabh Sindhu",
@@ -679,12 +1438,8 @@
      "role": "CEO"
     },
     {
-     "name": "Saurabh Sindhu",
-     "role": "Director"
-    },
-    {
-     "name": "Rudra Sen Sindhu",
-     "role": "Director"
+     "name": "Whole Time Directors and CFO",
+     "role": "Sustainability related activities"
     },
     {
      "name": "Vikas Hooda",
@@ -694,66 +1449,66 @@
    "employees": 1228
   },
   "other_notable": [
-   "AGM scheduled for Saturday, 26th September, 2026 at 03:00 P.M. (I.S.T.) virtually through Video Conferencing (VC) / Other Audio Visual Means (OAVM)",
-   "The Company has issued 30,04,55,030 Equity Shares and 9,71,76,757 Preference Shares on Preferential Basis on 13th August, 2026, yet to be listed",
-   "Registered Office: 129, Transport Centre, Rohtak Road, Punjabi Bagh, New Delhi \u2013 110035",
+   "AGM scheduled for September 26, 2026 at 03:00 P.M. virtually through VC/OAVM",
+   "Company issued 30,04,55,030 Equity Shares and 9,71,76,757 Preference Shares on Preferential Basis on August 13, 2026 (yet to be listed)",
+   "Registrar and Share Transfer Agent: Indus Shareshree Private Limited",
+   "Secretarial Auditor: Ms. Payal Sharma",
    "Corporate Office: 1502, 15th Floor, Signature Tower, Sector \u2013 30, Gurugram \u2013 122003, Haryana, India",
-   "CIN: L63020DL1992PLC121695",
-   "Listed at BSE (Scrip Code: 532029) and NSE (Symbol: SINDHUTRAD)",
-   "Group Companies: ACB (India) Limited, Sainik Mining and Allied Services Limited",
-   "Associate Companies: Tandem Commercial Private Limited, Indus Best Mega Food Parks Private Limited, Shyam Indus Power Solutions Private Limited",
-   "Approval sought for material related party transactions with ACB (India) Limited for Rs. 350 Crore for FY 2027-28 (20.20% of annual consolidated turnover)",
-   "Approval sought for material related party transactions with Aryavrat Labtech Private Limited for Rs. 100 Crore for FY 2026-27 (17.31% of annual consolidated turnover)",
-   "Approval sought for material related party transactions with Sindhu Farms Pvt. Ltd. for Rs. 100 Crore for FY 2026-27",
-   "All related party transactions are in ordinary course of business and at arm's length basis",
-   "Promoter groups will not vote on the related party transaction resolutions",
-   "10% of annual consolidated turnover threshold is Rs. 52.41 Crore",
-   "E-voting facility provided through NSDL and CDSL for AGM",
-   "AGM to be held through VC/OAVM facility",
-   "Acquisition of 78.26% equity stake in Advent Coal Resources Pte. Ltd. (Singapore) approved by Board on April 24, 2026 and May 22, 2026; shareholder approval on June 18, 2026; in-principal approvals from BSE and NSE on July 31, 2026; purchase consideration through issuance of equity shares.",
-   "Acquisition of 50.10% equity stake in Sainik Mining and Allied Services Limited (India, related party) approved by Board; shareholder approval on June 18, 2026; in-principal approvals from BSE and NSE on July 31, 2026; purchase consideration through issuance of CCPS.",
+   "Registered Office: 129, Transport Centre, Rohtak Road, Punjabi Bagh, New Delhi \u2013 110035, India",
+   "Group Companies: ACB (India) Limited, Sainik Mining and Allied Services Limited, Tandem Commercial Private Limited, Indus Best Mega Food Parks Private Limited, Shyam Indus Power Solutions Private Limited",
+   "Annual consolidated turnover for immediately preceding financial year: Rs. 524.1 Crore (derived from 10% = Rs. 52.41 Crore)",
+   "Approval for related party transactions valid up to the date of next AGM",
+   "Promoter groups will not vote on related party transaction resolutions",
+   "Documents available for inspection at registered office and corporate office during business hours 09.00AM to 05.30PM Monday to Saturday (except 2nd & 4th Saturday)",
+   "Acquisition of 78.26% equity stake in Advent Coal Resources Pte. Ltd. (Singapore) approved by Board on April 24, 2026 and May 22, 2026; approved by members on June 18, 2026; in-principal approvals from BSE and NSE on July 31, 2026; purchase consideration through issuance of equity shares.",
+   "Acquisition of 50.10% equity stake in Sainik Mining and Allied Services Limited (India, related party) approved by Board; approved by members on June 18, 2026; in-principal approvals from BSE and NSE on July 31, 2026; purchase consideration through issuance of CCPS.",
    "No change in accounting policy during the year.",
-   "No public deposits accepted during the year.",
-   "No frauds reported by auditors under Section 143(12).",
+   "No public deposits accepted or outstanding as on March 31, 2026.",
+   "No frauds reported by auditors during the year.",
    "Foreign exchange earnings and outgo: Rs. 0/- each.",
-   "Directors recommend no dividend for FY 2025-26.",
-   "Risk Management Committee constituted on 13 November 2014; structured risk matrix with low/medium/high categorization.",
-   "Vigil Mechanism/Whistle Blower Policy formulated under Section 177(9) and Regulation 22 of SEBI LODR.",
+   "Dividend recommended: Nil for FY 2025-26.",
+   "Risk Management Committee constituted on November 13, 2014; structured risk matrix employed for risk evaluation.",
+   "Secretarial Audit by Payal Sharma, Company Secretaries; no qualification, reservation or adverse remarks.",
    "Annual Secretarial Compliance Report submitted to stock exchanges within 60 days from end of financial year.",
-   "Whistle Blower Policy available on www.sindhutrade.com",
-   "Board evaluation carried out pursuant to Companies Act, 2013 and SEBI LODR Regulations",
-   "Cost Audit not applicable under section 148",
-   "Directors' appointment and remuneration policy disclosed in Corporate Governance Report",
-   "Particulars of loans, guarantees and investments under Section 186 disclosed in Notes to Financial Statements",
-   "All related party transactions on arm's length basis and in ordinary course of business",
-   "Annual Return uploaded on www.sindhutrade.com",
-   "Authorized capital: INR 156 crore; Paid-up capital: INR 154.19 crore as on March 31, 2026",
-   "No change in share capital during the year",
-   "Familiarization programme for Independent Directors available on website",
-   "Internal Control Systems adequate with no significant audit observations",
-   "Prevention of Sexual Harassment Policy in place; zero complaints in FY 2025-26",
-   "Maternity Benefit Act compliance confirmed",
-   "Insider Trading Code adopted and complied with",
-   "Corporate Governance Report and MDA form part of Annual Report",
-   "Shares listed on BSE and NSE",
-   "BRSR Report available on website",
-   "Credit Ratings: India Ratings - Term Loan IND B++, Fund-based working capital IND B++, Non-fund-based working capital IND B++",
-   "Compliance with Secretarial Standards confirmed",
-   "CSR obligation: Rs. 1.0175 crore; Amount spent: Rs. 1.0175 crore; Focus areas: Health, Education, Environment, Sports, Disaster relief",
-   "Secretarial Audit by Payal Sharma (CP No. 8116) - no fraud, no prosecution, compliance confirmed",
-   "Subsidiaries: Indus Automotives (98.10%), Sudha Bio Power (100%), Param Mitra Resources (100%)",
-   "Associates/JVs: Indus Best Mega Food Park (35.63%), Tandem Commercial (50%), Ansh Petro (26%)",
-   "The Board has complete access to all information with the Company. All Board meetings are governed by a structured agenda which is backed by comprehensive background information. Since the year 2011-12, as a part of green initiative, the Company is holding and convening its Board (including Committee) meetings in paperless form. All agenda papers are uploaded in a web based programme for information, perusal and comments, etc. of the Board/ Committee Members.",
-   "The information pertaining to mandatory items as specified in the Listing Regulations, Companies Act, 2013 and other applicable laws, along with other business issues, is regularly provided to the Board, as part of the agenda papers at least 1 weeks in advance of the Board meetings (except for certain unpublished price sensitive information which is circulated at shorter notice).",
-   "Post Meeting follow up system: The Company has an effective post Board meeting follow up procedure. Action taken report on the decisions taken in a meeting is placed at the immediately succeeding meeting for information of the Board",
-   "The Board has established procedures to periodically review Compliance Report pertaining to all laws applicable to the Company as well as steps taken by the Company to rectify instances of non-compliance.",
-   "Succession Plan: The Board of Directors has satisfied itself that plans are in place for orderly succession for outgoing Members of the Board of Directors and Senior Management Personnel.",
-   "The Board has access to the following information/records: - Annual operating plans and budgets; - Quarterly results; - Minutes of the meetings of the Audit Committee, Nomination And Remuneration Committee , Stakeholders Relationship Committee , Risk Management Committee, Corporate Social Responsibility Committee; Finance Committee. Any other items/events of materially important nature",
-   "During the financial year 2025-26, Five (05) Board Meetings were held on 30.05.2025, 10.07.2025, 13.08.2025, 14.11.2025 & 13.02.2026.",
-   "During the Financial Year 2025-26, the Company did not advance any loan to any of its Directors.",
-   "The Company does not have any Employee Stock Option Scheme.",
-   "There was only one complaint received from the stakeholder during the year and the same was resolved within the given time frame.",
-   "One Meeting of the Corporate Social Responsibility Committee was held during the year on 31.03.2026 and necessary quorum was present at the meeting."
+   "Mechanism / Whistle Blower Policy for Directors and employees to report concerns about unethical behaviour, actual or suspected fraud or violation of the Company's fundamental code of conduct. Details available on www.sindhutrade.com.",
+   "Board evaluation carried out annually pursuant to Companies Act, 2013 and SEBI LODR Regulations, 2015.",
+   "Cost Audit as per section 148 of Companies Act, 2013 is not applicable.",
+   "Policy on Directors' Appointment and Remuneration including criteria for determining qualifications, positive attributes, independence of director under section 178(3) set out in Corporate Governance Report.",
+   "Particulars of loans, guarantees and investments under Section 186 disclosed in Notes to Financial Statements.",
+   "All related party transactions during the year were on arm's length basis and in ordinary course of business. Prior omnibus approval taken from Audit Committee. Policy on RPTs uploaded on company website.",
+   "Annual Return uploaded on company website www.sindhutrade.com.",
+   "Authorized capital: INR 156,00,00,000 (156 Crore equity shares of Re.1 each). Paid-up capital: INR 154,19,28,780 (154,19,28,780 equity shares of Re.1 each). No change during the year.",
+   "Familiarization programme for Independent Directors details available on company website.",
+   "Internal Control Systems: Internal Audit by independent Chartered Accountants. No significant audit observations received. Audit Committee oversees internal controls and risk management.",
+   "Prevention of Sexual Harassment: Policy in place, Internal Complaints Committee set up. For FY 2025-26: 0 complaints received, N.A. disposed, N.A. pending >90 days.",
+   "Maternity Benefits: Systems implemented to ensure compliance with Maternity Benefit Act, 1961.",
+   "Insider Trading Regulations: Code of Conduct adopted for prevention of insider trading. Trading window closure policy in place. All Board Directors and designated employees confirmed compliance.",
+   "Corporate Governance Report and Management Discussion & Analysis Statement form part of Annual Report.",
+   "Equity shares listed on BSE and NSE. Status of listing in Corporate Governance Report.",
+   "Business Responsibility and Sustainability Report (BRSR) available on company website.",
+   "Investor correspondence: Ms. Suchi Gupta, Company Secretary & Compliance Officer, 129, Transport Centre, Rohtak Road, Punjabi Bagh, New Delhi \u2013 110035. Email: corporatecompliance@sindhutrade.com.",
+   "Credit Ratings as on March 31, 2026: India Ratings and Research (Ind-Ra) - Term Loan: IND B++; Fund-based working capital limit: IND B++; Non-fund-based working capital limit: IND B++.",
+   "Compliance with Secretarial Standards issued by ICSI.",
+   "CSR Policy focus areas: Health, Education, Environment, Sports, Disaster relief. Average net profit (Section 135(5)): Rs. 50,87,53,155. 2% of average net profit: Rs. 1,01,75,063. Total CSR obligation: Rs. 1,01,75,063. CSR amount spent: Rs. 1,01,75,063. Excess amount spent: 0.",
+   "Associates/Joint Ventures: Indus Best Mega Food Park Pvt. Ltd. (35.63%), Tandem Commercial Pvt. Ltd. (50.00%), Ansh Petro Private Limited (26.00%).",
+   "Company: Sindhu Trade Links Limited",
+   "34th Annual Report",
+   "Board of Directors constituted as per Companies Act, 1956, Companies Act, 2013, Listing Agreement and other applicable provisions.",
+   "Limit on Directorships: Directors do not serve as Independent Director in more than seven Listed Companies; Whole-Time Director not in more than three Listed Companies.",
+   "Shareholding of Non-Executive Directors: None hold any shares; no convertible instruments issued.",
+   "Independent Directors criteria as per Listing Regulations detailed.",
+   "Maximum Tenure of Independent Directors: 3 consecutive years from date of appointment per Section 149(11) of Companies Act, 2013.",
+   "Terms & Conditions of appointment of Independent Directors disclosed on website www.sindhutrade.com.",
+   "Performance evaluation of Independent Directors done by entire Board; evaluated director did not participate.",
+   "Familiarization Programme for Independent Directors conducted; details disclosed on website www.sindhutrade.com.",
+   "Information supplied to Board includes performance of Non-Independent Directors, Board as a whole, Chairman, and quality/quantity/timeliness of information flow.",
+   "Discussions with Independent Directors: regular separate meetings to update on business issues and new initiatives.",
+   "Corporate Governance philosophy: ethical conduct, openness, integrity, accountability; voluntary adoption of highest ethical standards; compliance with SEBI Listing Regulations, 2015.",
+   "Board meetings conducted paperless since 2011-12 via web-based programme",
+   "Agenda papers provided at least 1 week in advance (except unpublished price sensitive information)",
+   "Finance Committee powers: borrow funds, enter financial arrangements, invest in securities, make loans/guarantees/securities per Section 179 & 186 of Companies Act, 2013",
+   "Six Finance Committee meetings held in FY 2025-26",
+   "Stakeholders Relationship Committee: 1 complaint received and resolved during FY 2025-26"
   ],
   "subsidiaries": [
    {
@@ -789,41 +1544,46 @@
    {
     "name": "",
     "holding_pct": null,
-    "business": "Regulation 16(C) of Chapter IV of SEBI (LODR) Regulation, 2015 defines a 'Material Non-Listed Indian Subsidiary' shall mean a subsidiary, whose income or net worth exceeds twenty percent of the consolidated income or net worth respectively, of the listed entity and its subsidiaries in the immediately preceding accounting year."
+    "business": "Regulation 16(C) of SEBI (LODR) defines 'Material Non-Listed Indian Subsidiary' as subsidiary whose income or net worth exceeds 20% of consolidated income or net worth respectively"
    },
    {
     "name": "Advent Coal Resources Pte. Ltd.",
     "holding_pct": 78.26,
-    "business": "Owns the MEC Coal Project in Indonesia along with associated logistics infrastructure"
+    "business": "owns the MEC Coal Project in Indonesia along with associated logistics infrastructure"
    },
    {
     "name": "Sainik Mining and Allied Services Limited",
     "holding_pct": 50.1,
-    "business": "Mine development and overburden removal contractor (FY25 turnover of Rs. 1,088.53 crore)"
+    "business": "mine development and overburden removal contractor (FY25 turnover of Rs. 1,088.53 crore)"
    },
    {
     "name": "Oceania Resources Pty Limited",
     "holding_pct": null,
-    "business": "Step-down foreign subsidiary under voluntary administration, remains outside consolidated numbers"
+    "business": "step-down foreign subsidiary under voluntary administration, remains outside consolidated numbers"
    },
    {
-    "name": "INDUS AUTOMOTIVES PRIVATE LIMITED",
+    "name": "Indus Automotives Private Limited",
     "holding_pct": 98.1,
     "business": ""
    },
    {
-    "name": "SUDHA BIO POWER PRIVATE LIMITED",
+    "name": "Sudha Bio Power Private Limited",
     "holding_pct": 100,
     "business": ""
    },
    {
-    "name": "PARAM MITRA RESOURCES PTE. LTD",
+    "name": "Param Mitra Resources Pte. Ltd",
     "holding_pct": 93.23,
     "business": ""
    },
    {
+    "name": "Oceania Resources Pty Limited",
+    "holding_pct": null,
+    "business": "Step-down foreign subsidiary under voluntary administration, excluded from consolidation"
+   },
+   {
     "name": "subsidiaries of the Company",
-    "business": "employees of the subsidiaries of the Company are covered under Framework for managing conflicts of interest"
+    "business": "Not specified"
    },
    {
     "name": "Overseas subsidiary (including overseas stepdown subsidiaries)",
@@ -853,7 +1613,7 @@
    {
     "name": "Oceania Resources Pty Limited",
     "holding_pct": null,
-    "business": "Step-down subsidiary incorporated in Australia, currently under voluntary administration"
+    "business": "step-down subsidiary incorporated in Australia, currently under voluntary administration"
    },
    {
     "name": "One subsidiary (not audited by NGC & Associates LLP)",
@@ -866,13 +1626,71 @@
    "Material uncertain tax positions including matters under dispute",
    "Claims against the company under dispute",
    "Disputed tax dues pending at Commissioner, GST; Principal Commissioner, Vishakhapatnam; Appellate Tribunal, GST & Central Excise, Bhubaneswar; Customs, Excise & Service Tax Appellate Tribunal; Commissioner, GST",
-   "MSME Act dispute pending at High Court Chhattisgarh (FY 2023-24)",
-   "Custom duty demand and penalty at Principal Commissioner Custom House Vishakhapatnam (FY 2015-16)",
-   "GST disputes at Commissioner GST (FY 2017-18, 2018-19, 2021-22)",
-   "GST disputes at Appellate Tribunal Bhubaneswar (FY 2017-18, 2018-19) including penalties",
-   "Service Tax/CGST disputes at CESTAT (FY 2012-13 to 2016-17) including penalties",
+   "MSME Act dispute pending at High Court, Chhattisgarh (FY 2023-24) - Rs 122.34 lakhs",
+   "Custom duty demand at Principal Commissioner, Custom House Vishakhapatnam (FY 2015-16) - Rs 887.32 lakhs",
+   "Custom duty penalty at Principal Commissioner, Custom House Vishakhapatnam (FY 2015-16) - Rs 100 lakhs",
+   "GST demand at Commissioner, GST (FY 2017-18) - Rs 165.38 lakhs",
+   "GST demand at Commissioner, GST (FY 2018-19) - Rs 27.80 lakhs",
+   "GST demand at Appellate Tribunal, GST & Central Excise, Bhubaneswar (FY 2017-18) - Rs 252.39 lakhs",
+   "GST penalty at Appellate Tribunal, GST & Central Excise, Bhubaneswar (FY 2017-18) - Rs 252.39 lakhs",
+   "GST demand at Appellate Tribunal, GST & Central Excise, Bhubaneswar (FY 2018-19) - Rs 227.21 lakhs",
+   "GST penalty at Appellate Tribunal, GST & Central Excise, Bhubaneswar (FY 2018-19) - Rs 227.21 lakhs",
+   "Service Tax demand at CESTAT (FY 2012-13 to 2016-17) - Rs 816.29 lakhs",
+   "Service Tax penalty at CESTAT (FY 2012-13 to 2016-17) - Rs 816.29 lakhs",
+   "GST demand at Commissioner, GST Chhattisgarh (FY 2021-22) - Rs 18.10 lakhs",
    "Outstanding guarantees, counter guarantees and omnibus counter guarantees to various banks",
    "Consolidated Financial Statements disclose the impact of pending litigations on the consolidated financial position of the Group, its associates and joint ventures"
+  ],
+  "risks": [
+   "Risk Management Committee constituted per Regulation 21 of SEBI (LODR) Regulations, 2015",
+   "Committee composition: Mr. Ajmer Singh (Chairman), Mrs. Usha Sindhu, Mr. Rudra Sen Sindhu, Mr. Ramesh Shah, Ms. Suchi Gupta (Compliance Officer)",
+   "Audit Committee reviewed risk assessment and minimization procedures",
+   "Exposure to coal price and volume cycles",
+   "Long-term regulatory and ESG headwinds as the country and the world gradually shift towards decarbonisation",
+   "Equity dilution from recent deals (Advent Coal Resources and Sainik Mining acquisitions valued at over Rs. 922 crores funded through preferential issuance)",
+   "Small-cap liquidity risk with market capitalisation of around Rs. 4,000 crore and thin institutional shareholder base",
+   "Macro and geopolitical uncertainty: Elevated global energy prices and risk of shipping disruptions linked to ongoing conflict in West Asia",
+   "Uneven revenue trend with quarterly revenue volatility",
+   "Thin core profitability with ROE averaging around 2.25% over last three years",
+   "Stretched working capital with debtor days at 230 and overall working capital days risen sharply from 171 to 395",
+   "Limited institutional participation with promoters holding close to 75% and institutional ownership at roughly 2-3%",
+   "Recent leadership change with CEO stepping down in February 2026",
+   "Fluctuations in fuel prices, inflation, and global economic conditions",
+   "Escalation of geopolitical tensions, particularly in the Middle East, could disrupt global supply chains, increase crude oil prices, and elevate operating costs",
+   "Slower industrial activity or trade disruptions could adversely affect freight movement and coal-related demand",
+   "Changes in mining regulations, environmental policies, coal demand, and production levels",
+   "Highly competitive logistics sector with increasing participation from organised and technology-driven players",
+   "Stringent regulatory approvals and environmental compliance requirements for mining, coal trading, and biomass businesses",
+   "Execution, integration, and equity dilution risks from proposed acquisition of Advent Coal Resources and Sainik Mining",
+   "Interest rate and foreign exchange fluctuations arising from borrowings and overseas operations",
+   "Recent leadership transition following resignation of Chief Executive Officer may present short-term execution challenges",
+   "Currency-translation effects in Overseas Coal Mining & Trading segment",
+   "Ethical Business Conduct",
+   "Efficient and Transparent Customer Service",
+   "Corporate Governance",
+   "Risk Management",
+   "Human Capital Development",
+   "Engagement with Communities",
+   "Environmental Footprint",
+   "Material uncertain tax positions including matters under dispute",
+   "Material contingent liabilities including outstanding guarantees, counter guarantees and omnibus counter guarantees to various banks",
+   "Claims against the company under dispute",
+   "Issues with deliveries of material received from MSME creditors including qualitative and time aspects",
+   "Defaulted in repayment of loans to banks and NBFCs during the year",
+   "Few delays in depositing statutory dues, later deposited with penal/compensatory interest",
+   "Disputed tax dues pending at various forums",
+   "Interest rate risk: The defined benefit obligation calculated uses a discount rate based on government bonds. If bond yields fall, the defined benefit obligation",
+   "Salary inflation risk: Higher than expected increases in salary will increase the defined benefit obligation.",
+   "Demographic risk: This is the risk of variability of results due to unsystematic nature of decrements that include mortality, withdrawal, disability and retirement.",
+   "Recoverability of overdue trade receivables",
+   "Provisions for litigations subject to change",
+   "Significant contingent liabilities including corporate guarantees and tax disputes",
+   "Credit risk from trade receivables, loans & advances, cash & cash equivalents and deposits with banks and financial institutions and customers",
+   "Liquidity risk from difficulty in meeting obligations associated with financial liabilities",
+   "Market risk from changes in foreign exchange rates and interest rates affecting income or value of financial instruments",
+   "Interest rate risk from long term borrowings at variable rates",
+   "Currency risk from foreign currency loan given (USD 13.02 million as at 31 March 2026)",
+   "Oceania Resources Pty Limited (step-down subsidiary in Australia) under voluntary administration"
   ],
   "outlook": [
    {
@@ -888,35 +1706,31 @@
     "period": "2025 to 2030"
    },
    {
-    "statement": "Global coal production is projected to gradually decline to around 8,641 Mt by 2030, driven primarily by lower output in China, alongside continued declines in the European Union and the United States.",
+    "statement": "Global coal production is projected to gradually decline to around 8,641 Mt by 2030, driven primarily by lower output in China.",
     "period": "2025 to 2030"
    },
    {
-    "statement": "Global coal demand is expected to decline by around 3% by 2030, driven primarily by China, where rapid expansion of solar and wind power capacity is steadily reducing reliance on coal-fired electricity generation.",
+    "statement": "Global coal demand is expected to decline by around 3% by 2030.",
     "period": "2025 to 2030"
    },
    {
-    "statement": "Indonesia's Ministry of Energy and Mineral Resources has confirmed plans to reduce the national coal production target in the 2026 work plan and budget (RKAB) to approximately 600 million tons, lower than the previous year's target of 735 million tons, with the aim to stabilize coal prices.",
-    "period": "2026"
-   },
-   {
-    "statement": "The Company remains cautiously optimistic about its outlook for FY27, supported by India's resilient economic growth, favourable industry dynamics, and its ongoing strategic initiatives. Continued investments in infrastructure, logistics, mining, and energy are expected to support demand across the Company's core businesses.",
+    "statement": "The Company remains cautiously optimistic about its outlook for FY27, supported by India's resilient economic growth, favourable industry dynamics, and ongoing strategic initiatives. Continued investments in infrastructure, logistics, mining, and energy are expected to support demand across core businesses.",
     "period": "FY27"
    },
    {
-    "statement": "The logistics business is well positioned to benefit from the continued formalisation of the sector, infrastructure development, and rising demand for integrated transportation solutions.",
+    "statement": "The logistics business is well positioned to benefit from continued formalisation of the sector, infrastructure development, and rising demand for integrated transportation solutions.",
     "period": "FY27"
    },
    {
-    "statement": "In the mining segment, the proposed acquisition of Advent Coal Resources and Sainik Mining, subject to the completion of customary approvals and conditions, is expected to strengthen the Company's mining portfolio, enhance operational scale, and diversify its revenue base.",
+    "statement": "The proposed acquisition of Advent Coal Resources and Sainik Mining, subject to completion of customary approvals and conditions, is expected to strengthen the Company's mining portfolio, enhance operational scale, and diversify its revenue base.",
     "period": "FY27"
    },
    {
-    "statement": "The biomass business is also expected to benefit from the Government's continued focus on renewable energy and increasing adoption of biomass co-firing, creating opportunities across biomass aggregation, pellet manufacturing, and related logistics.",
+    "statement": "The biomass business is expected to benefit from the Government's continued focus on renewable energy and increasing adoption of biomass co-firing, creating opportunities across biomass aggregation, pellet manufacturing, and related logistics.",
     "period": "FY27"
    },
    {
-    "statement": "The Company also continues to pursue new growth opportunities through investments in strategic resource assets across India and overseas, supporting its long-term diversification strategy.",
+    "statement": "The Company continues to pursue new growth opportunities through investments in strategic resource assets across India and overseas, supporting its long-term diversification strategy.",
     "period": "medium to long term"
    },
    {
@@ -931,6 +1745,21 @@
     "timeline": "long-term diversification strategy"
    },
    {
+    "item": "Acquiring a 78.26% stake in Advent Coal Resources Pte. Ltd., Singapore",
+    "amount_cr": null,
+    "timeline": "approved"
+   },
+   {
+    "item": "Acquiring a 50.1% stake in Sainik Mining and Allied Services Limited",
+    "amount_cr": null,
+    "timeline": "approved"
+   },
+   {
+    "item": "Capital expenditure",
+    "amount_cr": 4.8,
+    "timeline": "FY2026"
+   },
+   {
     "item": "Capital work in progress",
     "amount_cr": 1.2372,
     "timeline": "Less than 1 year"
@@ -938,138 +1767,125 @@
   ],
   "orders_or_contracts": [
    {
-    "statement": "Sudha Bio-Power Plant set up in a power purchase agreement with the Chhattisgarh State Power Distribution Company.",
+    "statement": "Power purchase agreement with the Chhattisgarh State Power Distribution Company for 12MW Bio-Mass power plant",
     "value_cr": null
    }
-  ],
-  "risks": [
-   "Exposure to coal price and volume cycles",
-   "Long-term regulatory and ESG headwinds as the country and the world gradually shift towards decarbonisation",
-   "Equity dilution from recent deals (Advent Coal Resources and Sainik Mining acquisitions funded through preferential issuance of equity shares and compulsorily convertible preference shares)",
-   "Small-cap liquidity risk with market capitalisation of around Rs. 4,000 crore and thin institutional shareholder base",
-   "Macro and geopolitical uncertainty: Elevated global energy prices and risk of shipping disruptions, particularly linked to ongoing conflict in West Asia",
-   "Uneven revenue trend: Quarterly revenue volatile through FY26, with Q4 FY26 net sales down over 61% year-on-year to Rs. 115.26 crore",
-   "Thin core profitability: Return on equity averaged around 2.25% over last three years, rising interest costs (Rs. 17.11 crore in Q4 FY26 alone) continue to eat into margins",
-   "Stretched working capital: Debtor days stand at a high 230, overall working capital days risen sharply from 171 to 395",
-   "Limited institutional participation: Promoters holding close to 75% and institutional ownership at roughly 2-3%, free float available to institutional investors is small",
-   "Recent leadership change: CEO stepped down in February 2026 for personal reasons, adding near-term execution risk",
-   "Fluctuations in fuel prices, inflation, and global economic conditions",
-   "Escalation of geopolitical tensions, particularly in the Middle East, could disrupt global supply chains, increase crude oil prices, and elevate operating costs",
-   "Slower industrial activity or trade disruptions could adversely affect freight movement and coal-related demand",
-   "Changes in mining regulations, environmental policies, coal demand, and production levels",
-   "Highly competitive logistics sector with increasing participation from organised and technology-driven players",
-   "Stringent regulatory approvals and environmental compliance requirements for mining, coal trading, and biomass businesses",
-   "Execution, integration, and equity dilution risks from proposed acquisition of Advent Coal Resources and Sainik Mining",
-   "Exposure to interest rate and foreign exchange fluctuations arising from borrowings and overseas operations",
-   "Recent leadership transition following the resignation of the Chief Executive Officer may present short-term execution challenges",
-   "Ethical Business Conduct",
-   "Efficient and Transparent Customer Service",
-   "Corporate Governance",
-   "Risk Management",
-   "Human Capital Development",
-   "Engagement with Communities",
-   "Environmental Footprint",
-   "Material uncertain tax positions including matters under dispute",
-   "Material contingent liabilities including outstanding guarantees, counter guarantees and omnibus counter guarantees to various banks",
-   "Claims against the company under dispute",
-   "Issues with deliveries of material received from MSME creditors (qualitative and time aspects) under review",
-   "Interest rate risk: The defined benefit obligation calculated uses a discount rate based on government bonds. If bond yields fall, the defined benefit obligation",
-   "Salary inflation risk: Higher than expected increases in salary will increase the defined benefit obligation.",
-   "Demographic risk: This is the risk of variability of results due to unsystematic nature of decrements that include mortality, withdrawal, disability and retirement.",
-   "Recoverability of overdue trade receivables",
-   "Provisions and litigations subject to change",
-   "Significant contingent liabilities including corporate guarantees and tax disputes",
-   "Credit risk from trade receivables, loans & advances, cash & cash equivalents and deposits with banks and financial institutions",
-   "Liquidity risk in meeting obligations associated with financial liabilities",
-   "Market risk from changes in foreign exchange rates and interest rates",
-   "Interest rate risk arising mainly from long term borrowings with floating rates",
-   "Oceania Resources Pty Limited (a step-down subsidiary incorporated in Australia) is currently under voluntary administration"
   ],
   "borrowings": [
    {
     "lender_or_type": "Standalone debt",
     "amount_cr": 372,
-    "note": "Brought down by 63.4% year-on-year in FY25"
+    "note": "brought down by 63.4% year-on-year in FY25"
    },
    {
     "lender_or_type": "Consolidated total borrowings",
     "amount_cr": 393.55,
-    "note": "FY2026, up 18.7% from Rs. 331.49 crore in FY2025"
+    "note": "FY2026, up 18.7% from FY2025"
    },
    {
-    "lender_or_type": "Corporate-level borrowings (unallocated finance costs)",
+    "lender_or_type": "Long-term borrowings",
+    "amount_cr": 393.55,
+    "note": "Total borrowings increased 18.7% to Rs. 393.55 crore as of 31 March 2026; fresh long-term borrowings drawn during the year"
+   },
+   {
+    "lender_or_type": "Corporate-level borrowings",
     "amount_cr": 37.03,
-    "note": "FY2026 finance costs; total standalone borrowings increased 18.7% to Rs. 393.55 crore as of 31 March 2026"
+    "note": "Unallocated finance costs relating to corporate-level borrowings were largely stable at Rs. 37.03 crore in FY2026"
    },
    {
-    "lender_or_type": "Tata Capital Finance Limited",
+    "lender_or_type": "Tata Capital Finance Limited - Vehicle Finance",
     "amount_cr": 0.484173,
-    "note": "Vehicle Finance - Principal default"
+    "note": "Principal not paid on due date: Rs 4,79,965; Interest/securities unpaid: Rs 4,208; Delay: 5 days"
    },
    {
-    "lender_or_type": "Tata Motors Finance Limited",
+    "lender_or_type": "Tata Motors Finance Limited - Vehicle Finance",
     "amount_cr": 0.484173,
-    "note": "Vehicle Finance - Principal default (multiple instances)"
+    "note": "Principal not paid on due date: Rs 4,51,502; Interest/securities unpaid: Rs 32,671; Delay: 1 day"
    },
    {
-    "lender_or_type": "HDFC Bank Limited",
-    "amount_cr": 0.3084096,
-    "note": "GECL - Principal default (multiple instances)"
+    "lender_or_type": "Tata Motors Finance Limited - Vehicle Finance",
+    "amount_cr": 0.484173,
+    "note": "Principal not paid on due date: Rs 4,59,462; Interest/securities unpaid: Rs 24,711; Delay: 1 day"
    },
    {
-    "lender_or_type": "Banks (Secured non-current)",
+    "lender_or_type": "Tata Motors Finance Limited - Vehicle Finance",
+    "amount_cr": 0.484173,
+    "note": "Principal not paid on due date: Rs 4,63,490; Interest/securities unpaid: Rs 20,683; Delay: 1 day"
+   },
+   {
+    "lender_or_type": "Tata Motors Finance Limited - Vehicle Finance",
+    "amount_cr": 2.65276,
+    "note": "Principal not paid on due date: Rs 25,86,561; Interest/securities unpaid: Rs 66,199; Delay: 3 days"
+   },
+   {
+    "lender_or_type": "HDFC Bank Limited - GECL",
+    "amount_cr": 3.084096,
+    "note": "Principal not paid on due date: Rs 28,38,776; Interest/securities unpaid: Rs 2,45,320; Delay: 1 day"
+   },
+   {
+    "lender_or_type": "HDFC Bank Limited - GECL",
+    "amount_cr": 2.905681,
+    "note": "Principal not paid on due date: Rs 28,38,776; Interest/securities unpaid: Rs 66,905; Delay: 2 days"
+   },
+   {
+    "lender_or_type": "HDFC Bank Limited - GECL",
+    "amount_cr": 2.879063,
+    "note": "Principal not paid on due date: Rs 28,38,776; Interest/securities unpaid: Rs 40,287; Delay: 1 day"
+   },
+   {
+    "lender_or_type": "Banks (Secured, Non-current)",
     "amount_cr": 8.2868,
     "note": "Net of current maturities and processing fees"
    },
    {
-    "lender_or_type": "Inter corporate deposits (Unsecured non-current)",
+    "lender_or_type": "Inter corporate deposits (Unsecured, Non-current)",
     "amount_cr": 367.6845,
     "note": ""
    },
    {
-    "lender_or_type": "Loan from directors (Unsecured non-current)",
+    "lender_or_type": "Loan from directors (Unsecured, Non-current)",
     "amount_cr": 2.7335,
     "note": ""
    },
    {
-    "lender_or_type": "Loan from others (Unsecured non-current)",
+    "lender_or_type": "Loan from others (Unsecured, Non-current)",
     "amount_cr": 0.1852,
     "note": ""
    },
    {
-    "lender_or_type": "ICICI Bank CC (Current secured)",
+    "lender_or_type": "CC from ICICI Bank Limited (Secured, Current)",
     "amount_cr": 1.9573,
     "note": ""
    },
    {
-    "lender_or_type": "IndusInd Bank CC (Current secured)",
+    "lender_or_type": "CC from IndusInd Bank Limited (Secured, Current)",
     "amount_cr": 7.4194,
     "note": ""
    },
    {
-    "lender_or_type": "Current maturities of long term borrowings",
+    "lender_or_type": "Current maturities of long term borrowings (Secured, Current)",
     "amount_cr": 5.2842,
     "note": ""
    },
    {
     "lender_or_type": "Term loans from banks",
     "amount_cr": 13.57,
-    "note": "As at 31 March 2026: Rs. 1,357.10 lakhs (Not later than 1 year: Rs. 528.42 lakhs; Later than 1 year and not later than 5 years: Rs. 828.68 lakhs)"
+    "note": "As at 31 March 2026: Not later than 1 year Rs 528.42 lakhs, Later than 1 year and not later than 5 years Rs 828.68 lakhs"
    },
    {
     "lender_or_type": "Cash Credit",
     "amount_cr": 9.38,
-    "note": "As at 31 March 2026: Rs. 937.67 lakhs (Not later than 1 year)"
+    "note": "As at 31 March 2026: Not later than 1 year Rs 937.67 lakhs"
    },
    {
     "lender_or_type": "Unsecured Loans",
     "amount_cr": 370.6,
-    "note": "As at 31 March 2026: Rs. 37,060.32 lakhs (Later than 1 year and not later than 5 years)"
+    "note": "As at 31 March 2026: Later than 1 year and not later than 5 years Rs 37,060.32 lakhs"
    },
    {
     "lender_or_type": "Lease Liability",
     "amount_cr": 5.41,
-    "note": "As at 31 March 2026: Rs. 541.32 lakhs (Not later than 1 year: Rs. 219.89 lakhs; Later than 1 year and not later than 5 years: Rs. 321.43 lakhs)"
+    "note": "As at 31 March 2026: Not later than 1 year Rs 219.89 lakhs, Later than 1 year and not later than 5 years Rs 321.43 lakhs"
    }
   ],
   "contingent_liabilities": [
@@ -1106,40 +1922,56 @@
     "amount_cr": 0.181
    },
    {
-    "nature": "Corporate guarantee for Oceania Resources Pte Ltd to ICICI Bank (US$ 70 Million)",
+    "nature": "Corporate Guarantee for Oceania Resources Pte Ltd to ICICI Bank (US$ 70 Million)",
     "amount_cr": 662.55
    },
    {
-    "nature": "MSME Act dispute - High Court Chhattisgarh",
+    "nature": "MSME Act dispute - High Court, Chhattisgarh (FY 2023-24)",
     "amount_cr": 1.2234
    },
    {
-    "nature": "Custom duty demand - Principal Commissioner Custom House Vishakhapatnam",
+    "nature": "Custom duty demand - Principal Commissioner, Custom House Vishakhapatnam (FY 2015-16)",
     "amount_cr": 8.8732
    },
    {
-    "nature": "Custom duty penalty - Principal Commissioner Custom House Vishakhapatnam",
+    "nature": "Custom duty penalty - Principal Commissioner, Custom House Vishakhapatnam (FY 2015-16)",
     "amount_cr": 1.0
    },
    {
-    "nature": "GST disputes - Commissioner GST (multiple years)",
-    "amount_cr": 1.9318
+    "nature": "GST demand - Commissioner, GST (FY 2017-18)",
+    "amount_cr": 1.6538
    },
    {
-    "nature": "GST disputes - Appellate Tribunal Bhubaneswar (multiple years, including penalties)",
-    "amount_cr": 9.592
+    "nature": "GST demand - Commissioner, GST (FY 2018-19)",
+    "amount_cr": 0.278
    },
    {
-    "nature": "Service Tax/CGST disputes - CESTAT (2012-13 to 2016-17, including penalties)",
-    "amount_cr": 16.3258
+    "nature": "GST demand - Appellate Tribunal, GST & Central Excise, Bhubaneswar (FY 2017-18)",
+    "amount_cr": 2.5239
    },
    {
-    "nature": "GST demand - Commissioner GST Chhattisgarh 2021-22",
+    "nature": "GST penalty - Appellate Tribunal, GST & Central Excise, Bhubaneswar (FY 2017-18)",
+    "amount_cr": 2.5239
+   },
+   {
+    "nature": "GST demand - Appellate Tribunal, GST & Central Excise, Bhubaneswar (FY 2018-19)",
+    "amount_cr": 2.2721
+   },
+   {
+    "nature": "GST penalty - Appellate Tribunal, GST & Central Excise, Bhubaneswar (FY 2018-19)",
+    "amount_cr": 2.2721
+   },
+   {
+    "nature": "Service Tax demand - CESTAT (FY 2012-13 to 2016-17)",
+    "amount_cr": 8.1629
+   },
+   {
+    "nature": "Service Tax penalty - CESTAT (FY 2012-13 to 2016-17)",
+    "amount_cr": 8.1629
+   },
+   {
+    "nature": "GST demand - Commissioner, GST Chhattisgarh (FY 2021-22)",
     "amount_cr": 0.181
-   },
-   {
-    "nature": "Material contingent liabilities including outstanding guarantees, counter guarantees and omnibus counter guarantees to various banks and claims against the company under dispute",
-    "amount_cr": null
    },
    {
     "nature": "Material uncertain tax positions including matters under dispute",

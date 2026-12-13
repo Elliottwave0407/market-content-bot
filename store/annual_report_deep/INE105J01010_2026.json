@@ -6,8 +6,8 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 737132,
  "chunks": 19,
- "chunks_ok": 18,
- "reread": 0,
+ "chunks_ok": 19,
+ "reread": 1,
  "facts": {
   "business": {
    "description": "RPG Life Sciences is an integrated pharmaceutical company operating in Domestic and International markets in Branded Formulations, Global Generics, and Synthetic APIs. It is a research-based pharmaceutical company producing a wide range of quality and affordable medicines.",
@@ -55,22 +55,7 @@
     {
      "name": "Formulations",
      "share_of_revenue_pct": null,
-     "note": "Formulation plant at Ankleshwar"
-    },
-    {
-     "name": "Formulation drugs",
-     "share_of_revenue_pct": null,
-     "note": "Intangible assets under development include formulation drugs."
-    },
-    {
-     "name": "Active Pharma Ingredients (API)",
-     "share_of_revenue_pct": null,
-     "note": "Subsidiary RPG Active Pharma Limited is engaged in manufacturing and marketing of Active Pharma Ingredients."
-    },
-    {
-     "name": "Product development services",
-     "share_of_revenue_pct": null,
-     "note": "Revenue from product development services was Rs 21 lakhs in FY2026 and Rs 56 lakhs in FY2025."
+     "note": "Manufactured at Ankleshwar plant"
     },
     {
      "name": "Formulations (Finished Dosage Forms)",
@@ -83,23 +68,34 @@
      "note": ""
     },
     {
+     "name": "Formulation drugs",
+     "share_of_revenue_pct": null,
+     "note": "Intangible assets under development for formulation drugs amounting to Rs 327 lakhs as at 31 March 2026"
+    },
+    {
+     "name": "Active Pharma Ingredients (API)",
+     "share_of_revenue_pct": null,
+     "note": "Subsidiary RPG Active Pharma Limited is engaged in manufacturing and marketing of Active Pharma Ingredients."
+    },
+    {
+     "name": "Product development services",
+     "share_of_revenue_pct": null,
+     "note": "Revenue from product development services was Rs 21 lakhs in FY2026 and Rs 56 lakhs in FY2025."
+    },
+    {
      "name": "Pharmaceuticals",
      "share_of_revenue_pct": null,
      "note": "The Group deals in various products and operates in various markets."
-    },
-    {
-     "name": "API (Active Pharmaceutical Ingredients)",
-     "share_of_revenue_pct": null,
-     "note": "Manufacturing block at Thane API plant mentioned; API Redesigning Project under capital work-in-progress."
     }
    ],
    "customers": [
-    "Doctors and patients in India and Nepal (Domestic Formulations)",
-    "Leading global generic players and Big Pharma (API)",
-    "Regulated and Emerging Markets (International Formulations)",
+    "Leading global generic players",
+    "Big Pharma",
+    "Doctors (over 1,00,000 including 36,000+ specialists via RPGServ platform)",
+    "Patients",
     "Healthcare Professionals",
     "Domestic market (India)",
-    "International markets (UK, Australia, Canada, EU, Middle East, Asia, Latin America, Africa)",
+    "International markets (UK, Australia, Canada, Myanmar, Germany, Colombia, Philippines, Vietnam, Mauritius, Chile, South Africa, Kenya, Mexico, UAE, Bolivia, Guatemala, Croatia, Dominican Republic, Trinidad and Tobago)",
     "Pharmaceutical distributors and wholesalers (Domestic Formulations)",
     "Pharmaceutical companies in global markets and India (International Formulations and API)",
     "Patients (end customers)",
@@ -108,8 +104,7 @@
     "Employees",
     "Regulators",
     "Suppliers/Vendors/Third party manufacturers",
-    "Community",
-    "Targeted customers for formulation drug projects"
+    "Community"
    ],
    "geographies": [
     {
@@ -165,6 +160,10 @@
      "share_pct": null
     },
     {
+     "name": "India (International Formulations)",
+     "share_pct": null
+    },
+    {
      "name": "Colombia",
      "share_pct": null
     },
@@ -185,14 +184,6 @@
      "share_pct": null
     },
     {
-     "name": "Egypt",
-     "share_pct": null
-    },
-    {
-     "name": "Sudan",
-     "share_pct": null
-    },
-    {
      "name": "Vietnam",
      "share_pct": null
     },
@@ -202,6 +193,14 @@
     },
     {
      "name": "Sri Lanka",
+     "share_pct": null
+    },
+    {
+     "name": "Egypt",
+     "share_pct": null
+    },
+    {
+     "name": "Sudan",
      "share_pct": null
     },
     {
@@ -217,7 +216,7 @@
      "share_pct": null
     },
     {
-     "name": "International (UK, Australia, Canada, EU, Middle East, Asia, Latin America, Africa)",
+     "name": "International (UK, Australia, Canada, Myanmar, Germany, Colombia, Philippines, Vietnam, Mauritius, Chile, South Africa, Kenya, Mexico, UAE, Bolivia, Guatemala, Croatia, Dominican Republic, Trinidad and Tobago)",
      "share_pct": null
     },
     {
@@ -229,10 +228,6 @@
      "share_pct": 30.7
     },
     {
-     "name": "Export markets",
-     "share_pct": null
-    },
-    {
      "name": "Outside India",
      "share_pct": null
     }
@@ -240,15 +235,15 @@
    "plants": [
     {
      "location": "Ankleshwar, Gujarat",
-     "capacity": "Formulations Plant - Oral Dosage forms including tablets, liquids, and powder; equipped for very low humidity processing; caters to Domestic and Emerging markets; WHO GMP from FDCA Gujarat"
+     "capacity": "Formulations Plant: Oral Dosage forms including tablets, liquids, and powder; equipped to handle products requiring very low humidity; caters to Domestic and Emerging markets; WHO GMP from FDCA Gujarat; Health Canada Drug Establishment License; Kenya Pharmacy & Poisons Board; Ethiopia FMHCACA; Nigeria NAFDAC; Sudan Federal Ministry of Health"
     },
     {
      "location": "Navi Mumbai, Maharashtra",
-     "capacity": "API Unit - Multipurpose plant with three distinct units (MF2 dedicated immunosuppressant, MF3 and MF4 multipurpose for regulated markets); WHO GMP from FDCA Maharashtra; TGA Australia, PMDA Japan, EU GMP (Hamburg Health Authority) approvals"
+     "capacity": "API Unit: Multipurpose plant with dedicated product lines; three distinct units (MF2 dedicated immunosuppressant unit, MF3 and MF4 multipurpose facilities for regulated markets); WHO GMP from FDCA Maharashtra; TGA Australia GMP; Japan PMDA GMP; EU GMP from Hamburg Health Authority"
     },
     {
      "location": "Ankleshwar, Plant (F1)",
-     "capacity": "WHO GMP (India), Nigeria, Philippines FDA"
+     "capacity": "WHO GMP (India), Nigeria, Philippines FDA, MHRA UK GMP clearance, Kenya Health Authority certification"
     },
     {
      "location": "Ankleshwar, Plant (F2)",
@@ -267,11 +262,11 @@
      "capacity": "WHO GMP (India), EU GMP (Hamburg Health Authority, Germany), TGA Australia GMP clearance, Thai FDA GMP clearance, Health Canada Drug Establishment License, Kenya, Ethiopia, Nigeria, Sudan Health Authority certifications"
     },
     {
-     "location": "Navi Mumbai (API facility)",
+     "location": "Navi Mumbai (API Plant)",
      "capacity": "WHO GMP (India), TGA Australia, PMDA Japan GMP certifications"
     },
     {
-     "location": "Gen 25/25A, M.I.D.C Land, Thane-Belapur Road, Navi Mumbai 400703, Maharashtra",
+     "location": "Gen 25/25A, M.I.D.C Land, Thane-Belapur Road, Navi Mumbai 400703 Maharashtra",
      "capacity": ""
     },
     {
@@ -333,19 +328,20 @@
     "Pain Management",
     "Diabetology",
     "Orthopaedics",
+    "Immunosuppressant therapy",
     "Cardiovascular-metabolic",
     "Dermatology",
     "Orthopedic",
     "Critical Care",
     "Pharmaceuticals",
-    "Healthcare",
-    "Pharmaceutical"
+    "Healthcare"
    ],
    "brands_or_certifications": [
     "Azoran",
     "Darba",
     "Arpimune",
-    "ME Adlumab",
+    "ME",
+    "Adlumab",
     "Mofetyl",
     "TPT",
     "Aldactone",
@@ -400,30 +396,46 @@
     "Solifirst",
     "Lomofen + Lomofen LB",
     "Abitate",
+    "Siloxogene",
+    "MPS",
+    "Dipsope",
+    "Diasafe",
+    "Losatec",
+    "Serformin",
+    "Azathioprine",
+    "Mycophenolate Mofetil",
+    "Quinfamide",
+    "Nicorandil",
+    "Haloperidol",
+    "Risperidone",
+    "Propantheline Bromide",
+    "Pantoprazole",
+    "Diphenoxylate",
+    "Lamotrigine",
+    "Sertraline",
+    "Sodium Valproate",
     "WHO GMP",
-    "TGA Australia",
-    "Health Canada",
-    "PMDA Japan",
+    "Health Canada Drug Establishment License",
+    "TGA Australia GMP",
+    "PMDA Japan GMP",
     "EU GMP (Hamburg Health Authority)",
-    "ISO certifications implied",
     "EU GMP",
+    "TGA Australia",
+    "PMDA Japan",
     "MHRA UK",
-    "Thai FDA",
+    "Health Canada",
     "Kenya Health Authority",
-    "Nigeria Health Authority",
-    "Ethiopia Health Authority",
-    "Sudan Health Authority",
+    "Thai FDA",
+    "Nigeria FDA",
+    "Philippines FDA",
     "WHO GMP (India)",
     "EU GMP (Hamburg Health Authority, Germany)",
-    "TGA Australia GMP",
     "Thai FDA GMP",
-    "Health Canada Drug Establishment License",
-    "PMDA Japan GMP",
-    "Nigeria, Philippines FDA GMP",
-    "Kenya, Ethiopia, Sudan Health Authority certifications",
-    "ISO certifications implied by compliance references",
-    "POSH Policy compliance",
-    "Human Rights Policy"
+    "Ethiopia Health Authority",
+    "Nigeria Health Authority",
+    "Sudan Health Authority",
+    "Philippines FDA GMP",
+    "Nigeria FDA GMP"
    ],
    "raw_materials": [
     "Key Starting Materials (KSMs)/Drug Intermediates",
@@ -433,20 +445,12 @@
   },
   "outlook": [
    {
-    "statement": "The global macro environment was highly dynamic amidst geopolitical conflicts, changing trade relations and an increasingly complex regulatory landscape. The Indian pharmaceuticals market remained resilient and expanded by 8.6% over the last year. The outlook for the market continues to remain encouraging. Rising healthcare awareness, expanding access to quality treatment, continuous innovation, improving healthcare infrastructure and a growing focus on chronic disease management provide a sturdy foundation for long-term industry growth.",
+    "statement": "The outlook for the Domestic Formulations segment is positive with a strong new product pipeline and revamped go-to-market strategy. The API segment outlook is promising with global opportunities. The International Formulations business faced headwinds during the year but strategy remains focused on New Customers, New Markets and New Products with continued expansion across Canada, Southeast Asia and Africa/Latam/Middle East.",
     "period": "FY27 and beyond"
    },
    {
-    "statement": "RPG Life Sciences is poised to enter its next phase of growth with greater confidence. While the focus on product portfolio will continue, it will be complemented by deepening market presence, expanding partnerships and pursuing value-accretive growth opportunities, both organic and inorganic.",
-    "period": "FY27 and beyond"
-   },
-   {
-    "statement": "The International Formulations business faced headwinds during the year. However, with a strong new product pipeline and a revamped go-to-market strategy, the outlook for the segment is positive. We are also making meaningful investments in API where the global opportunity looks promising.",
-    "period": "FY27 and beyond"
-   },
-   {
-    "statement": "Our strategic priorities remain clearly-defined across strengthening our acute and chronic specialty portfolio, scaling flagship brands, expanding our API business, deepening international presence, accelerating digital initiatives and building organisational capabilities.",
-    "period": "FY27 and beyond"
+    "statement": "The Indian pharmaceuticals market outlook remains encouraging with rising healthcare awareness, expanding access to quality treatment, continuous innovation, improving healthcare infrastructure and growing focus on chronic disease management providing a sturdy foundation for long-term industry growth.",
+    "period": "Long-term"
    },
    {
     "statement": "The Company will continue its emphasis on product portfolio rejuvenation by building chronic and specialty portfolios. The Company will also continue its strategy of building brand assets through life cycle management by introducing line extensions, deepening customer coverage in targeted therapies, skill building of field force and control of sales hygiene parameters.",
@@ -457,7 +461,7 @@
     "period": "Ongoing"
    },
    {
-    "statement": "The International Formulations business is focused on increasing the penetration of existing and new products in multiple countries within EU as well as expanding its product offerings in UK, Australia, Canada, Myanmar and other emerging markets. The Company is also actively scouting for opportunities for geographic expansion through strategic partnerships in various international markets like EU, Canada, Latin America, Sri Lanka, Vietnam, Philippines, Thailand and increasing the penetration of the current product assets.",
+    "statement": "The International Formulations business is focused on increasing the penetration of existing and new products in multiple countries within EU as well as expanding its product offerings in UK, Australia, Canada, Myanmar and other emerging markets. The Company is also actively scouting for opportunities for geographic expansion through strategic partnerships in various international markets like EU, Canada, Latin America, Sri Lanka, Vietnam, Philippines, Thailand.",
     "period": "Ongoing"
    },
    {
@@ -466,19 +470,11 @@
    },
    {
     "statement": "Statements in the Management Discussion and Analysis report describing the Company's objectives, projections, estimates, expectations may be forward-looking statements. Actual results could differ materially from those expressed or implied. Important factors that could influence the Company's operations include economic developments within the country, demand and supply conditions in the industry, input prices, changes in Government regulations and tax laws.",
-    "period": ""
+    "period": "FY2026-27"
    },
    {
-    "statement": "Zero Liquid Discharge mechanism is implemented at API Plant in Navi Mumbai and proposed to be implemented in Formulation Plant, Ankleshwar in FY 26-27.",
+    "statement": "Zero Liquid Discharge mechanism is implemented at our API Plant in Navi Mumbai and proposed to be implemented in Formulation Plant, Ankleshwar in the FY 26-27.",
     "period": "FY 26-27"
-   },
-   {
-    "statement": "The Company integrates waste management practices with a comprehensive approach towards waste minimization, segregation, and safe disposal.",
-    "period": "Ongoing"
-   },
-   {
-    "statement": "The Company constantly monitors climate-related risks, including physical risks and transition risks, when measuring the recoverable amount. While the value-in-use may be impacted in several different ways by transition risk, such as climate-related legislation, climate-related regulations and changes in demand for the Company's products, however the Company does not believe its operations are currently significantly exposed to physical risk and transition risk.",
-    "period": "Ongoing"
    }
   ],
   "capex_plans": [
@@ -493,14 +489,14 @@
     "timeline": "Ongoing"
    },
    {
-    "item": "Digital infrastructure across frontend, backend and support functions",
+    "item": "Digitalisation 4-year roadmap implementation",
     "amount_cr": null,
-    "timeline": "4-year roadmap defined, being diligently pursued"
+    "timeline": "4-year roadmap"
    },
    {
     "item": "Modernization and expansion of both formulations and API plants",
     "amount_cr": null,
-    "timeline": "Ongoing with objective of export business enhancement"
+    "timeline": "Objective of export business enhancement"
    },
    {
     "item": "Energy conservation equipment across all locations",
@@ -513,19 +509,19 @@
     "timeline": "Completed"
    },
    {
-    "item": "Zero Liquid Discharge implementation at Formulation Plant, Ankleshwar",
-    "amount_cr": null,
-    "timeline": "FY 26-27"
-   },
-   {
     "item": "API Redesigning Project",
     "amount_cr": null,
-    "timeline": "To be completed in Less than 1 year (as at 31 March 2026)"
+    "timeline": "To be completed in less than 1 year as at 31 March 2026"
+   },
+   {
+    "item": "Formulation drugs development",
+    "amount_cr": 3.27,
+    "timeline": "Scheduled to be completed: Rs 248 lakhs in less than 1 year, Rs 79 lakhs in 1-2 years as at 31 March 2026"
    },
    {
     "item": "Term loan for capital expenditure and other expenditure relating to the facility",
-    "amount_cr": 20,
-    "timeline": "Loan availed during FY2026, repayable over 12 equated quarterly instalments"
+    "amount_cr": 30,
+    "timeline": "Loan sanctioned for Rs 3,000 lakhs; Rs 2,000 lakhs availed during FY2026; repayable over 12 equated quarterly instalments at 7.85% p.a."
    },
    {
     "item": "Estimated amount of contracts remaining to be executed on capital account and not provided for",
@@ -533,62 +529,77 @@
     "timeline": "Not specified"
    },
    {
-    "item": "Capital expenditure for API factory facility",
-    "amount_cr": 30.0,
-    "timeline": "Loan sanctioned for capital expenditure and other expenditure relating to the facility incurred/to be incurred"
+    "item": "Capital expenditure and other expenditure relating to the facility",
+    "amount_cr": 20,
+    "timeline": "During the year ended 31 March 2026"
    }
   ],
   "risks": [
    "Geopolitical conflicts",
    "Changing trade relations",
-   "Complex regulatory landscape",
-   "Headwinds in International Formulations business",
+   "Increasingly complex regulatory landscape",
    "Fire incident at MF-4 Unit (resolved)",
+   "Headwinds in International Formulations business",
    "Intense price pressure in global regulated markets",
    "Emergence of new local players affecting branded generic prices",
    "Delay in approval of manufacturing facilities by regulated authorities",
    "Increased regulatory intervention in price fixation for domestic formulations",
-   "Key brands under NLEM (National List of Essential Medicines) - increasing list and more FDCs coming under scrutiny",
+   "Key brands under NLEM (National List of Essential Medicines) - list increasing",
+   "More Fixed Dose Combinations (FDC) coming under scrutiny",
    "Regulatory environment across the globe becoming more stringent",
+   "Entry into new geographies more challenging",
    "Low to negative volume growth",
    "Reports of counterfeit drugs",
    "Rising low cost generics",
+   "Economic developments within the country",
+   "Demand and supply conditions in the industry",
+   "Input prices",
+   "Changes in Government regulations and tax laws",
    "Foreign exchange risk",
-   "Commodity price risk",
    "Managing waste",
-   "Water Management",
-   "Energy efficiency and carbon emissions",
-   "Climate Change",
+   "Water management",
+   "Energy management",
+   "Climate change and environmental risk",
    "Emergency preparedness and response",
    "Revenue recognition risk due to timing of transfer of control and pressure to achieve year-end performance targets",
    "Environmental compliance risks",
    "Human rights compliance risks",
    "Cyber security and data privacy risks",
-   "Supply chain sustainability risks",
-   "Climate-related risks might not currently have a significant impact but the Company will continue to monitor relevant changes and developments, such as any new climate-related legislation.",
-   "Interest rate risk: A fall in the discount rate linked to Government Security Rate will increase the present value of the liability requiring higher provision.",
-   "Concentration risk: Plan assets are invested with a single insurance company; a default would wipe out all assets.",
-   "Salary risk: Increase in salary of members more than assumed level will increase the plan's liability.",
-   "Mortality risk: Increase in life expectancy of plan participants will increase the plan's liability.",
-   "Asset liability matching risk: The plan faces ALM risk as to matching cash flow.",
-   "Investment risk: If return on plan asset is below the discount rate, it will create a plan deficit.",
-   "Longevity risk: Present value of defined benefit plan liability calculated by reference to best estimate of mortality of plan participants.",
-   "Climate-related risks: Physical risks and transition risks including climate-related legislation, regulations and changes in demand for products.",
+   "Climate-related risks might not currently have a significant impact but the Company will continue to monitor relevant changes and developments",
+   "Potential litigations and other claims against the Company which have a low probability of crystallising or are very difficult to quantify reliably",
+   "Fire incident at Thane API plant in previous year causing impairment loss",
+   "Interest rate risk: A fall in discount rate linked to Government Security Rate will increase present value of gratuity liability.",
+   "Concentration risk: All gratuity plan assets invested with insurance company; default would wipe out assets.",
+   "Salary risk: Increase in member salaries above assumed level increases plan liability.",
+   "Asset liability matching risk: Plan faces ALM risk regarding matching cash flows.",
+   "Investment risk: Return on plan assets below discount rate creates plan deficit.",
+   "Climate-related risks: Company monitors physical and transition risks but does not believe operations are currently significantly exposed.",
+   "Impairment risk: Impairment recognised for few products in IAUD where Company did not expect to generate sufficient future economic benefits.",
    "Credit risk",
    "Liquidity risk",
    "Market risk",
    "Currency risk",
    "Interest rate risk",
-   "Fire incident at API plant in Navi Mumbai",
-   "Impact of New Labour Codes on employee benefits",
-   "Write-off of intangible asset under development",
+   "Fire incident at API plant in Navi Mumbai causing business interruption",
+   "Impact of new Labour Codes on employee benefit expenses",
+   "Write-off of intangible asset under development due to no expected future economic benefits",
    "Because of the inherent limitations of internal financial controls with reference to consolidated Ind AS financial statements, including the possibility of collusion or improper management override of controls, material misstatements due to error or fraud may occur and not be detected.",
    "Projections of any evaluation of the internal financial controls with reference to consolidated Ind AS financial statements to future periods are subject to the risk that the internal financial control may become inadequate because of changes in conditions, or that the degree of compliance with the policies or procedures may deteriorate.",
-   "Climate-related risks including physical risks and transition risks such as climate-related legislation, regulations and changes in demand for the Group's products.",
+   "Credit risk on financial assets",
+   "Impairment of trade receivables",
+   "Foreign currency risk",
+   "Inventory obsolescence and slow-moving inventory",
+   "Sales returns and expiries",
+   "Contingent liabilities",
+   "Borrowing cost fluctuations",
+   "Lease obligations",
+   "Employee benefit obligations",
+   "Provisions for non-moving, slow-moving or obsolete inventories",
+   "Climate-related risks, including physical risks and transition risks, are monitored but not currently believed to significantly impact operations.",
    "Impairment risk for intangible assets under development where the Group did not expect to generate sufficient future economic benefits after considering additional expenditure to commercialise products.",
-   "Compliance with covenants related to borrowings; potential difficulty in complying with covenants based on entity's circumstances at end of reporting period.",
-   "Credit risk from trade receivables",
-   "Concentration risk (all plan assets invested with insurance company)",
+   "Credit risk on trade receivables reviewed at each reporting period to determine incurred and expected credit losses.",
+   "Compliance with covenants related to borrowings; facts and circumstances indicating difficulty in complying with covenants are disclosed.",
+   "Concentration risk",
    "Salary risk",
    "Mortality risk",
    "Asset liability matching risk",
@@ -597,68 +608,77 @@
    "Market risk primarily related to foreign exchange rate risk",
    "Currency risk from operating activities in foreign currency",
    "Interest rate risk on floating interest bearing borrowings",
+   "Fire incident at API plant in Navi Mumbai",
    "Impact of New Labour Codes on employee benefit provisions"
   ],
   "auditor": {
    "name": "SRBC & Co. LLP, Chartered Accountants (Firm Registration No. 324982E/E300003)",
    "opinion": "There is no qualification, disclaimer, reservation or adverse remark made by the Statutory Auditors in Auditor's Report.",
-   "key_audit_matters": [
-    "Compliance with Companies Act, 2013 and rules",
-    "SEBI Regulations (LODR, SAST, Insider Trading, etc.)",
-    "Secretarial Standards (ICSI)",
-    "Industry-specific laws (Drugs & Cosmetics Act, Environment Protection Act, Narcotic Drugs Act, etc.)",
-    "Revenue Recognition - risk of overstatement due to timing of transfer of control and pressure to achieve year-end performance targets",
-    "Revenue recognition - risk of overstatement due to timing of transfer of control and pressure to achieve year-end performance targets",
-    "Impairment of Trade Receivables: The Group uses expected credit loss (ECL) model (under simplified approach) wherein the Group uses a provision matrix to determine impairment loss allowance on portfolio of its trade receivables. The provision matrix is based on its historically observed default rates over the expected life of the trade receivables and is adjusted for forward-looking estimates. At every reporting date, the historical observed default rates are updated and changes in the forward-looking estimates are analysed."
-   ],
    "qualifications_or_emphasis": [
-    "Secretarial Audit report is neither an assurance as to the future viability of the Company nor of the efficacy or effectiveness with which the management has conducted the affairs of the Company.",
     "Subject to the disclosures made by the management in the Corporate Governance Report and to the stock exchanges and considering the relaxations granted by the Ministry of Corporate Affairs and Securities and Exchange Board of India.",
     "Modification relating to maintenance of accounts and other matters connected therewith as stated in paragraph (b) on reporting under Section 143(b) and paragraph (i)(vi) on reporting under Rule 11(g)",
+    "Proper books of account as required by law have been kept by the Company so far as it appears from our examination of those books except for the matters stated in the paragraph (i) (vi) below on reporting under Rule 11(g).",
+    "The Company has not defaulted in repayment of loans or other borrowings or in the payment of interest thereon to any lender.",
+    "The Company has not been declared wilful defaulter by any bank or financial institution or government or any government authority.",
+    "Term loans were applied for the purpose for which the loans were obtained.",
+    "On an overall examination of the financial statements of the Company, no funds raised on short-term basis have been used for long-term purposes by the Company.",
+    "On an overall examination of the financial statements of the Company, the Company has not taken any funds from any entity or person on account of or to meet the obligations of its subsidiary company.",
+    "The Company has not raised loans during the year on the pledge of securities held in its subsidiary company.",
+    "No fraud by the Company and no fraud on the Company has been noticed or reported during the year.",
+    "During the year, no report under sub-section (12) of Section 143 of the Companies Act, 2013 has been filed by cost auditor or by secretarial auditor or by us in Form ADT \u2013 4 as prescribed under Rule 13 of Companies (Audit and Auditors) Rules, 2014 with the Central Government.",
+    "As represented to us by the management, there are no whistle blower complaints received by the Company during the year.",
+    "The Company has not incurred cash losses in the current and immediately preceding financial year.",
+    "There has been no resignation of the statutory auditors during the year.",
+    "On the basis of the financial ratios disclosed in Note 34 to the financial statements, ageing and expected dates of realization of financial assets and payment of financial liabilities, other information accompanying the financial statements, our knowledge of the Board of Directors and management plans and based on our examination of the evidence supporting the assumptions, nothing has come to our attention, which causes us to believe that any material uncertainty exists as on the date of the audit report that Company is not capable of meeting its liabilities existing at the date of balance sheet as when they fall due within a period of one year from the balance sheet date.",
+    "In respect of other than ongoing projects, there are no unspent amounts that are required to be transferred to a fund specified in section VII of the Companies Act (the Act), in compliance with the second proviso to sub-section 5 of section 135 of the Act.",
+    "There are no unspent amount in respect of ongoing projects, that are required to be transferred to a special accounts in compliance of provision of sub- section (6) of section 135 of Companies Act.",
     "Audit trail feature not enabled at database level for accounting software",
     "No qualifications or adverse remarks in CARO reports",
     "Inherent Limitations of Internal Financial Controls With Reference to Consolidated Ind AS Financial Statements"
+   ],
+   "key_audit_matters": [
+    "Revenue Recognition - risk of overstatement due to timing of transfer of control and pressure to achieve year-end performance targets",
+    "Revenue recognition - risk of overstatement due to timing of transfer of control and pressure to achieve year-end performance targets"
    ]
   },
   "governance": {
    "director_changes": [
-    "Ms. Vasundhara Patni (DIN:05015021) appointed as Non Executive Non Independent Director with effect from April 28, 2025",
-    "Mr. Yugal Sikri (DIN:07576560) appointed as Non Executive Non Independent Director with effect from April 28, 2025",
-    "Mr. Yugal Sikri ceased to be Managing Director upon completion of his term on April 30, 2025, and continues on the Board as Non-Executive Non-Independent Director w.e.f. May 1, 2025",
-    "Mr. Ashok Nair (DIN:07906710) appointed as Managing Director for a term of 3 years from May 1, 2025 to April 30, 2028",
-    "Dr. Pratit Samdani (DIN:10139232) appointed as Additional and Independent Director for a term of 5 consecutive years with effect from April 29, 2026 to April 28, 2031, subject to approval of members at the ensuing AGM",
-    "Mr. Harsh V Goenka (DIN: 00026726) and Mr. Manoj Maheshwari (DIN:00012341) Non-Executive Directors retire by rotation and being eligible offer themselves for re-appointment at the ensuing Annual General Meeting",
-    "Mr. Yugal Sikri ceased to be Managing Director w.e.f. April 30, 2025",
+    "Ms. Vasundhara Patni appointed as Non-Executive Non-Independent Director w.e.f. April 28, 2025",
+    "Mr. Yugal Sikri appointed as Non-Executive Non-Independent Director w.e.f. May 1, 2025 (ceased as Managing Director on April 30, 2025)",
+    "Mr. Ashok Nair appointed as Managing Director for 3 years from May 1, 2025 to April 30, 2028",
+    "Dr. Pratit Samdani appointed as Additional and Independent Director for 5 years from April 29, 2026 to April 28, 2031 (subject to AGM approval)",
+    "Mr. Harsh V Goenka and Mr. Manoj Maheshwari retire by rotation and offer themselves for re-appointment",
+    "Mr. Vishal Shah resigned as CFO w.e.f. close of business hours on October 23, 2025",
+    "Mr. Amol Lone appointed as CFO w.e.f. December 15, 2025",
+    "Mr. Yugal Sikri ceased to be member of the Committee upon completion of his term as the Managing Director w.e.f. April 30, 2025.",
+    "Mr. Ashok Nair was appointed as a member of the committee w.e.f May 1, 2025.",
     "Mr. Ashok Nair appointed as Managing Director w.e.f. May 1, 2025",
-    "Ms. Vasundhara Patni was appointed as Non-Executive Non-Independent Director of the Company w.e.f. April 28, 2025.",
-    "Mr. Ashok Nair was appointed as the Managing Director of the Company w.e.f. May 1, 2025.",
-    "Mr. Yugal Sikri ceased to be a Managing Director of the Company upon completion of his term on April 30, 2025 and continued on the Board as Non-Executive Non-Independent Director of the Company w.e.f. May 1, 2025.",
+    "Mr. Yugal Sikri ceased to be Managing Director upon completion of term on April 30, 2025 and continued as Non-Executive Non-Independent Director w.e.f. May 1, 2025",
     "Ms. Vasundhara Patni appointed 28/04/2025",
     "Mr. Ashok Nair appointed 01/05/2025",
-    "Mr. Yugar Sikri ceased to be Managing Director w.e.f. April 30, 2025",
-    "Mr. Vishal Shah resigned as CFO w.e.f. October 23, 2025",
-    "Mr. Amol Lone appointed as CFO w.e.f. December 15, 2026",
+    "Mr. Vishal Shah resigned w.e.f. October 23, 2025 and Mr. Amol Lone appointed as Chief Financial Officer w.e.f. December 15, 2026",
+    "Mr. Yugar Sikri ceased to be Managing Director w.e.f. April 30, 2025, and Mr. Ashok Nair appointed as Managing Director w.e.f. May 1, 2025",
     "Yugal Sikri - Managing Director (ceases to be Managing director w.e.f April 30, 2025)",
     "Ashok Nair - Managing Director (appointed as Managing director w.e.f May 1, 2025)",
     "Vishal Shah- Chief Financial Officer (ceases to be CFO w.e.f October 23, 2025)",
     "Amol Lone- Chief Financial Officer (appointed as CFO w.e.f December 15, 2025)",
-    "Mahesh S. Gupta# - Ceased to be directors of the Company upon completion of their second consecutive term as Independence Directors w.e.f 24 September 2024",
-    "Lalit S. Kanodia# - Ceased to be directors of the Company upon completion of their second consecutive term as Independence Directors w.e.f 24 September 2024",
-    "Narendra Ambwani# - Ceased to be directors of the Company upon completion of their second consecutive term as Independence Directors w.e.f 24 September 2024",
+    "Mahesh S. Gupta# - Ceased to be director upon completion of second consecutive term as Independence Director w.e.f 24 September 2024",
+    "Lalit S. Kanodia# - Ceased to be director upon completion of second consecutive term as Independence Director w.e.f 24 September 2024",
+    "Narendra Ambwani# - Ceased to be director upon completion of second consecutive term as Independence Director w.e.f 24 September 2024",
     "Yugal Sikri (appointment w.e.f May 1, 2025)",
     "Vasundhara Patni (Appointed as additional director w.e.f April 28, 2025)",
     "Yugal Sikri ceases to be Managing Director w.e.f April 30, 2025",
     "Ashok Nair appointed as Managing Director w.e.f May 1, 2025",
     "Vishal Shah ceases to be CFO w.e.f October 23, 2025",
     "Amol Lone appointed as CFO w.e.f December 15, 2025",
-    "Vasundhara Patni appointed as Additional Director w.e.f April 28, 2025",
     "Yugal Sikri appointed as Director w.e.f May 1, 2025",
-    "Mahesh S. Gupta, Lalit S. Kanodia, Narendra Ambwani ceased as directors w.e.f 24 September 2024",
-    "Dr. Pratit Samdani appointed as Additional Director (Independent) w.e.f April 29, 2026",
+    "Vasundhara Patni appointed as Additional Director w.e.f April 28, 2025",
+    "Dr. Pratit Samdani appointed as Additional Director (Non-Executive, Independent) w.e.f April 29, 2026",
+    "Mahesh S. Gupta, Lalit S. Kanodia, Narendra Ambwani ceased as directors upon completion of second term w.e.f 24 September 2024",
     "Dr. Pratit Samdani (DIN: 10139232) appointed as Additional Director and Independent Director for a term of five consecutive years commencing from April 29, 2026 to April 28, 2031, subject to approval of Members by way of a Special Resolution.",
     "Mr. Harsh V. Goenka (DIN: 00026726) and Mr. Manoj Maheshwari (DIN: 00012341) are liable to retire by rotation and offer themselves for re-appointment."
    ],
-   "auditor_change": "M/s. Parikh Parekh & Associates, Practicing Company Secretaries, appointed as Secretarial Auditors for a term of five (5) consecutive years commencing from April 1, 2025 till March 31, 2030.",
+   "auditor_change": "M/s. Parikh Parekh & Associates appointed as Secretarial Auditors for 5 years from April 1, 2025 to March 31, 2030. M/s. SRBC & Co. LLP continue as Statutory Auditors (appointed 2022 for 5 years). M/s PricewaterhouseCoopers Services LLP reappointed as Internal Auditors.",
    "promoter_holding_pct": 72.95,
    "top_shareholders": [
     {
@@ -666,68 +686,12 @@
      "pct": 72.95
     },
     {
-     "name": "General Public",
-     "pct": 15.44
-    },
-    {
      "name": "Alternate Invst Funds",
      "pct": 5.17
     },
     {
-     "name": "Investor Education And Protection Fund",
-     "pct": 1.1
-    },
-    {
-     "name": "Other Bodies Corporate",
-     "pct": 3.04
-    },
-    {
-     "name": "Foreign Portfolio Investors",
-     "pct": 0.87
-    },
-    {
-     "name": "Hindu Undivided Family",
-     "pct": 0.72
-    },
-    {
-     "name": "Insurance Companies",
-     "pct": 0.21
-    },
-    {
-     "name": "Non Resident Indians",
-     "pct": 0.27
-    },
-    {
-     "name": "Mutual Funds",
-     "pct": 0.04
-    },
-    {
-     "name": "NBFCs registered with RBI",
-     "pct": 0.05
-    },
-    {
-     "name": "Limited Liability Partnership",
-     "pct": 0.08
-    },
-    {
-     "name": "Banks",
-     "pct": 0.01
-    },
-    {
-     "name": "Clearing Members",
-     "pct": 0.03
-    },
-    {
-     "name": "Foreign Company",
-     "pct": 0.02
-    },
-    {
-     "name": "Foreign Banks",
-     "pct": 0.0
-    },
-    {
-     "name": "Directors and their relatives",
-     "pct": 0.0
+     "name": "General Public",
+     "pct": 15.44
     },
     {
      "name": "Nucleus Life Trust",
@@ -768,7 +732,7 @@
     },
     {
      "name": "Mr. Amol Lone",
-     "role": "Chief Financial Officer (w.e.f. December 15, 2025)"
+     "role": "Chief Financial Officer"
     },
     {
      "name": "Mr. Rajesh Shirambekar",
@@ -796,71 +760,27 @@
     },
     {
      "name": "Mr. Ashok Nair",
-     "role": "Managing Director (w.e.f. May 1, 2025)"
+     "role": "Managing Director (DIN: 07906710)"
     },
     {
      "name": "Ms. Radhika Gupta",
-     "role": "Chairperson / Independent Director"
+     "role": "Chairperson / Independent Director (DIN: 02657595)"
     },
     {
      "name": "Ms. Zahabiya Khorakiwala",
-     "role": "Independent Director"
+     "role": "Member / Independent Director"
     },
     {
      "name": "Mr. Sachin Nandgaonkar",
-     "role": "Independent Director"
-    },
-    {
-     "name": "Mr. Harsh V. Goenka",
-     "role": "Non-Executive Chairman (Promoter)"
-    },
-    {
-     "name": "Ms. Vasundhara Patni",
-     "role": "Non-Executive Non-Independent Director"
-    },
-    {
-     "name": "Mr. Manoj Maheshwari",
-     "role": "Non-Executive & Independent Director"
-    },
-    {
-     "name": "Ms. Zahabiya Khorakiwala",
-     "role": "Non-Executive & Independent Director"
-    },
-    {
-     "name": "Mr. Bhaskar Iyer",
-     "role": "Non-Executive & Independent Director"
-    },
-    {
-     "name": "Mr. Sachin Nandgaonkar",
-     "role": "Non-Executive & Independent Director"
-    },
-    {
-     "name": "Mr. Rajat Bhargava",
-     "role": "Non-Executive & Independent Director"
-    },
-    {
-     "name": "Mr. Anil Matai",
-     "role": "Non-Executive & Independent Director"
-    },
-    {
-     "name": "Ms. Radhika Gupta",
-     "role": "Non-Executive & Independent Director"
-    },
-    {
-     "name": "Mr. Hiten Kotak",
-     "role": "Non-Executive & Independent Director"
+     "role": "Member / Independent Director"
     },
     {
      "name": "Mr. Yugal Sikri",
-     "role": "Non-Executive Non-Independent Director"
+     "role": "Former Managing Director (ceased w.e.f. April 30, 2025)"
     },
     {
      "name": "Mr. Deepak Shukla",
      "role": "Chief Executive- API Business"
-    },
-    {
-     "name": "Mr. Amol Lone",
-     "role": "Chief Financial Officer"
     },
     {
      "name": "Mr. Samir Rane",
@@ -871,16 +791,28 @@
      "role": "Head \u2013 Legal & Company Secretary"
     },
     {
+     "name": "Mr. Ashok Nair",
+     "role": "Managing Director (w.e.f. May 1, 2025)"
+    },
+    {
      "name": "Mr. Amol Lone",
      "role": "Chief Financial Officer (w.e.f. December 15, 2026)"
     },
     {
-     "name": "Mr. Yugar Sikri",
-     "role": "Former Managing Director (ceased w.e.f. April 30, 2025)"
+     "name": "Harsh V. Goenka",
+     "role": "Chairman"
     },
     {
-     "name": "Mr. Vishal Shah",
-     "role": "Former Chief Financial Officer (resigned w.e.f. October 23, 2025)"
+     "name": "Hiten Kotak",
+     "role": "Director"
+    },
+    {
+     "name": "Amol Lone",
+     "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Rajesh Shirambekar",
+     "role": "Company Secretary"
     },
     {
      "name": "H.V Goenka",
@@ -905,22 +837,6 @@
     {
      "name": "Rajesh Shirambekar",
      "role": "Head Legal and Company Secretary"
-    },
-    {
-     "name": "Harsh V. Goenka",
-     "role": "Chairman"
-    },
-    {
-     "name": "Hiten Kotak",
-     "role": "Director"
-    },
-    {
-     "name": "Amol Lone",
-     "role": "Chief Financial Officer"
-    },
-    {
-     "name": "Rajesh Shirambekar",
-     "role": "Company Secretary"
     },
     {
      "name": "Yugal Sikri",
@@ -964,93 +880,121 @@
   "other_notable": [
    "Revenue from Operations: \u20b9707.52 crores in FY26 (8.3% growth)",
    "EBITDA: \u20b9172.67 crores in FY26 (24.4% margin)",
-   "PAT: \u20b9111.64 crores in FY26 (15.8% margin)",
+   "PAT: \u20b9111.64 crores in FY26",
    "Net Worth: \u20b9605.37 crores in FY26",
    "Cash reserves: ~\u20b9275 crores",
    "Net Debt/Equity: -0.42x (negative net debt)",
-   "Domestic Formulations grew 13.7% (~1.6x IPM growth of 8.6%)",
-   "Nephrology grew 55.2%, Rheumatology 40.2%, Oncology 23.2%, Pain Management 19.8%",
-   "Naprosyn grew 15.6% progressing towards \u20b9100 crores brand",
-   "Sales force productivity improved to \u20b96.5 lakhs per representative per month (from \u20b95.7 lakhs)",
-   "Specialty productivity improved to \u20b916.7 lakhs",
-   "RPGServ platform supports engagement with over 1,00,000 doctors including 36,000+ specialists",
+   "ROCE: 28.5%, ROE: 21.1% in FY26",
+   "Domestic Formulations growth: 13.7% (1.6x IPM growth of 8.6%)",
+   "IPM ranking improved by 6 positions; emerged as 4th fastest-growing among Top 50 pharma companies in Q4 FY26",
+   "Specialty therapy growth: Nephrology 55.2%, Rheumatology 40.2%, Oncology 23.2%, Pain Management 19.8%",
+   "Flagship brand Naprosyn growth: 15.6% (progressing towards \u20b9100 crores brand)",
+   "Sales force productivity: \u20b96.5 lakhs per representative per month (up from \u20b95.7 lakhs); Specialty productivity: \u20b916.7 lakhs",
+   "RPGServ platform: 90,000+ doctors; supports 1,00,000+ doctors including 36,000+ specialists",
    "API plant fully operational post MF-4 Unit fire incident restoration and validation",
-   "Received EU GMP (Hamburg Health Authority), TGA Australia, PMDA Japan certifications",
-   "ICRA Long term rating reaffirmed at A+ (Stable), Short term rating reaffirmed at A1",
-   "Recognised as Leading Mid Corporates of India 2025 by Dun & Bradstreet",
-   "CSR initiatives: Education (Teacher Training, English Room, English Room on Wheels), Heritage (Koliwada revival, Heritage Walks), Community Development (Chefs of Koliwada, school infrastructure)",
+   "Regulatory approvals: EU GMP (Hamburg), TGA Australia, PMDA Japan for API facility",
    "Digital initiatives: RPGServ, RXR 3.0, 24x7 Support, ERICA HR chatbot, e-QMS, e-DMS, e-LMS, IRIS scanner",
-   "4-year digitalisation roadmap defined and being pursued",
-   "The Company has not accepted any fixed deposit from the public during the year under review.",
-   "The Company has no employee stock option scheme.",
-   "The Company maintains cost records as specified by the Central Government under Section 148 of the Companies Act, 2013.",
-   "Cost Audit for Pharmaceutical Activities for the year ended March 31, 2025 was filed with the Central Government on August 22, 2025.",
-   "The Company has complied with the provisions relating to the Maternity Benefit Act, 1961.",
-   "The Company has in place an Anti-Sexual Harassment Policy in line with the requirements of the Sexual Harassment of Women at the Workplace (Prevention, Prohibition and Redressal) Act, 2013. Internal Complaints Committee has been set up. No complaints received in FY 2025-26.",
-   "The Company conducts Safety audit and Environment audit regularly through competent authorities for its manufacturing facilities located at Navi Mumbai and Ankleshwar.",
-   "The Company has devised adequate system to ensure compliance with the applicable Secretarial Standards issued by the Institute of Company Secretaries of India.",
-   "Annual Return as on March 31, 2026 is available on Company's Website https://www.rpglifesciences.com/website/agm_and_postal_ballot.php",
-   "Dividend Distribution Policy is available on the website of the Company at https://www.rpglifesciences.com/website/download_document.php?case=FA_RPGLS&a=Dividend%20Distribution%20Policy.pdf&folder=policies",
-   "CSR Policy is available on the Company's website i.e. https://www.rpglifesciences.com/website/code_policies_forms.php under 'Investors' tab.",
-   "Policy on Related Party Transactions as approved by the Board is uploaded on the Company's website www.rpglifesciences.com.",
-   "Policy for determining material subsidiaries is available on the website of the Company at https://www.rpglifesciences.com/website/code_policies_forms.php",
-   "Whistle Blower Policy is uploaded on the Company's website www.rpglifesciences.com.",
-   "Familiarization program for Independent Directors details are uploaded on the website of the Company on the below mentioned link: https://www.rpglifesciences.com/website/code_policies_forms.php",
-   "Total income: \u20b9733.06 crores",
-   "EBITDA: \u20b9172.67 crores",
-   "Adjusted PAT: \u20b9111.27 crores",
-   "Domestic Formulations sales: \u20b9483.5 crores (13.8% growth)",
-   "International Formulations sales: \u20b9123.43 crores (-6.7% de-growth)",
-   "API sales: \u20b995.06 crores (5.3% growth)",
-   "R&D expenditure: \u20b9984 lakhs (1.39% of turnover)",
-   "Energy conservation measures saved \u20b9195.79 lakhs in production cost",
-   "Process technology modification for anti-psychotic API achieved 46% cost reduction, saving ~\u20b91.5 crores annually from FY27",
-   "CEP approval (Europe) received for one immunosuppressant API",
-   "Health Canada approval received for Naproxen 220 mg (ANDS)",
-   "Product approvals received in UAE, Bolivia, Guatemala",
-   "MHRA (UK) registration application filed for new product",
-   "New product registration submissions in Croatia, Dominican Republic, Trinidad and Tobago",
-   "CSR obligation: \u20b9243 lakhs, fully spent",
-   "SCSR Committee: Ms. Radhika Gupta (Chairperson), Ms. Zahabiya Khorakiwala, Mr. Sachin Nandgaonkar, Mr. Yugal Sikri (former MD), Mr. Ashok Nair (current MD)",
+   "CSR: Education (Teacher Training, English Room, English Room on Wheels - 750+ schools, ~2,40,000 students, 45,500+ teachers impacted), Heritage (Worli/Versova Koliwada, 20+ heritage walks, 150+ women trained in culinary/entrepreneurship), Community Development (2 classrooms at Zilla Parishad School Jalna, 220+ children benefited)",
+   "Awards: Leading Mid Corporates of India 2025 (Dun & Bradstreet), ICRA Long term rating A+ (Stable), Short term rating A1 reaffirmed",
+   "AGM scheduled for July 23, 2026 at 3:00 PM IST via VC/OAVM",
+   "Annual Report available at www.rpglifesciences.com",
+   "Total Income: Rs 733.06 crores (Standalone) and Rs 733.10 crores (Consolidated) for FY 2025-26",
+   "Profit before exceptional items and tax: Rs 150.30 crores",
+   "Profit for the year after tax: Rs 115.17 crores",
+   "Investment of Rs 34.77 crores in equity share capital of RPG Active Pharma Limited (Wholly Owned Subsidiary)",
+   "CSR contribution of Rs 243 lakhs to RPG Foundation",
+   "No fixed deposits accepted from public during the year",
+   "No employee stock option scheme",
+   "Cost Auditors: M/s. Kirit Mehta & Co. (Registration No. 000353)",
+   "Internal Auditors: M/s PricewaterhouseCoopers Services LLP",
+   "Secretarial Auditors: M/s. Parikh Parekh & Associates",
+   "Bankers: Union Bank of India, State Bank of India, IDBI Bank, MUFG",
+   "Registrar and Transfer Agent: Intime India Private Limited",
+   "Registered Office: RPG House, 463, Dr. Annie Besant Road, Worli, Mumbai \u2013 400 030",
+   "CIN: L24232MH2007PLC169354",
+   "Website: www.rpglifesciences.com",
+   "Indian Pharmaceutical Market (IPM) valued at Rs 2,45,943 crores with 8.6% YoY value growth (IQVIA MAT March 2026)",
+   "Government initiatives: 100% FDI in health/medical services, PLI schemes, National Health Policy 2017, Biopharma SHAKTI (Rs 10,000 crores over 5 years), customs duty exemptions on 17 drugs",
+   "NLEM revision 2022: 384 medicines under price control (~18.58% of Indian market)",
+   "WPI for FY2025-26: 0.01% (no notable price change for NLEM products); expected marginally higher in FY2026-27",
    "Uniform Code for Pharmaceuticals Marketing Practices 2024 issued by Department of Pharmaceuticals",
-   "Biopharma SHAKTI scheme announced in Union Budget 2026-27 with \u20b910,000 crores outlay",
-   "PLI scheme for domestic manufacturing of critical KSMs/Drug Intermediates and APIs announced",
+   "Total income: Rs 733.06 crores; EBITDA: Rs 172.67 crores; Finance Cost: Rs 0.89 crores; Depreciation: Rs 21.48 crores; Taxes: Rs 39.03 crores; Adjusted PAT: Rs 111.27 crores",
+   "R&D Expenditure: Capital Rs 12 lakhs, Recurring Rs 972 lakhs, Total Rs 984 lakhs (1.39% of total turnover)",
+   "Foreign Exchange Earned: Rs 19,555 lakhs; Foreign Exchange Outgo: Rs 3,204 lakhs",
+   "CSR Obligation: Rs 243 lakhs; CSR Spent: Rs 243 lakhs (through RPG Foundation - Education, Heritage, Community Development)",
+   "Energy conservation measures saved Rs 195.79 lakhs in production cost; capital investment on energy conservation equipment: Rs 58.32 lakhs",
+   "Solar Power PPA signed at API Plant, Navi Mumbai",
+   "Formulation re-engineering of multiple SKUs of legacy products completed for cost reduction",
+   "Secretarial Audit conducted by Parikh Parekh & Associates (Mitesh Dhabliwala, Partner, FCS 8331, CP 9511)",
    "The Company enters into forward contracts for hedging foreign exchange exposures against exports and imports.",
-   "The Company has not issued any GDRs/ADRs. As of March 31, 2026, the Company does not have any outstanding convertible instruments which are likely to have an impact on the equity of the Company.",
-   "During the year, the Company managed the foreign exchange risk and hedged to the extent considered necessary.",
+   "The Company has not issued any GDRs/ADRs or outstanding convertible instruments.",
+   "The Company has complied with the provisions relating to the Maternity Benefit Act, 1961.",
    "The Company does not have any stock option scheme for its Directors/Employees.",
-   "The Company has not entered into any agreement which are to be disclosed under clause 5A of paragraph A of Part A of Schedule III of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015.",
    "The Company has not provided any loans and advances in the nature of loans to firms/companies in which directors are interested.",
-   "The Company has adopted a Vigil Mechanism/Whistle Blower Policy and confirms that no personnel was denied access to the Audit Committee."
+   "The Company has not entered into any materially significant related party transaction that may have potential conflict with the interest of the Company at large.",
+   "The Company has not entered into any agreement which are to be disclosed under clause 5A of paragraph A of Part A of Schedule III of SEBI (LODR) Regulations, 2015.",
+   "Separate posts of Chairman (Mr. Harsh V. Goenka) and Managing Director (Mr. Ashok Nair)",
+   "Internal Auditors present Internal Audit Report at Audit Committee meeting every quarter",
+   "Information to Stock Exchanges filed electronically on BSE Listing Centre and NSE NEAPS",
+   "CSR applicable: Yes, Turnover Rs 70,752 lakhs, Net worth Rs 60,537 lakhs",
+   "Extended Producer Responsibility (EPR) applicable: Yes, registered as Brand Owner"
   ],
   "orders_or_contracts": [
    {
-    "statement": "An existing product was submitted for registration in a new market viz. Croatia, Dominic Republic, Trinidad and Tabago.",
+    "statement": "An existing product was submitted for registration in a new market viz. Croatia, Dominic Republic, Trinidad and Tabago, an application for registration of a new product was filed with Medicines and Healthcare products Regulatory Agency (MHRA), UK. The Company has received product approval in UAE, Bolivia and Guatemala. The Company has also received approval for Abbreviated New Drug Submission (ANDS) from Health Canada for a new product viz. Naproxen 220 mg.",
     "value_cr": null
    },
    {
-    "statement": "An application for registration of a new product was filed with Medicines and Healthcare products Regulatory Agency (MHRA), UK.",
+    "statement": "Technology Transfer and Process Validation for one immunosuppressant API completed and CEP approval (Europe market) received; will be used for captive consumption (in-house formulation).",
     "value_cr": null
    },
    {
-    "statement": "The Company has received product approval in UAE, Bolivia and Guatemala.",
+    "statement": "Technology Transfer and Process Validation for one anti-depressant API completed.",
     "value_cr": null
    },
    {
-    "statement": "The Company has also received approval for Abbreviated New Drug Submission (ANDS) from Health Canada for a new product viz. Naproxen 220 mg.",
+    "statement": "Technology Transfer and Process Validation for one diuretic API completed for captive consumption (in-house formulation).",
     "value_cr": null
    },
    {
-    "statement": "Power Purchase Agreement for Supply of Solar Power at its API Plant, Navi Mumbai",
+    "statement": "API to treat insomnia/jet lag under progress.",
     "value_cr": null
    },
    {
-    "statement": "Projected cash flow growth rate based on the potential orders from the targeted customers",
+    "statement": "Process technology modification for cost reduction of ~46% successfully done for one anti-psychotic API (existing commercial API); to be implemented at plant in FY27, resulting in saving of ~Rs 1.5 crores annually.",
     "value_cr": null
    },
    {
-    "statement": "Assignment of surplus vacant leasehold land along with built-up structures situated at M.I.D.C, Navi Mumbai, having WDV of ` 1,273 lakhs as on date of sale for the consideration of ` 10,800 lakhs.",
-    "value_cr": 108.0
+    "statement": "In-house development of 2 major drug products belonging to immunosuppressant therapeutic category for export market with successful bio equivalence study completed for one and other in progress.",
+    "value_cr": null
+   },
+   {
+    "statement": "Approval received from Health Canada for NSAID drug product.",
+    "value_cr": null
+   },
+   {
+    "statement": "Application for registration of a new product filed with MHRA, UK.",
+    "value_cr": null
+   },
+   {
+    "statement": "Existing product submitted for registration in new markets: Croatia, Dominican Republic, Trinidad and Tobago.",
+    "value_cr": null
+   },
+   {
+    "statement": "Product approvals received in UAE, Bolivia, Guatemala.",
+    "value_cr": null
+   },
+   {
+    "statement": "Approval received for Abbreviated New Drug Submission (ANDS) from Health Canada for Naproxen 220 mg.",
+    "value_cr": null
+   },
+   {
+    "statement": "Assignment of surplus vacant leasehold land along with built-up structures situated at M.I.D.C, Navi Mumbai to M/s. KRSNA Dynasty",
+    "value_cr": 108
+   },
+   {
+    "statement": "Group executed an agreement dated 13 February 2025 with M/s. KRSNA Dynasty, an unrelated party, for assignment of surplus vacant leasehold land along with built-up structures situated at M.I.D.C, Navi Mumbai, having WDV of ` 1,273 lakhs as on date of sale for the consideration of ` 10,800 lakhs.",
+    "value_cr": 108
    },
    {
     "statement": "Estimated amount of contracts remaining to be executed on capital account and not provided for",
@@ -1069,14 +1013,19 @@
     "business": "Wholly owned subsidiary incorporated on 24th December, 2025"
    },
    {
-    "name": "",
+    "name": "Unlisted subsidiaries",
     "holding_pct": null,
-    "business": "The Company does not have any material subsidiary, as defined under Regulation 16 and as prescribed for the purpose of Regulation 24 of the SEBI (LODR) Regulations, 2015."
+    "business": ""
    },
    {
     "name": "RPG Active Pharma Limited",
     "holding_pct": null,
     "business": "Subsidiary"
+   },
+   {
+    "name": "wholly owned subsidiary",
+    "holding_pct": 100,
+    "business": ""
    },
    {
     "name": "RPG Active Pharma Limited",
@@ -1086,7 +1035,7 @@
    {
     "name": "RPG Active Pharma Limited",
     "holding_pct": null,
-    "business": "Wholly owned subsidiary company"
+    "business": "Wholly owned subsidiary"
    }
   ],
   "related_party": [
@@ -1094,6 +1043,11 @@
     "party": "RPG Foundation",
     "nature": "CSR implementing agency",
     "amount_cr": 2.43
+   },
+   {
+    "party": "Mr. Bhaskar Iyer",
+    "nature": "Professional services for Transformation Project",
+    "amount_cr": 0.0125
    },
    {
     "party": "Related parties",
@@ -1116,8 +1070,13 @@
     "amount_cr": null
    },
    {
+    "party": "Related parties",
+    "nature": "Transactions with the related parties are in compliance with Sections 177 and 188 of Companies Act, 2013 where applicable and the details have been disclosed in the notes to the financial statements, as required by the applicable accounting standards.",
+    "amount_cr": null
+   },
+   {
     "party": "RPG Active Pharma Limited",
-    "nature": "Receivable for expenses incurred on behalf of the entity",
+    "nature": "Receivable for expenses incurred on behalf of subsidiary",
     "amount_cr": 0.03
    },
    {
@@ -1156,19 +1115,24 @@
     "amount_cr": 0.48
    },
    {
-    "party": "RPG Active Pharma Limited",
-    "nature": "Investment in Subsidiary, Recovery of Expenses, Other Receivables, Capital Creditors",
-    "amount_cr": 34.81
-   },
-   {
     "party": "Key Management Personnel",
-    "nature": "Compensation paid to KMPs (Short-term employee benefits, Post-employment benefits)",
+    "nature": "Compensation paid (Short-term employee benefits and Post-employment benefits)",
     "amount_cr": 7.16
    },
    {
     "party": "Non-Executive Directors",
-    "nature": "Remuneration paid/ payable, Consultancy Fees paid/ payables",
-    "amount_cr": 0.77
+    "nature": "Remuneration paid/ payable",
+    "amount_cr": 0.66
+   },
+   {
+    "party": "RPG Active Pharma Limited",
+    "nature": "Investment in Subsidiary",
+    "amount_cr": 34.78
+   },
+   {
+    "party": "RPG Active Pharma Limited",
+    "nature": "Recovery of Expenses",
+    "amount_cr": 0.03
    },
    {
     "party": "Related party (Sr. no. 3)",
@@ -1177,7 +1141,7 @@
    },
    {
     "party": "KMPs and directors (Sr. no. 4 and 5)",
-    "nature": "Remuneration paid / payable including sitting fees",
+    "nature": "Remuneration paid/payable including sitting fees",
     "amount_cr": 15.0
    },
    {
@@ -1196,24 +1160,44 @@
     "amount_cr": null
    },
    {
-    "party": "associate",
-    "nature": "loan to an associate",
+    "party": "Associate",
+    "nature": "Loan to an associate",
     "amount_cr": null
    },
    {
-    "party": "director",
-    "nature": "loan to a director",
+    "party": "Director",
+    "nature": "Loan to a director",
+    "amount_cr": null
+   },
+   {
+    "party": "Nucleus Life Trust",
+    "nature": "Promoter shareholder",
+    "amount_cr": null
+   },
+   {
+    "party": "Ektara Enterprises LLP",
+    "nature": "Promoter shareholder",
+    "amount_cr": null
+   },
+   {
+    "party": "STEL Holdings Limited",
+    "nature": "Promoter shareholder",
+    "amount_cr": null
+   },
+   {
+    "party": "Harshvardhan Goenka",
+    "nature": "Promoter shareholder",
+    "amount_cr": null
+   },
+   {
+    "party": "Mala Goenka",
+    "nature": "Promoter shareholder",
     "amount_cr": null
    },
    {
     "party": "Related parties",
     "nature": "Trade payables",
     "amount_cr": 0.19
-   },
-   {
-    "party": "RPG Foundation",
-    "nature": "CSR contribution",
-    "amount_cr": 2.43
    },
    {
     "party": "RPG Enterprises Limited",
@@ -1242,39 +1226,47 @@
    },
    {
     "party": "RPG Life Sciences Limited Staff Gratuity Fund",
-    "nature": "Post Employment Benefit Plan contribution",
-    "amount_cr": 9.94
+    "nature": "Post Employment Benefit Plan, Contribution to employee benefit funds",
+    "amount_cr": 10.75
    },
    {
     "party": "RPG Life Sciences Limited Staff Superannuation Fund",
     "nature": "Contribution to employee benefit funds",
-    "amount_cr": 0.08
+    "amount_cr": 0.15
    },
    {
     "party": "Key Management Personnel",
-    "nature": "Compensation paid (Short-term employee benefits, Post-employment benefits, Remuneration, Consultancy Fees)",
+    "nature": "Compensation paid, Remuneration paid/ payable, Consultancy Fees",
     "amount_cr": 7.16
    },
    {
     "party": "Directors",
-    "nature": "Remuneration paid/ payable (sitting fees)",
+    "nature": "Remuneration paid/ payable, Sitting fees",
     "amount_cr": 0.71
    }
   ],
   "litigation": [
    "There are no significant and material orders passed by the Regulators or Courts or Tribunals impacting the going concern status and Company's operations in future.",
    "There was no application made during the year nor any proceeding was pending under the Insolvency and Bankruptcy Code, 2016 at the end of the financial year.",
-   "Excess availment of ITC in comparison to ITC available on GST portal - Deputy Commissioner, Gujarat (Rs 2,04,80,736 including interest)",
-   "ISD Taxpayers distributed in-eligible ITC as eligible - State Tax Officer, Maharashtra (Rs 1,07,81,869 including interest)",
-   "No corrective action taken on issues related to anti-competitive conduct based on adverse orders from regulatory authorities - Not Applicable",
-   "No instances of product recalls on account of safety issues - voluntary or forced recalls",
-   "Potential litigations and other claims against the Company which have a low probability of crystallising or are very difficult to quantify reliably are considered as contingent liabilities.",
+   "Number of complaints of Sexual harassment received in the year: Nil; Number of complaints disposed off during the year: Nil; Number of cases pending for more than ninety days: Nil",
+   "Excess availment of ITC in comparison to ITC available on GST portal - Deputy Commissioner, Gujarat - Rs 2,04,80,736 (including interest)",
+   "ISD Taxpayers distributed in-eligible ITC as eligible - State Tax Officer, Maharashtra - Rs 1,07,81,869 (including interest)",
+   "Gujarat Sales Tax Act, 1969 - Sales / Purchase tax including interest and penalty",
+   "The Finance Act, 1994 - Service tax including interest and penalty",
+   "The Central Excise Act, 1944 - Excise duty including interest and penalty",
+   "The Gujarat Goods & Services Tax Act, 2017 - Goods and Service Tax",
+   "The Maharashtra Goods and Service Tax Act, 2017 - Goods & Services Tax (Deputy Commissioner)",
+   "The Maharashtra Goods and Service Tax Act, 2017 - Goods & Services Tax (Joint Commissioner)",
+   "The Tamil Nadu Goods & Services Tax Act, 2017 - Goods and Service Tax (Assistant Commissioner)",
+   "The Tamil Nadu Goods & Services Tax Act, 2017 - Goods and Service Tax (Superintendent)",
+   "The Telangana Goods & Services Tax Act, 2017 - Goods and Service Tax (Superintendent)",
+   "The Uttar Pradesh Goods and Service Tax Act, 2017 - Goods & Services Tax (Deputy Commissioner)",
+   "The Income Tax Act, 1961 - Disallowance of Sales Promotion expense u/s 37(1)",
+   "The Income Tax Act, 1961 - Penalty Proceedings u/s 270A",
+   "The Income Tax Act, 1961 - Disallowance of Section 35(2AB)",
+   "Potential litigations and other claims against the Company which have a low probability of crystallising or are very difficult to quantify reliably",
    "Pending litigations disclosed in Note 25 to consolidated Ind AS financial statements",
-   "Potential litigations and other claims against the Group which have a low probability of crystallising or are very difficult to quantify reliably are considered as contingent liabilities.",
-   "Income Tax matters - Rs 600 lakhs",
-   "Goods and Service Tax matters - Rs 482 lakhs",
-   "Service Tax and Sales Tax matters - Rs 210 lakhs",
-   "Excise matters - Rs 9 lakhs"
+   "Potential litigations and other claims against the Group which have a low probability of crystallising or are very difficult to quantify reliably are considered as contingent liabilities."
   ],
   "borrowings": [
    {
@@ -1293,54 +1285,64 @@
     "note": "[ICRA] A1; Reaffirmed"
    },
    {
-    "lender_or_type": "Fund and non-fund based facilities secured by second pari-passu charge on movable and immovable fixed assets at Ankleshwar factory",
-    "amount_cr": 33.75,
-    "note": "Sanctioned amount ` 3,375 lakhs (31 March 2025 - ` 6,592 lakhs)"
-   },
-   {
-    "lender_or_type": "Term loan secured by first pari-passu charge over movable fixed assets at Thane API factory",
-    "amount_cr": 30.0,
-    "note": "Sanctioned amount ` 3,000 lakhs (31 March 2025 - ` Nil)"
-   },
-   {
-    "lender_or_type": "ICICI Bank - Term Loan",
-    "amount_cr": 20,
-    "note": "Sanctioned amount Rs 3,000 lakhs, availed Rs 2,000 lakhs during FY2026, secured against first charge over movable fixed assets pertaining to API factory, repayable over 12 equated quarterly instalments at 7.85% p.a."
-   },
-   {
-    "lender_or_type": "Working Capital Loans (Union Bank of India, State Bank of India, IDBI Bank)",
-    "amount_cr": 0,
-    "note": "Secured by hypothecation of inventory and book debts and second charge on immovable assets at Thane/Ankleshwar Factory. Outstanding amount Nil as at 31 March 2026 and 31 March 2025."
-   },
-   {
-    "lender_or_type": "Borrowings (Non Derivative)",
-    "amount_cr": 20.0,
-    "note": "Maturity amount of borrowings is including the interest that will be paid on these borrowings."
-   },
-   {
-    "lender_or_type": "Current and Non-Current Borrowings",
+    "lender_or_type": "Banks",
     "amount_cr": null,
-    "note": "Borrowings during the year led to Debt-Equity Ratio increase from 0.00% to 3.30%"
+    "note": "The Company has been sanctioned working capital limits in excess of five crores in aggregate from banks during the year on the basis of security of current assets of the Company. The Company does not have sanctioned working capital limits in excess of five crores in aggregate from financial institutions during the year on the basis of security of current assets of the Company."
    },
    {
     "lender_or_type": "Long Term Borrowings",
     "amount_cr": 20.0,
-    "note": "Proceeds from Long Term Borrowings in FY 2025-26"
+    "note": "Proceeds from Long Term Borrowings during the year ended 31 March 2026"
    },
    {
-    "lender_or_type": "Non-current Borrowings",
-    "amount_cr": 13.33,
-    "note": "As at 31 March 2026"
+    "lender_or_type": "Fund and non-fund based facilities secured by second pari-passu charge on movable and immovable fixed assets at Ankleshwar factory",
+    "amount_cr": 33.75,
+    "note": "Sanctioned amount Rs 3,375 lakhs as at 31 March 2026 (Rs 6,592 lakhs as at 31 March 2025)"
    },
    {
-    "lender_or_type": "Current Borrowings",
-    "amount_cr": 6.67,
-    "note": "As at 31 March 2026"
+    "lender_or_type": "Term loan secured by first pari-passu charge over movable fixed assets at Thane API factory",
+    "amount_cr": 30,
+    "note": "Sanctioned amount Rs 3,000 lakhs as at 31 March 2026 (Nil as at 31 March 2025)"
    },
    {
-    "lender_or_type": "Union Bank of India, State Bank of India and IDBI Bank (secured working capital loans)",
+    "lender_or_type": "ICICI Bank - Term Loan",
+    "amount_cr": 20,
+    "note": "Sanctioned Rs 3,000 lakhs; availed Rs 2,000 lakhs during FY2026; secured by first charge on movable fixed assets of API factory; repayable over 12 quarterly instalments at 7.85% p.a."
+   },
+   {
+    "lender_or_type": "Working Capital Loans (Union Bank of India, State Bank of India, IDBI Bank)",
+    "amount_cr": 0,
+    "note": "Secured by hypothecation of inventory and book debts and second charge on immovable assets at Thane/Ankleshwar Factory; outstanding Nil as at 31 March 2026 and 31 March 2025."
+   },
+   {
+    "lender_or_type": "Term Loan",
+    "amount_cr": 20.0,
+    "note": "Maturity amount including interest"
+   },
+   {
+    "lender_or_type": "Current and Non-Current Borrowings",
     "amount_cr": null,
-    "note": "Sanctioned fund and non-fund based facilities of ` 3,375 lakhs (31 March 2025 - ` 6,592 lakhs) secured by second pari-passu charge on movable and immovable fixed assets at Ankleshwar factory. Term loan of ` 3,000 lakhs (31 March 2025 - Nil) secured by first pari-passu charge over movable fixed assets at Thane API factory."
+    "note": "Debt-Equity Ratio increased to 3.30% from 0.00% due to borrowings during the year"
+   },
+   {
+    "lender_or_type": "Interest-bearing loans and borrowings",
+    "amount_cr": null,
+    "note": "Measured at amortised cost using the EIR method. Gains and losses are recognised in profit or loss when the liabilities are derecognised as well as through the EIR amortisation process."
+   },
+   {
+    "lender_or_type": "Union Bank of India, State Bank of India and IDBI Bank",
+    "amount_cr": 33.75,
+    "note": "Sanctioned fund and non-fund based facilities of ` 3,375 lakhs (31 March 2025 - ` 6,592 lakhs) secured by second pari-passu charge on movable and immovable fixed assets at Ankleshwar factory."
+   },
+   {
+    "lender_or_type": "Term loan",
+    "amount_cr": 30,
+    "note": "First pari-passu charge over movable fixed assets pertaining to Thane API factory against a term loan sanctioned amounting to ` 3,000 lakhs (31 March 2025 - ` Nil)."
+   },
+   {
+    "lender_or_type": "Working capital loans",
+    "amount_cr": null,
+    "note": "Secured by hypothecation of trade receivables and inventory from Union Bank of India, State Bank of India and IDBI Bank."
    },
    {
     "lender_or_type": "ICICI Bank - Term Loan",
@@ -1353,17 +1355,72 @@
     "note": ""
    },
    {
-    "lender_or_type": "Working Capital Loans",
-    "amount_cr": 0.0,
-    "note": "Secured by hypothecation of inventory and book debts and second charge on immovable assets at Thane/Ankleshwar Factory"
-   },
-   {
-    "lender_or_type": "Borrowings (Current and Non Current)",
+    "lender_or_type": "Current and Non Current Borrowings",
     "amount_cr": 20.0,
-    "note": "As at 31 March 2026; Nil as at 31 March 2025"
+    "note": "Borrowings as at 31 March 2026; Nil as at 31 March 2025"
    }
   ],
   "contingent_liabilities": [
+   {
+    "nature": "Gujarat Sales Tax Act, 1969 - Sales / Purchase tax including interest and penalty",
+    "amount_cr": 1.16
+   },
+   {
+    "nature": "The Finance Act, 1994 - Service tax including interest and penalty",
+    "amount_cr": 0.81
+   },
+   {
+    "nature": "The Central Excise Act, 1944 - Excise duty including interest and penalty",
+    "amount_cr": 0.09
+   },
+   {
+    "nature": "The Gujarat Goods & Services Tax Act, 2017 - Goods and Service Tax",
+    "amount_cr": 1.94
+   },
+   {
+    "nature": "The Maharashtra Goods and Service Tax Act, 2017 - Goods & Services Tax (Deputy Commissioner)",
+    "amount_cr": 0.26
+   },
+   {
+    "nature": "The Maharashtra Goods and Service Tax Act, 2017 - Goods & Services Tax (Joint Commissioner)",
+    "amount_cr": 1.03
+   },
+   {
+    "nature": "The Maharashtra Goods and Service Tax Act, 2017 - Goods & Services Tax (Joint Commissioner)",
+    "amount_cr": 0.61
+   },
+   {
+    "nature": "The Tamil Nadu Goods & Services Tax Act, 2017 - Goods and Service Tax (Assistant Commissioner)",
+    "amount_cr": 0.08
+   },
+   {
+    "nature": "The Tamil Nadu Goods & Services Tax Act, 2017 - Goods and Service Tax (Superintendent)",
+    "amount_cr": 1.51
+   },
+   {
+    "nature": "The Telangana Goods & Services Tax Act, 2017 - Goods and Service Tax (Superintendent)",
+    "amount_cr": 0.08
+   },
+   {
+    "nature": "The Uttar Pradesh Goods and Service Tax Act, 2017 - Goods & Services Tax (Deputy Commissioner)",
+    "amount_cr": 0.02
+   },
+   {
+    "nature": "The Income Tax Act, 1961 - Disallowance of Sales Promotion expense u/s 37(1)",
+    "amount_cr": 4.14
+   },
+   {
+    "nature": "The Income Tax Act, 1961 - Penalty Proceedings u/s 270A",
+    "amount_cr": 0.01
+   },
+   {
+    "nature": "The Income Tax Act, 1961 - Penalty Proceedings u/s 270A",
+    "amount_cr": 0.32
+   },
+   {
+    "nature": "The Income Tax Act, 1961 - Disallowance of Section 35(2AB)",
+    "amount_cr": 0.51
+   },
    {
     "nature": "Potential litigations and other claims against the Company which have a low probability of crystallising or are very difficult to quantify reliably",
     "amount_cr": null
@@ -1393,7 +1450,7 @@
     "amount_cr": null
    },
    {
-    "nature": "Bank Guarantees given on behalf of the Group for various parties",
+    "nature": "Bank Guarantees",
     "amount_cr": 4.78
    },
    {
