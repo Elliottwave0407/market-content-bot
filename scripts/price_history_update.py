@@ -1,0 +1,76 @@
+"""Nightly top-up of fingod-prices (13 Dec 2026).
+usage: python scripts/price_history_update.py FP_DIR [ISIN,ISIN,...|ALL]   env UPSTOX_ANALYTICS_TOKEN
+For each company: fetch the last ~45 days. If the overlapping closes agree with what is stored (0.3%) the new days are merged in.
+If they disagree (split / bonus / adjustment) or the company is new or short, the full 10 years are re-fetched, because Upstox adjusts history backwards.
+Never writes a shorter history over a longer one. Prints a summary only."""
+import os, sys, json, gzip, time, datetime as dt, requests
+from concurrent.futures import ThreadPoolExecutor
+sys.path.insert(0, "scripts")
+from ci_out import p, publish
+T = os.environ.get("UPSTOX_ANALYTICS_TOKEN", "")
+if not T: p("no token in env"); publish(); sys.exit(0)
+H = {"Authorization": "Bearer " + T, "Accept": "application/json"}; B = "https://api.upstox.com"
+fp = sys.argv[1]; want = (sys.argv[2] if len(sys.argv) > 2 else "ALL").strip(); PD = os.path.join(fp, "prices"); os.makedirs(PD, exist_ok=True)
+rows = json.loads(gzip.decompress(requests.get("https://assets.upstox.com/market-quote/instruments/exchange/complete.json.gz", timeout=90).content))
+by = {}
+for x in rows:
+    if x.get("segment") in ("NSE_EQ", "BSE_EQ") and x.get("isin"): by.setdefault(x["isin"], {})[x["segment"]] = x
+if want == "ALL":
+    L = json.load(open("store/coverage/ledger_v2.json"))["rows"]; isins = [r["isin"] for r in L if r["isin"].startswith("INE")]
+else: isins = [s for s in want.split(",") if s]
+today = dt.date.today(); t0 = time.time(); BUDGET = float(os.environ.get("BUDGET_MIN") or "50")
+def fetch(key, frm):
+    for att in range(3):
+        try:
+            r = requests.get(f"{B}/v2/historical-candle/{key}/day/{today.isoformat()}/{frm}", headers=H, timeout=60)
+            if r.status_code == 429: time.sleep(3 + 3 * att); continue
+            if r.status_code != 200: return None
+            c = ((r.json().get("data") or {}).get("candles") or [])
+            c.sort(key=lambda z: z[0]); return c
+        except Exception: time.sleep(2)
+    return None
+def pack(isin, key, c):
+    return {"isin": isin, "key": key, "src": "upstox", "from": c[0][0][:10], "to": c[-1][0][:10], "n": len(c), "t": [z[0][:10] for z in c], "o": [round(z[1], 2) for z in c], "h": [round(z[2], 2) for z in c], "l": [round(z[3], 2) for z in c], "c": [round(z[4], 2) for z in c], "v": [int(z[5] or 0) for z in c]}
+def one(isin):
+    if (time.time() - t0) / 60 > BUDGET: return isin, "budget", None
+    k = by.get(isin, {}); x = k.get("NSE_EQ") or k.get("BSE_EQ")
+    if not x: return isin, "no_upstox", None
+    key = x["instrument_key"]; f = os.path.join(PD, isin + ".json")
+    try: old = json.load(open(f))
+    except Exception: old = None
+    if old and old.get("n", 0) >= 60:
+        frm = (today - dt.timedelta(days=45)).isoformat(); c = fetch(key, frm)
+        if c is None: return isin, "fetch_failed", None
+        if not c: return isin, "unchanged", None
+        pos = {t: i for i, t in enumerate(old["t"])}; ov = [(z[0][:10], z[4]) for z in c if z[0][:10] in pos]
+        agree = bool(ov) and all(abs(cl / old["c"][pos[t]] - 1) <= 0.003 for t, cl in ov if old["c"][pos[t]])
+        if agree:
+            m = {t: [old["o"][i], old["h"][i], old["l"][i], old["c"][i], old["v"][i]] for t, i in pos.items()}
+            for z in c: m[z[0][:10]] = [round(z[1], 2), round(z[2], 2), round(z[3], 2), round(z[4], 2), int(z[5] or 0)]
+            ts = sorted(m)
+            if ts == old["t"] and all(m[t] == [old["o"][i], old["h"][i], old["l"][i], old["c"][i], old["v"][i]] for t, i in pos.items()): return isin, "unchanged", None
+            d = {"isin": isin, "key": key, "src": "upstox", "from": ts[0], "to": ts[-1], "n": len(ts), "t": ts, "o": [m[t][0] for t in ts], "h": [m[t][1] for t in ts], "l": [m[t][2] for t in ts], "c": [m[t][3] for t in ts], "v": [m[t][4] for t in ts]}
+            return isin, "merged", d
+        why = "refetch_adjusted"
+    else: why = "refetch_new" if not old else "refetch_short"
+    c = fetch(key, (today - dt.timedelta(days=3650)).isoformat())
+    if not c: return isin, "fetch_failed", None
+    d = pack(isin, key, c)
+    if old and old.get("n", 0) > d["n"] + 5: return isin, "kept_old_longer", None
+    return isin, why, d
+import collections
+st = collections.Counter(); out = {}
+with ThreadPoolExecutor(6) as ex:
+    for isin, s, d in ex.map(one, isins):
+        st[s] += 1
+        if d: out[isin] = d
+for isin, d in out.items(): json.dump(d, open(os.path.join(PD, isin + ".json"), "w"), separators=(",", ":"))
+idx = {}
+for fn in os.listdir(PD):
+    if fn.endswith(".json"):
+        try: d = json.load(open(os.path.join(PD, fn))); idx[d["isin"]] = [d["from"], d["to"], d["n"]]
+        except Exception: pass
+json.dump(idx, open(os.path.join(fp, "index.json"), "w"), separators=(",", ":"))
+newest = collections.Counter(v[1] for v in idx.values()).most_common(3)
+p("price update", len(isins), "asked", dict(st), "files", len(idx), "newest dates", newest, round(time.time() - t0), "s")
+publish()
