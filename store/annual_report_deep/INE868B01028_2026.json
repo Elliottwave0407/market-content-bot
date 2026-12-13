@@ -6,8 +6,8 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 936619,
  "chunks": 24,
- "chunks_ok": 22,
- "reread": 0,
+ "chunks_ok": 23,
+ "reread": 1,
  "facts": {
   "business": {
    "description": "NCC Limited is one of India's established infrastructure and construction companies, headquartered in Hyderabad, with over four decades of experience delivering complex infrastructure across India. Its portfolio spans seven major business verticals: Buildings, Transportation, Water & Environment, Electrical (T&D), Irrigation, Railways and Mining.",
@@ -75,37 +75,42 @@
     {
      "name": "Buildings (Hospitals, Airports, Sports Complexes, Housing, IT Parks, Industrial, Commercial)",
      "share_of_revenue_pct": null,
-     "note": ""
+     "note": "Social and economic infrastructure including healthcare, education, mobility, urban inclusion"
     },
     {
      "name": "Transportation (Roads, Highways, Bridges, Flyovers, Tunnels, Metro)",
      "share_of_revenue_pct": null,
-     "note": ""
+     "note": "Connectivity, mobility, trade logistics, urban and regional access"
     },
     {
-     "name": "Water and Environment (Water Supply, Treatment, Distribution, Drainage, Sewage, Lift Irrigation)",
+     "name": "Water and Environment (Water Supply, Treatment, Distribution, Sewage, Lift Irrigation, Wastewater)",
      "share_of_revenue_pct": null,
-     "note": ""
+     "note": "Public utility orientation: water security, sanitation, environmental protection"
     },
     {
      "name": "Electrical (T&D) (Substations, Transmission, Distribution, Smart Meters, Optical Fiber)",
      "share_of_revenue_pct": null,
-     "note": ""
+     "note": "Power distribution, digital utility, last-mile connectivity"
     },
     {
-     "name": "Irrigation (Dams, Reservoirs, Canals, Barrages, Tunnels)",
+     "name": "Irrigation (Dams, Reservoirs, Canals, Tunnels, Barrages)",
      "share_of_revenue_pct": null,
-     "note": ""
+     "note": "Agriculture, water storage, conveyance, regional resilience"
     },
     {
-     "name": "Railways (Metro, Signaling, Rolling Stock Depot, Freight Sidings, Electrification)",
+     "name": "Railways (Dedicated Freight Corridor, Private Sidings, Electrification, Signaling, Rolling Stock Depot, Platform Screen Doors)",
      "share_of_revenue_pct": null,
-     "note": ""
+     "note": "Rail connectivity, logistics, multimodal transport"
     },
     {
-     "name": "Mining (Mine Developer and Operator services)",
+     "name": "Mining (Mine Developer and Operator - Overburden Removal, Coal Extraction, Transportation)",
      "share_of_revenue_pct": null,
-     "note": ""
+     "note": "Long-duration operating model with IoT equipment monitoring, R&R assistance"
+    },
+    {
+     "name": "Electrical (Transmission & Distribution)",
+     "share_of_revenue_pct": null,
+     "note": "Transmission and distribution lines and sub-stations, Project electrification, System Improvement Projects, Smart Meters, Optical Fiber and allied systems"
     },
     {
      "name": "Construction of buildings",
@@ -128,24 +133,34 @@
      "note": "NIC Code 42202"
     },
     {
-     "name": "Construction and infrastructure services",
-     "share_of_revenue_pct": null,
-     "note": "EPC and infrastructure execution company; does not manufacture discrete products"
-    },
-    {
-     "name": "Smart Metering Services (AMISP)",
+     "name": "Smart Metering (AMISP)",
      "share_of_revenue_pct": null,
      "note": "Supply, installation, operation and maintenance of Smart Prepaid Meters on DBFOOT basis"
     },
     {
-     "name": "Infrastructure construction services",
+     "name": "Construction services",
      "share_of_revenue_pct": null,
-     "note": "Verticals: Buildings, Transportation, Water & Environment, Electrical, Irrigation, Railways and Mining"
+     "note": "Revenue recognized based on units of work performed and price allocated thereto"
+    },
+    {
+     "name": "Smart meter projects",
+     "share_of_revenue_pct": null,
+     "note": "Revenue recognized per Appendix C of Ind AS 115; financial assets classified as 'Receivables against Service Concession Arrangement'"
+    },
+    {
+     "name": "Real estate projects",
+     "share_of_revenue_pct": null,
+     "note": "Completed properties held for sale at actual cost or net realizable value; construction work-in-progress valued at cost"
+    },
+    {
+     "name": "Mining equipment operations",
+     "share_of_revenue_pct": null,
+     "note": "Depreciation policies specified for excavators, tippers, dozers, motor graders in mining projects"
     },
     {
      "name": "Roads and other infrastructure development projects",
      "share_of_revenue_pct": 13,
-     "note": "Revenue of Rs 2,309 crore for FY 2025-26, approx 13% of total revenue of Rs 17,463 crore"
+     "note": "Revenue of Rs 2,309 crores for FY 2025-26, approx 13% of total revenue of Rs 17,463 crores"
     },
     {
      "name": "Electrical & Irrigation Division",
@@ -154,60 +169,53 @@
     }
    ],
    "customers": [
-    "Public and private sector clients",
     "AIIMS",
-    "Government authorities",
+    "public and private sector clients",
     "Public sector clients",
-    "Private sector clients",
-    "BSNL (BharatNet)",
+    "BSNL",
     "State governments",
     "Central government agencies",
+    "Private sector",
     "Central Public Works Department",
-    "Airports Authority of India",
     "Adani Group",
-    "Bangalore Metro Rail Corporation",
+    "Airports Authority of India",
+    "Ministry of Defence",
+    "Brihanmumbai Municipal Corporation",
+    "PWD Assam",
     "Maharashtra State Road Development Corporation",
+    "National Highways Authority of India",
+    "Bangalore Metro Rail Corporation",
     "Madhya Pradesh Jal Nigam",
     "Ujjain Municipal Corporation",
     "Uttar Pradesh State Water and Sanitation Mission",
     "Gujarat Water Resources Department",
+    "State DISCOMs (Karnataka, Telangana, Uttar Pradesh, Maharashtra, Bihar, Andhra Pradesh, Jharkhand)",
+    "BESCOM",
     "Bihar Water Resources Department",
     "Telangana Water Resources Department",
     "Andhra Pradesh Water Resources Department",
-    "Karnataka Power Transmission Corporation",
-    "BESCOM",
-    "North Bihar Power Distribution Company",
-    "Maharashtra State Electricity Distribution Company",
-    "BSNL",
-    "Western Coalfields Limited",
-    "West Bengal Power Development Corporation",
+    "Western Coal Fields Limited",
+    "West Bengal Power Development Corporation Limited",
     "Central Coalfields Limited",
     "Chennai Metro Rail Ltd",
     "MSRDC",
     "MMRDA",
-    "Navi Mumbai International Airport",
+    "Emaar",
+    "Adani Power Limited",
+    "Adani Data Centres",
     "PGIMER",
     "Dr. RML Hospital",
     "JBPC Puri",
     "Mahodadhi Market Complex",
-    "Central Government and Central PSUs",
     "State Governments and State agencies",
+    "Central Government and Central PSU counterparties",
+    "Selective private-sector engagements",
     "Central and State Governments",
     "public sector undertakings",
     "private entities",
-    "Public sector agencies",
-    "Smart city missions",
-    "Government clients",
+    "North Bihar Power Distribution Company Limited (NBPDCL)",
     "Government organisations",
-    "North Bihar Power Distribution Company Limited",
-    "Government promoted entities",
-    "clients",
-    "communities",
-    "employees",
-    "suppliers",
-    "shareholders",
-    "lenders",
-    "CSR beneficiaries"
+    "Government promoted entities"
    ],
    "geographies": [
     {
@@ -215,8 +223,32 @@
      "share_pct": null
     },
     {
-     "name": "India (27 states, 186 project sites)",
-     "share_pct": 100
+     "name": "India (27 states)",
+     "share_pct": null
+    },
+    {
+     "name": "Odisha",
+     "share_pct": null
+    },
+    {
+     "name": "Delhi",
+     "share_pct": null
+    },
+    {
+     "name": "Assam (Guwahati, Silchar)",
+     "share_pct": null
+    },
+    {
+     "name": "Madhya Pradesh (Jabalpur)",
+     "share_pct": null
+    },
+    {
+     "name": "Bihar (Patna)",
+     "share_pct": null
+    },
+    {
+     "name": "Telangana (Hyderabad)",
+     "share_pct": null
     },
     {
      "name": "India (Pan-India operations across multiple states)",
@@ -231,35 +263,19 @@
      "share_pct": null
     },
     {
-     "name": "National (No. of States)",
+     "name": "National",
      "share_pct": null
     },
     {
-     "name": "International (No. of Countries)",
+     "name": "International",
      "share_pct": null
     },
     {
-     "name": "Dubai",
+     "name": "Bihar (Smart Metering Project)",
      "share_pct": null
     },
     {
-     "name": "Oman",
-     "share_pct": null
-    },
-    {
-     "name": "Mauritius",
-     "share_pct": null
-    },
-    {
-     "name": "Outside India (2 subsidiaries and 1 branch)",
-     "share_pct": null
-    },
-    {
-     "name": "Kuwait",
-     "share_pct": null
-    },
-    {
-     "name": "Singapore",
+     "name": "Overseas (foreign operations, branches, subsidiaries)",
      "share_pct": null
     },
     {
@@ -269,75 +285,79 @@
     {
      "name": "Outside India",
      "share_pct": null
-    },
-    {
-     "name": "International (Oman, UAE, Mauritius, Kuwait)",
-     "share_pct": null
     }
    ],
    "value_chain_position": "contractor",
    "end_markets": [
-    "Infrastructure",
-    "Healthcare",
-    "Education",
-    "Housing",
-    "Transportation",
-    "Water supply and sanitation",
-    "Power distribution",
+    "healthcare",
+    "education",
+    "housing",
+    "urban infrastructure",
+    "mobility",
+    "water security",
+    "power distribution",
+    "digital utility infrastructure",
+    "resource development",
+    "agriculture",
+    "rural livelihoods",
+    "industrial corridors",
+    "Mobility/transportation",
+    "Water security/supply",
+    "Power distribution/T&D",
+    "Digital utilities (BharatNet, smart meters)",
+    "Resource development/mining",
+    "Healthcare/medical infrastructure",
+    "Airports",
     "Railways",
-    "Mining",
     "Irrigation",
-    "Urban infrastructure",
-    "Mobility (roads, metro, airport)",
-    "Water security (supply, treatment, irrigation)",
-    "Power distribution (T&D, smart metering)",
-    "Mining (coal MDO)",
-    "Digital utilities (BharatNet broadband)",
-    "Real estate (institutional, commercial, residential)",
+    "Real estate",
     "Healthcare infrastructure",
     "Transportation infrastructure",
+    "Water supply and sanitation",
     "Power transmission and distribution",
     "Irrigation and agriculture",
     "Railways and metro",
-    "Mining and coal",
-    "Commercial and residential buildings",
-    "Industrial infrastructure",
+    "Mining and resource development",
+    "Commercial and industrial buildings",
     "roads and highways",
-    "irrigation and water supply",
-    "ports and waterways",
-    "defence infrastructure",
-    "metro and RRTS",
-    "industrial corridors and smart cities",
-    "housing (PMAY)",
-    "nuclear energy infrastructure",
-    "infrastructure construction",
+    "urban transport (metro/RRTS)",
+    "water supply and irrigation",
     "industrial construction",
+    "defence infrastructure",
+    "ports and waterways",
+    "nuclear energy",
+    "housing (PMAY)",
+    "smart cities/industrial corridors",
+    "infrastructure construction",
     "water infrastructure",
+    "transportation",
     "power transmission & distribution",
+    "mining",
+    "infrastructure",
     "buildings",
     "roads",
-    "water supply",
-    "electrical works",
-    "Public infrastructure",
-    "Water supply networks",
+    "water",
+    "electrical",
+    "public infrastructure",
+    "water supply networks",
     "construction",
-    "Water",
-    "Electrical",
-    "property development",
-    "real estate",
-    "industrial",
-    "commercial",
-    "residential",
-    "metro",
+    "Smart metering",
+    "Power",
+    "Property Development",
     "power transmission",
+    "water supply",
+    "metro corridors",
     "Water & Environment",
-    "smart meter",
-    "rural broadband"
+    "broadband connectivity"
    ],
    "plants": [
     {
-     "location": "Central workshops (strategic locations, e.g., Shankarpally, Hyderabad)",
-     "capacity": "Solar installed capacity 410 KW; cloud-based asset management for equipment tracking"
+     "location": "Central Workshops, Shankarpally, Hyderabad",
+     "capacity": "Solar plant installed capacity 410 KW; rainwater harvesting ponds ~51,000 KL storage"
+    },
+    {
+     "location": "Strategic workshop locations",
+     "capacity": "Cloud-based asset management, solar-powered lighting"
     },
     {
      "location": "National",
@@ -345,28 +365,31 @@
     },
     {
      "location": "International",
-     "capacity": "0 operational sites, 1 office"
+     "capacity": "1 office"
     }
    ],
    "raw_materials": [
-    "Cement (OPC, PPC)",
-    "Ground Granulated Blast Furnace Slag (GGBS)",
-    "Fly ash",
-    "Crushed dismantled concrete (recycled aggregate)",
-    "Diesel",
-    "Electricity (grid and renewable)",
+    "Cement",
     "Steel",
+    "Fly ash",
+    "GGBS (Ground Granulated Blast Furnace Slag)",
+    "PPC",
+    "Diesel",
+    "Electricity",
     "Aggregates",
-    "cement",
+    "Crushed dismantled concrete",
     "aluminium",
     "Ground Granulated Blast-furnace Slag (GGBS)",
     "PPC/PSC",
+    "pipes",
     "Raw Materials, construction materials and stores & spares",
+    "Raw Materials",
+    "construction materials",
+    "stores & spares",
     "GGBS",
     "fly ash bricks",
     "AAC blocks",
-    "solid blocks",
-    "crushed dismantled concrete"
+    "solid blocks"
    ],
    "brands_or_certifications": [
     "ISO 9001:2015",
@@ -376,7 +399,8 @@
     "Construction World Global Award",
     "Best Infrastructure Developer Award",
     "Vishwakarma Award (Jabalpur Flyover)",
-    "Multiple HSE and project awards",
+    "HSE awards",
+    "SGS India reasonable assurance for BRSR Core",
     "GRIHA 3-star ratings",
     "ISO 45001-aligned systems",
     "ISO 14001",
@@ -388,19 +412,51 @@
   "outlook": [
    {
     "statement": "India's infrastructure opportunity remains substantial, and NCC is well positioned to participate in the next phase of growth through diversified capabilities, execution experience, strong order visibility and prudent financial management. Transportation, water, buildings, electrical systems, rail infrastructure, mining and urban utilities will continue to provide significant opportunities.",
-    "period": "Medium and long-term"
+    "period": "medium and long-term"
    },
    {
     "statement": "The Company will accelerate execution where project readiness and collections support progress, improve working capital cycles, protect margins, strengthen digital project controls and remain selective in bidding, targeting projects that match capabilities and offer a balanced risk-return profile.",
-    "period": "FY27 and beyond"
+    "period": "next phase"
    },
    {
-    "statement": "Enter FY27 with a strong order book of Rs 83,004 crore, diversified business mix, and deliberate approach to working-capital-linked execution. Medium-term priority is to convert order book into revenue with stronger cash discipline, while selecting projects aligned with capabilities, risk appetite, and long-term stakeholder value creation. Sustainable financial value is created by balancing scale with cash conversion, margin protection, prudent leverage, and responsible capital allocation.",
+    "statement": "Enter FY27 with strong order book of Rs 83,004 crore, diversified business mix, and deliberate approach to working-capital-linked execution. Medium-term priority: convert order book into revenue with stronger cash discipline, select projects aligned with capabilities, risk appetite, and long-term stakeholder value creation.",
     "period": "FY27 and medium term"
    },
    {
+    "statement": "Future focus: allocate people, equipment, and capital to projects based on readiness, working-capital profile, risk-return balance, and execution capability.",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "Future focus: accelerate execution where approvals, site readiness, and collections support progress.",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "Future focus: improve billing and collections, reduce avoidable working-capital drag, protect margins, maintain disciplined bidding standards.",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "FY26 priorities include AI/ML adoption, cybersecurity enhancement, expansion of digital project monitoring, and process automation across finance, accounts, HR, and procurement.",
+    "period": "FY26"
+   },
+   {
+    "statement": "Next priority: improve ESG data quality, supplier engagement, and project-level environmental controls.",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "Focus ahead: stronger site ownership, better reporting, faster corrective actions, and subcontractor engagement for safety.",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "Company-wide cybersecurity training by FY27 remains an important target.",
+    "period": "By FY27"
+   },
+   {
+    "statement": "Natural Capital agenda: improve data quality, increase renewable energy adoption, strengthen energy and water efficiency, improve waste recovery, deepen use of recycled and lower-impact construction inputs.",
+    "period": "Ongoing"
+   },
+   {
     "statement": "Going forward, our focus will remain on stronger supervision, proactive hazard reporting, contractor safety capability, near-miss learning and consistent implementation of HSE controls across all project locations. Our objective is clear: to deliver every project with discipline while ensuring that every person returns home safely.",
-    "period": "FY27 and beyond"
+    "period": "FY27 onwards"
    },
    {
     "statement": "India's infrastructure capital-expenditure cycle remains firmly in an expansionary phase. CRISIL Intelligence estimates India's infrastructure capital expenditure will rise to Rs 90 to 100 lakh crore over the five fiscals FY2025-26 to FY2029-30, an increase of approximately 60 per cent over the Rs 59 lakh crore spent during FY2020-21 to FY2024-25, with the private sector expected to take a materially larger share of the next-cycle capex.",
@@ -408,11 +464,11 @@
    },
    {
     "statement": "The combination of expanding public capex and a co-moving private capex cycle is supportive of medium-term demand for infrastructure and industrial construction services.",
-    "period": "Medium-term"
+    "period": "medium-term"
    },
    {
-    "statement": "Global infrastructure capital requirements are estimated at more than USD 106 trillion by 2040, and global electricity demand will rise by at least 40 per cent over the coming decade.",
-    "period": "By 2040"
+    "statement": "Global electricity demand will rise by at least 40 per cent over the coming decade, and global infrastructure capital requirements are estimated at more than USD 106 trillion by 2040.",
+    "period": "by 2040"
    },
    {
     "statement": "Management expects sector growth to recover through FY2026-27 after a soft FY2025-26, with diversified, multi-segment players better placed than road-focused contractors, and with increasing emphasis on execution capability, project complexity, and working-capital discipline.",
@@ -427,8 +483,8 @@
     "period": "FY2026-27"
    },
    {
-    "statement": "Viksit Bharat 2047 framework provides the long-run policy backdrop against which infrastructure investment is now framed, with NITI Aayog's analysis envisaging GDP rising from approximately USD 4.18 trillion in 2025 to USD 30 trillion by 2047.",
-    "period": "2025-2047"
+    "statement": "Beyond the FY2026-27 horizon, the Viksit Bharat 2047 framework provides the long-run policy backdrop against which infrastructure investment is now framed, with NITI Aayog's analysis envisaging GDP rising from approximately USD 4.18 trillion in 2025 to USD 30 trillion by 2047.",
+    "period": "2047"
    }
   ],
   "orders_or_contracts": [
@@ -445,15 +501,15 @@
     "value_cr": 72259
    },
    {
-    "statement": "Consolidated order book of Rs 83,004 crore as of FY26 end",
+    "statement": "Consolidated order book of Rs 83,004 crore as of FY26",
     "value_cr": 83004
    },
    {
-    "statement": "Order inflow in FY26 was Rs 31,884 crore, led by Mining (37%), Buildings (24%), Water & Railways (23%)",
+    "statement": "Order inflow in FY26: Rs 31,884 crore",
     "value_cr": 31884
    },
    {
-    "statement": "BharatNet middle-mile network orders worth Rs 10,804 crore (includes O&M) received from BSNL",
+    "statement": "BharatNet middle-mile network orders worth Rs 10,804 crore (includes O&M) from BSNL",
     "value_cr": 10804
    },
    {
@@ -477,508 +533,101 @@
     "value_cr": 72259.29
    },
    {
-    "statement": "The transaction price allocated to the remaining performance obligations (excluding obligations towards operations and maintenance works beyond three years and non-moving orders) is Rs 83,004.22 crores as at March 31, 2026 (March 31, 2025: Rs 71,568.25 crores), which will be recognised as revenue over the respective project durations.",
+    "statement": "The transaction price allocated to the remaining performance obligations (excluding obligations towards operations and maintenance works beyond three years and non-moving orders) is Rs 83,004.22 crores as at March 31, 2026",
     "value_cr": 83004.22
    }
   ],
   "risks": [
-   "Execution affected by statutory clearances, land and right-of-way issues, input cost fluctuations, supply chain challenges, working capital cycles and competitive pressures",
-   "Extended receivable cycles, approvals, right-of-way constraints and project-specific mobilisation conditions",
-   "Escalating tensions and conflicts in the global arena creating uncertainty in operating environment",
-   "Projects are larger, timelines are stringent, compliance expectations are higher and clients expect stronger technology, safety and sustainability practices",
+   "statutory clearances",
+   "land and right-of-way issues",
+   "input cost fluctuations",
+   "supply chain challenges",
+   "working capital cycles",
+   "competitive pressures",
+   "extended receivable cycles",
+   "approvals",
+   "project-specific mobilisation conditions",
+   "global geopolitical uncertainty",
    "Sector-level funding-cycle stress in water and select state-funded projects",
-   "Extended receivable cycles impacting working capital",
+   "Extended receivable cycles affecting working capital",
    "Right-of-way issues and approval-related phasing in select projects",
-   "Elevated working-capital requirements (net working capital days expanded to 119 in Q3 FY26, normalized to 97 in Q4 FY26)",
+   "Elevated working-capital requirements (net working capital days expanded to 119 days in Q3 FY26, normalized to 97 days in Q4 FY26)",
    "Employee turnover rate rose to 23.03%",
-   "Cybersecurity and data privacy risks",
-   "Environmental and climate-related risks (emissions, water, waste)",
-   "Human rights and labour practice risks across value chain",
-   "Project execution risks from funding stress, approvals, and site readiness",
+   "Cybersecurity and data breach risks",
+   "Environmental non-compliance risk (nil reported in FY26)",
+   "Human rights complaints risk (zero reported in FY26)",
+   "Project execution risks from funding stress, approval delays, collection visibility",
    "High-risk construction activities across multiple sites",
    "Subcontractor interfaces",
-   "Work-at-height hazards",
-   "Excavation safety risks",
-   "Electrical safety risks",
-   "Equipment operation risks",
-   "Traffic management risks",
-   "Chemical handling risks",
-   "Fire safety risks",
-   "Value chain partner safety compliance (29% of FY26 spend assessed)",
-   "Energy-cost transmission risks from the Middle East conflict",
-   "Geopolitical risk and fragmented trade",
-   "Dispersion between institutional growth projections (IMF 6.5% vs Moody's 6.0% for India FY2026-27)",
-   "Consistent utilisation of community facilities remains an area for continued strengthening (CSR project)",
-   "Conversion of skills into regular income remains partial and uneven (CSR livelihood component)",
-   "Formal governance structures, financial contribution systems, regular meetings, role clarity and structured decision-making are still evolving (CSR community governance)",
-   "Political and regulatory risks: Operations across multiple states expose the Company to varied administrative and policy conditions leading to clearance delays, project disruptions or contractual uncertainties.",
-   "Competition risks: Increase in operators in niche project segments creating pressure on pricing and margins.",
-   "Operational risks: Complex project requirements involving subcontractors, vendors, designs, RoW and mobilization leading to delays, cost overruns and execution inefficiencies.",
-   "Market risks: Order wins depend on states, departments and sectoral opportunities creating volatility in order inflow.",
-   "Working capital risks: Project delays, cost overruns and delayed collections increase working capital requirements leading to higher borrowings and finance costs.",
-   "Contract and claims risks: Competitive environment can lead to disputes and claims resulting in litigation, delayed recoveries and margin pressure.",
-   "Cyber security risks: Increasing use of IT and interconnected systems creating data confidentiality, integrity and business continuity risks.",
-   "Talent risks: High infrastructure activity increases demand for specialized skills leading to resource shortages and retention challenges.",
-   "Financial risks: Exposure to interest rates, liquidity, working capital and market volatility creating profitability and cash flow pressure.",
-   "Supply chain risks: Geopolitical volatility and input availability concerns leading to procurement delays and cost volatility.",
-   "Climate change risks: Heavy rains, changing weather patterns and water availability risks causing execution disruption, safety risks and higher contingencies.",
+   "Work-at-height, excavation, electrical, equipment, traffic, chemical, fire hazards",
+   "Value chain partner safety performance (29% of spend assessed)",
+   "Fatalities (1 employee, 1 worker in FY26)",
+   "Regulatory compliance across project sites",
+   "energy-cost transmission risks from the Middle East conflict",
+   "geopolitical risk",
+   "fragmented trade",
+   "synchronised monetary tightening",
+   "dispersion between institutional projections on near-term macroeconomic outcomes",
+   "Political and regulatory risks: Clearance delays, project disruptions or contractual uncertainties across multiple states",
+   "Competition risks: Pressure on pricing and margins due to increase in operators in niche project segments",
+   "Operational risks: Delays, cost overruns and execution inefficiencies from complex project requirements involving subcontractors, vendors, designs, RoW and mobilization",
+   "Market risks: Volatility in order inflow as order wins depend on states, departments and sectoral opportunities",
+   "Working capital risks: Higher borrowings and finance costs due to project delays, cost overruns and delayed collections",
+   "Contract and claims risks: Litigation, delayed recoveries and margin pressure from disputes and claims in competitive environment",
+   "Cyber security risks: Data confidentiality, integrity and business continuity risks from increasing use of IT and interconnected systems",
+   "Talent risks: Resource shortages and retention challenges due to high infrastructure activity increasing demand for specialized skills",
+   "Financial risks: Profitability and cash flow pressure from exposure to interest rates, liquidity, working capital and market volatility",
+   "Supply chain risks: Procurement delays and cost volatility from geopolitical volatility and input availability concerns",
+   "Climate change risks: Execution disruption, safety risks and higher contingencies from heavy rains, changing weather patterns and water availability risks",
+   "financial risks",
+   "operational risks",
+   "sectoral risks",
+   "sustainability (particularly, ESG related risks)",
+   "information risks",
+   "cyber security risks",
    "Corporate governance risks including legal and financial risks, reputational damage, decreased stakeholder trust, and decreased shareholder value",
-   "Climate change-related extreme weather occurrences putting operations and employee health and safety at danger",
+   "Climate change-related extreme weather occurrences putting operations and employee health and safety at risk",
    "Water scarcity harming operations and causing economic disruption",
-   "Inadvertent non-compliance with current and forthcoming waste legislation incurring financial penalties and harming reputation",
-   "Worker safety and community disruption having significant social and economic consequences",
-   "Falling objects",
-   "Slips and trips",
-   "Fall from height",
-   "Mechanical and electrical risks",
-   "Chemical exposure",
-   "Revenue and profit from construction contracts are subject to revisions as contracts progress to completion due to dependence on estimates of future costs.",
-   "When estimates indicate a loss will be incurred, the loss is provided for in the period it becomes probable.",
-   "Trade receivables and contract assets recoverability involves management judgement considering ageing status, litigation evaluation, and likelihood of collection.",
-   "Inventory net realisable value estimation involves future selling prices and costs to make the sale.",
-   "Fair value measurements for some assets use Level 3 inputs and third-party/internal valuers, with fluctuations reported to the Board.",
-   "Provision for employee benefits uses actuarial assumptions including discount rate, expected return on plan assets, compensation increase rates, and mortality rates.",
-   "Provision for income taxes involves significant judgments including uncertain tax positions and MAT credit entitlement recoverability.",
+   "Inadvertent non-compliance with current and forthcoming waste legislation incurring financial penalties and reputational harm",
+   "Social risks such as worker safety and community disruption",
+   "The Company is subjected to VAT assessments in various states where projects were executed. Basing on applicable VAT rules of various states the Company estimated the VAT liability and provided in the book of accounts. The VAT assessments in different states are at different stages and on some of the assessment orders, the Company made appeals and they are at various tribunals and courts.",
+   "Trade receivables and contract assets of the Holding Company amounting to Rs 3,975.65 crores and Rs 10,343.11 crores respectively, represents approximately 55.06% of the total assets of the Group as at March 31, 2026. Recoverability involves significant judgement regarding ageing status, historical payment records, evaluation of litigations, and likelihood of collection.",
+   "Lower turnover and profitability reported during the year impacting Return on Equity (7.84% vs 10.89%) and Return on Capital Employed (10.25% vs 14.86%)",
+   "High utilization of borrowings due to low collections from customers leading to increase in Debt-Equity Ratio (0.30 vs 0.21)",
+   "Audit trail feature not enabled for certain changes made using access rights and/or underlying SQL database in accounting software",
+   "Contract costs may exceed total expected revenue",
+   "Foreign exchange fluctuations",
+   "Tax regulation interpretation uncertainties",
+   "Impairment of financial assets",
+   "Contingent liabilities",
+   "Revenue and profit from construction contracts are subject to revisions as contracts progress due to estimation uncertainty in future labour costs and productivity efficiencies.",
+   "Losses on contracts are provided for when they become probable.",
+   "The Group is subject to VAT assessments in various states at different stages, with some appeals pending at tribunals and courts.",
+   "Fair value measurements involve significant judgment and use of Level 1/Level 2/Level 3 inputs; where Level 1 inputs are not available, third-party valuers are engaged.",
+   "Provision for employee benefits depends on actuarial assumptions including discount rate, expected return on plan assets, salary escalation, and mortality rates.",
+   "Provision for income taxes and MAT credit entitlement involve significant judgment and are reviewed each reporting period.",
    "Provision for onerous contracts requires estimating future costs and quantities.",
-   "Indirect tax (VAT) litigations across various states are at different stages with appeals at tribunals and courts.",
-   "Litigation on Dubai real estate project affecting recoverability of advance of Rs 233 crore by NCC Infrastructure Holdings Mauritius Pte. Ltd.",
-   "Concentration of trade receivables risk with Government organisations and normal delays in collections",
-   "Provision for impairment in value of investments in Nagarjuna Construction Company International LLC, Oman (Rs 193.37 crore) and Paschal Form Work (India) Private Limited (Rs 3.46 crore)",
-   "Allowance for doubtful trade receivables and unbilled revenue",
-   "Loans to subsidiaries considered doubtful (Rs 21.50 crore as at March 31, 2026)",
-   "Trade receivables and contract assets represent approximately 55.06% of total assets of the Group",
-   "Significant judgements involved in assessing recoverability of trade receivables and contract assets",
-   "Lower collections from customers leading to high utilization of borrowings",
-   "Lower turnover and profitability reported during the year",
-   "Concentration of trade receivables risk with government organisations though there may be normal delays in collections",
-   "Project under litigation between related party and buyer in Dubai real estate project",
-   "Investment property under construction temporarily suspended, completion expected within next 3 years",
-   "Claims against the Group not acknowledged as debt including disputed tax liabilities (sales tax, GST, service tax, central excise)",
-   "Disputes with National Highways Authority of India (NHAI) including amounts retained in Escrow Account",
-   "The Group has filed claims and counter claims in several legal disputes related to construction contracts pending before legal authorities",
+   "Impairment of non-financial assets is assessed based on recoverable amount (fair value less cost to sell or value in use) at CGU level.",
+   "Expected credit loss model is used for financial assets not fair valued through profit or loss; trade receivables measured at lifetime ECL.",
+   "Derivative financial instruments are not hedge accounted; gains/losses from fair value changes go directly to profit or loss.",
+   "Concentration of trade receivables risk with government organisations and normal delays in collections",
+   "Litigation related to Dubai real estate project affecting recoverability of advances",
+   "Benami property proceedings risk (though none initiated or pending)",
+   "Crypto currency or virtual currency trading/investment risk (though none during the year)",
    "Commodity price risk (steel, cement)",
    "Interest rate risk on floating rate borrowings",
    "Foreign currency risk",
    "Credit risk on trade receivables and contract assets",
-   "Liquidity risk",
-   "Legal/statutory reserve requirements in foreign subsidiaries",
-   "Litigation risks in subsidiaries (OBIL vs NHAI arbitration, Savitra Agri land cases, Nagarjuna Contracting Co. lawsuit)"
-  ],
-  "borrowings": [
-   {
-    "lender_or_type": "State Bank of India",
-    "amount_cr": null,
-    "note": "Listed as banker"
-   },
-   {
-    "lender_or_type": "Canara Bank",
-    "amount_cr": null,
-    "note": "Listed as banker"
-   },
-   {
-    "lender_or_type": "Punjab National Bank",
-    "amount_cr": null,
-    "note": "Listed as banker"
-   },
-   {
-    "lender_or_type": "Indian Overseas Bank",
-    "amount_cr": null,
-    "note": "Listed as banker"
-   },
-   {
-    "lender_or_type": "ICICI Bank",
-    "amount_cr": null,
-    "note": "Listed as banker"
-   },
-   {
-    "lender_or_type": "Standard Chartered Bank",
-    "amount_cr": null,
-    "note": "Listed as banker"
-   },
-   {
-    "lender_or_type": "IDBI Bank",
-    "amount_cr": null,
-    "note": "Listed as banker"
-   },
-   {
-    "lender_or_type": "Union Bank of India",
-    "amount_cr": null,
-    "note": "Listed as banker"
-   },
-   {
-    "lender_or_type": "IndusInd Bank",
-    "amount_cr": null,
-    "note": "Listed as banker"
-   },
-   {
-    "lender_or_type": "Punjab & Sind Bank",
-    "amount_cr": null,
-    "note": "Listed as banker"
-   },
-   {
-    "lender_or_type": "Indian Bank",
-    "amount_cr": null,
-    "note": "Listed as banker"
-   },
-   {
-    "lender_or_type": "Export Import Bank of India",
-    "amount_cr": null,
-    "note": "Listed as banker"
-   },
-   {
-    "lender_or_type": "Karnataka Bank",
-    "amount_cr": null,
-    "note": "Listed as banker"
-   },
-   {
-    "lender_or_type": "Yes Bank",
-    "amount_cr": null,
-    "note": "Listed as banker"
-   },
-   {
-    "lender_or_type": "Bank of Maharashtra",
-    "amount_cr": null,
-    "note": "Listed as banker"
-   },
-   {
-    "lender_or_type": "Bank of India",
-    "amount_cr": null,
-    "note": "Listed as banker"
-   },
-   {
-    "lender_or_type": "IDFC First Bank",
-    "amount_cr": null,
-    "note": "Listed as banker"
-   },
-   {
-    "lender_or_type": "Barclays Bank PLC",
-    "amount_cr": null,
-    "note": "Listed as banker"
-   },
-   {
-    "lender_or_type": "Consolidated debt (implied from debt-equity ratio 0.30x and net worth)",
-    "amount_cr": null,
-    "note": "Debt-equity ratio remained prudent at 0.30x; finance cost Rs 645 crore in FY26"
-   },
-   {
-    "lender_or_type": "Long-Term & Short-Term Borrowings",
-    "amount_cr": 2251.33,
-    "note": "Borrowings increased by Rs 767.29 crores from Rs 1484.04 crores during FY2025-26"
-   },
-   {
-    "lender_or_type": "Long-term bank facilities",
-    "amount_cr": 598.0,
-    "note": "CARE AA-; Stable Assigned"
-   },
-   {
-    "lender_or_type": "Long-term bank facilities",
-    "amount_cr": 3000.0,
-    "note": "CARE AA-; Stable Reaffirmed"
-   },
-   {
-    "lender_or_type": "Long-term/Short-term bank facilities",
-    "amount_cr": 21287.0,
-    "note": "CARE AA-; Stable / CARE A1+ Reaffirmed (Enhanced from 21,000)"
-   },
-   {
-    "lender_or_type": "Commercial Paper",
-    "amount_cr": 1000.0,
-    "note": "CARE A1+ Reaffirmed (Carved out of working capital limits)"
-   },
-   {
-    "lender_or_type": "Banks and/or financial institutions",
-    "note": "The Company has been sanctioned working capital limits in excess of Rs. five crores in aggregate from banks and/or financial institutions during the year on the basis of security of current assets of the Company. The quarterly returns/statements filed by the Company with such banks and financial institutions are in agreement with the books of accounts of the Company."
-   },
-   {
-    "lender_or_type": "Consortium of 18 banks",
-    "amount_cr": 1374.99,
-    "note": "Cash Credit and Working Capital Demand Loans secured by pledge of securities held in subsidiaries NCC Infrastructure Holdings Limited and NCC Urban Infrastructure Limited"
-   },
-   {
-    "lender_or_type": "Kotak Mahindra Bank Limited",
-    "amount_cr": 30.46,
-    "note": "Secured by hypothecation of specific assets purchased out of loan, 7.47% to 10.15% interest, 20-28 installments outstanding, monthly"
-   },
-   {
-    "lender_or_type": "Indus Ind Bank Limited",
-    "amount_cr": 0,
-    "note": "Secured by hypothecation of specific assets, loan closed"
-   },
-   {
-    "lender_or_type": "Bank of Bahrain & Kuwait",
-    "amount_cr": 13.07,
-    "note": "Exclusive charge on equipment/machinery, 9.55% to 9.85% interest, 4 installments outstanding, quarterly"
-   },
-   {
-    "lender_or_type": "Karnataka Bank Ltd",
-    "amount_cr": 0,
-    "note": "Exclusive hypothecation charge on machineries/equipments/vehicles, loan closed"
-   },
-   {
-    "lender_or_type": "Bandhan Bank Ltd",
-    "amount_cr": 79.11,
-    "note": "Exclusive charge on machineries/equipment/construction related assets, 7.75% to 8.75% interest, 27 installments outstanding, monthly"
-   },
-   {
-    "lender_or_type": "Punjab & Sindh Bank",
-    "amount_cr": 77.56,
-    "note": "Exclusive hypothecation charge on machineries/equipments/vehicles, 8.15% to 8.30% interest, 32-36 installments outstanding, monthly"
-   },
-   {
-    "lender_or_type": "IDBI Bank Ltd",
-    "amount_cr": 7.14,
-    "note": "Exclusive hypothecation charge on machineries/equipments/vehicles, 7.75% interest, 48 installments outstanding, monthly"
-   },
-   {
-    "lender_or_type": "Standard Chartered Bank",
-    "amount_cr": 187.66,
-    "note": "USD denominated loan $20 Million for TBM import, exclusive charge on equipment, 5.84% interest, 10 installments outstanding, quarterly"
-   },
-   {
-    "lender_or_type": "Punjab National Bank",
-    "amount_cr": 142.18,
-    "note": "Exclusive charge on movable fixed assets for specific project, 9.15% interest, 23 installments outstanding, quarterly"
-   },
-   {
-    "lender_or_type": "Tata Capital Limited",
-    "amount_cr": 11.19,
-    "note": "Secured by hypothecation of specific assets, personal guarantee of promoter, 11% interest, 3-4 installments outstanding, monthly"
-   },
-   {
-    "lender_or_type": "HDB Financial Service Ltd",
-    "amount_cr": 12.47,
-    "note": "Secured by hypothecation of specific assets, 4.71% to 10% interest, 11-21 installments outstanding, monthly"
-   },
-   {
-    "lender_or_type": "John Deere Financial",
-    "amount_cr": 22.12,
-    "note": "Secured by hypothecation of specific assets, 7.25% interest, 46 installments outstanding, monthly"
-   },
-   {
-    "lender_or_type": "Axis Finance Ltd",
-    "amount_cr": 0,
-    "note": "Secured by hypothecation of specific assets, personal guarantee of promoters, loan closed"
-   },
-   {
-    "lender_or_type": "OB Infrastructure Ltd",
-    "amount_cr": 52.65,
-    "note": "Unsecured term loan from related party, 8% interest, 1 installment outstanding, one-time repayment"
-   },
-   {
-    "lender_or_type": "Vehicle Loans - Banks",
-    "amount_cr": 3.66,
-    "note": "Secured by hypothecation of vehicles, 7.15% to 10% interest, repayable in 3-5 years"
-   },
-   {
-    "lender_or_type": "Vehicle Loans - Others",
-    "amount_cr": 2.76,
-    "note": "Secured by hypothecation of vehicles, 7.15% to 10% interest, repayable in 3-5 years"
-   },
-   {
-    "lender_or_type": "Working Capital Demand Loan (Consortium Banks)",
-    "amount_cr": 1374.99,
-    "note": "Secured by hypothecation of stocks, book debts, current assets, collateral security, equitable mortgage of 16 properties, personal guarantee of promoters, 7.50% to 10.55% interest"
-   },
-   {
-    "lender_or_type": "Cash Credit and Overdrafts",
-    "amount_cr": 0,
-    "note": "Secured, part of consortium facilities"
-   },
-   {
-    "lender_or_type": "Commercial Paper",
-    "amount_cr": 125,
-    "note": "Unsecured, issued to Karur Vysya Bank and West Bengal Gramin Bank, 8.00% to 8.60% interest"
-   },
-   {
-    "lender_or_type": "Purchase Invoice Discounting - Banks",
-    "amount_cr": 59.31,
-    "note": "Supply chain financing with IDFC First Bank, Repo rate + 2.25% spread, repayable within 150 days"
-   },
-   {
-    "lender_or_type": "Short term loan - Bank of Bahrain & Kuwait",
-    "amount_cr": 50,
-    "note": "Unsecured, 8% interest"
-   },
-   {
-    "lender_or_type": "Short term loan - Koya And Company Construction Limited",
-    "amount_cr": 0,
-    "note": "Unsecured, 8% interest, previous year only"
-   },
-   {
-    "lender_or_type": "Kotak Mahindra Bank",
-    "amount_cr": 30.46,
-    "note": "Secured by hypothecation of specific assets purchased out of loan, interest 7.47% to 10.15%, monthly installments Jan 2025 to July 2028"
-   },
-   {
-    "lender_or_type": "Indus Ind Bank",
-    "amount_cr": 0,
-    "note": "Loan closed during year"
-   },
-   {
-    "lender_or_type": "Bank of Bahrain & Kuwait",
-    "amount_cr": 13.07,
-    "note": "Exclusive charge on equipment/machinery, coverage 1.15x, quarterly installments to Feb 2027"
-   },
-   {
-    "lender_or_type": "Bandhan Bank",
-    "amount_cr": 79.11,
-    "note": "Exclusive hypothecation charge on machinery/equipment, coverage 1.11x, monthly installments Jan 2026 to June 2028"
-   },
-   {
-    "lender_or_type": "Punjab & Sindh Bank",
-    "amount_cr": 77.56,
-    "note": "Monthly installments, interest 8.15% to 8.30%, to March 2029"
-   },
-   {
-    "lender_or_type": "IDBI Bank",
-    "amount_cr": 7.14,
-    "note": "Monthly installments, interest 7.75%, June 2026 to June 2030"
-   },
-   {
-    "lender_or_type": "Standard Chartered Bank",
-    "amount_cr": 187.66,
-    "note": "USD 20M loan for TBM import, exclusive charge on equipment, DSCR >=1.25x, Gearing <=1x, Debt/EBITDA <=3.5x, quarterly installments Sep 2026 to Dec 2028"
-   },
-   {
-    "lender_or_type": "Punjab National Bank",
-    "amount_cr": 142.18,
-    "note": "Exclusive charge on movable fixed assets, DER 7.36:1, quarterly installments Mar 2027 to Aug 2032"
-   },
-   {
-    "lender_or_type": "Karnataka Bank",
-    "amount_cr": 0,
-    "note": "Loan closed during year"
-   },
-   {
-    "lender_or_type": "NCC Urban - ICICI Bank",
-    "amount_cr": 36.96,
-    "note": "Term loan for Signature Towers, IVY Towers, Lake Springs projects, tenor 48-60 months with 36 months moratorium, first exclusive charge on developer's share of land and property"
-   },
-   {
-    "lender_or_type": "NCC AMSIP Ray - SBI",
-    "amount_cr": 575.66,
-    "note": "Sanctioned limit 804.23 cr, 21 quarterly repayments, floating rate 6M MCLR + 50bps, secured by hypothecation of movable assets, book debts, assignment of contracts, DSRA, pledge of 30.49M shares, NCCL letter of comfort 1,514.27 cr"
-   },
-   {
-    "lender_or_type": "NCC AMISP Marathwada - SBI",
-    "amount_cr": 517.69,
-    "note": "Sanctioned limit 1,040 cr, 21 quarterly repayments, floating rate 6M MCLR + 50bps, secured by hypothecation, charge on book debts, assignment of contracts, DSRA, pledge of 20.37M shares, NCCL letter of comfort 1,040 cr"
-   },
-   {
-    "lender_or_type": "Tata Capital Limited",
-    "amount_cr": 11.19,
-    "note": "Secured by hypothecation of specific assets and personal guarantee of promoter Sri. A.A.V. Ranga Raju, monthly installments Jan 2025 to July 2026"
-   },
-   {
-    "lender_or_type": "HDB Financial Services Ltd",
-    "amount_cr": 12.47,
-    "note": "Monthly installments Apr 2024 to Dec 2027"
-   },
-   {
-    "lender_or_type": "John Deere Financial Services",
-    "amount_cr": 22.12,
-    "note": "Monthly installments Mar 2026 to Jan 2030"
-   },
-   {
-    "lender_or_type": "Axis Finance Ltd",
-    "amount_cr": 0,
-    "note": "One-time repayment July 2025"
-   },
-   {
-    "lender_or_type": "Vehicle Loans - Banks",
-    "amount_cr": 21.08,
-    "note": "Secured vehicle loans from banks"
-   },
-   {
-    "lender_or_type": "Vehicle Loans - Others",
-    "amount_cr": 2.76,
-    "note": "Secured vehicle loans from others"
-   },
-   {
-    "lender_or_type": "Optionally Convertible Debentures - NCC Infra Limited",
-    "amount_cr": 5.0,
-    "note": "0.01% OCD, conversion option extended to March 2029, secured by pledge of Ekana Sportz City shares"
-   },
-   {
-    "lender_or_type": "Unsecured loans from Other Body Corporates",
-    "amount_cr": 35.68,
-    "note": "Unsecured term loans"
-   },
-   {
-    "lender_or_type": "Working Capital Demand Loan (Secured - Banks)",
-    "amount_cr": 1395.49,
-    "note": "Secured by hypothecation of stocks, book debts, current assets, collateral security on movable fixed assets, shares of subsidiaries, equitable mortgage of 16 properties, personal guarantee of promoters. Interest 7.50%-11.25% p.a."
-   },
-   {
-    "lender_or_type": "Current maturities of Long Term Borrowings (Secured)",
-    "amount_cr": 285.26,
-    "note": ""
-   },
-   {
-    "lender_or_type": "Unsecured loan from Bank of Bahrain & Kuwait",
-    "amount_cr": 50.0,
-    "note": "Interest rate 8% p.a."
-   },
-   {
-    "lender_or_type": "Unsecured loan from Varapradha Real Estates Pvt Ltd",
-    "amount_cr": 49.42,
-    "note": "Repayable within one year, interest 11% p.a."
-   },
-   {
-    "lender_or_type": "Commercial Paper (Unsecured)",
-    "amount_cr": 125.0,
-    "note": "Issued to Karur Vysya Bank and West Bengal Gramin Bank, interest 8.00%-8.60% p.a."
-   },
-   {
-    "lender_or_type": "Purchase Invoice Discounting - Banks (Supply Chain Financing)",
-    "amount_cr": 59.31,
-    "note": "Interest Repo rate +2.25% spread, repayable within 150 days"
-   },
-   {
-    "lender_or_type": "Term Loan from Axis Finance Ltd",
-    "amount_cr": null,
-    "note": "Secured by first and exclusive charge on assets financed, collateral charge on two properties, personal guarantee of promoters Sri A.A.V. Ranga Raju, Sri A.G.K. Raju, Sri A.S.N. Raju"
-   },
-   {
-    "lender_or_type": "Unsecured Term Loan from J. Kumar Infraprojects Limited (to J Kumar-NCC Private Limited)",
-    "amount_cr": 35.68,
-    "note": "Interest 9%, repayable within 5 years from last instalment"
-   },
-   {
-    "lender_or_type": "Vehicle Loans",
-    "amount_cr": null,
-    "note": "Secured by hypothecation of vehicles, repayable in 3-5 years, interest 7.15%-10.00% p.a."
-   },
-   {
-    "lender_or_type": "Total borrowings",
-    "amount_cr": 3457.0,
-    "note": "As at March 31, 2026 (March 31, 2025: Rs 1,593.58 crores)"
-   },
-   {
-    "lender_or_type": "Floating rate borrowings",
-    "amount_cr": 2897.68,
-    "note": "As at March 31, 2026 (March 31, 2025: Rs 1,283.77 crores)"
-   },
-   {
-    "lender_or_type": "Short-term borrowings and current portion of long-term borrowings",
-    "amount_cr": 1964.48,
-    "note": "As at March 31, 2026 (March 31, 2025: Rs 1,328.97 crores)"
-   },
-   {
-    "lender_or_type": "Long-term borrowings",
-    "amount_cr": 1492.52,
-    "note": "As at March 31, 2026 (March 31, 2025: Rs 264.61 crores)"
-   }
+   "Liquidity risk"
   ],
   "auditor": {
    "name": "M/s. S R Batliboi & Associates LLP, Chartered Accountants",
    "opinion": "Independent reasonable assurance obtained for all core environmental disclosures and BRSR Core indicators",
    "key_audit_matters": [
-    "Environmental data assurance (GHG, energy, water, waste)",
+    "Environmental disclosures assurance",
     "BRSR Core indicators assurance",
-    "ESG data collection across 186 sites",
     "Trade Receivables and Contract Assets (as described in Note 6, 10, 15 and 15.1 of the standalone financial statements) - Total trade receivables and total contract assets amounting to Rs. 3,335.93 crores and Rs. 9,552.30 crores respectively, represents approximately 56.34% of the total assets of the Company as at March 31, 2026.",
-    "Trade receivables and Contract assets of the Holding company - Total trade receivables and total contract assets of the Holding Company amounting to Rs. 3,975.65 crores and Rs. 10,343.11 crores respectively, represents approximately 55.06% of the total assets of the Group as at March 31, 2026"
+    "Trade receivables and Contract assets of the Holding company - Total trade receivables and total contract assets of the Holding Company amounting to Rs. 3,975.65 crores and Rs. 10,343.11 crores respectively, represents approximately 55.06% of the total assets of the Group as at March 31, 2026. Significant judgements involved in assessing recoverability and determination of allowance for expected credit loss."
    ],
    "qualifications_or_emphasis": [
     "The Compliance of the provisions of Corporate and other applicable laws, rules, regulations, standards is the responsibility of management. My examination was limited to the verification of procedures.",
@@ -986,12 +635,11 @@
     "I have not verified the correctness and appropriateness of financial records and Books of Accounts of the Company.",
     "The title deeds of immovable properties (other than properties where the Company is the lessee and the lease agreements are duly executed in favour of the lessee) disclosed in note 3.4 to the financial statements are held in the name of the Company except one immovable property: Land, Gross Carrying Value 15.00 Crores, Title deeds held in the name of NCC Urban Infrastructure Limited (subsidiary of the Company), Period held December 31, 2020* till date, Reason for not being held in name of company: Company intends to get this registered in its name.",
     "Audit trail feature is not enabled for certain changes made using access rights, as described in note 44 to the financial statements. Further, during the course of our audit we did not come across any instance of audit trail feature being tampered. Additionally, for the reasons stated in note 44 to the financial statements, we are unable to comment whether the audit trail has been preserved by the Company as per the statutory requirements for record retention for one of the accounting software.",
-    "Audit trail feature not enabled for certain changes made using access rights and/or the underlying SQL database",
+    "Audit trail feature not enabled for certain changes made using access rights and/or underlying SQL database in accounting software",
     "Unable to assess whether audit trail has been preserved as per statutory requirements for one accounting software due to absence of specific mention in SOC reports",
-    "Proper books of account not kept for matters stated in paragraph (j)(vi) on reporting under Rule 11(g)",
     "Audit trail feature not enabled for certain changes made using access rights in accounting software (note 50).",
-    "CARO reports of associates Ekana Sportz City Private Limited and Pondicherry Tindivanam Tollway Private Limited not issued till date of auditor's report.",
-    "Audit trail feature in one accounting software not enabled for certain changes made using access rights and/or at underlying SQL database level"
+    "CARO reports of associates Ekana Sportz City Private Limited and Pondicherry Tindivanam Tollway Private Limited not issued by their auditors till the date of auditor's report.",
+    "Audit trail feature in one of the accounting software is not enabled for certain changes made using access rights and/or at the underlying SQL database level"
    ]
   },
   "governance": {
@@ -1000,12 +648,11 @@
     "Sri. Rajender Mohan Malla appointed as Chairman w.e.f. May 24, 2026",
     "Sri. Sisir K. Mishra served as Independent Director up to April 6, 2026",
     "Sri. Sumit Banerjee appointed as Independent Director w.e.f. January 1, 2026",
-    "Sri. Ramesh Kailasam appointed as Independent Director w.e.f. January 1, 2026",
-    "Sri Sumit Banerjee (DIN: 00213826) appointed as Additional Director (Independent) for five years from January 1, 2026 to December 31, 2030, approved by shareholders via postal ballot on January 27, 2026.",
-    "Sri A V N Raju (DIN: 00018965) reappointed as Wholetime Director for five years from May 30, 2026 to May 29, 2031, subject to member approval.",
-    "Sri Rajender Mohan Malla (DIN: 00136657) elected as Chairman of the Board effective May 24, 2026, upon completion of term of Dr A S Durga Prasad (DIN: 00911306) on May 23, 2026.",
-    "Sri Sisir K. Mishra resigned as Company Secretary effective April 6, 2026.",
-    "Sri A Karthik (F13668) appointed as Company Secretary & Compliance Officer effective May 15, 2026.",
+    "Sri Sumit Banerjee (DIN: 00213826) appointed as Additional Director (Independent) for a term of five consecutive years commencing from January 1, 2026 to December 31, 2030, approved by shareholders via postal ballot on January 27, 2026",
+    "Sri A V N Raju (DIN: 00018965) reappointed as Wholetime Director for a period of five years commencing from May 30, 2026 to May 29, 2031, subject to approval of Members",
+    "Sri Rajender Mohan Malla (DIN: 00136657), Independent Director, elected as Chairman of the Board with effect from May 24, 2026, upon completion of term of Dr A S Durga Prasad (DIN: 00911306) on May 23, 2026",
+    "Sri Sisir K. Mishra resigned as Company Secretary with effect from April 6, 2026",
+    "Sri A Karthik (F13668) appointed as Company Secretary & Compliance Officer with effect from May 15, 2026",
     "Sri Sumit Banerjee appointed w.e.f. January 01, 2026",
     "Sri Sisir K Mishra, Company Secretary resigned w.e.f. April 06, 2026",
     "Sri Sumit Banerjee was appointed as Non-Executive and Independent Director on the Board w.e.f. January 1, 2026.",
@@ -1014,8 +661,10 @@
     "Sri A S Krishnan, Vice President (Internal Audit) was appointed w.e.f August 6, 2025.",
     "Sri V Radhakrishna, Director (Projects) retired w.e.f January 31, 2026",
     "Sri N Bangar Raju, Sr. EVP (Commercial) demised on February 15, 2026",
-    "Subsequent to the close of the financial year, the Board of Directors, at its meeting held on May 15, 2026, approved the appointment of Smt. Kausalya Bhupathi Raju as Director (Commercial) with effect from September 1, 2026. The Board also appointed Sri A. Karthik as the Company Secretary and Compliance Officer of the Company with effect from May 15, 2026.",
+    "Smt. Kausalya Bhupathi Raju appointed as Director (Commercial) with effect from September 1, 2026.",
+    "Sri A. Karthik appointed as the Company Secretary and Compliance Officer with effect from May 15, 2026.",
     "Sri. Sumit Banerjee was appointed as Independent Director of the Company effective from January 1, 2026",
+    "On the basis of the written representations received from the directors as on March 31, 2026 taken on record by the Board of Directors, none of the directors is disqualified as on March 31, 2026 from being appointed as a director in terms of Section 164 (2) of the Act",
     "Sri Rajender Mohan Malla appointed w.e.f. July 01, 2024",
     "Smt. Uma Shankar appointed w.e.f. February 08, 2024",
     "Sri Ramesh Kailasam appointed w.e.f. February 08, 2024",
@@ -1026,15 +675,27 @@
     "Sri A Karthik appointed w.e.f. May 15, 2026",
     "Sri Sisir K Mishra appointed w.e.f. October 01, 2024 (up to April 6, 2026)",
     "Sri M.V. Srinivasa Murthy ceased w.e.f. September 30, 2024",
-    "Sri A V N Raju (DIN: 00018965) reappointed as Whole-time Director for 5 years effective May 30, 2026",
-    "Smt. Kausalya Bhupathi Raju appointed as Director (Commercial) with revised remuneration effective September 1, 2026",
-    "Sri A G K Raju (DIN: 00019100) retires by rotation and offers for reappointment",
-    "Sri Utpal H Sheth (DIN: 00081012) retires by rotation and offers for reappointment",
+    "Reappointment of Sri A G K Raju (DIN:00019100) who retires by rotation",
+    "Reappointment of Sri Utpal H Sheth (DIN:00081012) who retires by rotation",
+    "Reappointment of Sri A V N Raju (DIN:00018965) as Whole-time Director for 5 years from May 30, 2026",
+    "Approval of remuneration for Smt. Kausalya Bhupathi Raju, Director (Commercial) as Related Party Transaction",
     "Re-appointment of Sri A V N Raju as Whole-time Director for 5 years w.e.f. May 30, 2026",
     "Appointment of Smt. Kausalya Bhupathi Raju as Director (Commercial) w.e.f. September 1, 2026",
     "Re-appointment of Sri A G K Raju as director liable to retire by rotation",
     "Re-appointment of Sri Utpal H Sheth as director liable to retire by rotation"
    ],
+   "board_size": 11,
+   "board_kmp_training_coverage": "100%",
+   "esg_committee": "Board-level ESG sub-committee",
+   "committees": [
+    "Audit",
+    "Risk",
+    "CSR",
+    "Nomination & Remuneration",
+    "Stakeholder Relationship"
+   ],
+   "policies": "All nine NGRBC principles covered by Board-approved policies",
+   "promoter_holding_pct": 22.81,
    "top_shareholders": [
     {
      "name": "Promoters & Promoters Group",
@@ -1053,26 +714,6 @@
      "pct": 44.47
     },
     {
-     "name": "Bodies Corporate",
-     "pct": 2.61
-    },
-    {
-     "name": "NRIs",
-     "pct": 1.5
-    },
-    {
-     "name": "Banks & Insurance Companies",
-     "pct": 0.48
-    },
-    {
-     "name": "IEPF",
-     "pct": 0.1
-    },
-    {
-     "name": "Unclaimed Suspense Account",
-     "pct": 0.0
-    },
-    {
      "name": "A V S R Holdings Private Limited",
      "pct": 11.06
     },
@@ -1083,6 +724,98 @@
     {
      "name": "ICICI Prudential Large & Mid Cap Fund",
      "pct": 6.77
+    },
+    {
+     "name": "Sri. A. Srinivas Ramaraju",
+     "pct": 0.27
+    },
+    {
+     "name": "Sri. N.R. Alluri",
+     "pct": 0.05
+    },
+    {
+     "name": "Sri. U. Sunil",
+     "pct": 1.12
+    },
+    {
+     "name": "Smt. A. Bharathi",
+     "pct": 0.29
+    },
+    {
+     "name": "Sri. A.V.N. Raju",
+     "pct": 0.64
+    },
+    {
+     "name": "Smt. A. Shyama",
+     "pct": 0.09
+    },
+    {
+     "name": "Smt. A. Subhadra Jyotirmayi",
+     "pct": 0.06
+    },
+    {
+     "name": "Smt. A. V. Satyanarayanamma",
+     "pct": 0.0
+    },
+    {
+     "name": "Smt. A. Arundhati",
+     "pct": 0.59
+    },
+    {
+     "name": "Smt. J. Sridevi",
+     "pct": 0.11
+    },
+    {
+     "name": "Smt. BH. Kaushalya",
+     "pct": 0.03
+    },
+    {
+     "name": "Sri. J. Krishna Chaitanya Varma",
+     "pct": 0.18
+    },
+    {
+     "name": "Smt. A. Sridevi",
+     "pct": 0.02
+    },
+    {
+     "name": "Smt. M. Swetha",
+     "pct": 0.2
+    },
+    {
+     "name": "Sri. A. Sri Harsha Varma",
+     "pct": 0.28
+    },
+    {
+     "name": "Sri. A. Vishnu Varma",
+     "pct": 0.28
+    },
+    {
+     "name": "Smt. A. Sravani",
+     "pct": 0.07
+    },
+    {
+     "name": "Smt. J. Sowjanya",
+     "pct": 0.16
+    },
+    {
+     "name": "Smt. A. Suguna",
+     "pct": 0.69
+    },
+    {
+     "name": "Smt. U. Ramya",
+     "pct": 0.55
+    },
+    {
+     "name": "Narasimha Developers Private Limited",
+     "pct": 0.35
+    },
+    {
+     "name": "Sri Alluri Sanjith Raju",
+     "pct": 0.0
+    },
+    {
+     "name": "Sri Paavan Anish Varma Alluri",
+     "pct": 0.21
     },
     {
      "name": "Sri A V N Raju",
@@ -1096,66 +829,37 @@
      "name": "Sri Utpal H Sheth",
      "pct": 0.2
     }
-   ],
-   "promoter_holding_pct": 22.81
+   ]
   },
   "people": {
    "employees": 12371,
    "key_management": [
     {
-     "name": "Dr. A V S Raju",
-     "role": "Founder & Chairman Emeritus"
-    },
-    {
-     "name": "Dr. A S Durga Prasad",
-     "role": "Independent Director - Chairman (up to May 23, 2026)"
-    },
-    {
-     "name": "Sri. Rajender Mohan Malla",
-     "role": "Independent Director (Chairman w.e.f. May 24, 2026)"
-    },
-    {
-     "name": "Smt. Uma Shankar",
-     "role": "Independent Director"
-    },
-    {
-     "name": "Sri. Ramesh Kailasam",
-     "role": "Independent Director (w.e.f. January 1, 2026)"
-    },
-    {
-     "name": "Sri. Sumit Banerjee",
-     "role": "Independent Director (w.e.f. January 1, 2026)"
-    },
-    {
-     "name": "Sri. Utpal Sheth",
-     "role": "Director"
-    },
-    {
-     "name": "Sri. A A V Ranga Raju",
+     "name": "A A V Ranga Raju",
      "role": "Managing Director"
     },
     {
-     "name": "Sri. A G K Raju",
+     "name": "A G K Raju",
      "role": "Executive Director"
     },
     {
-     "name": "Sri. A S N Raju",
+     "name": "A S N Raju",
      "role": "Whole-time Director"
     },
     {
-     "name": "Sri. J V Ranga Raju",
+     "name": "J V Ranga Raju",
      "role": "Whole-time Director"
     },
     {
-     "name": "Sri. A V N Raju",
+     "name": "A V N Raju",
      "role": "Whole-time Director"
     },
     {
-     "name": "Sri. Sanjay Pusarla",
+     "name": "Sanjay Pusarla",
      "role": "Chief Financial Officer"
     },
     {
-     "name": "Sri. A Karthik",
+     "name": "A Karthik",
      "role": "Company Secretary"
     },
     {
@@ -1184,11 +888,7 @@
     },
     {
      "name": "Sri Sisir K Mishra",
-     "role": "Company Secretary (resigned effective April 6, 2026)"
-    },
-    {
-     "name": "Sri A Karthik",
-     "role": "Company Secretary & Compliance Officer (appointed effective May 15, 2026)"
+     "role": "Company Secretary"
     },
     {
      "name": "Sri A S N Raju",
@@ -1201,42 +901,6 @@
     {
      "name": "Sri Sanjay Pusarla",
      "role": "EVP (F&A) & CFO"
-    },
-    {
-     "name": "Sri Sisir K Mishra",
-     "role": "Company Secretary (resigned w.e.f. April 06, 2026)"
-    },
-    {
-     "name": "Sri Rajender Mohan Malla",
-     "role": "Director"
-    },
-    {
-     "name": "Sri A G K Raju",
-     "role": "Director"
-    },
-    {
-     "name": "Smt Uma Shankar",
-     "role": "Director"
-    },
-    {
-     "name": "Sri Ramesh Kailasam",
-     "role": "Director"
-    },
-    {
-     "name": "Sri Sumit Banerjee",
-     "role": "Director (appointed w.e.f. January 01, 2026)"
-    },
-    {
-     "name": "Sri Utpal Sheth",
-     "role": "Director"
-    },
-    {
-     "name": "Sri J V Ranga Raju",
-     "role": "Director"
-    },
-    {
-     "name": "Sri A V N Raju",
-     "role": "Director"
     },
     {
      "name": "Dr. A S Durga Prasad",
@@ -1291,10 +955,6 @@
      "role": "EVP (F&A) & CFO Finance & Accounts"
     },
     {
-     "name": "Sri Sisir K Mishra",
-     "role": "Company Secretary Secretarial"
-    },
-    {
      "name": "Sri N V N Sudhakara Moorthy",
      "role": "EVP (HR) Human Resources"
     },
@@ -1323,18 +983,6 @@
      "role": "Sr. EVP (Commercial) Purchase"
     },
     {
-     "name": "A A V Ranga Raju",
-     "role": "Managing Director"
-    },
-    {
-     "name": "Sanjay Pusarla",
-     "role": "Chief Financial Officer"
-    },
-    {
-     "name": "Harish Khemnani",
-     "role": "Partner, S.R. Batliboi & Associates LLP (Auditor)"
-    },
-    {
      "name": "A.A.V. Ranga Raju",
      "role": "Managing Director / CEO"
     },
@@ -1345,30 +993,6 @@
     {
      "name": "Sanjay Pusarla",
      "role": "E.V.P (F&A) / CFO"
-    },
-    {
-     "name": "A Karthik",
-     "role": "Company Secretary"
-    },
-    {
-     "name": "Sri. A.A.V. Ranga Raju",
-     "role": "Promoter"
-    },
-    {
-     "name": "Sri. A.G.K. Raju",
-     "role": "Promoter"
-    },
-    {
-     "name": "Sri. A.S.N. Raju",
-     "role": "Promoter"
-    },
-    {
-     "name": "A.A.V. Ranga Raju",
-     "role": "Managing Director / CEO (DIN: 00019161)"
-    },
-    {
-     "name": "A.G.K. Raju",
-     "role": "Executive Director (DIN: 00019100)"
     },
     {
      "name": "Sri A.A.V. Ranga Raju",
@@ -1431,11 +1055,7 @@
      "role": "Key Management Personnel (up to September 30, 2024)"
     },
     {
-     "name": "A V N Raju",
-     "role": "Whole-time Director"
-    },
-    {
-     "name": "Kausalya Bhupathi Raju",
+     "name": "Smt. Kausalya Bhupathi Raju",
      "role": "Director (Commercial)"
     },
     {
@@ -1448,82 +1068,99 @@
     },
     {
      "name": "Smt. Kausalya Bhupathi Raju",
-     "role": "Director (Commercial) (w.e.f. September 1, 2026)"
+     "role": "Director (Commercial) (appointed w.e.f. September 1, 2026)"
     },
     {
      "name": "Sri Utpal H Sheth",
      "role": "Non-Executive Non-Independent Director"
     }
-   ]
+   ],
+   "workers": 19117,
+   "permanent_employees": 7692,
+   "other_than_permanent_employees": 4679,
+   "average_age": 35.93,
+   "personnel_aged_35_or_below_pct": 55.4,
+   "employee_turnover_rate_pct": 23.03,
+   "ltifr_employees": 0.06,
+   "ltifr_workers": 0.12,
+   "training_programmes": 739,
+   "training_man_days": 13713.5,
+   "e_learning_completions": 16635,
+   "employees_health_safety_trained": 9849,
+   "workers_health_safety_trained": 14997,
+   "employees_skill_upgradation": 5464,
+   "performance_review_coverage_pct": 100,
+   "human_rights_training_coverage_pct": 100,
+   "posh_complaints": 0
   },
   "dividend_per_share": 2.2,
   "other_notable": [
-   "36th AGM scheduled for Thursday, August 27, 2026 at 3.00 PM (IST) through VC/OAVM",
-   "E-voting period: August 24, 2026 (9.00 A.M) to August 26, 2026 (5.00 P.M)",
+   "36th AGM scheduled for August 27, 2026 at 3.00 PM (IST) through VC/OAVM",
+   "E-voting period: August 24, 2026 (9.00 AM) to August 26, 2026 (5.00 PM)",
    "Cut-off date for e-voting eligibility: August 20, 2026",
    "Consolidated revenue: Rs 20,944 crore, EBITDA: Rs 1,836 crore, PAT: Rs 724 crore",
    "Standalone revenue: Rs 17,669 crore, EBITDA: Rs 1,448 crore, PAT: Rs 577 crore",
+   "EBITDA margin improved from 8.64% to 8.82%",
    "Standalone operating cash flow improved to Rs 886 crore; net worth increased to Rs 7,574 crore; debt-equity ratio at 0.30x",
-   "EBITDA margin improved from 8.64% to 8.82% despite lower turnover",
    "Order book composition: Buildings 27%, Transportation 20%, Mining 17%, Electrical 17%, Water & Railways 12%, Irrigation & Others 7%",
    "Completed significant projects in FY26 including Silchar Medical College & Hospital, Kasara Dantiwada Pipeline Project, Jabalpur Flyover, Jay Prakash Narayan International Airport Patna, Palamuru Reservoir, BDA Project Odisha, World Trade Centre Delhi and WSP Sukinda Odisha",
-   "739 employee training and awareness programmes with 71% coverage",
-   "571 worker EHS awareness programmes with 98.92% coverage",
-   "4,24,200 kWh solar power generated",
-   "2,49,623 MT recycled/waste-derived inputs procured",
-   "FY26 BRSR disclosures reported on standalone basis with reasonable assurance",
-   "Dividend of Rs 2.20 per share recommended (110% of face value), totaling Rs 138 crore",
-   "Net worth increased by Rs 444 crore through internal profit generation",
-   "Operating cash flow of Rs 886 crore in FY26",
-   "Total income Rs 17,669 crore (standalone)",
-   "Finance cost Rs 645 crore, tax expense Rs 149 crore",
-   "Consolidated revenue Rs 20,944 crore, consolidated PAT Rs 724 crore",
+   "Consolidated revenue FY26: Rs 20,944 crore (mentioned in How We Create Value) / Rs 17,669 crore total income (mentioned in Financial Capital) - discrepancy noted in source",
+   "Consolidated PAT FY26: Rs 724 crore (How We Create Value) / Rs 577 crore (KPI chart) - discrepancy noted in source",
+   "Net worth addition FY26: Rs 444 crore through internal profit generation",
+   "Operating cash flow FY26: Rs 886 crore",
+   "Book value per share FY26: Rs 120.64",
+   "EPS FY26: Rs 9.19",
+   "EBITDA margin FY26: 8.29%",
+   "PAT margin FY26: 3.26%",
+   "Gross block FY26: Rs 3,762 crore",
    "Order book composition FY26: Buildings 27%, Transportation 20%, Mining 17%, Electrical 17%, Water & Railways 12%, Irrigation & Others 7%",
+   "Order inflow composition FY26: Mining 37%, Buildings 24%, Water & Railways 23%",
    "Revenue composition FY26: Construction 78%, Coal Mining 13%, Smart Meters 6%, Tunnels 2%, Real Estate 1%",
-   "Scope 1 emissions 88,331 tCO2e (26% reduction vs FY25), Scope 2 21,573 tCO2e (18% reduction), Scope 3 14,00,080 tCO2e (12% reduction)",
-   "Emission intensity (S1+S2) 6.22 tCO2e/Rs crore (17% improvement)",
-   "Total energy consumed 13,91,292 GJ (25.5% increase), renewable energy 1,527 GJ solar (18% increase), energy intensity 78.7 GJ/Rs crore (improved from 96.3)",
-   "Water withdrawal 22,58,696 KL, water intensity 127.8 KL/Rs crore (15% increase), total waste 27,252 MT (7% increase), recycled inputs 2,49,624 MT (first year tracking)",
-   "LTIFR: employees 0.06, workers 0.12 per million person-hours",
-   "100% permanent employees received performance reviews, 100% employees and workers covered by human rights training, zero POSH complaints",
-   "CSR: 12 active projects, ~16,355 people benefited, rural wage share 30.29% of total wage cost",
+   "Scope 1 emissions: 88,331 tCO2e (26% reduction vs FY25)",
+   "Scope 2 emissions: 21,573 tCO2e (18% reduction vs FY25)",
+   "Scope 3 emissions: 14,00,080 tCO2e (12% reduction vs FY25)",
+   "Emission intensity (S1+S2): 6.22 tCO2e/Rs crore (17% reduction vs FY25)",
+   "Total energy consumed: 13,91,292 GJ (25.5% increase vs FY25)",
+   "Renewable energy consumed: 1,527 GJ (solar) (18% increase vs FY25)",
+   "Energy intensity: 78.7 GJ/Rs crore turnover (improved from 96.3)",
+   "Water withdrawal: 22,58,696 KL (15% increase vs FY25)",
+   "Water intensity: 127.8 KL/Rs crore turnover (7% increase vs FY25)",
+   "Total waste generated: 27,252 MT (first year of tracking)",
+   "Recycled inputs used: 2,49,624 MT (GGBS, fly ash, PPC)",
+   "Solar generation: 424,200 kWh across sites",
+   "Curing compound use reduced fresh water requirement by ~48,000 KL",
+   "Rainwater harvesting ponds: ~51,000 KL storage capacity at central workshops",
+   "GGBS used: 23,240 MT (avoided 16,268 tCO2e)",
+   "Fly ash used: 35,436 MT (avoided 21,261 tCO2e)",
+   "Crushed dismantled concrete reused: 31,480 MT (avoided 3,148 tCO2e)",
+   "10,688 saplings planted in FY26",
+   "Green building portfolio: 1.22 million sq. ft.",
+   "CSR projects: 12 active projects, ~16,355 people benefited",
+   "Rural wage share: 30.29% of total wage cost",
    "MSME sourcing doubled from 10% to 18%",
-   "157 value chain partners (29% of FY26 spend) assessed on ESG parameters",
-   "Digital backbone: Infor LN ERP across 170+ sites, 100+ projects digitally monitored, ISO 27001:2022 certified, Sophos MDR/XDR cybersecurity",
-   "AI/ML adoption planned for finance ageing analysis, procurement analytics, equipment utilisation, smart alerts",
-   "BIM and digital design adoption for complex projects (buildings, metro, rail)",
-   "Process automation across finance, HR, procurement, compliance, site reporting, ESG data capture",
-   "Centre of Excellence for process standardisation, project execution capability, innovation, skill development",
-   "Rainwater harvesting ponds at central workshops (~51,000 KL capacity), curing compound use saved ~48,000 KL fresh water",
-   "GGBS use 23,240 MT (avoided 16,268 tCO2e), fly ash use 35,436 MT (avoided 21,261 tCO2e), crushed concrete reuse 31,480 MT (avoided 3,148 tCO2e)",
-   "10,688 saplings planted, 424,200 kWh solar generated, 1.22 million sq ft green building portfolio",
-   "Standalone Revenue from Operations: Rs 17,463.49 crore (FY26) vs Rs 19,205.78 crore (FY25)",
-   "Standalone Net Profit: Rs 576.76 crore (FY26) vs Rs 759.44 crore (FY25)",
-   "Consolidated Revenue from Operations: Rs 20,823.00 crore (FY26) vs Rs 22,199.36 crore (FY25)",
-   "Consolidated Net Profit attributable to shareholders: Rs 675.32 crore (FY26) vs Rs 819.88 crore (FY25)",
-   "Consolidated Order Book as on March 31, 2026: Rs 83,004 crore",
-   "LTIFR: 0.06 for employees, 0.12 for workers per million person-hours (improved from 0.23)",
-   "Fatalities: 1 employee, 1 worker in FY26",
-   "Health & Safety training: 9,849 employees (80%), 14,997 workers (78%)",
-   "100% of employees and workers covered by human rights training, zero complaints across harassment, discrimination, child labour, forced labour, wages",
-   "Average employee age: 35.93 years; 17.55% aged 35 and below, 55.40% aged 36-45, 27.05% aged 46 and above",
-   "Value chain partners assessed: 157 covering 29% of FY26 spend on ESG parameters",
-   "CSR initiatives in education, healthcare, maternal/child wellness, rural development, housing",
-   "Multiple awards for HSE excellence, sustainability, construction quality, CSR, and governance",
-   "Authorised share capital increased pursuant to merger with NCC Infrastructure Holdings Limited per NCLT Hyderabad order dated January 30, 2026",
-   "Dividend recommended: Rs 2.20 per equity share (110%) of face value Rs 2/- each",
-   "Transfer to Reserves: Rs 350 crore; Retained earnings closing balance: Rs 1,890.69 crore",
-   "Company has 26 subsidiary companies (including step-down subsidiaries) and 6 associate companies as on March 31, 2026.",
-   "No shares issued or allotted under Scheme of Arrangement for amalgamation of NCC Infrastructure Holdings Limited (wholly owned subsidiary) with the Company.",
-   "Paid-up share capital remains unchanged.",
-   "No public deposits accepted during the year.",
-   "Foreign exchange earnings: Nil. Foreign exchange outgo: Travel Rs 1.55 crore; Import of capital goods & material supplies Rs 103.25 crore."
+   "Employee wellbeing investment: 0.24% of revenue (up from 0.17% in FY25)",
+   "100% accident and health insurance for permanent and contract employees",
+   "Zero data breaches reported",
+   "Infor LN covers 170+ operational sites",
+   "100+ active projects digitally monitored",
+   "ISO 27001:2022 certified for Information Security Management",
+   "Sophos MDR/XDR, endpoint/perimeter security, access controls, VAPT, security audits",
+   "AI/ML use cases planned: ageing analysis in finance, procurement analytics, equipment utilisation, smart alerts",
+   "BIM adoption for complex buildings, metro rail, infrastructure projects",
+   "Digital surveying: geo-tagging, digital survey instruments, site progress imaging, remote monitoring",
+   "Procurement digitisation: vendor onboarding, PO workflows, supplier performance, rate contracts, approvals, responsible sourcing",
+   "ESG data collection across 186 sites with defined data owners, review mechanisms, evidence retention, audit trails",
+   "Centre of Excellence supports process standardisation, project execution capability, innovation, skill development, continuous improvement",
+   "FY26 Revenue from Operations (Standalone): Rs 17,463.49 crore",
+   "FY26 PBIDT (Standalone): Rs 1,654.13 crore",
+   "FY26 Net Profit (Standalone): Rs 576.76 crore",
+   "FY26 Revenue from Operations (Consolidated): Rs 20,823.00 crore"
   ],
   "capex_plans": [
    {
-    "item": "PPE / Capital Platform (execution capacity strengthening through equipment and project assets)",
+    "item": "PPE / Capital Platform",
     "amount_cr": 3762,
-    "timeline": "FY26 (gross block)"
+    "timeline": "FY26"
    },
    {
     "item": "Solar plants at workshops",
@@ -1531,7 +1168,7 @@
     "timeline": "Installed capacity increased to 410 KW"
    },
    {
-    "item": "Digital infrastructure (ERP, project monitoring, cybersecurity, AI/ML, automation)",
+    "item": "Digital infrastructure (Infor LN, cybersecurity, AI/ML, automation)",
     "amount_cr": null,
     "timeline": "FY26 priorities"
    },
@@ -1541,39 +1178,39 @@
     "timeline": "FY2025-26"
    },
    {
-    "item": "Import of 14.42 diameter Tunnel Boring Machine (TBM)",
+    "item": "Tunnel Boring Machine (TBM) 14.42 diameter",
     "amount_cr": 187.66,
-    "timeline": "USD denominated loan from Standard Chartered Bank, repayable quarterly from September 16, 2026 to December 16, 2028"
+    "timeline": "FY 2025-26"
    },
    {
-    "item": "Tunnel Boring Machine (TBM) import",
-    "amount_cr": 187.66,
-    "timeline": "2025-26"
+    "item": "NCC AMSIP Ray Private Limited project",
+    "amount_cr": 575.66,
+    "timeline": "As of March 31, 2026"
    },
    {
-    "item": "Estimated amount of contracts remaining to be executed on capital account and not provided for",
-    "amount_cr": 152.46,
-    "timeline": "As at March 31, 2026"
+    "item": "NCC AMISP Marathwada Private Limited project",
+    "amount_cr": 517.69,
+    "timeline": "As of March 31, 2026"
    },
    {
     "item": "Total Capital Expenditure",
     "amount_cr": 653.39,
-    "timeline": "FY2026"
+    "timeline": "Year ended March 31, 2026"
    },
    {
     "item": "Construction Capital Expenditure",
     "amount_cr": 603.33,
-    "timeline": "FY2026"
+    "timeline": "Year ended March 31, 2026"
    },
    {
     "item": "Real Estate Capital Expenditure",
     "amount_cr": 49.1,
-    "timeline": "FY2026"
+    "timeline": "Year ended March 31, 2026"
    },
    {
     "item": "Unallocable Capital Expenditure",
     "amount_cr": 0.96,
-    "timeline": "FY2026"
+    "timeline": "Year ended March 31, 2026"
    }
   ],
   "related_party": [
@@ -1584,7 +1221,7 @@
    },
    {
     "party": "All related party transactions",
-    "nature": "Ordinary course of business, arm's length basis",
+    "nature": "ordinary course of business and conducted on an arm's length basis",
     "amount_cr": null
    },
    {
@@ -1618,27 +1255,17 @@
     "amount_cr": null
    },
    {
-    "party": "NCC Urban Infrastructure Limited",
-    "nature": "Subsidiary",
+    "party": "NCC Urban Infrastructure Limited (subsidiary of the Company)",
+    "nature": "Title deeds of immovable property held in name of subsidiary",
     "amount_cr": 15.0
    },
    {
     "party": "NCC Infrastructure Holdings Mauritius Pte. Ltd.",
-    "nature": "Advance to related party",
+    "nature": "Advance given to a related party",
     "amount_cr": 233
    },
    {
     "party": "Subsidiaries",
-    "nature": "Loans to Subsidiaries",
-    "amount_cr": 268.33
-   },
-   {
-    "party": "Associates",
-    "nature": "Loans to Associates",
-    "amount_cr": 21.16
-   },
-   {
-    "party": "Related parties",
     "nature": "Advances to suppliers, sub-contractors and others",
     "amount_cr": 8.34
    },
@@ -1648,34 +1275,69 @@
     "amount_cr": 14.61
    },
    {
-    "party": "OB Infrastructure Ltd",
-    "nature": "Unsecured term loan from related party",
-    "amount_cr": 52.65
+    "party": "NCC Quantum Technologies Private Limited",
+    "nature": "Equity investment and loans advanced",
+    "amount_cr": 30.0
    },
    {
     "party": "NCC Quantum Technologies Private Limited",
     "nature": "Equity investment and loans advanced",
-    "amount_cr": 286.76
+    "amount_cr": 50.2
    },
    {
-    "party": "NCC AMISP Marathwada Private Limited",
-    "nature": "Funds advanced through intermediary",
-    "amount_cr": 221.92
+    "party": "NCC Quantum Technologies Private Limited",
+    "nature": "Equity investment and loans advanced",
+    "amount_cr": 59.0
    },
    {
-    "party": "NCC AMISP Ray Private Limited",
-    "nature": "Funds advanced through intermediary",
-    "amount_cr": 177.8
+    "party": "NCC Quantum Technologies Private Limited",
+    "nature": "Equity investment and loans advanced",
+    "amount_cr": 41.0
+   },
+   {
+    "party": "NCC Quantum Technologies Private Limited",
+    "nature": "Equity investment and loans advanced",
+    "amount_cr": 5.56
+   },
+   {
+    "party": "NCC Quantum Technologies Private Limited",
+    "nature": "Loans advanced",
+    "amount_cr": 91.0
+   },
+   {
+    "party": "NCC Quantum Technologies Private Limited",
+    "nature": "Loans advanced",
+    "amount_cr": 35.0
+   },
+   {
+    "party": "NCC Quantum Technologies Private Limited",
+    "nature": "Loans advanced",
+    "amount_cr": 40.0
+   },
+   {
+    "party": "NCC Quantum Technologies Private Limited",
+    "nature": "Loans advanced",
+    "amount_cr": 17.0
+   },
+   {
+    "party": "NCC Quantum Technologies Private Limited",
+    "nature": "Loans advanced",
+    "amount_cr": 18.76
+   },
+   {
+    "party": "NCC Quantum Technologies Private Limited",
+    "nature": "Loans advanced",
+    "amount_cr": 2.61
    },
    {
     "party": "Related party (Dubai real estate project)",
-    "nature": "Advance given in earlier years, recoverability dependent on Dubai project",
+    "nature": "Advance given in earlier years; recoverability dependent on Dubai project realisation; favourable court order for AED 162 mn with 5% interest",
     "amount_cr": 233.61
    },
    {
-    "party": "Associates",
-    "nature": "Loans to associates",
-    "amount_cr": 21.16
+    "party": "Related parties (suppliers/sub-contractors)",
+    "nature": "Advances to related parties",
+    "amount_cr": 2.83
    },
    {
     "party": "Associates",
@@ -1683,9 +1345,9 @@
     "amount_cr": 14.61
    },
    {
-    "party": "Related parties",
-    "nature": "Advances to suppliers, sub-contractors and others",
-    "amount_cr": 2.83
+    "party": "UHPFRC Nagpur LLP",
+    "nature": "Loan to associate",
+    "amount_cr": 21.16
    },
    {
     "party": "UHPFRC Nagpur LLP",
@@ -1693,13 +1355,13 @@
     "amount_cr": 2.28
    },
    {
-    "party": "Varapradha Real Estates Private Ltd",
+    "party": "Varapradha Real Estates Private Limited",
     "nature": "Associate",
     "amount_cr": 21.68
    },
    {
     "party": "Paschal Form Work (India) Private Limited",
-    "nature": "Former Associate",
+    "nature": "Associate (ceased w.e.f. Sep 23, 2024)",
     "amount_cr": 0.05
    },
    {
@@ -1708,24 +1370,34 @@
     "amount_cr": 0.19
    },
    {
-    "party": "Matrix Smart Technologies Private Limited",
+    "party": "NCC Foundation",
     "nature": "Enterprise owned by KMP relatives",
-    "amount_cr": 0.04
-   },
-   {
-    "party": "Sridevi Properties",
-    "nature": "Enterprise owned by KMP relatives",
-    "amount_cr": 0.08
+    "amount_cr": 3.75
    },
    {
     "party": "Sirisha Projects Private Limited",
     "nature": "Enterprise owned by KMP relatives",
-    "amount_cr": 0.1
+    "amount_cr": 14.28
    },
    {
-    "party": "NCC Foundation",
+    "party": "Shyamala Agro Farms LLP",
     "nature": "Enterprise owned by KMP relatives",
-    "amount_cr": 3.75
+    "amount_cr": 0.48
+   },
+   {
+    "party": "Sridevi Properties",
+    "nature": "Enterprise owned by KMP relatives",
+    "amount_cr": 0.85
+   },
+   {
+    "party": "Ranga Agri Impex LLP",
+    "nature": "Enterprise owned by KMP relatives",
+    "amount_cr": 0.07
+   },
+   {
+    "party": "Key Management Personnel",
+    "nature": "Remuneration",
+    "amount_cr": 35.62
    },
    {
     "party": "NCC Quantum Technologies Private Limited",
@@ -1735,7 +1407,7 @@
    {
     "party": "NCC AMISP Ray Private Limited",
     "nature": "Ultimate beneficiary of funds",
-    "amount_cr": 124.59
+    "amount_cr": 125.59
    },
    {
     "party": "NCC AMISP Marathwada Private Limited",
@@ -1744,60 +1416,363 @@
    },
    {
     "party": "NCC Quantum Technologies Private Limited",
-    "nature": "Subsidiary - Funds advanced/invested",
+    "nature": "Funds advanced by intermediary to ultimate beneficiaries",
     "amount_cr": 70.1
    },
    {
     "party": "NCC AMISP Ray Private Limited",
-    "nature": "Step-down subsidiary - Funds advanced/invested",
+    "nature": "Ultimate beneficiary of funds from NCC Quantum Technologies",
     "amount_cr": 69.63
    },
    {
-    "party": "NCC AMISP Marathwada Private Limited",
-    "nature": "Step-down subsidiary - Funds advanced/invested",
-    "amount_cr": 17.0
-   },
-   {
-    "party": "NCC AMISP Ray Private Limited",
-    "nature": "Step-down subsidiary - Funds advanced/invested",
-    "amount_cr": 18.76
-   },
-   {
-    "party": "NCC AMISP Ray Private Limited",
-    "nature": "Step-down subsidiary - Funds advanced/invested",
-    "amount_cr": 2.61
-   },
-   {
     "party": "Smt. Kausalya Bhupathi Raju",
-    "nature": "Director (Commercial) - Related party transaction for remuneration",
+    "nature": "Remuneration as Director (Commercial) - Related Party Transaction",
     "amount_cr": null
    },
    {
     "party": "Smt. Kausalya Bhupathi Raju",
-    "nature": "Director (Commercial), sister of promoter directors",
+    "nature": "Appointment as Director (Commercial) and revision in remuneration; sister of promoter directors",
     "amount_cr": null
    }
   ],
+  "borrowings": [
+   {
+    "lender_or_type": "Consolidated debt",
+    "amount_cr": null,
+    "note": "Debt-equity ratio 0.30x in FY26 (up from 0.21x in FY25)"
+   },
+   {
+    "lender_or_type": "Finance cost",
+    "amount_cr": 645,
+    "note": "Payment to providers of capital and cost of working-capital cycle (standalone)"
+   },
+   {
+    "lender_or_type": "Long-Term & Short-Term Borrowings",
+    "amount_cr": 2251.33,
+    "note": "Increased by Rs 767.29 crores from Rs 1484.04 crores during FY2025-26"
+   },
+   {
+    "lender_or_type": "Banks and/or financial institutions",
+    "note": "The Company has been sanctioned working capital limits in excess of Rs. five crores in aggregate from banks and/or financial institutions during the year on the basis of security of current assets of the Company. The quarterly returns/statements filed by the Company with such banks and financial institutions are in agreement with the books of accounts of the Company."
+   },
+   {
+    "lender_or_type": "Consortium of 18 banks",
+    "amount_cr": 1374.99,
+    "note": "Cash Credit and Working Capital Demand Loans; secured by pledge of securities held in subsidiaries NCC Infrastructure Holdings Limited and NCC Urban Infrastructure Limited"
+   },
+   {
+    "lender_or_type": "Current borrowings (working capital demand loans, cash credit and overdraft and purchase invoice discounting)",
+    "amount_cr": 1434.3,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Term loans",
+    "amount_cr": 817.03,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Kotak Mahindra Bank Limited",
+    "amount_cr": 30.46,
+    "note": "Secured by hypothecation of specific assets purchased out of the loan; 75 loans outstanding; interest 7.47% to 10.15%; monthly installments 20 to 28; commencing January 20, 2025 to July 15, 2028"
+   },
+   {
+    "lender_or_type": "Indus Ind Bank Limited",
+    "amount_cr": 0.0,
+    "note": "Secured by hypothecation of specific assets purchased out of the loan; 0 loans outstanding as at March 31, 2026; interest 8.96%; monthly installments 1; commencing June 15, 2021 to April 15, 2025"
+   },
+   {
+    "lender_or_type": "Bank of Bahrain and Kuwait",
+    "amount_cr": 13.07,
+    "note": "Exclusive charge on the entire equipment and machinery purchased out of the loan facility with a cover of minimum 1.15 times; 1 loan outstanding; interest 9.55% to 9.85%; quarterly installments 4; commencing May 31, 2024 to February 28, 2027"
+   },
+   {
+    "lender_or_type": "Karnataka Bank Ltd",
+    "amount_cr": 0.0,
+    "note": "Exclusive Hypothecation charge on the machineries/equipments/ vehicles purchased out of the loan facility; 0 loans outstanding as at March 31, 2026; interest 10.10%; monthly installments 9 to 23; commencing Apr 30, 2022 to February 07, 2026"
+   },
+   {
+    "lender_or_type": "Bandhan Bank Ltd",
+    "amount_cr": 79.11,
+    "note": "Exclusive charge by way of hypothecation of machineries/equipment/other construction related purchased out of BBL's term loan facility with a coverage of 1.11 times; 1 loan outstanding; interest 7.75% to 8.75%; monthly installments 27; commencing January 31, 2026 to June 30, 2028"
+   },
+   {
+    "lender_or_type": "Punjab & Sindh Bank",
+    "amount_cr": 77.56,
+    "note": "Exclusive charge by way of hypothecation of all movable fixed assets including but not limited to accessories of the borrower in relation to the specific project in line with DER of the term loan i.e. DER of 7.36:1 shall be maintained; 18 loans outstanding; interest 8.15% to 8.30%; monthly installments 32 to 36; commencing November 15, 2025 to March 31, 2029"
+   },
+   {
+    "lender_or_type": "IDBI Bank Ltd",
+    "amount_cr": 7.14,
+    "note": "Secured by hypothecation of specific assets purchased out of the loan; 3 loans outstanding; interest 7.75%; monthly installments 48; commencing June 30, 2026 to June 30, 2030"
+   },
+   {
+    "lender_or_type": "Standard Chartered Bank",
+    "amount_cr": 187.66,
+    "note": "USD denominated loan amounting to $20 Million with fixed interest rates (effectively 5.81% to 5.84%) to import 14.42 diameter Tunnel Boring Machine (TBM) with exclusive charge on the entire equipment purchased out of the loan; conditions: DSCR shall not fall below 1.25 times, Gearing shall not exceed 1 times, total Debt/EBITDA shall not exceed 3.5 times; 2 loans outstanding; quarterly installments 10; commencing September 16, 2026 to December 16, 2028"
+   },
+   {
+    "lender_or_type": "Punjab National Bank",
+    "amount_cr": 142.18,
+    "note": "Exclusive charge by way of hypothecation of all movable fixed assets including but not limited to accessories of the borrower in relation to the specific project in line with DER of the term loan i.e. DER of 7.36:1 shall be maintained; 1 loan outstanding; interest 9.15%; quarterly installments 23; commencing March 01, 2027 to August 31, 2032"
+   },
+   {
+    "lender_or_type": "Tata Capital Limited",
+    "amount_cr": 11.19,
+    "note": "Secured by hypothecation of specific assets purchased out of loan, comprising Plant and Machinery and Construction equipment; Personal Guarantee of promoter Sri. A.A.V. Ranga Raju; First and Exclusive Charge on assets being procured/financed and Collateral Charge on two properties; 2 loans outstanding; interest 11.00%; monthly installments 3 to 4; commencing January 15, 2025 to July 5, 2026"
+   },
+   {
+    "lender_or_type": "HDB Financial Service Ltd",
+    "amount_cr": 12.47,
+    "note": "Secured by hypothecation of specific assets purchased out of loan, comprising Plant and Machinery and Construction equipment; 49 loans outstanding; interest 4.71% to 10.00%; monthly installments 11 to 23; commencing April 10, 2024 to December 04, 2027"
+   },
+   {
+    "lender_or_type": "John Deere Financial Services",
+    "amount_cr": 22.12,
+    "note": "Secured by hypothecation of specific assets purchased out of loan, comprising Plant and Machinery and Construction equipment; 1 loan outstanding; interest 7.25%; monthly installments 46; commencing March 4, 2026 to January 4, 2030"
+   },
+   {
+    "lender_or_type": "Axis Finance Ltd",
+    "amount_cr": 0.0,
+    "note": "Secured by Personal Guarantee of promoters Sri. A.A.V. Ranga Raju, Sri A.G.K.Raju and A.S.N.Raju; 0 loans outstanding as at March 31, 2026; interest 11.00%; one-time installment; commencing July 23, 2025"
+   },
+   {
+    "lender_or_type": "OB Infrastructure Ltd (Related Party)",
+    "amount_cr": 52.65,
+    "note": "Unsecured term loan from related party; 1 loan outstanding; interest 8%; one-time installment; commencing December 10, 2025 to December 09, 2026"
+   },
+   {
+    "lender_or_type": "Vehicle Loans from Banks",
+    "amount_cr": 3.66,
+    "note": "Secured by hypothecation of vehicles financed; repayable in equal monthly installments over 3 to 5 years; interest 7.15% to 10.00% per annum"
+   },
+   {
+    "lender_or_type": "Vehicle Loans from Others",
+    "amount_cr": 2.76,
+    "note": "Secured by hypothecation of vehicles financed; repayable in equal monthly installments over 3 to 5 years; interest 7.15% to 10.00% per annum"
+   },
+   {
+    "lender_or_type": "Working Capital Demand Loan (Consortium Banks)",
+    "amount_cr": 1374.99,
+    "note": "Secured by hypothecation against first charge on stocks, book debts and other current assets (excluding specific projects), collateral security on unencumbered movable fixed assets and shares of subsidiaries, equitable mortgage of sixteen properties, personal guarantee of promoters; interest 7.50% to 10.55% per annum"
+   },
+   {
+    "lender_or_type": "Commercial Paper",
+    "amount_cr": 125.0,
+    "note": "Short-term unsecured debt instrument issued to Karur Vysya Bank and West Bengal Gramin Bank; interest 8.00% to 8.60%"
+   },
+   {
+    "lender_or_type": "Purchase Invoice Discounting - Banks (IDFC First Bank)",
+    "amount_cr": 59.31,
+    "note": "Supply chain financing arrangement; suppliers paid by bank; interest Repo rate +2.25% spread; repayable within 150 days from invoice date"
+   },
+   {
+    "lender_or_type": "Bank of Bahrain & Kuwait (Short Term Loan)",
+    "amount_cr": 50.0,
+    "note": "Short term loan at 8% p.a. during the year"
+   },
+   {
+    "lender_or_type": "Current maturities of Long Term Borrowings (Secured)",
+    "amount_cr": 181.25,
+    "note": "Current maturities of secured long term borrowings"
+   },
+   {
+    "lender_or_type": "Current maturities of Long Term Borrowings (Unsecured - Related Party)",
+    "amount_cr": 52.65,
+    "note": "Current maturities of unsecured long term borrowings from related party"
+   },
+   {
+    "lender_or_type": "Borrowings attributable to acquisition/construction of qualifying PPE",
+    "amount_cr": null,
+    "note": "Interest on borrowings capitalized up to date asset is ready for intended use"
+   },
+   {
+    "lender_or_type": "Kotak Mahindra Bank",
+    "amount_cr": 30.46,
+    "note": "Secured by hypothecation of specific assets purchased out of loan; 7.47% to 10.15% interest; 20-32 monthly installments from Jan 2025 to Jul 2028"
+   },
+   {
+    "lender_or_type": "Indus Ind Bank",
+    "amount_cr": 0.22,
+    "note": "Secured by hypothecation of specific assets; 8.96% interest; 1 monthly installment to Apr 2025"
+   },
+   {
+    "lender_or_type": "Bank of Bahrain & Kuwait",
+    "amount_cr": 13.07,
+    "note": "Exclusive charge on equipment/machinery; 9.55% to 9.85% interest; 4 quarterly installments to Feb 2027"
+   },
+   {
+    "lender_or_type": "Bandhan Bank",
+    "amount_cr": 79.11,
+    "note": "Exclusive hypothecation charge on machinery/equipment; 7.75% to 8.75% interest; 27 monthly installments from Jan 2026 to Jun 2028"
+   },
+   {
+    "lender_or_type": "Punjab & Sindh Bank",
+    "amount_cr": 77.56,
+    "note": "Secured by hypothecation of specific assets; 8.15% to 8.30% interest; 32-36 monthly installments from Nov 2025 to Mar 2029"
+   },
+   {
+    "lender_or_type": "IDBI Bank",
+    "amount_cr": 7.14,
+    "note": "Secured by hypothecation of specific assets; 7.75% interest; 48 monthly installments from Jun 2026 to Jun 2030"
+   },
+   {
+    "lender_or_type": "Standard Chartered Bank",
+    "amount_cr": 187.66,
+    "note": "USD denominated loan $20M for TBM import; 5.84% effective interest; 10 quarterly installments from Sep 2026 to Dec 2028; DSCR \u22651.25x, Gearing \u22641x, Debt/EBITDA \u22643.5x"
+   },
+   {
+    "lender_or_type": "Punjab National Bank",
+    "amount_cr": 142.18,
+    "note": "Exclusive charge on movable fixed assets; 9.15% interest; 23 quarterly installments from Mar 2027 to Aug 2032"
+   },
+   {
+    "lender_or_type": "Karnataka Bank",
+    "amount_cr": 13.45,
+    "note": "Exclusive hypothecation charge on machinery/equipment; 10.10% interest; 9-23 monthly installments to Feb 2026"
+   },
+   {
+    "lender_or_type": "ICICI Bank (NCC Urban)",
+    "amount_cr": 36.96,
+    "note": "Term loan for Signature Towers, IVY Towers, Lake Springs projects; 10.50% interest; 48-60 months tenor with 36 months moratorium"
+   },
+   {
+    "lender_or_type": "State Bank of India (AMISP Ray)",
+    "amount_cr": 575.66,
+    "note": "Sanctioned limit \u20b9804.23 cr; 21 quarterly repayments; 6M MCLR + 50bps; secured by hypothecation, charge on assets, pledge of 30.49M shares; NCCL letter of comfort \u20b91,514.27 cr"
+   },
+   {
+    "lender_or_type": "State Bank of India (AMISP Marathwada)",
+    "amount_cr": 517.69,
+    "note": "Sanctioned limit \u20b91,040 cr; 21 quarterly repayments; 6M MCLR + 50bps; secured by hypothecation, charge on assets, pledge of 20.37M shares; NCCL letter of comfort \u20b91,040 cr"
+   },
+   {
+    "lender_or_type": "Tata Capital Limited",
+    "amount_cr": 11.19,
+    "note": "Secured by hypothecation of specific assets and personal guarantee of Sri A.A.V. Ranga Raju; 11.00% interest; 3-4 monthly installments to Jul 2026"
+   },
+   {
+    "lender_or_type": "HDB Financial Services Ltd",
+    "amount_cr": 12.47,
+    "note": "Secured by hypothecation of specific assets; 4.71% to 10.00% interest; 11-23 monthly installments to Dec 2027"
+   },
+   {
+    "lender_or_type": "John Deere Financial Services",
+    "amount_cr": 22.12,
+    "note": "Secured by hypothecation of specific assets; 7.25% interest; 46 monthly installments to Jan 2030"
+   },
+   {
+    "lender_or_type": "Axis Finance Ltd",
+    "amount_cr": 100.0,
+    "note": "Secured by hypothecation of specific assets; 11.00% interest; one-time repayment Jul 2025"
+   },
+   {
+    "lender_or_type": "Vehicle Loans - Banks",
+    "amount_cr": 21.08,
+    "note": "Secured vehicle loans from banks"
+   },
+   {
+    "lender_or_type": "Vehicle Loans - Others",
+    "amount_cr": 2.76,
+    "note": "Secured vehicle loans from others"
+   },
+   {
+    "lender_or_type": "Optionally Convertible Debentures (NCC Infra Limited)",
+    "amount_cr": 5.0,
+    "note": "0.01% OCDs; conversion option extended to Mar 4, 2029; secured by pledge of Ekana Sportz City shares"
+   },
+   {
+    "lender_or_type": "Unsecured loans from Other Body Corporates",
+    "amount_cr": 35.68,
+    "note": "Unsecured term loans from other body corporates"
+   },
+   {
+    "lender_or_type": "Working Capital Demand Loan (Secured - Banks)",
+    "amount_cr": 1395.49,
+    "note": "Secured by hypothecation of stocks, book debts, current assets, movable fixed assets, shares of subsidiaries, equitable mortgage of 16 properties, personal guarantee of promoters. Interest 7.50%-11.25% p.a."
+   },
+   {
+    "lender_or_type": "Current maturities of Long Term Borrowings (Secured)",
+    "amount_cr": 285.26,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Unsecured loan from Banks",
+    "amount_cr": 50.0,
+    "note": "Short term loan from Bank of Bahrain & Kuwait at 8% p.a."
+   },
+   {
+    "lender_or_type": "Unsecured loan from Others",
+    "amount_cr": 49.42,
+    "note": "Includes loan from Varapradha Real Estates Pvt Ltd (Associate) at 11% p.a., repayable within 1 year"
+   },
+   {
+    "lender_or_type": "Commercial Paper",
+    "amount_cr": 125.0,
+    "note": "Issued to Karur Vysya Bank and West Bengal Gramin Bank at 8.00%-8.60% p.a."
+   },
+   {
+    "lender_or_type": "Purchase Invoice Discounting - Banks",
+    "amount_cr": 59.31,
+    "note": "Supply chain financing arrangement at Repo rate +2.25% spread, repayable within 150 days"
+   },
+   {
+    "lender_or_type": "Term Loan from Axis Finance Ltd",
+    "amount_cr": null,
+    "note": "Secured by first and exclusive charge on assets financed, collateral charge on two properties, personal guarantee of promoters Sri A.A.V. Ranga Raju, Sri A.G.K. Raju, Sri A.S.N. Raju"
+   },
+   {
+    "lender_or_type": "Vehicle Loans",
+    "amount_cr": null,
+    "note": "Secured by hypothecation of vehicles, repayable in 3-5 years, interest 7.15%-10.00% p.a."
+   },
+   {
+    "lender_or_type": "Unsecured term loan from J. Kumar Infraprojects Limited to J Kumar-NCC Private Limited",
+    "amount_cr": 35.68,
+    "note": "Interest 9%, repayable within 5 years from last instalment"
+   },
+   {
+    "lender_or_type": "Total borrowings",
+    "amount_cr": 3457.0,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Floating rate borrowings",
+    "amount_cr": 2897.68,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Short-term borrowings and current portion of long-term borrowings",
+    "amount_cr": 1964.48,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Long-term borrowings",
+    "amount_cr": 1492.52,
+    "note": "As at March 31, 2026"
+   }
+  ],
+  "dividend_recommended_cr": 138,
+  "dividend_pct": 110,
   "subsidiaries": [
    {
     "name": "NCC Infrastructure Holdings Limited",
     "holding_pct": 100,
-    "business": "Wholly-owned subsidiary merged with NCC Limited pursuant to Scheme of Arrangement"
+    "business": "Wholly-owned subsidiary merged with NCC Limited per NCLT Hyderabad Bench order dated January 30, 2026"
    },
    {
     "name": "NCC Infrastructure Holdings Limited",
     "holding_pct": 100,
-    "business": "Amalgamated with the Company pursuant to Scheme of Arrangement approved by NCLT Hyderabad Bench vide order dated January 30, 2026, effective February 28, 2026. Dissolved without being wound up."
+    "business": "wholly owned subsidiary"
    },
    {
     "name": "Pachhwara Coal Mining Private Limited",
     "holding_pct": null,
-    "business": "Identified as a material subsidiary for FY 2025-26 under Regulation 16(1)(c) of SEBI LODR Regulations based on audited financial statements for year ended March 31, 2025."
+    "business": "material subsidiary"
    },
    {
     "name": "Pachhwara Coal Mining Private Limited",
     "holding_pct": null,
-    "business": "Coal mining"
+    "business": "coal mining"
    },
    {
     "name": "wholly owned subsidiary company to execute AMISP projects",
@@ -1861,7 +1836,15 @@
    },
    {
     "name": "NCC Urban Infrastructure Limited",
-    "business": "Subsidiary holding title deed of land"
+    "business": "Holds title deeds of immovable property on behalf of the Company"
+   },
+   {
+    "name": "NCC Vizag Urban Infrastructure Limited",
+    "business": "Borrower of loans from the Company"
+   },
+   {
+    "name": "UHPFRC Nagpur LLP",
+    "business": "Borrower of loans from the Company"
    },
    {
     "name": "NCC Infrastructure Holdings Limited",
@@ -1879,74 +1862,64 @@
     "business": "Subsidiary of the Company"
    },
    {
-    "name": "NCC Urban Infrastructure Limited",
-    "holding_pct": null,
-    "business": "Infrastructure"
-   },
-   {
     "name": "OB Infrastructure Limited",
     "holding_pct": null,
-    "business": "Infrastructure"
+    "business": ""
    },
    {
     "name": "Savitra Agri Industrial Park Private Limited",
     "holding_pct": null,
-    "business": "Agri Industrial Park"
+    "business": ""
    },
    {
     "name": "Pachhwara Coal Mining Private Limited",
     "holding_pct": null,
-    "business": "Coal Mining"
+    "business": ""
    },
    {
     "name": "Talaipalli Coal Mining Private Limited",
     "holding_pct": null,
-    "business": "Coal Mining"
+    "business": ""
    },
    {
     "name": "NCC AMISP Marathwada Private Limited",
     "holding_pct": null,
-    "business": "AMISP"
+    "business": ""
    },
    {
     "name": "NCC AMISP Ray Private Limited",
     "holding_pct": null,
-    "business": "AMISP"
+    "business": ""
    },
    {
     "name": "NCC Quantum Technologies Private Limited",
     "holding_pct": null,
-    "business": "Quantum Technologies"
+    "business": ""
    },
    {
     "name": "J.Kumar - NCC Private Limited",
     "holding_pct": null,
-    "business": "Joint Venture"
+    "business": ""
    },
    {
     "name": "NCC Infra Limited",
     "holding_pct": null,
-    "business": "Infrastructure"
+    "business": ""
    },
    {
     "name": "Nagarjuna Construction Company International LLC, Oman",
     "holding_pct": null,
-    "business": "Construction"
+    "business": ""
    },
    {
     "name": "NCC Infrastructure Holdings Mauritius Pte. Ltd.",
     "holding_pct": null,
-    "business": "Infrastructure Holdings"
+    "business": ""
    },
    {
     "name": "Nagarjuna Contracting Company Limited, LLC, Dubai",
     "holding_pct": null,
-    "business": "Contracting"
-   },
-   {
-    "name": "Nagarjuna Facilities Management Services, LLC, Dubai",
-    "holding_pct": null,
-    "business": "Facilities Management"
+    "business": ""
    },
    {
     "name": "NCC Quantum Technologies Private Limited",
@@ -1979,34 +1952,39 @@
     "business": ""
    },
    {
+    "name": "Overseas subsidiaries",
+    "holding_pct": null,
+    "business": "Defined benefit contribution retirement plans per respective state laws; end of service benefits accrued per employment terms"
+   },
+   {
     "name": "NCC Infra Limited",
     "holding_pct": null,
-    "business": "Infrastructure development, issued optionally convertible debentures"
+    "business": "Infrastructure development; issued optionally convertible debentures"
    },
    {
     "name": "NCC Urban Infrastructure Limited (NCC Urban)",
     "holding_pct": null,
-    "business": "Property development, joint development agreements"
+    "business": "Property development; joint development agreements; project development at OMR Chennai, Pallavaram Chennai, JP Nagar Bengaluru"
    },
    {
-    "name": "NCC AMSIP Ray Private Limited",
+    "name": "NCC AMSIP Ray Private Limited (AMISP Ray)",
     "holding_pct": null,
-    "business": "AMISP Ray project, term loan from SBI"
+    "business": "AMISP project with term loan from SBI; construction phase"
    },
    {
-    "name": "NCC AMISP Marathwada Private Limited",
+    "name": "NCC AMISP Marathwada Private Limited (AMISP Marathwada)",
     "holding_pct": null,
-    "business": "AMISP Marathwada project, term loan from SBI"
+    "business": "AMISP project with term loan from SBI; construction phase"
    },
    {
-    "name": "UHPFRC Nagpur LLP",
+    "name": "NCC Infrastructure Holdings Limited",
     "holding_pct": null,
-    "business": "Associate, capital contribution in LLP"
+    "business": "Infrastructure holdings; amalgamated with NCC Limited per ROC filing dated February 28, 2026"
    },
    {
     "name": "NCC Urban Infrastructure Limited",
     "holding_pct": 80,
-    "business": "Real estate and property development"
+    "business": "Real estate development"
    },
    {
     "name": "Pachhwara Coal Mining Private Limited",
@@ -2021,37 +1999,37 @@
    {
     "name": "Nagarjuna Construction Company International L.L.C.",
     "holding_pct": 100,
-    "business": "Construction and contracting"
+    "business": "International construction"
    },
    {
     "name": "NCC Infrastructure Holdings Mauritius Pte Limited",
     "holding_pct": 100,
-    "business": "Investment holding"
+    "business": "Infrastructure holdings"
    },
    {
     "name": "Nagarjuna Contracting Co. L.L.C.",
     "holding_pct": 100,
-    "business": "Construction and contracting"
+    "business": "Contracting"
    },
    {
     "name": "NCC Quantum Technologies Private Limited",
     "holding_pct": 100,
-    "business": "Technology and AMI/SPV projects"
+    "business": "Technology"
    },
    {
     "name": "J Kumar-NCC Private Limited",
     "holding_pct": 51,
-    "business": "Construction joint venture"
+    "business": "Construction"
    },
    {
     "name": "OB Infrastructure Limited",
     "holding_pct": 64.02,
-    "business": "Infrastructure projects"
+    "business": "Infrastructure"
    },
    {
     "name": "NCC Infra Limited",
     "holding_pct": 100,
-    "business": "Infrastructure development"
+    "business": "Infrastructure"
    },
    {
     "name": "Savitra Agri Industrial Park Private Limited",
@@ -2074,14 +2052,29 @@
     "business": "Energy"
    },
    {
+    "name": "NCC Infra Limited",
+    "holding_pct": null,
+    "business": "Infrastructure"
+   },
+   {
     "name": "OB Infrastructure Limited",
     "holding_pct": null,
     "business": "BOT Project"
    },
    {
+    "name": "Pachhwara Coal Mining Private Limited",
+    "holding_pct": null,
+    "business": "Coal Mining"
+   },
+   {
+    "name": "Talaipalli Coal Mining Private Limited",
+    "holding_pct": null,
+    "business": "Coal Mining"
+   },
+   {
     "name": "Savitra Agri Industrial Park Private Limited",
     "holding_pct": null,
-    "business": "Industrial Park"
+    "business": "Agri Industrial Park"
    },
    {
     "name": "CSVS Property Developers Private Limited",
@@ -2156,7 +2149,7 @@
    {
     "name": "J Kumar-NCC Private Limited",
     "holding_pct": null,
-    "business": "Construction JV"
+    "business": "Construction"
    },
    {
     "name": "Nagarjuna Construction Company International L.L.C.",
@@ -2186,77 +2179,77 @@
    {
     "name": "NCC Urban Infrastructure Limited",
     "holding_pct": 80,
-    "business": "Property development"
-   },
-   {
-    "name": "NCC Infra Limited",
-    "holding_pct": 100,
     "business": "Infrastructure"
    },
    {
-    "name": "OB Infrastructure Limited",
-    "holding_pct": 64.02,
-    "business": "Infrastructure"
+    "name": "Pachhwara Coal Mining Private Limited",
+    "holding_pct": 51,
+    "business": "Coal Mining"
+   },
+   {
+    "name": "Talaipalli Coal Mining Private Limited",
+    "holding_pct": 51,
+    "business": "Coal Mining"
    },
    {
     "name": "Savitra Agri Industrial Park Private Limited",
     "holding_pct": 100,
-    "business": "Agri industrial park"
+    "business": "Agri Industrial Park"
    },
    {
     "name": "CSVS Property Developers Private Limited",
     "holding_pct": 100,
-    "business": "Property development"
+    "business": "Property Development"
    },
    {
     "name": "Dhatri Developers & Projects Private Limited",
     "holding_pct": 100,
-    "business": "Property development"
+    "business": "Property Development"
    },
    {
     "name": "JIC Homes Private Limited",
     "holding_pct": 100,
-    "business": "Property development"
+    "business": "Property Development"
    },
    {
     "name": "M A Property Developers Private Limited",
     "holding_pct": 100,
-    "business": "Property development"
+    "business": "Property Development"
    },
    {
     "name": "Mallelavanam Property Developers Private Limited",
     "holding_pct": 100,
-    "business": "Property development"
+    "business": "Property Development"
    },
    {
     "name": "Sushanti Avenues Private Limited",
     "holding_pct": 100,
-    "business": "Property development"
+    "business": "Property Development"
    },
    {
     "name": "Sushanti Housing Private Limited",
     "holding_pct": 100,
-    "business": "Property development"
+    "business": "Property Development"
    },
    {
     "name": "Sushrutha Real Estate Private Limited",
     "holding_pct": 100,
-    "business": "Real estate"
+    "business": "Real Estate"
    },
    {
     "name": "Vera Avenues Private Limited",
     "holding_pct": 100,
-    "business": "Property development"
+    "business": "Property Development"
    },
    {
     "name": "NCC Urban Ventures Private Limited",
     "holding_pct": 100,
-    "business": "Property development"
+    "business": "Urban Ventures"
    },
    {
     "name": "NCC Urban Homes Private Limited",
     "holding_pct": 100,
-    "business": "Property development"
+    "business": "Urban Homes"
    },
    {
     "name": "NCC AMISP Ray Private Limited",
@@ -2271,17 +2264,22 @@
    {
     "name": "NCC Quantum Technologies Private Limited",
     "holding_pct": 100,
-    "business": "Technology"
+    "business": "Quantum Technologies"
    },
    {
     "name": "J. KUMAR - NCC Private Limited",
     "holding_pct": 51,
-    "business": "Joint venture"
+    "business": "Construction JV"
    },
    {
     "name": "Nagarjuna Construction Company International L.L.C.",
     "holding_pct": 100,
-    "business": "International construction"
+    "business": "International Construction"
+   },
+   {
+    "name": "NCC Infrastructure Holdings Mauritius Pte Limited",
+    "holding_pct": 100,
+    "business": "Infrastructure Holdings"
    },
    {
     "name": "Al Mubarakia Contracting Co. L.L.C.",
@@ -2289,19 +2287,14 @@
     "business": "Contracting"
    },
    {
-    "name": "Nagarjuna Contracting Co. L.L.C.",
-    "holding_pct": 100,
-    "business": "Contracting"
-   },
-   {
     "name": "NCCA International Kuwait General Contracts Company L.L.C.",
     "holding_pct": 100,
-    "business": "General contracts"
+    "business": "General Contracts"
    }
   ],
   "contingent_liabilities": [
    {
-    "nature": "Two applications under Section 9 of IBC filed by vendors pending before NCLT Hyderabad",
+    "nature": "Two applications under Section 9 of the IBC Code filed by vendors pending before NCLT, Hyderabad",
     "amount_cr": null
    },
    {
@@ -2313,11 +2306,11 @@
     "amount_cr": 1.55
    },
    {
-    "nature": "CST and Sales Tax Acts - Commissioner of Sales Tax, New Delhi (2009-11 & 2012-14)",
+    "nature": "CST and Sales VAT Acts - Commissioner of Sales Tax, New Delhi (2009-11 & 2012-14)",
     "amount_cr": 2.36
    },
    {
-    "nature": "VAT - High Court of Judicature at Hyderabad for Telangana and Andhra Pradesh (2005-06, 2014-15 to 2017-18)",
+    "nature": "CST and Sales VAT Acts - High Court of Judicature at Hyderabad for the State of Telangana and the State of Andhra Pradesh (2005-06 and 2014-15 to 2017-18)",
     "amount_cr": 42.77
    },
    {
@@ -2329,15 +2322,15 @@
     "amount_cr": 0.44
    },
    {
-    "nature": "VAT - Sales Tax Appellate Tribunal, Andhra Pradesh (2005-09 & 2012-13)",
+    "nature": "VAT - Sales Tax Appellate Tribunal, Andhra Pradesh (2005-09 and 2012-13)",
     "amount_cr": 43.23
    },
    {
     "nature": "VAT - Sr.Joint Commissioner (Appeals), West Bengal (2008-10 & 2012-13)",
-    "amount_cr": 0
+    "amount_cr": 0.0
    },
    {
-    "nature": "Entry Tax - High Court of Judicature at Hyderabad for Telangana and Andhra Pradesh (2012-13)",
+    "nature": "Entry Tax - High Court of Judicature at Hyderabad for the State of Telangana and the State of Andhra Pradesh (2012-13)",
     "amount_cr": 0.99
    },
    {
@@ -2349,15 +2342,15 @@
     "amount_cr": 2.77
    },
    {
-    "nature": "CST, VAT and Sales Tax Acts - Additional Commissioner, Lucknow (2014-15 & 2016-18)",
+    "nature": "CST and Sales VAT Acts - Additional Commissioner, Lucknow (2014-15 and 2016-18)",
     "amount_cr": 26.59
    },
    {
-    "nature": "VAT - Sales Tax Appellate Tribunal, Lucknow (2015-16)",
+    "nature": "CST and Sales VAT Acts - Sales Tax Appellate Tribunal, Lucknow (2015-16)",
     "amount_cr": 4.3
    },
    {
-    "nature": "Sales Tax - High Court of Judicature at Hyderabad for Telangana and Andhra Pradesh (1994-95)",
+    "nature": "Sales Tax - High Court of Judicature at Hyderabad for the State of Telangana and the State of Andhra Pradesh (1994-95)",
     "amount_cr": 0.44
    },
    {
@@ -2377,7 +2370,7 @@
     "amount_cr": 2.92
    },
    {
-    "nature": "Service Tax - High Court of Judicature at Hyderabad for Telangana and Andhra Pradesh (2007-09)",
+    "nature": "Service Tax - High Court of Judicature at Hyderabad for the State of Telangana and the State of Andhra Pradesh (2007-09)",
     "amount_cr": 13.02
    },
    {
@@ -2426,7 +2419,7 @@
    },
    {
     "nature": "GST - Assistant Commissioner of CGST, Delhi (2017-18 to 2020-21)",
-    "amount_cr": 0
+    "amount_cr": 0.0
    },
    {
     "nature": "GST - Superintendent, CGST & CX, CGST Range - XXIV, Division-Jaipur (East) (2019-20)",
@@ -2437,7 +2430,7 @@
     "amount_cr": 2.4
    },
    {
-    "nature": "GST - Sales Taxes Officer, Pulwama (2023-24, 2024-25, 2025-26 April & May)",
+    "nature": "GST - Sales Taxes Officer, Pulwama and 2025-26 (April & May 25) (2023-24, 2024-25)",
     "amount_cr": 7.92
    },
    {
@@ -2449,7 +2442,7 @@
     "amount_cr": 6.51
    },
    {
-    "nature": "GST - Deputy Commissioner of State Taxes, Vijayawada (2021-22; 2023-24)",
+    "nature": "GST - Deputy Commissioner of State Taxes, Vijayawada (2021-22;2023-24)",
     "amount_cr": 0.78
    },
    {
@@ -2463,6 +2456,10 @@
    {
     "nature": "GST - Superintendent, CGST Division, Ropar (2021-22)",
     "amount_cr": 0.08
+   },
+   {
+    "nature": "Possible obligations or present obligations that may but probably will not require outflow of resources",
+    "amount_cr": null
    },
    {
     "nature": "Disputed sales tax / entry tax liability",
@@ -2481,59 +2478,50 @@
     "amount_cr": 35.33
    },
    {
-    "nature": "Other disputed matters",
+    "nature": "Other disputes",
     "amount_cr": 23.03
    },
    {
-    "nature": "Disputes with NHAI (including amounts retained in Escrow Account \u20b918.46 cr)",
+    "nature": "Disputes with NHAI (including amounts retained in Escrow Account)",
     "amount_cr": 512.13
    },
    {
-    "nature": "NHAI claim against OBIL",
+    "nature": "NHAI claim against OB Infrastructure Limited",
     "amount_cr": 493.66
    },
    {
-    "nature": "OBIL counter claim against NHAI",
+    "nature": "Counter claim by OB Infrastructure Limited against NHAI",
     "amount_cr": 103.09
    },
    {
-    "nature": "Legal cases in Savitra Agri Industrial Park Private Limited",
+    "nature": "Legal cases in Civil Court for permanent injunctions restraining subsidiary from possession of 1.78 acres land",
     "amount_cr": null
    },
    {
-    "nature": "Lawsuit in Nagarjuna Contracting Co. L.L.C.",
-    "amount_cr": null
-   },
-   {
-    "nature": "No charges pending for registration with ROC beyond statutory period except certain cases awaiting NOC from lenders",
+    "nature": "Law suit with customer in Nagarjuna Contracting Co. L.L.C.",
     "amount_cr": null
    }
   ],
   "litigation": [
-   "Two applications under Section 9 of the IBC Code filed by vendors pending before NCLT, Hyderabad. Company has contested the applications as no amount is due.",
-   "No such agreement entered into by the Company (referring to agreements binding as defined under clause 5A of paragraph A of Part A of Schedule III of the SEBI Listing Regulations)",
-   "The Company has disclosed the impact of pending litigations on its financial position in its standalone financial statements \u2013 Refer Note 34(i) to the standalone financial statements.",
-   "VAT assessments in various states where projects were executed are at different stages; appeals filed on some assessment orders are at various tribunals and courts.",
-   "Dubai real estate project under litigation between related party and buyer, favourable court order for AED 162 mn with 5% interest received by related party",
-   "Pending litigations impact on consolidated financial position disclosed in Note 37 to consolidated financial statements",
-   "Dubai real estate project under litigation between related party and buyer, favourable court order received for AED 162 mn plus 5% interest",
-   "Disputed sales tax / entry tax liability of \u20b9136.94 cr",
-   "Disputed central excise duty of \u20b90.46 cr",
-   "Disputed GST liability of \u20b9154.78 cr",
-   "Disputed service tax liability of \u20b935.33 cr",
-   "Other disputes of \u20b923.03 cr",
-   "Disputes with NHAI of \u20b9512.13 cr (including \u20b918.46 cr in Escrow Account)",
-   "Claims and counter claims in several legal disputes related to construction contracts pending before legal authorities",
-   "OBIL vs NHAI arbitration: NHAI claim Rs 493.66 Crs, OBIL counter claim Rs 103.09 Crs",
-   "Savitra Agri Industrial Park Private Limited: Cases filed in Honourable High Court of Andhra Pradesh for setting aside alienation of land and Environmental Clearance",
-   "Nagarjuna Contracting Co. L.L.C.: Lawsuit with customer pending before courts",
-   "Subsidiary in Oman: Cases in Civil Court for permanent injunctions restraining possession of 1.78 acres land"
-  ],
-  "plants": [
-   {
-    "location": "Project sites spread all over the Country",
-    "capacity": "The Company does not have any Manufacturing Plants."
-   }
+   "Two applications under Section 9 of the IBC Code filed by vendors are pending before the NCLT, Hyderabad. The Company has contested the aforesaid applications as no amount is due to them.",
+   "material litigations",
+   "The Company has disclosed the impact of pending litigations on its financial position in its standalone financial statements \u2013 Refer Note 34(i) to the standalone financial statements",
+   "The Company is subjected to VAT assessments in various states where projects were executed. Basing on applicable VAT rules of various states the Company estimated the VAT liability and provided in the book of accounts. The VAT assessments in different states are at different stages and on some of the assessment orders, the Company made appeals and they are at various tribunals and courts.",
+   "NCC Infrastructure Holdings Mauritius Pte. Ltd. had given an advance of Rs 233 crore to a related party in the earlier years, the recoverability of the same was dependent on the realisation from earmarked units in a Dubai real estate project as per the sale and purchase agreement with the buyer for development. The project is currently allotted to a new developer by the local authorities and is under litigation between the related party and the buyer.",
+   "Pending litigations impacting consolidated financial position - Refer Note 37 to the consolidated financial statements",
+   "VAT assessments in various states where projects were executed; appeals filed and pending at various tribunals and courts.",
+   "Dubai real estate project under litigation between related party and buyer; favourable court order for AED 162 mn with 5% interest received during current year",
+   "Disputed sales tax / entry tax liability - appeals preferred",
+   "Disputed central excise duty - appeal filed to CESTAT, Bangalore",
+   "Disputed GST liability",
+   "Disputed service tax liability - appeals preferred",
+   "Other disputes",
+   "Disputes with NHAI (including amounts retained in Escrow Account)",
+   "Disputes between OBIL and NHAI referred to arbitration tribunal (NHAI claim Rs 493.66 Crs, OBIL counter claim Rs 103.09 Crs)",
+   "Cases filed in Honourable High Court of Andhra Pradesh for setting aside alienation of land at Sompeta by Andhra Pradesh Industrial Corporation, setting aside Environmental Clearance",
+   "Cases in Civil Court for permanent injunctions restraining subsidiary from possession and enjoyment of land admeasuring 1.78 acres",
+   "Law suit with customer in Nagarjuna Contracting Co. L.L.C. pending before courts",
+   "No charges pending for registration with ROC beyond statutory period except certain cases awaiting NOC from lenders"
   ]
  }
 }
