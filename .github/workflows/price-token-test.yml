@@ -1,0 +1,18 @@
+name: price-token-test
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: Elliottwave0407/fingod-prices
+          token: ${{ secrets.FINGOD_PRICES_TOKEN }}
+          path: fp
+      - run: |
+          cd fp
+          git config user.name market-content-bot && git config user.email bot@users.noreply.github.com
+          date -u +"token test %Y-%m-%dT%H:%M:%SZ" > _token_test.txt
+          git add _token_test.txt && git commit -qm "token write test" && git push -q origin HEAD:main && echo "TOKEN WRITE OK"
