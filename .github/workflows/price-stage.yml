@@ -1,0 +1,35 @@
+name: price-stage
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "price-history-load run id"
+        default: "49084919104"
+permissions:
+  contents: write
+  actions: read
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: price-shard-*
+          path: stage
+          run-id: ${{ github.event.inputs.run_id }}
+          github-token: ${{ github.token }}
+      - run: |
+          mkdir -p /tmp/out
+          for d in stage/price-shard-*; do n=$(basename $d); tar -czf /tmp/out/$n.tgz -C $d .; done
+          ls -la /tmp/out
+          git config user.name market-content-bot && git config user.email bot@users.noreply.github.com
+          git checkout -q --orphan price-staging
+          git rm -rq --cached . 2>/dev/null || true
+          find . -mindepth 1 -maxdepth 1 ! -name .git ! -name stage -exec rm -rf {} +
+          rm -rf stage
+          cp /tmp/out/*.tgz .
+          git add *.tgz
+          git commit -qm "price history staging (temporary, to be deleted)"
+          git push -q -f origin price-staging
