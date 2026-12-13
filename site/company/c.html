@@ -37,6 +37,7 @@ footer{font-size:12px;color:var(--mut);display:grid;gap:4px;padding:4px 2px}
 </style></head><body>
 <div class="back"><a href="index.html">← All companies</a></div>
 <div id="app"><main><p class="mut">Loading…</p></main></div>
+<script src="charts.js"></script>
 <script>
 const id=new URLSearchParams(location.search).get('i')||'';
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -110,7 +111,7 @@ sv+=`<polyline points="${ys.map((v,i)=>X(i).toFixed(1)+','+Y(v).toFixed(1)).join
 let lastm=-1;W.forEach((w,i)=>{const m=w[0].slice(0,7);if(m!==lastm&&(i%1===0)){lastm=m;if(i%4===0||i<2)sv+=`<text x="${X(i).toFixed(1)}" y="242" class="ax" text-anchor="start">${MN[+w[0].slice(5,7)-1]}${w[0].slice(2,4)}</text>`}});sv+='</svg>';
 const f1=v=>v==null?'–':(v>0?'+':'')+v.toFixed(1)+'%';
 const rxrows=(P.rx||[]).map(r=>`<tr><th scope="row">Results filed<br><small>${esc(fdate(r.d))}</small></th><td>₹${r.b.toLocaleString('en-IN')}</td>${[r.r1,r.r5,r.r20].map(v=>`<td class="${v==null?'':v>0?'up':'dn'}">${v==null?'–':f1(v)}</td>`).join('')}</tr>`).join('');
-h+=`<section><h2>The stock${P.n<400?' since listing':', weekly'}</h2>${sv}<p class="note">Closing price on ${esc(P.ex)}, adjusted for splits and bonuses, to ${esc(fdate(P.date))}. 52-week low ₹${P.lo.toLocaleString('en-IN')}, high ₹${P.hi.toLocaleString('en-IN')}. Returns: 1 month ${f1(P.r1m)}, 3 months ${f1(P.r3m)}, 6 months ${f1(P.r6m)}, 1 year ${f1(P.r1y)}${P.mkt1y!=null?' (all stocks, 1 year '+f1(P.mkt1y)+')':''}.${(P.ev||[]).length?' Dashed lines mark result filings.':''}</p>
+h+=`<section><h2>The stock${P.n<400?' since listing':', weekly'}</h2><div id="pxw">${sv}</div><p class="note">Closing price on ${esc(P.ex)}, adjusted for splits and bonuses, to ${esc(fdate(P.date))}. 52-week low ₹${P.lo.toLocaleString('en-IN')}, high ₹${P.hi.toLocaleString('en-IN')}. Returns: 1 month ${f1(P.r1m)}, 3 months ${f1(P.r3m)}, 6 months ${f1(P.r6m)}, 1 year ${f1(P.r1y)}${P.mkt1y!=null?' (all stocks, 1 year '+f1(P.mkt1y)+')':''}.${(P.ev||[]).length?' Dashed lines mark result filings.':''}</p>
 ${rxrows?`<div class="scroll" style="margin-top:12px"><table><thead><tr><th></th><th>Before</th><th>+1d</th><th>+5d</th><th>+20d</th></tr></thead><tbody>${rxrows}</tbody></table></div><p class="note">Absolute moves after each result filing, with no market benchmark.</p>`:''}</section>`}
 // ---------- peers
 if(D.peers){const Pe=D.peers,R0=R||{rev_g:Pe.me[0],em:Pe.me[1],nm:Pe.me[2],pe:Pe.me[3]},gg=v=>v==null?'–':(v>0?'+':'')+v.toFixed(0)+'%',p=v=>v==null?'–':v.toFixed(1)+'%',x=v=>v==null?'–':v.toFixed(0)+'x';
@@ -155,5 +156,6 @@ if(NR&&(NR.positives.length||NR.concerns.length||NR.watch.length)){const L=(t,a)
 h+=`<section id="held"><h2>What we hold for this company</h2><div class="scroll"><table><thead><tr><th>Data</th><th>Status</th><th style="text-align:left">Why, and when we retry</th></tr></thead><tbody>`+Object.keys(nm).map(k=>{const v=LS[k]||['gap',''];const w=String(v[1]||'');const i=w.indexOf(': ');const why=i<0?w:w.slice(0,i),rt=i<0?'':w.slice(i+2);return `<tr><th scope="row">${nm[k]}</th><td><span class="chip ${v[0]==='ok'?'ok':'pt'}">${v[0]==='ok'?'Held':'Not held'}</span></td><td class="l mut">${v[0]==='ok'?'':esc(why.replace(/_/g,' '))}${rt?' — retry: '+esc(rt):''}</td></tr>`}).join('')+'</tbody></table></div></section>'}
 h+=`<footer><span>Sources: exchange result filings, concall transcripts, investor presentations, annual reports, exchange price files and surveillance lists. Data built ${esc(D.asof)}.</span><span>For educational purpose only. Not an investment advice.</span><span>FinGod research desk · machine-read sources; check figures against the filings.</span></footer></main>`;
 document.getElementById('app').innerHTML=h;
+if(P&&window.FGprice)FGprice.mount(document.getElementById('pxw'),id,P);
 }).catch(e=>{console.error(e);document.getElementById('app').innerHTML='<main><p>Company not found.</p></main>'});
 </script></body></html>
