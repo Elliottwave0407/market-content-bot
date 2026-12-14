@@ -29,13 +29,15 @@ for idx, sym in SAMPLES:
         if not isinstance(js, list): o[per] = None; continue
         to = sorted({x.get("toDate") for x in js if isinstance(x, dict) and x.get("toDate")}, key=lambda s: time.strptime(s.title(), "%d-%b-%Y"))
         o[per] = {"n": len(js), "oldest": to[:1], "newest": to[-1:], "dates": to[:12]}
-        if per == "Half-Yearly" and js:
-            old = sorted([x for x in js if isinstance(x, dict) and x.get("xbrl")], key=lambda x: time.strptime(x["toDate"].title(), "%d-%b-%Y"))
+        if per in ("Annual", "Half-Yearly") and js:
+            ys = [x for x in js if isinstance(x, dict) and x.get("toDate") and time.strptime(x["toDate"].title(), "%d-%b-%Y").tm_year >= 2018]
+            ys.sort(key=lambda x: time.strptime(x["toDate"].title(), "%d-%b-%Y"))
             tests = []
-            for x in (old[:1] + old[len(old) // 2:len(old) // 2 + 1]):
-                rr = get(x["xbrl"]); txt = rr.text if rr is not None and rr.status_code == 200 else ""
-                tests.append({"to": x["toDate"], "cons": x.get("consolidated"), "len": len(txt), "tags": [t for t in TAGS if re.search(r"<[\w\-]+:" + t + r"[\s>]", txt)]})
-            o["xbrl_tests"] = tests
+            for x in ys[:1] + ys[-1:]:
+                u = x.get("xbrl") or ""
+                rr = get(u) if u.startswith("http") else None; txt = rr.text if rr is not None and rr.status_code == 200 else ""
+                tests.append({"to": x["toDate"], "cons": x.get("consolidated"), "has_xbrl": bool(u), "len": len(txt), "tags": [t for t in TAGS if re.search(r"<[\w\-]+:" + t + r"[\s>]", txt)], "keys": sorted(x.keys())[:20]})
+            o["xbrl_tests_" + per] = tests
     out[sym] = o
     p(sym, json.dumps(o)[:700])
 os.makedirs("store/coverage", exist_ok=True)
