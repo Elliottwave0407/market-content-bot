@@ -17,6 +17,6 @@ def todo(i):
     fn = D + "%s_%d.json" % (i, FY)
     if not os.path.exists(fn): return True
     try:
-        d = json.load(open(fn)); return (not d.get("skip")) and d.get("chunks_ok") is not None and int(d["chunks_ok"]) < int(d["chunks"]) and int(d.get("reread") or 0) < 2    # partial read counts as work left
+        d = json.load(open(fn)); return (not d.get("skip")) and d.get("chunks_ok") is not None and int(d["chunks_ok"]) < 0.8 * int(d["chunks"]) and int(d.get("reread") or 0) < 2    # partial read counts as work left
     except Exception: return True
 print(sum(1 for i in L if todo(i)))

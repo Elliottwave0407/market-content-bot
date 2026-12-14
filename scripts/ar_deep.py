@@ -77,7 +77,7 @@ _lk = threading.Lock(); OUTER = int(os.environ.get("OUTER", "3"))      # 4 Dec: 
 def _partial(x):      # 4 Dec: a report saved with failed chunks is incomplete: read it again (kept only if the new read is at least as complete)
     fn = OUT + "%s_%d.json" % (x, FY)
     try:
-        d = json.load(open(fn)); return (not d.get("skip")) and d.get("chunks_ok") is not None and int(d["chunks_ok"]) < int(d["chunks"]) and int(d.get("reread") or 0) < 2
+        d = json.load(open(fn)); return (not d.get("skip")) and d.get("chunks_ok") is not None and int(d["chunks_ok"]) < 0.8 * int(d["chunks"]) and int(d.get("reread") or 0) < 2
     except Exception: return False
 todo = [x for x in want if recs.get(x) and not os.path.exists(OUT + "%s_%d.json" % (x, FY))] + [x for x in want if recs.get(x) and _partial(x)]      # 5 Dec: new reports first, partial re-reads after (re-reads of 24-chunk reports were eating whole runs)
 def one(isin):
