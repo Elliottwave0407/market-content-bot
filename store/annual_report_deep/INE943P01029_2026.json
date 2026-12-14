@@ -6,51 +6,61 @@
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 817954,
  "chunks": 21,
- "chunks_ok": 20,
- "reread": 0,
+ "chunks_ok": 21,
+ "reread": 1,
  "facts": {
   "business": {
-   "description": "Dr. Agarwal's Health Care Limited is India's largest eye care service chain with a pan-India presence, operating 288 facilities across 155 cities in 14 states and 5 union territories, plus 19 facilities across 9 African countries. The company provides comprehensive eye care services including surgeries, diagnostics, consultations, opticals, and pharmacy through a hub-and-spoke model.",
+   "description": "Dr. Agarwal's Health Care Limited is India's largest eye care service chain with a pan-India presence, operating 288 facilities across 155 cities in 14 states and 5 union territories, plus 19 facilities across 9 African countries. The company provides comprehensive eye care services including surgeries, consultations, diagnostics, opticals, and pharmacy through a hub-and-spoke model.",
    "products": [
     {
      "name": "Cataract Surgeries",
      "share_of_revenue_pct": 73.0,
-     "note": "73.0% of total surgical volume (3,23,245 surgeries in FY26)"
+     "note": "73.0% of total surgical volume (3,23,245 surgeries in FY26); includes SICS, Phacoemulsification, Robotic Cataract Surgery, Glued IOL"
     },
     {
      "name": "Refractive Surgeries",
-     "share_of_revenue_pct": 22.1,
-     "note": "22.1% of total surgical volume"
+     "share_of_revenue_pct": null,
+     "note": "Includes LASIK (Zyoptix, Intra-Lase), SMILE, PRK, ICL"
     },
     {
      "name": "Retinal Procedures",
-     "share_of_revenue_pct": 4.9,
-     "note": "4.9% of total surgical volume"
-    },
-    {
-     "name": "Other Surgeries (Corneal, Glaucoma, Oculoplasty, etc.)",
      "share_of_revenue_pct": null,
-     "note": "Includes corneal transplants, Pinhole Pupilloplasty, glaucoma surgery, oculoplasty, squint surgery"
+     "note": "Includes Intravitreal Injections, Vitrectomy, Laser Photocoagulation, Scleral Buckling, Glaucoma surgery incl. MIGS"
     },
     {
-     "name": "Diagnosis, Consultations and Others",
+     "name": "Corneal Procedures",
+     "share_of_revenue_pct": null,
+     "note": "Includes Corneal Transplantation, Pinhole Pupilloplasty (PPP), CAIRS, PDEK"
+    },
+    {
+     "name": "Other Surgeries",
+     "share_of_revenue_pct": null,
+     "note": "Includes Oculoplasty, Glaucoma, Eyelid reconstruction, Tear duct surgery, Prosthetics, Aesthetics, Squint Surgery"
+    },
+    {
+     "name": "Diagnosis, Consultations & Non-Surgical Treatment",
      "share_of_revenue_pct": 13.0,
-     "note": "13.0% of Revenue from Operations"
+     "note": "13.0% of Revenue from Operations; includes doctor consultation, diagnostic services, retinal laser therapy, dry eye treatment"
     },
     {
      "name": "Eye Care Related Pharma Products",
      "share_of_revenue_pct": 8.4,
-     "note": "8.4% of Revenue from Operations"
+     "note": "8.4% of Revenue from Operations; ophthalmic and nutraceutical products prescribed by doctors"
     },
     {
      "name": "Opticals, Contact Lens, Accessories",
      "share_of_revenue_pct": 11.9,
-     "note": "11.9% of Revenue from Operations"
+     "note": "11.9% of Revenue from Operations; spectacles, frames, prescription/non-prescription lenses, contact lenses, eye care accessories"
+    },
+    {
+     "name": "Surgeries (Overall)",
+     "share_of_revenue_pct": 66.7,
+     "note": "66.7% of Revenue from Operations for twelve months ending March 31, 2026"
     },
     {
      "name": "Surgical Services (Cataract, Refractive, Retina, Glaucoma, Cornea)",
      "share_of_revenue_pct": null,
-     "note": "Revenue from surgeries reached Rs 1,387.43 Crores in FY26"
+     "note": "Income from surgeries reached Rs 1,387.43 Crores in FY26"
     },
     {
      "name": "Consultations",
@@ -65,57 +75,52 @@
     {
      "name": "Opticals, Contact Lenses & Accessories",
      "share_of_revenue_pct": null,
-     "note": "Sales surged to Rs 270.53 Crores in FY26"
+     "note": "Sales surged to Rs 270.53 Crores in FY26 from Rs 216.21 Crores"
     },
     {
      "name": "Pharmaceutical Products",
      "share_of_revenue_pct": null,
-     "note": "Sales reached Rs 175.59 Crores in FY26"
+     "note": "Sales reached Rs 175.59 Crores in FY26 from Rs 139.07 Crores"
     },
     {
      "name": "Annual Maintenance Contracts",
      "share_of_revenue_pct": null,
-     "note": "Income stood at Rs 0.10 Crores in FY26"
+     "note": "Stood at Rs 0.10 Crores in FY26"
     },
     {
-     "name": "Sale of Optical Frames and Lens",
+     "name": "Optical Frames and Lens",
      "share_of_revenue_pct": null,
-     "note": "Recognised on delivery when control passes to customers"
+     "note": "Sale of products recognised on delivery"
     },
     {
      "name": "Contact Lens and related accessories",
      "share_of_revenue_pct": null,
-     "note": "Recognised on delivery when control passes to customers"
+     "note": "Sale of products recognised on delivery"
     },
     {
      "name": "Food items",
      "share_of_revenue_pct": null,
-     "note": "Recognised on delivery when control passes to customers"
+     "note": "Sale of products recognised on delivery"
     },
     {
      "name": "Consultation, Surgeries, Treatments and Investigations",
      "share_of_revenue_pct": null,
-     "note": "Recognised when performance obligation is satisfied at a point in time on rendering services"
+     "note": "Sale of services recognised when performance obligation is satisfied"
     },
     {
      "name": "Medical support services",
      "share_of_revenue_pct": null,
-     "note": "Other Operating Income recognised on rendering related services"
+     "note": "Other Operating Income recognised on rendering services"
     },
     {
      "name": "Sale of Services (Eye care services)",
      "share_of_revenue_pct": 80.3,
-     "note": "Revenue from services was Rs 1,038.07 crore in FY2026 and Rs 841.70 crore in FY2025"
+     "note": "Revenue from services was Rs 1,038.07 crore in FY2026"
     },
     {
-     "name": "Sale of Products",
+     "name": "Sale of Products (Opticals, Contact Lens, Pharmaceutical Products, Surgical lens)",
      "share_of_revenue_pct": 19.6,
-     "note": "Includes Opticals, Contact Lens and Accessories, Pharmaceutical Products, Surgical lens including other consumables, Clinical Items and Equipments held for trading. Revenue was Rs 253.62 crore in FY2026 and Rs 199.06 crore in FY2025"
-    },
-    {
-     "name": "Other Operating Revenues",
-     "share_of_revenue_pct": 0.1,
-     "note": "Revenue was Rs 1.70 crore in FY2026 and Rs 3.13 crore in FY2025"
+     "note": "Revenue from products was Rs 253.62 crore in FY2026"
     },
     {
      "name": "Opticals, Contact Lens and Accessories",
@@ -143,64 +148,69 @@
      "note": "Sale of Services: Rs 76.50 cr (FY26), Rs 75.43 cr (FY25)"
     },
     {
-     "name": "Sale of Services - Surgeries",
-     "share_of_revenue_pct": 66.7,
-     "note": "Income from Surgeries: Rs 1,387.43 crore in FY26"
+     "name": "Sale of Optical Frames and Lens",
+     "share_of_revenue_pct": null,
+     "note": "Recognised on delivery of items to customers and when control on goods is passed on to the customers"
     },
     {
-     "name": "Sale of Services - Consultation",
-     "share_of_revenue_pct": 4.5,
-     "note": "Income from Consultation: Rs 92.84 crore in FY26"
+     "name": "Income from Consultation, Surgeries, Treatments and Investigations",
+     "share_of_revenue_pct": null,
+     "note": "Recognised when performance obligation is satisfied at a point in time, on rendering the related services"
     },
     {
-     "name": "Sale of Services - Treatments and Investigations",
-     "share_of_revenue_pct": 7.1,
-     "note": "Income from Treatments and Investigations: Rs 147.42 crore in FY26"
+     "name": "Eye care services",
+     "share_of_revenue_pct": null,
+     "note": "Includes surgeries, consultations, and treatments"
     },
     {
-     "name": "Sale of Products - Opticals, Contact Lens and Accessories",
-     "share_of_revenue_pct": 13.0,
-     "note": "Traded goods: Rs 270.53 crore in FY26"
+     "name": "Surgical lens including other consumables",
+     "share_of_revenue_pct": null,
+     "note": "Inventory item"
     },
     {
-     "name": "Sale of Products - Pharmaceutical Products",
-     "share_of_revenue_pct": 8.4,
-     "note": "Traded goods: Rs 175.59 crore in FY26"
+     "name": "Advanced Vision Analyzer - AVA & Trial Lens",
+     "share_of_revenue_pct": 0.2,
+     "note": "Traded goods"
+    },
+    {
+     "name": "Income from Annual Maintenance Contracts",
+     "share_of_revenue_pct": 0.0,
+     "note": "Sale of Services"
     }
    ],
    "customers": [
-    "Patients across all age groups seeking eye care",
-    "Cash patients (71.7% of payor mix in FY26)",
-    "Insurance/TPA patients (28.2% of payor mix in FY26)",
-    "Government scheme patients",
+    "Patients across all age groups (children, younger adults, elderly)",
+    "Cash-paying patients",
+    "Insurance/TPA patients",
+    "Government scheme beneficiaries",
     "Patients seeking eye care services",
     "Patients purchasing optical products and pharmaceuticals",
     "Insurance Companies",
     "Corporate customers",
-    "Customers covered by Government accorded health benefits",
-    "TPA parties",
+    "Government accorded health benefits beneficiaries",
+    "Walk-in patients",
     "various patients",
     "corporates",
     "central/state government agencies",
-    "Government accorded health benefits customers",
-    "Patients (no single patient represents >10% of revenue)"
+    "TPA parties",
+    "Patients"
    ],
    "geographies": [
     {
      "name": "South India",
-     "share_pct": 67.7
+     "share_pct": 61.2
     },
     {
      "name": "West India",
-     "share_pct": 17.5
+     "share_pct": 16.4
     },
     {
      "name": "North India",
-     "share_pct": 9.7
+     "share_pct": 9.2
     },
     {
      "name": "East India",
-     "share_pct": 5.2
+     "share_pct": 2.9
     },
     {
      "name": "Africa (International)",
@@ -224,6 +234,10 @@
     },
     {
      "name": "Outside India",
+     "share_pct": null
+    },
+    {
+     "name": "Africa (Mauritius, Tanzania, Rwanda, Ghana, Mozambique, Madagascar, Uganda, Zambia, Kenya)",
      "share_pct": null
     },
     {
@@ -259,79 +273,83 @@
      "share_pct": null
     },
     {
+     "name": "International (Mauritius, Madagascar)",
+     "share_pct": null
+    },
+    {
      "name": "Within India",
      "share_pct": 89.9
     },
     {
      "name": "Outside India",
      "share_pct": 10.1
+    },
+    {
+     "name": "Africa (Mauritius)",
+     "share_pct": null
     }
    ],
    "plants": [
     {
      "location": "Pan-India (288 facilities across 155 cities in 14 states and 5 UTs)",
-     "capacity": "3,23,245 surgeries performed in FY26; 30,09,301 patients served; 968 doctors; 2,189 paramedical staff"
+     "capacity": "Three-tier: 89 Primary Facilities (750-1,000 sq ft), 164 Secondary Surgical Facilities (5,000-7,000 sq ft), 35 Tertiary Surgical Hubs (10,000-12,000 sq ft) including 4 Centres of Excellence"
     },
     {
      "location": "Africa (19 facilities across 9 countries: Tanzania, Zambia, Mozambique, Mauritius, Kenya, Rwanda, Uganda, Ghana, Madagascar)",
-     "capacity": "19 facilities; new subsidiary in Ethiopia set to commence operations shortly"
+     "capacity": "Eye care facilities; new subsidiary in Ethiopia set to commence operations shortly"
     },
     {
-     "location": "India (14 States, 9 Union Territories)",
-     "capacity": "269 facilities (35 Tertiary including 4 Centres of Excellence, 164 Secondary, 89 Primary)"
+     "location": "India (269 facilities across 14 States and 9 Union Territories)",
+     "capacity": "35 Tertiary Facilities (including 4 Centres of Excellence), 164 Secondary Facilities, 89 Primary Facilities"
     },
     {
-     "location": "Africa (9 Countries)",
-     "capacity": "19 facilities"
+     "location": "Africa (19 facilities across 9 Countries)",
+     "capacity": ""
     },
     {
-     "location": "Hospital at Mumbai (6)",
-     "capacity": "16.66"
+     "location": "Mumbai (multiple hospitals)",
+     "capacity": ""
     },
     {
-     "location": "Hospital at Mumbai (7)",
-     "capacity": "18.60"
+     "location": "Thane",
+     "capacity": ""
     },
     {
-     "location": "Hospital at Mumbai (8)",
-     "capacity": "20.84"
+     "location": "Gadhinglaj",
+     "capacity": ""
     },
     {
-     "location": "Hospital at Thane (1)",
-     "capacity": "15.05"
+     "location": "Varanasi",
+     "capacity": ""
     },
     {
-     "location": "Hospital at Mumbai (9)",
-     "capacity": "25.03"
+     "location": "Chennai",
+     "capacity": ""
     },
     {
-     "location": "Hospital at Gadhinglaj",
-     "capacity": "12.69"
+     "location": "Madhapur",
+     "capacity": ""
     },
     {
-     "location": "Hospital at Thane (2)",
-     "capacity": "6.75"
+     "location": "Indore",
+     "capacity": ""
     },
     {
-     "location": "Hospital at Varanasi",
-     "capacity": "57.60"
+     "location": "Rajkot",
+     "capacity": ""
     },
     {
-     "location": "Hospital at Chennai",
-     "capacity": "5.48"
-    },
-    {
-     "location": "Hospital at Madhapur",
-     "capacity": "7.83"
+     "location": "Janjeerwala square (Vinayaka Nethralaya)",
+     "capacity": ""
     }
    ],
    "raw_materials": [
-    "Ophthalmic drugs and nutraceuticals",
-    "Intraocular lenses (IOLs)",
-    "Surgical devices and equipment",
-    "Optical lenses and frames",
+    "Intraocular Lenses (IOL)",
+    "Ophthalmic pharmaceuticals and nutraceuticals",
+    "Spectacle frames and lenses",
     "Contact lenses",
-    "Diagnostic consumables",
+    "Surgical equipment and consumables",
+    "Medical devices (robotic cataract systems, microscopes, vitrectomy platforms, optical biometers, phaco machines)",
     "Surgical lenses",
     "Other consumables",
     "Opticals",
@@ -339,18 +357,14 @@
     "Pharmaceutical products",
     "Clinical items and equipment",
     "Food items",
-    "intraocular lenses",
-    "high-end medical equipment",
-    "consumables",
-    "Intraocular lenses (IOL)",
     "Surgical consumables",
-    "Optical frames and lenses",
-    "Contact lenses and accessories",
-    "Consumables (surgical lens and other consumables)",
-    "Opticals, Contact Lens and Accessories",
+    "Contact Lens and Accessories",
     "Surgical lens including other consumables",
     "Clinical Items and Equipments",
-    "Surgical lens"
+    "Consumables (surgical lens and other consumables)",
+    "Surgical lens",
+    "Consumables",
+    "Opticals and contact lenses"
    ],
    "value_chain_position": "service",
    "end_markets": [
@@ -358,90 +372,92 @@
     "Ophthalmic surgeries",
     "Vision correction",
     "Optical retail",
-    "Pharmacy",
+    "Ophthalmic pharmacy",
     "eye care patients",
     "Eyewear market",
-    "healthcare",
-    "Healthcare patients",
     "eye care",
-    "Eye care / Healthcare services",
-    "Healthcare services",
-    "Pharmaceutical retail",
+    "healthcare services",
+    "eye care hospitals",
+    "opticals",
+    "pharmacies",
+    "Healthcare patients",
+    "healthcare",
     "Eye care healthcare services",
-    "Optical and pharmaceutical retail"
+    "eye care and related services",
+    "Healthcare - Eye Care Services",
+    "Insurance companies",
+    "Corporate clients",
+    "Government health schemes",
+    "Eye Hospital"
    ],
    "brands_or_certifications": [
-    "Dr. Agarwal's Eye Hospital",
-    "NABH accreditation (60 facilities, including under renewal)",
-    "Centres of Excellence (COEs) in Chennai, Tirunelveli, Vashi, Jalandhar",
-    "NABH accredited facilities (60 facilities as of FY26)",
+    "NABH accreditation (60 facilities, highest in India)",
+    "Dr. Agarwal's Eye Hospital brand",
+    "Pinhole Pupilloplasty (PPP) - proprietary surgical technique",
+    "Glued IOL technique",
+    "Phakonit technique",
+    "PDEK (Pre-Descemet's Endothelial Keratoplasty)",
+    "CAIRS (Corneal Allogenic Intrastromal Ring Segments)",
+    "SFT (Single-Pass Four-Throw Pupilloplasty)",
+    "NABH accredited facilities (60 highest in India)",
     "Neo (AI-ready hospital management system)",
     "CGHS",
     "ECHS",
-    "TPAs"
+    "TPAs",
+    "Dr. Agarwal's Eye Hospital",
+    "Dr. Agarwal's Eye Institute"
    ]
   },
   "outlook": [
    {
-    "statement": "Continue investments for clinical innovation and expansion of network with disciplined capital allocation; strengthen presence in key strategic markets; nurture next generation of ophthalmologists; leverage technology to improve access, affordability and patient outcomes.",
+    "statement": "Continue investments for clinical innovation and expansion of network with disciplined capital allocation; strengthen presence in key strategic markets; nurture next generation of ophthalmologists; leverage technology to improve access, affordability and patient outcomes",
     "period": "FY27 and beyond"
    },
    {
-    "statement": "Aggressive investment in Delhi NCR market to build leadership position over next two to three years, anchored by clinical excellence, patient trust and proven hub-and-spoke model.",
+    "statement": "Aggressive investment in Delhi NCR market to build leadership position over next two to three years, anchored by clinical excellence, patient trust and proven hub-and-spoke model",
     "period": "Next 2-3 years"
    },
    {
-    "statement": "Incrementally add a few facilities in Africa each year.",
+    "statement": "Incrementally add a few facilities in Africa each year",
     "period": "Ongoing"
    },
    {
-    "statement": "Merger of Dr. Agarwal's Eye Hospital Limited (AEHL) with Dr. Agarwal's Health Care Limited (AHCL) to create simpler, more integrated organisation with faster decision-making, greater operational efficiency, seamless deployment of talent and capital, improved capital allocation, more efficient balance sheet, cleaner corporate structure.",
-    "period": "Post shareholder approval (4 February 2025)"
+    "statement": "Merger of Dr. Agarwal's Eye Hospital Limited (AEHL) with Dr. Agarwal's Health Care Limited (AHCL) to create simpler, more integrated organisation with faster decision-making, greater operational efficiency, seamless deployment of talent and capital, stronger financial position, improved capital allocation, more efficient balance sheet, cleaner corporate structure",
+    "period": "Within three years of listing (on track)"
    },
    {
-    "statement": "India's eye care industry is projected to reach a market size of Rs 74,000-84,000 Crores by FY30P, growing at a CAGR of 12-14% from FY25. The Indian optical eyewear market is projected to grow at a CAGR of 9-11% between FY25 and FY30P, reaching Rs 50,000-60,000 Crore by FY30P.",
+    "statement": "India's healthcare delivery industry projected to grow from Rs 7.0 Lakhs Crores in FY25 to Rs 11.2-12.2 Lakhs Crores by FY30P at 10-12% CAGR. India's eye care industry projected to reach Rs 74,000-84,000 Crores by FY30P at 12-14% CAGR. Indian optical eyewear market projected to grow at 9-11% CAGR between FY25 and FY30P, reaching Rs 50,000-60,000 Crore by FY30P.",
     "period": "FY25-FY30P"
-   },
-   {
-    "statement": "Organised eye care service chains are positioned to grab market share due to higher brand equity, standardised operations, widespread network presence, and comprehensive treatment offerings. Increased private equity participation, strategic acquisitions and industry consolidation continue to accelerate growth of organised eye care service chains.",
-    "period": "Medium term"
-   },
-   {
-    "statement": "The Board monitors material risks like litigation, fire incidents and regulatory changes. While no existential threats are identified, policies and systems undergo periodic reviews to stay relevant.",
-    "period": "ongoing"
-   },
-   {
-    "statement": "The Company plans to explore collaborations in clinical research, including alliances with key suppliers of high-end medical equipment and consumables such as intraocular lenses.",
-    "period": "future"
    },
    {
     "statement": "The Group expects to make a contribution of I 4.76 crores during the next financial year.",
     "period": "next financial year"
    },
    {
-    "statement": "The Company is taking steps to reduce costs and increase the volume and the quality of the business. These steps are already showing results, and it is hoped that the Company may make profits in the upcoming years.",
+    "statement": "The Company is taking steps to reduce costs and increase the volume and the quality of the business. These steps are already showing results, and it is hoped that the Company may make profits in the upcoming years. Additionally, the Company has initiated strategic corporate restructuring. Specifically, the proposed merger of its material subsidiary, Dr. Agarwal's Eye Hospital Limited ('AEHL'), into the Company (approved by Members and Creditors on July 02, 2026, and pending final NCLT sanction) serves as a primary turnaround driver. This consolidation will streamline Operational and financial efficiencies, Integrated Capital Allocation for Stronger Growth, Simplified Legal, Regulatory and Governance Framework, Shareholder Value Creation.",
     "period": "upcoming years"
-   },
-   {
-    "statement": "The Company is in the process of strengthening the performance of all its units, with continued emphasis on the quality of service. This, coupled with several steps being taken to reduce costs, would result in improved growth, performance and profitability.",
-    "period": "future"
    }
   ],
   "capex_plans": [
    {
     "item": "Greenfield facility expansion",
     "amount_cr": null,
-    "timeline": "FY27E: 60 facility additions planned; 148 greenfield additions in last 4 years (FY23-FY26)"
+    "timeline": "FY27E: 60 facility additions planned"
+   },
+   {
+    "item": "Delhi NCR market entry and expansion",
+    "amount_cr": null,
+    "timeline": "Next 2-3 years: 7 facilities established in less than a year, aggressive investment to build leadership position"
    },
    {
     "item": "Medical equipment upgrades",
     "amount_cr": null,
-    "timeline": "Ongoing deployment of robotic cataract systems, advanced microscopes, vitrectomy platforms, refractive suites (Visumax 800, Ziemer Femto LDV Z8, J&J Catalys, IOL master 700, Legion)"
+    "timeline": "Ongoing: deployment of robotic cataract systems, advanced microscopes, vitrectomy platforms, refractive suites (Visumax 800, Ziemer Femto LDV Z8, J&J Catalys, IOL master 700, Legion)"
    },
    {
-    "item": "Technology platform (Neo HMS)",
+    "item": "Technology platform (Neo HMS) scaling",
     "amount_cr": null,
-    "timeline": "Future roadmap: intuitive billing, clinical systems, TPA integration, patient lifecycle management, referral tracking, credit automation"
+    "timeline": "Future roadmap: built to scale to 5,000+ branches and 2 million+ patients per day"
    },
    {
     "item": "Estimated amount of contracts remaining to be executed on Capital Account, net of advances",
@@ -451,27 +467,17 @@
    {
     "item": "Project in progress in Chennai",
     "amount_cr": 196.9,
-    "timeline": "Expected to be completed by September 2026"
+    "timeline": "expected to be completed by September 2026"
    },
    {
-    "item": "Estimated amount of contracts remaining to be executed on Capital Account (net of advances)",
-    "amount_cr": 95.17,
-    "timeline": "As at 31st March 2026"
-   },
-   {
-    "item": "Towards Construction of property",
+    "item": "Construction of property",
     "amount_cr": 45.4,
     "timeline": "As at 31st March 2026"
    },
    {
-    "item": "Towards others",
+    "item": "Others",
     "amount_cr": 49.77,
     "timeline": "As at 31st March 2026"
-   },
-   {
-    "item": "Acquisition of Dr. Thind Eye Care Private Limited (51% stake)",
-    "amount_cr": 342.77,
-    "timeline": "10 April 2024"
    }
   ],
   "risks": [
@@ -481,16 +487,19 @@
    "Execution risk in new markets (Delhi NCR)",
    "Regulatory and compliance risks in healthcare",
    "Technology adoption and cybersecurity risks",
+   "Concentration risk in South India (though diversifying)",
    "Operational risks",
    "Regulatory risks",
    "Medical risks",
    "Strategic risks",
    "HR risks",
    "Financial risks",
-   "Paucity of healthcare personnel in eye care industry (1.5 ophthalmologists per 100,000 population)",
-   "High entry barriers including capital-intensive infrastructure, limited specialist talent, entrenched brand loyalty, complex regulatory compliance",
+   "Paucity of healthcare personnel in eye care industry",
+   "High entry barriers due to capital-intensive infrastructure",
+   "Limited specialist talent",
+   "Complex regulatory compliance",
    "Need to upgrade technology leading to higher capex",
-   "Establishing trust and brand recognition across multiple regions",
+   "Establishing trust and brand recognition across regions",
    "litigation",
    "fire incidents",
    "regulatory changes",
@@ -500,51 +509,54 @@
    "operational risks",
    "sectoral risks",
    "information risks",
-   "Loan to Elisar Life Sciences Private Limited overdue > 1 year (Rs 16.50 crores principal, Rs 10.40 crores interest, total Rs 26.90 crores overdue)",
-   "Income tax disputes across multiple years (2013-14 to 2022-23) with total unpaid disputed amount of Rs 51.47 crores",
-   "GST disputes across FY18-19 to FY23-24 with total unpaid disputed amount of Rs 1.04 crores",
+   "Loan to Elisar Life Sciences Private Limited overdue > 1 year (Rs 16.50 crores principal, Rs 10.40 crores interest, total Rs 26.90 crores)",
+   "Income tax disputes pending at various forums (CIT(A), ITAT) for multiple financial years totalling Rs 51.47 crores unpaid",
+   "GST disputes pending at Commissioner (Appeals) for FY18-19 to FY23-24 totalling Rs 1.04 crores unpaid",
    "Arbitration case challenged before Hon'ble High Court regarding Vinayaka Nethralaya hospital acquisition",
    "Impairment of goodwill related to hospitals in Indore and Rajkot",
    "Contingent consideration arrangements for business acquisitions",
    "Put option liability for 49% stake in Dr Thind Eye Care Private Limited valued at Rs 332.83 crores",
-   "Credit risk from trade receivables, though mitigated by advances and high credit quality of insurance/corporate/government customers",
-   "Provision for contingencies towards various claims not acknowledged as debts",
-   "Write-off of trade receivables aged more than 2 years from TPA parties",
+   "Credit risk from trade receivables, though mitigated by advance payments and high credit quality of insurance/corporate/government customers",
+   "Inventory write-down risk (Rs 2.60 crore in FY2026)",
+   "Provision for contingencies towards claims not acknowledged as debts",
+   "Dependence on key promoter personnel for personal guarantees on borrowings",
    "nature, amount, timing and uncertainty of revenues and cash flows are affected by industry, market and other economic factors",
-   "impact of New Labour Codes (Code on Wages, Industrial Relations Code, Code on Social Security, Occupational Safety Health and Working Conditions Code) - assessed as not material for FY26, monitoring continues",
-   "investment risk, interest risk, longevity risk, salary risk related to defined benefit plan",
-   "liquidity risk mitigated by insurance policy for gratuity, but duration mismatch exposes to interest rate movement",
+   "implementation of new Labour Codes (Code on Wages, Industrial Relations Code, Code on Social Security, Occupational Safety, Health and Working Conditions Code) - impact assessed as not material for FY26, monitoring ongoing",
+   "contingent liabilities for direct tax, indirect tax, and consumer claims",
+   "interest rate risk on lease liabilities and defined benefit plan",
+   "salary growth risk on defined benefit plan",
+   "longevity risk on defined benefit plan",
+   "Liquidity risk: The Company manages liquidity risk by ensuring sufficient liquidity to meet liabilities when due, under both normal and stressed conditions.",
+   "Credit risk: Exposure to credit risk from trade receivables, cash and cash equivalents, bank deposits and other financial assets. Credit risk is controlled by analyzing credit limits and creditworthiness of customers continuously.",
+   "Market risk: Exposure to market risk primarily related to foreign exchange rate risk, interest rate risk, and market value of investments.",
+   "Interest rate risk: Exposure to changes in market interest rates relates primarily to debt obligations with floating interest rates. A 100 bps change would impact profit before tax by Rs 0.71 crore (2026) and Rs 1.45 crore (2025).",
+   "Foreign currency risk: The Company undertakes transactions in foreign currencies (USD) with exposures to exchange rate fluctuations. A 5% change in INR against USD would impact profit/loss by Rs 0.57 crore (2026) and Rs 0.77 crore (2025). The Company has not entered into any derivative contracts.",
    "Audit trail feature not enabled in legacy hospital management software (Ideamed)",
    "Audit trail feature not enabled for direct changes using certain access rights in new hospital management software (Neo) until 31st March 2026",
    "Management not in possession of SOC report for Oracle NetSuite (operated by third-party) to determine if audit trail was enabled, operated, or tampered for privileged/administrative access",
-   "Uncertainty regarding preservation of audit trail for Oracle NetSuite as per statutory requirements",
-   "Audit trail feature not enabled in legacy hospital management software used by Holding Company and one subsidiary",
-   "No audit trail feature in one software used by Associate for accounting records",
-   "Absence of Service Organisation Controls report for third-party software service provider covering audit trail requirement",
-   "CARO qualification/adverse remark for Holding Company under Clause (iii)(c) and (d)",
-   "Arbitration proceedings challenged before Hon'ble High Court regarding Vinayaka Nethralaya hospital acquisition",
-   "Impairment of goodwill relating to hospitals in Indore and Rajkot",
-   "Credit risk from trade receivables",
-   "Unrecognised deferred tax liabilities on undistributed earnings of subsidiaries",
-   "Claims against the Group not acknowledged as debt (Direct tax, Indirect tax, Consumer claims)",
-   "Impact of new Labour Codes (implementation pending state rules and clarifications)",
+   "Servers for one accounting software physically located outside India",
+   "Arbitration award challenge in High Court for Vinayaka Nethralaya acquisition",
+   "Impairment of goodwill for Indore and Rajkot hospitals (Rs 3.02 crores)",
+   "Credit risk from trade receivables (allowance for expected credit loss Rs 61.38 crores)",
+   "Unrecognised deferred tax liabilities on undistributed subsidiary earnings",
+   "Implementation of new Labour Codes may impact employee benefits",
+   "Contingent liabilities for direct tax, indirect tax, and consumer claims",
    "Foreign currency translation risk",
    "Interest rate risk on borrowings",
-   "Longevity risk and salary risk on defined benefit obligations",
-   "Concentration of revenue from surgeries (66.7% of total revenue)",
+   "Salary growth risk on gratuity obligations",
+   "Longevity risk on gratuity obligations",
+   "Investment risk on plan assets",
    "Liquidity risk refers to the risk that The Group cannot meet its financial obligations as they become due.",
    "Credit risk is the risk of financial loss to the Group if a customer or counterparty to a financial instrument fails to meet its contractual obligations.",
    "Market risk is the risk of loss of any future earnings, in realisable fair values or in future cash flows that may result from adverse changes in market rates and prices.",
    "Interest rate risk is the risk that the fair value or future cash flows of a financial instrument will fluctuate because of changes in market interest rates.",
    "Foreign currency risk arises from transactions denominated in foreign currencies.",
-   "Audit trail not fully enabled/maintained across all software systems",
-   "Dependence on third-party software service providers without SOC reports",
-   "Servers for accounting software located outside India for one system",
-   "Put option liability of Rs 332.83 crores for non-controlling interest in Dr. Thind Eye Care",
-   "Negative equity in Elisar Life Sciences Private Limited (Total Equity: -Rs 33.77 crores)",
-   "Loss-making subsidiary: Elisar Life Sciences (Loss of Rs 2.99 crores in FY26)",
-   "The Company's operations involve huge capital investment and a long gestation period.",
-   "The Company also faces stiff competition."
+   "Audit trail feature not enabled in legacy hospital management software (Ideamed) and partially enabled in new software (Neo) as of March 31, 2026",
+   "Unable to verify audit trail for Netram software used by two subsidiaries due to absence of SOC report from third-party provider",
+   "No audit trail feature in software used by associate company (IdeaRx) for accounting records",
+   "No SOC report for accounting software used by Holding Company and three subsidiaries to verify audit trail for privileged access",
+   "Backup of accounting records for one software maintained on servers located outside India",
+   "The Company's operations involve huge capital investment and a long gestation period. The Company also faces stiff competition."
   ],
   "subsidiaries": [
    {
@@ -555,12 +567,17 @@
    {
     "name": "Dr. Agarwal's Eye Hospital Limited (AEHL)",
     "holding_pct": null,
-    "business": "Eye care services; merger with AHCL approved by shareholders on 4 February 2025"
+    "business": "Eye care hospital chain; merger with AHCL approved by shareholders (4 February 2025)"
    },
    {
-    "name": "New subsidiary in Ethiopia",
+    "name": "African subsidiaries (9 countries)",
     "holding_pct": null,
-    "business": "Set to commence operations shortly"
+    "business": "Eye care facilities in Tanzania, Zambia, Mozambique, Mauritius, Kenya, Rwanda, Uganda, Ghana, Madagascar"
+   },
+   {
+    "name": "Ethiopia subsidiary",
+    "holding_pct": null,
+    "business": "New subsidiary set to commence operations shortly"
    },
    {
     "name": "Dr. Agarwal's Eye Hospital Limited",
@@ -630,12 +647,12 @@
    {
     "name": "Dr. Agarwal's Eye Hospital Limited",
     "holding_pct": null,
-    "business": ""
+    "business": "Eye hospital"
    },
    {
     "name": "Dr. Thind Eye Care Private Limited",
     "holding_pct": null,
-    "business": ""
+    "business": "Eye care"
    },
    {
     "name": "Orbit Healthcare Services (Mauritius) Limited",
@@ -668,187 +685,227 @@
     "business": null
    },
    {
-    "name": "Unnamed subsidiary (consolidated financial statements)",
+    "name": "Dr. Agarwal's Eye Hospital Limited (AEHL)",
     "holding_pct": null,
-    "business": "Eye hospitals"
+    "business": "Eye hospital operations"
    },
    {
-    "name": "Unnamed listed subsidiary",
+    "name": "Aditya Jyot Eye Hospital Private Limited (AJE)",
     "holding_pct": null,
-    "business": "Eye hospitals"
+    "business": "Eye hospital operations"
    },
    {
-    "name": "Two subsidiaries audited by other auditors",
+    "name": "Elisar Life Sciences Private Limited",
     "holding_pct": null,
-    "business": "Not specified"
+    "business": "Life sciences"
    },
    {
-    "name": "One subsidiary (including eight step-down subsidiaries) audited by other auditors",
+    "name": "Orbit Healthcare Services (Mauritius) Limited",
     "holding_pct": null,
-    "business": "Not specified"
+    "business": "Healthcare services in Mauritius"
+   },
+   {
+    "name": "Orbit Health care services (Tanzania) Limited",
+    "holding_pct": null,
+    "business": "Healthcare services in Tanzania"
+   },
+   {
+    "name": "Orbit Healthcare Services Limited, Rwanda",
+    "holding_pct": null,
+    "business": "Healthcare services in Rwanda"
+   },
+   {
+    "name": "Orbit Healthcare Services (Ghana) Limited",
+    "holding_pct": null,
+    "business": "Healthcare services in Ghana"
+   },
+   {
+    "name": "Orbit Healthcare Services Mozambique Limitada",
+    "holding_pct": null,
+    "business": "Healthcare services in Mozambique"
+   },
+   {
+    "name": "Orbit Healthcare Services Madagascar SARL",
+    "holding_pct": null,
+    "business": "Healthcare services in Madagascar"
+   },
+   {
+    "name": "Orbit Healthcare Services Uganda Limited",
+    "holding_pct": null,
+    "business": "Healthcare services in Uganda"
+   },
+   {
+    "name": "Orbit Healthcare Services Zambia Limited",
+    "holding_pct": null,
+    "business": "Healthcare services in Zambia"
+   },
+   {
+    "name": "Orbit Health Care Services (Kenya) Limited",
+    "holding_pct": null,
+    "business": "Healthcare services in Kenya"
+   },
+   {
+    "name": "Dr Thind Eye Care Private Limited",
+    "holding_pct": null,
+    "business": "Eye care services"
+   },
+   {
+    "name": "Unnamed subsidiary with 49% NCI",
+    "holding_pct": 51,
+    "business": "Eye hospital acquisition"
    },
    {
     "name": "Dr. Agarwal's Eye Hospital Limited (DAEHL)",
     "holding_pct": 72.67,
-    "business": "Eye care hospitals"
+    "business": ""
    },
    {
     "name": "Orbit Health Care Services (Mauritius) Ltd",
     "holding_pct": 100.0,
-    "business": "Healthcare services"
+    "business": ""
    },
    {
     "name": "Orbit Healthcare Services (Ghana) Limited",
     "holding_pct": 100.0,
-    "business": "Healthcare services"
+    "business": ""
    },
    {
     "name": "Orbit Health Care Services Madagascar SARL",
     "holding_pct": 100.0,
-    "business": "Healthcare services"
+    "business": ""
    },
    {
     "name": "Orbit Health Care Services Mozambique Limitada",
     "holding_pct": 97.0,
-    "business": "Healthcare services"
+    "business": ""
    },
    {
     "name": "Orbit Health Care Services Limited, Rwanda",
     "holding_pct": 100.0,
-    "business": "Healthcare services"
+    "business": ""
    },
    {
     "name": "Orbit Health Care Services (Tanzania) Limited",
     "holding_pct": 100.0,
-    "business": "Healthcare services"
+    "business": ""
    },
    {
     "name": "Orbit Health Care Services (Zambia) Limited",
     "holding_pct": 100.0,
-    "business": "Healthcare services"
+    "business": ""
    },
    {
     "name": "Orbit Health Care Services (Uganda) Limited",
     "holding_pct": 100.0,
-    "business": "Healthcare services"
+    "business": ""
    },
    {
     "name": "Orbit Health Care Services (Kenya) Limited",
     "holding_pct": 100.0,
-    "business": "Healthcare services"
+    "business": ""
    },
    {
     "name": "Elisar Life Science Private Limited",
     "holding_pct": 93.18,
-    "business": "Life sciences"
+    "business": ""
    },
    {
     "name": "Aditya Jyot Eye Hospital Private Ltd",
     "holding_pct": 100.0,
-    "business": "Eye care hospitals"
+    "business": ""
    },
    {
     "name": "Dr. Thind Eye Care Private Limited",
     "holding_pct": 51.0,
-    "business": "Eye care hospitals"
-   },
-   {
-    "name": "Dr. Agarwal's Eye Hospital Limited",
-    "holding_pct": null,
-    "business": "Eye hospital operations"
+    "business": ""
    },
    {
     "name": "Aditya Jyot Eye Hospital Private Ltd",
     "holding_pct": null,
-    "business": "Eye hospital operations"
+    "business": "Eye hospital"
    },
    {
     "name": "Orbit Healthcare Services (Ghana) Limited",
     "holding_pct": null,
-    "business": "Eye hospital operations"
+    "business": "Eye care services"
    },
    {
     "name": "Orbit Health Care Services Madagascar SARL",
     "holding_pct": null,
-    "business": "Eye hospital operations"
+    "business": "Eye care services"
    },
    {
     "name": "Orbit Health Care Services Mozambique Limited",
     "holding_pct": null,
-    "business": "Eye hospital operations"
+    "business": "Eye care services"
    },
    {
     "name": "Orbit Health Care Services Limited, Rwanda",
     "holding_pct": null,
-    "business": "Eye hospital operations"
+    "business": "Eye care services"
    },
    {
     "name": "Orbit Health Care Services (Tanzania) Limited",
     "holding_pct": null,
-    "business": "Eye hospital operations"
+    "business": "Eye care services"
    },
    {
     "name": "Orbit Health Care Services (Zambia) Limited",
     "holding_pct": null,
-    "business": "Eye hospital operations"
+    "business": "Eye care services"
    },
    {
     "name": "Orbit Health Care Services (Uganda) Limited",
     "holding_pct": null,
-    "business": "Eye hospital operations"
+    "business": "Eye care services"
    },
    {
     "name": "Orbit Health Care Service (Mauritius) Ltd.",
     "holding_pct": null,
-    "business": "Eye hospital operations"
+    "business": "Eye care services"
    },
    {
     "name": "Dr. Thind Eye Care Private Limited",
     "holding_pct": null,
-    "business": "Eye hospital operations"
+    "business": "Eye hospital"
    },
    {
     "name": "Aditya Jyot Private Limited",
     "holding_pct": null,
-    "business": "Eye hospital"
+    "business": "Eye care services"
    },
    {
     "name": "Dr Agarwal's Eye Hospital Limited",
     "holding_pct": null,
-    "business": "Eye hospital"
+    "business": "Eye care services"
    },
    {
     "name": "Orbit Health Care Services (Mauritius) Ltd",
     "holding_pct": null,
-    "business": "Healthcare services"
+    "business": "International eye care operations"
    },
    {
     "name": "Orbit Health Care Services Madagascar SARL",
     "holding_pct": null,
-    "business": "Healthcare services"
+    "business": "Eye care services in Madagascar"
    },
    {
     "name": "Orbit Healthcare Services International Operations Ltd",
     "holding_pct": null,
-    "business": "Healthcare services"
+    "business": "International operations (merged)"
    },
    {
     "name": "Advanced Eye Institute Private Limited",
     "holding_pct": null,
-    "business": "Eye hospital"
+    "business": "Eye care services (acquired)"
    },
    {
-    "name": "Vinayaka Nethralaya hospital",
+    "name": "Dr Agarwals Eye Institute Private Limited",
     "holding_pct": null,
-    "business": "Eye hospital"
+    "business": "Eye care services"
    },
    {
     "name": "Aditya Jyot Eye Hospital Limited",
-    "holding_pct": null,
-    "business": "Eye hospital"
-   },
-   {
-    "name": "Dr. Agarwal's Eye Hospital Limited",
     "holding_pct": null,
     "business": "Eye hospital"
    },
@@ -860,7 +917,7 @@
    {
     "name": "Orbit Health Care Services (Mauritius) Ltd",
     "holding_pct": null,
-    "business": "Healthcare services (Mauritius)"
+    "business": "Healthcare services"
    },
    {
     "name": "Dr Agarwal's Eye Hospital Limited",
@@ -890,73 +947,263 @@
    {
     "name": "Elisar Life Sciences Private Limited",
     "holding_pct": 93.18,
-    "business": "Healthcare services (eye care)"
+    "business": "Eye care services"
    },
    {
     "name": "Aditya Jyot Eye Hospital Private Limited",
     "holding_pct": 100,
-    "business": "Healthcare services (eye care)"
+    "business": "Eye care services"
    },
    {
     "name": "Dr. Thind Eye Care Private Limited",
     "holding_pct": 51,
-    "business": "Healthcare services (eye care) - three hospitals in Jalandhar, Hoshiarpur and Pathankot"
+    "business": "Eye care services (hospitals in Jalandhar, Hoshiarpur, Pathankot)"
    },
    {
     "name": "Orbit Healthcare Services (Mauritius) Limited",
     "holding_pct": 100,
-    "business": "Holding company of African subsidiaries"
+    "business": "Holding company for African subsidiaries"
    },
    {
     "name": "Dr. Agarwal's Eye Hospital Limited",
     "holding_pct": 72.67,
-    "business": "Healthcare services (eye care)"
+    "business": "Eye care services"
    },
    {
     "name": "Dr. Agarwal's Eye Hospital Limited",
-    "holding_pct": null,
     "business": "Eye Hospital"
    },
    {
     "name": "Elisar Life Sciences Private Limited",
-    "holding_pct": null,
-    "business": null
+    "business": ""
+   }
+  ],
+  "borrowings": [
+   {
+    "lender_or_type": "NCDs subscribed by British International Investment",
+    "amount_cr": null,
+    "note": "2012 investment"
+   },
+   {
+    "lender_or_type": "Temasek and TPG investments",
+    "amount_cr": null,
+    "note": "Multiple rounds: 2019, 2022, 2023, 2025"
+   },
+   {
+    "lender_or_type": "Term loan from banks",
+    "amount_cr": null,
+    "note": "Interest expense on term loan from banks reached Rs 7.79 Crores in FY26 from Rs 31.36 Crores"
+   },
+   {
+    "lender_or_type": "Deferred consideration for acquisitions",
+    "amount_cr": null,
+    "note": "Interest expense on deferred consideration stood at Rs 20.43 Crores in FY26 from Rs 28.92 Crores"
+   },
+   {
+    "lender_or_type": "Lease liabilities",
+    "amount_cr": null,
+    "note": "Interest on lease liabilities increased to Rs 62.12 Crores in FY26 from Rs 47.58 Crores"
+   },
+   {
+    "lender_or_type": "HDFC Bank Limited",
+    "amount_cr": 48.0,
+    "note": "Long Term Loan"
+   },
+   {
+    "lender_or_type": "YES Bank Limited",
+    "amount_cr": 9.0,
+    "note": "Long Term Loan"
+   },
+   {
+    "lender_or_type": "ICICI Bank Limited",
+    "amount_cr": 16.8,
+    "note": "Long Term Loan"
+   },
+   {
+    "lender_or_type": "Long-term / Short term unallocated limit",
+    "amount_cr": 126.2,
+    "note": "ICRA AA- (Stable) / ICRA A1+ for enhanced amount"
+   },
+   {
+    "lender_or_type": "HDFC Bank Limited",
+    "amount_cr": 5.0,
+    "note": "Cash Credit"
+   },
+   {
+    "lender_or_type": "HDFC Bank Limited",
+    "amount_cr": 363.0,
+    "note": "Long Term Loan (CRISIL)"
+   },
+   {
+    "lender_or_type": "YES Bank Limited",
+    "amount_cr": 363.0,
+    "note": "Long Term Loan (CRISIL)"
+   },
+   {
+    "lender_or_type": "ICICI Bank Limited",
+    "amount_cr": 363.0,
+    "note": "Long Term Loan (CRISIL)"
+   },
+   {
+    "lender_or_type": "ICICI Bank Limited",
+    "amount_cr": 2.0,
+    "note": "Overdraft Facility"
+   },
+   {
+    "lender_or_type": "Non-current borrowings",
+    "amount_cr": 62.7,
+    "note": "As at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Current borrowings",
+    "amount_cr": 8.51,
+    "note": "As at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Lease liabilities (non-current)",
+    "amount_cr": 531.49,
+    "note": "As at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Lease liabilities (current)",
+    "amount_cr": 67.63,
+    "note": "As at 31st March 2026"
+   },
+   {
+    "lender_or_type": "HDFC Bank - Term Loan",
+    "amount_cr": 45.63,
+    "note": "Secured by hypothecation of current assets, PPE, medical equipment, intangible assets, bank accounts; personal guarantees of promoter doctors"
+   },
+   {
+    "lender_or_type": "ICICI Bank - Term Loan",
+    "amount_cr": 16.73,
+    "note": "Secured by pari-passu charge on movable fixed assets and current assets; exclusive pledge of promoter shares (11.9%); personal guarantees of promoter doctors; non-disposal undertaking on AEHL shares"
+   },
+   {
+    "lender_or_type": "YES Bank - Term Loan",
+    "amount_cr": 8.85,
+    "note": "Secured by pari-passu charge on movable fixed assets; non-disposal undertaking on AEHL shares; personal guarantees of promoter doctors"
+   },
+   {
+    "lender_or_type": "Current Maturities of Long-term Borrowings",
+    "amount_cr": 8.51,
+    "note": "Current portion of term loans from banks"
+   },
+   {
+    "lender_or_type": "Term loan - Bank",
+    "amount_cr": null,
+    "note": "Interest expense Rs 6.51 cr (FY26), Rs 28.32 cr (FY25)"
+   },
+   {
+    "lender_or_type": "Acquisition liability",
+    "amount_cr": null,
+    "note": "Interest expense Rs 20.27 cr (FY26), Rs 28.43 cr (FY25)"
+   },
+   {
+    "lender_or_type": "Lease liabilities",
+    "amount_cr": 599.12,
+    "note": "Current Rs 67.63 cr, Non-current Rs 531.49 cr (as at 31st March 2026); Interest expense Rs 46.22 cr (FY26), Rs 33.00 cr (FY25)"
+   },
+   {
+    "lender_or_type": "Borrowings (amortised cost)",
+    "amount_cr": 71.21,
+    "note": "As at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Lease Liabilities",
+    "amount_cr": 599.12,
+    "note": "As at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Total Debt (including lease liabilities)",
+    "amount_cr": 670.33,
+    "note": "As at 31st March 2026 for gearing ratio calculation"
+   },
+   {
+    "lender_or_type": "Banks and financial institutions",
+    "amount_cr": null,
+    "note": "Used for specific purpose for which taken at balance sheet date"
+   },
+   {
+    "lender_or_type": "IPO proceeds used for repayment",
+    "amount_cr": 195.0,
+    "note": "Repayment/prepayment of outstanding borrowings as per IPO prospectus"
+   },
+   {
+    "lender_or_type": "HDFC Bank",
+    "amount_cr": 49.88,
+    "note": "Term loans; secured by hypothecation of current assets, PPE, medical equipment, intangible assets, bank accounts, reserves; personal guarantees of promoters"
+   },
+   {
+    "lender_or_type": "Axis Bank",
+    "amount_cr": 81.81,
+    "note": "Term loans; secured by hypothecation of current assets, movable fixed assets, paripassu charge on landed property at Cathedral Road, Chennai; personal guarantees of promoters and corporate guarantees"
+   },
+   {
+    "lender_or_type": "ICICI Bank",
+    "amount_cr": 16.73,
+    "note": "Term loan; secured by pari-passu charge on movable fixed assets, current assets, pledge of promoter shares (11.9%), personal guarantees, non-disposal undertaking on shares of Dr. Agarwal's Eye Hospital Limited"
+   },
+   {
+    "lender_or_type": "YES Bank",
+    "amount_cr": 8.85,
+    "note": "Term loan; secured by pari-passu charge on movable fixed assets, non-disposal undertaking on shares of Dr. Agarwal's Eye Hospital Limited, personal guarantees"
+   },
+   {
+    "lender_or_type": "SBM Bank (Mauritius) Ltd",
+    "amount_cr": 4.57,
+    "note": "Overdraft facility; first rank floating charge on all assets of Orbit Health Care Services (Mauritius) Ltd; corporate guarantee of Dr. Agarwal's Health Care Ltd"
+   },
+   {
+    "lender_or_type": "Bajaj Finance Limited",
+    "amount_cr": null,
+    "note": "Short-term revolving loan; personal guarantees of promoters"
+   },
+   {
+    "lender_or_type": "Borrowings",
+    "amount_cr": 157.27,
+    "note": "As at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Lease Liabilities",
+    "amount_cr": 908.93,
+    "note": "As at 31st March 2026"
    }
   ],
   "auditor": {
    "name": "M/s. S.R. Batliboi & Associates LLP, Chartered Accountants",
-   "opinion": "unmodified",
+   "opinion": "unmodified opinion, no qualification, reservation or adverse remark",
    "key_audit_matters": [
     "Evaluation of impairment of carrying value of Goodwill and intangible assets related to Cash generating units",
     "Allowance for credit loss on overdue trade receivables",
     "Evaluation of impairment of carrying value of Goodwill and intangible assets related to Cash generating units (Goodwill: Rs 735.78 crores, Intangible assets: Rs 407.95 crores as at March 31, 2026)",
-    "Allowance for credit loss on overdue trade receivables using Expected Credit Loss (ECL) model under Ind AS 109",
-    "Valuation of Call and Put Options Relating to Non-Controlling Interest (Put option liability and Other Equity component: Rs 332.83 crores, Call option asset: Rs 45.33 crores as at March 31, 2026)",
-    "Audit trail feature not enabled in legacy software (Ideamed) and partially enabled in new software (Neo) for Holding Company",
-    "Audit trail feature for Netram software used by two subsidiaries operated by third-party without SOC report",
-    "Audit trail feature absent in software used by Associate Company",
-    "Audit trail feature for accounting software used by Holding Company and three subsidiaries operated by third-party without SOC report"
+    "Allowance for credit loss on overdue trade receivables using ECL model under Ind AS 109",
+    "Valuation of Call and Put Options Relating to Non-Controlling Interest (Put option liability and Other Equity component: Rs 332.83 crores, Call option asset: Rs 45.33 crores as at March 31, 2026)"
    ],
    "qualifications_or_emphasis": [
     "Accounting software servers physically located outside India (Note 57)",
-    "Audit trail feature not enabled in legacy hospital management software; not enabled for direct changes using certain access rights in new software",
-    "Unable to comment on audit trail feature of third-party accounting software due to absence of SOC report",
-    "Loan to Elisar Life Sciences Private Limited: Rs 16.50 crores principal and Rs 10.40 crores interest overdue > 90 days (total Rs 26.90 crores)",
+    "Audit trail feature not enabled in legacy hospital management software during migration period",
+    "Audit trail feature not enabled for direct changes using certain access rights in new hospital management software",
+    "Unable to comment on audit trail for third-party accounting software due to absence of SOC report",
+    "Loan to Elisar Life Sciences Private Limited: Rs 16.50 crores principal overdue > 1 year, Rs 10.40 crores interest overdue, total Rs 26.90 crores overdue > 90 days",
     "Repayment schedule for principal stipulated over 5 years but specific instalments not specified; interest payment schedule not specified",
-    "Income tax disputes pending at CIT(A) and ITAT for multiple years",
-    "GST disputes pending at Commissioner (Appeals) for multiple years",
-    "Payment to auditors includes Rs 0.15 cr paid to predecessor auditors",
-    "For FY25, fees of Rs 4.33 cr for IPO related services excluded (Rs 0.50 cr company's share accounted in securities premium, balance borne by selling shareholders)",
+    "Income tax and GST disputes pending at various appellate forums",
+    "Payment to auditors includes Rs 0.15 cr paid to predecessor auditors (FY26)",
+    "FY25 auditor fees excluded Rs 4.33 cr for IPO related services (Rs 0.50 cr company's share accounted in securities premium, balance borne by selling shareholders)",
     "One software used to maintain accounting records whose servers are physically located outside India",
     "Audit trail feature not enabled in legacy hospital management software (Ideamed)",
     "Audit trail feature not enabled for direct changes using certain access rights in new hospital management software (Neo) until 31st March 2026",
-    "Management not in possession of SOC report for Oracle NetSuite (operated by third-party) to determine audit trail status for privileged/administrative access and preservation compliance",
-    "Audit trail feature not enabled in legacy hospital management software used by Holding Company and one subsidiary",
-    "No audit trail feature in one software used by Associate for accounting records",
-    "Absence of Service Organisation Controls report for third-party software service provider covering audit trail requirement",
-    "CARO qualification/adverse remark for Holding Company under Clause (iii)(c) and (d)",
-    "Audit trail not maintained for full period in certain software systems",
-    "Servers for one accounting software located outside India"
+    "Management not in possession of SOC report for Oracle NetSuite (third-party operated) to determine audit trail status for privileged/administrative access",
+    "For two subsidiaries: audit trail feature not enabled for direct changes using certain access rights in hospital management software operated by third-party service provider, in absence of SOC report",
+    "With respect to the software used by the Holding Company and one of its subsidiary to maintain hospital management records, which was migrated to a new application during the year where: (i) there is no feature of recording audit trail in the legacy software; and (ii) the audit trail feature was not enabled in the new application for a certain period.",
+    "With respect to the software used by the Holding Company and its three subsidiaries to maintain accounting records that is operated by third-party software service provider, in the absence of Service Organisation Controls report covering the audit trail requirement for direct changes to data when using certain access rights, we are unable to comment on whether audit trail feature of the said software: (i) was enabled, operated or tampered, during the year; and (ii) has been preserved as per the statutory requirements for record retention.",
+    "With respect to the audit trail feature for one software used by the Associate to maintain accounting records, there is no feature of recording audit trail in the software. Consequently, we are unable to comment on whether audit trail for the above software has been preserved as the statutory requirements for record retention.",
+    "CARO report qualification/adverse remark for Holding Company: Clause (iii) (c), (d)",
+    "Audit trail not enabled in legacy hospital management software (Ideamed) and partially enabled in new software (Neo) as of March 31, 2026",
+    "Unable to verify audit trail for Netram software used by two subsidiaries due to absence of SOC report",
+    "No audit trail feature in software used by associate company (IdeaRx)",
+    "No SOC report for accounting software used by Holding Company and three subsidiaries to verify audit trail for privileged access",
+    "Backup of accounting records for one software maintained on servers outside India"
    ]
   },
   "governance": {
@@ -970,11 +1217,11 @@
      "pct": null
     },
     {
-     "name": "British International Investment",
+     "name": "EILSF SPV",
      "pct": null
     },
     {
-     "name": "EILSF SPV",
+     "name": "British International Investment",
      "pct": null
     },
     {
@@ -1010,6 +1257,10 @@
      "pct": 4.45
     },
     {
+     "name": "Dr. Adil Agarwal",
+     "pct": 4.43
+    },
+    {
      "name": "Dr. Amar Agarwal",
      "pct": 4.45
     },
@@ -1022,29 +1273,45 @@
      "pct": 4.45
     },
     {
-     "name": "Dr. Adil Agarwal",
-     "pct": 4.43
-    },
-    {
      "name": "Dr. Anosh Agarwal",
      "pct": 4.23
+    },
+    {
+     "name": "Claymore Investments (Mauritius) Pte. Ltd",
+     "pct": null
+    },
+    {
+     "name": "Hyperion Investments Pte. Ltd",
+     "pct": null
+    },
+    {
+     "name": "Arvon Investments Pte. Ltd.",
+     "pct": null
+    },
+    {
+     "name": "Foreign investments",
+     "pct": 57.96
     }
    ],
    "director_changes": [
-    "Appointment of Mr. Ankur Nand Thadani (DIN: 03566737) as a Non-executive Director",
+    "Appointment of Mr. Ankur Nand Thadani (DIN: 03566737) as a Non-executive Director at AGM held on 24.09.2025",
     "Approval of revision in remuneration of Dr. Adil Agarwal (DIN: 01074272), Whole-time Director and Chief Executive Officer",
     "Approval of revision in remuneration of Dr. Anosh Agarwal (DIN: 02636035), Whole-time Director and Chief Operating Officer",
     "Appointment of Mr. Subramanian Chandrasekar, Practicing Company Secretary (Membership No. FCS 6773) as the Secretarial Auditor of the Company",
     "Ratification of Dr. Agarwal's Health Care Limited Employees Stock Option Scheme \u2013 2022",
     "Ratification of the extension of the benefits of Dr. Agarwal's Health Care Limited Employees Stock Option Scheme \u2013 2022 to the employees of the subsidiary companies (in India or outside India) of Dr. Agarwal's Health Care Limited",
     "Ratification of the remuneration to the Cost Auditor for the financial year 2024-25",
-    "Appointment of M/s. S.R. Batliboi & Associates LLP, Chartered Accountants, as the Statutory Auditors of the Company to fill the casual vacancy caused by the resignation of M/s. Deloitte Haskins & Sells, Chartered Accountants",
+    "Appointment of M/s. S.R. Batliboi & Associates LLP, Chartered Accountants, as the Statutory Auditors of the Company to fill the casual vacancy caused by the resignation of M/s. Deloitte Haskins & Sells, Chartered Accountants (Postal Ballot Notice dated 12.11.2025)",
     "Mr. Ved Prakash Kalanoria resigned as Nominee Director with effect from September 24, 2025",
     "Appointment of Mr. Ankur Nand Thadani as a Non-executive Non-Independent director with effect from September 24, 2025",
     "Mr. Ved Prakash Kalanoria resigned as nominee director with effect from September 24, 2025",
     "Dr. Ranjan Ramdas Pai appointed 17.09.2024",
     "Nachiket Mor appointed 17.09.2024",
     "Archana Jayaraman Bhaskar appointed 17.09.2024",
+    "Mr. Yashwanth Venkat appointed as Group CFO effective 17th September 2024 (replacing Mr. B. Udhay Shankar)",
+    "Ms. Archana Bhaskar appointed as Independent Director effective 17th September 2024",
+    "Dr. Ranjan Ramdas Pai appointed as Independent Director effective 17th September 2024",
+    "Mr. Nachiket Madhusudan Mor appointed as Independent Director effective 17th September 2024",
     "Mr. B. Udhay Shankar ceased as Group CFO w.e.f 17 September 2024",
     "Mr. Yashwanth Venkat appointed as Group CFO w.e.f 17 September 2024",
     "Ms. Lakshmi Subramanian ceased as independent director of AEHL w.e.f 02 June 2024",
@@ -1052,16 +1319,12 @@
     "Ms. Archana Bhaskar appointed w.e.f 17 September 2024",
     "Mr. Nachiket Madhusudan Mor appointed w.e.f 17 September 2024",
     "Ms. Latha Ramanathan appointed w.e.f 31 May 2024",
-    "M/s. Deloitte Haskins & Sells, Chartered Accountants, resigned as Statutory Auditors during FY2025-26.",
-    "M/s. S.R. Batliboi & Associates LLP appointed as Statutory Auditors to fill casual vacancy on November 12, 2025.",
-    "Members approved appointment of M/s. S.R. Batliboi & Associates LLP as Statutory Auditors via Postal Ballot on December 17, 2025.",
-    "Board proposed re-appointment of M/s. S.R. Batliboi & Associates LLP as Statutory Auditors from conclusion of 16th AGM until conclusion of 20th AGM (FY2029-30).",
-    "Dr. Anosh Agarwal and Mr. Ankur Nand Thadani are liable to retire by rotation at the 16th AGM.",
+    "Dr. Anosh Agarwal and Mr. Ankur Nand Thadani, Directors of the Company, are liable to retire by rotation at this Meeting.",
     "Solara Active Pharma Sciences Limited",
     "Campus Activewear Limited",
     "Onesource Speciality Pharma Limited"
    ],
-   "auditor_change": "M/s. S.R. Batliboi & Associates LLP appointed as Statutory Auditors in place of M/s. Deloitte Haskins & Sells via Postal Ballot dated 12.11.2025",
+   "auditor_change": "M/s. S.R. Batliboi & Associates LLP appointed as Statutory Auditors to fill casual vacancy caused by resignation of M/s. Deloitte Haskins & Sells, Chartered Accountants",
    "promoter_holding_pct": 32.36
   },
   "people": {
@@ -1080,6 +1343,10 @@
      "role": "Whole-time Director & Chief Operating Officer"
     },
     {
+     "name": "Dr. Athiya Agarwal",
+     "role": "Director, Dr. Agarwal's Eye Hospital Limited"
+    },
+    {
      "name": "Dr. Ashvin Agarwal",
      "role": "Chief Clinical Officer"
     },
@@ -1088,15 +1355,11 @@
      "role": "Chief Business Officer"
     },
     {
-     "name": "Dr. Athiya Agarwal",
-     "role": "Director, Dr. Agarwal's Eye Hospital Limited"
-    },
-    {
      "name": "Dr. Ranjan Ramdas Pai",
      "role": "Non-executive Independent Director"
     },
     {
-     "name": "Mr. Nachiket Madhusudan Mor",
+     "name": "Mr. Nachiket Mor",
      "role": "Non-executive Independent Director"
     },
     {
@@ -1112,7 +1375,7 @@
      "role": "Non-executive Independent Director"
     },
     {
-     "name": "Mr. Ankur Anand Nand Thadani",
+     "name": "Mr. Ankur Nand Thadani",
      "role": "Non-Executive Non-Independent Director (TPG)"
     },
     {
@@ -1129,7 +1392,7 @@
     },
     {
      "name": "Thanikainathan Arumugam",
-     "role": "Company Secretary and Compliance Officer"
+     "role": "VP \u2013 Corporate Affairs, Company Secretary & Compliance Officer"
     },
     {
      "name": "Dr. Amar Agarwal",
@@ -1165,86 +1428,50 @@
     },
     {
      "name": "Dr. Amar Agarwal",
-     "role": "Promoter Director"
+     "role": "Promoter/Director"
     },
     {
      "name": "Dr. Athiya Agarwal",
-     "role": "Promoter Director"
+     "role": "Promoter/Director"
     },
     {
      "name": "Dr. Adil Agarwal",
-     "role": "Promoter Director"
+     "role": "Promoter/Director"
     },
     {
      "name": "Dr. Anosh Agarwal",
-     "role": "Promoter Director"
+     "role": "Promoter/Director"
     },
     {
      "name": "Dr. Ashvin Agarwal",
-     "role": "Promoter Director"
+     "role": "Promoter/Director"
     },
     {
      "name": "Dr. Ashar Agarwal",
-     "role": "Promoter Director"
-    },
-    {
-     "name": "Mr. Thanikainathan Arumugam",
-     "role": "Company Secretary"
+     "role": "Promoter/Director"
     },
     {
      "name": "Dr. Amar Agarwal",
-     "role": "Promoter"
+     "role": "Key Management Personnel"
     },
     {
      "name": "Dr. Athiya Agarwal",
-     "role": "Promoter"
-    },
-    {
-     "name": "Dr. Adil Agarwal",
-     "role": "Promoter"
-    },
-    {
-     "name": "Dr. Anosh Agarwal",
-     "role": "Promoter"
+     "role": "Key Management Personnel"
     },
     {
      "name": "Dr. Ashvin Agarwal",
-     "role": "Promoter"
+     "role": "Key Management Personnel"
     },
     {
      "name": "Dr. Ashar Agarwal",
-     "role": "Promoter"
-    },
-    {
-     "name": "Dr. Amar Agarwal",
-     "role": "Promoter / Director (personal guarantee provider)"
-    },
-    {
-     "name": "Dr. Athiya Agarwal",
-     "role": "Promoter / Director (personal guarantee provider)"
+     "role": "Key Management Personnel"
     },
     {
      "name": "Dr. Adil Agarwal",
-     "role": "Promoter / Director (personal guarantee provider)"
+     "role": "Key Management Personnel"
     },
     {
      "name": "Dr. Anosh Agarwal",
-     "role": "Promoter / Director (personal guarantee provider)"
-    },
-    {
-     "name": "Dr. Ashvin Agarwal",
-     "role": "Promoter / Director (personal guarantee provider)"
-    },
-    {
-     "name": "Dr. Ashar Agarwal",
-     "role": "Promoter / Director (personal guarantee provider)"
-    },
-    {
-     "name": "Dr. Anosh Agarwal",
-     "role": "Wholetime Director & Chief Operating Officer"
-    },
-    {
-     "name": "Dr. Athiya Agarwal",
      "role": "Key Management Personnel"
     },
     {
@@ -1256,44 +1483,16 @@
      "role": "Key Management Personnel"
     },
     {
-     "name": "Dr. Ashvin Agarwal",
-     "role": "Key Management Personnel"
-    },
-    {
-     "name": "Dr. Ashar Agarwal",
-     "role": "Key Management Personnel"
-    },
-    {
      "name": "Mr. Shiv Agrawal (AEHL)",
      "role": "Key Management Personnel"
     },
     {
-     "name": "Mrs. Meenakshi Jayaraman (AEHL)",
+     "name": "Mr. Thanikainathan Arumugam",
      "role": "Key Management Personnel"
     },
     {
-     "name": "Ms. Lakshmi Subramanian (AEHL)",
-     "role": "Key Management Personnel (ceased 02 June 2024)"
-    },
-    {
-     "name": "Ms. Latha Ramanathan (AEHL)",
-     "role": "Key Management Personnel (w.e.f 31 May 2024)"
-    },
-    {
-     "name": "Dr. Rajan Ramdas Pai",
-     "role": "Key Management Personnel (w.e.f 17 September 2024)"
-    },
-    {
-     "name": "Ms. Archana Bhaskar",
-     "role": "Key Management Personnel (w.e.f 17 September 2024)"
-    },
-    {
-     "name": "Mr. Nachiket Madhusudan Mor",
-     "role": "Key Management Personnel (w.e.f 17 September 2024)"
-    },
-    {
      "name": "Mr. Ankur Nand Thadani",
-     "role": "Non-Executive Director"
+     "role": "Key Management Personnel"
     },
     {
      "name": "Mr. Ved Prakash Kalanoria",
@@ -1301,15 +1500,51 @@
     },
     {
      "name": "Mr. Yashwanth Venkat",
-     "role": "Group CFO (w.e.f 17 September 2024)"
+     "role": "Group CFO (appointed effective 17th September 2024)"
+    },
+    {
+     "name": "Ms. Archana Bhaskar",
+     "role": "Independent Director (appointed effective 17th September 2024)"
+    },
+    {
+     "name": "Dr. Ranjan Ramdas Pai",
+     "role": "Independent Director (appointed effective 17th September 2024)"
+    },
+    {
+     "name": "Mr. Nachiket Madhusudan Mor",
+     "role": "Independent Director (appointed effective 17th September 2024)"
+    },
+    {
+     "name": "Mr. Thanikainathan Arumugam",
+     "role": "Company Secretary"
+    },
+    {
+     "name": "Dr. Anosh Agarwal",
+     "role": "Wholetime Director & COO"
+    },
+    {
+     "name": "Dr. Athiya Agarwal",
+     "role": "Wholetime Director"
+    },
+    {
+     "name": "Dr. Ashvin Agarwal",
+     "role": "Wholetime Director"
+    },
+    {
+     "name": "Dr. Ashar Agarwal",
+     "role": "Wholetime Director"
+    },
+    {
+     "name": "Mr. Yashwanth Venkat",
+     "role": "Group CFO"
+    },
+    {
+     "name": "Dr. S Natarajan",
+     "role": "Personnel with significant influence (Aditya Jyot Eye Hospital)"
     },
     {
      "name": "Dr. Jaswanth Singh Thind",
-     "role": "Key Management Personnel"
-    },
-    {
-     "name": "Dr. S Natarajan (AJEH)",
-     "role": "Personnel with significant influence"
+     "role": "Key Management Personnel (Dr. Thind Eye Care)"
     },
     {
      "name": "Mr. Thanikainathan A",
@@ -1318,77 +1553,88 @@
    ]
   },
   "other_notable": [
-   "Pioneered Pinhole Pupilloplasty (PPP) - groundbreaking innovation for complex corneal disorders, ~500 cases in FY26, 94% vision improvement, no donor eyes required",
-   "Clinical Board governance with Quality Control, Education, Drug and Medical Devices, R&D committees",
-   "International Advisory Board and Specialty Advisory Board for benchmarking",
-   "In-house academic programs: DNB, fellowships - largest recruitment funnel",
+   "Pinhole Pupilloplasty (PPP) - groundbreaking innovation developed at Dr. Agarwal's; ~500 cases in FY26; 94% vision improvement; eliminates need for donor corneas; presented at 30+ international conferences; 10 peer-reviewed papers; 10 live surgical demonstrations; 65+ training videos",
+   "Clinical Board governance structure with Quality Control, Education, Drug and Medical Devices, R&D committees; International Advisory Board and Specialty Advisory Board",
+   "In-house academic programs: DNB, fellowships, specialized training - strongest recruitment funnel",
    "AI-enabled chatbot addressed 2+ lakh customer queries in FY26",
-   "Neo: In-house AI-ready Hospital Management System powering all facilities, built to scale to 5,000+ branches",
-   "Asset-light model: own only 1 facility, lease all others",
-   "Three-tier delivery framework: 89 Primary Spokes, 164 Secondary Surgical Spokes, 35 Tertiary Surgical Hubs (including 4 COEs)",
+   "Neo: proprietary AI-ready Hospital Management System powering all network facilities",
+   "Digital marketing: tripled doctor-led educational videos; ~10% created using AI",
+   "Same-Store Sales Growth (SSSG) of 14.1% for facilities set up/acquired up to FY23",
+   "Payor mix: 71.7% Cash, 25.9% Insurance/TPA, 2.4% Government (FY22); 84.5% Cash, 10.6% Insurance/TPA, 4.9% Government (FY26)",
+   "CFO/EBITDA: 82.2% (FY22) to 84.5% (FY26), dipped to 71.7% in FY25 due to ~Rs 42 Cr IPO reimbursements received post-March 2025",
+   "ROCE: 16.6% (FY26), up from 6.3% (FY22)",
+   "PAT margin: 7.9% (FY26)",
+   "EBITDA margin: 28.9% (FY26)",
+   "Total Income: Rs 2,125 Cr (FY26), 20.9% y-o-y growth",
+   "EBITDA: Rs 614 Cr (FY26), 22.2% y-o-y growth",
+   "PAT: Rs 168 Cr (FY26), 52.4% y-o-y growth",
+   "3,23,245 surgeries performed (FY26), 14.5% y-o-y growth",
+   "30,09,301 patients served (FY26), 22.0% y-o-y growth",
+   "968 doctors and 2,189 paramedical staff across network",
    "152 organic facilities added since FY22, 52 inorganic facilities added since FY22",
-   "Same Store Sales Growth (SSSG) of 14.1% for facilities set up/acquired up to FY23",
-   "Revenue from Operations: \u20b92,125 Cr (FY26), EBITDA: \u20b9614 Cr (28.9% margin), PAT: \u20b9168 Cr (7.9% margin)",
-   "ROCE: 16.6% (FY26)",
-   "CFO/EBITDA: 84.5% (FY26), declined from 71.7% due to \u20b942 Cr IPO reimbursements received post March 2025",
-   "Consolidated revenue from operations for FY26: Rs 2,080.08 crore (FY25: Rs 1,711.00 crore)",
-   "Consolidated profit after tax for FY26: Rs 168.14 crore (FY25: Rs 110.34 crore)",
-   "Standalone revenue from operations for FY26: Rs 1,293.39 crore (FY25: Rs 1,043.89 crore)",
-   "Standalone profit after tax for FY26: Rs 39.45 crore (FY25: Rs 21.93 crore)",
-   "Opened 30 new surgical centres and 27 new primary centres during FY26",
+   "Entry into Delhi NCR market in FY26 with 7 facilities in less than a year",
+   "Shareholder approval for AEHL-AHCL merger received 4 February 2025",
+   "AHCL listed on BSE and NSE in 2023",
+   "Crossed Rs 2,000 Cr revenue in FY26",
+   "Launched 300th eye care facility in FY26",
+   "Company opened 30 new surgical centres and 27 new primary centres during FY26 across multiple Indian states and one international location",
+   "Consolidated revenue from operations: Rs 2,080.08 crore in FY26 vs Rs 1,711.00 crore in FY25",
+   "Consolidated profit after tax: Rs 168.14 crore in FY26 vs Rs 110.34 crore in FY25",
+   "Standalone revenue from operations: Rs 1,293.39 crore in FY26 vs Rs 1,043.89 crore in FY25",
+   "Standalone profit after tax: Rs 39.45 crore in FY26 vs Rs 21.93 crore in FY25",
    "Board composition: 3 Promoter/Executive Directors, 5 Independent Directors, 1 Non-Executive Non-Independent Director",
-   "CSR expenditure for FY26: Rs 0.43 crore (0.05% of total expenses)",
-   "Foreign exchange earnings FY26: Rs 13.82 crore; Foreign exchange outflow FY26: Rs 2.88 crore",
-   "No dividend recommended for FY26",
-   "Scheme of Amalgamation with subsidiary Dr. Agarwal's Eye Hospital Limited approved by Board on August 27, 2025, subject to approvals",
-   "Idearx Services Private Limited ceased to be an associate company during FY26",
-   "Internal Auditor: M/s. RGN Price & Co., Chartered Accountants",
-   "Cost Auditor: M/s. BY & Associates, Cost Accountants",
-   "Secretarial Auditor: Mr. Subramanian Chandrasekar, Practicing Company Secretary (appointed for 5 years FY26-FY30)",
-   "No fraud reported during FY26",
-   "No material orders by regulators/courts/tribunals",
-   "No change in nature of business",
-   "No proceedings under Insolvency and Bankruptcy Code, 2016",
-   "No deposits accepted from public",
-   "No transfer to general reserve",
-   "No unclaimed dividend transferred to IEPF",
-   "No complaints under POSH Act during FY26",
+   "CSR expenditure in FY26: Rs 0.43 crore (0.05% of total expenses)",
+   "Foreign exchange earnings: Rs 13.82 crore; Foreign exchange outflow: Rs 2.88 crore in FY26",
+   "Scheme of Amalgamation approved with subsidiary Dr. Agarwal's Eye Hospital Limited on August 27, 2025, subject to approvals",
+   "No dividend recommended for FY26 as company is in growth stage",
+   "No deposits accepted from public during the year",
+   "No material changes affecting financial position between March 31, 2026 and date of report",
+   "No instance of one-time settlement with any bank or financial institution",
+   "No fraud reported by auditors during the year",
+   "Cost audit conducted by M/s. BY & Associates with unmodified opinion",
+   "Internal audit by M/s. RGN Price & Co. with no material weakness observed",
+   "Secretarial audit by Mr. Subramanian Chandrasekar with no qualifications",
    "Compliance with Secretarial Standards SS-1 and SS-2",
+   "Vigil mechanism/Whistle blower policy in place",
+   "POSH policy with Internal Complaints Committee; zero complaints received in FY26",
+   "Energy conservation initiatives including shift to LED lights across all facilities",
+   "Technology absorption: migration of critical applications to cloud, exploring new healthcare technologies",
+   "Idearx Services Private Limited ceased to be an associate company due to termination of Shareholder's Agreement",
+   "Authorised share capital: Rs 90 crore (54.2 crore equity shares of Re 1 each + 35.8 lakh preference shares of Rs 100 each)",
+   "Paid-up equity share capital: Rs 31.68 crore (31.68 crore shares of Re 1 each)",
+   "Fresh allotments under ESOP 2022: 9,27,660 equity shares allotted in five tranches during FY26",
    "Total income surged 20.92% to Rs 2,124.52 Crores in FY26",
    "EBITDA stood at Rs 614 Crores, marking 22.22% growth",
-   "Profit for the year increased 52.38% to Rs 168.14 Crores",
-   "Patient volumes reached 30,09,301 and surgeries performed rose to 3,23,245 in FY26",
+   "Performed 3,23,245 surgeries and served 30,09,301 patients in FY26",
    "Medical workforce includes 3,157 professionals (968 doctors and 2,189 paramedics)",
-   "ESOP Scheme 2022: 47,55,660 total options approved; 24,55,370 options outstanding at year end; 8,88,360 exercisable at year end",
-   "CSR obligation for FY26 was Rs 63.19 Lakhs; actual spend was Rs 134.85 Lakhs (excess spend of Rs 71.66 Lakhs available for set-off)",
+   "ESOP Scheme 2022: 47,55,660 total options approved, 24,55,370 outstanding at year end",
+   "CSR obligation for FY26: Rs 63,18,667; Actual spent: Rs 1,34,85,000 (excess Rs 71,66,333)",
+   "Profit for the year increased 52.38% to Rs 168.14 Crores from Rs 110.34 Crores",
    "57 new facilities opened during FY26",
-   "Fair value method used for ESOP accounting",
-   "Other expenses increased by 21.36% to Rs 354.83 Crores from Rs 292.38 Crores",
-   "Marketing expenses increased to Rs 54.17 Crores from Rs 47.32 Crores due to television commercials and digital marketing",
-   "Hospital maintenance and security charges increased to Rs 44.08 Crores from Rs 34.83 Crores due to new facilities",
-   "Power and fuel expenses increased to Rs 29.55 Crores from Rs 24.17 Crores due to increased operations",
-   "Business promotion and entertainment expenses increased to Rs 35.53 Crores from Rs 24.06 Crores due to expansion",
-   "Repair and maintenance - others increased to Rs 12.18 Crores from maintenance costs of existing and newly opened facilities",
-   "Rates and Taxes expenses increased to Rs 2.37 Crores from Rs 1.58 Crores",
-   "Total tax expense surged to Rs 80.50 Crores from Rs 49.51 Crores due to increased current tax expense of Rs 80.95 Crores from Rs 39.25 Crores driven by higher PBT of Rs 248.64 Crores from Rs 159.85 Crores",
-   "Deferred tax expenses decreased to Rs (0.45) Crores from Rs 10.26 Crores",
-   "Effective tax rate was 32.38% for FY26 and 30.97% for FY25",
-   "Operates on common integrated technology platform 'Neo' - AI-ready hospital management system built to scale for over 5,000 branches and 2 million patients per day",
-   "Data storage on cloud-based infrastructure enables remote access to patient data",
-   "Enterprise resource planning supported by Business Intelligence tool for management decision-making",
-   "Licenced technology platform for finance, HR and payroll functions",
-   "Workforce comprises 7,176 employees including 968 doctors and 2,189 paramedical staff as of March 31, 2026"
+   "Organised eye care service market in India: Rs 2,200 Cr (FY20) to Rs 13,800 Cr (FY30P) at 21.3% CAGR",
+   "Dr. Agarwal's market share: ~19% in FY20, 26-27% in FY26E"
+  ],
+  "litigation": [
+   "No significant/ material orders passed by the Regulators or Courts or Tribunals impacting the going concern status of the Company and its operations in future.",
+   "Pending litigations disclosed in Note 45 to standalone financial statements",
+   "Income tax disputes pending at CIT(A) and ITAT for multiple financial years (2013-14 to 2022-23) with total unpaid amount of Rs 51.47 crores",
+   "GST disputes pending at Commissioner (Appeals) for FY 2018-19 to FY 2023-24 with total unpaid amount of Rs 1.04 crores",
+   "TDS dispute pending at TDS Officer for FY 2014-15 to 2024-25 with unpaid amount of Rs 0.21 crores (fully paid under protest)",
+   "Arbitration case initiated against erstwhile owner of Vinayaka Nethralaya hospital ruled in favour of Company; counterparty challenged award before Hon'ble High Court; matter heard as at 31 March 2026, awaiting final order",
+   "Various claims against the Company not acknowledged as debts (provision of Rs 0.08 crore)",
+   "Direct tax demands for assessment years 2014-15, 2017-18, 2018-19, 2020-21, 2021-22, 2023-24 pending at CIT(A) and ITAT",
+   "Indirect tax claims",
+   "Consumer claims",
+   "Impact of pending litigations disclosed in consolidated financial position - Refer Note 44 to consolidated financial statements",
+   "Arbitration proceedings for Vinayaka Nethralaya acquisition decided in favour of Group, counterparty challenged award before Hon'ble High Court, awaiting final order as at 31 March 2026",
+   "Income tax demands pending at CIT(A) and ITAT for multiple assessment years",
+   "GST dispute regarding inappropriate availment of ITC"
   ],
   "related_party": [
    {
-    "party": "Related parties (not individually named)",
+    "party": "Related parties (not individually named in this section)",
     "nature": "All related party transactions entered into by the Company were in the ordinary course of business and on an arm's length basis and were approved by the Audit Committee",
     "amount_cr": null
-   },
-   {
-    "party": "Elisar Life Sciences Private Limited",
-    "nature": "Loan granted",
-    "amount_cr": 16.5
    },
    {
     "party": "Subsidiary companies",
@@ -1396,34 +1642,49 @@
     "amount_cr": null
    },
    {
-    "party": "Dr. Jaswanth Singh Thind",
-    "nature": "Put option for 49% equity shares in TECPL",
-    "amount_cr": 332.83
+    "party": "Dr. Agarwal's Eye Hospital Limited",
+    "nature": "Investment in subsidiary - purchase of shares and subscription",
+    "amount_cr": 72.07
    },
    {
-    "party": "Related Party (Refer note 53.4)",
-    "nature": "Rental Deposits",
-    "amount_cr": 0
+    "party": "Elisar Life Sciences Private Limited",
+    "nature": "Additional investment by subscription of shares",
+    "amount_cr": 6.0
    },
    {
-    "party": "Related Party (interest accrued on loan to Subsidiary)",
-    "nature": "Interest accrued not due - provision for impairment",
-    "amount_cr": 2.85
+    "party": "Aditya Jyot Eye Hospital Private Limited",
+    "nature": "Acquisition of equity shares to become wholly-owned subsidiary",
+    "amount_cr": 6.25
    },
    {
-    "party": "Related Parties",
+    "party": "Dr Thind Eye Care Private Limited",
+    "nature": "Subscription of equity shares and put/call option arrangements",
+    "amount_cr": 342.77
+   },
+   {
+    "party": "IdeaRx Services Private Limited",
+    "nature": "Investment in associate (ceased to be associate from March 30, 2026)",
+    "amount_cr": 2.01
+   },
+   {
+    "party": "Related Parties (unspecified)",
+    "nature": "Trade receivables",
+    "amount_cr": 11.47
+   },
+   {
+    "party": "Related Parties (unspecified)",
     "nature": "Receivable from Related Parties",
     "amount_cr": 17.32
    },
    {
-    "party": "Related Party",
-    "nature": "Payable to Related Party",
-    "amount_cr": 0.33
+    "party": "Related Party (unspecified)",
+    "nature": "Interest accrued not due (impaired)",
+    "amount_cr": 15.44
    },
    {
-    "party": "Selling shareholders",
-    "nature": "IPO Expenses Recoverables",
-    "amount_cr": 42.93
+    "party": "Related Party (unspecified)",
+    "nature": "Payable to Related Party",
+    "amount_cr": 0.33
    },
    {
     "party": "Related party",
@@ -1432,18 +1693,123 @@
    },
    {
     "party": "Related party",
-    "nature": "CSR transactions",
+    "nature": "CSR expenditure",
     "amount_cr": 0.2
    },
    {
-    "party": "Related Party",
-    "nature": "Security Deposits",
+    "party": "Dr. Agarwal's Eye Hospital Limited",
+    "nature": "Subsidiary Company",
+    "amount_cr": 70.0
+   },
+   {
+    "party": "Aditya Jyot Eye Hospital Private Limited",
+    "nature": "Subsidiary Company",
+    "amount_cr": 6.25
+   },
+   {
+    "party": "Elisar Life Sciences Private Limited",
+    "nature": "Subsidiary Company",
+    "amount_cr": 6.0
+   },
+   {
+    "party": "Dr Thind Eye Care Private Limited",
+    "nature": "Subsidiary Company",
+    "amount_cr": 342.77
+   },
+   {
+    "party": "Dr. Sunita Agarwal",
+    "nature": "Relative of KMP",
+    "amount_cr": 2.04
+   },
+   {
+    "party": "Mr. Pankaj Sondhi",
+    "nature": "Relative of KMP",
+    "amount_cr": 0.03
+   },
+   {
+    "party": "Dr. Amar Agarwal",
+    "nature": "KMP",
+    "amount_cr": 70.34
+   },
+   {
+    "party": "Dr. Athiya Agarwal",
+    "nature": "KMP",
+    "amount_cr": 85.07
+   },
+   {
+    "party": "Dr. Adil Agarwal",
+    "nature": "KMP",
+    "amount_cr": 69.57
+   },
+   {
+    "party": "Dr. Anosh Agarwal",
+    "nature": "KMP",
+    "amount_cr": 87.1
+   },
+   {
+    "party": "Ms Farah Agarwal",
+    "nature": "Relative of KMP",
+    "amount_cr": 3.41
+   },
+   {
+    "party": "Ms. Urmila Agarwal",
+    "nature": "Relative of KMP",
+    "amount_cr": 3.41
+   },
+   {
+    "party": "Dr. Agarwal's Eye Institute",
+    "nature": "Enterprise over which KMP exercises control",
+    "amount_cr": 60.86
+   },
+   {
+    "party": "Related Party (Security Deposits)",
+    "nature": "Rental Deposits",
     "amount_cr": 0.46
    },
    {
-    "party": "Related Party",
-    "nature": "Trade receivables",
-    "amount_cr": 0.97
+    "party": "Selling shareholders",
+    "nature": "IPO Expenses Recoverables",
+    "amount_cr": 42.93
+   },
+   {
+    "party": "Dr. Amar Agarwal",
+    "nature": "Promoter shareholding",
+    "amount_cr": null
+   },
+   {
+    "party": "Dr. Athiya Agarwal",
+    "nature": "Promoter shareholding",
+    "amount_cr": null
+   },
+   {
+    "party": "Dr. Adil Agarwal",
+    "nature": "Promoter shareholding",
+    "amount_cr": null
+   },
+   {
+    "party": "Dr. Anosh Agarwal",
+    "nature": "Promoter shareholding",
+    "amount_cr": null
+   },
+   {
+    "party": "Dr. Ashvin Agarwal",
+    "nature": "Promoter shareholding",
+    "amount_cr": null
+   },
+   {
+    "party": "Dr. Ashar Agarwal",
+    "nature": "Promoter shareholding",
+    "amount_cr": null
+   },
+   {
+    "party": "Dr Agarwals Eye Institute Private Limited",
+    "nature": "Promoter entity shareholding",
+    "amount_cr": null
+   },
+   {
+    "party": "Dr. Anosh Agarwal on behalf of Dr Agarwal's Eye Institute",
+    "nature": "Promoter trust shareholding",
+    "amount_cr": null
    },
    {
     "party": "Dr. Amar Agarwal, Dr. Athiya Agarwal, Dr. Adil Agarwal, Dr. Anosh Agarwal, Dr. Ashvin Agarwal, Dr. Ashar Agarwal",
@@ -1452,12 +1818,7 @@
    },
    {
     "party": "Dr. Agarwal's Health Care Limited",
-    "nature": "Corporate guarantee for subsidiaries' borrowings",
-    "amount_cr": null
-   },
-   {
-    "party": "Dr. Agarwal Eye Institute",
-    "nature": "Personal/Corporate guarantees for borrowings",
+    "nature": "Corporate guarantee for borrowings of subsidiaries",
     "amount_cr": null
    },
    {
@@ -1547,268 +1908,56 @@
    },
    {
     "party": "Thind Eye Hospital Private Limited",
+    "nature": "Purchase Consideration Paid",
+    "amount_cr": 0
+   },
+   {
+    "party": "Thind Opticals & Medicals",
     "nature": "Acquisition of Business",
     "amount_cr": 0
    },
    {
-    "party": "Thind Opticals and Medicines",
-    "nature": "Acquisition of Business",
-    "amount_cr": 0
+    "party": "Dr. Adil Agarwal",
+    "nature": "Whole-time Director and Chief Executive Officer",
+    "amount_cr": 2.373
+   },
+   {
+    "party": "Dr. Anosh Agarwal",
+    "nature": "Whole-time Director and Chief Operating Officer",
+    "amount_cr": 2.339
    }
-  ],
-  "borrowings": [
-   {
-    "lender_or_type": "Term loan from banks",
-    "amount_cr": null,
-    "note": "Interest on term loan from banks reached Rs 7.79 Crores in FY26 from Rs 31.36 Crores in FY25"
-   },
-   {
-    "lender_or_type": "Deferred consideration for acquisitions",
-    "amount_cr": null,
-    "note": "Interest on deferred consideration stood at Rs 20.43 Crores in FY26 from Rs 28.92 Crores in FY25"
-   },
-   {
-    "lender_or_type": "Lease liabilities",
-    "amount_cr": null,
-    "note": "Interest on lease liabilities increased to Rs 62.12 Crores in FY26 from Rs 47.58 Crores in FY25"
-   },
-   {
-    "lender_or_type": "HDFC Bank Limited",
-    "amount_cr": 48.0,
-    "note": "Long Term Loan"
-   },
-   {
-    "lender_or_type": "YES Bank Limited",
-    "amount_cr": 9.0,
-    "note": "Long Term Loan"
-   },
-   {
-    "lender_or_type": "ICICI Bank Limited",
-    "amount_cr": 16.8,
-    "note": "Long Term Loan"
-   },
-   {
-    "lender_or_type": "Long-term / Short term unallocated limit",
-    "amount_cr": 126.2,
-    "note": "ICRA AA- (Stable) / ICRA A1+ for enhanced amount"
-   },
-   {
-    "lender_or_type": "HDFC Bank Limited",
-    "amount_cr": 5.0,
-    "note": "Cash Credit"
-   },
-   {
-    "lender_or_type": "HDFC Bank Limited",
-    "amount_cr": 363.0,
-    "note": "Long Term Loan (CRISIL rated)"
-   },
-   {
-    "lender_or_type": "YES Bank Limited",
-    "amount_cr": 363.0,
-    "note": "Long Term Loan (CRISIL rated)"
-   },
-   {
-    "lender_or_type": "ICICI Bank Limited",
-    "amount_cr": 363.0,
-    "note": "Long Term Loan (CRISIL rated)"
-   },
-   {
-    "lender_or_type": "ICICI Bank Limited",
-    "amount_cr": 2.0,
-    "note": "Overdraft Facility"
-   },
-   {
-    "lender_or_type": "Non-current borrowings",
-    "amount_cr": 62.7,
-    "note": "As at 31st March 2026"
-   },
-   {
-    "lender_or_type": "Current borrowings",
-    "amount_cr": 8.51,
-    "note": "As at 31st March 2026"
-   },
-   {
-    "lender_or_type": "Lease liabilities (non-current)",
-    "amount_cr": 531.49,
-    "note": "As at 31st March 2026"
-   },
-   {
-    "lender_or_type": "Lease liabilities (current)",
-    "amount_cr": 67.63,
-    "note": "As at 31st March 2026"
-   },
-   {
-    "lender_or_type": "HDFC Bank - Term Loan",
-    "amount_cr": 45.63,
-    "note": "Secured by hypothecation of current assets, PPE, medical equipment, intangible assets, bank accounts, reserves; personal guarantees of promoter directors. Tenor: 72 months EMI, 56 instalments outstanding as at March 31, 2026. Interest: 3M T Bill + Spread"
-   },
-   {
-    "lender_or_type": "ICICI Bank - Term Loan",
-    "amount_cr": 16.73,
-    "note": "Secured by first pari-passu charge over movable fixed assets and current assets; exclusive pledge of promoter shares up to 11.9%; personal guarantees of promoter directors; pari-passu charge of non-disposal undertaking and negative pledge on shares in Dr. Agarwal's Eye Hospital Limited; negative pledge on other promoter shares. Tenor: 18 quarters, 2 instalments outstanding as at March 31, 2026. Interest: I-MCLR-1Y + Spread"
-   },
-   {
-    "lender_or_type": "YES Bank - Term Loan",
-    "amount_cr": 8.85,
-    "note": "Secured by first pari-passu charge over movable fixed assets; non-disposal undertaking on shares in Dr. Agarwal's Eye Hospital Limited; personal guarantees of promoter directors; non-disposal undertaking on promoter shares in the Company. Tenor: 24 quarters, 5 instalments outstanding as at March 31, 2026. Interest: 3M T Bill + Spread"
-   },
-   {
-    "lender_or_type": "HDFC Bank - Term Loan (Graduated Payouts)",
-    "amount_cr": 0,
-    "note": "Fully repaid during FY2026. Was Rs 34.48 crore as at March 31, 2025. Tenor: 21 quarters, 0 instalments outstanding as at March 31, 2026. Interest: 3M T Bill + Spread"
-   },
-   {
-    "lender_or_type": "Total Long-term Borrowings from Banks (Non-Current)",
-    "amount_cr": 62.7,
-    "note": "As at March 31, 2026 (Rs 71.54 crore as at March 31, 2025)"
-   },
-   {
-    "lender_or_type": "Current Maturities of Long-term Borrowings (Current)",
-    "amount_cr": 8.51,
-    "note": "As at March 31, 2026 (Rs 73.68 crore as at March 31, 2025)"
-   },
-   {
-    "lender_or_type": "Lease Liabilities (Non-Current)",
-    "amount_cr": 531.49,
-    "note": "As at March 31, 2026 (Rs 378.51 crore as at March 31, 2025)"
-   },
-   {
-    "lender_or_type": "Lease Liabilities (Current)",
-    "amount_cr": 67.63,
-    "note": "As at March 31, 2026 (Rs 44.56 crore as at March 31, 2025)"
-   },
-   {
-    "lender_or_type": "Term loan - Bank",
-    "amount_cr": null,
-    "note": "Interest expense Rs 6.51 cr (FY26), Rs 28.32 cr (FY25)"
-   },
-   {
-    "lender_or_type": "Acquisition liability",
-    "amount_cr": null,
-    "note": "Interest expense Rs 20.27 cr (FY26), Rs 28.43 cr (FY25)"
-   },
-   {
-    "lender_or_type": "Lease liabilities",
-    "amount_cr": 599.12,
-    "note": "Current Rs 67.63 cr, Non-current Rs 531.49 cr as at 31st March 2026"
-   },
-   {
-    "lender_or_type": "Banks and financial institutions",
-    "amount_cr": null,
-    "note": "Used for specific purpose for which taken at balance sheet date; working capital limits sanctioned in excess of Rs 5 crores on security of assets; not required to file quarterly returns with banks"
-   },
-   {
-    "lender_or_type": "Non-current borrowings",
-    "amount_cr": 133.3,
-    "note": "As at 31 March 2026"
-   },
-   {
-    "lender_or_type": "Current borrowings",
-    "amount_cr": 23.97,
-    "note": "As at 31 March 2026"
-   },
-   {
-    "lender_or_type": "HDFC Bank (Term Loans)",
-    "amount_cr": 49.88,
-    "note": "Secured; multiple facilities with varying tenors, interest rates (3M T-Bill + Spread), and repayment terms; secured by hypothecation of current assets, PPE, intangible assets, bank accounts, and personal guarantees of promoters"
-   },
-   {
-    "lender_or_type": "Axis Bank (Term Loans)",
-    "amount_cr": 81.81,
-    "note": "Secured; two facilities (84 and 120 months), Repo + Spread, principal monthly + interest monthly; secured by hypothecation of current assets, movable fixed assets, paripassu charge on landed property at Cathedral Road, Chennai, and personal/corporate guarantees"
-   },
-   {
-    "lender_or_type": "ICICI Bank (Term Loan)",
-    "amount_cr": 16.73,
-    "note": "Secured; 18 quarters, I-MCLR-1Y + Spread, principal quarterly + interest monthly; secured by pari-passu charge on movable fixed assets and current assets, pledge of promoter shares (11.9%), personal guarantees, non-disposal undertaking on AEHL shares, negative pledge on promoter shares"
-   },
-   {
-    "lender_or_type": "YES Bank (Term Loan)",
-    "amount_cr": 8.85,
-    "note": "Secured; 24 quarters, 3M T-Bill + Spread, principal quarterly + interest monthly; secured by pari-passu charge on movable fixed assets, non-disposal undertaking on AEHL shares, personal guarantees, non-disposal undertaking on promoter shares"
-   },
-   {
-    "lender_or_type": "SBM Bank (Mauritius) Ltd (Overdraft)",
-    "amount_cr": 4.57,
-    "note": "First rank floating charge on all assets of Orbit Health Care Services (Mauritius) Ltd; Corporate Guarantee of Dr. Agarwal's Health Care Ltd"
-   },
-   {
-    "lender_or_type": "Bajaj Finance Limited (Short-Term Revolving Loan)",
-    "amount_cr": null,
-    "note": "Personal guarantees of Dr. Amar Agarwal, Dr. Athiya Agarwal, Dr. Adil Agarwal, Dr. Anosh Agarwal, and Dr. Ashvin Agarwal"
-   },
-   {
-    "lender_or_type": "Total Long-term Borrowings from Banks (Non-Current)",
-    "amount_cr": 133.3,
-    "note": "As at 31st March 2026 (after deducting current maturities of Rs 23.97 crore)"
-   },
-   {
-    "lender_or_type": "Current Maturities of Long-term Borrowings",
-    "amount_cr": 23.97,
-    "note": "As at 31st March 2026"
-   },
-   {
-    "lender_or_type": "Borrowings",
-    "amount_cr": 157.27,
-    "note": "As at 31st March 2026"
-   },
-   {
-    "lender_or_type": "Lease Liabilities",
-    "amount_cr": 908.93,
-    "note": "As at 31st March 2026"
-   },
-   {
-    "lender_or_type": "HDFC Bank (Previously Kotak bank)",
-    "amount_cr": 10.22,
-    "note": "Corporate Guarantee for loans taken by Dr. Aditya Jyot Eye Hospital"
-   },
-   {
-    "lender_or_type": "SBM Bank (Mauritius) Limited",
-    "amount_cr": 1.99,
-    "note": "Corporate Guarantee for loans taken by Orbit Health Care Services (Mauritius) Limited (MUR 10,000,000)"
-   }
-  ],
-  "litigation": [
-   "The Board monitors material risks like litigation",
-   "Income tax disputes for FY 2013-14 (Rs 0.49 cr), 2016-17 (Rs 1.42 cr), 2017-18 (Rs 4.40 cr), 2019-20 (Rs 25.47 cr), 2020-21 (Rs 13.06 cr), 2022-23 (Rs 15.98 cr) pending at CIT(A) and ITAT",
-   "TDS dispute for FY 2014-15 to 2024-25 (Rs 0.21 cr) pending at TDS officer",
-   "GST disputes for FY18-19 (Rs 0.14 cr), FY19-20 (Rs 0.05 cr), FY20-21 (Rs 0.40 cr), FY21-22 (Rs 0.34 cr), FY22-23 (Rs 0.08 cr), FY23-24 (Rs 0.03 cr) pending at Commissioner (Appeals)",
-   "Arbitration case initiated against erstwhile owner of Vinayaka Nethralaya hospital ruled in favour of the Company, counterparty challenged the arbitration award before the Hon'ble High Court, matter heard and awaiting final order as at 31 March 2026",
-   "Various claims against the Company not acknowledged as debts (provision for contingencies of Rs 0.08 crore)",
-   "Income tax demands for assessment years 2014-15, 2017-18, 2018-19, 2020-21, 2021-22, 2023-24 pending at CIT(A) and ITAT",
-   "Direct tax contingent liability Rs 58.48 cr (Rs 5.29 cr deposited under protest)",
-   "Indirect tax contingent liability Rs 1.07 cr",
-   "Consumer claims contingent liability Rs 0.21 cr",
-   "Impact of pending litigations disclosed in consolidated financial statements - Refer Note 44",
-   "Arbitration proceedings initiated in connection with the acquisition of Vinayaka Nethralaya hospital were decided in favour of the Group. The counterparty challenged the arbitration award before the Hon'ble High Court. As at 31 March 2026, the matter has been heard and the Group is awaiting the final order.",
-   "GST dispute regarding inappropriate availment of ITC",
-   "Consumer claims",
-   "No proceedings initiated or pending for holding benami property under Benami Transactions (Prohibition) Act, 1988",
-   "Proposed merger of material subsidiary Dr. Agarwal's Eye Hospital Limited into the Company approved by Members and Creditors on July 02, 2026, pending final NCLT sanction."
   ],
   "contingent_liabilities": [
    {
-    "nature": "Income tax disputes (2013-14 to 2022-23)",
+    "nature": "Income tax disputes (CIT(A) and ITAT) for FY 2013-14 to FY 2022-23",
     "amount_cr": 51.47
    },
    {
-    "nature": "GST disputes (FY18-19 to FY23-24)",
+    "nature": "GST disputes (Commissioner Appeals) for FY 2018-19 to FY 2023-24",
     "amount_cr": 1.04
    },
    {
-    "nature": "Potential undiscounted amount of all future contingent consideration arrangement payable for business acquisitions",
+    "nature": "TDS dispute (TDS Officer) for FY 2014-15 to FY 2024-25",
+    "amount_cr": 0.0
+   },
+   {
+    "nature": "Contingent consideration for business acquisitions (Varanasi and Madhapur hospitals)",
     "amount_cr": 61.5
    },
    {
-    "nature": "Arbitration case challenged before Hon'ble High Court regarding Vinayaka Nethralaya hospital acquisition",
-    "amount_cr": 0
+    "nature": "Put option liability for 49% stake in Dr Thind Eye Care Private Limited",
+    "amount_cr": 332.83
    },
    {
-    "nature": "Various claims against the Company not acknowledged as debts",
+    "nature": "Arbitration case for Vinayaka Nethralaya hospital acquisition",
+    "amount_cr": null
+   },
+   {
+    "nature": "Claims against the Company not acknowledged as debts",
     "amount_cr": 0.08
    },
    {
-    "nature": "Direct tax",
+    "nature": "Direct tax (assessment years 2014-15, 2017-18, 2018-19, 2020-21, 2021-22, 2023-24)",
     "amount_cr": 58.48
    },
    {
@@ -1820,15 +1969,27 @@
     "amount_cr": 0.21
    },
    {
-    "nature": "Fair Value of contingent consideration on acquisition",
+    "nature": "Corporate Guarantee to HDFC Bank (previously Kotak Bank) for loans taken by Dr. Aditya Jyot Eye Hospital",
+    "amount_cr": 10.22
+   },
+   {
+    "nature": "Corporate Guarantee to SBM Bank (Mauritius) Limited for loans taken by Orbit Health Care Services (Mauritius) Limited",
+    "amount_cr": 1.99
+   },
+   {
+    "nature": "Arbitration award challenge for Vinayaka Nethralaya acquisition",
+    "amount_cr": null
+   },
+   {
+    "nature": "Contingent consideration for acquisitions (fair value)",
     "amount_cr": 48.52
    },
    {
-    "nature": "Potential undiscounted amount of all future contingent consideration arrangement payable",
+    "nature": "Potential undiscounted future contingent consideration",
     "amount_cr": 70.5
    },
    {
-    "nature": "Direct tax demands (assessment years 2014-15, 2017-18, 2018-19, 2020-21, 2021-22, 2023-24)",
+    "nature": "Direct tax demands for assessment years 2014-15, 2017-18, 2018-19, 2020-21, 2021-22, 2023-24",
     "amount_cr": 58.63
    },
    {
@@ -1844,15 +2005,8 @@
     "amount_cr": 10.22
    },
    {
-    "nature": "Corporate Guarantee to SBM Bank (Mauritius) Limited for loans taken by Orbit Health Care Services (Mauritius) Limited",
-    "amount_cr": 1.99
-   }
-  ],
-  "dividend_per_share": 4,
-  "orders_or_contracts": [
-   {
-    "statement": "Share subscription agreement dated 04 April 2024 to subscribe to 520,408 Equity Shares of Rs 1/- each of Dr Thind Eye Care Private Limited to acquire 51% stake",
-    "value_cr": 342.77
+    "nature": "Put option liability for 49% non-controlling interest in Dr. Thind Eye Care Private Limited",
+    "amount_cr": 332.83
    }
   ]
  }
