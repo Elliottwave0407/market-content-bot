@@ -21,7 +21,7 @@ for k in 0 1 2 3 4 5 6; do
     concall-supplement) n=$(left store/concall_supp/_state.json) ;;
     ppt-ingest)         n=$(left store/ppt_facts/_state.json) ;;
     ar-read)            n=$(python3 scripts/ar_remaining.py 2>/dev/null || echo 0) ;;
-    ar-deep)            n=$(python3 scripts/ar_deep_remaining.py 2>/dev/null || echo 0) ;;
+    ar-deep)            n=$(python3 scripts/ar_deep_remaining.py 2>/dev/null || echo 0); FYA=2026; if [ "$n" -eq 0 ]; then n=$(python3 scripts/ar_deep_remaining.py 2025 2>/dev/null || echo 0); FYA=2025; fi ;;
   esac
   echo "$e remaining=$n"
   if [ "$n" -gt 0 ]; then
@@ -32,7 +32,7 @@ for k in 0 1 2 3 4 5 6; do
       concall-reread)     gh api -X POST repos/$R/actions/workflows/concall-reread.yml/dispatches -f ref=main -f 'inputs[dry]=0' -f 'inputs[maxn]=0' -f 'inputs[budget_min]=150' -f 'inputs[workers]=6' -f 'inputs[schema_v]=3' ;;
       concall-supplement) gh api -X POST repos/$R/actions/workflows/concall-supplement.yml/dispatches -f ref=main -f 'inputs[n]=400' -f 'inputs[budget_min]=100' -f 'inputs[workers]=6' -f 'inputs[auto]=1' ;;
       ar-read)            gh api -X POST repos/$R/actions/workflows/ar-read.yml/dispatches -f ref=main -f 'inputs[dry]=0' -f 'inputs[maxn]=700' -f 'inputs[budget_min]=100' ;;
-      ar-deep)            gh api -X POST repos/$R/actions/workflows/ar-deep.yml/dispatches -f ref=main -f 'inputs[dry]=0' -f 'inputs[maxn]=120' -f 'inputs[budget_min]=110' ;;
+      ar-deep)            gh api -X POST repos/$R/actions/workflows/ar-deep.yml/dispatches -f ref=main -f 'inputs[dry]=0' -f "inputs[fy]=$FYA" -f 'inputs[maxn]=120' -f 'inputs[budget_min]=110' ;;
       ppt-ingest)         gh api -X POST repos/$R/actions/workflows/ppt-ingest.yml/dispatches -f ref=main -f 'inputs[dry]=0' -f 'inputs[maxn]=0' -f 'inputs[budget_min]=100' -f 'inputs[workers]=8' ;;
     esac && echo "started $e"
     exit 0
