@@ -126,6 +126,10 @@ def work(item):
                 if k in have or k in got: continue
                 n = parse(txt, contexts(txt), q)
                 if n: got[k] = {"sym": sym, "idx": idx, "isin": isin, "name": name, "to": k[1], "cons": x.get("consolidated"), "audited": x.get("audited"), "filed": x.get("filingDate") or x.get("exchdisstime"), "xbrl": u, "src": "annual_xbrl" + ("_prior_year" if prior else ""), "n": n}
+    if os.environ.get("DEBUG") == "1":
+        for td, x in fl:
+            t = texts.get(x["xbrl"], ""); ins = sorted({str(c[1])[:10] for c in contexts(t) if c[1]}) if t else []
+            p("  dbg", sym, td.date(), x.get("consolidated"), "len", len(t), "instants", ins[:6], "have", [k[1] for k in have if k[0] == isin][:6], "got", [k[1] for k in got])
     return sym, list(got.values())
 ok = bad = rows_n = 0
 with ThreadPoolExecutor(WORKERS) as ex:
