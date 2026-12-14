@@ -5,15 +5,14 @@ FY = int(sys.argv[1]) if len(sys.argv) > 1 else 2026
 p = R + "annual_report_deep/_priority.json"
 L = json.load(open(p)) if os.path.exists(p) else []
 D = R + ("annual_report_deep/" if FY == 2026 else "annual_report_deep_fy25/")
-have = None
-if FY != 2026:
-    have = set()
+have = set()      # 15 Dec: count only companies that have a report for this year in the merged list (two FY26 ids had none, so 'remaining' never reached 0 and the engine re-dispatched itself every 2 minutes)
+if True:
     for l in open(R + "annual_reports/merged.jsonl"):
         try: r = json.loads(l)
         except Exception: continue
         if r.get("fy") == FY and r.get("isin") and r.get("url"): have.add(r["isin"])
 def todo(i):
-    if have is not None and i not in have: return False
+    if i not in have: return False
     fn = D + "%s_%d.json" % (i, FY)
     if not os.path.exists(fn): return True
     try:
