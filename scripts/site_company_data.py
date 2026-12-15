@@ -369,6 +369,43 @@ def ann_block(P):
             'orders': pick(('Award of Order',), 6), 'deals': pick(('Acquisition', 'Joint Venture', 'Allotment of Equity', 'Credit Rating'), 6),
             'n_transcripts': sum(1 for r in rows if 'Transcript' in (r.get('sub') or '')), 'n_ppt': sum(1 for r in rows if 'Presentation' in (r.get('sub') or '')), 'n_all': len(rows)}
 
+
+# ---- Latest updates: exchange announcements (market-wide store ann_all + watchlist ann_watch), newest first
+UPD = collections.defaultdict(dict)
+for fn_ in sorted(glob.glob(S + 'ann_all/*.jsonl')):
+    for r_ in jl(fn_):
+        if r_.get('code'): UPD[str(r_['code'])][r_['id']] = r_
+UPD_LABEL = [('Press Release', 'Press release'), ('Analyst', 'Analyst / investor meet'), ('Investor Presentation', 'Investor presentation'), ('Earnings Call', 'Earnings call transcript'),
+             ('Award of Order', 'Order'), ('Acquisition', 'Acquisition'), ('Scheme of Arrangement', 'Scheme of arrangement'), ('Joint Venture', 'Joint venture'), ('Memorandum', 'Agreement / MoU'),
+             ('Credit Rating', 'Credit rating'), ('Change in Management', 'Management change'), ('Resignation', 'Management change'), ('Buy', 'Buyback'), ('Dividend', 'Dividend'),
+             ('Preferential', 'Fund raising'), ('Qualified Institutional', 'Fund raising'), ('Issue of Securities', 'Fund raising'), ('Strikes', 'Operations disruption'), ('Outcome without', 'Board / company update'), ('Open Offer', 'Open offer')]
+UPD_SKIP = ('Financial Results', 'Outcome of Board Meeting', 'Daily Buy Back', 'Date of payment', 'Dividend Updates')
+def upd_block(P, days=150):
+    rows = dict(UPD.get(str(P.get('scrip') or ''), {}))
+    fn_ = S + 'ann_watch/%s.jsonl' % P.get('scrip')
+    if os.path.exists(fn_):
+        for r_ in jl(fn_): rows.setdefault(r_.get('id'), r_)
+    lim = (datetime.date.today() - datetime.timedelta(days=days)).isoformat(); out = []
+    for r_ in rows.values():
+        d_ = str(r_.get('filed') or '')[:10]; sub = r_.get('sub') or ''
+        if d_ < lim or any(k in sub for k in UPD_SKIP): continue
+        lab = next((l for k, l in UPD_LABEL if k in sub), None)
+        if not lab and (r_.get('cat') or '').strip() not in ('Company Update', 'Others'): continue
+        if re.search(r'newspaper|trading window|record date|rectification|certificate', sub, re.I): continue
+        t = (r_.get('more') or '').strip()
+        t = re.sub(r'\s+', ' ', t)
+        t = re.sub(r'^.{0,320}?(we (hereby )?wish to inform( you)?,? that|we (hereby )?inform you,? that|this is to inform( you)?,? that|hereby (inform|intimate)s?( you)?,? that)\s*', '', t, flags=re.I)
+        t = re.sub(r'^(This is (further )?to .{0,60}? dated [A-Za-z]+ \d+, \d{4}\.\s*)', '', t)
+        if len(t) < 25:
+            t = re.sub(r'\s+', ' ', r_.get('head') or '')
+            t = re.sub(r'^.*?\b\d{5,6}\b\s*-\s*', '', t); t = re.sub(r'^Announcement under Regulation 30 \(LODR\)-[^ ]+( / [^ ]+)*\s*', '', t)
+        t = re.sub(r'^(Release / Media Release|Press Release( / Media Release)?)\s+', '', t)
+        if not lab: lab = sub or 'Update'
+        t = t[:1].upper() + t[1:]
+        out.append({'d': d_, 'k': lab, 't': (t if len(t) <= 240 else t[:240].rsplit(' ', 1)[0] + ' …'), 'u': ('https://www.bseindia.com/xml-data/corpfiling/AttachLive/' + r_['att']) if r_.get('att') else None})
+    out.sort(key=lambda x: x['d'], reverse=True)
+    return out[:30]
+
 def nar_block(isin):
     for base in ('store/narrative',):
         fp = f'{base}/{isin}.json'
@@ -411,7 +448,7 @@ for P in pages:
          'cov': {'expected': C.get('expected') or [], 'held': C.get('held') or [], 'missing': C.get('missing') or [],
                  'cc_found': C.get('concalls_found'), 'cc_read': C.get('concalls_read'), 'cc_latest': C.get('latest_concall'), 'ar_fy': C.get('annual_report_fy')},
          'claims': {'total': CL.get('total'), 'by': CL.get('by_category') or {}},
-         'seg': trim(A.get('segments') or [], 10, 80), 'ark': {k: A.get(k) for k in ('promoter_holding_pct', 'promoter_pledge_pct', 'employees', 'dividend_per_share', 'order_book_cr')}, 'ratios': MET.get(isin), 'bal': bal_block(isin), 'peers': peers_block(isin), 'ar': A_full, 'price': price_block(isin, fdates_for(P)), 'said': said_block(P, isin, A_full), 'ann': ann_block(P), 'nf': nf_block(isin), 'narr': nar_block(isin), 'calls': call_links(P), 'ppt': ppt_links(isin),
+         'seg': trim(A.get('segments') or [], 10, 80), 'ark': {k: A.get(k) for k in ('promoter_holding_pct', 'promoter_pledge_pct', 'employees', 'dividend_per_share', 'order_book_cr')}, 'ratios': MET.get(isin), 'bal': bal_block(isin), 'peers': peers_block(isin), 'ar': A_full, 'price': price_block(isin, fdates_for(P)), 'said': said_block(P, isin, A_full), 'ann': ann_block(P), 'upd': upd_block(P), 'nf': nf_block(isin), 'narr': nar_block(isin), 'calls': call_links(P), 'ppt': ppt_links(isin),
          'esm': (ESM.get(isin) or {}).get('st'), 'half': P.get('half') or [], 'basic': bool(P.get('basic')),
          'led': (LED.get(isin) or {}).get('d'), 'listing': {'seg': (LED.get(isin) or {}).get('seg'), 'grp': (LED.get(isin) or {}).get('grp')}}
     json.dump(d, open(f"{OUT}/data/{isin}.json", 'w'), separators=(',', ':'))
