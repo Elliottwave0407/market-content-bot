@@ -31,7 +31,7 @@ export async function onRequest(context) {
   if (google) {
     if (await sessionEmail(request, env)) return pass();
     const nav = (request.headers.get("Accept") || "").includes("text/html");
-    if (nav) return new Response(null, { status: 302, headers: { ...hdr, Location: "/auth/login" } });
+    if (nav) return new Response(null, { status: 302, headers: { ...hdr, Location: "/auth/login?next=" + encodeURIComponent(url.pathname + url.search) } });
     return new Response("Sign in needed.", { status: 401, headers: hdr });
   }
   if (!env.SITE_PASSWORD) return new Response("Site is closed.", { status: 503, headers: hdr });

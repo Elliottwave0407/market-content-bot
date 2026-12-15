@@ -2,7 +2,9 @@
 <title>Sector Pulse</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <style>
-:root{color-scheme:dark;--bg:#0d1117;--card:#161b22;--fg:#e6edf3;--mut:#8b949e;--line:#262d36;--up:#2ea36b;--dn:#d1495b}
+:root{--bg:#f6f8fa;--card:#ffffff;--fg:#1f2328;--mut:#656d76;--line:#d0d7de;--up:#1a7f4b;--dn:#cf222e;--upt:#1a7f4b;--dnt:#cf222e;--grid:#e6eaee}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1117;--card:#161b22;--fg:#e6edf3;--mut:#8b949e;--line:#262d36;--up:#2ea36b;--dn:#d1495b;--upt:#3fb97c;--dnt:#e5707f;--grid:#1b222c;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1117;--card:#161b22;--fg:#e6edf3;--mut:#8b949e;--line:#262d36;--up:#2ea36b;--dn:#d1495b;--upt:#3fb97c;--dnt:#e5707f;--grid:#1b222c;color-scheme:dark}
 *{box-sizing:border-box}body{background:var(--bg);color:var(--fg);font:14px/1.4 system-ui,sans-serif;margin:0;padding-block:16px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));max-width:1100px;margin-inline:auto}
 h1{font-size:20px;margin:0}h2{font-size:15px;margin:22px 0 4px}.mut{color:var(--mut);font-size:12px;margin:0 0 10px}
 .tabs{display:flex;gap:6px;margin:12px 0}.tabs button{flex:1;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:9px;font-size:14px}.tabs button.on{border-color:var(--fg);font-weight:600}
@@ -15,13 +17,13 @@ h1{font-size:20px;margin:0}h2{font-size:15px;margin:22px 0 4px}.mut{color:var(--
 .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:520px){.two{grid-template-columns:1fr}}
 .box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px;min-width:0}.box h3{margin:0 0 6px;font-size:13px}
 .row{display:flex;justify-content:space-between;gap:8px;font-size:12px;padding:3px 0;border-bottom:1px solid var(--line)}.row:last-child{border:0}.row small{display:block;color:var(--mut);font-size:11px}.row>span{min-width:0;overflow-wrap:anywhere}
-.up{color:#3fb97c}.dn{color:#e5707f}
+.up{color:var(--upt)}.dn{color:var(--dnt)}
 .br{display:flex;height:12px;border-radius:3px;overflow:hidden;background:var(--line)}
 select{width:100%;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:10px;font-size:16px}.k{display:inline-block;width:14px;height:3px;vertical-align:middle;margin:0 4px 0 10px}
 .ctl{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.ctl button{background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:6px;padding:6px 10px;font-size:13px}.ctl button.on{border-color:var(--fg);font-weight:600}#ch{width:100%;height:340px}
 .mg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}@media(min-width:560px){.mg{grid-template-columns:repeat(3,minmax(0,1fr))}}.m{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 8px;cursor:pointer;min-width:0}.m b{display:block;font-size:11px;overflow-wrap:anywhere}.m span{font-size:11px}
 button.back{background:none;border:0;color:var(--mut);font-size:13px;padding:0;margin:6px 0}
-</style>
+</style><script src="/fg.js" data-back="/" data-label="FinGod" data-charts="1"></script>
 <h1>Sector Pulse</h1><p class="mut" id="as"></p>
 <div class="tabs" id="tabs"></div>
 <div id="tmh"><button class="back" id="back" hidden>← all sectors</button><div id="tm"></div></div>
@@ -42,6 +44,7 @@ button.back{background:none;border:0;color:var(--mut);font-size:13px;padding:0;m
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/lightweight-charts@4.1.3/dist/lightweight-charts.standalone.production.js"></script>
 <script>
+const cv=(n,d)=>getComputedStyle(document.documentElement).getPropertyValue(n).trim()||d;const FG=cv('--fg','#e6edf3'),BG=cv('--bg','#0d1117'),MUT=cv('--mut','#8b949e'),LN=cv('--line','#262d36'),GRID=cv('--grid','#1b222c'),UPT=cv('--upt','#3fb97c'),DNT=cv('--dnt','#e5707f');
 Promise.all([fetch('heat.json').then(r=>r.json()),fetch('cand/index.json').then(r=>r.json()),fetch('rot.json').then(r=>r.json()).catch(()=>null)]).then(([D,I,RT])=>{
 let W='1D',open=null;const lim={'1D':3,'1W':6,'1M':12};
 const col=v=>{if(v==null)return'#333';const t=Math.max(-1,Math.min(1,v/lim[W]));return t>=0?d3.interpolateRgb('#2b3a33','#1fa463')(t):d3.interpolateRgb('#3a2d31','#d1495b')(-t)};
@@ -79,9 +82,9 @@ btns('rng',Object.keys(RN).map(k=>[k,k]),k=>k===RNG,k=>RNG=k);btns('tfs',[['D','
 if(!cache[g.id])cache[g.id]=await fetch('cand/g'+g.id+'.json').then(r=>r.json());
 const raw=cache[g.id];const dl=raw.map(r=>r[4]);const tfd=agg(raw,TF);
 const el=document.getElementById('ch');el.innerHTML='';
-const c=LightweightCharts.createChart(el,{width:el.clientWidth,height:340,layout:{background:{color:'#0d1117'},textColor:'#8b949e'},grid:{vertLines:{color:'#1b222c'},horzLines:{color:'#1b222c'}},rightPriceScale:{borderColor:'#262d36'},timeScale:{borderColor:'#262d36'},crosshair:{mode:0}});chartObj=c;
+const c=LightweightCharts.createChart(el,{width:el.clientWidth,height:340,layout:{background:{color:BG},textColor:MUT},grid:{vertLines:{color:GRID},horzLines:{color:GRID}},rightPriceScale:{borderColor:LN},timeScale:{borderColor:LN},crosshair:{mode:0}});chartObj=c;
 const t=r=>r[0];
-const main=STY==='C'?c.addCandlestickSeries({upColor:'#2ea36b',downColor:'#d1495b',borderVisible:false,wickUpColor:'#2ea36b',wickDownColor:'#d1495b'}):c.addLineSeries({color:'#e6edf3',lineWidth:2});
+const main=STY==='C'?c.addCandlestickSeries({upColor:'#2ea36b',downColor:'#d1495b',borderVisible:false,wickUpColor:'#2ea36b',wickDownColor:'#d1495b'}):c.addLineSeries({color:FG,lineWidth:2});
 main.setData(tfd.map(r=>STY==='C'?{time:r[0],open:r[1],high:r[2],low:r[3],close:r[4]}:{time:r[0],value:r[4]}));
 const cl=tfd.map(r=>r[4]);const colr={50:'#58a6ff',100:'#a371f7',200:'#e5a03a'};
 Object.keys(MA).forEach(n=>{if(!MA[n])return;const a=sma(cl,+n);if(!a.length)return;const s=c.addLineSeries({color:colr[n],lineWidth:1.5,priceLineVisible:false,lastValueVisible:false});s.setData(a.map((x,i)=>({time:tfd[i+(+n)-1][0],value:x})))});
@@ -100,7 +103,7 @@ const all=await Promise.all(sec.map(g=>fetch('cand/g'+g.id+'.json').then(r=>r.js
 el.innerHTML='';all.forEach(([g,d])=>{const cl=d.map(r=>r[4]),a=sma(cl,200);if(!a.length)return;const n=cl.length-1,above=cl[n]>a[a.length-1],pc=((cl[n]/a[a.length-1]-1)*100).toFixed(1);
 const k=Math.min(252,cl.length),y=cl.slice(-k),y2=a.slice(-Math.min(a.length,k));const lo=Math.min(...y,...y2),hi=Math.max(...y,...y2);const X=(i,len)=>i/(len-1)*100,Y=v=>38-(v-lo)/(hi-lo||1)*36;
 const path=(arr,off)=>arr.map((v,i)=>(i?'L':'M')+X(i+off,k).toFixed(1)+' '+Y(v).toFixed(1)).join('');
-const c=document.createElement('div');c.className='m';c.innerHTML='<b></b><svg viewBox="0 0 100 40" width="100%" height="40" preserveAspectRatio="none"><path d="'+path(y2,k-y2.length)+'" fill="none" stroke="#e5a03a" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="'+path(y,0)+'" fill="none" stroke="'+(above?'#3fb97c':'#e5707f')+'" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg><span class="'+(above?'up':'dn')+'">'+(above?'above':'below')+' 200 DMA ('+(pc>0?'+':'')+pc+'%)</span>';c.firstChild.textContent=g.name;
+const c=document.createElement('div');c.className='m';c.innerHTML='<b></b><svg viewBox="0 0 100 40" width="100%" height="40" preserveAspectRatio="none"><path d="'+path(y2,k-y2.length)+'" fill="none" stroke="#e5a03a" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="'+path(y,0)+'" fill="none" stroke="'+(above?UPT:DNT)+'" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg><span class="'+(above?'up':'dn')+'">'+(above?'above':'below')+' 200 DMA ('+(pc>0?'+':'')+pc+'%)</span>';c.firstChild.textContent=g.name;
 c.onclick=()=>{sel.value='S|'+g.name;chart();document.getElementById('chh').scrollIntoView({behavior:'smooth'})};el.appendChild(c)})}
 function draw(){tabs.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.w===W));document.getElementById('back').hidden=!open;tree();bars();lists();movers()}
 let RK='S',RSEL=null;
@@ -121,10 +124,10 @@ s+=`<line x1="${x0}" y1="${pad}" x2="${x0}" y2="${B}" stroke="#8b949e" opacity="
 s+=`<text x="${R-4}" y="${pad+14}" text-anchor="end" fill="${C.Leading}" font-size="12" font-weight="600">Leading</text><text x="${R-4}" y="${B-6}" text-anchor="end" fill="${C.Weakening}" font-size="12" font-weight="600">Weakening</text><text x="${pad+4}" y="${B-6}" fill="${C.Lagging}" font-size="12" font-weight="600">Lagging</text><text x="${pad+4}" y="${pad+14}" fill="${C.Improving}" font-size="12" font-weight="600">Improving</text>`;
 s+=`<text x="${w/2}" y="${h-4}" text-anchor="middle" fill="#8b949e" font-size="10">relative trend vs its 26-week average →</text><text transform="translate(10 ${h/2}) rotate(-90)" text-anchor="middle" fill="#8b949e" font-size="10">relative momentum, 4 weeks →</text>`;
 const sel=L.find(g=>g.name===RSEL);
-if(sel){const pts=sel.t.map(p=>X(p[0])+','+Y(p[1])).join(' ');s+=`<polyline points="${pts}" fill="none" stroke="#e6edf3" stroke-width="1.5" opacity=".8"/>`;sel.t.forEach((p,i)=>{s+=`<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="${2+i*0.4}" fill="#e6edf3" opacity="${0.25+0.75*i/(sel.t.length-1)}"/>`})}
+if(sel){const pts=sel.t.map(p=>X(p[0])+','+Y(p[1])).join(' ');s+=`<polyline points="${pts}" fill="none" stroke="${FG}" stroke-width="1.5" opacity=".8"/>`;sel.t.forEach((p,i)=>{s+=`<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="${2+i*0.4}" fill="${FG}" opacity="${0.25+0.75*i/(sel.t.length-1)}"/>`})}
 L.forEach((g,i)=>{const p=g.t[g.t.length-1],cx=X(p[0]),cy=Y(p[1]),on=g.name===RSEL;
-s+=`<circle cx="${cx}" cy="${cy}" r="${on?7:5.5}" fill="${C[q(p)]}" stroke="${on?'#fff':'none'}" stroke-width="2" pointer-events="none"/>`;
-if(far.has(g.name)||on){const t=lab(g),tt=t.length>16?t.slice(0,15)+'…':t,right=cx>w-110;s+=`<text x="${right?cx-9:cx+9}" y="${cy+3}" text-anchor="${right?'end':'start'}" fill="#c9d1d9" font-size="9.5" pointer-events="none">${tt}</text>`}
+s+=`<circle cx="${cx}" cy="${cy}" r="${on?7:5.5}" fill="${C[q(p)]}" stroke="${on?FG:'none'}" stroke-width="2" pointer-events="none"/>`;
+if(far.has(g.name)||on){const t=lab(g),tt=t.length>16?t.slice(0,15)+'…':t,right=cx>w-110;s+=`<text x="${right?cx-9:cx+9}" y="${cy+3}" text-anchor="${right?'end':'start'}" fill="${FG}" font-size="9.5" pointer-events="none">${tt}</text>`}
 s+=`<circle cx="${cx}" cy="${cy}" r="14" fill="transparent" data-i="${i}" style="cursor:pointer"/>`});
 el.innerHTML=s+'</svg>';
 el.querySelectorAll('circle[data-i]').forEach(c=>c.onclick=()=>{RSEL=L[+c.dataset.i].name;rotation()});

@@ -13,7 +13,10 @@ export async function onRequest({ request, env }) {
   if (c.aud !== env.GOOGLE_CLIENT_ID || !c.email_verified || !email) return page("Google sign-in failed.", 400);
   if (!allowed(env).includes(email)) return page(`${email} is not on the access list. Ask Mayank to add you.`, 403);
   const p = btoa(JSON.stringify({ e: email, exp: Math.floor(Date.now() / 1000) + 7 * 86400 })).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
-  const h = new Headers({ Location: "/", "Cache-Control": "no-store" });
+  const nm = (request.headers.get("Cookie") || "").match(/(?:^|;\s*)fg_next=([^;]+)/);
+  let next = "/"; try { const d = decodeURIComponent(nm ? nm[1] : "/"); if (/^\/(?![\/\\])[\w\-./?=&%]*$/.test(d)) next = d; } catch (e) {}
+  const h = new Headers({ Location: next, "Cache-Control": "no-store" });
+  h.append("Set-Cookie", "fg_next=; Path=/auth; Max-Age=0");
   h.append("Set-Cookie", `fg_s=${p}.${await hmac(env.SESSION_SECRET, p)}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=${7 * 86400}`);
   h.append("Set-Cookie", "fg_state=; Path=/auth; Max-Age=0");
   return new Response(null, { status: 302, headers: h });
