@@ -1,0 +1,30 @@
+name: ann-all
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        default: "3"
+  schedule:
+    - cron: "30 17 * * *"
+permissions:
+  contents: write
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt bse
+      - env:
+          DAYS: ${{ github.event.inputs.days || '3' }}
+        run: python -u scripts/ann_all.py
+      - run: |
+          git config user.name bot; git config user.email bot@users.noreply.github.com
+          git add store/ann_all
+          git diff --cached --quiet && exit 0
+          git commit -qm "ann all"
+          for i in 1 2 3 4; do git pull -q --rebase --autostash && git push -q && exit 0; sleep $((i*6)); done
+          exit 1
