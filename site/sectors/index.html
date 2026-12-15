@@ -73,7 +73,7 @@ function sma(a,n){const o=[];let s=0;for(let i=0;i<a.length;i++){s+=a[i];if(i>=n
 const sel=document.getElementById('sel');const G={};I.groups.forEach(g=>G[(g.k+'|'+g.name)]=g);
 I.groups.filter(g=>g.k==='S').sort((p,q)=>p.name.localeCompare(q.name)).forEach(g=>{const o=document.createElement('option');o.value='S|'+g.name;o.textContent=g.name;sel.appendChild(o)});
 const og=document.createElement('optgroup');og.label='Sub-sectors';I.groups.filter(g=>g.k==='U').sort((p,q)=>p.name.localeCompare(q.name)).forEach(g=>{const o=document.createElement('option');o.value='U|'+g.name;o.textContent=g.name.replace('|',' · ');og.appendChild(o)});sel.appendChild(og);
-let RNG='1Y',TF='D',STY='C',MA={50:true,100:true,200:true},cache={},chartObj=null;
+let RNG='1Y',TF='D',STY='C',MA={50:true,100:false,200:true},cache={},chartObj=null;
 const RN={'1M':21,'3M':63,'6M':126,'1Y':252,'3Y':756,'5Y':1260,'All':1e9};
 function btns(id,opts,get,set){const el=document.getElementById(id);el.innerHTML='';opts.forEach(([k,l])=>{const b=document.createElement('button');b.textContent=l;b.className=get(k)?'on':'';b.onclick=()=>{set(k);chart()};el.appendChild(b)})}
 function agg(a,tf){if(tf==='D')return a;const m=new Map();a.forEach(r=>{const d=new Date(r[0]+'T00:00:00Z');let k;if(tf==='M')k=r[0].slice(0,7);else{const t=new Date(d);t.setUTCDate(d.getUTCDate()-((d.getUTCDay()+6)%7));k=t.toISOString().slice(0,10)}const x=m.get(k);if(!x)m.set(k,[r[0],r[1],r[2],r[3],r[4]]);else{x[2]=Math.max(x[2],r[2]);x[3]=Math.min(x[3],r[3]);x[4]=r[4];x[0]=r[0]}});return[...m.values()]}

@@ -22,7 +22,7 @@
   function build(el, PD, P) {
     var T = PD.t, N = T.length;
     if (!document.getElementById('fgcss')) { var st = document.createElement('style'); st.id = 'fgcss'; st.textContent = css; document.head.appendChild(st); }
-    el.innerHTML = '<div class="fgr" id="fgR"></div><div class="fgr"><button class="fgb on" id="fgL">Line</button><button class="fgb" id="fgC">Candles</button><button class="fgb on" id="fgV">Volume</button><button class="fgb" id="fg50">50-day avg</button><button class="fgb" id="fg200">200-day avg</button></div><div class="fgl" id="fgG">Touch the chart for daily values. Tap a dot to see how the price moved after that result filing.</div><div id="fgX" style="width:100%;height:340px"></div>';
+    el.innerHTML = '<div class="fgr" id="fgR"></div><div class="fgr"><button class="fgb" id="fgL">Line</button><button class="fgb on" id="fgC">Candles</button><button class="fgb on" id="fgV">Volume</button><button class="fgb on" id="fg50">50-day avg</button><button class="fgb on" id="fg200">200-day avg</button></div><div class="fgl" id="fgG">Touch the chart for daily values. Tap a dot to see how the price moved after that result filing.</div><div id="fgX" style="width:100%;height:340px"></div>';
     var box = el.querySelector('#fgX'), ink = cv('--ink', '#222'), mut = cv('--mut', '#777'), line = cv('--line', '#ddd'), panel = cv('--panel', '#fff'), acc = cv('--acc', '#0f6b6e'), up = cv('--up', '#2e8b57'), dn = cv('--dn', '#c0392b');
     var ch = LightweightCharts.createChart(box, { width: box.clientWidth, height: 340, layout: { background: { color: panel }, textColor: mut }, grid: { vertLines: { color: line }, horzLines: { color: line } }, rightPriceScale: { borderColor: line, scaleMargins: { top: .06, bottom: .24 } }, timeScale: { borderColor: line }, crosshair: { mode: 0 } });
     var bars = T.map(function (t, i) { return { time: t, open: PD.o[i], high: PD.h[i], low: PD.l[i], close: PD.c[i] }; });
@@ -31,15 +31,15 @@
     var vs = ch.addHistogramSeries({ priceFormat: { type: 'volume' }, priceScaleId: 'vol', lastValueVisible: false, priceLineVisible: false });
     ch.priceScale('vol').applyOptions({ scaleMargins: { top: .8, bottom: 0 } });
     vs.setData(T.map(function (t, i) { return { time: t, value: PD.v[i], color: (i > 0 && PD.c[i] < PD.c[i - 1]) ? dn + '66' : up + '66' }; }));
-    var m50 = ch.addLineSeries({ color: '#d4a63c', lineWidth: 1, priceLineVisible: false, lastValueVisible: false, visible: false }); m50.setData(sma(cvv, 50));
-    var m200 = ch.addLineSeries({ color: '#b07cc6', lineWidth: 1, priceLineVisible: false, lastValueVisible: false, visible: false }); m200.setData(sma(cvv, 200));
+    var m50 = ch.addLineSeries({ color: '#d4a63c', lineWidth: 1, priceLineVisible: false, lastValueVisible: false, visible: true }); m50.setData(sma(cvv, 50));
+    var m200 = ch.addLineSeries({ color: '#b07cc6', lineWidth: 1, priceLineVisible: false, lastValueVisible: false, visible: true }); m200.setData(sma(cvv, 200));
     var idx = {}; T.forEach(function (t, i) { idx[t] = i; });
     // result filing markers: first trading day on or after the filing date
     var mk = [], seen = {};
     (P.ev || []).forEach(function (d) { for (var i = 0; i < N; i++) { if (T[i] >= d) { if (!seen[T[i]]) { seen[T[i]] = 1; mk.push({ time: T[i], position: 'aboveBar', color: acc, shape: 'circle', size: 1.4 }); } break; } } });
     mk.sort(function (a, b) { return a.time < b.time ? -1 : 1; });
     var rxBy = {}; (P.rx || []).forEach(function (r) { for (var i = 0; i < N; i++) { if (T[i] >= r.d) { rxBy[T[i]] = r; break; } } });
-    var main = null, style = 'L';
+    var main = null, style = 'C';
     function mkS() {
       if (main) ch.removeSeries(main);
       if (style === 'C') { main = ch.addCandlestickSeries({ upColor: up, downColor: dn, borderVisible: false, wickUpColor: up, wickDownColor: dn }); main.setData(bars); }
