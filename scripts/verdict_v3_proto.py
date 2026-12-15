@@ -5,16 +5,19 @@ mc=json.load(open(R+'mcap/mcap.json'))
 MON={'JAN':1,'FEB':2,'MAR':3,'APR':4,'MAY':5,'JUN':6,'JUL':7,'AUG':8,'SEP':9,'OCT':10,'NOV':11,'DEC':12}
 def per(s):
     d,m,y=s.split('-'); return int(y)*4+(MON[m]-1)//3   # quarter index
-rows={}
+import sys as _sys
+_sys.path.insert(0,_os.path.dirname(_os.path.abspath(__file__)))
+import scale_pick as _sp
+cands={}
 for l in open(R+'results_if/numbers.jsonl'):
     r=json.loads(l); n=r.get('n') or {}
     if not r.get('isin') or not (80<=(n.get('ctx_days') or 0)<=100): continue
     if n.get('rev') in (None,0) or n.get('pat') is None or n.get('ebitda') is None: continue
     k=(r['isin'],per(r['to']))
-    pr=rows.get(k)
     # prefer consolidated, then latest filed
     sc=(r['cons']=='Consolidated', (r.get('filed') or ''))
-    if pr is None or sc>pr[0]: rows[k]=(sc,r)
+    cands.setdefault(k,[]).append((sc,r))
+rows=_sp.resolve(cands,lambda x:x[1]['n']['rev'],lambda x:x[0][0],lambda L:max(L,key=lambda x:x[0]))
 D={k:v[1]['n'] for k,v in rows.items()}
 def seg(i):
     m=(mc.get(i) or {}).get('m')

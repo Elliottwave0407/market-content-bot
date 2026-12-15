@@ -1,0 +1,38 @@
+name: number-audit
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "40 16 * * 1-5"     # weekday 22:10 IST, after the site data is built
+concurrency:
+  group: number-audit
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Elliottwave0407/fingod-company-data
+          path: fcd
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build page data and audit every figure against the raw filings
+        run: |
+          CLAIMS_DIR=fcd/claims TAXONOMY=fcd/taxonomy/business_groups.json PAGES_OUT=pg python3 scripts/company_pages.py 0 > /dev/null
+          python3 scripts/company_pages_basic.py pg > /dev/null
+          python3 scripts/site_company_data.py pg audit_site > /dev/null
+          out=$(python3 scripts/number_audit.py audit_site store/coverage/number_audit.json 2>&1)
+          echo "$out" | head -4 | while read -r l; do echo "::notice::$l"; done
+          echo "$out" | grep -c "^MISMATCH" | xargs -I{} echo "::notice::mismatch lines shown: {}"
+      - name: Commit the report
+        run: |
+          git config user.name market-content-bot && git config user.email bot@users.noreply.github.com
+          git add store/coverage/number_audit.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Number audit report"
+          for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep 4; done

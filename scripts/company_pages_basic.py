@@ -24,9 +24,10 @@ have = {os.path.basename(f)[:-5] for f in glob.glob(PG + "/IN*.json")}
 sym2isin = {r["sym"]: r["isin"] for r in led if r.get("sym")}
 Q = collections.defaultdict(dict)    # isin -> label -> (rank, row)
 H = collections.defaultdict(dict)
+import scale_pick as _sp
+QC = collections.defaultdict(lambda: collections.defaultdict(list))   # isin -> label -> [(rank, row)], resolved after all stores are read
 def put(i, lab, rank, row):
-    cur = Q[i].get(lab)
-    if cur is None or rank < cur[0]: Q[i][lab] = (rank, row)
+    QC[i][lab].append((rank, row))
 for fn in ("results_if", "results_hist"):
     for r in jl(R + fn + "/numbers.jsonl"):
         n = r.get("n") or {}; i = r.get("isin") if r.get("isin") in {x["isin"] for x in ()} else None
@@ -54,6 +55,9 @@ for fn, src in (("results_bse", "bse_table"), ("results_bse_pdf", "bse_pdf")):
             if cur is None or (r.get("basis") == "consolidated" and cur.get("basis") != "consolidated"): H[i][r["q"]] = row
         else:
             put(i, r["q"], (0 if r.get("basis") == "consolidated" else 1, 1 if src == "bse_table" else 2, 0), row)
+_by = {(i_, lab_): L_ for i_, labs_ in QC.items() for lab_, L_ in labs_.items()}
+for (i_, lab_), x_ in _sp.resolve(_by, lambda x: x[1]["revenue"], lambda x: x[0][0] == 0, lambda L: min(L, key=lambda x: x[0])).items():
+    Q[i_][lab_] = x_
 cc = collections.defaultdict(list)
 for f in sorted(glob.glob(R + "concall_facts/*.jsonl")):
     for r in jl(f): cc[r.get("code")].append({"day": r.get("day"), "read": bool(r.get("items"))})
