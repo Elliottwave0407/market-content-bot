@@ -2,6 +2,7 @@ name: price-history-nightly
 on:
   schedule:
     - cron: "45 12 * * 1-5"
+    - cron: "30 21 * * 1-5"   # 03:00 IST: the source publishes a day's closing candle only after midnight IST
   workflow_dispatch:
     inputs:
       isins:
