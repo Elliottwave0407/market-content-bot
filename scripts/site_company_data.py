@@ -109,6 +109,20 @@ def ar_block(isin):
     out['fy'] = A.get('fy'); out['src'] = A.get('src')
     return out
 
+# FY2025 annual report (previous year; read 19 Dec 2026). Used only by the 'said25' test block, live pages do not read it yet.
+def ar25_block(isin):
+    f = S + f'annual_report_deep_fy25/{isin}_2025.json'
+    if not os.path.exists(f): return None
+    try: A = json.load(open(f))
+    except Exception: return None
+    if A.get('skip'): return None
+    F = A.get('facts') or {}
+    keep = ['outlook', 'capex_plans', 'orders_or_contracts']
+    out = {k: trim(F[k]) for k in keep if F.get(k)}
+    if not out: return None
+    out['fy'] = A.get('fy') or 2025; out['src'] = A.get('src')
+    return out
+
 # concall statements by call
 CALLS = collections.defaultdict(list)
 for f in sorted(glob.glob(S + 'concall_facts*/*.jsonl')):
@@ -290,7 +304,7 @@ def bal_block(isin):
 import re
 TOPICS = [('order_book', 'Order book'), ('capacity', 'Capacity'), ('capex', 'Capex'), ('margin', 'Margin'), ('demand', 'Demand'), ('guidance', 'Revenue and outlook')]
 FUT = re.compile(r'(FY\s?-?\s?(20)?(2[7-9]|3\d)|\b20(2[7-9]|3\d)\b|(Mar|Mar-)\s?-?2[7-9]\b|next (two|three|five) years|long.term)', re.I)
-def said_block(P, isin, A):
+def said_block(P, isin, A, A_prev=None):
     its = []   # (day, kind, cat, statement, period, url)
     for k in {str(P.get('scrip') or ''), str(P.get('sym') or '')} - {''}:
         for r in CALLS.get(k, []):
@@ -306,10 +320,18 @@ def said_block(P, isin, A):
         if isinstance(x, dict) and x.get('item'): its.append(('', 'annual report FY' + str(fy), 'capex', x['item'] + (f" (₹{float(x['amount_cr']):g} cr)" if isinstance(x.get('amount_cr'), (int, float)) else '') + (f" · {x['timeline']}" if x.get('timeline') else ''), x.get('timeline') or '', (A or {}).get('src')))
     for x in (A or {}).get('orders_or_contracts') or []:
         its.append(('', 'annual report FY' + str(fy), 'order_book', x.get('statement') if isinstance(x, dict) else str(x), '', (A or {}).get('src')))
+    if A_prev:   # earlier annual report (FY2025): no filing date known, so it sorts before dated items like the latest report does
+        fy0 = 'annual report FY' + str(A_prev.get('fy'))
+        for x in A_prev.get('outlook') or []:
+            its.append(('', fy0, 'guidance', x.get('statement') if isinstance(x, dict) else str(x), '', A_prev.get('src')))
+        for x in A_prev.get('capex_plans') or []:
+            if isinstance(x, dict) and x.get('item'): its.append(('', fy0, 'capex', x['item'] + (f" (₹{float(x['amount_cr']):g} cr)" if isinstance(x.get('amount_cr'), (int, float)) else '') + (f" · {x['timeline']}" if x.get('timeline') else ''), x.get('timeline') or '', A_prev.get('src')))
+        for x in A_prev.get('orders_or_contracts') or []:
+            its.append(('', fy0, 'order_book', x.get('statement') if isinstance(x, dict) else str(x), '', A_prev.get('src')))
     its = [i for i in its if i[3] and len(str(i[3])) >= 20]
     T = []
     for cat, title in TOPICS:
-        L = sorted([i for i in its if i[2] == cat], key=lambda i: i[0])
+        L = sorted([i for i in its if i[2] == cat], key=lambda i: (i[0], i[1] if i[1].startswith('annual report') else ''))
         if not L: continue
         pick = [L[0]] + ([L[-1]] if L[-1][0] != L[0][0] and L[-1][3][:40] != L[0][3][:40] else [])
         T.append({'t': title, 'n': len(L), 'a': [{'d': i[0] or None, 'k': i[1], 's': trim(i[3], 240), 'p': i[4] or None, 'u': i[5]} for i in pick]})
@@ -448,7 +470,7 @@ for P in pages:
          'cov': {'expected': C.get('expected') or [], 'held': C.get('held') or [], 'missing': C.get('missing') or [],
                  'cc_found': C.get('concalls_found'), 'cc_read': C.get('concalls_read'), 'cc_latest': C.get('latest_concall'), 'ar_fy': C.get('annual_report_fy')},
          'claims': {'total': CL.get('total'), 'by': CL.get('by_category') or {}},
-         'seg': trim(A.get('segments') or [], 10, 80), 'ark': {k: A.get(k) for k in ('promoter_holding_pct', 'promoter_pledge_pct', 'employees', 'dividend_per_share', 'order_book_cr')}, 'ratios': MET.get(isin), 'bal': bal_block(isin), 'peers': peers_block(isin), 'ar': A_full, 'price': price_block(isin, fdates_for(P)), 'said': said_block(P, isin, A_full), 'ann': ann_block(P), 'upd': upd_block(P), 'nf': nf_block(isin), 'narr': nar_block(isin), 'calls': call_links(P), 'ppt': ppt_links(isin),
+         'seg': trim(A.get('segments') or [], 10, 80), 'ark': {k: A.get(k) for k in ('promoter_holding_pct', 'promoter_pledge_pct', 'employees', 'dividend_per_share', 'order_book_cr')}, 'ratios': MET.get(isin), 'bal': bal_block(isin), 'peers': peers_block(isin), 'ar': A_full, 'price': price_block(isin, fdates_for(P)), 'said': said_block(P, isin, A_full), 'said25': (said_block(P, isin, A_full, ar25_block(isin)) if ar25_block(isin) else None), 'ann': ann_block(P), 'upd': upd_block(P), 'nf': nf_block(isin), 'narr': nar_block(isin), 'calls': call_links(P), 'ppt': ppt_links(isin),
          'esm': (ESM.get(isin) or {}).get('st'), 'half': P.get('half') or [], 'basic': bool(P.get('basic')),
          'led': (LED.get(isin) or {}).get('d'), 'listing': {'seg': (LED.get(isin) or {}).get('seg'), 'grp': (LED.get(isin) or {}).get('grp')}}
     json.dump(d, open(f"{OUT}/data/{isin}.json", 'w'), separators=(',', ':'))

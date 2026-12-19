@@ -58,7 +58,7 @@ return `<figure><figcaption>${esc(title)}</figcaption>${s}</svg></figure>`}
 if(!/^IN[A-Z0-9]{10}$/.test(id)){document.getElementById('app').innerHTML='<main><p>No company selected.</p></main>'}
 else fetch('data/'+id+'.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(D=>{
 document.title=D.name+' · FinGod';
-const A=D.ar||{},P=D.price,R=D.ratios||{},BL=D.bal||{},AK=D.ark||{},LS=D.led,C=D.cov||{},S=D.said||{t:[],due:[]};
+const A=D.ar||{},P=D.price,R=D.ratios||{},BL=D.bal||{},AK=D.ark||{},LS=D.led,C=D.cov||{},S=D.said25||D.said||{t:[],due:[]};
 const listing=(D.listing&&D.listing.seg||[]).join(' + ');
 const nC=(D.calls||[]).length,nP=(D.ppt||[]).length;
 const Q=D.q||[],Hf=D.half||[];
