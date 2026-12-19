@@ -11,7 +11,8 @@ def get(url):
     for t in range(3):
         try:
             r = requests.get(url, headers=H, timeout=60)
-            if r.status_code == 200 and len(r.content) > 5000: return r.text
+            if r.status_code == 200 and len(r.content) > 5000 and r.text.lstrip().upper().startswith("SYMBOL"): return r.text
+            print("fetch not a csv:", url.rsplit("/", 1)[-1], r.status_code, len(r.content))
         except Exception as ex: print("fetch error", type(ex).__name__)
         import time; time.sleep(5 * (t + 1))
     return None
