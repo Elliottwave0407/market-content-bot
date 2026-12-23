@@ -109,7 +109,7 @@ def ar_block(isin):
     out['fy'] = A.get('fy'); out['src'] = A.get('src')
     return out
 
-# FY2025 annual report (previous year; read 19 Dec 2026). Used only by the 'said25' test block, live pages do not read it yet.
+# FY2025 annual report (previous year; read 19 Dec 2026). Read by the company pages (c.html) since 23 Dec 2026.
 def ar25_block(isin):
     f = S + f'annual_report_deep_fy25/{isin}_2025.json'
     if not os.path.exists(f): return None
