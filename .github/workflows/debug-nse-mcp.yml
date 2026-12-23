@@ -1,0 +1,40 @@
+name: debug-nse-mcp
+# Standalone read-only test: can Actions reach NSE's public MCP servers? Touches no store.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "list or call"
+        default: "list"
+      server:
+        description: "bhavcopy or live (call mode)"
+        default: "bhavcopy"
+      tool:
+        description: "tool name (call mode)"
+        default: ""
+      args:
+        description: "JSON arguments (call mode)"
+        default: "{}"
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run
+        env:
+          MODE: ${{ github.event.inputs.mode }}
+          SERVER: ${{ github.event.inputs.server }}
+          TOOL: ${{ github.event.inputs.tool }}
+          ARGS: ${{ github.event.inputs.args }}
+        run: |
+          if [ "$MODE" = "call" ]; then
+            python3 scripts/debug_nse_mcp.py call "$SERVER" "$TOOL" "$ARGS"
+          else
+            python3 scripts/debug_nse_mcp.py list
+          fi
