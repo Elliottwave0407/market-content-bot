@@ -41,8 +41,13 @@ def contexts(txt):
 def parse(txt, ctx, qend):
     inst = [c[0] for c in ctx if c[1] and c[1] == qend]
     dur = [((c[3] - c[2]).days, c[0]) for c in ctx if c[2] and c[3] and c[3] == qend]
-    if not inst: return None
+    old = False
+    if not inst:      # files before 2022 use OneI and FourD without defining their dates: accept them only for the file's own period end
+        e_ = re.search(r"DateOfEndOfReportingPeriod[^>]*>([\d-]{10})<", txt)
+        if e_ and d(e_.group(1)) == qend and 'contextRef="OneI"' in txt: inst = ["OneI"]; old = True
+        else: return None
     ycx = max(dur)[1] if dur and max(dur)[0] <= 380 else None
+    if old and ycx is None and 'contextRef="FourD"' in txt: ycx = "FourD"
     vals = {}
     for m in re.finditer(r"<(?:[\w\-]+:)([A-Za-z0-9_]+)\s[^>]*contextRef=\"([^\"]+)\"[^>]*>([^<]*)<", txt):
         t, c, v = m.groups()
@@ -60,7 +65,7 @@ def parse(txt, ctx, qend):
     for k, t in CF.items():
         v = vals.get((t, True))
         if v is not None: out[k + "_ytd"] = round(v / 1e7, 2)
-    if ycx: out["ytd_days"] = max(dur)[0]
+    if ycx: out["ytd_days"] = max(dur)[0] if dur and not old else 365
     return out if "assets" in out and ("equity" in out or "equity_parent" in out) else None
 def key(isin, dt): return (isin, dt.strftime("%d-%b-%Y").upper())
 have = set()
