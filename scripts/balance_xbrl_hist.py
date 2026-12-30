@@ -11,7 +11,7 @@ from ci_out import p, publish
 import store
 DRY = (os.environ.get("DRY") or "1") == "1"; MAXN = int(os.environ.get("MAXN") or "0"); BUDGET = float(os.environ.get("BUDGET_MIN") or "150"); WORKERS = int(os.environ.get("WORKERS") or "4"); T0 = time.time()
 FROM = datetime.fromisoformat(os.environ.get("FROM") or "2023-01-01"); ONLY = [x for x in (os.environ.get("ONLY") or "").split(",") if x]
-OUT = os.path.join(store.ROOT, "balance_hist_dry" if DRY else "balance_hist"); os.makedirs(OUT, exist_ok=True)
+OUT = os.path.join(store.ROOT, "balance_hist_dry" if DRY else (os.environ.get("OUT_NAME") or "balance_hist")); os.makedirs(OUT, exist_ok=True)
 NUM = os.path.join(OUT, "numbers.jsonl"); STATE = os.path.join(OUT, "_done.json")
 H = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36", "Accept": "application/json, text/plain, */*", "Referer": "https://www.nseindia.com/companies-listing/corporate-filings-financial-results"}
 S = requests.Session()

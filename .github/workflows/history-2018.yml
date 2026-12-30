@@ -1,0 +1,50 @@
+name: history-2018
+on:
+  workflow_dispatch:
+    inputs:
+      lanes:
+        description: "JSON list; empty = everything"
+        default: ""
+      maxn:
+        default: "0"
+permissions:
+  contents: write
+concurrency:
+  group: history-2018
+  cancel-in-progress: false
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    strategy:
+      fail-fast: false
+      max-parallel: 7
+      matrix:
+        lane: ${{ fromJSON(github.event.inputs.lanes || '["bse0", "bse1", "bse2", "balance", "nse", "bsedeals", "nsedeals", "2023-12,2022-10,2021-08,2020-06,2019-04,2018-02", "2023-11,2022-09,2021-07,2020-05,2019-03,2018-01", "2023-10,2022-08,2021-06,2020-04,2019-02", "2023-09,2022-07,2021-05,2020-03,2019-01", "2023-08,2022-06,2021-04,2020-02,2018-12", "2023-07,2022-05,2021-03,2020-01,2018-11", "2023-06,2022-04,2021-02,2019-12,2018-10", "2023-05,2022-03,2021-01,2019-11,2018-09", "2023-04,2022-02,2020-12,2019-10,2018-08", "2023-03,2022-01,2020-11,2019-09,2018-07", "2023-02,2021-12,2020-10,2019-08,2018-06", "2023-01,2021-11,2020-09,2019-07,2018-05", "2022-12,2021-10,2020-08,2019-06,2018-04", "2022-11,2021-09,2020-07,2019-05,2018-03"]') }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - env:
+          MAXN: ${{ github.event.inputs.maxn }}
+          BUDGET_MIN: "160"
+          DRY: "0"
+        run: |
+          L="${{ matrix.lane }}"
+          case "$L" in
+            bse?) SHARD="${L#bse}/3" OUT_NAME=results_bse_old QFROM=97 QTO=120 WORKERS=8 python -u scripts/bse_results_hist.py ;;
+            balance) OUT_NAME=balance_old FROM=2018-01-01 WORKERS=6 python -u scripts/balance_xbrl_hist.py ;;
+            nse|bsedeals|nsedeals) START=2018-01-01 END=2021-12-31 python -u scripts/flows_collect.py "$L" ;;
+            *) python -u scripts/news_hist.py "$L" ;;
+          esac
+      - name: Save
+        if: always()
+        run: |
+          git config user.name market-content-bot && git config user.email bot@users.noreply.github.com
+          git add store/results_bse_old store/balance_old store/flows store/news_hist 2>/dev/null || true
+          for d in store/results_bse_old store/balance_old store/flows store/news_hist; do [ -d $d ] && git add $d; done
+          git diff --cached --quiet && exit 0
+          git commit -q -m "History from 2018: ${{ matrix.lane }}"
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q origin main && git push -q origin main && break; sleep $((RANDOM % 10 + 3)); done

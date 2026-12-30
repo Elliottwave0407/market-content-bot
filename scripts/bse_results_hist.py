@@ -14,7 +14,7 @@ def _qt_now():
     return 129 + max(0, n // 3)                                           # newest quarter that has ended
 QT = int(os.environ.get("QTO") or (_qt_now() if REFRESH else "131"))
 QF = int(os.environ.get("QFROM") or (QT - int(os.environ.get("QBACK") or "2") + 1 if REFRESH else "121")); T0 = time.time()
-OUT = os.path.join(store.ROOT, "results_bse_dry" if DRY else "results_bse"); os.makedirs(OUT, exist_ok=True)
+OUT = os.path.join(store.ROOT, "results_bse_dry" if DRY else (os.environ.get("OUT_NAME") or "results_bse")); os.makedirs(OUT, exist_ok=True)
 DATA = os.path.join(OUT, "numbers.jsonl"); STATE = os.path.join(OUT, "_done.json")
 mc = json.load(open(os.path.join(store.ROOT, "mcap", "mcap.json")))
 nse_isin = set()
@@ -31,6 +31,11 @@ todo_all = codes if ALL else only
 try: done = set() if REFRESH else set(json.load(open(STATE)))
 except Exception: done = set()
 todo = [c for c in todo_all if c[0] not in done]
+if os.environ.get("SHARD"):      # history run in parts: "0/3"
+    _s, _o = map(int, os.environ["SHARD"].split("/")); todo = [c for i, c in enumerate(todo) if i % _o == _s]; DATA = os.path.join(OUT, f"numbers_{_s}.jsonl"); STATE = os.path.join(OUT, f"_done_{_s}.json")
+    try: done = set(json.load(open(STATE)))
+    except Exception: done = set()
+    todo = [c for c in todo if c[0] not in done]
 if MAXN: todo = todo[:MAXN]
 p("todo", len(todo), "dry" if DRY else "live", "quarters", QF, "to", QT)
 def one(c):

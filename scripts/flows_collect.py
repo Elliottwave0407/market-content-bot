@@ -11,7 +11,7 @@ LANE = sys.argv[1]; START = dt.date.fromisoformat(os.environ.get("START") or "20
 OUT = "store/flows"; os.makedirs(OUT, exist_ok=True); ST = f"{OUT}/_done_{LANE}.json"
 try: done = set(json.load(open(ST)))
 except Exception: done = set()
-TODAY = (dt.datetime.utcnow() + dt.timedelta(hours=5.5)).date(); late = lambda: (time.time() - T0) / 60 > BUDGET
+TODAY = (dt.datetime.utcnow() + dt.timedelta(hours=5.5)).date(); TODAY = min(TODAY, dt.date.fromisoformat(os.environ.get("END") or "2999-01-01")); late = lambda: (time.time() - T0) / 60 > BUDGET
 save = lambda: json.dump(sorted(done), open(ST, "w"))
 INST = re.compile(r"\b(fund|trust|bank|insurance|assurance|limited|ltd|llp|pvt|private|capital|securities|invest|partners|holding|asset|llc|inc|plc|corp|company|co|singapore|mauritius|pension|advisor|ventures|enterprise|finance|broking|trading|international|global|societe|goldman|morgan|nomura|citigroup|bofa)", re.I)
 nm = lambda s: re.sub(r"\s+", " ", s or "").strip()[:80] if INST.search(s or "") else ""
