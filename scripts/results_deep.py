@@ -74,6 +74,13 @@ if os.environ.get("SRC") == "sme":      # SME companies report half-yearly: the 
             except Exception: pass
         B = {"assets": ["Assets"], "equity": ["Equity", "ShareholdersFunds"], "ltd": ["BorrowingsNoncurrent", "LongTermBorrowings"], "std": ["BorrowingsCurrent", "ShortTermBorrowings"], "cash": ["CashAndCashEquivalents"], "recv": ["TradeReceivablesCurrent", "TradeReceivables"], "inv": ["Inventories"], "pay": ["TradePayablesCurrent", "TradePayables"], "cwip": ["CapitalWorkInProgress"], "cfo": ["CashFlowsFromUsedInOperatingActivities"], "capex": ["PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities"]}
         out = {}
+        def pull(v):
+            o = {}
+            for q, names in T.items():
+                for n in names:
+                    if n in v: o[q] = v[n] if q in ("fv", "gnpa") else round(v[n] / 1e7, 3); break
+            return o if o.get("rev") is not None or o.get("pat") is not None else None
+        if "OneD" in V and "OneD" not in ctx and pull(V["OneD"]): out["n"] = pull(V["OneD"])      # older files: OneD = the half-year just ended
         for name, e in (("n", end), ("p", None)):
             for k, (a, z) in ctx.items():
                 if k not in V or a is None: continue
@@ -86,8 +93,8 @@ if os.environ.get("SRC") == "sme":      # SME companies report half-yearly: the 
                             if n in V[k]: o[q] = V[k][n] if q in ("fv", "gnpa") else round(V[k][n] / 1e7, 3); break
                     if o.get("rev") is not None or o.get("pat") is not None: out[name] = o
         o = {}
-        for k, v in V.items():
-            if k in ctx and ctx[k][1] != end: continue
+        for k, v in sorted(V.items(), key=lambda z: z[0] != "OneI"):
+            if (k in ctx and ctx[k][1] != end) or (k not in ctx and k not in ("OneI", "OneD", "FourD")): continue
             for q, names in B.items():
                 for n in names:
                     if n in v and q not in o: o[q] = round(v[n] / 1e7, 3); break
@@ -97,9 +104,9 @@ if os.environ.get("SRC") == "sme":      # SME companies report half-yearly: the 
     for row in csv.DictReader(io.StringIO(t)):
         row = {(k or "").strip(): (v or "").strip() for k, v in row.items()}
         if row.get("SYMBOL"): S_.append((row["SYMBOL"], row.get("ISIN NUMBER", "")))
-    S_ += [(r["sym"], r["isin"]) for r in json.load(open("store/coverage/ledger.json"))["rows"] if r.get("sym") and "NSE mainboard" in r["seg"]]      # moved up from SME: their old half-years sit under the SME index
+    if not MAXN: S_ += [(r["sym"], r["isin"]) for r in json.load(open("store/coverage/ledger.json"))["rows"] if r.get("sym") and "NSE mainboard" in r["seg"]]      # moved up from SME: their old half-years sit under the SME index
     S_ = [x for i, x in enumerate(sorted(set(S_))) if i % OF == SH]; done = json.load(open(DN)) if os.path.exists(DN) else {}; old = list(gzip.open(FN, "rt", encoding="utf-8")) if os.path.exists(FN) else []; new = []; bad = 0; todo = [x for x in S_ if x[0] not in done]; todo = todo[:MAXN] if MAXN else todo
-    p("sme shard", SH, "symbols", len(S_), "todo", len(todo))
+    WHYS = [0]; p("sme shard", SH, "symbols", len(S_), "todo", len(todo))
     def one(x):
         sym, isin = x; o = []; js = get(f"https://www.nseindia.com/api/corporates-financial-results?index=sme&symbol={requests.utils.quote(sym)}&period=Half-Yearly", True)
         if js is None: return sym, None
@@ -107,6 +114,7 @@ if os.environ.get("SRC") == "sme":      # SME companies report half-yearly: the 
             e = pd(r.get("toDate")); u = r.get("xbrl") or ""
             if not e or not u.endswith(".xml"): continue
             t = get(u); q = read_h(t, e) if t else {}
+            if not q.get("n") and WHYS[0] < 6: WHYS[0] += 1; p("no half-year column", sym, e.date(), (t or "")[:0], sorted(set(re.findall(r'contextRef="([^"]+)"', t or "")))[:8], re.findall(r"(?:start|end)Date>([^<]+)<", t or "")[:4])
             if q.get("n"): o.append(json.dumps({"sym": sym, "isin": isin, "to": e.date().isoformat(), "cons": str(r.get("consolidated")).startswith("Consol"), "filed": r.get("filingDate") or r.get("exchdisstime"), **q}, separators=(",", ":")) + "\n")
         return sym, o
     with ThreadPoolExecutor(W) as ex:
