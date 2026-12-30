@@ -10,10 +10,12 @@ on:
         default: "2017-06-30"
       qto:
         default: "2024-12-31"
+      src:
+        default: "hist"
 permissions:
   contents: write
 concurrency:
-  group: results-deep
+  group: results-deep-${{ github.event.inputs.src }}
   cancel-in-progress: false
 jobs:
   r:
@@ -21,7 +23,7 @@ jobs:
     timeout-minutes: 175
     strategy:
       fail-fast: false
-      max-parallel: 5
+      max-parallel: ${{ github.event.inputs.src == 'if' && 3 || 5 }}
       matrix:
         s: ${{ fromJSON(github.event.inputs.shards) }}
     steps:
@@ -34,6 +36,7 @@ jobs:
           MAXN: ${{ github.event.inputs.maxn }}
           QFROM: ${{ github.event.inputs.qfrom }}
           QTO: ${{ github.event.inputs.qto }}
+          SRC: ${{ github.event.inputs.src }}
           BUDGET_MIN: "150"
         run: python -u scripts/results_deep.py ${{ matrix.s }}/8
       - name: Save

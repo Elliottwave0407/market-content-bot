@@ -59,6 +59,32 @@ def get(u, js=False):
         except Exception: pass
         time.sleep(2 * (a + 1))
     return None
+if os.environ.get("SRC") == "if":      # integrated filings (2025 on) already listed in results_if: read cost of goods and the rest for the quarter column
+    FN = f"{D}/if{SH:02d}.jsonl.gz"; seen = set(); old = []
+    if os.path.exists(FN):
+        for l in gzip.open(FN, "rt", encoding="utf-8"): old.append(l); seen.add(json.loads(l)["u"])
+    pick = {}
+    for l in open("store/results_if/numbers.jsonl", encoding="utf-8"):
+        r = json.loads(l); con = str(r.get("cons")).lower().startswith("cons"); e = pd(r["to"])
+        if not r.get("xbrl") or not e: continue
+        k = (r["isin"], e)
+        if k not in pick or (con and not pick[k][1]): pick[k] = (r, con)
+    todo = [(k, v) for i, (k, v) in enumerate(sorted(pick.items(), key=lambda z: (z[0][0] or "", z[0][1]))) if i % OF == SH and v[0]["xbrl"] not in seen]
+    todo = todo[:MAXN] if MAXN else todo
+    p("integrated shard", SH, "todo", len(todo)); new = []; bad = 0
+    def one(z):
+        (isin, e), (r, con) = z; t = get(r["xbrl"])
+        if not t: return None
+        c, pv = read(t, e); return json.dumps({"sym": r.get("sym"), "isin": isin, "to": e.date().isoformat(), "cons": con, "filed": r.get("filed"), "u": r["xbrl"], "n": c, "p": pv}, separators=(",", ":")) + "\n"
+    with ThreadPoolExecutor(W) as ex:
+        for i in range(0, len(todo), 200):
+            if (time.time() - T0) / 60 > BUDGET: p("budget reached"); break
+            for x in ex.map(one, todo[i:i + 200]):
+                if x: new.append(x)
+                else: bad += 1
+            if i % 1000 == 0: p("progress", i + 200, "failed", bad, f"{(time.time() - T0) / 60:.0f} min")
+    with gzip.open(FN, "wt", encoding="utf-8") as f: f.writelines(old); f.writelines(new)
+    p("end integrated shard", SH, "rows", len(old) + len(new), "failed", bad, "with quarter column", sum(1 for x in new if json.loads(x)["n"])); publish(); sys.exit(0)
 syms = []
 for idx, url in (("equities", "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv"), ("sme", "https://nsearchives.nseindia.com/emerge/corporates/content/SME_EQUITY_L.csv")):
     t = get(url) or ""
