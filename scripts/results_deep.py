@@ -40,7 +40,7 @@ def read(txt, end):
         c = [k for k, (a, b) in ctx.items() if b == e and 75 <= (b - a).days <= 100 and k in V]
         if not c and e == end and 'OneD' in V and 'OneD' not in ctx: c = ['OneD']      # files before 2022 use OneD (this quarter) without defining its dates
         if not c: return None
-        v = max((V[k] for k in c), key=len); o = {}
+        v = V['OneD'] if 'OneD' in c else V[c[0]]; o = {}      # OneD is always the single quarter; FourD (year to date) sometimes carries the quarter's dates
         for k, names in T.items():
             for n in names:
                 if n in v: o[k] = v[n] if k in ("fv", "gnpa") else round(v[n] / 1e7, 3); break
@@ -67,9 +67,11 @@ for idx, url in (("equities", "https://nsearchives.nseindia.com/content/equities
         if row.get("SYMBOL"): syms.append((idx, row["SYMBOL"], row.get("ISIN NUMBER", "")))
 if len(syms) < 1500: p("symbol list short", len(syms)); sys.exit(1)
 syms = [x for i, x in enumerate(sorted(syms, key=lambda z: z[1])) if i % OF == SH]
+VER = 3
 try: done = json.load(open(DN))
 except Exception: done = {}
-old = [l for l in gzip.open(FN, "rt", encoding="utf-8")] if os.path.exists(FN) else []
+if done.get("_v") != VER: done = {"_v": VER}      # rows read by an older reader are read again
+old = [l for l in gzip.open(FN, "rt", encoding="utf-8")] if len(done) > 1 and os.path.exists(FN) else []
 todo = [x for x in syms if x[1] not in done]; todo = todo[:MAXN] if MAXN else todo
 p("shard", SH, "symbols", len(syms), "todo", len(todo)); new = []; bad = nox = 0; WHY = [0]
 def save():
