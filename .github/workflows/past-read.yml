@@ -1,0 +1,54 @@
+name: past-read
+on:
+  workflow_dispatch:
+    inputs:
+      maxn:
+        default: "0"
+      only:
+        default: ""
+      budget_min:
+        default: "140"
+      workers:
+        default: "8"
+      chain:
+        default: "1"
+concurrency:
+  group: past-read
+  cancel-in-progress: false
+permissions:
+  contents: write
+  actions: write
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 175
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          MODELS: nvidia/nemotron-3-ultra-550b-a55b
+          MAXN: ${{ github.event.inputs.maxn }}
+          ONLY: ${{ github.event.inputs.only }}
+          BUDGET_MIN: ${{ github.event.inputs.budget_min }}
+          WORKERS: ${{ github.event.inputs.workers }}
+        run: |
+          python scripts/past_listing.py merge
+          python -u scripts/past_read.py
+      - if: always()
+        run: |
+          git config user.name market-content-bot && git config user.email bot@users.noreply.github.com
+          for d in store/past_listing store/past_calls store/past_decks; do [ -d $d ] && git add $d; done
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Past calls and decks read"
+          for i in 1 2 3 4 5 6; do git pull --rebase -q origin main && git push -q origin main && break; sleep $((RANDOM % 8 + 3)); done
+      - if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ "${{ github.event.inputs.chain }}" != "1" ] && exit 0
+          git pull --rebase -q origin main || true
+          bash scripts/next_engine.sh past-read

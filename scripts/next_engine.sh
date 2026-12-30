@@ -5,14 +5,14 @@
 # Otherwise start the next engine that still has work, round-robin after the caller: nse-ingest -> reread -> ppt-ingest.
 R="$GITHUB_REPOSITORY"; ME="${GITHUB_RUN_ID:-0}"; CALLER="${1:-}"
 busy() { gh api "repos/$R/actions/workflows/$1.yml/runs?per_page=20" -q "[.workflow_runs[]|select(.status!=\"completed\" and .id!=$ME)]|length" 2>/dev/null || echo 9; }
-for w in concall-extract concall-nse-ingest concall-reread ppt-ingest concall-supplement ar-read ar-deep; do
+for w in concall-extract concall-nse-ingest concall-reread ppt-ingest concall-supplement ar-read ar-deep past-read; do
   b=$(busy $w); echo "$w busy=$b"
   if [ "$b" -gt 0 ]; then echo "another engine is running or queued: not starting one now"; exit 0; fi
 done
 left() { python3 -c "import json;d=json.load(open('$1'));print(d.get('remaining',0) if d.get('progressed',0)>0 else 0)" 2>/dev/null || echo 0; }
-order=(concall-extract concall-nse-ingest concall-reread concall-supplement ppt-ingest ar-read ar-deep)
+order=(concall-extract concall-nse-ingest concall-reread concall-supplement ppt-ingest ar-read ar-deep past-read)
 start=0; for i in "${!order[@]}"; do [ "${order[$i]}" = "$CALLER" ] && start=$(( (i + 1) % ${#order[@]} )); done
-for k in 0 1 2 3 4 5 6; do
+for k in 0 1 2 3 4 5 6 7; do
   e="${order[$(( (start + k) % ${#order[@]} ))]}"
   case "$e" in
     concall-extract)    t=$(gh api "repos/$R/actions/workflows/concall-extract.yml/runs?per_page=1" -q '.workflow_runs[0].created_at' 2>/dev/null); age=$(( $(date +%s) - $(date -d "${t:-2000-01-01T00:00:00Z}" +%s) )); if [ "$age" -gt 10800 ]; then n=1; else n=0; fi ;;
@@ -21,6 +21,7 @@ for k in 0 1 2 3 4 5 6; do
     concall-supplement) n=$(left store/concall_supp/_state.json) ;;
     ppt-ingest)         n=$(left store/ppt_facts/_state.json) ;;
     ar-read)            n=$(python3 scripts/ar_remaining.py 2>/dev/null || echo 0) ;;
+    past-read)          n=$(left store/past_listing/_state.json) ;;
     ar-deep)            n=$(python3 scripts/ar_deep_remaining.py 2>/dev/null || echo 0); FYA=2026; if [ "$n" -eq 0 ]; then n=$(python3 scripts/ar_deep_remaining.py 2025 2>/dev/null || echo 0); FYA=2025; fi ;;
   esac
   echo "$e remaining=$n"
@@ -33,6 +34,7 @@ for k in 0 1 2 3 4 5 6; do
       concall-supplement) gh api -X POST repos/$R/actions/workflows/concall-supplement.yml/dispatches -f ref=main -f 'inputs[n]=400' -f 'inputs[budget_min]=100' -f 'inputs[workers]=6' -f 'inputs[auto]=1' ;;
       ar-read)            gh api -X POST repos/$R/actions/workflows/ar-read.yml/dispatches -f ref=main -f 'inputs[dry]=0' -f 'inputs[maxn]=700' -f 'inputs[budget_min]=100' ;;
       ar-deep)            gh api -X POST repos/$R/actions/workflows/ar-deep.yml/dispatches -f ref=main -f 'inputs[dry]=0' -f "inputs[fy]=$FYA" -f 'inputs[maxn]=120' -f 'inputs[budget_min]=110' ;;
+      past-read)          gh api -X POST repos/$R/actions/workflows/past-read.yml/dispatches -f ref=main ;;
       ppt-ingest)         gh api -X POST repos/$R/actions/workflows/ppt-ingest.yml/dispatches -f ref=main -f 'inputs[dry]=0' -f 'inputs[maxn]=0' -f 'inputs[budget_min]=100' -f 'inputs[workers]=8' ;;
     esac && echo "started $e"
     exit 0
