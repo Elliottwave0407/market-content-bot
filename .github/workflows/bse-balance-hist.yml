@@ -15,9 +15,9 @@ on:
       budget_min:
         default: "150"
       workers:
-        default: "4"
+        default: "8"
       gem_cap:
-        default: "600"
+        default: "1000"
       only:
         default: ""
 permissions:
@@ -41,15 +41,15 @@ jobs:
           CHECK: ${{ github.event.inputs.check || '0' }}
           MAXN: ${{ github.event.inputs.maxn || '0' }}
           BUDGET_MIN: ${{ github.event.inputs.budget_min || '150' }}
-          WORKERS: ${{ github.event.inputs.workers || '4' }}
-          GEM_CAP: ${{ github.event.inputs.gem_cap || '600' }}
+          WORKERS: ${{ github.event.inputs.workers || '8' }}
+          GEM_CAP: ${{ github.event.inputs.gem_cap || '1000' }}
           ONLY: ${{ github.event.inputs.only }}
           # the main result-card key is deliberately not used here
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY_VISION }}
           GEMINI_API_KEY_RESULTS: ${{ secrets.GEMINI_API_IMAGE_SCANNED_RESULTS }}
           GEMINI_API_KEY_OVERFLOW: ${{ secrets.GEMINI_API_KEY_CONCALL }}
           GEMINI_API_KEY_NEWS: ${{ secrets.GEMINI_API_KEY_NEWS }}
-        run: python -u scripts/bse_balance_hist.py
+        run: set -o pipefail; python -u scripts/bse_balance_hist.py | tee /tmp/run.log
       - name: Save
         if: always()
         run: |
@@ -59,3 +59,12 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -q -m "Older balance sheets from BSE PDFs"
           for i in 1 2 3 4 5 6; do git pull --rebase -q origin main && git push -q origin main && break; sleep 5; done
+      - name: Continue while filings remain and the free quota lasts
+        if: success() && (github.event_name == 'schedule' || github.event.inputs.dry == '0') && github.event.inputs.maxn != '30'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          L=$(grep -m1 '^REMAINING' /tmp/run.log || true); echo "$L"; set -- $L
+          if [ "${2:-0}" -gt 0 ] && [ "${4:-1}" = "0" ]; then
+            gh workflow run bse-balance-hist.yml -R "$GITHUB_REPOSITORY" --ref main -f dry=0 -f maxn=0
+          fi
