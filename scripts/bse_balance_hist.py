@@ -47,7 +47,7 @@ where F = {""" + FIELDS + """}, each a number or null.
 total_equity = total shareholders' funds / total equity (incl. reserves and surplus, and non-controlling interest if it is inside the printed total). total_equity_and_liabilities = the printed grand total of the equity and liabilities side.
 Read each number from its own date column; do not mix columns. Numbers exactly as printed in the printed unit, negatives for bracketed figures; null for any line not printed; do not compute or guess. found=false if the filing has no assets and liabilities statement."""
 
-QC = {121: "2024-03", 125: "2025-03", 129: "2026-03", 123: "2024-09", 127: "2025-09", 131: "2026-09"}
+QC = {117: "2023-03", 119: "2023-09", 121: "2024-03", 125: "2025-03", 129: "2026-03", 123: "2024-09", 127: "2025-09", 131: "2026-09"}
 def prior(d): y, m = int(d[:4]), d[5:]; return f"{y - 1}-03" if m == "03" else f"{y}-03"      # the comparative column is the previous March in both cases
 led = json.load(open(os.path.join(ROOT, "coverage", "ledger.json")))["rows"]
 mc = json.load(open(os.path.join(ROOT, "mcap", "mcap.json")))
@@ -66,16 +66,21 @@ load(os.path.join(ROOT, "balance", "numbers.jsonl"), "xbrl"); load(os.path.join(
 load(os.path.join(ROOT, "balance_hist_pdf", "numbers.jsonl"), "pdf")
 
 ev = collections.defaultdict(list)      # (isin, date) -> filings that may carry that balance sheet
-for l in open(os.path.join(ROOT, "result_events", "bse_raw.jsonl"), encoding="utf-8"):
-    try: x = json.loads(l)
-    except Exception: continue
-    i = code.get(str(x.get("code")))
-    if not i or not x.get("att"): continue
+def lines(fn):
+    if not os.path.exists(fn): return
+    for l in open(fn, encoding="utf-8"):
+        try: yield json.loads(l)
+        except Exception: continue
+def add(i, x):
+    if not i or not x.get("att"): return
     q = x.get("qcode"); y, m = x["filed"][:4], int(x["filed"][5:7]); h = (x.get("head") or "").lower()
     if q in QC: ev[(i, QC[q])].append((0, x))
     elif q is None:
-        d = f"{y}-03" if 4 <= m <= 6 else f"{y}-09" if 10 <= m <= 12 else None
+        d = f"{y}-03" if 4 <= m <= 7 else f"{y}-09" if 10 <= m <= 12 else None
         if d and d in QC.values() and ("result" in h or "outcome" in h): ev[(i, d)].append((1, x))
+for x in lines(os.path.join(ROOT, "result_events", "bse_raw.jsonl")): add(code.get(str(x.get("code"))), x)
+for x in lines(os.path.join(ROOT, "balance_lists", "bse_2023.jsonl")): add(code.get(str(x.get("code"))), x)
+for x in lines(os.path.join(ROOT, "balance_lists", "nse_only.jsonl")): add(x["isin"], x)      # NSE-only companies: full attachment link
 def cands(k):
     s = sorted(ev.get(k, []), key=lambda t: t[1]["filed"], reverse=True); s.sort(key=lambda t: (t[0], "result" not in (t[1].get("head") or "").lower()))
     out = []
@@ -97,10 +102,10 @@ else:
     for i in names:
         if only and i not in only: continue
         miss = {d for d in ("2023-03", "2024-03", "2025-03", "2026-03") if d not in have[i]}
-        for f in ("2024-03", "2026-03", "2025-03"):      # the two filings that cover all four year-ends first; FY25's own filing is the fallback
+        for f in ("2024-03", "2026-03", "2025-03", "2023-03"):      # the two filings that cover all four year-ends first; the FY25 and FY23 filings are the fallback
             w = miss & {f, prior(f)}
             if w and (i, f) in ev and open_((i, f)): tasks.append((0, i, f, w)); miss -= w
-        for f in ("2026-09", "2025-09", "2024-09"):
+        for f in ("2026-09", "2025-09", "2024-09", "2023-09"):
             if f not in have[i] and (i, f) in ev and open_((i, f)): tasks.append((1, i, f, {f}))
     tasks.sort(key=lambda t: (t[0], t[1] not in wl))
 p("companies", len(names), "with BSE code", len(code), "| filings to read: March", sum(t[0] == 0 for t in tasks), "September", sum(t[0] == 1 for t in tasks), "| check" if CHECK else "| dry" if DRY else "| live")
@@ -109,6 +114,17 @@ if MAXN: tasks = tasks[:MAXN]
 KEY = pc.geminikey(); calls = [0]; quota = [0]; t0 = time.time(); LK = threading.Lock()
 
 def get_pdf(att):
+    if att.startswith("http"):
+        for a in range(3):
+            try: c = requests.get(att, headers={"User-Agent": pc.UA["User-Agent"], "Referer": "https://www.nseindia.com/"}, timeout=60).content
+            except Exception: c = b""
+            if c[:4] == b"%PDF": return c
+            if c[:2] == b"PK":
+                import io, zipfile
+                try: z = zipfile.ZipFile(io.BytesIO(c)); f = [i for i in z.infolist() if i.filename.lower().endswith(".pdf")]; return z.read(max(f, key=lambda i: i.file_size)) if f else b""
+                except Exception: return b""
+            time.sleep(2 * (a + 1))
+        return b""
     for folder in ("AttachHis", "AttachLive"):
         try: rr = requests.get(f"https://www.bseindia.com/xml-data/corpfiling/{folder}/{att}", headers=pc.UA, timeout=60)
         except Exception: continue
@@ -158,7 +174,7 @@ def judge(out, isin, f, want, x):
             if ref and not CHECK and not any(1 / 30 <= A / r <= 30 for r in ref if r > 0): why = "rejected: size far from the company's other balance sheets (unit?)"; continue
             n = {"assets": A, "equity": sc("total_equity")}; n.update({a: sc(a) for a in ("borrowings_noncurrent", "borrowings_current", "current_assets", "current_liabilities", "cash", "other_bank_balances", "trade_receivables", "trade_payables", "inventories", "ppe")})
             y, m = int(exp[:4]), int(exp[5:])
-            rows.append({"isin": isin, "code": str(x["code"]), "name": names[isin], "to": "%s-%02d" % (exp, calendar.monthrange(y, m)[1]), "cons": basis, "filed": x["filed"][:10], "att": x["att"], "src": "bse_pdf" + ("" if col == "current" else "_prior_column"), "n": {a: b for a, b in n.items() if b is not None}})
+            rows.append({"isin": isin, "code": str(x.get("code") or x.get("sym")), "name": names[isin], "to": "%s-%02d" % (exp, calendar.monthrange(y, m)[1]), "cons": basis, "filed": x["filed"][:10], "att": x["att"], "src": ("nse_pdf" if x["att"].startswith("http") else "bse_pdf") + ("" if col == "current" else "_prior_column"), "n": {a: b for a, b in n.items() if b is not None}})
     return rows, "ok" if rows else why
 
 def one(t):
