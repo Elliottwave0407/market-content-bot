@@ -1,6 +1,6 @@
 """Full quarterly result history from NSE (2017 on), consolidated when there is one, else standalone. No AI. python scripts/results_deep.py SHARD/OF
 Per symbol: list every quarterly filing, read the XBRL, keep sales, cost of goods, staff cost, other costs, interest, depreciation, tax, profit, paid-up capital, plus last year's same quarter when the file carries it.
-Output store/results_deep/s<SHARD>.jsonl.gz (one line per filing) and _done_<SHARD>.json. Resumable. Env: BUDGET_MIN (150), WORKERS (5), MAXN, QFROM (2017-06-30), QTO (2024-12-31)."""
+Output store/results_full/s<SHARD>.jsonl.gz (one line per filing) and _done_<SHARD>.json. Resumable. Env: BUDGET_MIN (150), WORKERS (5), MAXN, QFROM (2017-06-30), QTO (2024-12-31)."""
 import os, sys, re, json, gzip, time, csv, io
 from datetime import datetime
 from concurrent.futures import ThreadPoolExecutor
@@ -9,7 +9,7 @@ import requests
 from ci_out import p, publish
 SH, OF = map(int, sys.argv[1].split("/")); BUDGET = float(os.environ.get("BUDGET_MIN") or "150"); W = int(os.environ.get("WORKERS") or "5"); MAXN = int(os.environ.get("MAXN") or "0"); T0 = time.time()
 QF = datetime.fromisoformat(os.environ.get("QFROM") or "2017-06-30"); QT = datetime.fromisoformat(os.environ.get("QTO") or "2024-12-31")
-D = "store/results_deep"; os.makedirs(D, exist_ok=True); FN = f"{D}/s{SH:02d}.jsonl.gz"; DN = f"{D}/_done_{SH:02d}.json"
+D = "store/results_full"; os.makedirs(D, exist_ok=True); FN = f"{D}/s{SH:02d}.jsonl.gz"; DN = f"{D}/_done_{SH:02d}.json"
 H = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36", "Accept": "application/json, text/plain, */*", "Accept-Language": "en-US,en;q=0.9", "Referer": "https://www.nseindia.com/companies-listing/corporate-filings-financial-results"}
 S = requests.Session(); S.mount("https://", requests.adapters.HTTPAdapter(pool_maxsize=20))
 def warm():
@@ -38,6 +38,7 @@ def read(txt, end):
         except Exception: pass
     def col(e):
         c = [k for k, (a, b) in ctx.items() if b == e and 75 <= (b - a).days <= 100 and k in V]
+        if not c and e == end and 'OneD' in V and 'OneD' not in ctx: c = ['OneD']      # files before 2022 use OneD (this quarter) without defining its dates
         if not c: return None
         v = max((V[k] for k in c), key=len); o = {}
         for k, names in T.items():
@@ -70,7 +71,7 @@ try: done = json.load(open(DN))
 except Exception: done = {}
 old = [l for l in gzip.open(FN, "rt", encoding="utf-8")] if os.path.exists(FN) else []
 todo = [x for x in syms if x[1] not in done]; todo = todo[:MAXN] if MAXN else todo
-p("shard", SH, "symbols", len(syms), "todo", len(todo)); new = []; bad = nox = 0
+p("shard", SH, "symbols", len(syms), "todo", len(todo)); new = []; bad = nox = 0; WHY = [0]
 def save():
     with gzip.open(FN, "wt", encoding="utf-8") as f: f.writelines(old); f.writelines(new)
     json.dump(done, open(DN, "w"))
@@ -96,6 +97,7 @@ with ThreadPoolExecutor(W) as ex:
             if not t: return None
             c, pv = read(t, e); return json.dumps({"sym": sym, "isin": isin, "to": e.date().isoformat(), "cons": con, "filed": f, "n": c, "p": pv}, separators=(",", ":")) + "\n" if c else None
         r = list(ex.map(one, sorted(q.items()))); got = [z for z in r if z]; new += got; bad += len(r) - len(got); done[sym] = len(got)
+        if len(got) < len(r) and WHY[0] < 8: WHY[0] += 1; e0 = [e.date().isoformat() for (e, _), z in zip(sorted(q.items()), r) if not z]; p(sym, 'unread quarters', e0[:12])
         if i % 40 == 39: save(); p("progress", i + 1, "rows", len(new), "unread", bad, "no xbrl", nox, f"{(time.time() - T0) / 60:.0f} min")
 save(); p("end shard", SH, "symbols done", len(done), "of", len(syms), "rows", len(old) + len(new), "unread", bad, "without xbrl", nox)
 if new: p("sample", new[0].strip()[:700])
