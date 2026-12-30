@@ -3,7 +3,7 @@ Listing store/past_listing/merged.jsonl -> store/past_calls/YYYY-MM.jsonl and st
 import os, sys, json, time, re, glob, collections
 os.environ.setdefault("SCHEMA_V", "4")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from concurrent.futures import ThreadPoolExecutor, wait
+from concurrent.futures import ThreadPoolExecutor, wait, FIRST_COMPLETED
 import fitz
 import ppt_ingest as PI
 from ppt_prompt import PPT_PROMPT
@@ -45,16 +45,26 @@ for lane, fn, dr in (("call", read_call, "store/past_calls"), ("deck", read_deck
     kk = lambda d: f"{d['key']}|{d['day']}"
     todo = sorted((d for d in docs if d["k"] == lane and kk(d) not in done), key=lambda d: d["day"], reverse=True); left[lane] = len(todo)
     if ONLY and ONLY != lane: continue
-    p(lane, "to read", len(todo), "already", len(done)); i = 0
-    while i < len(todo) and (time.time() - T0) / 60 < BUDGET and not (MAXN and prog >= MAXN):
-        part = todo[i:i + W * 2]; i += W * 2; ex = ThreadPoolExecutor(W); fu = {ex.submit(fn, d): d for d in part}; wait(list(fu), timeout=1500)
-        for f, d in fu.items():
-            try: r = f.result() if f.done() else None
+    p(lane, "to read", len(todo), "already", len(done)); it = iter(todo); ex = ThreadPoolExecutor(W); pend = {}; tick = 0; more = True
+    # rolling pool: a slow document no longer holds up the others; the last ones get 6 minutes to finish
+    while True:
+        up = (time.time() - T0) / 60 < BUDGET and not (MAXN and prog + len(pend) >= MAXN)
+        while up and more and len(pend) < W + 2:
+            d = next(it, None)
+            if d is None: more = False; break
+            pend[ex.submit(fn, d)] = d
+            if MAXN and prog + len(pend) >= MAXN: break
+        if not pend or (time.time() - T0) / 60 > BUDGET + 6: break
+        for f in wait(list(pend), timeout=60, return_when=FIRST_COMPLETED).done:
+            d = pend.pop(f)
+            try: r = f.result()
             except Exception as e: st["error " + type(e).__name__] += 1; r = None
             if r is None: st["failed"] += 1; continue
             if r["status"] == "read": r["at"] = time.strftime("%Y-%m-%d %H:%M")
-            open(f"{dr}/{d['day'][:7]}.jsonl", "a", encoding="utf-8").write(json.dumps({"key": kk(d), "isin": d["isin"], "name": d["name"], "day": d["day"], "filed": d["at"], "url": d["url"], **r}, ensure_ascii=False) + "\n"); prog += 1; left[lane] -= 1; st[lane + " " + r["status"]] += 1; st["facts"] += r.get("n_ok", 0)
-        ex.shutdown(wait=False, cancel_futures=True); p("progress", prog, dict(st), f"{(time.time() - T0) / 60:.0f} min")
+            with open(f"{dr}/{d['day'][:7]}.jsonl", "a", encoding="utf-8") as h: h.write(json.dumps({"key": kk(d), "isin": d["isin"], "name": d["name"], "day": d["day"], "filed": d["at"], "url": d["url"], **r}, ensure_ascii=False) + "\n")
+            prog += 1; left[lane] -= 1; st[lane + " " + r["status"]] += 1; st["facts"] += r.get("n_ok", 0)
+            if prog // 25 > tick: tick = prog // 25; p("progress", prog, dict(st), f"{(time.time() - T0) / 60:.0f} min")
+    ex.shutdown(wait=False, cancel_futures=True); p("lane end", lane, prog, dict(st), f"{(time.time() - T0) / 60:.0f} min")
     if left[lane] > 0 and not ONLY: break      # finish calls before decks
 json.dump({"remaining": sum(left.values()), "by": left, "progressed": prog, "stats": dict(st)}, open("store/past_listing/_state.json", "w")); p("end", dict(st), "left", left, "why", dict(PI.WHY))
 publish(); sys.stdout.flush(); os._exit(0)
