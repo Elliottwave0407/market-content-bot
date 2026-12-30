@@ -73,8 +73,8 @@ if not MAXN or MAXN >= 1000 or os.environ.get("BSE_TEST"):
                 data = None
                 for att in range(3):
                     try: data = b.announcements(page_no=pg, from_date=d, to_date=d, category="Result"); break
-                    except Exception: time.sleep(2 + 3 * att)
-                if data is None: ok = False; break
+                    except Exception as ex: err = repr(ex)[:160]; time.sleep(5 + 15 * att)
+                if data is None: ok = False; p("  BSE", d.date(), "page", pg, err); break
                 t = data.get("Table", [])
                 if not t: break
                 for r in t:
