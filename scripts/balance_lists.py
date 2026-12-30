@@ -66,6 +66,7 @@ if not MAXN or MAXN >= 1000 or os.environ.get("BSE_TEST"):
     p("BSE 2023 days to list", len(days)); m = 0; fn = os.path.join(OUT, "bse_2023.jsonl")
     seen = {json.loads(l)["newsid"] for l in open(fn, encoding="utf-8")} if os.path.exists(fn) else set()
     with BSE(download_folder="/tmp") as b, open(fn, "a", encoding="utf-8") as fh:
+        _g = b.session.get; b.session.get = lambda *a, **k: _g(*a, **{**k, "timeout": 90})      # the library waits 10 s only; BSE's 2023 pages are slower
         for d in days:
             if late(): p("budget reached"); break
             ok = True
