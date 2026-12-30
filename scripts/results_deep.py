@@ -59,6 +59,65 @@ def get(u, js=False):
         except Exception: pass
         time.sleep(2 * (a + 1))
     return None
+if os.environ.get("SRC") == "sme":      # SME companies report half-yearly: the 170 to 190 day column
+    FN = f"{D}/sme{SH:02d}.jsonl.gz"; DN = f"{D}/_done_sme{SH:02d}.json"
+    def read_h(txt, end):
+        ctx = {}
+        for m in re.finditer(r"<(?:\w+:)?context\s+id=\"([^\"]+)\"(.*?)</(?:\w+:)?context>", txt, re.S):
+            a = re.search(r"startDate>([^<]+)<", m.group(2)); b = re.search(r"endDate>([^<]+)<", m.group(2)); i = re.search(r"instant>([^<]+)<", m.group(2))
+            if "explicitMember" in m.group(2) or "typedMember" in m.group(2): continue
+            try: ctx[m.group(1)] = (iso(a.group(1)) if a else None, iso((b or i).group(1)))
+            except Exception: pass
+        V = {}
+        for m in re.finditer(r"<(?:[\w\-]+:)([A-Za-z0-9_]+)\s[^>]*contextRef=\"([^\"]+)\"[^>]*>([^<]*)<", txt):
+            try: V.setdefault(m.group(2), {}).setdefault(m.group(1), float(m.group(3)))
+            except Exception: pass
+        B = {"assets": ["Assets"], "equity": ["Equity", "ShareholdersFunds"], "ltd": ["BorrowingsNoncurrent", "LongTermBorrowings"], "std": ["BorrowingsCurrent", "ShortTermBorrowings"], "cash": ["CashAndCashEquivalents"], "recv": ["TradeReceivablesCurrent", "TradeReceivables"], "inv": ["Inventories"], "pay": ["TradePayablesCurrent", "TradePayables"], "cwip": ["CapitalWorkInProgress"], "cfo": ["CashFlowsFromUsedInOperatingActivities"], "capex": ["PurchaseOfPropertyPlantAndEquipmentClassifiedAsInvestingActivities"]}
+        out = {}
+        for name, e in (("n", end), ("p", None)):
+            for k, (a, z) in ctx.items():
+                if k not in V or a is None: continue
+                if name == "p" and not 355 <= (end - z).days <= 375: continue
+                if name == "n" and z != end: continue
+                if 170 <= (z - a).days <= 190 and name not in out:
+                    o = {}
+                    for q, names in T.items():
+                        for n in names:
+                            if n in V[k]: o[q] = V[k][n] if q in ("fv", "gnpa") else round(V[k][n] / 1e7, 3); break
+                    if o.get("rev") is not None or o.get("pat") is not None: out[name] = o
+        o = {}
+        for k, v in V.items():
+            if k in ctx and ctx[k][1] != end: continue
+            for q, names in B.items():
+                for n in names:
+                    if n in v and q not in o: o[q] = round(v[n] / 1e7, 3); break
+        if o.get("assets"): out["b"] = o
+        return out
+    t = get("https://nsearchives.nseindia.com/emerge/corporates/content/SME_EQUITY_L.csv") or ""; S_ = []
+    for row in csv.DictReader(io.StringIO(t)):
+        row = {(k or "").strip(): (v or "").strip() for k, v in row.items()}
+        if row.get("SYMBOL"): S_.append((row["SYMBOL"], row.get("ISIN NUMBER", "")))
+    S_ += [(r["sym"], r["isin"]) for r in json.load(open("store/coverage/ledger.json"))["rows"] if r.get("sym") and "NSE mainboard" in r["seg"]]      # moved up from SME: their old half-years sit under the SME index
+    S_ = [x for i, x in enumerate(sorted(set(S_))) if i % OF == SH]; done = json.load(open(DN)) if os.path.exists(DN) else {}; old = list(gzip.open(FN, "rt", encoding="utf-8")) if os.path.exists(FN) else []; new = []; bad = 0; todo = [x for x in S_ if x[0] not in done]; todo = todo[:MAXN] if MAXN else todo
+    p("sme shard", SH, "symbols", len(S_), "todo", len(todo))
+    def one(x):
+        sym, isin = x; o = []; js = get(f"https://www.nseindia.com/api/corporates-financial-results?index=sme&symbol={requests.utils.quote(sym)}&period=Half-Yearly", True)
+        if js is None: return sym, None
+        for r in js if isinstance(js, list) else js.get("data", []):
+            e = pd(r.get("toDate")); u = r.get("xbrl") or ""
+            if not e or not u.endswith(".xml"): continue
+            t = get(u); q = read_h(t, e) if t else {}
+            if q.get("n"): o.append(json.dumps({"sym": sym, "isin": isin, "to": e.date().isoformat(), "cons": str(r.get("consolidated")).startswith("Consol"), "filed": r.get("filingDate") or r.get("exchdisstime"), **q}, separators=(",", ":")) + "\n")
+        return sym, o
+    with ThreadPoolExecutor(W) as ex:
+        for i in range(0, len(todo), 60):
+            if (time.time() - T0) / 60 > BUDGET: p("budget reached"); break
+            for sym, o in ex.map(one, todo[i:i + 60]):
+                if o is None: bad += 1; continue
+                new += o; done[sym] = len(o)
+            if i % 300 == 0: p("progress", i + 60, "rows", len(new), "failed", bad, f"{(time.time() - T0) / 60:.0f} min")
+    with gzip.open(FN, "wt", encoding="utf-8") as f: f.writelines(old); f.writelines(new)
+    json.dump(done, open(DN, "w")); p("end sme shard", SH, "companies with half-years", sum(1 for v in done.values() if v), "rows", len(old) + len(new), "failed", bad, new[0][:600] if new else ""); publish(); sys.exit(0)
 if os.environ.get("SRC") == "if":      # integrated filings (2025 on) already listed in results_if: read cost of goods and the rest for the quarter column
     FN = f"{D}/if{SH:02d}.jsonl.gz"; seen = set(); old = []
     if os.path.exists(FN):
