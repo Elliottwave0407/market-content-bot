@@ -10,7 +10,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: history-2018
+  group: history-2018-${{ github.event.inputs.lanes }}
   cancel-in-progress: false
 jobs:
   r:
