@@ -60,7 +60,7 @@ def get(u, js=False):
         time.sleep(2 * (a + 1))
     return None
 if os.environ.get("SRC") == "sme":      # SME companies report half-yearly: the 170 to 190 day column
-    FN = f"{D}/sme{SH:02d}.jsonl.gz"; DN = f"{D}/_done_sme{SH:02d}.json"
+    FN = f"{D}/smeB{SH:02d}.jsonl.gz"; DN = f"{D}/_done_smeB{SH:02d}.json"
     def read_h(txt, end):
         ctx = {}
         for m in re.finditer(r"<(?:\w+:)?context\s+id=\"([^\"]+)\"(.*?)</(?:\w+:)?context>", txt, re.S):
@@ -80,7 +80,7 @@ if os.environ.get("SRC") == "sme":      # SME companies report half-yearly: the 
                 for n in names:
                     if n in v: o[q] = v[n] if q in ("fv", "gnpa") else round(v[n] / 1e7, 3); break
             return o if o.get("rev") is not None or o.get("pat") is not None else None
-        if "OneD" in V and "OneD" not in ctx and pull(V["OneD"]): out["n"] = pull(V["OneD"])      # older files: OneD = the half-year just ended
+        if "OneD" in V and ("OneD" not in ctx or (ctx["OneD"][1] == end and ctx["OneD"][0] and (end - ctx["OneD"][0]).days <= 190)) and pull(V["OneD"]): out["n"] = pull(V["OneD"])      # older files: OneD = the half-year just ended
         for name, e in (("n", end), ("p", None)):
             for k, (a, z) in ctx.items():
                 if k not in V or a is None: continue
@@ -105,6 +105,7 @@ if os.environ.get("SRC") == "sme":      # SME companies report half-yearly: the 
         row = {(k or "").strip(): (v or "").strip() for k, v in row.items()}
         if row.get("SYMBOL"): S_.append((row["SYMBOL"], row.get("ISIN NUMBER", "")))
     if not MAXN: S_ += [(r["sym"], r["isin"]) for r in json.load(open("store/coverage/ledger.json"))["rows"] if r.get("sym") and "NSE mainboard" in r["seg"]]      # moved up from SME: their old half-years sit under the SME index
+    MI = {r["sym"]: r["isin"] for r in json.load(open("store/coverage/ledger.json"))["rows"] if r.get("sym")}; S_ = [(a, MI.get(a) or b) for a, b in S_]
     S_ = [x for i, x in enumerate(sorted(set(S_))) if i % OF == SH]; done = json.load(open(DN)) if os.path.exists(DN) else {}; old = list(gzip.open(FN, "rt", encoding="utf-8")) if os.path.exists(FN) else []; new = []; bad = 0; todo = [x for x in S_ if x[0] not in done]; todo = todo[:MAXN] if MAXN else todo
     WHYS = [0]; p("sme shard", SH, "symbols", len(S_), "todo", len(todo))
     def one(x):
