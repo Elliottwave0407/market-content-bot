@@ -1,0 +1,61 @@
+name: bse-balance-hist
+on:
+  schedule:
+    - cron: "20 8 * * *"
+    - cron: "20 14 * * *"
+    - cron: "20 22 * * *"
+  workflow_dispatch:
+    inputs:
+      dry:
+        default: "1"
+      check:
+        default: "0"
+      maxn:
+        default: "30"
+      budget_min:
+        default: "150"
+      workers:
+        default: "4"
+      gem_cap:
+        default: "600"
+      only:
+        default: ""
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: bse-balance-hist
+  cancel-in-progress: false
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 175
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - env:
+          DRY: ${{ github.event_name == 'schedule' && '0' || github.event.inputs.dry || '1' }}
+          CHECK: ${{ github.event.inputs.check || '0' }}
+          MAXN: ${{ github.event.inputs.maxn || '0' }}
+          BUDGET_MIN: ${{ github.event.inputs.budget_min || '150' }}
+          WORKERS: ${{ github.event.inputs.workers || '4' }}
+          GEM_CAP: ${{ github.event.inputs.gem_cap || '600' }}
+          ONLY: ${{ github.event.inputs.only }}
+          # the main result-card key is deliberately not used here
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY_VISION }}
+          GEMINI_API_KEY_RESULTS: ${{ secrets.GEMINI_API_IMAGE_SCANNED_RESULTS }}
+          GEMINI_API_KEY_OVERFLOW: ${{ secrets.GEMINI_API_KEY_CONCALL }}
+          GEMINI_API_KEY_NEWS: ${{ secrets.GEMINI_API_KEY_NEWS }}
+        run: python -u scripts/bse_balance_hist.py
+      - name: Save
+        if: always()
+        run: |
+          git config user.name market-content-bot && git config user.email bot@users.noreply.github.com
+          git add store/balance_hist_pdf 2>/dev/null || true
+          git add store/balance_hist_pdf_dry 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Older balance sheets from BSE PDFs"
+          for i in 1 2 3 4 5 6; do git pull --rebase -q origin main && git push -q origin main && break; sleep 5; done
