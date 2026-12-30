@@ -1,0 +1,17 @@
+name: probe-flows
+on:
+  workflow_dispatch:
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo true
+      - run: git sparse-checkout add requirements.txt; pip install -r requirements.txt
+      - run: python -u scripts/probe_flows.py
