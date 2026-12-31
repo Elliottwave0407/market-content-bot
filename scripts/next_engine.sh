@@ -9,6 +9,8 @@ for w in concall-extract concall-nse-ingest concall-reread ppt-ingest concall-su
   b=$(busy $w); echo "$w busy=$b"
   if [ "$b" -gt 0 ]; then echo "another engine is running or queued: not starting one now"; exit 0; fi
 done
+# start a run; GitHub sometimes answers 500 (31 Dec 2026: the old-call reader stood still for 90 minutes), so try again unless the run did start
+disp() { for i in 1 2 3 4 5; do gh "$@" && return 0; sleep $((i * 20)); [ "$(busy "$e")" != "0" ] && { echo "$e did start"; return 0; }; echo "start of $e failed, try $((i + 1))"; done; return 1; }
 left() { python3 -c "import json;d=json.load(open('$1'));print(d.get('remaining',0) if d.get('progressed',0)>0 else 0)" 2>/dev/null || echo 0; }
 order=(concall-extract concall-nse-ingest concall-reread concall-supplement ppt-ingest ar-read ar-deep past-read)
 start=0; for i in "${!order[@]}"; do [ "${order[$i]}" = "$CALLER" ] && start=$(( (i + 1) % ${#order[@]} )); done
@@ -28,14 +30,14 @@ for k in 0 1 2 3 4 5 6 7; do
   if [ "$n" -gt 0 ]; then
     sleep 15
     case "$e" in
-      concall-extract)    gh api -X POST repos/$R/actions/workflows/concall-extract.yml/dispatches -f ref=main -f 'inputs[budget_min]=60' -f 'inputs[workers]=6' ;;
-      concall-nse-ingest) gh api -X POST repos/$R/actions/workflows/concall-nse-ingest.yml/dispatches -f ref=main -f 'inputs[dry]=0' -f 'inputs[maxn]=0' -f 'inputs[budget_min]=150' -f 'inputs[workers]=6' -f 'inputs[statuses]=nse_only,bse_listed_missing,covered_but_skipped' ;;
-      concall-reread)     gh api -X POST repos/$R/actions/workflows/concall-reread.yml/dispatches -f ref=main -f 'inputs[dry]=0' -f 'inputs[maxn]=0' -f 'inputs[budget_min]=150' -f 'inputs[workers]=6' -f 'inputs[schema_v]=3' ;;
-      concall-supplement) gh api -X POST repos/$R/actions/workflows/concall-supplement.yml/dispatches -f ref=main -f 'inputs[n]=400' -f 'inputs[budget_min]=100' -f 'inputs[workers]=6' -f 'inputs[auto]=1' ;;
-      ar-read)            gh api -X POST repos/$R/actions/workflows/ar-read.yml/dispatches -f ref=main -f 'inputs[dry]=0' -f 'inputs[maxn]=700' -f 'inputs[budget_min]=100' ;;
-      ar-deep)            gh api -X POST repos/$R/actions/workflows/ar-deep.yml/dispatches -f ref=main -f 'inputs[dry]=0' -f "inputs[fy]=$FYA" -f 'inputs[maxn]=120' -f 'inputs[budget_min]=110' ;;
-      past-read)          gh api -X POST repos/$R/actions/workflows/past-read.yml/dispatches -f ref=main ;;
-      ppt-ingest)         gh api -X POST repos/$R/actions/workflows/ppt-ingest.yml/dispatches -f ref=main -f 'inputs[dry]=0' -f 'inputs[maxn]=0' -f 'inputs[budget_min]=100' -f 'inputs[workers]=8' ;;
+      concall-extract)    disp api -X POST repos/$R/actions/workflows/concall-extract.yml/dispatches -f ref=main -f 'inputs[budget_min]=60' -f 'inputs[workers]=6' ;;
+      concall-nse-ingest) disp api -X POST repos/$R/actions/workflows/concall-nse-ingest.yml/dispatches -f ref=main -f 'inputs[dry]=0' -f 'inputs[maxn]=0' -f 'inputs[budget_min]=150' -f 'inputs[workers]=6' -f 'inputs[statuses]=nse_only,bse_listed_missing,covered_but_skipped' ;;
+      concall-reread)     disp api -X POST repos/$R/actions/workflows/concall-reread.yml/dispatches -f ref=main -f 'inputs[dry]=0' -f 'inputs[maxn]=0' -f 'inputs[budget_min]=150' -f 'inputs[workers]=6' -f 'inputs[schema_v]=3' ;;
+      concall-supplement) disp api -X POST repos/$R/actions/workflows/concall-supplement.yml/dispatches -f ref=main -f 'inputs[n]=400' -f 'inputs[budget_min]=100' -f 'inputs[workers]=6' -f 'inputs[auto]=1' ;;
+      ar-read)            disp api -X POST repos/$R/actions/workflows/ar-read.yml/dispatches -f ref=main -f 'inputs[dry]=0' -f 'inputs[maxn]=700' -f 'inputs[budget_min]=100' ;;
+      ar-deep)            disp api -X POST repos/$R/actions/workflows/ar-deep.yml/dispatches -f ref=main -f 'inputs[dry]=0' -f "inputs[fy]=$FYA" -f 'inputs[maxn]=120' -f 'inputs[budget_min]=110' ;;
+      past-read)          disp api -X POST repos/$R/actions/workflows/past-read.yml/dispatches -f ref=main ;;
+      ppt-ingest)         disp api -X POST repos/$R/actions/workflows/ppt-ingest.yml/dispatches -f ref=main -f 'inputs[dry]=0' -f 'inputs[maxn]=0' -f 'inputs[budget_min]=100' -f 'inputs[workers]=8' ;;
     esac && echo "started $e"
     exit 0
   fi
