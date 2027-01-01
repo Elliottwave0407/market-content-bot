@@ -5,7 +5,7 @@ os.environ.setdefault("ISINS", "INE467B01029"); os.environ.setdefault("BUDGET_MI
 src = open("scripts/ar_deep.py").read().split("with ThreadPoolExecutor(OUTER) as pool:")[0]; exec(src)
 H_ = {"Authorization": "Bearer " + NV}
 ids = sorted(m["id"] for m in requests.get("https://integrate.api.nvidia.com/v1/models", headers=H_, timeout=60).json()["data"]); print(len(ids), "models:", " ".join(x for x in ids if re.search(r"nemotron|gpt-oss|qwen3|deepseek|kimi|mistral-(large|medium|small)|llama-(3.3|4)|glm|minimax|gemma-[34]", x)))
-t = text_of(fetch(recs["INE467B01029"])[0]); cs, tot = chunks(t); print("parts", len(cs)); use = [cs[9], cs[18]]
+t = text_of(fetch(recs["INE467B01029"])[0]); cs, tot = chunks(t); print("parts", len(cs)); use = [cs[9], cs[18], cs[3], cs[14], cs[22], cs[25]]
 def call(m, x, extra):
     a = time.time()
     try: r = requests.post("https://integrate.api.nvidia.com/v1/chat/completions", headers=H_, timeout=240, json={"model": m, "messages": [{"role": "user", "content": PROMPT + "\n\nPART:\n" + x}], "max_tokens": 3500, "temperature": 0, **extra})
@@ -18,6 +18,6 @@ def call(m, x, extra):
     return m, "ok", time.time() - a, j["usage"]["completion_tokens"], len(n), good
 W = [m for m in (os.environ.get("TRY") or "").split(",") if m] or [MODEL] + [m for m in ("nvidia/nemotron-3-super-120b-a12b", "openai/gpt-oss-120b", "qwen/qwen3-next-80b-a3b-instruct", "deepseek-ai/deepseek-v3.2", "deepseek-ai/deepseek-v3.1", "mistralai/mistral-large-3-675b-instruct-2512", "mistralai/mistral-medium-3-instruct", "meta/llama-4-maverick-17b-128e-instruct", "meta/llama-3.3-70b-instruct", "moonshotai/kimi-k2-instruct", "qwen/qwen3-coder-480b-a35b-instruct", "z-ai/glm-5", "minimaxai/minimax-m2") if m in ids]
 for m in W:
-    ex = {"chat_template_kwargs": {"enable_thinking": False}} if "nemotron" in m or "qwen3" in m or "glm" in m else ({"reasoning_effort": "low"} if "gpt-oss" in m else {})
-    with ThreadPoolExecutor(2) as p:
+    ex = {"chat_template_kwargs": {"enable_thinking": False}} if "nemotron" in m or "qwen3" in m or "glm" in m or "minimax" in m else ({"reasoning_effort": "low"} if "gpt-oss" in m else {})
+    with ThreadPoolExecutor(6) as p:
         for q in p.map(lambda x: call(m, x, ex), use): print("%-50s %-60s %5.0fs tokens %5d numbers %3d in text %3d" % q, flush=True)
