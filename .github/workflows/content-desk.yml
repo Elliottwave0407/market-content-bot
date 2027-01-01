@@ -37,12 +37,15 @@ jobs:
             topic|said|radar|breadth|calendar) python -u scripts/content_desk.py make "$MODE" ;;
             *) echo "unknown mode"; exit 1 ;;
           esac
-      - uses: actions/upload-artifact@v4
+      - name: Keep the picture on the preview-desk branch
         if: always()
-        with:
-          name: draft
-          path: out/draft_*.png
-          if-no-files-found: ignore
+        run: |
+          ls out/draft_*.png >/dev/null 2>&1 || exit 0
+          mkdir /tmp/pv && cp out/draft_*.png /tmp/pv/ && cd /tmp/pv
+          git init -q && git checkout -q -b "preview-desk-${{ github.event.inputs.mode || 'auto' }}"
+          git config user.name market-content-bot && git config user.email bot@users.noreply.github.com
+          git add . && git commit -q -m "draft picture"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD
       - name: Save state
         if: always()
         run: |
