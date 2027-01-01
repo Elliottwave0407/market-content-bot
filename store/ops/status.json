@@ -1,0 +1,304 @@
+{
+ "at": "2027-01-01T11:52",
+ "counts": {
+  "ok": 37,
+  "paused": 1
+ },
+ "started": [
+  "global-prices",
+  "watchdog",
+  "news-hist",
+  "ann-watch",
+  "esm-snapshot"
+ ],
+ "errors": [],
+ "robots": {
+  "results-poll": {
+   "name": "Live results reader",
+   "dept": "Publishing",
+   "state": "ok",
+   "last_ok": null
+  },
+  "global-prices@06:10": {
+   "name": "World markets, crude, metals",
+   "dept": "Data",
+   "state": "ok",
+   "last_ok": "2026-12-31T12:49",
+   "slot": "2027-01-01T08:00",
+   "started": "2027-01-01T11:52",
+   "fresh": "2026-12-31T12:51"
+  },
+  "price-history-nightly@18:15": {
+   "name": "Daily prices, all companies",
+   "dept": "Data",
+   "state": "ok",
+   "last_ok": "2027-01-01T07:30",
+   "slot": "2026-12-31T18:15"
+  },
+  "price-history-nightly@03:00": {
+   "name": "Daily prices, final",
+   "dept": "Data",
+   "state": "ok",
+   "last_ok": "2027-01-01T07:30",
+   "slot": "2027-01-01T03:00"
+  },
+  "ann-all@23:00": {
+   "name": "All exchange filings",
+   "dept": "Data",
+   "state": "ok",
+   "last_ok": "2027-01-01T04:16",
+   "slot": "2026-12-31T23:00",
+   "fresh": "2027-01-01T04:26"
+  },
+  "flows-collect@22:40": {
+   "name": "Bulk, block, pledge and shareholding",
+   "dept": "Data",
+   "state": "ok",
+   "last_ok": "2027-01-01T04:07",
+   "slot": "2026-12-31T22:40",
+   "fresh": "2027-01-01T08:38"
+  },
+  "pit-new@23:10": {
+   "name": "Insider trades",
+   "dept": "Data",
+   "state": "ok",
+   "last_ok": "2027-01-01T08:16",
+   "slot": "2026-12-31T23:10",
+   "fresh": "2027-01-01T08:38"
+  },
+  "results-refresh@04:13": {
+   "name": "Quarterly results from filings",
+   "dept": "Data",
+   "state": "ok",
+   "last_ok": "2027-01-01T08:40",
+   "slot": "2027-01-01T04:13",
+   "fresh": "2027-01-01T09:36"
+  },
+  "data-integrity@04:07": {
+   "name": "Stops if any data shrinks or goes stale",
+   "dept": "Checking",
+   "state": "ok",
+   "last_ok": "2027-01-01T08:31",
+   "slot": "2027-01-01T04:07",
+   "fresh": "2027-01-01T08:32"
+  },
+  "site-publish@21:10": {
+   "name": "Publishes the company pages",
+   "dept": "Publishing",
+   "state": "ok",
+   "last_ok": "2027-01-01T07:38",
+   "slot": "2026-12-31T21:10"
+  },
+  "watchdog": {
+   "name": "Starts the next reading engine",
+   "dept": "Operations",
+   "state": "ok",
+   "last_ok": "2027-01-01T05:59",
+   "started": "2027-01-01T11:52"
+  },
+  "news-hist@05:50": {
+   "name": "Price-moving filings",
+   "dept": "Data",
+   "state": "ok",
+   "last_ok": "2027-01-01T02:54",
+   "slot": "2027-01-01T05:50",
+   "started": "2027-01-01T11:52",
+   "fresh": "2027-01-01T02:59"
+  },
+  "ann-watch@06:40": {
+   "name": "Filings of the 49 watchlist companies",
+   "dept": "Data",
+   "state": "ok",
+   "last_ok": "2026-12-31T13:24",
+   "slot": "2027-01-01T06:40",
+   "started": "2027-01-01T11:52",
+   "fresh": "2026-12-31T13:55"
+  },
+  "fii-hist@21:20": {
+   "name": "Institution flows",
+   "dept": "Data",
+   "state": "ok",
+   "last_ok": "2027-01-01T03:04",
+   "slot": "2026-12-31T21:20",
+   "fresh": "2027-01-01T03:05"
+  },
+  "mcap-snapshot@19:43": {
+   "name": "Market value of every company",
+   "dept": "Data",
+   "state": "ok",
+   "last_ok": "2027-01-01T02:23",
+   "slot": "2026-12-31T19:43",
+   "fresh": "2027-01-01T02:26"
+  },
+  "prices-store@19:10": {
+   "name": "Price store for result reactions",
+   "dept": "Data",
+   "state": "ok",
+   "last_ok": "2027-01-01T02:10",
+   "slot": "2026-12-31T19:10",
+   "fresh": "2027-01-01T02:12"
+  },
+  "index-store@19:25": {
+   "name": "Index levels",
+   "dept": "Data",
+   "state": "ok",
+   "last_ok": "2027-01-01T02:14",
+   "slot": "2026-12-31T19:25",
+   "fresh": "2027-01-01T02:16"
+  },
+  "sector-index@20:30": {
+   "name": "Sector strength",
+   "dept": "Data",
+   "state": "ok",
+   "last_ok": "2027-01-01T02:35",
+   "slot": "2026-12-31T20:30",
+   "fresh": "2026-12-31T01:58"
+  },
+  "esm-snapshot": {
+   "name": "Exchange watch lists",
+   "dept": "Data",
+   "state": "ok",
+   "last_ok": "2027-01-01T06:06",
+   "started": "2027-01-01T11:52",
+   "fresh": "2027-01-01T06:07"
+  },
+  "esm-history@20:10": {
+   "name": "Watch list history",
+   "dept": "Data",
+   "state": "ok",
+   "last_ok": "2027-01-01T02:30",
+   "slot": "2026-12-31T20:10"
+  },
+  "symbols-refresh@02:13": {
+   "name": "List of traded companies",
+   "dept": "Data",
+   "state": "ok",
+   "last_ok": "2027-01-01T07:06",
+   "slot": "2027-01-01T02:13"
+  },
+  "bse-results-hist@01:47": {
+   "name": "BSE results history",
+   "dept": "Data",
+   "state": "ok",
+   "last_ok": "2027-01-01T06:55",
+   "slot": "2027-01-01T01:47"
+  },
+  "bse-result-events@01:20": {
+   "name": "Time of every result",
+   "dept": "Data",
+   "state": "ok",
+   "last_ok": "2027-01-01T06:27",
+   "slot": "2027-01-01T01:20"
+  },
+  "bse-pdf-results@15:10": {
+   "name": "Results that exist only as PDF",
+   "dept": "Data",
+   "state": "ok",
+   "last_ok": "2026-12-31T22:58",
+   "slot": "2026-12-31T15:10"
+  },
+  "bse-pdf-balance@16:20": {
+   "name": "Balance sheets that exist only as PDF",
+   "dept": "Data",
+   "state": "ok",
+   "last_ok": "2026-12-31T23:46",
+   "slot": "2026-12-31T16:20"
+  },
+  "bse-balance-hist@03:50": {
+   "name": "Older balance sheets since 2023",
+   "dept": "Data",
+   "state": "ok",
+   "last_ok": "2027-01-01T08:22",
+   "slot": "2027-01-01T03:50",
+   "fresh": "2027-01-01T08:55"
+  },
+  "ar-daily@23:13": {
+   "name": "New annual reports",
+   "dept": "Reading",
+   "state": "ok",
+   "last_ok": "2027-01-01T04:20",
+   "slot": "2026-12-31T23:13"
+  },
+  "concall-daily@00:07": {
+   "name": "New call transcripts",
+   "dept": "Reading",
+   "state": "ok",
+   "last_ok": "2027-01-01T05:18",
+   "slot": "2027-01-01T00:07",
+   "fresh": "2026-12-30T05:22"
+  },
+  "concall-coverage@08:50": {
+   "name": "Calls still missing",
+   "dept": "Reading",
+   "state": "ok",
+   "last_ok": "2026-12-31T16:47",
+   "slot": "2027-01-01T08:50",
+   "why": "next round"
+  },
+  "concall-audit@01:20": {
+   "name": "Checks call facts against the source",
+   "dept": "Checking",
+   "state": "ok",
+   "last_ok": "2027-01-01T08:49",
+   "slot": "2027-01-01T07:20"
+  },
+  "ppt-daily@22:10": {
+   "name": "New investor presentations",
+   "dept": "Reading",
+   "state": "ok",
+   "last_ok": "2027-01-01T03:36",
+   "slot": "2026-12-31T22:10"
+  },
+  "ppt-audit@02:50": {
+   "name": "Checks presentation facts",
+   "dept": "Checking",
+   "state": "ok",
+   "last_ok": "2027-01-01T02:55",
+   "slot": "2027-01-01T08:50",
+   "why": "next round"
+  },
+  "universe-coverage@05:23": {
+   "name": "Coverage of every listed company",
+   "dept": "Checking",
+   "state": "ok",
+   "last_ok": "2027-01-01T09:36",
+   "slot": "2027-01-01T05:23"
+  },
+  "ledger-v2@22:10": {
+   "name": "Gaps per company with reasons",
+   "dept": "Checking",
+   "state": "ok",
+   "last_ok": "2027-01-01T03:40",
+   "slot": "2026-12-31T22:10",
+   "fresh": "2027-01-01T03:42"
+  },
+  "number-audit@22:20": {
+   "name": "Page numbers against filings",
+   "dept": "Checking",
+   "state": "ok",
+   "last_ok": "2027-01-01T03:39",
+   "slot": "2026-12-31T22:20",
+   "fresh": "2027-01-01T03:42"
+  },
+  "coverage-audit": {
+   "name": "Results filed but not shown",
+   "dept": "Checking",
+   "state": "ok",
+   "last_ok": "2027-01-01T06:16",
+   "why": "next round"
+  },
+  "sector-map@03:17": {
+   "name": "Sector of every company",
+   "dept": "Data",
+   "state": "ok",
+   "last_ok": "2026-12-27T06:28",
+   "slot": "2026-12-26T03:17"
+  },
+  "recap-daily": {
+   "name": "Evening filings recap (Telegram)",
+   "dept": "Publishing",
+   "state": "paused",
+   "last_ok": "2027-01-01T02:07"
+  }
+ }
+}
