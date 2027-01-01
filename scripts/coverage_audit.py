@@ -78,7 +78,7 @@ for x in rows:
     if has: ok.append(sym)
     elif code and (code, wq) in stubs: stub.append((sym, code, stubs[(code, wq)]))
     else:
-        board = "SME" if "emerge" in (x.get("smIndustry") or "").lower() or x.get("sm_isin", "")[:0] == "x" else "?"
+        board = "SME" if "emerge" in (x.get("smIndustry") or "").lower() else "?"
         why = ("nse_done_no_card" if str(x.get("seq_id")) in done_ids else "never_processed_by_nse_route") + ("|bank_or_ins" if nr._fin_sym(sym) else "") + ("|sme_index" if (x.get("smIndustry") is not None and not code) else "")
         miss.append((sym, code, x.get("an_dt"), why, (x.get("attchmntText") or "")[:90].replace("\n", " ")))
 print(f"UNIVERSE {len(seen)} companies | with a numbers card {len(ok)} | stub card only {len(stub)} | NO CARD {len(miss)}", flush=True)
