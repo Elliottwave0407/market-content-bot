@@ -1,0 +1,22 @@
+name: nv-speed-probe
+on:
+  workflow_dispatch:
+    inputs:
+      try:
+        default: ""
+permissions:
+  contents: read
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt && sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils >/dev/null
+      - env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          TRY: ${{ github.event.inputs.try }}
+        run: python -u scripts/nv_speed_probe.py

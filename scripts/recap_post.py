@@ -23,12 +23,12 @@ KW_POS = re.compile(r"upgrade|positive|approv|award|received order|secure|win|ac
 KW_NEG = re.compile(r"downgrad|default|fraud|insolv|cirp|penalt|regulatory action|resign|cessation|delist|negative|suspend|rejected", re.I)
 
 def fetch_day(day):
-    for k in range(3):
+    for k in range(7):      # 1 Jan 2027: BSE timed out four times within a minute at 19:04 and the card was lost; now it waits up to about 20 minutes
         try:
             return _fetch_day(day)
         except Exception as e:
             p('bse fetch retry', k + 1, repr(e)[:60])
-            time.sleep(10)
+            time.sleep(30 * (k + 1) * (1 + k // 3))
     return _fetch_day(day)
 
 def _fetch_day(day):
@@ -312,3 +312,4 @@ if __name__ == "__main__":
         import traceback
         p("ERROR", traceback.format_exc()[-900:])
         publish()
+        sys.exit(1)      # a lost card must look lost: the clock then starts it once more
