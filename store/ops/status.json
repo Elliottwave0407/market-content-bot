@@ -1,12 +1,12 @@
 {
- "at": "2027-01-01T15:14",
+ "at": "2027-01-01T15:34",
  "counts": {
-  "ok": 38,
+  "ok": 40,
   "stale": 1,
   "paused": 1
  },
  "started": [
-  "bse-pdf-results"
+  "watchdog"
  ],
  "errors": [],
  "robots": {
@@ -89,7 +89,8 @@
    "name": "Starts the next reading engine",
    "dept": "Operations",
    "state": "ok",
-   "last_ok": "2027-01-01T14:54"
+   "last_ok": "2027-01-01T14:54",
+   "started": "2027-01-01T15:34"
   },
   "news-hist@05:50": {
    "name": "Price-moving filings",
@@ -186,9 +187,8 @@
    "name": "Results that exist only as PDF",
    "dept": "Data",
    "state": "ok",
-   "last_ok": "2026-12-31T22:58",
-   "slot": "2027-01-01T15:10",
-   "started": "2027-01-01T15:14"
+   "last_ok": "2027-01-01T15:14",
+   "slot": "2027-01-01T15:10"
   },
   "bse-pdf-balance@16:20": {
    "name": "Balance sheets that exist only as PDF",
@@ -306,6 +306,21 @@
    "last_ok": "2027-01-01T13:40",
    "slot": "2027-01-01T08:40",
    "fresh": "2027-01-01T13:42"
+  },
+  "sme-halves@01:10": {
+   "name": "Half-year results of SME companies (BSE)",
+   "dept": "Reading",
+   "state": "ok",
+   "last_ok": "2027-01-01T15:19",
+   "slot": "2027-01-01T13:50",
+   "fresh": "2027-01-01T15:25"
+  },
+  "sme-halves@04:10": {
+   "name": "Half-year results of SME companies (NSE)",
+   "dept": "Reading",
+   "state": "ok",
+   "last_ok": "2027-01-01T15:19",
+   "slot": "2027-01-01T10:10"
   }
  }
 }
