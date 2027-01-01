@@ -1,12 +1,14 @@
 {
- "at": "2027-01-01T21:44",
+ "at": "2027-01-01T22:14",
  "counts": {
   "ok": 41,
   "stale": 1,
   "paused": 1
  },
  "started": [
-  "prices-store"
+  "watchdog",
+  "ppt-daily",
+  "ledger-v2"
  ],
  "errors": [],
  "robots": {
@@ -89,7 +91,8 @@
    "name": "Starts the next reading engine",
    "dept": "Operations",
    "state": "ok",
-   "last_ok": "2027-01-01T21:35"
+   "last_ok": "2027-01-01T21:35",
+   "started": "2027-01-01T22:14"
   },
   "news-hist@05:50": {
    "name": "Price-moving filings",
@@ -113,7 +116,7 @@
    "state": "ok",
    "last_ok": "2027-01-01T21:24",
    "slot": "2027-01-01T21:20",
-   "fresh": "2027-01-01T18:01"
+   "fresh": "2027-01-01T21:25"
   },
   "mcap-snapshot@19:43": {
    "name": "Market value of every company",
@@ -127,9 +130,8 @@
    "name": "Price store for result reactions",
    "dept": "Data",
    "state": "ok",
-   "last_ok": "2027-01-01T19:14",
+   "last_ok": "2027-01-01T21:44",
    "slot": "2027-01-01T21:40",
-   "started": "2027-01-01T21:44",
    "fresh": "2027-01-01T19:15"
   },
   "index-store@19:25": {
@@ -239,7 +241,8 @@
    "dept": "Reading",
    "state": "ok",
    "last_ok": "2027-01-01T03:36",
-   "slot": "2026-12-31T22:10"
+   "slot": "2027-01-01T22:10",
+   "started": "2027-01-01T22:14"
   },
   "ppt-audit@02:50": {
    "name": "Checks presentation facts",
@@ -260,7 +263,8 @@
    "dept": "Checking",
    "state": "ok",
    "last_ok": "2027-01-01T03:40",
-   "slot": "2026-12-31T22:10",
+   "slot": "2027-01-01T22:10",
+   "started": "2027-01-01T22:14",
    "fresh": "2027-01-01T03:42"
   },
   "number-audit@22:20": {
