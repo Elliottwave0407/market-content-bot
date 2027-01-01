@@ -781,6 +781,93 @@
    },
    "proof": "store/esm/bse_latest.json",
    "proof_h": 100
+  },
+  {
+   "wf": "sme-halves",
+   "name": "Half-year results of SME companies (BSE)",
+   "dept": "Reading",
+   "at": [
+    "01:10",
+    "07:10",
+    "13:50"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "inputs": {
+    "src": "bse",
+    "budget_min": "150",
+    "gem_cap": "60"
+   },
+   "pause": [
+    [
+     "01-20",
+     "02-20"
+    ],
+    [
+     "04-20",
+     "05-31"
+    ],
+    [
+     "07-20",
+     "08-20"
+    ],
+    [
+     "10-20",
+     "11-20"
+    ]
+   ],
+   "proof": "store/results_sme",
+   "proof_h": 40,
+   "note": "Priority of Mayank, 1 Jan 2027: full before 19 January"
+  },
+  {
+   "wf": "sme-halves",
+   "name": "Half-year results of SME companies (NSE)",
+   "dept": "Reading",
+   "at": [
+    "04:10",
+    "10:10",
+    "16:50"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "inputs": {
+    "src": "nse",
+    "budget_min": "150",
+    "gem_cap": "60"
+   },
+   "pause": [
+    [
+     "01-20",
+     "02-20"
+    ],
+    [
+     "04-20",
+     "05-31"
+    ],
+    [
+     "07-20",
+     "08-20"
+    ],
+    [
+     "10-20",
+     "11-20"
+    ]
+   ]
   }
  ]
 }
