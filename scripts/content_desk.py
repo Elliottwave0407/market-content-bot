@@ -146,9 +146,10 @@ def calendar():
             try: d = dt.datetime.strptime(d.strip()[:19], f).date(); break
             except Exception: pass
         if not isinstance(d, dt.date) or not a <= d <= b: continue
-        m = (mc.get(c) or (None, {}))[1]; by[d][c] = (m.get("m") or 0, r.get("short_name") or m.get("n") or r.get("Long_Name") or c, r.get("Long_Name") or "")
+        m = (mc.get(c) or (None, {}))[1]; by[d][c] = (m.get("m") or 0, re.sub(r"\s+(Ltd\.?|Limited)\.?$", "", (r.get("Long_Name") or r.get("short_name") or c).strip(), flags=re.I))
     n = sum(len(v) for v in by.values())
-    if n < 5: print("calendar: only", n, "results due"); return None
+    big = sum(z[0] >= 1000 for v in by.values() for z in v.values())
+    if n < 8 or big < 4: print("calendar:", n, "results due,", big, "from companies above Rs 1,000 crore: not worth a card"); return None
     D = sorted(by); rows = sum(min(len(by[d]), 8) for d in D); W = 10.8; H = 2.5 + sum(0.75 + 0.42 * ((min(len(by[d]), 8) + 1) // 2) + 0.25 for d in D) + 1.6
     fig = T.new_fig(W, H); fx = lambda i: i / W; fy = lambda i: 1 - i / H
     CM._hdr(fig, W, H, "Results due this week", f"{a:%d %b} to {b:%d %b %Y}  |  {n} companies"); y = 2.45
@@ -187,6 +188,17 @@ def breadth():
     tw = f"{pc(A, 'above_200')} of {A['n']:,} Indian stocks are above their 200-day average ({d:%d %b}).\nLarge and mid: {pc(S['Large & Mid'], 'above_200')}\nSmall and micro: {pc(S['Small & Micro'], 'above_200')}\nSME: {pc(S['SME'], 'above_200')}\n\nThe index shows 50 companies. This shows the rest."
     return dict(format="breadth", subject=b["date"], png=png, caption=cap, tweet=tw, fails=fails, data=b)
 
+def font():
+    """Inter if the machine has it, so every card of the desk looks the same"""
+    try:
+        import matplotlib
+        from matplotlib import font_manager as fm
+        have = {f.name for f in fm.fontManager.ttflist}
+        if "Inter" not in have:
+            for x in glob.glob("/usr/share/fonts/**/Inter-*.?tf", recursive=True): fm.fontManager.addfont(x)
+        matplotlib.rcParams["font.family"] = ["Inter", "DejaVu Sans"] if "Inter" in {f.name for f in fm.fontManager.ttflist} else ["DejaVu Sans"]
+    except Exception as e: print("font", str(e)[:80])
+font()
 F = dict(topic=topic, said=said, calendar=calendar, radar=radar, breadth=breadth)
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else "auto"; order = [sys.argv[2]] if mode == "make" else WEEK[dt.date.fromisoformat(DAY).weekday()] + ["said", "topic"]

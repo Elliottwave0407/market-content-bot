@@ -31,6 +31,7 @@ jobs:
           key: content-desk-prices-${{ github.run_id }}
           restore-keys: content-desk-prices-
       - run: pip install -r requirements.txt pandas numpy
+      - run: sudo apt-get install -y -qq fonts-inter || (sudo apt-get update -qq && sudo apt-get install -y -qq fonts-inter) || true
       - env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           MARKET_CHAT_ID: ${{ secrets.TELEGRAM_NEWS_CHAT_ID }}
