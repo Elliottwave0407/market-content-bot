@@ -179,9 +179,11 @@ def radar():
     return dict(format="radar", subject=last, png=png, caption=cap, tweet=tw, fails=fails, data={"nse": n[:5], "bse": n[5:], "list_date": last})
 def breadth():
     import prices2, cards_market as cm
-    prices2.ensure(days_back=430, log=print); b = prices2.breadth_segments(prices2.load(), prices2.mcaps()); A, S = b["all"], b["seg"]; png = f"{OUT}/draft_breadth.png"; cm.render_mood4(b, png)
+    prices2.ensure(days_back=430, log=print); b = prices2.breadth_segments(prices2.load(), {k: v["m"] for k, v in J("store/mcap/mcap.json").items() if v.get("m")});      # our stored list: the live one sometimes comes back half empty
+    A, S = b["all"], b["seg"]; png = f"{OUT}/draft_breadth.png"; cm.render_mood4(b, png)
     fails = [] if (dt.date.fromisoformat(DAY) - dt.date.fromisoformat(b["date"])).days <= 4 else ["prices are old: " + b["date"]]
-    if A["n"] < 3500: fails.append(f"only {A['n']} stocks")
+    for k, n, need in [("all", A["n"], 3500), ("Large & Mid", S["Large & Mid"]["n"], 400), ("Small & Micro", S["Small & Micro"]["n"], 2000), ("SME", S["SME"]["n"], 500)]:
+        if n < need: fails.append(f"{k}: only {n} stocks, {need} needed")
     d = dt.date.fromisoformat(b["date"]); pc = lambda s, k: f"{s[k]:.0f}%"
     cap = (f"Market breadth, {d:%d %b %Y} ({A['n']:,} stocks)\n{pc(A, 'above_200')} of stocks are above their 200-day average, {pc(A, 'above_50')} above the 50-day.\n"
            + "\n".join(f"{k}: {pc(S[k], 'above_200')} above 200-day, {pc(S[k], 'above_50')} above 50-day" for k in ("Large & Mid", "Small & Micro", "SME")) + "\n\nThe index tells you about 50 companies. This tells you about the rest.")
