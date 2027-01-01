@@ -17,8 +17,13 @@ on:
       fetch_only:
         description: "1 = only test the download, no AI"
         default: "0"
+      model:
+        description: "empty = the usual big model; super = nvidia/nemotron-3.5-super-vl-120b-a12b, a second free lane with its own limit"
+        default: ""
+      outer:
+        default: "3"
 concurrency:
-  group: ar-deep${{ github.event.inputs.fetch_only == '1' && '-test' || '' }}
+  group: ar-deep${{ github.event.inputs.fetch_only == '1' && '-test' || '' }}${{ github.event.inputs.model }}
   cancel-in-progress: false
 permissions:
   contents: write
@@ -41,6 +46,8 @@ jobs:
           MAXN: ${{ github.event.inputs.maxn || '5' }}
           BUDGET_MIN: ${{ github.event.inputs.budget_min || '60' }}
           WORKERS: "6"
+          OUTER: ${{ github.event.inputs.outer || '3' }}
+          MODEL: ${{ github.event.inputs.model == 'super' && 'nvidia/nemotron-3.5-super-vl-120b-a12b' || 'nvidia/nemotron-3-ultra-550b-a55b' }}
           FETCH_ONLY: ${{ github.event.inputs.fetch_only || '0' }}
         run: python scripts/ar_deep.py
       - name: Save
@@ -57,4 +64,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           [ "${{ github.event.inputs.dry || '1' }}" = "1" ] && { echo "dry run: no chaining"; exit 0; }
+          [ -n "${{ github.event.inputs.model }}" ] && { echo "second lane: started by the clock, no chaining"; exit 0; }
           bash scripts/next_engine.sh ar-deep

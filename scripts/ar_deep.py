@@ -86,16 +86,18 @@ def chunks(t):
             k = t.rfind("\n", i + CHUNK - 3000, j); j = k if k > i else j
         out.append(t[i:j]); i = j
     return out, len(t)
+_st = {}
 def ask(text):
     for a in range(5):
         try:
             r = requests.post("https://integrate.api.nvidia.com/v1/chat/completions", headers={"Authorization": "Bearer " + NV}, timeout=300,
                 json={"model": MODEL, "messages": [{"role": "user", "content": PROMPT + "\n\nPART:\n" + text}], "max_tokens": 3500, "temperature": 0, "chat_template_kwargs": {"enable_thinking": False}})
+            _st[r.status_code] = _st.get(r.status_code, 0) + 1
             if r.status_code in (429, 502, 503, 504): time.sleep(15 * (a + 1)); continue
             if r.status_code != 200: return None
             s = re.sub(r"<think>.*?</think>", "", r.json()["choices"][0]["message"].get("content") or "", flags=re.S)
             m = re.search(r"\{.*\}", s, re.S); return json.loads(m.group(0)) if m else None
-        except Exception: time.sleep(8)
+        except Exception as e: _st[type(e).__name__] = _st.get(type(e).__name__, 0) + 1; time.sleep(8)
     return None
 def merge(acc, new):
     for k, v in (new or {}).items():
@@ -190,7 +192,7 @@ def one(isin):
                     print(isin, "re-read no better (%d/%d), kept old" % (ok, len(cs))); return
             except Exception: pass
         json.dump({"isin": isin, "name": r["name"], "fy": FY, "src": r["url"], "model": MODEL, "chars": total, "chunks": len(cs), "chunks_ok": ok, **({"ocr": True} if isocr else {}), "reread": (int(_old_re) + 1 if os.path.exists(fn) else 0), "facts": acc}, open(fn, "w"), indent=1)
-        print(isin, r["name"][:26], "chars", total, "chunks %d/%d" % (ok, len(cs)), "%ds" % (time.time() - t0), flush=True)
+        print(isin, r["name"][:26], "chars", total, "chunks %d/%d" % (ok, len(cs)), "%ds" % (time.time() - t0), "answers", _st, flush=True)
     except Exception as e: print(isin, "error", str(e)[:80])
 with ThreadPoolExecutor(OUTER) as pool:
     list(pool.map(one, todo))
