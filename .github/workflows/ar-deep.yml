@@ -30,7 +30,7 @@ on:
         description: "1 = read the listed ISINs again (tests)"
         default: "0"
 concurrency:
-  group: ar-deep${{ github.event.inputs.fetch_only == '1' && '-test' || '' }}${{ github.event.inputs.model }}
+  group: ar-deep${{ (github.event.inputs.fetch_only == '1' || github.event.inputs.dry == '1') && '-test' || '' }}${{ github.event.inputs.model }}
   cancel-in-progress: false
 permissions:
   contents: write

@@ -132,19 +132,13 @@ def get_pdf(att):
     return b""
 def trim(content):
     """(pages with a balance sheet, whether anything was cut, False when a full text layer shows there is no balance sheet)."""
+    import subprocess
     try:
-        import fitz
-        d = fitz.open(stream=content, filetype="pdf"); T = [d[i].get_text().lower() for i in range(d.page_count)]
-        scanned = [i for i, t in enumerate(T) if len(t.strip()) < 80]
-        hit = [i for i, t in enumerate(T) if "total assets" in t or ("equity and liabilit" in t and "asset" in t) or "assets and liabilities" in t and sum(c.isdigit() for c in t) > 200]
-        if not hit: return content, False, bool(scanned)
-        if scanned and len(scanned) > 1 or d.page_count <= 4: return content, False, True
-        keep = sorted({j for i in hit[:6] for j in (i, i + 1) if j < d.page_count})
-        if len(keep) >= d.page_count: return content, False, True
-        o = fitz.open()
-        for i in keep: o.insert_pdf(d, from_page=i, to_page=i)
-        return o.tobytes(), True, True
-    except Exception: return content, False, True
+        r = subprocess.run([sys.executable, "-W", "ignore", os.path.join(os.path.dirname(os.path.abspath(__file__)), "pdf_trim.py")], input=content, capture_output=True, timeout=180)
+        if r.returncode: bad[0] += 1; return content, False, True      # the PDF library failed or crashed on this file: send the whole paper to the reader
+        h, _, rest = r.stdout.partition(b"\n"); cut, has = json.loads(h); return (rest if cut else content), cut, has
+    except Exception: bad[0] += 1; return content, False, True
+bad = [0]
 def num(v):
     v = gr._num(v); return v if isinstance(v, (int, float)) and not isinstance(v, bool) else None
 def read(content):

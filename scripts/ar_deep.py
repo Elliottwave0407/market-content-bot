@@ -86,18 +86,54 @@ def chunks(t):
             k = t.rfind("\n", i + CHUNK - 3000, j); j = k if k > i else j
         out.append(t[i:j]); i = j
     return out, len(t)
-_st = {}
-def ask(text):
-    for a in range(5):
+_st = {}; MAXTOK = int(os.environ.get("MAXTOK", "6000")); HARD = time.time() + BUDGET + 1800      # no new question after this moment: the job has a limit of 150 minutes and a report cut short is not saved
+def _n(k): _st[k] = _st.get(k, 0) + 1
+def mend(s):
+    """An answer that stops in the middle: keep everything up to the last complete item and close the brackets."""
+    st = []; q = esc = False; cut = None
+    for i, c in enumerate(s):
+        if q:
+            if esc: esc = False
+            elif c == "\\": esc = True
+            elif c == '"': q = False
+            continue
+        if c == '"': q = True
+        elif c in "{[": st.append("}" if c == "{" else "]")
+        elif c in "}]":
+            if not st or st.pop() != c: return None
+            cut = (i + 1, "".join(reversed(st)))
+            if not st: break
+        elif c == "," and st: cut = (i, "".join(reversed(st)))
+    try: return json.loads(s[:cut[0]] + cut[1]) if cut else None
+    except Exception: return None
+def ask(text, depth=0):
+    """2 Jan 2027: a quarter of the answers were cut off at the length limit, and the same question was then sent five more times with the same result. Now: a cut answer means the part is split in two; a badly written answer is mended or asked once more."""
+    bad_json = 0
+    for a in range(6):
+        if time.time() > HARD: return None
         try:
             r = requests.post("https://integrate.api.nvidia.com/v1/chat/completions", headers={"Authorization": "Bearer " + NV}, timeout=300,
-                json={"model": MODEL, "messages": [{"role": "user", "content": PROMPT + "\n\nPART:\n" + text}], "max_tokens": 3500, "temperature": 0, "chat_template_kwargs": {"enable_thinking": False}})
-            _st[r.status_code] = _st.get(r.status_code, 0) + 1
+                json={"model": MODEL, "messages": [{"role": "user", "content": PROMPT + "\n\nPART:\n" + text}], "max_tokens": MAXTOK, "temperature": 0 if not bad_json else .3, "chat_template_kwargs": {"enable_thinking": False}})
+            _n(r.status_code)
             if r.status_code in (429, 502, 503, 504): time.sleep(15 * (a + 1)); continue
             if r.status_code != 200: return None
-            s = re.sub(r"<think>.*?</think>", "", r.json()["choices"][0]["message"].get("content") or "", flags=re.S)
-            m = re.search(r"\{.*\}", s, re.S); return check(json.loads(m.group(0)), text) if m else None
-        except Exception as e: _st[type(e).__name__] = _st.get(type(e).__name__, 0) + 1; time.sleep(8)
+            c0 = r.json()["choices"][0]; s = re.sub(r"<think>.*?</think>", "", c0["message"].get("content") or "", flags=re.S)
+        except Exception as e: _n(type(e).__name__); time.sleep(8); continue
+        k = s.find("{")
+        if k < 0: return None
+        long_ = c0.get("finish_reason") == "length"
+        try: m = re.search(r"\{.*\}", s, re.S); o = json.loads(m.group(0))
+        except Exception:
+            o = None; _n("cut off" if long_ else "bad json")
+            if long_ and depth < 2 and len(text) > 3000:
+                mid = text.rfind("\n", 0, len(text) // 2); mid = mid if mid > 500 else len(text) // 2; h1, h2 = ask(text[:mid], depth + 1), ask(text[mid:], depth + 1)
+                if h1 or h2:
+                    g = {}; merge(g, h1); merge(g, h2); return g
+            o = mend(s[k:])
+            if o: _n("mended")
+            elif bad_json: return None
+            else: bad_json = 1; continue
+        return check(o, text) if isinstance(o, dict) else None
     return None
 _chk = {"kept": 0, "dropped": 0}; _ex = []
 def check(o, text):
@@ -195,6 +231,7 @@ def one(isin):
                 h1, h2 = ask(tx[:mid]), ask(tx[mid:])
                 if h1 and h2:
                     mg = {}; merge(mg, h1); merge(mg, h2); res[k_i] = mg
+        if time.time() > HARD: print(isin, r.get('name', '')[:26], 'stopped by the clock, next run', flush=True); return
         for f in res:
             if f: merge(acc, f); ok += 1
         for f_ in (acc.get("business") or {},):      # tidy: case-insensitive duplicate names, cap noisy lists
