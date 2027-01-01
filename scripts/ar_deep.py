@@ -86,7 +86,7 @@ def chunks(t):
             k = t.rfind("\n", i + CHUNK - 3000, j); j = k if k > i else j
         out.append(t[i:j]); i = j
     return out, len(t)
-_st = {}; MAXTOK = int(os.environ.get("MAXTOK", "6000")); HARD = time.time() + BUDGET + 1800      # no new question after this moment: the job has a limit of 150 minutes and a report cut short is not saved
+_st = {}; MAXTOK = int(os.environ.get("MAXTOK", "4000")); _tm = {}; HARD = time.time() + BUDGET + 1800      # no new question after this moment: the job has a limit of 150 minutes and a report cut short is not saved
 def _n(k): _st[k] = _st.get(k, 0) + 1
 def mend(s):
     """An answer that stops in the middle: keep everything up to the last complete item and close the brackets."""
@@ -106,15 +106,19 @@ def mend(s):
         elif c == "," and st: cut = (i, "".join(reversed(st)))
     try: return json.loads(s[:cut[0]] + cut[1]) if cut else None
     except Exception: return None
+def loops(s):
+    """True when the end of an answer repeats itself: the model ran in circles until the length limit, so there is nothing more to get by asking again."""
+    e = re.sub(r"\d+", "0", s[-160:]); return len(s) > 1500 and re.sub(r"\d+", "0", s).count(e[:80]) >= 4
 def ask(text, depth=0):
     """2 Jan 2027: a quarter of the answers were cut off at the length limit, and the same question was then sent five more times with the same result. Now: a cut answer means the part is split in two; a badly written answer is mended or asked once more."""
     bad_json = 0
     for a in range(6):
         if time.time() > HARD: return None
+        t1 = time.time()
         try:
             r = requests.post("https://integrate.api.nvidia.com/v1/chat/completions", headers={"Authorization": "Bearer " + NV}, timeout=300,
                 json={"model": MODEL, "messages": [{"role": "user", "content": PROMPT + "\n\nPART:\n" + text}], "max_tokens": MAXTOK, "temperature": 0 if not bad_json else .3, "chat_template_kwargs": {"enable_thinking": False}})
-            _n(r.status_code)
+            _n(r.status_code); k_ = "s" + str(r.status_code); _tm[k_] = round(_tm.get(k_, 0) + time.time() - t1)
             if r.status_code in (429, 502, 503, 504): time.sleep(15 * (a + 1)); continue
             if r.status_code != 200: return None
             c0 = r.json()["choices"][0]; s = re.sub(r"<think>.*?</think>", "", c0["message"].get("content") or "", flags=re.S)
@@ -124,14 +128,14 @@ def ask(text, depth=0):
         long_ = c0.get("finish_reason") == "length"
         try: m = re.search(r"\{.*\}", s, re.S); o = json.loads(m.group(0))
         except Exception:
-            o = None; _n("cut off" if long_ else "bad json")
-            if long_ and depth < 2 and len(text) > 3000:
+            o = None; lp = loops(s); _n("ran in circles" if lp else "cut off" if long_ else "bad json")
+            if long_ and not lp and depth < 1 and len(text) > 3000:
                 mid = text.rfind("\n", 0, len(text) // 2); mid = mid if mid > 500 else len(text) // 2; h1, h2 = ask(text[:mid], depth + 1), ask(text[mid:], depth + 1)
                 if h1 or h2:
                     g = {}; merge(g, h1); merge(g, h2); return g
             o = mend(s[k:])
             if o: _n("mended")
-            elif bad_json: return None
+            elif bad_json or lp: return None
             else: bad_json = 1; continue
         return check(o, text) if isinstance(o, dict) else None
     return None
@@ -260,4 +264,4 @@ def one(isin):
 with ThreadPoolExecutor(OUTER) as pool:
     list(pool.map(one, todo))
 print("numbers not found in the text (removed):", _ex[:40])
-print("done", n)
+print("answers", _st, "seconds", _tm, "numbers", _chk); print("done", n)
