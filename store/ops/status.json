@@ -1,11 +1,14 @@
 {
- "at": "2027-01-01T15:54",
+ "at": "2027-01-01T16:14",
  "counts": {
   "ok": 41,
   "stale": 1,
   "paused": 1
  },
- "started": [],
+ "started": [
+  "watchdog",
+  "coverage-audit"
+ ],
  "errors": [],
  "robots": {
   "results-poll": {
@@ -80,14 +83,15 @@
    "name": "Publishes the company pages",
    "dept": "Publishing",
    "state": "ok",
-   "last_ok": "2027-01-01T13:27",
+   "last_ok": "2027-01-01T16:05",
    "slot": "2026-12-31T21:10"
   },
   "watchdog": {
    "name": "Starts the next reading engine",
    "dept": "Operations",
    "state": "ok",
-   "last_ok": "2027-01-01T15:34"
+   "last_ok": "2027-01-01T15:34",
+   "started": "2027-01-01T16:14"
   },
   "news-hist@05:50": {
    "name": "Price-moving filings",
@@ -125,9 +129,9 @@
    "name": "Price store for result reactions",
    "dept": "Data",
    "state": "ok",
-   "last_ok": "2027-01-01T13:25",
+   "last_ok": "2027-01-01T16:11",
    "slot": "2026-12-31T21:40",
-   "fresh": "2027-01-01T13:26"
+   "fresh": "2027-01-01T16:13"
   },
   "index-store@19:25": {
    "name": "Index levels",
@@ -141,9 +145,9 @@
    "name": "Sector strength",
    "dept": "Data",
    "state": "ok",
-   "last_ok": "2027-01-01T13:25",
+   "last_ok": "2027-01-01T16:11",
    "slot": "2026-12-31T20:30",
-   "fresh": "2027-01-01T13:27"
+   "fresh": "2027-01-01T16:13"
   },
   "esm-snapshot": {
    "name": "Exchange watch lists",
@@ -272,7 +276,8 @@
    "name": "Results filed but not shown",
    "dept": "Checking",
    "state": "ok",
-   "last_ok": "2027-01-01T13:12"
+   "last_ok": "2027-01-01T13:12",
+   "started": "2027-01-01T16:14"
   },
   "sector-map@03:17": {
    "name": "Sector of every company",
@@ -323,7 +328,7 @@
    "name": "Call transcripts on company websites",
    "dept": "Reading",
    "state": "ok",
-   "last_ok": "2027-01-01T15:39",
+   "last_ok": "2027-01-01T15:45",
    "slot": "2026-12-31T22:25"
   }
  }
