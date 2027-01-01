@@ -13,6 +13,12 @@ on:
         default: "rapid"
       only:
         default: ""
+      period:
+        description: "quarter end, e.g. 30-sep-2026 or 31-dec-2025"
+        default: "30-sep-2026"
+      qhint:
+        description: "BSE quarter code (131 = Sep-26, 128 = Dec-25)"
+        default: "131"
 permissions:
   contents: read
 jobs:
@@ -40,6 +46,8 @@ jobs:
           NSHARDS: "6"
           RULE_OCR_ENGINE: ${{ github.event.inputs.engine }}
           ONLY: ${{ github.event.inputs.only }}
+          PERIOD: ${{ github.event.inputs.period || '30-sep-2026' }}
+          QHINT: ${{ github.event.inputs.qhint || '131' }}
         run: python scripts/season_replay.py
       - uses: actions/upload-artifact@v4
         if: always()
