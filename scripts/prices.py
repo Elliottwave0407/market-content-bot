@@ -77,13 +77,13 @@ def load():
         df[c] = pd.to_numeric(df[c], errors="coerce")
     return df.sort_values(["sym", "date"]).reset_index(drop=True)
 
-def adjusted(df):
+def adjusted(df, min_gap=0.004):
     """Back-adjust for splits/bonuses: NSE's PREV_CLOSE is already adjusted on the ex-date, so prev/close(yesterday) gives the factor."""
     import numpy as np
     df = df.copy()
     prev_close = df.groupby("sym")["close"].shift(1)
     r = (df["prev"] / prev_close).where(prev_close.notna())
-    r = r.where((r - 1).abs() > 0.004, 1.0).fillna(1.0)
+    r = r.where((r - 1).abs() > min_gap, 1.0).fillna(1.0)
     r = r.where((r > 0.01) & (r < 100), 1.0)
     # factor applied to all rows BEFORE the event = product of r from later rows
     df["_r"] = r

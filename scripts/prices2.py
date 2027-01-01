@@ -160,7 +160,7 @@ def _stats(x):
 
 def breadth_segments(df, mc):
     import prices
-    df = prices.adjusted(df)
+    df = prices.adjusted(df, 0.10)      # 1 Jan 2027: only real splits and bonuses. Small gaps (a day without trade on that exchange) were taken for splits and pushed the share above the 200-day average 1 to 4 points too low
     last = df["date"].max()
     g = df.groupby("sym")
     df["ma20"] = g["close"].transform(lambda s: s.rolling(20, min_periods=20).mean())
