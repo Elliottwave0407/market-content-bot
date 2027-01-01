@@ -1,0 +1,21 @@
+name: mistral-ocr-probe
+on:
+  workflow_dispatch:
+    inputs:
+      atts:
+        default: ""
+permissions:
+  contents: read
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
+      - run: pip install -q requests
+      - env:
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          ATTS: ${{ github.event.inputs.atts }}
+        run: python scripts/mistral_ocr_probe.py

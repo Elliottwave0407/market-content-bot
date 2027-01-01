@@ -24,9 +24,15 @@ def links(r):
         if "AttachLive" in u: L.append(u.replace("AttachLive", "AttachHis"))
         if "nsearchives.nseindia.in" in u: L.append(u.replace("nsearchives.nseindia.in", "nsearchives.nseindia.com"))
     return list(dict.fromkeys(L))
+def pages_of(b):
+    """number of pages, 0 if the file is broken or cut off"""
+    with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
+        f.write(b); f.flush()
+        try: return int(re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", f.name], capture_output=True, text=True, timeout=90).stdout).group(1))
+        except Exception: return 0
 def fetch(rec):
     """1 Jan 2027: 1,041 FY25 and 447 FY26 reports (Reliance, HDFC Bank, TCS ...) had been given up after ONE try at the NSE link with BSE headers; the BSE copy was known and never tried. Returns (pdf or None, why)"""
-    why = []
+    why = []; best = (0, None)
     for u in links(rec):
         h = {"User-Agent": UA_, "Accept": "application/pdf,application/octet-stream,*/*", "Accept-Language": "en-US,en;q=0.9", "Referer": "https://www.nseindia.com/" if "nseindia" in u else "https://www.bseindia.com/"}
         for k in range(2):
@@ -43,9 +49,14 @@ def fetch(rec):
                 try:
                     z = zipfile.ZipFile(io.BytesIO(b)); n = [x for x in z.namelist() if x.lower().endswith(".pdf")]; b = z.read(max(n, key=lambda x: z.getinfo(x).file_size)) if n else b""
                 except Exception: b = b""
-            if b[:1024].find(b"%PDF") >= 0 and len(b) >= 5000: return b, "ok"
+            if b[:1024].find(b"%PDF") >= 0 and len(b) >= 5000:
+                n = pages_of(b)
+                if n >= 25: return b, "ok"
+                why.append(f"{u.split('/')[2]} {n} pages, {len(b) / 1e6:.1f} MB")      # a cover letter or a broken file: look at the other copies
+                if n > best[0]: best = (n, b)
+                break
             why.append(f"{u.split('/')[2]} not a pdf ({len(b)} bytes)"); break
-    return None, "; ".join(why)[:200]
+    return (best[1], "only " + str(best[0]) + " pages; " + "; ".join(why)[:160]) if best[1] else (None, "; ".join(why)[:200])
 def text_of(pdf):
     with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
         f.write(pdf); f.flush()
