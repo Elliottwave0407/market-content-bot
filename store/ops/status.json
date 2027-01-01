@@ -1,12 +1,13 @@
 {
- "at": "2027-01-01T22:44",
+ "at": "2027-01-01T22:54",
  "counts": {
   "ok": 41,
   "stale": 1,
   "paused": 1
  },
  "started": [
-  "flows-collect"
+  "watchdog",
+  "call-links"
  ],
  "errors": [],
  "robots": {
@@ -50,9 +51,8 @@
    "name": "Bulk, block, pledge and shareholding",
    "dept": "Data",
    "state": "ok",
-   "last_ok": "2027-01-01T04:07",
+   "last_ok": "2027-01-01T22:44",
    "slot": "2027-01-01T22:40",
-   "started": "2027-01-01T22:44",
    "fresh": "2027-01-01T08:38"
   },
   "pit-new@23:10": {
@@ -90,7 +90,8 @@
    "name": "Starts the next reading engine",
    "dept": "Operations",
    "state": "ok",
-   "last_ok": "2027-01-01T22:14"
+   "last_ok": "2027-01-01T22:14",
+   "started": "2027-01-01T22:54"
   },
   "news-hist@05:50": {
    "name": "Price-moving filings",
@@ -201,7 +202,7 @@
    "name": "Older balance sheets since 2023",
    "dept": "Data",
    "state": "ok",
-   "last_ok": "2027-01-01T19:54",
+   "last_ok": "2027-01-01T22:18",
    "slot": "2027-01-01T19:50",
    "fresh": "2027-01-01T20:14"
   },
@@ -326,8 +327,9 @@
    "name": "Call transcripts on company websites",
    "dept": "Reading",
    "state": "ok",
-   "last_ok": "2027-01-01T18:09",
-   "slot": "2027-01-01T22:25"
+   "last_ok": "2027-01-01T21:52",
+   "slot": "2027-01-01T22:25",
+   "started": "2027-01-01T22:54"
   }
  }
 }
