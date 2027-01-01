@@ -44,10 +44,14 @@ for fn in ("results_if", "results_hist"):
         if not (80 <= cd <= 100): continue
         rank = (0 if r.get("cons") == "Consolidated" else 1, 0, -len(r.get("filed") or ""))
         put(i, lab, rank, {"q": lab, "revenue": n["rev"], "ebitda": n.get("ebitda"), "pat": n["pat"], "oi": n.get("oi"), "dep": n.get("dep"), "fin": n.get("fin"), "pbt": n.get("pbt"), "tax": n.get("tax"), "emp": n.get("emp"), "src": "nse"})
+import sme_doubt as _sd      # 1 Jan 2027: 51 half-years read from PDFs were a full-year column; they stay off the pages until their own filing is read
+_sx = _sd.exchange(R, {r["sym"]: r["isin"] for r in json.load(open(R + "coverage/ledger_v2.json"))["rows"] if r.get("sym")}); _nd = 0
 for fn, src in (("results_bse", "bse_table"), ("results_bse_pdf", "bse_pdf")):
-    for r in jl(R + fn + "/numbers.jsonl"):
+    _rows = list(jl(R + fn + "/numbers.jsonl"))
+    if src == "bse_pdf": _nd = _sd.mark([r for r in _rows if r.get("period") == "H" and r.get("q") and r.get("basis") and r.get("isin") and r.get("revenue") is not None], _sx); print("half-years left off the pages (wrong column)", _nd)
+    for r in _rows:
         i = r.get("isin")
-        if not i or r.get("revenue") is None: continue
+        if not i or r.get("revenue") is None or "doubt" in r: continue
         cr = lambda v: None if v is None else round(v / 10.0, 2)
         row = {"q": r["q"], "revenue": cr(r["revenue"]), "ebitda": cr(r.get("ebitda")), "pat": cr(r.get("pat")), "pbt": cr(r.get("pbt")), "src": src, "basis": r.get("basis")}
         if r.get("period") == "H":
