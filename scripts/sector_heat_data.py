@@ -1,7 +1,9 @@
 """Sector heat data from the stored daily prices: python3 scripts/sector_heat_data.py OUT.json
 Per sector and sub-sector: market-cap-weighted 1D/1W/1M change, up/down counts, traded value vs 20-day average; plus top-10 gainers and losers per sector (mcap >= MINCAP crore).
-Prices: store/prices/d (NSE first, BSE fallback, per ISIN, adjusted previous close chained). Sectors: store/sector_map/sector_unified.json. Mcap: store/mcap/mcap.json."""
+Prices: store/prices/d (NSE first, BSE fallback, per ISIN, previous close corrected on split, bonus and demerger days). Sectors: store/sector_map/sector_unified.json. Mcap: store/mcap/mcap.json."""
 import gzip, csv, glob, json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from price_splits import factor
 from collections import defaultdict
 OUT = sys.argv[1]; MINCAP = float(os.environ.get("MINCAP", "100"))
 dates = sorted({os.path.basename(f)[:10] for f in glob.glob('store/prices/d/*_N.csv.gz')})[-23:]
@@ -15,6 +17,8 @@ for d in dates:
             except Exception: continue
             if not isin.startswith('INE') or pc <= 0 or c <= 0: continue
             if isin in ret and d in ret[isin]: continue
+            try: pc *= factor(float(r[5]) / pc)      # split, bonus or demerger day
+            except Exception: pass
             ret[isin][d] = c / pc - 1; val[isin][d] = c * v
 u = json.load(open('store/sector_map/sector_unified.json')); m = json.load(open('store/mcap/mcap.json'))
 meta = {v['isin']: v for v in u.values() if v['isin'] and v['sector']}

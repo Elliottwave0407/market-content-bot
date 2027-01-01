@@ -8,6 +8,7 @@ Env: FROM_DATE (default 2010-01-01), BUDGET_MIN (default 40), REBUILD=1 recomput
 import os, sys, io, csv, gzip, json, time, glob, zipfile, traceback
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ci_out import p, publish
+from price_splits import factor
 import requests
 from collections import defaultdict
 from datetime import datetime, timedelta
@@ -29,6 +30,7 @@ def agg(rows):
     for isin, o, h, l, c, pc in rows:
         g = grp.get(isin)
         if not g or isin in seen or pc <= 0 or min(o, h, l, c) <= 0: continue
+        pc *= factor(o / pc)      # 1 Jan 2027: the previous close is not adjusted on a split, bonus or demerger day
         x = [o / pc - 1, h / pc - 1, l / pc - 1, c / pc - 1]
         if max(abs(t) for t in x) > 0.5: continue
         seen.add(isin); w = g[0]

@@ -5,6 +5,9 @@ on:
       from_date:
         description: "start date YYYY-MM-DD"
         default: "2010-01-01"
+      rebuild:
+        description: "1 = compute all days since July 2024 again"
+        default: "0"
   workflow_run:
     workflows: ["prices-store"]
     types: [completed]
@@ -32,6 +35,7 @@ jobs:
       - env:
           FROM_DATE: ${{ github.event.inputs.from_date || '2010-01-01' }}
           BUDGET_MIN: "40"
+          REBUILD: ${{ github.event.inputs.rebuild || '0' }}
         run: python scripts/sector_index_store.py
       - name: Save sector index
         if: always()
