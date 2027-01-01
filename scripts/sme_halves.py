@@ -8,7 +8,7 @@ import os, sys, json, time, glob, gzip, collections, datetime as dt, requests
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 os.environ.setdefault("RULE_OCR_ENGINE", "rapid"); os.environ.setdefault("PDF_TRIES", "1"); os.environ["NSE_SME"] = "1"
 from ci_out import p, publish
-import season, sme_half as sh, pdf_card as pc, results_fetcher as rf, gemini_read as gr, nse_results as nr
+import sme_doubt as sd, season, sme_half as sh, pdf_card as pc, results_fetcher as rf, gemini_read as gr, nse_results as nr
 if season.is_peak() and os.environ.get("SEASON_GUARD", "1") == "1": p("results season: the AI quota belongs to the live cards"); publish(); sys.exit(0)
 SRC = os.environ.get("SRC", "bse"); SH, NSH = int(os.environ.get("SHARD", "0")), int(os.environ.get("NSH", "1")); BUDGET = float(os.environ.get("BUDGET_MIN", "150")) * 60; CAP = int(os.environ.get("GEM_CAP", "60")); MAXN = int(os.environ.get("MAXN") or 0)
 R = "store/"; D = R + "results_sme"; os.makedirs(D, exist_ok=True); TAG = f"{SRC}{SH}"; T0 = time.time(); GEM = [0]; _g = gr.read_pdf
@@ -30,10 +30,11 @@ ids = only or [c for i, c in enumerate(ids) if i % NSH == SH]
 known = collections.defaultdict(set); by_code = {str(v.get("s")): i for i, v in mc.items() if v.get("s")}; by_sym = {r["sym"]: r["isin"] for r in rows if r.get("sym")}
 def know(isin, q):
     if isin and q: known[isin].add(q)
+EX = sd.exchange(R, by_sym)
 for f in glob.glob(D + "/*.jsonl") + [R + "results_bse_pdf/numbers.jsonl"]:
-    for l in open(f) if os.path.exists(f) else []:
-        r = json.loads(l)
-        if r.get("period", "H") == "H" and r.get("revenue") is not None: know(r["isin"], r["q"])
+    L0 = [r for r in map(json.loads, open(f) if os.path.exists(f) else []) if r.get("period", "H") == "H" and r.get("revenue") is not None]; sd.mark(L0, EX)
+    for r in L0:
+        if "doubt" not in r: know(r["isin"], r["q"])      # a doubtful half stays open: its own filing is read
 for f in glob.glob(R + "results/*.jsonl"):
     for l in open(f):
         r = json.loads(l)
@@ -52,7 +53,7 @@ for l in open(R + "results_if/numbers.jsonl"):
 try: done = json.load(open(f"{D}/_done_{TAG}.json"))
 except Exception: done = {}
 old = [json.loads(l) for l in open(f"{D}/{TAG}.jsonl")] if os.path.exists(f"{D}/{TAG}.jsonl") else []
-out = {(r["isin"], r["q"], r["basis"]): r for r in old}
+p("half-years that look like the wrong column", sd.mark(old, EX), "of", len(old)); out = {(r["isin"], r["q"], r["basis"]): r for r in old}
 def save():
     with open(f"{D}/{TAG}.jsonl.tmp", "w") as fh: fh.writelines(json.dumps(r) + "\n" for r in out.values())
     os.replace(f"{D}/{TAG}.jsonl.tmp", f"{D}/{TAG}.jsonl"); json.dump(done, open(f"{D}/_done_{TAG}.json", "w"), indent=0)
@@ -110,15 +111,19 @@ for wi in range(len(W)):      # the newest half of every company first, then one
                 except Exception as e: res, why = None, "error " + type(e).__name__
             done[k] = "ok" if res else str(why)[:120]; why_c["ok" if res else str(why)[:45]] += 1; tried += 1
             if res:
-                ok += 1
+                ok += 1; new = []
                 for j, q in enumerate(res["quarters"]):
                     m = q["m"]; lab = q["q"].strip()
                     if not lab or m.get("revenue") is None: continue
                     ww = next((z for z in W if z[0] == lab), None); ff = [f[0][:10] for f in F[c] if ww and ww[1] <= f[0][:10] <= ww[2]]
                     r = {"code": c, "name": CO[c]["name"], "isin": i, "q": lab, "basis": res["basis"], "period": "H", **{z: m.get(z) for z in ("revenue", "ebitda", "pbt", "pat", "eps")}, "filed": min(ff) if ff else filed[:10], "read_from": filed[:10], "current": j == 0, "src": SRC + "_sme_pdf"}
-                    o = out.get((i, lab, res["basis"]))
-                    if o is None or (r["current"] and not o.get("current")): out[(i, lab, res["basis"])] = r
-                    know(i, lab)
+                    new.append(r)
+                dd = sd.doubts(new, EX)
+                for r in new:
+                    lab = r["q"]; o = out.get((i, lab, r["basis"]))
+                    if lab in dd: r["doubt"] = dd[lab]; why_c["doubtful column"] += 1
+                    if o is None or ("doubt" in o and "doubt" not in r) or (r["current"] and not o.get("current") and "doubt" not in r): out[(i, lab, r["basis"])] = r
+                    if "doubt" not in r: know(i, lab)
                 if w[0] in known[i]: break
             if tried >= 3: break
         if n and n % 15 == 0: save()
