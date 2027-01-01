@@ -1,4 +1,5 @@
 name: ar-deep
+run-name: ar-deep ${{ github.event.inputs.model }} ${{ github.event.inputs.fy }}
 on:
   workflow_dispatch:
     inputs:
@@ -55,6 +56,7 @@ jobs:
           CHUNK: ${{ github.event.inputs.chunk || '40000' }}
           MAXCHUNKS: ${{ github.event.inputs.chunk == '15000' && '200' || '75' }}
           FORCE: ${{ github.event.inputs.force || '0' }}
+          ORDER: ${{ github.event.inputs.model == 'super' && github.event.inputs.fy != '2025' && 'rev' || '' }}
           OUTER: ${{ github.event.inputs.outer || '3' }}
           MODEL: ${{ github.event.inputs.model == 'super' && 'nvidia/nemotron-3.5-super-vl-120b-a12b' || 'nvidia/nemotron-3-ultra-550b-a55b' }}
           FETCH_ONLY: ${{ github.event.inputs.fetch_only || '0' }}
@@ -73,5 +75,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           [ "${{ github.event.inputs.dry || '1' }}" = "1" ] && { echo "dry run: no chaining"; exit 0; }
-          [ -n "${{ github.event.inputs.model }}" ] && { echo "second lane: started by the clock, no chaining"; exit 0; }
+          [ "${{ github.event.inputs.model }}" = "super" ] && { bash scripts/ar_second_lane.sh; exit 0; }
           bash scripts/next_engine.sh ar-deep

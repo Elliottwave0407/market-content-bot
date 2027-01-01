@@ -35,6 +35,7 @@ def _fetch_day(day):
     from bse import BSE
     rows, pg = [], 1
     with BSE(download_folder="./") as bse:
+        g_ = bse.session.get; bse.session.get = lambda u, params=None, timeout=10, **k: g_(u, params=params, timeout=75, **k)      # 1 Jan 2027: BSE answers the whole-day list slowly in the evening, the library gives up after 10 seconds
         while pg <= 80:
             d = bse.announcements(page_no=pg, from_date=day, to_date=day)
             t = d.get("Table", [])

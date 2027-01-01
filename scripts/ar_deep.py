@@ -165,6 +165,7 @@ want = list(dict.fromkeys(list(want) + ([] if os.environ.get("ISINS") else list(
 FORCE = os.environ.get("FORCE") == "1"
 todo = sorted([x for x in want if recs.get(x) and _again(x)], key=lambda x: -_mc.get(x, 0)) + [x for x in want if recs.get(x) and not os.path.exists(OUT + "%s_%d.json" % (x, FY))] + sorted([x for x in want if recs.get(x) and _cut(x)], key=lambda x: -_mc.get(x, 0)) + [x for x in want if recs.get(x) and _partial(x)]      # 5 Dec: new reports first, partial re-reads after (re-reads of 24-chunk reports were eating whole runs)
 if FORCE: todo = [x for x in want if recs.get(x)]      # tests: read again
+if os.environ.get("ORDER") == "rev": todo = todo[::-1]      # the second model starts from the other end, so the two lanes do not meet until the list is nearly done
 def one(isin):
     global n
     with _lk:

@@ -4,7 +4,7 @@
 # Rule: if any engine is running or queued (other than this run), do nothing (it will call this script when it ends).
 # Otherwise start the next engine that still has work, round-robin after the caller: nse-ingest -> reread -> ppt-ingest.
 R="$GITHUB_REPOSITORY"; ME="${GITHUB_RUN_ID:-0}"; CALLER="${1:-}"
-busy() { gh api "repos/$R/actions/workflows/$1.yml/runs?per_page=20" -q "[.workflow_runs[]|select(.status!=\"completed\" and .id!=$ME)]|length" 2>/dev/null || echo 9; }
+busy() { gh api "repos/$R/actions/workflows/$1.yml/runs?per_page=20" -q "[.workflow_runs[]|select(.status!=\"completed\" and .id!=$ME and (.display_title|test(\"super\")|not))]|length" 2>/dev/null || echo 9; }      # runs of the second annual-report lane (other model, own limit) do not count
 for w in concall-extract concall-nse-ingest concall-reread ppt-ingest concall-supplement ar-read ar-deep past-read; do
   b=$(busy $w); echo "$w busy=$b"
   if [ "$b" -gt 0 ]; then echo "another engine is running or queued: not starting one now"; exit 0; fi
