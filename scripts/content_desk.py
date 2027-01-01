@@ -2,12 +2,12 @@
 usage: python3 scripts/content_desk.py auto            the format of the weekday; if its gate fails, the next one in the list
        python3 scripts/content_desk.py make FORMAT     topic | said | radar | breadth | calendar
 Env: SEND=1 sends the draft to the PRIVATE Telegram group with Post to X / Posted / Skip (nothing is ever posted to X by this robot). DAY=YYYY-MM-DD, OUT=folder, TOPIC=name.
-Every draft is written to store/drafts/<day>.json with the numbers it used and the gate result. A draft that fails one check is not sent."""
+Every draft is written to store/content_desk/<day>.json with the numbers it used and the gate result. A draft that fails one check is not sent."""
 import os, sys, re, json, glob, gzip, subprocess, collections, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30)); NOW = dt.datetime.now(IST)
 DAY = os.environ.get("DAY") or NOW.date().isoformat(); SEND = os.environ.get("SEND") == "1"; OUT = os.environ.get("OUT", "out"); os.makedirs(OUT, exist_ok=True)
-DR = "store/drafts"; os.makedirs(DR, exist_ok=True)
+DR = "store/content_desk"; os.makedirs(DR, exist_ok=True)
 NOTE = "For educational purposes only. Not investment advice."
 WEEK = {0: ["calendar", "topic"], 1: ["said", "topic"], 2: ["topic", "said"], 3: ["radar", "said", "topic"], 4: ["breadth", "topic"], 5: ["topic"], 6: ["calendar", "topic"]}
 BAD = re.compile(r"\b(buy|sell|accumulate|target price|multibagger|strong buy|hold rating|undervalued|overvalued|recommend\w*|sure shot|guaranteed)\b|\bnan\b|\bNone\b", re.I)
