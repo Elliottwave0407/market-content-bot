@@ -158,9 +158,25 @@ def _stats(x):
     out["up4"] = int((chg >= 0.04).sum()); out["down4"] = int((chg <= -0.04).sum())
     return out
 
+SPLITS = [1/2, 1/3, 2/3, 3/4, 1/4, 1/5, 2/5, 3/5, 1/6, 1/7, 1/8, 1/10, 1/11, 1/15, 1/20, 1/50, 1/100]
+def split_factor(r):
+    """r = today's open / last close. Under 0.78 means a split, bonus or demerger: daily price limits do not allow such an opening. Returns the factor for all earlier prices, 1 if none."""
+    if not r or r != r or r >= 0.78 or r <= 0: return 1.0
+    q = min(SPLITS, key=lambda z: abs(r / z - 1))
+    return q if abs(r / q - 1) < 0.07 else r
+
+def split_adjust(df):
+    """earlier prices of a stock brought to today's share size; also repairs 'prev' on the day itself, so the day does not count as a fall"""
+    df = df.copy(); pc = df.groupby("sym")["close"].shift(1)
+    df["_f"] = [split_factor(x) for x in (df["open"].where(df["open"] > 0) / pc)]
+    fac = df.groupby("sym")["_f"].transform(lambda s: s[::-1].cumprod()[::-1].shift(-1).fillna(1.0))
+    df["prev"] = df["prev"].where(~((df["_f"] < 1) & (df["prev"] / pc > 0.95)), df["prev"] * df["_f"])
+    for c in ("open", "high", "low", "close", "prev"): df[c] = df[c] * fac
+    return df.drop(columns=["_f"])
+
 def breadth_segments(df, mc):
     import prices
-    df = prices.adjusted(df, 0.10)      # 1 Jan 2027: only real splits and bonuses. Small gaps (a day without trade on that exchange) were taken for splits and pushed the share above the 200-day average 1 to 4 points too low
+    df = split_adjust(df)      # 1 Jan 2027: the exchanges do NOT change the previous close on a split day, so splits are found from the opening price
     last = df["date"].max()
     g = df.groupby("sym")
     df["ma20"] = g["close"].transform(lambda s: s.rolling(20, min_periods=20).mean())

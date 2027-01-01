@@ -29,6 +29,8 @@ def load_prices(tag, sers):
     for c in ["h", "l", "c", "pc"]: df[c] = pd.to_numeric(df[c], errors="coerce")
     smes = set(df[df["ser"].isin(sers)]["isin"])
     df = df[df["isin"].isin(smes)].sort_values(["isin", "d"]).drop_duplicates(["isin", "d"], keep="last")
+    from prices2 import split_factor      # 1 Jan 2027: the files keep the old previous close on a split day
+    df["o"] = pd.to_numeric(df["o"], errors="coerce"); df["pc"] = df["pc"] * [split_factor(x) for x in (df["o"].where(df["o"] > 0) / df["pc"])]
     df["lf"] = np.log((df["c"] / df["pc"]).clip(0.2, 5)); df["adj"] = np.exp(df.groupby("isin")["lf"].cumsum()); df["fac"] = df["adj"] / df["c"]
     df["ah"] = df["h"] * df["fac"]; df["al"] = df["l"] * df["fac"]
     A = df.pivot(index="d", columns="isin", values="adj"); H = df.pivot(index="d", columns="isin", values="ah"); L = df.pivot(index="d", columns="isin", values="al"); C = df.pivot(index="d", columns="isin", values="c")
