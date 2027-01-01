@@ -48,6 +48,9 @@ for r in sorted(REG,key=lambda r:-r.get('critical',0)):
         elif r['wf']=='results-poll':
             if not any(x['s']=='in_progress' for x in L):
                 n=json.loads(gh(f'repos/{R}/actions/workflows/results-poll.yml/runs?status=in_progress&per_page=3','-q','.total_count'));o['state']='ok' if n else 'down'
+                wait=[x for x in L if x['s'] in('queued','pending','waiting','requested')]
+                if not n and not wait and r.get('inputs'):start(r);o['why']='no live reader was running: started one'      # its concurrency group lets only one run at a time
+                elif not n and wait:o['state']='ok';o['why']='next run is starting'
         elif r.get('watch_only'):pass
         else:
             if r.get('every_min'):
