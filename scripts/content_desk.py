@@ -168,7 +168,7 @@ def calendar():
 def run(cmd, env):
     r = subprocess.run([sys.executable, *cmd], env={**os.environ, **env}, capture_output=True, text=True); print(r.stdout[-1500:], r.stderr[-800:]); return r
 def radar():
-    png = f"{OUT}/draft_radar.png"; r = run(["scripts/esm_radar.py"], {"OUT": png, "SEND": "0"})
+    png = f"{OUT}/draft_radar.png"; r = run(["scripts/esm_radar.py"], {"OUT": png, "SEND": "0", "SHORT": "1"})
     m = re.search(r"\| NSE \((\d+), (\d+), (\d+), (\d+), (\d+).*?\| BSE \((\d+), (\d+), (\d+), (\d+), (\d+)", r.stdout)
     if r.returncode or not m: return None
     n = list(map(int, m.groups())); ev = J("store/esm_history/events.json"); last = max(e["eff"] for e in ev); fails = []

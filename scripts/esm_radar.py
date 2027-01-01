@@ -14,6 +14,7 @@ from theme import BG, PANEL, BORDER, TEXT, MUTED, HEAD, GREEN, RED, AMBER, BLUE
 from cards_market import _hdr, _foot
 from matplotlib.patches import Rectangle as Rect
 OUT = os.environ.get("OUT", "out/esm_radar_sme.png")
+SHORT = os.environ.get("SHORT") == "1"      # public version: no price levels, no price test
 os.makedirs(os.path.dirname(OUT) or ".", exist_ok=True)
 D = dt.date.fromisoformat
 cols = ["d", "src", "isin", "sym", "ser", "o", "h", "l", "c", "pc", "v"]
@@ -143,7 +144,7 @@ def n500_pe():
                     if c and c[0].strip().lower() == "nifty 500": return float(c[10])
     except Exception: pass
     return None
-N500 = float(os.environ["N500_PE"]) if os.environ.get("N500_PE") else n500_pe()
+N500 = None if SHORT else float(os.environ["N500_PE"]) if os.environ.get("N500_PE") else n500_pe()
 try: eps2 = json.load(open("store/sme_eps/eps2.json"))
 except Exception: eps2 = {}
 _UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36", "Accept": "application/json, text/plain, */*", "Accept-Language": "en-US,en;q=0.9"}
@@ -258,11 +259,11 @@ H_in = (2.7 + 2.6                                              # header + snapsh
         + (0.9 + 0.62 * len(R) + 0.46 * ncell + (0.5 if not R else 0) + 0.3)          # changes
         + (1.5 + RH * max(len(S2S), 1) + 0.45)                  # stage II now
         + (1.5 + RH * max(len(UP), 1) + 0.5)                   # exit milestones
-        + (1.5 + RH * max(len(MET), 1) + 0.2)                  # price test
-        + (1.6 + RH * max(len(W2S), 1) + 0.5)                  # stage II watch
-        + 2.3)
+        + (0 if SHORT else (1.5 + RH * max(len(MET), 1) + 0.2)          # price test
+                         + (1.6 + RH * max(len(W2S), 1) + 0.5))          # stage II watch
+        + (2.6 if SHORT else 2.3))
 fig = T.new_fig(W, H_in); fx = lambda i: i / W; fy = lambda i: 1 - i / H_in
-_hdr(fig, W, H_in, "SME ESM Radar", f"NSE Emerge + BSE SME  |  as of {D(DAY):%d %b %Y}")
+_hdr(fig, W, H_in, "SME watch list" if SHORT else "SME ESM Radar", f"NSE Emerge + BSE SME  |  as of {D(DAY):%d %b %Y}")
 def panel(y, h, title, color):
     T.panel(fig, fx(0.45), fy(y + h), (W - 0.9) / W, h / H_in)
     fig.patches.append(Rect((fx(0.45), fy(y + 0.1)), (W - 0.9) / W, 0.1 / H_in, transform=fig.transFigure, facecolor=color, edgecolor="none", zorder=5))
@@ -280,11 +281,11 @@ for x, lab, col in (("N", "NSE Emerge", BLUE), ("B", "BSE SME", AMBER)):
     fig.text(fx(0.8), fy(yy), lab, color=col, fontsize=15.5, fontweight="bold", va="center")
     for xx, v in zip(xs, s[:5]): fig.text(fx(xx), fy(yy), str(v), color=TEXT, fontsize=15.5, fontweight="bold", ha="right", va="center")
     yy += 0.5
-sub(yy + 0.02, f"Nifty 500 PE {N500:.1f} (Stage II PE test: PE at or below 0, or above {2 * N500:.1f}).  Dual-listed stocks count in both rows." if N500 else "Nifty 500 PE unavailable", 10.5)
+sub(yy + 0.02, f"Nifty 500 PE {N500:.1f} (Stage II PE test: PE at or below 0, or above {2 * N500:.1f}).  Dual-listed stocks count in both rows." if N500 else "ESM = Enhanced Surveillance Measure. Stocks listed on both exchanges count in both rows." if SHORT else "Nifty 500 PE unavailable", 10.5)
 y += h + 0.25
 # today's changes
 h1 = 0.9 + 0.62 * len(R) + 0.46 * ncell + (0.5 if not R else 0) + 0.3
-panel(y, h1, "TODAY'S CHANGES", T.NAVY); yy = y + 1.05
+panel(y, h1, "LATEST CHANGES" if SHORT else "TODAY'S CHANGES", T.NAVY); yy = y + 1.05
 if not R: fig.text(fx(0.8), fy(yy), "No SME changes today", color=MUTED, fontsize=15, va="center")
 for title, col, items in R:
     fig.text(fx(0.8), fy(yy), f"{title} ({len(items)})", color=col, fontsize=15.5, fontweight="bold", va="center"); yy += 0.46
@@ -319,27 +320,28 @@ for d, tgx, nm, st, txt in UP:
 ex = (f"+{len(up) - len(UP)} more.  " if len(up) > len(UP) else "") + f"Past 90 days and still listed: NSE {past['N']}, BSE {past['B']}" + (f" (BSE history starts Jul 2025; entry date unknown for {nokn} Stage I stocks)." if nokn else ".")
 sub(yy, ex)
 y += h3 + 0.25
-# price test
-h4 = 1.5 + RH * max(len(MET), 1) + 0.2
-panel(y, h4, "MET STAGE I PRICE TEST (3-month)", AMBER); yy = y + 1.0
-sub(yy, "Price-only test on SME stocks not in ESM. In past tests about 3 in 10 such stocks were added within 3 trading days."); yy += 0.42
-if not MET: fig.text(fx(0.8), fy(yy), "No SME stock newly meets the test", color=MUTED, fontsize=15, va="center")
-for d, tgx, i, nm in MET:
-    if nm == i or re.match(r"^INE", nm): nm = short((SNAP.get("bsen") or {}).get(PX["B"]["sym"].get(i), "")) or f"BSE {PX['B']['sym'].get(i, i)}"
-    tg(yy, tgx); fig.text(fx(1.65), fy(yy), nm[:30], color=TEXT, fontsize=15, fontweight="bold", va="center")
-    fig.text(fx(W - 0.8), fy(yy), f"first met {d:%d %b}", color=HEAD, fontsize=13, ha="right", va="center"); yy += RH
-y += h4 + 0.25
-# stage II watch
-h5 = 1.6 + RH * max(len(W2S), 1) + 0.5
-panel(y, h5, "STAGE II WATCH (price + PE)", RED); yy = y + 1.0
-sub(yy, f"Stage I stocks whose PE condition is met (loss-making or PE above {2 * N500:.1f}). Price levels are for the next close." if N500 else "Nifty 500 PE unavailable"); yy += 0.42
-if not W2S: fig.text(fx(0.8), fy(yy), "No Stage I SME stock currently meets the PE condition with PE data", color=MUTED, fontsize=14, va="center")
-for gap, tgx, nm, c_now, trig, pe_t in W2S:
-    tg(yy, tgx); fig.text(fx(1.65), fy(yy), nm[:24], color=TEXT, fontsize=15, fontweight="bold", va="center")
-    lvl = f"price test met at last close (Rs {c_now:,.2f})" if gap <= 0 else f"close above Rs {trig:,.2f} (+{gap * 100:.1f}%)"
-    fig.text(fx(W - 0.8), fy(yy), f"{lvl}  |  {pe_t}", color=HEAD, fontsize=12, ha="right", va="center"); yy += RH
-sub(yy, f"{pe_na} Stage I stocks have no usable PE; {pe_not_met} do not meet the PE condition." if N500 else "")
-_foot(fig, W, H_in, f"NSE as of {D(DAY):%d %b}, BSE notice {bse_dt:%d %b} (BSE effect about next day). N+B = listed on both. PE: exchange-quoted. Not a forecast. For educational purpose only. Not an investment advice.")
+if not SHORT:
+    # price test
+    h4 = 1.5 + RH * max(len(MET), 1) + 0.2
+    panel(y, h4, "MET STAGE I PRICE TEST (3-month)", AMBER); yy = y + 1.0
+    sub(yy, "Price-only test on SME stocks not in ESM. In past tests about 3 in 10 such stocks were added within 3 trading days."); yy += 0.42
+    if not MET: fig.text(fx(0.8), fy(yy), "No SME stock newly meets the test", color=MUTED, fontsize=15, va="center")
+    for d, tgx, i, nm in MET:
+        if nm == i or re.match(r"^INE", nm): nm = short((SNAP.get("bsen") or {}).get(PX["B"]["sym"].get(i), "")) or f"BSE {PX['B']['sym'].get(i, i)}"
+        tg(yy, tgx); fig.text(fx(1.65), fy(yy), nm[:30], color=TEXT, fontsize=15, fontweight="bold", va="center")
+        fig.text(fx(W - 0.8), fy(yy), f"first met {d:%d %b}", color=HEAD, fontsize=13, ha="right", va="center"); yy += RH
+    y += h4 + 0.25
+    # stage II watch
+    h5 = 1.6 + RH * max(len(W2S), 1) + 0.5
+    panel(y, h5, "STAGE II WATCH (price + PE)", RED); yy = y + 1.0
+    sub(yy, f"Stage I stocks whose PE condition is met (loss-making or PE above {2 * N500:.1f}). Price levels are for the next close." if N500 else "Nifty 500 PE unavailable"); yy += 0.42
+    if not W2S: fig.text(fx(0.8), fy(yy), "No Stage I SME stock currently meets the PE condition with PE data", color=MUTED, fontsize=14, va="center")
+    for gap, tgx, nm, c_now, trig, pe_t in W2S:
+        tg(yy, tgx); fig.text(fx(1.65), fy(yy), nm[:24], color=TEXT, fontsize=15, fontweight="bold", va="center")
+        lvl = f"price test met at last close (Rs {c_now:,.2f})" if gap <= 0 else f"close above Rs {trig:,.2f} (+{gap * 100:.1f}%)"
+        fig.text(fx(W - 0.8), fy(yy), f"{lvl}  |  {pe_t}", color=HEAD, fontsize=12, ha="right", va="center"); yy += RH
+    sub(yy, f"{pe_na} Stage I stocks have no usable PE; {pe_not_met} do not meet the PE condition." if N500 else "")
+_foot(fig, W, H_in, f"NSE as of {D(DAY):%d %b}, BSE notice {bse_dt:%d %b} (BSE effect about next day). N+B = listed on both. {'' if SHORT else 'PE: exchange-quoted. '}Not a forecast. For educational purpose only. Not an investment advice.")
 T.brand(fig, h_in=1.15, x_right=fx(W - 0.75), top=fy(0.62))
 T.save(fig, OUT)
 print("saved", OUT, "| NSE", SN["N"], "| BSE", SN["B"], "| changes", {k: len(v) for k, v in CHG["N"].items()}, {k: len(v) for k, v in CHG["B"].items()}, "| stageII", len(S2), "| upcoming", len(up), "| met", len(met), "| watch", len(W2))
