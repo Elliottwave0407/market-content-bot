@@ -49,7 +49,7 @@ try:
     start = datetime.strptime(FROM, "%Y-%m-%d"); end = datetime.utcnow() + timedelta(hours=5, minutes=30)
     days = []; d = start
     while d.date() <= end.date():
-        if d.weekday() < 5: days.append(d)
+        days.append(d)      # 1 Jan 2027: weekends too. Budget day (Sun 1 Feb 2026) and Diwali trading (Sun 8 Nov 2026) were missing; a day without a file is looked up once and noted
         d += timedelta(days=1)
     # newest first so the daily run is instant and a backfill works backwards from today
     days.sort(reverse=True)

@@ -80,6 +80,8 @@
     new ResizeObserver(function () { ch.applyOptions({ width: box.clientWidth }); }).observe(box);
     var note = document.createElement('p'); note.className = 'note';
     note.textContent = 'Daily prices from ' + fd(PD.from) + ' to ' + fd(PD.to) + ' (' + N.toLocaleString('en-IN') + ' trading days), adjusted for splits and bonuses. Source: Upstox.';
+    var oa = (PD.adj || []).filter(function (x) { return x[2] === 'other'; });      // demergers and similar: say it, the older prices are not what was paid then
+    if (oa.length) note.textContent += ' On ' + oa.map(function (x) { return fd(x[0]); }).join(' and ') + ' a company action (a demerger, or an unusual bonus or split) reset the price; earlier prices are scaled to match.';
     el.appendChild(note);
   }
   window.FGprice = {

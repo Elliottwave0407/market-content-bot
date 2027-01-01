@@ -36,6 +36,7 @@ jobs:
           python-version: "3.12"
       - name: Build the data files from the stored prices
         run: |
+          python3 scripts/price_splits.py fp/prices      # works on this run's copy only, nothing is pushed back
           python3 scripts/sector_unify.py > /dev/null
           python3 scripts/sector_heat_data.py site/sectors/heat.json
           python3 scripts/sector_candles.py site/sectors/cand

@@ -4,6 +4,8 @@ Facts only: no verdict tier, tags, scores or ratings are copied. Nothing is type
 Per company: quarterly results, coverage, price history (split-adjusted by chaining close/previous close), annual-report facts (latest year), concall statements by call,
 presentation facts, exchange surveillance (ESM) flag. Machine-extracted text is trimmed, never rewritten."""
 import re, sys, os, json, glob, gzip, csv, datetime, collections
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from price_splits import factor as split_factor
 PG, OUT = sys.argv[1], sys.argv[2]
 os.makedirs(OUT + '/data', exist_ok=True)
 S = 'store/'
@@ -60,23 +62,22 @@ bench = {}; v = 100.0
 for d in sorted(mk):
     v *= 1 + mk[d][1] / mk[d][0]; bench[d] = v
 
-# prices: chain close / previous close (previous close is split-adjusted in the store)
+# prices: chain close / our last stored close. The exchanges do NOT change the previous close on a split day (found 1 Jan 2027), so splits, bonuses and demergers are found from the opening price
 px = collections.defaultdict(lambda: {'N': {}, 'B': {}})
 for f in sorted(glob.glob(S + 'prices/d/*.csv.gz')):
     for r in csv.reader(gzip.open(f, 'rt')):
         if len(r) < 10 or r[2] not in isins: continue
-        try: c, pc = float(r[8]), float(r[9])
+        try: c, pc, op = float(r[8]), float(r[9]), float(r[5] or 0)
         except ValueError: continue
-        if c > 0 and pc > 0 and r[0] not in px[r[2]][r[1]]: px[r[2]][r[1]][r[0]] = (c, pc)
+        if c > 0 and pc > 0 and r[0] not in px[r[2]][r[1]]: px[r[2]][r[1]][r[0]] = (c, pc, op)
 
 def price_block(isin, fdates=()):
     ex = px[isin]; side = 'N' if len(ex['N']) >= len(ex['B']) else 'B'; D = ex[side]
     if len(D) < 30: return None
-    days = sorted(D); idx = []; v = 1.0
+    days = sorted(D); idx = []; v = 1.0; p0 = None
     for d in days:
-        c, pc = D[d]; r = c / pc
-        if r > 1.5 or r < 0.5: r = 1.0
-        v *= r; idx.append(v)
+        c, pc, op = D[d]; p0 = p0 or pc; f = split_factor(op / p0); r = c / (p0 * f)      # from our own last close: a trading day missing in the store (1 Feb and 8 Nov 2026, both Sundays) no longer loses its move; f is 1 on a normal day
+        v *= r; idx.append(v); p0 = c
     last = D[days[-1]][0]; adj = [last * x / idx[-1] for x in idx]
     def ret(n): return None if len(adj) <= n else round((adj[-1] / adj[-1 - n] - 1) * 100, 1)
     yr = adj[-252:]; hi, lo = max(yr), min(yr)
