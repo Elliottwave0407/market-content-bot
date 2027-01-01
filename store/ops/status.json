@@ -1,11 +1,12 @@
 {
- "at": "2027-01-02T03:54",
+ "at": "2027-01-02T04:14",
  "counts": {
   "ok": 42,
   "paused": 1
  },
  "started": [
-  "bse-balance-hist"
+  "watchdog",
+  "sme-halves"
  ],
  "errors": [],
  "robots": {
@@ -49,9 +50,9 @@
    "name": "Bulk, block, pledge and shareholding",
    "dept": "Data",
    "state": "ok",
-   "last_ok": "2027-01-01T22:44",
+   "last_ok": "2027-01-02T04:10",
    "slot": "2027-01-01T22:40",
-   "fresh": "2027-01-01T23:15"
+   "fresh": "2027-01-02T04:12"
   },
   "pit-new@23:10": {
    "name": "Insider trades",
@@ -66,16 +67,16 @@
    "dept": "Data",
    "state": "ok",
    "last_ok": "2027-01-01T08:40",
-   "slot": "2027-01-01T04:13",
+   "slot": "2027-01-02T04:13",
    "fresh": "2027-01-01T17:30"
   },
   "data-integrity@04:07": {
    "name": "Stops if any data shrinks or goes stale",
    "dept": "Checking",
    "state": "ok",
-   "last_ok": "2027-01-01T08:31",
-   "slot": "2027-01-01T04:07",
-   "fresh": "2027-01-01T08:32"
+   "last_ok": "2027-01-02T04:07",
+   "slot": "2027-01-02T04:07",
+   "fresh": "2027-01-02T04:08"
   },
   "site-publish@21:10": {
    "name": "Publishes the company pages",
@@ -88,7 +89,8 @@
    "name": "Starts the next reading engine",
    "dept": "Operations",
    "state": "ok",
-   "last_ok": "2027-01-02T03:44"
+   "last_ok": "2027-01-02T03:44",
+   "started": "2027-01-02T04:14"
   },
   "news-hist@05:50": {
    "name": "Price-moving filings",
@@ -96,7 +98,7 @@
    "state": "ok",
    "last_ok": "2027-01-02T03:12",
    "slot": "2027-01-01T20:50",
-   "fresh": "2027-01-01T20:57"
+   "fresh": "2027-01-02T03:13"
   },
   "ann-watch@06:40": {
    "name": "Filings of the 49 watchlist companies",
@@ -112,7 +114,7 @@
    "state": "ok",
    "last_ok": "2027-01-02T03:21",
    "slot": "2027-01-01T21:20",
-   "fresh": "2027-01-01T21:25"
+   "fresh": "2027-01-02T03:28"
   },
   "mcap-snapshot@19:43": {
    "name": "Market value of every company",
@@ -201,8 +203,7 @@
    "state": "ok",
    "last_ok": "2027-01-01T22:18",
    "slot": "2027-01-02T03:50",
-   "started": "2027-01-02T03:54",
-   "fresh": "2027-01-01T22:47"
+   "fresh": "2027-01-02T03:12"
   },
   "ar-daily@23:13": {
    "name": "New annual reports",
@@ -237,7 +238,7 @@
    "name": "New investor presentations",
    "dept": "Reading",
    "state": "ok",
-   "last_ok": "2027-01-01T22:14",
+   "last_ok": "2027-01-02T03:55",
    "slot": "2027-01-01T22:10"
   },
   "ppt-audit@02:50": {
@@ -258,15 +259,15 @@
    "name": "Gaps per company with reasons",
    "dept": "Checking",
    "state": "ok",
-   "last_ok": "2027-01-01T22:14",
+   "last_ok": "2027-01-02T03:56",
    "slot": "2027-01-01T22:10",
-   "fresh": "2027-01-01T22:17"
+   "fresh": "2027-01-02T03:58"
   },
   "number-audit@22:20": {
    "name": "Page numbers against filings",
    "dept": "Checking",
    "state": "ok",
-   "last_ok": "2027-01-01T22:24",
+   "last_ok": "2027-01-02T03:56",
    "slot": "2027-01-01T22:20",
    "fresh": "2027-01-01T22:27"
   },
@@ -318,7 +319,8 @@
    "dept": "Reading",
    "state": "ok",
    "last_ok": "2027-01-02T01:14",
-   "slot": "2027-01-01T16:50"
+   "slot": "2027-01-02T04:10",
+   "started": "2027-01-02T04:14"
   },
   "call-links@22:25": {
    "name": "Call transcripts on company websites",
