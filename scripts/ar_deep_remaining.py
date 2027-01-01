@@ -16,6 +16,9 @@ def todo(i):
     fn = D + "%s_%d.json" % (i, FY)
     if not os.path.exists(fn): return True
     try:
-        d = json.load(open(fn)); return (not d.get("skip")) and d.get("chunks_ok") is not None and int(d["chunks_ok"]) < 0.8 * int(d["chunks"]) and int(d.get("reread") or 0) < 2    # partial read counts as work left
+        d = json.load(open(fn))
+        if d.get("skip"): return d["skip"] == "no_text_or_unfetchable" or (d["skip"] == "not_downloaded" and int(d.get("tries") or 0) < 3)      # 1 Jan 2027: a skip is not 'read'
+        if int(d.get("chunks") or 0) == 25 and int(d.get("chars") or 0) > 1000000 and int(d.get("tail_tries") or 0) < 2: return True      # cut off after part 25
+        return (not d.get("skip")) and d.get("chunks_ok") is not None and int(d["chunks_ok"]) < 0.8 * int(d["chunks"]) and int(d.get("reread") or 0) < 2    # partial read counts as work left
     except Exception: return True
-print(sum(1 for i in L if todo(i)))
+print(sum(1 for i in set(L) | have if todo(i)))

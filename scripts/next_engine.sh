@@ -23,7 +23,7 @@ for k in 0 1 2 3 4 5 6 7; do
     concall-supplement) n=$(left store/concall_supp/_state.json) ;;
     ppt-ingest)         n=$(left store/ppt_facts/_state.json) ;;
     ar-read)            n=$(python3 scripts/ar_remaining.py 2>/dev/null || echo 0) ;;
-    past-read)          n=$(left store/past_listing/_state.json) ;;
+    past-read)          n=$(left store/past_listing/_state.json); AR=$(( $(python3 scripts/ar_deep_remaining.py 2>/dev/null || echo 0) + $(python3 scripts/ar_deep_remaining.py 2025 2>/dev/null || echo 0) )); if [ "$AR" -gt 0 ]; then echo "past-read waits: $AR annual reports first (Mayank, 1 Jan 2027)"; n=0; fi ;;
     ar-deep)            n=$(python3 scripts/ar_deep_remaining.py 2>/dev/null || echo 0); FYA=2026; if [ "$n" -eq 0 ]; then n=$(python3 scripts/ar_deep_remaining.py 2025 2>/dev/null || echo 0); FYA=2025; fi ;;
   esac
   echo "$e remaining=$n"

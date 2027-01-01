@@ -5,7 +5,7 @@ from concurrent.futures import ThreadPoolExecutor
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "store") + "/"
 OUT = R + os.environ.get("OUT_DIR", "annual_report_deep_dry") + "/"; os.makedirs(OUT, exist_ok=True)
 FY = int(os.environ.get("FY", "2026")); BUDGET = float(os.environ.get("BUDGET_MIN", "40")) * 60; MAXN = int(os.environ.get("MAXN", "5"))
-CHUNK = int(os.environ.get("CHUNK", "40000")); MAXCH = int(os.environ.get("MAXCHUNKS", "25"))
+CHUNK = int(os.environ.get("CHUNK", "40000")); MAXCH = int(os.environ.get("MAXCHUNKS", "75"))
 MODEL = os.environ.get("MODEL", "nvidia/nemotron-3-ultra-550b-a55b"); NV = os.environ.get("NVIDIA_API_KEY", "").strip()
 H = {"User-Agent": "Mozilla/5.0", "Referer": "https://www.bseindia.com/"}
 PROMPT = """You read ONE part of an Indian listed company's annual report. Extract ONLY what is literally stated in this part. Return ONLY JSON; omit keys with nothing; never guess or infer; no opinions. Amounts in Rs crore (convert lakh/million if stated), keep units otherwise.
@@ -14,23 +14,42 @@ PROMPT = """You read ONE part of an Indian listed company's annual report. Extra
 "subsidiaries":[{"name":"","holding_pct":null,"business":""}],"related_party":[{"party":"","nature":"","amount_cr":null}],"contingent_liabilities":[{"nature":"","amount_cr":null}],"borrowings":[{"lender_or_type":"","amount_cr":null,"note":""}],
 "auditor":{"name":"","opinion":"","key_audit_matters":[""],"qualifications_or_emphasis":[""]},"governance":{"promoter_holding_pct":null,"promoter_pledge_pct":null,"top_shareholders":[{"name":"","pct":null}],"director_changes":[""],"auditor_change":""},
 "litigation":[""],"people":{"employees":null,"key_management":[{"name":"","role":""}]},"dividend_per_share":null,"other_notable":[""]}"""
-def fetch(url):
-    urls = [url] + ([url.replace("AttachLive", "AttachHis")] if "AttachLive" in url else []); r = None
-    for u in urls:
-        try: r = requests.get(u, headers=H, timeout=180)
-        except Exception: r = None; continue
-        if r.status_code == 200 and len(r.content) >= 5000: break
-    if r is None or r.status_code != 200 or len(r.content) < 5000: return None
-    b = r.content
-    if b[:2] == b"PK":
-        z = zipfile.ZipFile(io.BytesIO(b)); n = [x for x in z.namelist() if x.lower().endswith(".pdf")]
-        if not n: return None
-        b = z.read(max(n, key=lambda x: z.getinfo(x).file_size))
-    return b
+UA_ = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+def links(r):
+    """every address we know for a report: the listed one, the other exchange's copy ('alt'), and the history folder of BSE"""
+    L = []
+    for u in [r.get("url")] + list(r.get("alt") or []):
+        if not u: continue
+        L.append(u)
+        if "AttachLive" in u: L.append(u.replace("AttachLive", "AttachHis"))
+        if "nsearchives.nseindia.in" in u: L.append(u.replace("nsearchives.nseindia.in", "nsearchives.nseindia.com"))
+    return list(dict.fromkeys(L))
+def fetch(rec):
+    """1 Jan 2027: 1,041 FY25 and 447 FY26 reports (Reliance, HDFC Bank, TCS ...) had been given up after ONE try at the NSE link with BSE headers; the BSE copy was known and never tried. Returns (pdf or None, why)"""
+    why = []
+    for u in links(rec):
+        h = {"User-Agent": UA_, "Accept": "application/pdf,application/octet-stream,*/*", "Accept-Language": "en-US,en;q=0.9", "Referer": "https://www.nseindia.com/" if "nseindia" in u else "https://www.bseindia.com/"}
+        for k in range(2):
+            try:
+                with requests.get(u, headers=h, timeout=(20, 90), stream=True) as r:
+                    if r.status_code != 200: why.append(f"{u.split('/')[2]} {r.status_code}"); break
+                    b = bytearray(); t_ = time.time()
+                    for c in r.iter_content(1 << 20):
+                        b += c
+                        if len(b) > 260_000_000 or time.time() - t_ > 420: break
+                b = bytes(b)
+            except Exception as e: why.append(f"{u.split('/')[2]} {type(e).__name__}"); time.sleep(4); continue
+            if b[:2] == b"PK":
+                try:
+                    z = zipfile.ZipFile(io.BytesIO(b)); n = [x for x in z.namelist() if x.lower().endswith(".pdf")]; b = z.read(max(n, key=lambda x: z.getinfo(x).file_size)) if n else b""
+                except Exception: b = b""
+            if b[:1024].find(b"%PDF") >= 0 and len(b) >= 5000: return b, "ok"
+            why.append(f"{u.split('/')[2]} not a pdf ({len(b)} bytes)"); break
+    return None, "; ".join(why)[:200]
 def text_of(pdf):
     with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
         f.write(pdf); f.flush()
-        return subprocess.run(["pdftotext", "-layout", f.name, "-"], capture_output=True, text=True, timeout=300).stdout
+        return subprocess.run(["pdftotext", "-layout", f.name, "-"], capture_output=True, text=True, timeout=600).stdout
 def chunks(t):
     t = re.sub(r"[ \t]+", " ", t); t = re.sub(r"\n\s*\n+", "\n", t); out = []; i = 0
     while i < len(t) and len(out) < MAXCH:
@@ -74,12 +93,23 @@ want = [x for x in os.environ.get("ISINS", "").split(",") if x] or (json.load(op
 t0 = time.time(); n = 0
 import threading
 _lk = threading.Lock(); OUTER = int(os.environ.get("OUTER", "3"))      # 4 Dec: read several reports at once (one report at a time took ~2 min each; calls are latency-bound, 429s were rare)
+def _cut(x):      # 1 Jan 2027: read up to part 25 only although the report is longer (601 large reports: notes to the accounts never read)
+    try: d = json.load(open(OUT + "%s_%d.json" % (x, FY)))
+    except Exception: return False
+    return (not d.get("skip")) and int(d.get("chunks") or 0) == 25 and int(d.get("chars") or 0) > 25 * CHUNK and int(d.get("tail_tries") or 0) < 2
 def _partial(x):      # 4 Dec: a report saved with failed chunks is incomplete: read it again (kept only if the new read is at least as complete)
     fn = OUT + "%s_%d.json" % (x, FY)
     try:
         d = json.load(open(fn)); return (not d.get("skip")) and d.get("chunks_ok") is not None and int(d["chunks_ok"]) < 0.8 * int(d["chunks"]) and int(d.get("reread") or 0) < 2
     except Exception: return False
-todo = [x for x in want if recs.get(x) and not os.path.exists(OUT + "%s_%d.json" % (x, FY))] + [x for x in want if recs.get(x) and _partial(x)]      # 5 Dec: new reports first, partial re-reads after (re-reads of 24-chunk reports were eating whole runs)
+def _again(x):      # a skipped report is work left: the old skip word, or not downloaded fewer than three times
+    try: d = json.load(open(OUT + "%s_%d.json" % (x, FY)))
+    except Exception: return False
+    return bool(d.get("skip")) and (d["skip"] == "no_text_or_unfetchable" or (d["skip"] == "not_downloaded" and int(d.get("tries") or 0) < 3))
+try: _mc = {k: float(v.get("m") or 0) for k, v in json.load(open(R + "mcap/mcap.json")).items()}
+except Exception: _mc = {}
+want = list(dict.fromkeys(list(want) + ([] if os.environ.get("ISINS") else list(recs))))
+todo = sorted([x for x in want if recs.get(x) and _again(x)], key=lambda x: -_mc.get(x, 0)) + [x for x in want if recs.get(x) and not os.path.exists(OUT + "%s_%d.json" % (x, FY))] + sorted([x for x in want if recs.get(x) and _cut(x)], key=lambda x: -_mc.get(x, 0)) + [x for x in want if recs.get(x) and _partial(x)]      # 5 Dec: new reports first, partial re-reads after (re-reads of 24-chunk reports were eating whole runs)
 def one(isin):
     global n
     with _lk:
@@ -87,9 +117,16 @@ def one(isin):
         n += 1
     r = recs.get(isin); fn = OUT + "%s_%d.json" % (isin, FY)
     try:
-        pdf = fetch(r["url"]); t = text_of(pdf) if pdf else ""
-        if len(t) < 8000: json.dump({"isin": isin, "fy": FY, "src": r["url"], "skip": "no_text_or_unfetchable", "chars": len(t)}, open(fn, "w")); print(isin, "skip", len(t)); return
-        cs, total = chunks(t); acc = {}; ok = 0
+        pdf, why_ = fetch(r); t = text_of(pdf) if pdf else ""
+        if os.environ.get("FETCH_ONLY") == "1" and len(t) < 8000: print(isin, r.get("name", "")[:26], "NO TEXT", "scan" if pdf else "not downloaded", why_, flush=True); return
+        if len(t) < 8000:      # two different things: could not be downloaded (tried again on later runs) and no text inside (a scan)
+            tr = 0
+            try: tr = int(json.load(open(fn)).get("tries") or 0)
+            except Exception: pass
+            json.dump({"isin": isin, "fy": FY, "src": r["url"], "skip": "scanned_no_text" if pdf else "not_downloaded", "why": why_, "mb": round(len(pdf) / 1e6, 1) if pdf else 0, "chars": len(t), "tries": tr + 1}, open(fn, "w")); print(isin, r.get("name", "")[:24], "SKIP", "scanned" if pdf else why_, len(t), flush=True); return
+        cs, total = chunks(t); acc = {}; ok = 0; base_ = None
+        if os.environ.get("FETCH_ONLY") == "1": print(isin, r.get("name", "")[:26], "FETCHED", round(len(pdf) / 1e6, 1), "MB chars", total, "parts", len(cs), why_, flush=True); return
+        if _cut(isin) and len(cs) > 25: base_ = json.load(open(fn)); cs = cs[25:]; acc = base_.get("facts") or {}
         with ThreadPoolExecutor(int(os.environ.get("WORKERS", "6"))) as ex:
             res = list(ex.map(ask, cs))
         for k_i, f in enumerate(res):          # one more try for any chunk that failed (14% of reports had a failed chunk)
@@ -110,6 +147,10 @@ def one(isin):
                 if k_ in f_: f_[k_] = L
         if "other_notable" in acc: acc["other_notable"] = acc["other_notable"][:60]
         _old_re = 0
+        if base_ is not None:
+            if ok >= 0.8 * len(cs): base_.update(facts=acc, chunks=25 + len(cs), chunks_ok=int(base_.get("chunks_ok") or 0) + ok, chars=total)
+            else: base_["tail_tries"] = int(base_.get("tail_tries") or 0) + 1
+            json.dump(base_, open(fn, "w"), indent=1); print(isin, r["name"][:26], "rest read, parts", ok, "of", len(cs), "%ds" % (time.time() - t0), flush=True); return
         if os.path.exists(fn):
             try:
                 old = json.load(open(fn)); _old_re = int(old.get("reread") or 0)
