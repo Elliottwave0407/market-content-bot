@@ -1,0 +1,61 @@
+name: sme-halves
+# Half-year results of every SME company from the filed PDF, filing by filing. Posts nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      src:
+        description: "bse or nse"
+        default: "bse"
+      budget_min:
+        default: "150"
+      gem_cap:
+        default: "40"
+      maxn:
+        default: "0"
+      only:
+        default: ""
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: sme-halves-${{ github.event.inputs.src || 'bse' }}
+  cancel-in-progress: false
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr >/dev/null
+      - run: pip install -q -r requirements.txt rapidocr-onnxruntime
+      - env:
+          SRC: ${{ github.event.inputs.src || 'bse' }}
+          SHARD: ${{ matrix.shard }}
+          NSH: "4"
+          BUDGET_MIN: ${{ github.event.inputs.budget_min || '150' }}
+          GEM_CAP: ${{ github.event.inputs.gem_cap || '40' }}
+          MAXN: ${{ github.event.inputs.maxn || '0' }}
+          ONLY: ${{ github.event.inputs.only }}
+          RULE_OCR: "1"
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY_VISION }}
+          GEMINI_API_KEY_RESULTS: ${{ secrets.GEMINI_API_IMAGE_SCANNED_RESULTS }}
+          GEMINI_API_KEY_OVERFLOW: ${{ secrets.GEMINI_API_KEY_CONCALL }}
+          GEMINI_API_KEY_NEWS: ${{ secrets.GEMINI_API_KEY_NEWS }}
+        run: python -u scripts/sme_halves.py
+      - name: Save
+        if: always()
+        run: |
+          git config user.name market-content-bot && git config user.email bot@users.noreply.github.com
+          git add store/results_sme 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "SME half-year results"
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q origin main && git push -q origin main && break; sleep $((RANDOM % 9 + 2)); done
