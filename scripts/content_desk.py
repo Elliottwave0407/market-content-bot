@@ -9,7 +9,7 @@ IST = dt.timezone(dt.timedelta(hours=5, minutes=30)); NOW = dt.datetime.now(IST)
 DAY = os.environ.get("DAY") or NOW.date().isoformat(); SEND = os.environ.get("SEND") == "1"; OUT = os.environ.get("OUT", "out"); os.makedirs(OUT, exist_ok=True)
 DR = "store/content_desk"; os.makedirs(DR, exist_ok=True)
 NOTE = "For educational purposes only. Not investment advice."
-WEEK = {0: ["calendar", "topic"], 1: ["said", "topic"], 2: ["topic", "said"], 3: ["radar", "said", "topic"], 4: ["breadth", "topic"], 5: ["topic"], 6: ["calendar", "topic"]}
+WEEK = {0: ["radar", "topic"], 1: ["said", "topic"], 2: ["topic"], 3: ["said", "topic"], 4: ["topic"], 5: ["breadth", "topic"], 6: ["calendar", "topic"]}      # Monday = 0; breadth on Saturday shows the week's last close
 BAD = re.compile(r"\b(buy|sell|accumulate|target price|multibagger|strong buy|hold rating|undervalued|overvalued|recommend\w*|sure shot|guaranteed)\b|\bnan\b|\bNone\b", re.I)
 J = lambda p, d=None: json.load(open(p, encoding="utf-8")) if os.path.exists(p) else d
 
