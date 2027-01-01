@@ -1,12 +1,13 @@
 {
- "at": "2027-01-01T19:04",
+ "at": "2027-01-01T19:14",
  "counts": {
   "ok": 41,
   "stale": 1,
   "paused": 1
  },
  "started": [
-  "recap-daily"
+  "watchdog",
+  "prices-store"
  ],
  "errors": [],
  "robots": {
@@ -89,7 +90,8 @@
    "name": "Starts the next reading engine",
    "dept": "Operations",
    "state": "ok",
-   "last_ok": "2027-01-01T18:34"
+   "last_ok": "2027-01-01T18:34",
+   "started": "2027-01-01T19:14"
   },
   "news-hist@05:50": {
    "name": "Price-moving filings",
@@ -128,7 +130,8 @@
    "dept": "Data",
    "state": "ok",
    "last_ok": "2027-01-01T16:11",
-   "slot": "2026-12-31T21:40",
+   "slot": "2027-01-01T19:10",
+   "started": "2027-01-01T19:14",
    "fresh": "2027-01-01T16:13"
   },
   "index-store@19:25": {
@@ -287,9 +290,8 @@
    "name": "Evening filings recap (Telegram)",
    "dept": "Publishing",
    "state": "stale",
-   "last_ok": "2027-01-01T02:07",
+   "last_ok": "2027-01-01T19:04",
    "slot": "2027-01-01T19:00",
-   "started": "2027-01-01T19:04",
    "fresh": "2026-10-23T23:41",
    "why": "its data file is older than allowed"
   },
@@ -313,7 +315,7 @@
    "state": "ok",
    "last_ok": "2027-01-01T15:28",
    "slot": "2027-01-01T13:50",
-   "fresh": "2027-01-01T18:57"
+   "fresh": "2027-01-01T19:09"
   },
   "sme-halves@04:10": {
    "name": "Half-year results of SME companies (NSE)",
@@ -326,7 +328,7 @@
    "name": "Call transcripts on company websites",
    "dept": "Reading",
    "state": "ok",
-   "last_ok": "2027-01-01T15:45",
+   "last_ok": "2027-01-01T18:09",
    "slot": "2026-12-31T22:25"
   }
  }
