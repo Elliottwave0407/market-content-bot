@@ -29,6 +29,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: Elliottwave0407/fingod-prices
+          token: ${{ secrets.FINGOD_PRICES_TOKEN }}   # 1 Jan 2027: works also when the price repository is private
           path: fp
       - uses: actions/setup-python@v5
         with:
