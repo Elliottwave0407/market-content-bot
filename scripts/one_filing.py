@@ -5,8 +5,14 @@ from ci_out import p,publish
 from bse import BSE
 import pypdf
 c=os.environ['CODE'];rx=re.compile(os.environ.get('MATCH') or '.',re.I);n=dt.datetime.utcnow()+dt.timedelta(hours=5.5)
+import time
+def ann(b):
+    for k in range(5):
+        try:return b.announcements(page_no=1,from_date=n-dt.timedelta(days=int(os.environ.get('DAYS') or 3)),to_date=n,scripcode=c).get('Table') or []
+        except Exception as e:p('retry',type(e).__name__);time.sleep(6)
+    return []
 with BSE(download_folder='/tmp') as b:
-    for r in (b.announcements(page_no=1,from_date=n-dt.timedelta(days=int(os.environ.get('DAYS') or 3)),to_date=n,scripcode=c).get('Table') or []):
+    for r in ann(b):
         t=(r.get('NEWSSUB') or '')+' '+(r.get('HEADLINE') or '')
         if not rx.search(t) or not r.get('ATTACHMENTNAME'):continue
         p('##',r.get('NEWS_DT'),t[:160])
