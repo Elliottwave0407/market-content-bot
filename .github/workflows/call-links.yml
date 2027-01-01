@@ -1,0 +1,48 @@
+name: call-links
+run-name: call-links ${{ github.event.inputs.mode }}
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "find (no AI: look for transcripts behind the letters) or read (AI: facts from the found ones)"
+        default: "find"
+      maxn:
+        default: "0"
+      budget_min:
+        default: "60"
+      codes:
+        description: "BSE codes, comma list (empty = all)"
+        default: ""
+concurrency:
+  group: call-links-${{ github.event.inputs.mode }}
+  cancel-in-progress: false
+permissions:
+  contents: write
+  actions: write
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 130
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt pypdf && sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils >/dev/null
+      - env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          SCHEMA_V: "4"
+          MODELS: "nvidia/nemotron-3-ultra-550b-a55b"
+          MODE: ${{ github.event.inputs.mode }}
+          MAXN: ${{ github.event.inputs.maxn }}
+          BUDGET_MIN: ${{ github.event.inputs.budget_min }}
+          CODES: ${{ github.event.inputs.codes }}
+        run: python -u scripts/call_links.py
+      - name: Save
+        if: always()
+        run: bash scripts/safe_push.sh "Calls behind links" store/concall_facts_link
+      - name: Next engine
+        if: always() && github.event.inputs.mode == 'read'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/next_engine.sh call-links

@@ -292,7 +292,7 @@ def main():
     done = load_done(); c, today = cursor()
     if os.path.basename(DIR) == "concall_facts":     # bring the NSE-gap reads (store/concall_facts_nse) into the main store so every loader, grader and coverage check sees them
         nd = os.path.join(store.ROOT, "concall_facts_nse"); nadd = nrep = 0
-        for f in glob.glob(os.path.join(nd, "????-??.jsonl")):
+        for f in glob.glob(os.path.join(nd, "????-??.jsonl")) + glob.glob(os.path.join(store.ROOT, "concall_facts_link", "????-??.jsonl")):      # and the transcripts found behind links (call_links.py)
             for ln in open(f, encoding="utf-8"):
                 try: r = json.loads(ln)
                 except Exception: continue
