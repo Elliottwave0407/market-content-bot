@@ -23,32 +23,42 @@ maps = nr.bse_maps()
 sym_of = json.load(open("state/symbols.json")).get("m", {})            # BSE code -> NSE symbol
 code_of = {v: k for k, v in sym_of.items()}
 
-cards, stubs = {}, {}
+def want_q(x):
+    """Label of the newest quarter that had ended before this filing (a filing of 14 Jan 2027 -> 'Dec-26')."""
+    try: d = datetime.strptime(str(x.get("an_dt"))[:11], "%d-%b-%Y")
+    except Exception: d = _t
+    qm = max([m for m in (3, 6, 9, 12) if m < d.month] or [12])
+    return nr.rf.qlabel(nr.rf.qcode(d.year if qm < d.month else d.year - 1, qm)), d.strftime("%Y-%m-%d")
+
+# 1 Jan 2027: a card covers a filing only when it is for the same quarter, or was made on or after the filing day.
+# Before this, any older card (September) hid a missing December card.
+cards, stubs = collections.defaultdict(dict), {}            # ident -> {quarter: card date}
 for f in glob.glob("store/results/*.jsonl"):
     for l in open(f, encoding="utf-8"):
         try: j = json.loads(l)
         except Exception: continue
         k = str(j.get("key") or ""); t = str(j.get("ticker") or "")
         ident = k.split("|")[0].replace("BSE ", "") if k.startswith("BSE") else (k.split("|")[1] if k.startswith("NSE|") else t.replace("BSE ", "").replace("NSE ", ""))
-        cards[ident] = j.get("ts")
+        q = k.split("|")[-2] if k.count("|") >= 2 else ""
+        cards[ident][q] = max(str(j.get("ts") or "")[:10], cards[ident].get(q, ""))
 for l in open("state/latency.log", encoding="utf-8", errors="ignore"):
     m = re.search(r" ready (\S+?)\|(\S+?)\|(\S+)", l)
     if m:
-        (stubs if m.group(3) in ("na", "nocons", "incomplete", "anomaly", "unverified") else cards).setdefault(m.group(1), l[:15])
-        if m.group(3) in ("na", "nocons", "incomplete", "anomaly", "unverified"): stubs[m.group(1)] = l.strip()[:220]
+        if m.group(3) in ("na", "nocons", "incomplete", "anomaly", "unverified"): stubs[(m.group(1), m.group(2))] = l.strip()[:220]
+        else: cards[m.group(1)].setdefault(m.group(2), "")
 try:      # seen.json 'posted' holds every card key, including stubs ('code|Sep-26|na')
     for k in json.load(open("state/seen.json"))["posted"]:
         a = k.split("|")
-        if len(a) >= 3 and a[1] in ("Sep-26", "Jun-26", "Mar-26", "Dec-25") and not k.startswith("NSE"):
-            (stubs if a[2] in ("na", "nocons", "incomplete", "anomaly", "unverified") else cards).setdefault(a[0], k)
-            if a[2] in ("na", "nocons", "incomplete", "anomaly", "unverified"): stubs[a[0]] = k
+        if len(a) >= 3 and re.match(r"(Mar|Jun|Sep|Dec)-\d\d$", a[1]) and not k.startswith("NSE"):
+            if a[2] in ("na", "nocons", "incomplete", "anomaly", "unverified"): stubs[(a[0], a[1])] = k
+            else: cards[a[0]].setdefault(a[1], "")
 except Exception as e:
     print("seen.json read error", repr(e)[:60])
 nse_posted = set()
 try: done_ids = set(map(str, json.load(open("state/nse_results.json"))["done"]))
 except Exception: done_ids = set()
 try:
-    nse_posted = {k.split("|")[1] for k in json.load(open("state/nse_results.json"))["posted"]}
+    nse_posted = {(k.split("|")[1], k.split("|")[2]) for k in json.load(open("state/nse_results.json"))["posted"] if k.count("|") >= 2}
 except Exception: pass
 
 seen, miss, ok, stub = {}, [], [], []
@@ -61,9 +71,12 @@ for x in rows:
     except Exception: code = None
     code = str(code) if code else code_of.get(sym)
     isin = x.get("sm_isin") or ""
-    has = (code and code in cards) or sym in cards or isin in cards or sym in nse_posted or isin in nse_posted
+    wq, fd = want_q(x)
+    def covered(i):
+        return bool(i) and ((i, wq) in nse_posted or wq in cards.get(i, {}) or any(t and t >= fd for t in cards.get(i, {}).values()))
+    has = covered(code) or covered(sym) or covered(isin)
     if has: ok.append(sym)
-    elif code and code in stubs: stub.append((sym, code, stubs[code]))
+    elif code and (code, wq) in stubs: stub.append((sym, code, stubs[(code, wq)]))
     else:
         board = "SME" if "emerge" in (x.get("smIndustry") or "").lower() or x.get("sm_isin", "")[:0] == "x" else "?"
         why = ("nse_done_no_card" if str(x.get("seq_id")) in done_ids else "never_processed_by_nse_route") + ("|bank_or_ins" if nr._fin_sym(sym) else "") + ("|sme_index" if (x.get("smIndustry") is not None and not code) else "")
