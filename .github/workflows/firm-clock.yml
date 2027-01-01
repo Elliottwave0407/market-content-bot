@@ -1,0 +1,39 @@
+name: firm-clock
+# One clock for every robot (ops/registry.json). Started every 10 minutes by cron-job.org; GitHub's own timetable is only the backup (it runs hours late).
+on:
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: "1 = only look, start nothing"
+        default: "0"
+  schedule:
+    - cron: "4,34 * * * *"
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: firm-clock
+  cancel-in-progress: false
+jobs:
+  c:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            ops
+            scripts/firm_clock.py
+            store/ops
+          sparse-checkout-cone-mode: false
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          DRY: ${{ github.event.inputs.dry || '0' }}
+        run: python3 -u scripts/firm_clock.py
+      - name: Save status
+        run: |
+          git config user.name market-content-bot && git config user.email bot@users.noreply.github.com
+          git add --sparse store/ops 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Firm clock status"
+          for i in 1 2 3 4 5 6; do git pull --rebase -q origin main && git push -q origin main && break; sleep $((RANDOM % 6 + 2)); done

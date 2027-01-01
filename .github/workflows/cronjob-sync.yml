@@ -5,6 +5,9 @@ on:
       dry:
         description: "1 = print the plan only, 0 = create/update the cron-job.org jobs"
         default: "1"
+      only:
+        description: "only jobs whose title holds one of these words, comma separated"
+        default: ""
 permissions:
   contents: read
 concurrency:
@@ -23,4 +26,5 @@ jobs:
       - env:
           CRONJOB_API_KEY: ${{ secrets.CRONJOB_API_KEY }}
           DRY: ${{ github.event.inputs.dry || '1' }}
+          ONLY: ${{ github.event.inputs.only || '' }}
         run: python scripts/cronjob_sync.py

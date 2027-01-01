@@ -1,0 +1,718 @@
+{
+ "about": "Every public robot of the firm: when it must run, what it must refresh. Read by scripts/firm_clock.py every 10 minutes.",
+ "robots": [
+  {
+   "wf": "results-poll",
+   "name": "Live results reader",
+   "dept": "Publishing",
+   "critical": 1,
+   "watch_only": 1,
+   "note": "Always on; an outside clock restarts it every 10 minutes"
+  },
+  {
+   "wf": "watchdog",
+   "name": "Starts the next reading engine",
+   "dept": "Operations",
+   "every_min": 30
+  },
+  {
+   "wf": "global-prices",
+   "name": "World markets, crude, metals",
+   "dept": "Data",
+   "at": [
+    "06:10",
+    "08:00"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "proof": "store/global",
+   "proof_h": 76,
+   "critical": 1
+  },
+  {
+   "wf": "price-history-nightly",
+   "name": "Daily prices, all companies",
+   "dept": "Data",
+   "at": [
+    "18:15"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "critical": 1
+  },
+  {
+   "wf": "price-history-nightly",
+   "name": "Daily prices, final",
+   "dept": "Data",
+   "at": [
+    "03:00"
+   ],
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "critical": 1
+  },
+  {
+   "wf": "news-hist",
+   "name": "Price-moving filings",
+   "dept": "Data",
+   "at": [
+    "05:50",
+    "20:50"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "proof": "store/news_hist",
+   "proof_h": 40
+  },
+  {
+   "wf": "ann-watch",
+   "name": "Filings of the 49 watchlist companies",
+   "dept": "Data",
+   "at": [
+    "06:40"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "proof": "store/ann_watch",
+   "proof_h": 100
+  },
+  {
+   "wf": "ann-all",
+   "name": "All exchange filings",
+   "dept": "Data",
+   "at": [
+    "23:00"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "inputs": {
+    "days": "3"
+   },
+   "proof": "store/ann_all",
+   "proof_h": 40,
+   "critical": 1
+  },
+  {
+   "wf": "flows-collect",
+   "name": "Bulk, block, pledge and shareholding",
+   "dept": "Data",
+   "at": [
+    "22:40"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "proof": "store/flows",
+   "proof_h": 100,
+   "critical": 1
+  },
+  {
+   "wf": "pit-new",
+   "name": "Insider trades",
+   "dept": "Data",
+   "at": [
+    "23:10"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "inputs": {
+    "dry": "0",
+    "start": "{today-12}"
+   },
+   "proof": "store/flows/pit26.jsonl",
+   "proof_h": 100,
+   "critical": 1
+  },
+  {
+   "wf": "fii-hist",
+   "name": "Institution flows",
+   "dept": "Data",
+   "at": [
+    "21:20"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "proof": "store/fii_dii",
+   "proof_h": 100
+  },
+  {
+   "wf": "mcap-snapshot",
+   "name": "Market value of every company",
+   "dept": "Data",
+   "at": [
+    "19:43"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "proof": "store/mcap",
+   "proof_h": 100
+  },
+  {
+   "wf": "prices-store",
+   "name": "Price store for result reactions",
+   "dept": "Data",
+   "at": [
+    "19:10"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "proof": "store/prices",
+   "proof_h": 100
+  },
+  {
+   "wf": "index-store",
+   "name": "Index levels",
+   "dept": "Data",
+   "at": [
+    "19:25"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "inputs": {
+    "from_date": "2026-10-01"
+   },
+   "proof": "store/indices",
+   "proof_h": 100
+  },
+  {
+   "wf": "sector-index",
+   "name": "Sector strength",
+   "dept": "Data",
+   "at": [
+    "20:30"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "proof": "store/sector_index",
+   "proof_h": 100,
+   "after": "prices-store"
+  },
+  {
+   "wf": "esm-snapshot",
+   "name": "Exchange watch lists",
+   "dept": "Data",
+   "every_min": 180,
+   "proof": "store/esm",
+   "proof_h": 100
+  },
+  {
+   "wf": "esm-history",
+   "name": "Watch list history",
+   "dept": "Data",
+   "at": [
+    "20:10"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  {
+   "wf": "symbols-refresh",
+   "name": "List of traded companies",
+   "dept": "Data",
+   "at": [
+    "02:13"
+   ],
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "wf": "results-refresh",
+   "name": "Quarterly results from filings",
+   "dept": "Data",
+   "at": [
+    "04:13"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "proof": "store/results_if",
+   "proof_h": 100,
+   "critical": 1
+  },
+  {
+   "wf": "bse-results-hist",
+   "name": "BSE results history",
+   "dept": "Data",
+   "at": [
+    "01:47"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "inputs": {
+    "dry": "0",
+    "maxn": "0",
+    "refresh": "1",
+    "budget_min": "150"
+   }
+  },
+  {
+   "wf": "bse-result-events",
+   "name": "Time of every result",
+   "dept": "Data",
+   "at": [
+    "01:20"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "wf": "bse-pdf-results",
+   "name": "Results that exist only as PDF",
+   "dept": "Data",
+   "at": [
+    "15:10"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "inputs": {
+    "dry": "0",
+    "maxn": "0",
+    "gem_cap": "450",
+    "retry": "1"
+   },
+   "pause": [
+    [
+     "01-13",
+     "02-20"
+    ],
+    [
+     "04-13",
+     "05-20"
+    ],
+    [
+     "07-13",
+     "08-20"
+    ],
+    [
+     "10-13",
+     "11-20"
+    ]
+   ]
+  },
+  {
+   "wf": "bse-pdf-balance",
+   "name": "Balance sheets that exist only as PDF",
+   "dept": "Data",
+   "at": [
+    "16:20"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "inputs": {
+    "dry": "0",
+    "maxn": "0",
+    "gem_cap": "450",
+    "retry": "1"
+   },
+   "pause": [
+    [
+     "01-13",
+     "02-20"
+    ],
+    [
+     "04-13",
+     "05-20"
+    ],
+    [
+     "07-13",
+     "08-20"
+    ],
+    [
+     "10-13",
+     "11-20"
+    ]
+   ]
+  },
+  {
+   "wf": "bse-balance-hist",
+   "name": "Older balance sheets since 2023",
+   "dept": "Data",
+   "at": [
+    "03:50",
+    "13:50",
+    "19:50"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "inputs": {
+    "dry": "0",
+    "maxn": "0"
+   },
+   "proof": "store/balance_hist_pdf",
+   "proof_h": 40,
+   "pause": [
+    [
+     "01-13",
+     "02-20"
+    ],
+    [
+     "04-13",
+     "05-20"
+    ],
+    [
+     "07-13",
+     "08-20"
+    ],
+    [
+     "10-13",
+     "11-20"
+    ]
+   ]
+  },
+  {
+   "wf": "ar-daily",
+   "name": "New annual reports",
+   "dept": "Reading",
+   "at": [
+    "23:13"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "wf": "concall-daily",
+   "name": "New call transcripts",
+   "dept": "Reading",
+   "at": [
+    "00:07"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "proof": "store/concalls",
+   "proof_h": 150
+  },
+  {
+   "wf": "concall-coverage",
+   "name": "Calls still missing",
+   "dept": "Reading",
+   "at": [
+    "08:50"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "wf": "concall-audit",
+   "name": "Checks call facts against the source",
+   "dept": "Checking",
+   "at": [
+    "01:20",
+    "07:20",
+    "13:20",
+    "19:20"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "wf": "ppt-daily",
+   "name": "New investor presentations",
+   "dept": "Reading",
+   "at": [
+    "22:10"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "wf": "ppt-audit",
+   "name": "Checks presentation facts",
+   "dept": "Checking",
+   "at": [
+    "02:50",
+    "08:50",
+    "14:50",
+    "20:50"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "wf": "data-integrity",
+   "name": "Stops if any data shrinks or goes stale",
+   "dept": "Checking",
+   "at": [
+    "04:07"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "proof": "store/_integrity",
+   "proof_h": 60,
+   "critical": 1
+  },
+  {
+   "wf": "universe-coverage",
+   "name": "Coverage of every listed company",
+   "dept": "Checking",
+   "at": [
+    "05:23"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "wf": "ledger-v2",
+   "name": "Gaps per company with reasons",
+   "dept": "Checking",
+   "at": [
+    "22:10"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "proof": "store/coverage/ledger_v2_summary.json",
+   "proof_h": 60
+  },
+  {
+   "wf": "number-audit",
+   "name": "Page numbers against filings",
+   "dept": "Checking",
+   "at": [
+    "22:20"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "proof": "store/coverage/number_audit.json",
+   "proof_h": 100
+  },
+  {
+   "wf": "coverage-audit",
+   "name": "Results filed but not shown",
+   "dept": "Checking",
+   "every_min": 180
+  },
+  {
+   "wf": "sector-map",
+   "name": "Sector of every company",
+   "dept": "Data",
+   "at": [
+    "03:17"
+   ],
+   "days": [
+    5
+   ],
+   "inputs": {
+    "budget_min": "100"
+   }
+  },
+  {
+   "wf": "site-publish",
+   "name": "Publishes the company pages",
+   "dept": "Publishing",
+   "at": [
+    "21:10"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "inputs": {
+    "deploy": "1"
+   },
+   "critical": 1,
+   "after": "sector-index"
+  },
+  {
+   "wf": "recap-daily",
+   "name": "Evening filings recap (Telegram)",
+   "dept": "Publishing",
+   "proof": "state/recap_posted.json",
+   "proof_h": 100,
+   "watch_only": 1,
+   "note": "PAUSED: silent since 23 Oct because GitHub ran it at 2 am. Starts again at 19:00 only after Mayank says yes",
+   "paused": 1
+  }
+ ]
+}
