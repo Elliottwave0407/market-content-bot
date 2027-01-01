@@ -1,12 +1,11 @@
 {
- "at": "2027-01-01T12:44",
+ "at": "2027-01-01T13:14",
  "counts": {
   "ok": 37,
+  "stale": 1,
   "paused": 1
  },
- "started": [
-  "ann-watch"
- ],
+ "started": [],
  "errors": [],
  "robots": {
   "results-poll": {
@@ -19,9 +18,9 @@
    "name": "World markets, crude, metals",
    "dept": "Data",
    "state": "ok",
-   "last_ok": "2027-01-01T11:52",
+   "last_ok": "2027-01-01T13:08",
    "slot": "2027-01-01T08:00",
-   "fresh": "2027-01-01T11:54"
+   "fresh": "2027-01-01T13:09"
   },
   "price-history-nightly@18:15": {
    "name": "Daily prices, all companies",
@@ -88,7 +87,7 @@
    "name": "Starts the next reading engine",
    "dept": "Operations",
    "state": "ok",
-   "last_ok": "2027-01-01T12:24"
+   "last_ok": "2027-01-01T13:08"
   },
   "news-hist@05:50": {
    "name": "Price-moving filings",
@@ -96,7 +95,7 @@
    "state": "ok",
    "last_ok": "2027-01-01T12:28",
    "slot": "2027-01-01T05:50",
-   "fresh": "2027-01-01T02:59"
+   "fresh": "2027-01-01T12:31"
   },
   "ann-watch@06:40": {
    "name": "Filings of the 49 watchlist companies",
@@ -104,7 +103,6 @@
    "state": "ok",
    "last_ok": "2026-12-31T13:24",
    "slot": "2027-01-01T06:40",
-   "started": "2027-01-01T12:44",
    "fresh": "2026-12-31T13:55"
   },
   "fii-hist@21:20": {
@@ -283,11 +281,20 @@
    "last_ok": "2026-12-27T06:28",
    "slot": "2026-12-26T03:17"
   },
-  "recap-daily": {
+  "recap-daily@19:00": {
    "name": "Evening filings recap (Telegram)",
    "dept": "Publishing",
+   "state": "stale",
+   "last_ok": "2027-01-01T02:07",
+   "slot": "2026-12-31T19:00",
+   "fresh": "2026-10-23T23:41",
+   "why": "its data file is older than allowed"
+  },
+  "content-desk@10:40": {
+   "name": "One checked draft a day for X",
+   "dept": "Publishing",
    "state": "paused",
-   "last_ok": "2027-01-01T02:07"
+   "last_ok": null
   }
  }
 }
