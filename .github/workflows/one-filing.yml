@@ -1,0 +1,27 @@
+name: one-filing
+on:
+  workflow_dispatch:
+    inputs:
+      code:
+        required: true
+      match:
+        default: '.'
+      days:
+        default: '3'
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests bse pypdf
+      - env:
+          CODE: ${{ github.event.inputs.code }}
+          MATCH: ${{ github.event.inputs.match }}
+          DAYS: ${{ github.event.inputs.days }}
+        run: python -u scripts/one_filing.py
