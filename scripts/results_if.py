@@ -52,7 +52,7 @@ def pd(s):
 def fetch(idx, sym):
     for a in range(4):
         try:
-            r = S.get(f"https://www.nseindia.com/api/integrated-filing-results?index={idx}&symbol={sym}&type=Integrated%20Filing-%20Financials", headers=H, timeout=50)
+            r = S.get(f"https://www.nseindia.com/api/integrated-filing-results?index={idx}&symbol={requests.utils.quote(sym, safe='')}&type=Integrated%20Filing-%20Financials", headers=H, timeout=50)
             if r.status_code in (401, 403): warm(); time.sleep(3 * (a + 1)); continue
             if r.status_code != 200: time.sleep(3 * (a + 1)); continue
             return r.json()

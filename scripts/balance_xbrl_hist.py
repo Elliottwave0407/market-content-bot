@@ -104,7 +104,7 @@ def pdt(s):
     return None
 def work(item):
     sym, (idx, isin, name) = item
-    r = get(f"https://www.nseindia.com/api/corporates-financial-results?index={idx}&symbol={sym}&period=Annual")
+    r = get(f"https://www.nseindia.com/api/corporates-financial-results?index={idx}&symbol={requests.utils.quote(sym, safe='')}&period=Annual")
     try: js = r.json() if r is not None else None
     except Exception: js = None
     if isinstance(js, dict): js = js.get("data", [])
