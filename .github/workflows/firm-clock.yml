@@ -6,6 +6,9 @@ on:
       dry:
         description: "1 = only look, start nothing"
         default: "0"
+      by:
+        description: "who started it (clock, guard, claude)"
+        default: "clock"
   schedule:
     - cron: "4,34 * * * *"
 permissions:

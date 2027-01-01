@@ -1,0 +1,53 @@
+name: content-desk
+# One checked draft a day, sent to the PRIVATE Telegram group with Post to X / Posted / Skip. Never posts to X. Started by the firm clock.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "auto = today's format; or topic, said, radar, breadth, calendar"
+        default: "auto"
+      send:
+        description: "1 = send to the private group, 0 = only build the picture"
+        default: "0"
+permissions:
+  contents: write
+concurrency:
+  group: content-desk
+  cancel-in-progress: false
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt pandas numpy
+      - env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          MARKET_CHAT_ID: ${{ secrets.TELEGRAM_NEWS_CHAT_ID }}
+          MODE: ${{ github.event.inputs.mode || 'auto' }}
+          SEND: ${{ github.event.inputs.send || '0' }}
+        run: |
+          case "$MODE" in
+            auto) python -u scripts/content_desk.py auto ;;
+            topic|said|radar|breadth|calendar) python -u scripts/content_desk.py make "$MODE" ;;
+            *) echo "unknown mode"; exit 1 ;;
+          esac
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: draft
+          path: out/draft_*.png
+          if-no-files-found: ignore
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name market-content-bot && git config user.email bot@users.noreply.github.com
+          git add store/drafts store/concall_themes store/sme_eps 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Content desk draft"
+          for i in 1 2 3 4 5 6; do git pull --rebase -q origin main && git push -q origin main && break; sleep $((RANDOM % 6 + 2)); done

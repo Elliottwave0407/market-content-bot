@@ -193,6 +193,9 @@ def build(day, max_items=80):
             x["key"] = ""
         if x["tag"] == "ORDER WIN" and x["score"] < 0:
             x["tag"] = "RISK"
+        # 1 Jan 2027: a merger that becomes effective is a plain fact, not bad news for the company that merges (Orient Cement was shown as -3)
+        if x["score"] < 0 and re.search(r"amalgamat|merger|demerger|scheme of arrangement", f"{x['head']} {x['detail']}"[:600], re.I) and not re.search(r"insolv|cirp|liquidat|default|reject|nclt (?:dismiss|refus)|withdraw", f"{x['head']} {x['detail']}"[:1500], re.I):
+            x["score"] = 0
         ln = nodec(strip_co(x["line"], x["company"]))
         if not CR.fits(ln):
             short += 1

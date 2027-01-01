@@ -23,13 +23,15 @@ def last_slot(r):
     for back in range(0,8):
         d=(now-dt.timedelta(days=back)).date()
         if d.weekday() not in r['days']:continue
-        for h in r['at']:
+        for h in (r['season_at'] if r.get('season_at') and season(r) else r['at']):
             s=dt.datetime.combine(d,dt.time(*map(int,h.split(':'))),IST)
             if s<=now and (best is None or s>best):best=s
         if best:break
     return best
-def paused(r):
-    m=now.strftime('%m-%d');return bool(r.get('paused')) or any(a<=m<=b for a,b in r.get('pause') or [])
+def season(r):
+    m=now.strftime('%m-%d');return any(a<=m<=b for a,b in r.get('pause') or [])
+def paused(r):      # nothing stops in the results season if it has a season timetable ("season_at"): it only moves to the quiet hours
+    return bool(r.get('paused')) or now.date().isoformat()<r.get('starts','') or (season(r) and not r.get('season_at'))
 out={};started=[];err=[];chk=now.minute<15 or not old
 def start(r):
     inp={k:re.sub(r'\{today-(\d+)\}',lambda m:(now.date()-dt.timedelta(days=int(m[1]))).isoformat(),v) for k,v in (r.get('inputs') or {}).items()}
@@ -63,7 +65,7 @@ for r in sorted(REG,key=lambda r:-r.get('critical',0)):
                 if dep and any(x['s'] in('in_progress','queued') for x in load(dep)):o['why']='waits for '+dep
                 elif len(started)<5:start(r);o['started']=now.isoformat()[:16]
                 else:o['why']='next round'
-        if r.get('proof') and not r.get('paused'):
+        if r.get('proof') and not paused(r):
             if chk or 'fresh' not in prev:
                 c=json.loads(gh(f"repos/{R}/commits?path={r['proof']}&per_page=1",'-q','[.[]|.commit.committer.date]'));o['fresh']=T(c[0]).isoformat()[:16] if c else None
             else:o['fresh']=prev['fresh']
@@ -75,6 +77,26 @@ cnt={};[cnt.__setitem__(v['state'],cnt.get(v['state'],0)+1) for v in out.values(
 S=dict(at=now.isoformat()[:16],counts=cnt,started=started,errors=err,robots=out);bad=[k for k,v in out.items() if v['state'] in('down','stale')]
 print(now.strftime('%d %b %H:%M IST'),'robots',len(out),cnt,'started',started,'errors',err);[print(' ',out[k]['state'],k,out[k].get('why','')) for k in bad]
 same=lambda d:{k:v.get('state') for k,v in (d.get('robots') or {}).items()};stale=not old or (now.replace(tzinfo=None)-dt.datetime.fromisoformat(old['at'])).total_seconds()>3300
+def record():
+    """one line a day in store/ops/uptime.jsonl: clock runs, planned runs, planned runs that succeeded"""
+    UF='store/ops/uptime.jsonl';y=now.date()-dt.timedelta(days=1);have=open(UF).read() if os.path.exists(UF) else ''
+    if f'"{y}"' in have or now.hour<1:return
+    a=dt.datetime.combine(y,dt.time(),IST);b=a+dt.timedelta(days=1);z=lambda t:t.astimezone(UTC).strftime('%Y-%m-%dT%H:%M:%SZ');plan=good=0;miss=[]
+    cl=int(json.loads(gh(f'repos/{R}/actions/workflows/firm-clock.yml/runs?created={z(a)}..{z(b)}&per_page=1','-q','.total_count')))
+    for r in REG:
+        if r.get('watch_only') or paused(r):continue
+        ok=[x['t'] for x in load(r['wf']) if x['c']=='success' and x['t']>=a]
+        if r.get('at'):
+            if y.weekday() not in r['days']:continue
+            for h in r['at']:
+                s0=dt.datetime.combine(y,dt.time(*map(int,h.split(':'))),IST);plan+=1;hit=any(s0-dt.timedelta(minutes=25)<=t for t in ok);good+=hit
+                if not hit:miss.append(r['wf']+'@'+h)
+        else:plan+=1;hit=bool(ok);good+=hit;miss+=[] if hit else [r['wf']]
+    os.makedirs('store/ops',exist_ok=True)
+    with open(UF,'a') as f:f.write(json.dumps(dict(day=str(y),clock_runs=cl,clock_expected=144,planned=plan,done=good,missed=miss))+'\n')
+    print('uptime',y,'clock',cl,'of 144, planned',plan,'done',good,'missed',miss)
 if DRY:print('DRY: nothing started');json.dump(S,open('/tmp/status.json','w'),indent=1);sys.exit()
+try:record()
+except Exception as e:print('uptime record skipped',str(e)[:100])
 if same(S)!=same(old) or stale or [x for x in started if x!='watchdog']:
     os.makedirs('store/ops',exist_ok=True);json.dump(S,open(SF,'w'),indent=1,ensure_ascii=False)

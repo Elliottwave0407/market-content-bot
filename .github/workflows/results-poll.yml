@@ -28,6 +28,12 @@ jobs:
       - run: pip install -r requirements.txt rapidocr-onnxruntime
       - name: OCR engine for scanned / garbled result PDFs
         run: sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr
+      - name: Guard the firm clock (background, cannot touch the reader)
+        if: github.event.inputs.send == '1'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: nohup setsid bash scripts/clock_guard.sh > /tmp/clock_guard.log 2>&1 &
       - name: Poll BSE result filings (loop)
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -52,6 +58,9 @@ jobs:
           SME_LIVE: "1"
           FIN_LIVE: "1"
         run: python scripts/poll_loop.py
+      - name: What the clock guard did
+        if: always() && github.event.inputs.send == '1'
+        run: tail -40 /tmp/clock_guard.log || true
       - name: Start the next run (chain)
         if: always() && github.event.inputs.send == '1'
         env:

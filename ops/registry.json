@@ -395,7 +395,11 @@
      "10-13",
      "11-20"
     ]
-   ]
+   ],
+   "season_at": [
+    "02:40"
+   ],
+   "note": "In the results season it runs once a night instead of stopping"
   },
   {
    "wf": "bse-pdf-balance",
@@ -436,7 +440,11 @@
      "10-13",
      "11-20"
     ]
-   ]
+   ],
+   "season_at": [
+    "03:30"
+   ],
+   "note": "In the results season it runs once a night instead of stopping"
   },
   {
    "wf": "bse-balance-hist",
@@ -479,7 +487,11 @@
      "10-13",
      "11-20"
     ]
-   ]
+   ],
+   "season_at": [
+    "04:40"
+   ],
+   "note": "In the results season it runs once a night instead of stopping"
   },
   {
    "wf": "ar-daily",
@@ -710,9 +722,46 @@
    "dept": "Publishing",
    "proof": "state/recap_posted.json",
    "proof_h": 100,
-   "watch_only": 1,
-   "note": "PAUSED: silent since 23 Oct because GitHub ran it at 2 am. Starts again at 19:00 only after Mayank says yes",
-   "paused": 1
+   "note": "On again from 1 Jan 2027 (Mayank: no agent is to be stopped). It was silent since 23 Oct because GitHub ran it at 2 am",
+   "at": [
+    "19:00"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "inputs": {
+    "day": "today",
+    "send": "1"
+   },
+   "starts": "2027-01-01"
+  },
+  {
+   "wf": "content-desk",
+   "name": "One checked draft a day for X",
+   "dept": "Publishing",
+   "at": [
+    "10:40"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "starts": "2027-01-04",
+   "inputs": {
+    "mode": "auto",
+    "send": "1"
+   },
+   "proof": "store/drafts",
+   "proof_h": 60
   }
  ]
 }
