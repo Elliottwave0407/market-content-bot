@@ -59,12 +59,24 @@ def one(isin):
     if old and old.get("n", 0) > d["n"] + 5: return isin, "kept_old_longer", None
     return isin, why, d
 import collections
-st = collections.Counter(); out = {}
-with ThreadPoolExecutor(6) as ex:
-    for isin, s, d in ex.map(one, isins):
-        st[s] += 1
-        if d: out[isin] = d
-for isin, d in out.items(): json.dump(d, open(os.path.join(PD, isin + ".json"), "w"), separators=(",", ":"))
+st = collections.Counter(); why = {}
+def sweep(L):
+    with ThreadPoolExecutor(6) as ex:
+        for isin, s, d in ex.map(one, L):
+            why[isin] = s
+            if d: json.dump(d, open(os.path.join(PD, isin + ".json"), "w"), separators=(",", ":"))
+def last(isin):
+    try: return json.load(open(os.path.join(PD, isin + ".json")))["to"]
+    except Exception: return ""
+sweep(isins)
+# 2 Jan 2027: the source publishes a day's candles over some minutes. At 03:05 it had none for 520 stocks, among them 267 of the largest, and the scores lost them. So: ask again for the ones left behind, up to three times.
+for rnd in range(3):
+    lst = {i: last(i) for i in isins if why.get(i) != "no_upstox"}; cnt = collections.Counter(lst.values()); new = max((d for d, n in cnt.items() if d and n >= 50), default="")
+    prev = max((d for d, n in cnt.items() if d and d < new and n >= 50), default=""); behind = [i for i, d in lst.items() if d and prev <= d < new or why.get(i) in ("fetch_failed", "budget")]
+    p("round", rnd + 1, "newest", new, "behind", len(behind))
+    if len(behind) < 60 or (time.time() - t0) / 60 > BUDGET - 12: break
+    time.sleep(480); sweep(behind)
+st.update(why.values())
 idx = {}
 for fn in os.listdir(PD):
     if fn.endswith(".json"):
@@ -73,4 +85,9 @@ for fn in os.listdir(PD):
 json.dump(idx, open(os.path.join(fp, "index.json"), "w"), separators=(",", ":"))
 newest = collections.Counter(v[1] for v in idx.values()).most_common(3)
 p("price update", len(isins), "asked", dict(st), "files", len(idx), "newest dates", newest, round(time.time() - t0), "s")
-publish()
+# a day on which big companies are missing must not pass as done: the firm clock starts a failed robot once more
+try:
+    mc = json.load(open("store/mcap/mcap.json")); top = newest[0][0]; miss = [i for i, v in idx.items() if float((mc.get(i) or {}).get("m") or 0) > 10000 and v[1] < top]
+    p("large companies without", top, ":", len(miss)); publish()
+    if want == "ALL" and len(miss) > 25: sys.exit(1)
+except (OSError, ValueError, KeyError): publish()
