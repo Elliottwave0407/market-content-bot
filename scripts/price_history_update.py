@@ -68,6 +68,12 @@ def sweep(L):
 def last(isin):
     try: return json.load(open(os.path.join(PD, isin + ".json")))["to"]
     except Exception: return ""
+if want == "ALL":      # only what is missing, the largest companies first: the source refuses a second round of 5,600 questions in one night
+    try: mc_ = {k: float(v.get("m") or 0) for k, v in json.load(open("store/mcap/mcap.json")).items()}
+    except Exception: mc_ = {}
+    ist = dt.datetime.utcnow() + dt.timedelta(hours=5, minutes=30); e = ist.date() - dt.timedelta(days=1)
+    while e.weekday() > 4: e -= dt.timedelta(days=1)
+    full = isins; isins = sorted([i for i in full if last(i) < e.isoformat()], key=lambda i: -mc_.get(i, 0)); p("day wanted", e, "already there", len(full) - len(isins), "to ask", len(isins))
 sweep(isins)
 # 2 Jan 2027: the source publishes a day's candles over some minutes. At 03:05 it had none for 520 stocks, among them 267 of the largest, and the scores lost them. So: ask again for the ones left behind, up to three times.
 for rnd in range(3):

@@ -8,4 +8,4 @@ n=$(gh api "repos/$R/actions/workflows/ar-deep.yml/runs?per_page=20" -q "[.workf
 [ "${n:-0}" -gt 0 ] && { echo "second lane already running"; exit 0; }
 a=$(python3 scripts/ar_deep_remaining.py 2025 | tail -1); b=$(python3 scripts/ar_deep_remaining.py 2026 | tail -1); echo "left FY25 $a, FY26 $b"
 if [ "${b:-0}" -gt 25 ]; then fy=2026; elif [ "${a:-0}" -gt 25 ]; then fy=2025; else echo "nothing left"; exit 0; fi
-gh api -X POST "repos/$R/actions/workflows/ar-deep.yml/dispatches" -f ref=main -f "inputs[fy]=$fy" -f 'inputs[dry]=0' -f 'inputs[maxn]=400' -f 'inputs[budget_min]=100' -f 'inputs[model]=super' -f 'inputs[chunk]=15000' -f 'inputs[outer]=7' && echo "started FY$fy"
+gh api -X POST "repos/$R/actions/workflows/ar-deep.yml/dispatches" -f ref=main -f "inputs[fy]=$fy" -f 'inputs[dry]=0' -f 'inputs[maxn]=400' -f 'inputs[budget_min]=100' -f 'inputs[model]=super' -f 'inputs[chunk]=15000' -f 'inputs[outer]=4' && echo "started FY$fy"

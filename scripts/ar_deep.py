@@ -106,20 +106,32 @@ def mend(s):
         elif c == "," and st: cut = (i, "".join(reversed(st)))
     try: return json.loads(s[:cut[0]] + cut[1]) if cut else None
     except Exception: return None
+_pace = {"gap": 1.6, "next": 0.0}; _pl = threading.Lock()
+def slot():
+    """Pace keeper (2 Jan 2027): the free model takes about 40 questions a minute. More at once only brought refusals (149 refusals for 81 answers). Every question waits for its turn; a refusal slows all of them, an answer speeds them up a little."""
+    with _pl: t = max(time.time(), _pace["next"]); _pace["next"] = t + _pace["gap"]
+    d = t - time.time()
+    if d > 0: time.sleep(d)
+def pace(ok):
+    with _pl:
+        if ok: _pace["gap"] = max(1.35, _pace["gap"] * .985)
+        else: _pace["gap"] = min(12., _pace["gap"] * 1.2); _pace["next"] = max(_pace["next"], time.time() + 8)
 def loops(s):
     """True when the end of an answer repeats itself: the model ran in circles until the length limit, so there is nothing more to get by asking again."""
     e = re.sub(r"\d+", "0", s[-160:]); return len(s) > 1500 and re.sub(r"\d+", "0", s).count(e[:80]) >= 4
 def ask(text, depth=0):
     """2 Jan 2027: a quarter of the answers were cut off at the length limit, and the same question was then sent five more times with the same result. Now: a cut answer means the part is split in two; a badly written answer is mended or asked once more."""
     bad_json = 0
-    for a in range(6):
+    for a in range(9):
+        slot()
         if time.time() > HARD: return None
         t1 = time.time()
         try:
             r = requests.post("https://integrate.api.nvidia.com/v1/chat/completions", headers={"Authorization": "Bearer " + NV}, timeout=300,
                 json={"model": MODEL, "messages": [{"role": "user", "content": PROMPT + "\n\nPART:\n" + text}], "max_tokens": MAXTOK, "temperature": 0 if not bad_json else .3, "chat_template_kwargs": {"enable_thinking": False}})
             _n(r.status_code); k_ = "s" + str(r.status_code); _tm[k_] = round(_tm.get(k_, 0) + time.time() - t1)
-            if r.status_code in (429, 502, 503, 504): time.sleep(15 * (a + 1)); continue
+            pace(r.status_code != 429)
+            if r.status_code in (429, 502, 503, 504): time.sleep(4); continue
             if r.status_code != 200: return None
             c0 = r.json()["choices"][0]; s = re.sub(r"<think>.*?</think>", "", c0["message"].get("content") or "", flags=re.S)
         except Exception as e: _n(type(e).__name__); time.sleep(8); continue
@@ -264,4 +276,4 @@ def one(isin):
 with ThreadPoolExecutor(OUTER) as pool:
     list(pool.map(one, todo))
 print("numbers not found in the text (removed):", _ex[:40])
-print("answers", _st, "seconds", _tm, "numbers", _chk); print("done", n)
+print("answers", _st, "seconds", _tm, "gap", round(_pace["gap"], 2), "numbers", _chk); print("done", n)
