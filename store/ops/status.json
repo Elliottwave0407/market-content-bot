@@ -1,13 +1,13 @@
 {
- "at": "2027-01-01T20:54",
+ "at": "2027-01-01T21:14",
  "counts": {
   "ok": 41,
   "stale": 1,
   "paused": 1
  },
  "started": [
-  "news-hist",
-  "ppt-audit"
+  "site-publish",
+  "watchdog"
  ],
  "errors": [],
  "robots": {
@@ -84,22 +84,23 @@
    "dept": "Publishing",
    "state": "ok",
    "last_ok": "2027-01-01T16:17",
-   "slot": "2026-12-31T21:10"
+   "slot": "2027-01-01T21:10",
+   "started": "2027-01-01T21:14"
   },
   "watchdog": {
    "name": "Starts the next reading engine",
    "dept": "Operations",
    "state": "ok",
-   "last_ok": "2027-01-01T20:34"
+   "last_ok": "2027-01-01T20:34",
+   "started": "2027-01-01T21:14"
   },
   "news-hist@05:50": {
    "name": "Price-moving filings",
    "dept": "Data",
    "state": "ok",
-   "last_ok": "2027-01-01T12:28",
+   "last_ok": "2027-01-01T20:54",
    "slot": "2027-01-01T20:50",
-   "started": "2027-01-01T20:54",
-   "fresh": "2027-01-01T12:31"
+   "fresh": "2027-01-01T20:57"
   },
   "ann-watch@06:40": {
    "name": "Filings of the 49 watchlist companies",
@@ -147,14 +148,14 @@
    "state": "ok",
    "last_ok": "2027-01-01T20:34",
    "slot": "2027-01-01T20:30",
-   "fresh": "2027-01-01T16:17"
+   "fresh": "2027-01-01T20:35"
   },
   "esm-snapshot": {
    "name": "Exchange watch lists",
    "dept": "Data",
    "state": "ok",
    "last_ok": "2027-01-01T20:04",
-   "fresh": "2027-01-01T13:42"
+   "fresh": "2027-01-01T20:45"
   },
   "esm-history@20:10": {
    "name": "Watch list history",
@@ -246,9 +247,8 @@
    "name": "Checks presentation facts",
    "dept": "Checking",
    "state": "ok",
-   "last_ok": "2027-01-01T16:45",
-   "slot": "2027-01-01T20:50",
-   "started": "2027-01-01T20:54"
+   "last_ok": "2027-01-01T20:54",
+   "slot": "2027-01-01T20:50"
   },
   "universe-coverage@05:23": {
    "name": "Coverage of every listed company",
@@ -307,7 +307,7 @@
    "state": "ok",
    "last_ok": "2027-01-01T20:44",
    "slot": "2027-01-01T20:40",
-   "fresh": "2027-01-01T13:42"
+   "fresh": "2027-01-01T20:45"
   },
   "sme-halves@01:10": {
    "name": "Half-year results of SME companies (BSE)",
