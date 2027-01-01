@@ -173,6 +173,8 @@ def radar():
     if r.returncode or not m: return None
     n = list(map(int, m.groups())); ev = J("store/esm_history/events.json"); last = max(e["eff"] for e in ev); fails = []
     if (dt.date.fromisoformat(DAY) - dt.date.fromisoformat(last)).days > 7: fails.append("watch list older than a week: " + last)
+    bn = J("store/esm/bse_latest.json")["notice"][:8]; bd = dt.datetime.strptime(bn, "%Y%m%d").date()
+    if (dt.date.fromisoformat(DAY) - bd).days > 7: fails.append(f"BSE watch list is from {bd}")
     cap = (f"SME stocks on the exchange watch list (ESM)\nNSE Emerge: {n[0]} stocks, {n[3]} entered and {n[4]} left in the last 7 days.\nBSE SME: {n[5]} stocks, {n[8]} entered and {n[9]} left.\n\n"
            "On this list a stock trades only for delivery, with a 5% or 2% daily limit. Check yours before the next order.")
     tw = f"SME stocks under extra surveillance (ESM): NSE {n[0]}, BSE {n[5]}. In the last 7 days {n[3] + n[8]} entered and {n[4] + n[9]} left.\n\nDelivery only, 5% or 2% daily limit. Is one of yours on it?"

@@ -81,12 +81,15 @@ try:
     else: prev_no = None
     new = 0; fail = []
     for n in order:
-        if n in done: continue
+        if n in done and not str(done[n]).startswith("try"): continue
         if time.time() - T0 > BUDGET: p("budget reached"); break
         pdf = get(f"https://www.bseindia.com/downloads/UploadDocs/Notices/{n}/{n}.pdf")
         lk = link_of(pdf) if pdf and pdf[:4] == b"%PDF" else None
         xl = get(lk) if lk else None
-        if not xl: fail.append(n); done[n] = "fail"; continue
+        if not xl:      # 1 Jan 2027: wait for it instead of skipping it, because every list is compared with the one before; given up after three runs
+            k = int(str(done.get(n, "try0"))[3:] or 0) + 1; fail.append(n)
+            if k < 3: done[n] = f"try{k}"; p("notice not readable yet, next run starts from it:", n); break
+            done[n] = "fail"; continue
         try: cur = consolidated(xl)
         except Exception as e:
             p("unreadable annexure", n, type(e).__name__, xl[:4]); cur = None

@@ -759,6 +759,28 @@
    },
    "proof": "store/content_desk",
    "proof_h": 60
+  },
+  {
+   "wf": "bse-esm-history",
+   "name": "BSE watch list for SME stocks",
+   "dept": "Data",
+   "at": [
+    "08:40",
+    "20:40"
+   ],
+   "days": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "inputs": {
+    "from_date": "{today-25}"
+   },
+   "proof": "store/esm/bse_latest.json",
+   "proof_h": 100
   }
  ]
 }
