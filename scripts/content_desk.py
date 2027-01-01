@@ -3,7 +3,7 @@ usage: python3 scripts/content_desk.py auto            the format of the weekday
        python3 scripts/content_desk.py make FORMAT     topic | said | radar | breadth | calendar
 Env: SEND=1 sends the draft to the PRIVATE Telegram group with Post to X / Posted / Skip (nothing is ever posted to X by this robot). DAY=YYYY-MM-DD, OUT=folder, TOPIC=name.
 Every draft is written to store/content_desk/<day>.json with the numbers it used and the gate result. A draft that fails one check is not sent."""
-import os, sys, re, json, glob, gzip, subprocess, collections, datetime as dt
+import os, sys, re, json, glob, gzip, time, subprocess, collections, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30)); NOW = dt.datetime.now(IST)
 DAY = os.environ.get("DAY") or NOW.date().isoformat(); SEND = os.environ.get("SEND") == "1"; OUT = os.environ.get("OUT", "out"); os.makedirs(OUT, exist_ok=True)
@@ -131,7 +131,13 @@ def calendar():
     import tempfile, theme as T, cards_market as CM
     from bse import BSE
     a = dt.date.fromisoformat(DAY); b = a + dt.timedelta(days=7)
-    with BSE(download_folder=tempfile.mkdtemp()) as x: L = x.resultCalendar(dt.datetime.combine(a, dt.time()), dt.datetime.combine(b, dt.time()))
+    L = None
+    for k in range(6):      # BSE often answers slowly: six tries over about eight minutes
+        try:
+            with BSE(download_folder=tempfile.mkdtemp()) as x: L = x.resultCalendar(dt.datetime.combine(a, dt.time()), dt.datetime.combine(b, dt.time()))
+            break
+        except Exception as e: print("calendar try", k + 1, type(e).__name__, str(e)[:80]); time.sleep(30 * (k + 1))
+    if L is None: raise RuntimeError("BSE did not answer")
     mc = {str(v.get("s")): (k, v) for k, v in J("store/mcap/mcap.json").items()}; by = collections.defaultdict(dict); n = 0
     print("calendar rows", len(L), str(L[:1])[:300])
     for r in L:
