@@ -1,10 +1,14 @@
 {
- "at": "2027-01-02T05:14",
+ "at": "2027-01-02T05:24",
  "counts": {
-  "ok": 42,
+  "ok": 41,
+  "retry": 1,
   "paused": 1
  },
- "started": [],
+ "started": [
+  "watchdog",
+  "universe-coverage"
+ ],
  "errors": [],
  "robots": {
   "results-poll": {
@@ -25,14 +29,14 @@
    "name": "Daily prices, all companies",
    "dept": "Data",
    "state": "ok",
-   "last_ok": "2027-01-02T03:04",
+   "last_ok": "2027-01-02T04:21",
    "slot": "2027-01-01T18:15"
   },
   "price-history-nightly@03:00": {
    "name": "Daily prices, final",
    "dept": "Data",
    "state": "ok",
-   "last_ok": "2027-01-02T03:04",
+   "last_ok": "2027-01-02T04:21",
    "slot": "2027-01-02T03:00"
   },
   "ann-all@23:00": {
@@ -86,7 +90,8 @@
    "name": "Starts the next reading engine",
    "dept": "Operations",
    "state": "ok",
-   "last_ok": "2027-01-02T04:54"
+   "last_ok": "2027-01-02T04:54",
+   "started": "2027-01-02T05:24"
   },
   "news-hist@05:50": {
    "name": "Price-moving filings",
@@ -247,9 +252,11 @@
   "universe-coverage@05:23": {
    "name": "Coverage of every listed company",
    "dept": "Checking",
-   "state": "ok",
+   "state": "retry",
    "last_ok": "2027-01-01T09:36",
-   "slot": "2027-01-01T05:23"
+   "why": "failed 1 time(s) since 02 Jan 05:23",
+   "slot": "2027-01-02T05:23",
+   "started": "2027-01-02T05:24"
   },
   "ledger-v2@22:10": {
    "name": "Gaps per company with reasons",
