@@ -1,12 +1,12 @@
 {
- "at": "2027-01-01T13:24",
+ "at": "2027-01-01T13:44",
  "counts": {
-  "ok": 37,
+  "ok": 38,
   "stale": 1,
   "paused": 1
  },
  "started": [
-  "concall-audit"
+  "watchdog"
  ],
  "errors": [],
  "robots": {
@@ -82,14 +82,15 @@
    "name": "Publishes the company pages",
    "dept": "Publishing",
    "state": "ok",
-   "last_ok": "2027-01-01T11:59",
+   "last_ok": "2027-01-01T13:27",
    "slot": "2026-12-31T21:10"
   },
   "watchdog": {
    "name": "Starts the next reading engine",
    "dept": "Operations",
    "state": "ok",
-   "last_ok": "2027-01-01T13:08"
+   "last_ok": "2027-01-01T13:08",
+   "started": "2027-01-01T13:44"
   },
   "news-hist@05:50": {
    "name": "Price-moving filings",
@@ -103,7 +104,7 @@
    "name": "Filings of the 49 watchlist companies",
    "dept": "Data",
    "state": "ok",
-   "last_ok": "2026-12-31T13:24",
+   "last_ok": "2027-01-01T12:44",
    "slot": "2027-01-01T06:40",
    "fresh": "2026-12-31T13:55"
   },
@@ -127,8 +128,8 @@
    "name": "Price store for result reactions",
    "dept": "Data",
    "state": "ok",
-   "last_ok": "2027-01-01T02:10",
-   "slot": "2026-12-31T19:10",
+   "last_ok": "2027-01-01T13:25",
+   "slot": "2026-12-31T21:40",
    "fresh": "2027-01-01T02:12"
   },
   "index-store@19:25": {
@@ -143,7 +144,7 @@
    "name": "Sector strength",
    "dept": "Data",
    "state": "ok",
-   "last_ok": "2027-01-01T02:35",
+   "last_ok": "2027-01-01T13:25",
    "slot": "2026-12-31T20:30",
    "fresh": "2026-12-31T01:58"
   },
@@ -230,9 +231,8 @@
    "name": "Checks call facts against the source",
    "dept": "Checking",
    "state": "ok",
-   "last_ok": "2027-01-01T08:49",
-   "slot": "2027-01-01T13:20",
-   "started": "2027-01-01T13:24"
+   "last_ok": "2027-01-01T13:24",
+   "slot": "2027-01-01T13:20"
   },
   "ppt-daily@22:10": {
    "name": "New investor presentations",
@@ -297,7 +297,15 @@
    "name": "One checked draft a day for X",
    "dept": "Publishing",
    "state": "paused",
-   "last_ok": "2027-01-01T13:22"
+   "last_ok": "2027-01-01T13:39"
+  },
+  "bse-esm-history@08:40": {
+   "name": "BSE watch list for SME stocks",
+   "dept": "Data",
+   "state": "ok",
+   "last_ok": "2027-01-01T13:40",
+   "slot": "2027-01-01T08:40",
+   "fresh": "2027-01-01T13:42"
   }
  }
 }
