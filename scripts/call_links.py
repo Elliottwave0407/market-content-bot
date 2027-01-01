@@ -75,8 +75,8 @@ def company(c, L, name):
         try: U = links_in(b)
         except Exception: U = []
         why["letters" if U else "letters without a link"] += 1
-        for u in U: (pdfs if re.search(r"\.pdf(\?|$)|transcript[^/]*$", u, re.I) else pages).append(u)
-    pages = list(dict.fromkeys(pages))[:8]; pdfs = list(dict.fromkeys(pdfs)); more = []
+        for u in U: (pdfs if re.search(r"\.pdf(\?|$)", u, re.I) else pages).append(u)
+    pages = sorted(dict.fromkeys(pages), key=lambda u: 0 if re.search("transcri", u, re.I) else 1)[:16]; pdfs = list(dict.fromkeys(pdfs)); more = []
     for u in pages:
         s, b, fin = get(u)
         if b[:1024].find(b"%PDF") >= 0: pdfs.append(u); continue
@@ -85,6 +85,8 @@ def company(c, L, name):
             a = html.unescape(m[1].replace("\\/", "/")); ctx = re.sub(r"<[^>]+>", " ", t[max(0, m.start() - 250): m.end() + 250])
             sc = 2 * bool(re.search(r"transcri", a, re.I)) + bool(re.search(r"transcri", ctx, re.I)) + bool(re.search(r"earning|con-?call|conference|analyst", a + ctx, re.I))
             if sc: more.append((-sc, up.urljoin(fin, a)))
+        for m in re.finditer(r"""href=["']([^"']+)["'][^>]*>((?:(?!</a>).){0,300})""", t, re.I | re.S):      # a link named transcript whose address does not end in .pdf
+            if re.search(r"transcri", m[1] + m[2], re.I) and not re.search(r"\.pdf|^#|javascript|mailto|\.mp[34]", m[1], re.I): more.append((-2, up.urljoin(fin, html.unescape(m[1]))))
     best = {}
     for k, u in more: best[u] = min(k, best.get(u, 0))
     pdfs += sorted(best, key=best.get)
@@ -105,7 +107,7 @@ def find():
     try: I = json.load(open(IDX))
     except Exception: I = {}
     pick = [x for x in os.environ.get("CODES", "").split(",") if x]
-    C = sorted([c for c in L if L[c] and (not pick or c in pick) and (pick or (I.get(c) or {}).get("tries", 0) < 2)], key=lambda c: -cap.get(c, 0))[:MAXN or None]; lock = threading.Lock(); tot = collections.Counter(); print("companies to look at", len(C), "letters", sum(len(L[c]) for c in C), flush=True)
+    C = sorted([c for c in L if L[c] and (not pick or c in pick) and (pick or (I.get(c) or {}).get("tries", 0) < 2 or max(r["day"] for r in L[c]) > (I.get(c) or {}).get("seen", ""))], key=lambda c: -cap.get(c, 0))[:MAXN or None]; lock = threading.Lock(); tot = collections.Counter(); print("companies to look at", len(C), "letters", sum(len(L[c]) for c in C), flush=True)
     def one(c):
         if time.time() - T0 > BUDGET: return
         try: T, why = company(c, L[c], nm[c])
@@ -115,7 +117,7 @@ def find():
             if d in used: continue
             used.add(d); z = min((r for r in L[c] if 0 <= (dt.date.fromisoformat(r["day"]) - dt.date.fromisoformat(d)).days <= 60), key=lambda r: r["day"]); R.append({"key": z["key"], "code": c, "name": nm[c], "day": z["day"], "call": d, "url": u, "words": n})
         with lock:
-            old = {x["key"]: x for x in (I.get(c) or {}).get("calls", [])}; old.update({x["key"]: x for x in R}); I[c] = {"name": nm[c], "calls": list(old.values()), "why": why, "tries": (I.get(c) or {}).get("tries", 0) + 1}; json.dump(I, open(IDX, "w"), indent=0, ensure_ascii=False); tot["companies with calls"] += bool(R); tot["calls"] += len(R); tot["companies"] += 1
+            old = {x["key"]: x for x in (I.get(c) or {}).get("calls", [])}; old.update({x["key"]: x for x in R}); I[c] = {"name": nm[c], "calls": list(old.values()), "why": why, "seen": max(r["day"] for r in L[c]), "tries": (I.get(c) or {}).get("tries", 0) + 1}; json.dump(I, open(IDX, "w"), indent=0, ensure_ascii=False); tot["companies with calls"] += bool(R); tot["calls"] += len(R); tot["companies"] += 1
             print(f"{nm[c][:38]:38} letters {len(L[c]):3} calls {len(R):3}", why, flush=True)
     with ThreadPoolExecutor(int(os.environ.get("WORKERS") or 8)) as ex: list(ex.map(one, C))
     print("RESULT", dict(tot)); state()
