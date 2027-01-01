@@ -22,6 +22,12 @@ on:
         default: ""
       outer:
         default: "3"
+      chunk:
+        description: "characters per part (40000 usual; the second model finds more with smaller parts)"
+        default: "40000"
+      force:
+        description: "1 = read the listed ISINs again (tests)"
+        default: "0"
 concurrency:
   group: ar-deep${{ github.event.inputs.fetch_only == '1' && '-test' || '' }}${{ github.event.inputs.model }}
   cancel-in-progress: false
@@ -46,6 +52,9 @@ jobs:
           MAXN: ${{ github.event.inputs.maxn || '5' }}
           BUDGET_MIN: ${{ github.event.inputs.budget_min || '60' }}
           WORKERS: "6"
+          CHUNK: ${{ github.event.inputs.chunk || '40000' }}
+          MAXCHUNKS: ${{ github.event.inputs.chunk == '15000' && '200' || '75' }}
+          FORCE: ${{ github.event.inputs.force || '0' }}
           OUTER: ${{ github.event.inputs.outer || '3' }}
           MODEL: ${{ github.event.inputs.model == 'super' && 'nvidia/nemotron-3.5-super-vl-120b-a12b' || 'nvidia/nemotron-3-ultra-550b-a55b' }}
           FETCH_ONLY: ${{ github.event.inputs.fetch_only || '0' }}

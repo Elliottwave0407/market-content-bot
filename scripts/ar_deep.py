@@ -149,7 +149,7 @@ _lk = threading.Lock(); _ocr = threading.Lock(); OUTER = int(os.environ.get("OUT
 def _cut(x):      # 1 Jan 2027: read up to part 25 only although the report is longer (601 large reports: notes to the accounts never read)
     try: d = json.load(open(OUT + "%s_%d.json" % (x, FY)))
     except Exception: return False
-    return (not d.get("skip")) and int(d.get("chunks") or 0) == 25 and int(d.get("chars") or 0) > 25 * CHUNK and int(d.get("tail_tries") or 0) < 2
+    return (not d.get("skip")) and int(d.get("chunks") or 0) == 25 and int(d.get("chars") or 0) > 25 * int(d.get("chunk") or 40000) and int(d.get("tail_tries") or 0) < 2
 def _partial(x):      # 4 Dec: a report saved with failed chunks is incomplete: read it again (kept only if the new read is at least as complete)
     fn = OUT + "%s_%d.json" % (x, FY)
     try:
@@ -162,7 +162,9 @@ def _again(x):      # a skipped report is work left: the old skip word, or not d
 try: _mc = {k: float(v.get("m") or 0) for k, v in json.load(open(R + "mcap/mcap.json")).items()}
 except Exception: _mc = {}
 want = list(dict.fromkeys(list(want) + ([] if os.environ.get("ISINS") else list(recs))))
+FORCE = os.environ.get("FORCE") == "1"
 todo = sorted([x for x in want if recs.get(x) and _again(x)], key=lambda x: -_mc.get(x, 0)) + [x for x in want if recs.get(x) and not os.path.exists(OUT + "%s_%d.json" % (x, FY))] + sorted([x for x in want if recs.get(x) and _cut(x)], key=lambda x: -_mc.get(x, 0)) + [x for x in want if recs.get(x) and _partial(x)]      # 5 Dec: new reports first, partial re-reads after (re-reads of 24-chunk reports were eating whole runs)
+if FORCE: todo = [x for x in want if recs.get(x)]      # tests: read again
 def one(isin):
     global n
     with _lk:
@@ -182,7 +184,7 @@ def one(isin):
             json.dump({"isin": isin, "fy": FY, "src": r["url"], "skip": "scanned_no_text" if pdf else "not_downloaded", "why": why_, "mb": round(len(pdf) / 1e6, 1) if pdf else 0, "chars": len(t), "ocr_tried": bool(pdf), "tries": tr + 1}, open(fn, "w")); print(isin, r.get("name", "")[:24], "SKIP", "scanned" if pdf else why_, len(t), flush=True); return
         cs, total = chunks(t); acc = {}; ok = 0; base_ = None
         if os.environ.get("FETCH_ONLY") == "1": print(isin, r.get("name", "")[:26], "OCR" if isocr else "FETCHED", round(len(pdf) / 1e6, 1), "MB chars", total, "parts", len(cs), why_, flush=True); return
-        if _cut(isin) and len(cs) > 25: base_ = json.load(open(fn)); cs = cs[25:]; acc = base_.get("facts") or {}
+        if _cut(isin) and len(t) > 1_000_000: base_ = json.load(open(fn)); cs, _ = chunks(t[925_000:]); acc = base_.get("facts") or {}      # parts end up to 3,000 characters early, so start a little before the old cut
         with ThreadPoolExecutor(int(os.environ.get("WORKERS", "6"))) as ex:
             res = list(ex.map(ask, cs))
         for k_i, f in enumerate(res):          # one more try for any chunk that failed (14% of reports had a failed chunk)
@@ -214,7 +216,7 @@ def one(isin):
                     old["reread"] = _old_re + 1; json.dump(old, open(fn, "w"), indent=1)      # remember the attempt so the same reports are not retried forever
                     print(isin, "re-read no better (%d/%d), kept old" % (ok, len(cs))); return
             except Exception: pass
-        json.dump({"isin": isin, "name": r["name"], "fy": FY, "src": r["url"], "model": MODEL, "chars": total, "chunks": len(cs), "chunks_ok": ok, **({"ocr": True} if isocr else {}), "reread": (int(_old_re) + 1 if os.path.exists(fn) else 0), "facts": acc}, open(fn, "w"), indent=1)
+        json.dump({"isin": isin, "name": r["name"], "fy": FY, "src": r["url"], "model": MODEL, "chunk": CHUNK, "chars": total, "chunks": len(cs), "chunks_ok": ok, **({"ocr": True} if isocr else {}), "reread": (int(_old_re) + 1 if os.path.exists(fn) else 0), "facts": acc}, open(fn, "w"), indent=1)
         print(isin, r["name"][:26], "chars", total, "chunks %d/%d" % (ok, len(cs)), "%ds" % (time.time() - t0), "answers", _st, "numbers", _chk, flush=True)
     except Exception as e: print(isin, "error", str(e)[:80])
 with ThreadPoolExecutor(OUTER) as pool:
