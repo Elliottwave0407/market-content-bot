@@ -1,6 +1,6 @@
 """Annual report DEEP reader (pilot, 25 Nov 2026). Reads the WHOLE report in chunks, extracts literal facts only (no PDF stored), merges across chunks.
 Writes store/<OUT_DIR>/<ISIN>_<FY>.json. Key from env NVIDIA_API_KEY (never printed). env: OUT_DIR, FY, ISINS (comma list) or MAXN, BUDGET_MIN, CHUNK, MAXCHUNKS."""
-import os, re, io, json, time, zipfile, subprocess, tempfile, sys, requests
+import os, re, io, json, time, zipfile, subprocess, tempfile, sys, requests, bisect
 from concurrent.futures import ThreadPoolExecutor
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "store") + "/"
 OUT = R + os.environ.get("OUT_DIR", "annual_report_deep_dry") + "/"; os.makedirs(OUT, exist_ok=True)
@@ -96,9 +96,32 @@ def ask(text):
             if r.status_code in (429, 502, 503, 504): time.sleep(15 * (a + 1)); continue
             if r.status_code != 200: return None
             s = re.sub(r"<think>.*?</think>", "", r.json()["choices"][0]["message"].get("content") or "", flags=re.S)
-            m = re.search(r"\{.*\}", s, re.S); return json.loads(m.group(0)) if m else None
+            m = re.search(r"\{.*\}", s, re.S); return check(json.loads(m.group(0)), text) if m else None
         except Exception as e: _st[type(e).__name__] = _st.get(type(e).__name__, 0) + 1; time.sleep(8)
     return None
+_chk = {"kept": 0, "dropped": 0}; _ex = []
+def check(o, text):
+    """1 Jan 2027: every number in an answer must stand in the part it came from, as printed or converted to crore (lakh, million, thousand, rupees). Otherwise the number is removed, the fact stays."""
+    T = []
+    for z in re.findall(r"(?<![\w.])\d[\d,]*\.?\d*", text):
+        try: T.append(float(z.replace(",", "").rstrip(".")))
+        except ValueError: pass
+    T.sort()
+    def there(x):
+        i = bisect.bisect_left(T, x)
+        return any(0 <= k < len(T) and abs(T[k] - x) <= max(.006 * abs(x), 1e-9) for k in (i - 1, i, i + 1))
+    def walk(d, k=None):
+        if isinstance(d, dict): return {a: walk(b, a) for a, b in d.items()}
+        if isinstance(d, list): return [walk(b, k) for b in d]
+        if k and (k.endswith("_cr") or k.endswith("_pct") or k in ("employees", "dividend_per_share")) and d not in (None, ""):
+            try: v = abs(float(str(d).replace(",", "").replace("%", "")))
+            except ValueError: _chk["dropped"] += 1; return None
+            good = v == 0 or there(v) or (k.endswith("_cr") and any(there(v * m) for m in (100, 10, 1e4, 1e7, 1e5)))
+            _chk["kept" if good else "dropped"] += 1
+            if not good and len(_ex) < 40: _ex.append((k, d))
+            return d if good else None
+        return d
+    return walk(o)
 def merge(acc, new):
     for k, v in (new or {}).items():
         if v in (None, "", [], {}): continue
@@ -192,8 +215,9 @@ def one(isin):
                     print(isin, "re-read no better (%d/%d), kept old" % (ok, len(cs))); return
             except Exception: pass
         json.dump({"isin": isin, "name": r["name"], "fy": FY, "src": r["url"], "model": MODEL, "chars": total, "chunks": len(cs), "chunks_ok": ok, **({"ocr": True} if isocr else {}), "reread": (int(_old_re) + 1 if os.path.exists(fn) else 0), "facts": acc}, open(fn, "w"), indent=1)
-        print(isin, r["name"][:26], "chars", total, "chunks %d/%d" % (ok, len(cs)), "%ds" % (time.time() - t0), "answers", _st, flush=True)
+        print(isin, r["name"][:26], "chars", total, "chunks %d/%d" % (ok, len(cs)), "%ds" % (time.time() - t0), "answers", _st, "numbers", _chk, flush=True)
     except Exception as e: print(isin, "error", str(e)[:80])
 with ThreadPoolExecutor(OUTER) as pool:
     list(pool.map(one, todo))
+print("numbers not found in the text (removed):", _ex[:40])
 print("done", n)
