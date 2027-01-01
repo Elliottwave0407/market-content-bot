@@ -1,15 +1,13 @@
 {
- "at": "2027-01-01T11:52",
+ "at": "2027-01-01T12:04",
  "counts": {
   "ok": 37,
   "paused": 1
  },
  "started": [
-  "global-prices",
-  "watchdog",
-  "news-hist",
-  "ann-watch",
-  "esm-snapshot"
+  "concall-coverage",
+  "ppt-audit",
+  "coverage-audit"
  ],
  "errors": [],
  "robots": {
@@ -23,10 +21,9 @@
    "name": "World markets, crude, metals",
    "dept": "Data",
    "state": "ok",
-   "last_ok": "2026-12-31T12:49",
+   "last_ok": "2027-01-01T11:52",
    "slot": "2027-01-01T08:00",
-   "started": "2027-01-01T11:52",
-   "fresh": "2026-12-31T12:51"
+   "fresh": "2027-01-01T11:54"
   },
   "price-history-nightly@18:15": {
    "name": "Daily prices, all companies",
@@ -86,15 +83,14 @@
    "name": "Publishes the company pages",
    "dept": "Publishing",
    "state": "ok",
-   "last_ok": "2027-01-01T07:38",
+   "last_ok": "2027-01-01T11:59",
    "slot": "2026-12-31T21:10"
   },
   "watchdog": {
    "name": "Starts the next reading engine",
    "dept": "Operations",
    "state": "ok",
-   "last_ok": "2027-01-01T05:59",
-   "started": "2027-01-01T11:52"
+   "last_ok": "2027-01-01T11:52"
   },
   "news-hist@05:50": {
    "name": "Price-moving filings",
@@ -102,7 +98,6 @@
    "state": "ok",
    "last_ok": "2027-01-01T02:54",
    "slot": "2027-01-01T05:50",
-   "started": "2027-01-01T11:52",
    "fresh": "2027-01-01T02:59"
   },
   "ann-watch@06:40": {
@@ -111,7 +106,6 @@
    "state": "ok",
    "last_ok": "2026-12-31T13:24",
    "slot": "2027-01-01T06:40",
-   "started": "2027-01-01T11:52",
    "fresh": "2026-12-31T13:55"
   },
   "fii-hist@21:20": {
@@ -158,9 +152,8 @@
    "name": "Exchange watch lists",
    "dept": "Data",
    "state": "ok",
-   "last_ok": "2027-01-01T06:06",
-   "started": "2027-01-01T11:52",
-   "fresh": "2027-01-01T06:07"
+   "last_ok": "2027-01-01T11:52",
+   "fresh": "2027-01-01T11:53"
   },
   "esm-history@20:10": {
    "name": "Watch list history",
@@ -233,7 +226,7 @@
    "state": "ok",
    "last_ok": "2026-12-31T16:47",
    "slot": "2027-01-01T08:50",
-   "why": "next round"
+   "started": "2027-01-01T12:04"
   },
   "concall-audit@01:20": {
    "name": "Checks call facts against the source",
@@ -255,7 +248,7 @@
    "state": "ok",
    "last_ok": "2027-01-01T02:55",
    "slot": "2027-01-01T08:50",
-   "why": "next round"
+   "started": "2027-01-01T12:04"
   },
   "universe-coverage@05:23": {
    "name": "Coverage of every listed company",
@@ -285,7 +278,7 @@
    "dept": "Checking",
    "state": "ok",
    "last_ok": "2027-01-01T06:16",
-   "why": "next round"
+   "started": "2027-01-01T12:04"
   },
   "sector-map@03:17": {
    "name": "Sector of every company",
