@@ -39,4 +39,4 @@ jobs:
           git add --sparse store/ops 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -q -m "Firm clock status"
-          for i in 1 2 3 4 5 6; do git pull --rebase -q origin main && git push -q origin main && break; sleep $((RANDOM % 6 + 2)); done
+          for i in 1 2 3 4 5 6; do git pull --rebase --autostash -q origin main && git push -q origin main && break; sleep $((RANDOM % 6 + 2)); done

@@ -25,4 +25,4 @@ jobs:
         run: |
           git config user.name "bot"; git config user.email "bot@users.noreply.github.com"
           git add store/esm_history/bse_events.json store/esm_history/bse_processed.json store/esm/bse_latest.json || true
-          git diff --cached --quiet || (git commit -m "BSE ESM history update" && for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; done)
+          git diff --cached --quiet || (git commit -m "BSE ESM history update" && for i in 1 2 3; do git pull -q --rebase --autostash origin main && git push -q origin HEAD:main && break; done)

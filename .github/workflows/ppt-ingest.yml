@@ -43,7 +43,7 @@ jobs:
           git add store/ppt_facts 2>/dev/null || true; git add store/ppt_facts_dry 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -q -m "Presentation facts"
-          for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep 4; done
+          for i in 1 2 3 4; do git pull --rebase --autostash -q origin main && git push -q origin main && break; sleep 4; done
       - name: Hand over to the next engine (one NVIDIA engine at a time)
         if: always()
         env:

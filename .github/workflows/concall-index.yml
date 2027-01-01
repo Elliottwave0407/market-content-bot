@@ -46,7 +46,7 @@ jobs:
               set -- $r
               HIST_FROM=$1 HIST_TO=$2 python scripts/concall_themes.py || true
               git add store/concall_themes 2>/dev/null || true
-              git diff --cached --quiet || { git commit -q -m "Concall theme counts $1 to $2"; for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep 4; done; }
+              git diff --cached --quiet || { git commit -q -m "Concall theme counts $1 to $2"; for i in 1 2 3 4; do git pull --rebase --autostash -q origin main && git push -q origin main && break; sleep 4; done; }
             done
           else
             python scripts/concall_themes.py
@@ -58,4 +58,4 @@ jobs:
           git add store/concall_themes 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -q -m "Concall theme counts"
-          for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep 4; done
+          for i in 1 2 3 4; do git pull --rebase --autostash -q origin main && git push -q origin main && break; sleep 4; done

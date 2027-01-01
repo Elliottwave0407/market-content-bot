@@ -36,4 +36,4 @@ jobs:
           git add store/results_if 2>/dev/null || true; git add store/results_if_dry 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -q -m "Results history listing"
-          for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep 4; done
+          for i in 1 2 3 4; do git pull --rebase --autostash -q origin main && git push -q origin main && break; sleep 4; done

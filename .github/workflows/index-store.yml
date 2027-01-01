@@ -34,7 +34,7 @@ jobs:
           git add -A store/indices 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -q -m "Index store update"
-          for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep 4; done
+          for i in 1 2 3 4; do git pull --rebase --autostash -q origin main && git push -q origin main && break; sleep 4; done
       - name: Continue the backfill if days remain
         if: github.event_name == 'workflow_dispatch'
         env:

@@ -33,4 +33,4 @@ jobs:
           git add store/mcap 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -q -m "Market-cap snapshot"
-          for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep 4; done
+          for i in 1 2 3 4; do git pull --rebase --autostash -q origin main && git push -q origin main && break; sleep 4; done

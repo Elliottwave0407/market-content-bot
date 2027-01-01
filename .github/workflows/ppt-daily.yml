@@ -54,11 +54,11 @@ jobs:
           git add store/ppt_listing store/ppt_facts 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -q -m "Presentation listing (daily)"
-          for i in 1 2 3 4; do git pull --rebase -q origin main && git push -q origin main && break; sleep 4; done
+          for i in 1 2 3 4; do git pull --rebase --autostash -q origin main && git push -q origin main && break; sleep 4; done
       - name: Make sure an engine is running (one NVIDIA engine at a time)
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          git pull --rebase -q origin main || true
+          git pull --rebase --autostash -q origin main || true
           bash scripts/next_engine.sh ppt-daily

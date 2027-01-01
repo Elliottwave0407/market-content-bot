@@ -58,7 +58,7 @@ jobs:
           git add store/balance_hist_pdf_dry 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -q -m "Older balance sheets from BSE PDFs"
-          for i in 1 2 3 4 5 6; do git pull --rebase -q origin main && git push -q origin main && break; sleep 5; done
+          for i in 1 2 3 4 5 6; do git pull --rebase --autostash -q origin main && git push -q origin main && break; sleep 5; done
       - name: Continue while filings remain and the free quota lasts
         if: success() && (github.event_name == 'schedule' || github.event.inputs.dry == '0') && github.event.inputs.maxn != '30'
         env:

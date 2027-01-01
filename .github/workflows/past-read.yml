@@ -44,11 +44,11 @@ jobs:
           for d in store/past_listing store/past_calls store/past_decks; do [ -d $d ] && git add $d; done
           git diff --cached --quiet && exit 0
           git commit -q -m "Past calls and decks read"
-          for i in 1 2 3 4 5 6; do git pull --rebase -q origin main && git push -q origin main && break; sleep $((RANDOM % 8 + 3)); done
+          for i in 1 2 3 4 5 6; do git pull --rebase --autostash -q origin main && git push -q origin main && break; sleep $((RANDOM % 8 + 3)); done
       - if: always()
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           [ "${{ github.event.inputs.chain }}" != "1" ] && exit 0
-          git pull --rebase -q origin main || true
+          git pull --rebase --autostash -q origin main || true
           bash scripts/next_engine.sh past-read

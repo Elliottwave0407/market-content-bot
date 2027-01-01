@@ -7,7 +7,7 @@ for p in "$@"; do git add "$p" 2>/dev/null || true; done
 git diff --cached --quiet && { echo "nothing to save"; exit 0; }
 git commit -q -m "$MSG"
 for i in 1 2 3; do
-  if git pull --rebase -q origin main && git push -q origin main; then echo "pushed"; exit 0; fi
+  if git pull --rebase --autostash -q origin main && git push -q origin main; then echo "pushed"; exit 0; fi
   git rebase --abort 2>/dev/null
   echo "conflict or push failure (attempt $i): union and retry"
   rm -rf /tmp/mine && mkdir -p /tmp/mine && for p in "$@"; do [ -d "$p" ] && mkdir -p /tmp/mine/$(basename $p) && cp -r $p/. /tmp/mine/$(basename $p)/; done

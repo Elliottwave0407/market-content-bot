@@ -47,4 +47,4 @@ jobs:
           for d in store/results_bse_old store/balance_2018 store/flows store/news_hist; do [ -d $d ] && git add $d; done
           git diff --cached --quiet && exit 0
           git commit -q -m "History from 2018: ${{ matrix.lane }}"
-          for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q origin main && git push -q origin main && break; sleep $((RANDOM % 10 + 3)); done
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase --autostash -q origin main && git push -q origin main && break; sleep $((RANDOM % 10 + 3)); done

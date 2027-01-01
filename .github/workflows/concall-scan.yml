@@ -41,7 +41,7 @@ jobs:
           git add store state/mcap_cache.json 2>/dev/null || true
           git diff --cached --quiet && exit 0
           git commit -q -m "Concall scan data"
-          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin main && break; sleep 3; done
+          for i in 1 2 3; do git pull --rebase --autostash -q origin main && git push -q origin main && break; sleep 3; done
       - name: Publish shortlist to the preview-cards branch
         if: always()
         run: |
