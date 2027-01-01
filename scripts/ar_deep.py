@@ -50,6 +50,23 @@ def text_of(pdf):
     with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
         f.write(pdf); f.flush()
         return subprocess.run(["pdftotext", "-layout", f.name, "-"], capture_output=True, text=True, timeout=600).stdout
+def ocr_of(pdf):
+    """scanned report: pages to pictures, then tesseract on all cores. About a second a page. Facts from it carry ocr = true and are never shown on a page without a second check."""
+    from concurrent.futures import ThreadPoolExecutor as TP
+    d = tempfile.mkdtemp(); f = d + "/a.pdf"; open(f, "wb").write(pdf); t_ = time.time(); MAXP = int(os.environ.get("OCR_PAGES", "320"))
+    try:
+        n = int(re.search(r"Pages:\s+(\d+)", subprocess.run(["pdfinfo", f], capture_output=True, text=True, timeout=60).stdout).group(1))
+    except Exception: n = MAXP
+    def page(i):
+        try:
+            subprocess.run(["pdftoppm", "-r", "150", "-gray", "-f", str(i), "-l", str(i), "-singlefile", "-png", f, f"{d}/p{i}"], capture_output=True, timeout=90)
+            return subprocess.run(["tesseract", f"{d}/p{i}.png", "-", "-l", "eng", "--psm", "6"], capture_output=True, text=True, timeout=120, env={**os.environ, "OMP_THREAD_LIMIT": "1"}).stdout
+        except Exception: return ""
+        finally:
+            if os.path.exists(f"{d}/p{i}.png"): os.remove(f"{d}/p{i}.png")
+    with TP(4) as ex: L = list(ex.map(page, range(1, min(n, MAXP) + 1)))
+    os.remove(f); print("   ocr", len(L), "pages", sum(map(len, L)), "chars", round(time.time() - t_), "s", flush=True)
+    return "\n".join(L)
 def chunks(t):
     t = re.sub(r"[ \t]+", " ", t); t = re.sub(r"\n\s*\n+", "\n", t); out = []; i = 0
     while i < len(t) and len(out) < MAXCH:
@@ -92,7 +109,7 @@ PRI = R + "annual_report_deep/_priority.json"
 want = [x for x in os.environ.get("ISINS", "").split(",") if x] or (json.load(open(PRI)) if os.path.exists(PRI) else list(recs))
 t0 = time.time(); n = 0
 import threading
-_lk = threading.Lock(); OUTER = int(os.environ.get("OUTER", "3"))      # 4 Dec: read several reports at once (one report at a time took ~2 min each; calls are latency-bound, 429s were rare)
+_lk = threading.Lock(); _ocr = threading.Lock(); OUTER = int(os.environ.get("OUTER", "3"))      # 4 Dec: read several reports at once (one report at a time took ~2 min each; calls are latency-bound, 429s were rare)
 def _cut(x):      # 1 Jan 2027: read up to part 25 only although the report is longer (601 large reports: notes to the accounts never read)
     try: d = json.load(open(OUT + "%s_%d.json" % (x, FY)))
     except Exception: return False
@@ -105,7 +122,7 @@ def _partial(x):      # 4 Dec: a report saved with failed chunks is incomplete: 
 def _again(x):      # a skipped report is work left: the old skip word, or not downloaded fewer than three times
     try: d = json.load(open(OUT + "%s_%d.json" % (x, FY)))
     except Exception: return False
-    return bool(d.get("skip")) and (d["skip"] == "no_text_or_unfetchable" or (d["skip"] == "not_downloaded" and int(d.get("tries") or 0) < 3))
+    return bool(d.get("skip")) and (d["skip"] == "no_text_or_unfetchable" or (d["skip"] == "scanned_no_text" and not d.get("ocr_tried")) or (d["skip"] == "not_downloaded" and int(d.get("tries") or 0) < 3))
 try: _mc = {k: float(v.get("m") or 0) for k, v in json.load(open(R + "mcap/mcap.json")).items()}
 except Exception: _mc = {}
 want = list(dict.fromkeys(list(want) + ([] if os.environ.get("ISINS") else list(recs))))
@@ -117,15 +134,18 @@ def one(isin):
         n += 1
     r = recs.get(isin); fn = OUT + "%s_%d.json" % (isin, FY)
     try:
-        pdf, why_ = fetch(r); t = text_of(pdf) if pdf else ""
+        pdf, why_ = fetch(r); t = text_of(pdf) if pdf else ""; isocr = False
+        if pdf and len(t) < 8000:
+            with _ocr: t2 = ocr_of(pdf)
+            if len(t2) >= 8000: t, isocr = t2, True
         if os.environ.get("FETCH_ONLY") == "1" and len(t) < 8000: print(isin, r.get("name", "")[:26], "NO TEXT", "scan" if pdf else "not downloaded", why_, flush=True); return
         if len(t) < 8000:      # two different things: could not be downloaded (tried again on later runs) and no text inside (a scan)
             tr = 0
             try: tr = int(json.load(open(fn)).get("tries") or 0)
             except Exception: pass
-            json.dump({"isin": isin, "fy": FY, "src": r["url"], "skip": "scanned_no_text" if pdf else "not_downloaded", "why": why_, "mb": round(len(pdf) / 1e6, 1) if pdf else 0, "chars": len(t), "tries": tr + 1}, open(fn, "w")); print(isin, r.get("name", "")[:24], "SKIP", "scanned" if pdf else why_, len(t), flush=True); return
+            json.dump({"isin": isin, "fy": FY, "src": r["url"], "skip": "scanned_no_text" if pdf else "not_downloaded", "why": why_, "mb": round(len(pdf) / 1e6, 1) if pdf else 0, "chars": len(t), "ocr_tried": bool(pdf), "tries": tr + 1}, open(fn, "w")); print(isin, r.get("name", "")[:24], "SKIP", "scanned" if pdf else why_, len(t), flush=True); return
         cs, total = chunks(t); acc = {}; ok = 0; base_ = None
-        if os.environ.get("FETCH_ONLY") == "1": print(isin, r.get("name", "")[:26], "FETCHED", round(len(pdf) / 1e6, 1), "MB chars", total, "parts", len(cs), why_, flush=True); return
+        if os.environ.get("FETCH_ONLY") == "1": print(isin, r.get("name", "")[:26], "OCR" if isocr else "FETCHED", round(len(pdf) / 1e6, 1), "MB chars", total, "parts", len(cs), why_, flush=True); return
         if _cut(isin) and len(cs) > 25: base_ = json.load(open(fn)); cs = cs[25:]; acc = base_.get("facts") or {}
         with ThreadPoolExecutor(int(os.environ.get("WORKERS", "6"))) as ex:
             res = list(ex.map(ask, cs))
@@ -158,7 +178,7 @@ def one(isin):
                     old["reread"] = _old_re + 1; json.dump(old, open(fn, "w"), indent=1)      # remember the attempt so the same reports are not retried forever
                     print(isin, "re-read no better (%d/%d), kept old" % (ok, len(cs))); return
             except Exception: pass
-        json.dump({"isin": isin, "name": r["name"], "fy": FY, "src": r["url"], "model": MODEL, "chars": total, "chunks": len(cs), "chunks_ok": ok, "reread": (int(_old_re) + 1 if os.path.exists(fn) else 0), "facts": acc}, open(fn, "w"), indent=1)
+        json.dump({"isin": isin, "name": r["name"], "fy": FY, "src": r["url"], "model": MODEL, "chars": total, "chunks": len(cs), "chunks_ok": ok, **({"ocr": True} if isocr else {}), "reread": (int(_old_re) + 1 if os.path.exists(fn) else 0), "facts": acc}, open(fn, "w"), indent=1)
         print(isin, r["name"][:26], "chars", total, "chunks %d/%d" % (ok, len(cs)), "%ds" % (time.time() - t0), flush=True)
     except Exception as e: print(isin, "error", str(e)[:80])
 with ThreadPoolExecutor(OUTER) as pool:
