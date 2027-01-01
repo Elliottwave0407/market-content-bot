@@ -59,7 +59,7 @@ def rows(x, raw):
         if not re.match(r"Disclosure\d+", c): continue
         pc = lambda *k: (lambda v: None if v is None else round(v * 100, 4))(num(pick(f, *k)))
         out.append({"id": f'{x.get("appId")}-{c[10:]}', "sym": x.get("symbol"), "isin": head.get("ISINCode") or head.get("ISIN"), "at": x.get("broadcastDateTime") or x.get("exchdisstime"), "rev": x.get("prevAppId") or None,
-            "cat": pick(f, "CategoryOfPerson"), "typ": pick(f, "SecuritiesAcquiredOrDisposedTransactionType"), "mode": pick(f, "ModeOfAcquisitionOrDisposal"), "sec": pick(f, "SecuritiesAcquiredOrDisposedTypeOfSecurity", "TypeOfSecurity", "SecuritiesHeldPriorToAcquisitionOrDisposalTypeOfSecurity"),
+            "cat": pick(f, "CategoryOfPerson"), "typ": pick(f, "SecuritiesAcquiredOrDisposedTransactionType"), "mode": pick(f, "ModeOfAcquisitionOrDisposal"), "sec": pick(f, "TypeOfInstrument", "SecuritiesAcquiredOrDisposedTypeOfSecurity", "TypeOfSecurity", "SecuritiesHeldPriorToAcquisitionOrDisposalTypeOfSecurity"),
             "q": num(pick(f, "SecuritiesAcquiredOrDisposedNumberOfSecurity")), "val": num(pick(f, "SecuritiesAcquiredOrDisposedValueOfSecurity")),
             "b": pc("SecuritiesHeldPriorToAcquisitionOrDisposalPercentageOfShareholding"), "a": pc("SecuritiesHeldPostAcquistionOrDisposalPercentageOfShareholding", "SecuritiesHeldPostAcquisitionOrDisposalPercentageOfShareholding"),
             "d": pick(f, "DateOfAllotmentAdviceOrAcquisitionOfSharesOrSaleOfSharesSpecifyFromDate"), "d2": pick(f, "DateOfAllotmentAdviceOrAcquisitionOfSharesOrSaleOfSharesSpecifyToDate")})
