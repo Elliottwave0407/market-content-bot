@@ -25,6 +25,11 @@ jobs:
           python-version: "3.12"
           cache: pip
           cache-dependency-path: requirements.txt
+      - uses: actions/cache@v4      # daily price files for the breadth card, so they are not downloaded again every week
+        with:
+          path: data/prices2
+          key: content-desk-prices-${{ github.run_id }}
+          restore-keys: content-desk-prices-
       - run: pip install -r requirements.txt pandas numpy
       - env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
