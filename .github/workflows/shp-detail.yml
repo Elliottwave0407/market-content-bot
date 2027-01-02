@@ -11,7 +11,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: shp-detail
+  group: shp-detail-${{ github.event.inputs.years }}
   cancel-in-progress: false
 jobs:
   r:

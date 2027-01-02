@@ -34,6 +34,16 @@ def names(z, new):
         if k and q is not None: o.append([k, re.sub(r"\s+", " ", html.unescape(v)).strip().upper()[:90], round(q * (100 if new else 1), 3)])
     return o
 MID = {**NEW, "mf": "MutualFundsOrUti", "gov": "Goverments"}      # filings of September 2022 to mid 2025: today's groups, old way of writing (found 2 Jan 2027: 17,000 filings had no fund totals)
+def pledge(z, new, o):
+    """% of the promoters' own shares that are pledged or encumbered in any other way (pl). None = the filing does not say."""
+    t, c = ("EncumberedSharesHeldAsPercentageOfTotalNumberOfShares", "ShareholdingOfPromoterAndPromoterGroup_ContextI") if new else ("PledgedOrEncumberedSharesHeldAsPercentageOfTotalNumberOfShares", "ShareholdingOfPromoterAndPromoterGroupI")
+    m = re.search(r"<[\w-]+:" + t + r'\b[^>]*contextRef="' + c + r'"[^>]*>([^<]+)<', z)
+    try:
+        if m: v = float(m[1]) * (100 if new else 1); return round(v, 2) if 0 <= v <= 100.5 else None
+    except ValueError: return None
+    f = [x.strip().lower() for x in re.findall(r"<[\w-]+:WhetherAnySharesHeldByPromotersAre(?:Pledge|Encumbered)\w*[^>]*>([^<]*)<", z)]
+    return 0. if not o.get("prom") or (f and "true" not in f) else None
+PLQ = os.environ.get("PLQ") or "2025-12"      # quarters from here on are read again when they have no pledge field yet
 def read(z):
     new = "_ContextI" in z; mid = not new and 'contextRef="InstitutionsDomesticI"' in z; M = NEW if new else MID if mid else OLD; o = {}; P = {}; N = {}
     for tag, c, v in re.findall(r'<[\w-]+:(ShareholdingAsAPercentageOfTotalNumberOfShares|NumberOfShareholders)\b[^>]*contextRef="([^"]+)"[^>]*>([^<]+)<', z):
@@ -47,7 +57,7 @@ def read(z):
     if "inst" in o: o["dii"] = round(o["inst"] - o.get("fii", 0) - o.pop("fvci", 0), 3); o.pop("inst")
     for a, t in (("n", "ShareholdingPattern"), ("n_small", M["small"]), ("n_mf", M["mf"]), ("n_fii", M["fii"])):
         if t in N: o[a] = int(N[t])
-    o["h"] = names(z, new)
+    o["h"] = names(z, new); o["pl"] = pledge(z, new, o)
     if "pub" in o and not o.get("mf") and not any(k in "maifbpvs" for k, _, _ in o["h"]): o.setdefault("fii", 0.); o.setdefault("dii", 0.)      # no fund of any kind is named: truly none. Otherwise the gap stays visible and the filing is read again
     return o
 SHOW = []
@@ -60,7 +70,7 @@ def day(u, x):
 def main(arg):
     now = dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5, minutes=30)
     a, b = (now - dt.timedelta(days=12), now) if arg == "new" else (dt.datetime(int(arg), 1, 1), min(dt.datetime(int(arg), 12, 31), now.replace(tzinfo=None))); y = b.year; fn = f"store/shp/{y}.jsonl.gz"; os.makedirs("store/shp", exist_ok=True)
-    old = [json.loads(l) for l in gzip.open(fn, "rt")] if os.path.exists(fn) else []; old = [r for r in old if "h" in r and ("fii" in r or r["q"] < "2022-09")]; seen = {r["u"] for r in old}; warm(); L = {}; d = a; rows = 0
+    old = [json.loads(l) for l in gzip.open(fn, "rt")] if os.path.exists(fn) else []; old = [r for r in old if "h" in r and ("fii" in r or r["q"] < "2022-09") and ("pl" in r or r["q"] < PLQ)]; seen = {r["u"] for r in old}; warm(); L = {}; d = a; rows = 0
     while d.date() <= b.date():
         e = min(d + dt.timedelta(days=9), b)
         for ix in ("equities", "sme"):
@@ -90,6 +100,6 @@ def main(arg):
             for r in sorted(old + out, key=lambda r: (r["isin"] or "", r["q"], r["at"] or "")): f.write(json.dumps(r, separators=(",", ":")) + "\n")
         os.replace(fn + ".t", fn)
     print("answers", WHY); [print("  no figures:", *q) for q in SHOW]
-    print("added", len(out), "without figures", bad, "left", len(todo) - len(out) - bad, "file now", len(old) + len(out), "with foreign funds", sum("fii" in r for r in out), "with Indian funds", sum("dii" in r for r in out), "with named institutions", sum(bool(r["h"]) for r in out), "names", sum(len(r["h"]) for r in out))
+    print("added", len(out), "without figures", bad, "left", len(todo) - len(out) - bad, "file now", len(old) + len(out), "with a pledge figure", sum(r.get("pl") is not None for r in out), "some shares pledged", sum(bool(r.get("pl")) for r in out), "with foreign funds", sum("fii" in r for r in out), "with Indian funds", sum("dii" in r for r in out), "with named institutions", sum(bool(r["h"]) for r in out), "names", sum(len(r["h"]) for r in out))
     if len(todo) > 50 and len(out) < .6 * len(todo) and time.time() - T0 < BUD: sys.exit(1)
 if __name__ == "__main__": main(sys.argv[1])
