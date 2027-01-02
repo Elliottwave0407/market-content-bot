@@ -1,6 +1,6 @@
 """Insider trades reported to BSE (companies listed only on BSE are in no NSE list), from BSE's own older public page. Free, no AI. Names of persons are not kept, only the category (Promoter, Director ...).
 python3 scripts/pit_bse.py 2026-12-20 2027-01-02      -> store/flows/pit_bse.jsonl (added, no doubles)      without dates: the last 10 days      Env CODE=544310 one company, SHOW=1 prints only"""
-import requests, re, json, os, sys, time, html, datetime as dt
+import requests, re, json, os, sys, time, html, csv, io, datetime as dt
 U = "https://beta.bseindia.com/corporates/Insider_Trading_new.aspx?expandable=2"; F = "store/flows/pit_bse.jsonl"; P = "ctl00$ContentPlaceHolder1$"
 S = requests.Session(); S.headers.update({"User-Agent": "FinGod-research/1.0 (personal research; github.com/Elliottwave0407)"})
 tx = lambda c: re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", c))).strip()
@@ -27,13 +27,9 @@ def rows(t):
 def span(a, b, code=""):
     t = ask(); f = form(t); f.update({P + "txtDate": a.strftime("%d/%m/%Y"), P + "txtTodate": b.strftime("%d/%m/%Y"), P + "fmdate": a.strftime("%Y%m%d"), P + "eddate": b.strftime("%Y%m%d"), P + "btnSubmit": "Submit"})
     if code: f.update({P + "hf_scripcode": code, P + "SmartSearch$hdnCode": code, P + "ctl00_ContentPlaceHolder1_hdnCode": code})
-    R = []; t = ask(f); pg = 1
-    while t:
-        n = rows(t); R += n
-        if os.environ.get("SHOW"): print("page", pg, "rows", len(n), "dates", min([r["at"] or "9" for r in n] or ["-"]), max([r["at"] or "0" for r in n] or ["-"]), "pager", sorted(set(re.findall(r"__doPostBack\((?:&#39;|')([^&']*)(?:&#39;|'),\s*(?:&#39;|')([^&']*)", t)))[:14], [tx(x)[:60] for x in re.findall(r"(?is)<(?:a|input|span)[^>]*(?:next|page|last)[^>]*>.{0,40}", t)][:8], re.findall(r'(?i)<input[^>]*type="(?:submit|image|button)"[^>]*>', t)[:6], flush=True)
-        nx = re.search(r"__doPostBack\((?:&#39;|')([^&']*)(?:&#39;|'),\s*(?:&#39;|')(Page\$%d)(?:&#39;|')" % (pg + 1), t)
-        if not nx or pg > 60: break
-        g = form(t); g.update({"__EVENTTARGET": nx[1], "__EVENTARGUMENT": nx[2]}); t = ask(g); pg += 1
+    t = ask(f); R = rows(t); g = form(t); g.update({"__EVENTTARGET": P + "lnkDownload", "__EVENTARGUMENT": ""}); c = ask(g)      # the page shows 25 rows; its own Download link gives all of them
+    if os.environ.get("SHOW"):
+        print("on the page", len(R), "download", len(c), "is a page" if "<html" in c[:3000].lower() else "is a file"); X = list(csv.reader(io.StringIO(c)))[:3] if "<html" not in c[:3000].lower() else []; print("HEAD", X[0] if X else c[:200]); [print("LINE", [v if k != 2 else "(name)" for k, v in enumerate(x)]) for x in X[1:]]
     return R
 def main(a):
     now = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5, minutes=30)).date(); A, B = (dt.date.fromisoformat(a[0]), dt.date.fromisoformat(a[1])) if len(a) > 1 else (now - dt.timedelta(days=10), now); R = span(A, B, os.environ.get("CODE") or "")
