@@ -2,17 +2,20 @@
 python3 scripts/shp_bse.py 2026-09 2026-06     quarters, newest first -> store/shp_bse/2026-09.jsonl.gz     Env MAXN, BUDGET_MIN, CODES (comma list, for a check)
 One question at a time with a pause. Stops at the first refusal. Resumable. Only group totals, holder counts and names of institutions above 1% are kept, never a person's name."""
 import requests, re, json, gzip, os, sys, time, html
-S = requests.Session(); S.headers.update({"User-Agent": "FinGod-research/1.0 (personal research; github.com/Elliottwave0407)"}); T0 = time.time(); BUD = float(os.environ.get("BUDGET_MIN") or 165) * 60; MAXN = int(os.environ.get("MAXN") or 0); B = "https://beta.bseindia.com/corporates/"; PAUSE = float(os.environ.get("PAUSE") or 1.0); OUT = "store/shp_bse"
+S = requests.Session(); S.headers.update({"User-Agent": "FinGod-research/1.0 (personal research; github.com/Elliottwave0407)"}); T0 = time.time(); BUD = float(os.environ.get("BUDGET_MIN") or 165) * 60; MAXN = int(os.environ.get("MAXN") or 0); B = "https://beta.bseindia.com/corporates/"; PAUSE = float(os.environ.get("PAUSE") or .6); OUT = "store/shp_bse"
 class Refused(Exception): pass
-SLOW = [0]
+SLOW = [0, 0]
 def get(page, code, qt):
-    for i in range(2):
+    """Several machines stand behind these pages and some of them do not have the page (404 at random): ask again on a new connection."""
+    bad = 0
+    for i in range(8):
         try: r = S.get(f"{B}{page}?scripcd={code}&qtrid={qt}.00&Flag=New", timeout=45)
-        except requests.RequestException: SLOW[0] += 1; time.sleep(4); continue
+        except requests.RequestException: SLOW[0] += 1; bad += 1; time.sleep(4); S.close(); continue
         time.sleep(PAUSE)
         if r.status_code in (401, 403, 429): raise Refused(r.status_code)
         if r.ok: return r.text
-        time.sleep(5 + 10 * i)
+        S.close(); SLOW[1] += 1
+        if bad > 2: break
     return None
 def cells(t): return [c for c in (re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", c))).strip() for c in re.findall(r"(?s)<t[dh][^>]*>((?:(?!<t[dh]\b).)*?)</t[dh]>", t)) if c]
 num = lambda c: float(c.replace(",", "")) if re.fullmatch(r"-?[\d,]+(\.\d+)?", c) else None
@@ -42,6 +45,7 @@ def parse(a, b):
         if k:
             cur = k; u = V.setdefault(k, [0, 0.]); u[0] += n; u[1] += p or 0.
         elif inst and cur in KIND and p and n <= 2: h.append([KIND[cur], l.upper()[:90], p])
+    if "B1" not in V and ("B4" in V or "pub" in V): V["B1"] = [0, 0.]      # no fund at all: the page leaves the line out
     if "B1" not in V: o["n"] = o.get("n_tot") or o.get("n_prom", 0) + o.get("n_pub", 0); o["part"] = 1; return {k: v for k, v in o.items() if k not in ("n_c1", "n_c2", "tot", "n_tot")}      # the second page did not come: promoter and public only, asked again next time
     g = lambda *ks: round(sum(V.get(k, [0, 0.])[1] for k in ks), 3)
     fo = g("fpi", "fvci", "fdi", "odr")
@@ -61,6 +65,6 @@ def main(Q):
             r = parse(a, b or "") if ok else None; D.append({"code": c, "isin": isin, "q": q, **(r or {"none": 1})}); k += bool(r); e += not r
             if n % 250 == 0: print(n, "asked", k, "read", e, "no filing", "slow", SLOW[0], round(time.time() - T0), "s", flush=True)
         with gzip.open(fn + ".t", "wt") as f: [f.write(json.dumps(r, separators=(",", ":")) + "\n") for r in D]
-        os.replace(fn + ".t", fn); print(q, "read", k, "no filing", e, "file now", len(D), "left", len(todo) - k - e, "only promoter and public", sum(bool(r.get("part")) for r in D), "slow answers", SLOW[0], "stopped:", stop, flush=True)
+        os.replace(fn + ".t", fn); print(q, "read", k, "no filing", e, "file now", len(D), "left", len(todo) - k - e, "only promoter and public", sum(bool(r.get("part")) for r in D), "slow answers", SLOW[0], "asked again", SLOW[1], "stopped:", stop, flush=True)
         if stop: sys.exit(1 if "refused" in stop else 0)
 if __name__ == "__main__": main(sys.argv[1:])
