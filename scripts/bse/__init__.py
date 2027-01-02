@@ -43,14 +43,15 @@ def _saved(path):
     return t
 # ---- filings
 def _feed():
+    """Today's filings. The feed is empty now and then, for up to five minutes, while BSE writes it: then what we already have of today is used."""
     import bse_feed as bf
-    c = _C.get("feed")
+    c = _C.get("feed"); t = ist().date().isoformat()
     if c and time.time() - c[0] < 20: return c[1]
-    R = bf.items(tries=6, wait=8)
-    if not R:
-        if c and time.time() - c[0] < 600 and c[1] and c[1][0]["at"][:10] == ist().date().isoformat(): return c[1]
-        if ist().hour >= 1: raise ConnectionError("403: Forbidden (and the public feed is empty)")
-    _C["feed"] = (time.time(), R); return R
+    have = {(r["code"], r["att"], r["at"]): r for r in (c[1] if c else []) if r["at"][:10] == t}; R = bf.items(tries=1 if have else 3, wait=8)
+    if not R and not have: have = {(r["code"], r["att"], r["at"]): r for r in map(json.loads, filter(str.strip, _saved(f"store/bse_feed/{t}.jsonl").splitlines()))}; R = [] if have else bf.items(tries=10, wait=15)
+    have.update({(r["code"], r["att"], r["at"]): r for r in R}); o = sorted(have.values(), key=lambda r: r["at"])
+    if not o and ist().hour >= 1: raise ConnectionError("403: Forbidden (and the public feed is empty)")
+    _C["feed"] = (time.time(), o); return o
 def _day(d):
     """Filings of one day: {code, name, att, at, text}"""
     if d == ist().date(): R = list(_feed())
