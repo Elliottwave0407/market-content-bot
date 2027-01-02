@@ -1,0 +1,41 @@
+name: pit-bse
+# Insider trades reported to BSE, from BSE's older public page (category only, no names). Without input: the last 10 days.
+on:
+  workflow_dispatch:
+    inputs:
+      start:
+        default: ''
+      end:
+        default: ''
+      code:
+        default: ''
+      show:
+        description: '1 = print only, nothing stored'
+        default: ''
+permissions:
+  contents: write
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            store/flows
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q requests
+      - env:
+          CODE: ${{ github.event.inputs.code }}
+          SHOW: ${{ github.event.inputs.show }}
+        run: python -u scripts/pit_bse.py ${{ github.event.inputs.start }} ${{ github.event.inputs.end }}
+      - name: Save
+        run: |
+          git config user.name market-content-bot && git config user.email bot@users.noreply.github.com
+          git add --sparse store/flows/pit_bse.jsonl 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Insider trades reported to BSE"
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase --autostash -q origin main && git push -q origin main && break; sleep $((RANDOM % 10 + 3)); done
