@@ -30,8 +30,8 @@ def span(a, b, code=""):
     R = []; t = ask(f); pg = 1
     while t:
         n = rows(t); R += n
-        if os.environ.get("SHOW"): print("page", pg, "rows", len(n), "dates", min([r["at"] or "9" for r in n] or ["-"]), max([r["at"] or "0" for r in n] or ["-"]), "pager", re.findall(r"__doPostBack\(&#39;([^&]*)&#39;,&#39;(Page\$[^&]*)&#39;", t)[:12], flush=True)
-        nx = re.search(r"__doPostBack\(&#39;([^&]*)&#39;,&#39;(Page\$%d)&#39;" % (pg + 1), t)
+        if os.environ.get("SHOW"): print("page", pg, "rows", len(n), "dates", min([r["at"] or "9" for r in n] or ["-"]), max([r["at"] or "0" for r in n] or ["-"]), "pager", sorted(set(re.findall(r"__doPostBack\((?:&#39;|')([^&']*)(?:&#39;|'),\s*(?:&#39;|')([^&']*)", t)))[:14], [tx(x)[:60] for x in re.findall(r"(?is)<(?:a|input|span)[^>]*(?:next|page|last)[^>]*>.{0,40}", t)][:8], re.findall(r'(?i)<input[^>]*type="(?:submit|image|button)"[^>]*>', t)[:6], flush=True)
+        nx = re.search(r"__doPostBack\((?:&#39;|')([^&']*)(?:&#39;|'),\s*(?:&#39;|')(Page\$%d)(?:&#39;|')" % (pg + 1), t)
         if not nx or pg > 60: break
         g = form(t); g.update({"__EVENTTARGET": nx[1], "__EVENTARGUMENT": nx[2]}); t = ask(g); pg += 1
     return R
