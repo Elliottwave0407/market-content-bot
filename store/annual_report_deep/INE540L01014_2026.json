@@ -5,8 +5,8 @@
  "src": "https://nsearchives.nseindia.com/annual_reports/AR_30058_ALKEM_2025_2026_A_19031569_29072026203126.pdf",
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 1089472,
- "chunks": 25,
- "chunks_ok": 23,
+ "chunks": 39,
+ "chunks_ok": 37,
  "reread": 0,
  "facts": {
   "business": {
@@ -136,6 +136,56 @@
      "name": "Pharmaceutical products",
      "share_of_revenue_pct": null,
      "note": "Sale of products from continuing operations was \u20b994,758.1 Million for year ended 31 March 2026"
+    },
+    {
+     "name": "Pharmaceutical goods",
+     "share_of_revenue_pct": null,
+     "note": "Revenue from sale of goods recognised when control transfers to customer"
+    },
+    {
+     "name": "Royalty income",
+     "share_of_revenue_pct": null,
+     "note": "Recognised on accrual basis per agreement terms"
+    },
+    {
+     "name": "Services",
+     "share_of_revenue_pct": null,
+     "note": "Income recognised over time as service is performed per agreements"
+    },
+    {
+     "name": "Export benefits",
+     "share_of_revenue_pct": null,
+     "note": "Accrued in year of export when no significant uncertainty exists regarding ultimate collection"
+    },
+    {
+     "name": "Royalty revenue",
+     "share_of_revenue_pct": null,
+     "note": "Recognised on accrual basis per agreement; arrangements based on production, sales, other measures recognised by reference to underlying arrangement"
+    },
+    {
+     "name": "Pharmaceuticals (Domestic and International)",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Active Pharmaceutical Ingredients (API)",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Medical devices",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Biosimilars",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "CDMO",
+     "share_of_revenue_pct": null,
+     "note": ""
     }
    ],
    "customers": [
@@ -164,7 +214,9 @@
     "dealers/distributors",
     "Stockists/distributors",
     "Subsidiaries",
-    "Customers under fixed price contracts"
+    "Customers under fixed price contracts",
+    "Wholesalers (chargeback claims)",
+    "Customers with right to return (refund liabilities)"
    ],
    "geographies": [
     {
@@ -333,6 +385,22 @@
     },
     {
      "name": "United Kingdom",
+     "share_pct": null
+    },
+    {
+     "name": "South Korea",
+     "share_pct": null
+    },
+    {
+     "name": "United Arab Emirates",
+     "share_pct": null
+    },
+    {
+     "name": "Domestic",
+     "share_pct": null
+    },
+    {
+     "name": "International",
      "share_pct": null
     }
    ],
@@ -584,6 +652,30 @@
     {
      "location": "Indore",
      "capacity": ""
+    },
+    {
+     "location": "Daman and Sikkim in India",
+     "capacity": ""
+    },
+    {
+     "location": "AHS-3 facility, Sikkim",
+     "capacity": ""
+    },
+    {
+     "location": "AHS-2 facility, Sikkim",
+     "capacity": ""
+    },
+    {
+     "location": "Indore facility",
+     "capacity": ""
+    },
+    {
+     "location": "Kumrek facility [Unit-IV], Sikkim",
+     "capacity": ""
+    },
+    {
+     "location": "Kumrek facility [Unit-V], Sikkim",
+     "capacity": ""
     }
    ],
    "value_chain_position": "manufacturer",
@@ -609,7 +701,9 @@
     "Orthopedic implants (MedTech)",
     "Cardiovascular devices (proposed Occlutech acquisition)",
     "domestic",
-    "international"
+    "international",
+    "Pharmaceutical",
+    "Chronic therapies"
    ],
    "brands_or_certifications": [
     "A-to-Z (ActivLife)",
@@ -686,7 +780,8 @@
     "stock-in-trade",
     "pharma packaging foils",
     "non-ferrous metal products",
-    "Raw materials and packing materials"
+    "Raw materials and packing materials",
+    "Packing Materials"
    ]
   },
   "outlook": [
@@ -994,6 +1089,11 @@
     "item": "Greenfield formulations manufacturing facility in Ujjain, Madhya Pradesh",
     "amount_cr": 1036,
     "timeline": "Phased manner"
+   },
+   {
+    "item": "Greenfield formulations manufacturing facility in Ujjain, Madhya Pradesh",
+    "amount_cr": 1036,
+    "timeline": "Phased manner; approved by Board during the year"
    }
   ],
   "risks": [
@@ -1085,7 +1185,38 @@
    "Tax uncertainties",
    "Credit risk",
    "Liquidity risk",
-   "Market risk"
+   "Market risk",
+   "Impairment risk: assets assessed for impairment at each balance sheet date; recoverable amount based on fair value less costs of disposal or value in use using pre-tax discount rate",
+   "Lease risk: lease liabilities remeasured if assessment changes on extension/termination options; ROU assets evaluated for recoverability when events indicate carrying amounts may not be recoverable",
+   "Foreign currency risk: monetary assets/liabilities denominated in foreign currencies translated at fortnightly rates approximating actual transaction rates",
+   "Revenue risk: variable consideration for discounts, schemes, probable saleable and non-saleable returns estimated using accumulated experience; refund liabilities recognised for customer return rights",
+   "Estimation of current and deferred tax involves judgement and may result in material profits/losses",
+   "Recognition of MAT credit requires convincing evidence of future normal tax payments",
+   "Estimation of useful life of assets impacts depreciation charges",
+   "Provisions and contingent liabilities related to pending litigation involve judgement",
+   "Impairment loss in investments carried at cost requires estimation of recoverable amount",
+   "Fair value measurements involve judgement in establishing fair values",
+   "Defined benefit plans are sensitive to actuarial assumptions",
+   "Liabilities towards anticipated sales returns based on estimates",
+   "Expected credit loss on trade receivables based on provision matrix",
+   "Market risk (foreign exchange rate risk, interest rate risk, equity price risk)",
+   "Recoverability of investments in real estate subject to uncertainties",
+   "Financial impact of revised regulatory framework under Labour Codes",
+   "Impairment of Indore manufacturing facility",
+   "Impairment of assets (PPE, intangibles, goodwill, IPR&D) assessed annually or when indicators exist",
+   "Foreign currency exchange rate fluctuations on monetary assets/liabilities",
+   "Contingent liabilities where outflow possible but not probable",
+   "Uncertainty in estimation of variable consideration (chargebacks, rebates, returns, medicaid)",
+   "Tax uncertainties including MAT credit recoverability",
+   "Lease renewal options dependent on both lessor and lessee",
+   "Significant management judgement required in determining recoverability of deferred tax assets based on estimates of taxable income",
+   "Unrecognised deferred tax assets on tax losses of \u20b9 8,348.8 Million (tax effect \u20b9 2,245.1 Million) as at 31 March 2026",
+   "Contingent liabilities of \u20b9 11,131.4 Million including income tax demands of \u20b9 8,932.5 Million and CCI matter of \u20b9 746.3 Million",
+   "Parent Company received income tax order of \u20b9 3,333.3 Million for AY 2023-24, adjusted against MAT credit, appeal filed",
+   "Credit risk from trade receivables",
+   "Liquidity risk from financial liabilities",
+   "Currency risk from exposure to EUR, GBP, USD, AUD, CAD, SAR, CNY, JPY, AED, CHF, NPR, THB",
+   "Interest rate risk from variable-rate borrowings"
   ],
   "subsidiaries": [
    {
@@ -2147,6 +2278,396 @@
     "name": "Ascend Laboratories LLC, USA",
     "holding_pct": null,
     "business": "Pharmaceuticals"
+   },
+   {
+    "name": "Ascend Laboratories (Pty) Limited, South Africa",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Ascend GmbH, Germany",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Ascend Laboratories Sdn. Bhd., Malaysia",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "S&B Holdings S.a.r.l., Luxembourg",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Alkem Laboratories Korea Inc., South Korea",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Pharmacor Limited, Kenya",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Ascend Laboratories (UK) Limited, UK",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "ThePharmaNetwork, LLC, USA",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Cachet Pharmaceuticals Private Limited, India",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Indchemie Health Specialities Private Limited, India",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Enzene Biosciences Limited, India",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Ascend Laboratories Limited, Canada",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Alkem Foundation, India",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Connect 2 Clinic Private Limited, India",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Alkem Medtech Private Limited, India",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Alixer Nexgen Therapeutics Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Alkem Wellness Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Adroit Biomed Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Alkem Pharmaceuticals Scientific Office FZ LLC",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Alkem Pharma Trading FZCO",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "The PharmaNetwork LLP, Kazakhstan",
+    "holding_pct": 100.0,
+    "business": ""
+   },
+   {
+    "name": "Ascend Laboratories (Pty) Ltd",
+    "holding_pct": 100,
+    "business": "South Africa"
+   },
+   {
+    "name": "Pharmacor Pty Limited",
+    "holding_pct": 100,
+    "business": "Australia"
+   },
+   {
+    "name": "ThePharmaNetwork, LLC",
+    "holding_pct": 100,
+    "business": "United States of America"
+   },
+   {
+    "name": "Alkem Laboratories Korea Inc.",
+    "holding_pct": 100,
+    "business": "South Korea"
+   },
+   {
+    "name": "Pharmacor Limited",
+    "holding_pct": 100,
+    "business": "Kenya"
+   },
+   {
+    "name": "The Pharmanetwork, LLP",
+    "holding_pct": 100,
+    "business": "Kazakhstan"
+   },
+   {
+    "name": "Ascend Laboratories, LLC",
+    "holding_pct": 100,
+    "business": "United States of America"
+   },
+   {
+    "name": "Ascend Laboratories Limited",
+    "holding_pct": 100,
+    "business": "Canada"
+   },
+   {
+    "name": "Enzene Inc",
+    "holding_pct": 99.55,
+    "business": "United States of America"
+   },
+   {
+    "name": "Pharmacor Limited (Wholly-owned subsidiary of Pharmacor Pty Limited)",
+    "holding_pct": 100,
+    "business": "New Zealand"
+   },
+   {
+    "name": "S & B Pharma LLC",
+    "holding_pct": 100,
+    "business": "United States of America"
+   },
+   {
+    "name": "Pharmacor SpA",
+    "holding_pct": 100,
+    "business": "Chile"
+   },
+   {
+    "name": "Alkem Medtech Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Ascend Laboratories Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Connect 2 Clinic Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "The Pharmanetwork, LLP",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Pharmacor Pty Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Ascend Laboratories SpA",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Pharma Network SpA",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Ascend Laboratories, LLC",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "S & B Pharma LLC",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Indchemie Health Specialities Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Ascend Laboratories SAS",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Ascend Laboratories (Pty) Ltd",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Ascend GmbH",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Pharmacor SPA",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Ascend Laboratories (UK) Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Pharmacor Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "ThePharmaNetwork, LLC",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Cachet Pharmaceuticals Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Alkem Foundation",
+    "holding_pct": null,
+    "business": "Section 8 registered company under Companies Act, 2013, with the main objectives of working in the areas of social, economic and environmental issues such as healthcare, women empowerment, education, sanitation, conservation of environment, rural development and enable the less privileged segments of the society to improve their livelihood by enhancing their means and capabilities to meet the emerging opportunities."
+   },
+   {
+    "name": "Adroit Biomed Limited",
+    "holding_pct": null,
+    "business": "Wholly-owned subsidiary of the Company"
+   },
+   {
+    "name": "Subsidiaries in USA",
+    "holding_pct": null,
+    "business": "Pharmaceutical operations"
+   },
+   {
+    "name": "Subsidiaries in Australia",
+    "holding_pct": null,
+    "business": "Pharmaceutical operations"
+   },
+   {
+    "name": "Subsidiaries in Chile and Germany",
+    "holding_pct": null,
+    "business": "Pharmaceutical operations"
+   },
+   {
+    "name": "Ascend Laboratories SpA, Chile",
+    "holding_pct": null,
+    "business": "wholly-owned subsidiary"
+   },
+   {
+    "name": "Enzene Biosciences Limited",
+    "holding_pct": null,
+    "business": "subsidiary"
+   },
+   {
+    "name": "Enzene Biosciences Limited & Subsidiary (Enzene Inc)",
+    "holding_pct": null,
+    "business": "Biopharmaceuticals"
+   },
+   {
+    "name": "Alkem Foundation",
+    "holding_pct": null,
+    "business": "CSR/Foundation"
+   },
+   {
+    "name": "Connect 2 Clinic Private Limited",
+    "holding_pct": null,
+    "business": "Healthcare services"
+   },
+   {
+    "name": "Alkem Medtech Private Limited",
+    "holding_pct": null,
+    "business": "Medical technology"
+   },
+   {
+    "name": "Adriot Biomed Limited",
+    "holding_pct": null,
+    "business": "Biomedical"
+   },
+   {
+    "name": "Alixer Nexgen Therapeutics Limited",
+    "holding_pct": null,
+    "business": "Therapeutics"
+   },
+   {
+    "name": "Ascend Laboratories (Pty) Ltd",
+    "holding_pct": null,
+    "business": "Pharmaceuticals"
+   },
+   {
+    "name": "Alkem Laboratories Corporation",
+    "holding_pct": null,
+    "business": "Pharmaceuticals"
+   },
+   {
+    "name": "S&B Holdings S.a.r.l.(Previously known as S&B Holdings B.V)",
+    "holding_pct": null,
+    "business": "Holding company"
+   },
+   {
+    "name": "Pharmacor Pty Ltd & Subsidiary (Pharmacor Limited & Pharmacor SpA)",
+    "holding_pct": null,
+    "business": "Pharmaceuticals"
+   },
+   {
+    "name": "The PharmaNetwork LLC & Subsidiaries (Ascend Laboratories LLC and S&B Pharma LLC)",
+    "holding_pct": null,
+    "business": "Pharmaceuticals"
+   },
+   {
+    "name": "Ascend Laboratories SDN BHD.",
+    "holding_pct": null,
+    "business": "Pharmaceuticals"
+   },
+   {
+    "name": "Ascend Laboratories SpA & Subsidiaries (Pharma Network SpA and Ascend Laboratories S.A. DE C.V.)",
+    "holding_pct": null,
+    "business": "Pharmaceuticals"
+   },
+   {
+    "name": "Alkem Laboratories, Korea Inc",
+    "holding_pct": null,
+    "business": "Pharmaceuticals"
+   },
+   {
+    "name": "Pharmacor Ltd.",
+    "holding_pct": null,
+    "business": "Pharmaceuticals"
+   },
+   {
+    "name": "The PharmaNetwork, LLP",
+    "holding_pct": null,
+    "business": "Pharmaceuticals"
+   },
+   {
+    "name": "Ascend Laboratories Ltd",
+    "holding_pct": null,
+    "business": "Pharmaceuticals"
+   },
+   {
+    "name": "Ascend Laboratories SAS",
+    "holding_pct": null,
+    "business": "Pharmaceuticals"
+   },
+   {
+    "name": "Alkem MedTech Private Limited",
+    "holding_pct": 100,
+    "business": "Pharmaceutical/MedTech"
+   },
+   {
+    "name": "Alkem MedTech Ortho Private Limited (erstwhile Bombay Ortho Industries Private Limited)",
+    "holding_pct": 100,
+    "business": "Orthopedic medical technology"
    }
   ],
   "borrowings": [
@@ -2253,6 +2774,126 @@
     "lender_or_type": "Current borrowings",
     "amount_cr": 1131.05,
     "note": "As at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Lease liabilities (non-current)",
+    "amount_cr": 54.95,
+    "note": "As at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Lease liabilities (current)",
+    "amount_cr": 17.25,
+    "note": "As at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Loans repayable on demand from banks (Secured)",
+    "amount_cr": 218.36,
+    "note": "Current borrowings as at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Banco de Chile",
+    "amount_cr": 215.0,
+    "note": "Stand by letter of credit for loan of US $7.5 Million to Ascend Laboratories SpA, Chile and US $2.0 Million to PharmaNetwork SpA, Chile"
+   },
+   {
+    "lender_or_type": "Banks - Overdrafts (Secured)",
+    "amount_cr": 218.36,
+    "note": "Secured against pledge of fixed deposits with banks; interest rate 6.80% to 8.30% p.a.; repayable on demand. As at 31 March 2026: \u20b92,183.6 Million; 31 March 2025: \u20b9628.8 Million"
+   },
+   {
+    "lender_or_type": "Banks - Working Capital Loan (Unsecured)",
+    "amount_cr": 216.57,
+    "note": "Repayable on demand; average interest rate 5.75% (31 March 2025: 7.18%). As at 31 March 2026: \u20b92,165.7 Million; 31 March 2025: \u20b946.7 Million"
+   },
+   {
+    "lender_or_type": "Banks - Packing Credit in Foreign Currencies (Unsecured)",
+    "amount_cr": 104.31,
+    "note": "Average interest rate 4.11% (31 March 2025: 4.72%). As at 31 March 2026: \u20b91,043.1 Million; 31 March 2025: \u20b93,036.9 Million"
+   },
+   {
+    "lender_or_type": "Current borrowings",
+    "amount_cr": 539.24,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Variable-rate instruments",
+    "amount_cr": 320.88,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Fixed-rate instruments",
+    "amount_cr": 218.36,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Borrowings for qualifying fixed assets",
+    "amount_cr": null,
+    "note": "Interest on borrowings attributable to acquisition of qualifying fixed assets up to date asset ready for intended use included in PPE cost"
+   },
+   {
+    "lender_or_type": "Banco de Chile",
+    "amount_cr": 3.75,
+    "note": "Loan of US $4.5 Million to Ascend Laboratories SpA, Chile; secured by exclusive charge on movable properties at Daman and Sikkim up to \u20b92,150 Million"
+   },
+   {
+    "lender_or_type": "Banco de Chile",
+    "amount_cr": 1.67,
+    "note": "Loan of US $2.0 Million to PharmaNetwork SpA, Chile; secured by exclusive charge on movable properties at Daman and Sikkim up to \u20b92,150 Million"
+   },
+   {
+    "lender_or_type": "EXIM Bank",
+    "amount_cr": null,
+    "note": "Term loan to Enzene Biosciences Limited secured by first pari passu charge on immovable & movable property"
+   },
+   {
+    "lender_or_type": "EXIM Bank - Term Loan (Enzene Biosciences)",
+    "amount_cr": 62.42,
+    "note": "Secured, MCLR + 0.25 bps, maturity 1 Oct 2028, 14 equal quarterly installments after 18 months moratorium"
+   },
+   {
+    "lender_or_type": "HSBC Bank - ECB (Enzene Biosciences)",
+    "amount_cr": 238.34,
+    "note": "Unsecured, 3M SOFR + 125 bps, maturity 4 Dec 2031, 20 quarterly installments after 24 months moratorium, guaranteed by Alkem Laboratories"
+   },
+   {
+    "lender_or_type": "Citi Bank - ECB (Enzene Biosciences)",
+    "amount_cr": 237.49,
+    "note": "Unsecured, 3M SOFR + 65 bps, maturity 4 Feb 2032, 20 quarterly installments after 24 months moratorium, guaranteed by Alkem Laboratories"
+   },
+   {
+    "lender_or_type": "Working capital loans - Secured (Consolidated)",
+    "amount_cr": 723.79,
+    "note": "Includes overdrafts, cash credit, working capital loans from various banks across subsidiaries"
+   },
+   {
+    "lender_or_type": "Working capital loans - Unsecured (Consolidated)",
+    "amount_cr": 407.26,
+    "note": "Includes packing credit, working capital loans from banks across subsidiaries"
+   },
+   {
+    "lender_or_type": "Non Current borrowings",
+    "amount_cr": 492.45,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Current borrowings",
+    "amount_cr": 1131.05,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Non-current borrowings",
+    "amount_cr": 515.25,
+    "note": "Carrying amount as at 31 March 2026: \u20b9 5,152.5 Million"
+   },
+   {
+    "lender_or_type": "Current borrowings",
+    "amount_cr": 1108.24,
+    "note": "Carrying amount as at 31 March 2026: \u20b9 11,082.4 Million"
+   },
+   {
+    "lender_or_type": "Total Borrowings",
+    "amount_cr": 1623.49,
+    "note": "As at 31 March 2026: \u20b9 16,234.9 Million"
    }
   ],
   "auditor": {
@@ -2277,11 +2918,13 @@
     "The Company has fully spent the required amount towards Corporate Social Responsibility (CSR) and there are no unspent CSR amount for the year requiring a transfer to a Fund",
     "In respect of ongoing projects, the Company has transferred unspent CSR amount to a Special account before the date of this report and within 30 days from the end of the financial year",
     "No qualifications or adverse remarks in CARO reports",
-    "Our opinion is not modified in respect of the above matters."
+    "Our opinion is not modified in respect of the above matters.",
+    "Our aforesaid report under Section 143(3)(i) of the Act on the adequacy and operating effectiveness of the internal financial controls with reference to consolidated financial statements in so far as it relates to 5 subsidiary companies and an associate company, which are companies incorporated in India, is based solely on the corresponding reports of the auditors of such companies incorporated in India."
    ],
    "key_audit_matters": [
     "Overstatement of revenue cut-off (Refer Note 3.19 and 3.32): The Company recognises revenue from sale of products based on shipping terms which defines the timing of the transfer of control to the customer. The terms and conditions for sale vary with different customers. For revenue recognised during the period near to the reporting date, it is essential to ensure that the control of goods has been transferred to the customers. Dispatch of goods to customers happens from multiple locations including factories, warehouses, depots and third-party locations. Revenue recognition being subject to the manual exercise of tracking delivery for determining transfer of control, we consider cut-off of revenue as a key audit matter.",
-    "Overstatement of revenue cut-off (Refer Notes 3.19 and 3.34)"
+    "Overstatement of revenue cut-off (Refer Notes 3.19 and 3.34)",
+    "Overstatement of revenue cut-off (Refer Notes 3.19 and 3.34): The Group recognises revenue from sale of products based on shipping terms which defines the timing of the transfer of control to the customer. Dispatch of goods to customers happens from multiple locations including factories, warehouses, depots and third-party locations. Revenue recognition being subject to the manual exercise of tracking delivery for determining transfer of control, we consider cut-off of revenue as a key audit matter."
    ]
   },
   "governance": {
@@ -2330,7 +2973,12 @@
     "Ms. Sudha Ravi (upto 12 July, 2025) Independent Director",
     "Mr. Ranjal Laxmana Shenoy (w.e.f. 13 July, 2025) Independent Director",
     "Ms. Neela Bhattacherjee (w.e.f. 13 July, 2025) Independent Director",
-    "Mr. Diwakar Gupta (w.e.f. 13 July, 2025) Independent Director"
+    "Mr. Diwakar Gupta (w.e.f. 13 July, 2025) Independent Director",
+    "Re-appointment of Mrs. Madhurima Singh (DIN: 09137323) as Executive Director for 5 years from 20 December 2026 to 19 December 2031",
+    "Mr. Sandeep Singh (DIN: 01277984) retires by rotation and offers himself for re-appointment",
+    "Mr. Sarvesh Singh (DIN: 01278229) retires by rotation and offers himself for re-appointment",
+    "Re-appointment of Mrs. Madhurima Singh as Executive Director for 5 years from 20 December 2026 to 19 December 2031",
+    "Re-appointment of Mr. Suresh D. Shenoy as Cost Auditor for FY 2025-26"
    ],
    "auditor_change": "No change; Deloitte Haskins & Sells LLP appointed for 5 years from 50th AGM (2024) to 55th AGM (2029)",
    "promoter_holding_pct": 51.2,
@@ -2675,6 +3323,10 @@
     {
      "name": "Mr. Manish Narang",
      "role": "President - Legal & Company Secretary"
+    },
+    {
+     "name": "Suresh D. Shenoy",
+     "role": "Cost Auditor"
     }
    ]
   },
@@ -2777,6 +3429,30 @@
    {
     "statement": "Alkem Medtech Private Limited entered into a Share Purchase Agreement to acquire at least 51% and up to 55% of Occlutech Holding AG at an equity value of EUR 180.70 Million",
     "value_cr": 1969.5
+   },
+   {
+    "statement": "Estimated amount of contracts remaining to be executed on capital account",
+    "value_cr": 1877.6
+   },
+   {
+    "statement": "Calls in respect of partly paid up shares issued by a subsidiary company",
+    "value_cr": 1.88
+   },
+   {
+    "statement": "Uncalled/ unpaid contribution towards investment in funds",
+    "value_cr": 0.3
+   },
+   {
+    "statement": "Unpaid commitment towards equity infusion in subsidiaries",
+    "value_cr": 18.97
+   },
+   {
+    "statement": "Unpaid commitment towards purchase of subsidiary (Enterprise value subject to cash/ net debt/ debt like item and working capital adjustment)",
+    "value_cr": 140
+   },
+   {
+    "statement": "Pending Export Obligation under advance licence / EPCG Scheme",
+    "value_cr": 8.11
    }
   ],
   "related_party": [
@@ -2999,6 +3675,521 @@
     "party": "Close Members of Key Managerial Personnel",
     "nature": "Rent expenses",
     "amount_cr": 0.11
+   },
+   {
+    "party": "Related parties (trade receivables)",
+    "nature": "Amount due from related parties",
+    "amount_cr": 1139.27
+   },
+   {
+    "party": "Related parties (trade payables)",
+    "nature": "Trade payables",
+    "amount_cr": 105.1
+   },
+   {
+    "party": "Cachet Pharmaceuticals Private Limited",
+    "nature": "Purchase of stock in trade",
+    "amount_cr": 65.05
+   },
+   {
+    "party": "Enzene Biosciences Limited",
+    "nature": "Purchase of stock in trade",
+    "amount_cr": 64.95
+   },
+   {
+    "party": "Indchemie Health Specialities Private Limited",
+    "nature": "Purchase of stock in trade",
+    "amount_cr": 58.02
+   },
+   {
+    "party": "S & B Pharma LLC",
+    "nature": "Purchase of stock in trade",
+    "amount_cr": 0
+   },
+   {
+    "party": "Alkem Wellness Limited",
+    "nature": "Purchase of stock in trade",
+    "amount_cr": 0.14
+   },
+   {
+    "party": "Adroit Biomed Limited",
+    "nature": "Purchase of stock in trade",
+    "amount_cr": 4.09
+   },
+   {
+    "party": "Ascend Laboratories, LLC",
+    "nature": "Sale of finished goods",
+    "amount_cr": 1571.51
+   },
+   {
+    "party": "Pharmacor Pty Limited",
+    "nature": "Sale of finished goods",
+    "amount_cr": 219.68
+   },
+   {
+    "party": "Ascend Laboratories SpA",
+    "nature": "Sale of finished goods",
+    "amount_cr": 191.04
+   },
+   {
+    "party": "Ascend GmbH",
+    "nature": "Sale of finished goods",
+    "amount_cr": 238.94
+   },
+   {
+    "party": "Ascend Laboratories (UK) Limited",
+    "nature": "Sale of finished goods",
+    "amount_cr": 67.76
+   },
+   {
+    "party": "The Pharmanetwork, LLP",
+    "nature": "Sale of finished goods",
+    "amount_cr": 22.86
+   },
+   {
+    "party": "Ascend Laboratories SAS",
+    "nature": "Sale of finished goods",
+    "amount_cr": 49.06
+   },
+   {
+    "party": "Ascend Laboratories (Pty) Ltd",
+    "nature": "Sale of finished goods",
+    "amount_cr": 9.92
+   },
+   {
+    "party": "Pharmacor Limited",
+    "nature": "Sale of finished goods",
+    "amount_cr": 10.22
+   },
+   {
+    "party": "S & B Pharma LLC",
+    "nature": "Sale of finished goods",
+    "amount_cr": 0
+   },
+   {
+    "party": "Ascend Laboratories S.A. DE. CV",
+    "nature": "Sale of finished goods",
+    "amount_cr": 23.6
+   },
+   {
+    "party": "Alkem Laboratories Corporation",
+    "nature": "Sale of finished goods",
+    "amount_cr": 0.27
+   },
+   {
+    "party": "Alkem Wellness Limited",
+    "nature": "Sale of finished goods",
+    "amount_cr": 101.59
+   },
+   {
+    "party": "Indchemie Health Specialities Private Limited",
+    "nature": "Sale of raw and packing materials",
+    "amount_cr": 0.29
+   },
+   {
+    "party": "Cachet Pharmaceuticals Private Limited",
+    "nature": "Sale of raw and packing materials",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Indchemie Health Specialities Private Limited",
+    "nature": "Purchase of raw and packing materials",
+    "amount_cr": 0.8
+   },
+   {
+    "party": "Indchemie Health Specialities Private Limited",
+    "nature": "Services received",
+    "amount_cr": 18.9
+   },
+   {
+    "party": "Enzene Biosciences Limited",
+    "nature": "Services received",
+    "amount_cr": 75.76
+   },
+   {
+    "party": "Connect 2 Clinic Private Limited",
+    "nature": "Services received",
+    "amount_cr": 6.2
+   },
+   {
+    "party": "Cachet Pharmaceuticals Private Limited",
+    "nature": "Services received",
+    "amount_cr": 2.99
+   },
+   {
+    "party": "Alkem Wellness Limited",
+    "nature": "Services rendered",
+    "amount_cr": 4.94
+   },
+   {
+    "party": "Alkem Wellness Limited",
+    "nature": "Shared service rendered",
+    "amount_cr": 15.47
+   },
+   {
+    "party": "Alkem Medtech Private Limited",
+    "nature": "Shared service rendered",
+    "amount_cr": 2.79
+   },
+   {
+    "party": "Adroit Biomed Limited",
+    "nature": "Shared service rendered",
+    "amount_cr": 0.78
+   },
+   {
+    "party": "Alixer Nexgen Therapeutics Limited",
+    "nature": "Shared service rendered",
+    "amount_cr": 0.17
+   },
+   {
+    "party": "Indchemie Health Specialities Private Limited",
+    "nature": "Rental income",
+    "amount_cr": 1.65
+   },
+   {
+    "party": "Cachet Pharmaceuticals Private Limited",
+    "nature": "Rental income",
+    "amount_cr": 0.43
+   },
+   {
+    "party": "Alkem Wellness Limited",
+    "nature": "Rental income",
+    "amount_cr": 1.2
+   },
+   {
+    "party": "Alkem Medtech Private Limited",
+    "nature": "Rental income",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Alkem Medtech Private Limited",
+    "nature": "Investments made",
+    "amount_cr": 0
+   },
+   {
+    "party": "HaystackAnalytics Private Limited",
+    "nature": "Investments made",
+    "amount_cr": 4.4
+   },
+   {
+    "party": "Alkem Wellness Limited",
+    "nature": "Investments made",
+    "amount_cr": 650
+   },
+   {
+    "party": "Ascend Laboratories SAS",
+    "nature": "Investments made",
+    "amount_cr": 0
+   },
+   {
+    "party": "Alixer Nexgen Therapeutics Limited",
+    "nature": "Investments made",
+    "amount_cr": 25
+   },
+   {
+    "party": "Enzene Biosciences Limited, India",
+    "nature": "Investments made",
+    "amount_cr": 300
+   },
+   {
+    "party": "Ascend Laboratories Limited, Canada",
+    "nature": "Investments made",
+    "amount_cr": 4.61
+   },
+   {
+    "party": "Adroit Biomed Limited",
+    "nature": "Investments made",
+    "amount_cr": 143.95
+   },
+   {
+    "party": "Alkem Laboratories Corporation",
+    "nature": "Loans and advances given to",
+    "amount_cr": 0
+   },
+   {
+    "party": "Alkem Foundation",
+    "nature": "Expenses towards corporate social responsibility",
+    "amount_cr": 30.84
+   },
+   {
+    "party": "Cachet Pharmaceuticals Private Limited",
+    "nature": "Royalty expenses",
+    "amount_cr": 0.02
+   },
+   {
+    "party": "Enzene Biosciences Limited",
+    "nature": "Guarantee commission",
+    "amount_cr": 1.68
+   },
+   {
+    "party": "Ascend Laboratories SpA",
+    "nature": "Guarantee commission",
+    "amount_cr": 0.53
+   },
+   {
+    "party": "Ascend Laboratories, LLC",
+    "nature": "Guarantee commission",
+    "amount_cr": 0.45
+   },
+   {
+    "party": "Pharma Network SpA",
+    "nature": "Guarantee commission",
+    "amount_cr": 0.11
+   },
+   {
+    "party": "Pharmacor Pty Limited",
+    "nature": "Guarantee commission",
+    "amount_cr": 0.07
+   },
+   {
+    "party": "The Pharmanetwork, LLP",
+    "nature": "Guarantee commission",
+    "amount_cr": 0.04
+   },
+   {
+    "party": "Ascend GmbH",
+    "nature": "Guarantee commission",
+    "amount_cr": 0.02
+   },
+   {
+    "party": "Ascend Laboratories (UK) Limited",
+    "nature": "Guarantee commission",
+    "amount_cr": 0.02
+   },
+   {
+    "party": "Pharmacor Pty Limited",
+    "nature": "Guarantee commission",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Alkem Laboratories Corporation",
+    "nature": "Guarantee commission",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Pharmacor Limited",
+    "nature": "Guarantee commission",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Ascend Laboratories S.A. DE. CV",
+    "nature": "Guarantee commission",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Ascend Laboratories SAS",
+    "nature": "Guarantee commission",
+    "amount_cr": 0
+   },
+   {
+    "party": "Ascend Laboratories (Pty) Ltd",
+    "nature": "Guarantee commission",
+    "amount_cr": 0
+   },
+   {
+    "party": "Ascend Laboratories, LLC",
+    "nature": "Royalty income",
+    "amount_cr": 6.97
+   },
+   {
+    "party": "Enzene Biosciences Limited",
+    "nature": "Royalty income",
+    "amount_cr": 5.5
+   },
+   {
+    "party": "Alkem Wellness Limited",
+    "nature": "Royalty income",
+    "amount_cr": 2.65
+   },
+   {
+    "party": "Alkem Medtech Private Limited",
+    "nature": "Royalty income",
+    "amount_cr": 0.03
+   },
+   {
+    "party": "Enzene Biosciences Limited",
+    "nature": "Profit share on sales by subsidiary",
+    "amount_cr": 0.32
+   },
+   {
+    "party": "Pharmacor Pty Limited",
+    "nature": "Reimbursement of expenses to",
+    "amount_cr": 15.08
+   },
+   {
+    "party": "Ascend GmbH",
+    "nature": "Reimbursement of expenses to",
+    "amount_cr": 11.26
+   },
+   {
+    "party": "Ascend Laboratories (UK) Limited",
+    "nature": "Reimbursement of expenses to",
+    "amount_cr": 4.38
+   },
+   {
+    "party": "Ascend Laboratories, LLC",
+    "nature": "Reimbursement of expenses to",
+    "amount_cr": 20.63
+   },
+   {
+    "party": "S & B Pharma LLC",
+    "nature": "Reimbursement of expenses to",
+    "amount_cr": 0.81
+   },
+   {
+    "party": "Ascend Laboratories SpA",
+    "nature": "Reimbursement of expenses to",
+    "amount_cr": 1.42
+   },
+   {
+    "party": "Ascend Laboratories S.A. DE. CV",
+    "nature": "Reimbursement of expenses to",
+    "amount_cr": 0.22
+   },
+   {
+    "party": "Cachet Pharmaceuticals Private Limited",
+    "nature": "Reimbursement of expenses to",
+    "amount_cr": 0.02
+   },
+   {
+    "party": "Indchemie Health Specialities Private Limited",
+    "nature": "Reimbursement of expenses to",
+    "amount_cr": 0.37
+   },
+   {
+    "party": "Ascend Laboratories SAS",
+    "nature": "Reimbursement of expenses to",
+    "amount_cr": 0.83
+   },
+   {
+    "party": "Ascend Laboratories, LLC",
+    "nature": "Sale of Finished Goods",
+    "amount_cr": 1571.51
+   },
+   {
+    "party": "Alkem Wellness Limited",
+    "nature": "Collections on behalf of",
+    "amount_cr": 566.45
+   },
+   {
+    "party": "Alkem Wellness Limited",
+    "nature": "Payments on behalf of",
+    "amount_cr": 221.96
+   },
+   {
+    "party": "Alkem Wellness Limited",
+    "nature": "Security deposit received",
+    "amount_cr": 0.5
+   },
+   {
+    "party": "Alkem Laboratories Corporation",
+    "nature": "Corporate guarantee given",
+    "amount_cr": 31.3
+   },
+   {
+    "party": "Ascend Laboratories S.A. DE. CV",
+    "nature": "Corporate guarantee given",
+    "amount_cr": 31.3
+   },
+   {
+    "party": "Enzene Biosciences Limited",
+    "nature": "Corporate guarantee given",
+    "amount_cr": 0
+   },
+   {
+    "party": "Ascend Laboratories SpA",
+    "nature": "Corporate guarantee given",
+    "amount_cr": 0
+   },
+   {
+    "party": "Pharma Network SpA",
+    "nature": "Corporate guarantee given",
+    "amount_cr": 0
+   },
+   {
+    "party": "Pharmacor SPA",
+    "nature": "Corporate guarantee given",
+    "amount_cr": 0
+   },
+   {
+    "party": "Ascend GmbH",
+    "nature": "Corporate guarantee given",
+    "amount_cr": 0
+   },
+   {
+    "party": "The Pharmanetwork, LLP",
+    "nature": "Corporate guarantee given",
+    "amount_cr": 0
+   },
+   {
+    "party": "Ascend Laboratories SAS",
+    "nature": "Corporate guarantee given",
+    "amount_cr": 0
+   },
+   {
+    "party": "Pharmacor Pty Limited",
+    "nature": "Corporate guarantee given",
+    "amount_cr": 0
+   },
+   {
+    "party": "Ascend Laboratories (UK) Limited",
+    "nature": "Corporate guarantee given",
+    "amount_cr": 0
+   },
+   {
+    "party": "Pharmacor Limited",
+    "nature": "Corporate guarantee given",
+    "amount_cr": 0
+   },
+   {
+    "party": "Ascend Laboratories (Pty) Ltd",
+    "nature": "Corporate guarantee given",
+    "amount_cr": 0
+   },
+   {
+    "party": "Key managerial personnel",
+    "nature": "Remuneration",
+    "amount_cr": 109.06
+   },
+   {
+    "party": "Key managerial personnel",
+    "nature": "Rent expenses",
+    "amount_cr": 0.3
+   },
+   {
+    "party": "Key managerial personnel",
+    "nature": "Dividend paid",
+    "amount_cr": 84.61
+   },
+   {
+    "party": "Close Members of KMP",
+    "nature": "Remuneration",
+    "amount_cr": 17.87
+   },
+   {
+    "party": "Close Members of KMP",
+    "nature": "Consultancy fees paid",
+    "amount_cr": 0.3
+   },
+   {
+    "party": "Close Members of KMP",
+    "nature": "Rent expenses",
+    "amount_cr": 0.11
+   },
+   {
+    "party": "Close Members of KMP",
+    "nature": "Dividend paid",
+    "amount_cr": 63.46
+   },
+   {
+    "party": "Close Members of KMP",
+    "nature": "Reimbursement of expenses from",
+    "amount_cr": 0.32
+   },
+   {
+    "party": "Alkem Foundation",
+    "nature": "Transfer for CSR expenditure",
+    "amount_cr": 30.84
    }
   ],
   "contingent_liabilities": [
@@ -3197,6 +4388,94 @@
    {
     "nature": "Other matters: In relation to CCI",
     "amount_cr": 74.63
+   },
+   {
+    "nature": "GST Act 2017 - GST",
+    "amount_cr": 633.15
+   },
+   {
+    "nature": "GST Act 2017 - GST",
+    "amount_cr": 865.19
+   },
+   {
+    "nature": "GST Act 2017 - GST",
+    "amount_cr": 386.27
+   },
+   {
+    "nature": "GST Act 2017 - GST",
+    "amount_cr": 262.24
+   },
+   {
+    "nature": "Finance Service Tax Act,1994 - Service Tax",
+    "amount_cr": 35.72
+   },
+   {
+    "nature": "Daman and Diu Value Added Tax Regulation,2005 - Value Added Tax",
+    "amount_cr": 1.92
+   },
+   {
+    "nature": "Odisha Value Added Tax Act, 2004 - Value Added Tax",
+    "amount_cr": 0.74
+   },
+   {
+    "nature": "Maharashtra VAT Act, 2002 - Value Added Tax",
+    "amount_cr": 3.96
+   },
+   {
+    "nature": "Gujarat VAT Act, 2003 - Value Added Tax",
+    "amount_cr": 0.07
+   },
+   {
+    "nature": "Odisha Value Added Tax Act, 2004 - Value Added Tax",
+    "amount_cr": 0.52
+   },
+   {
+    "nature": "Odisha Value Added Tax Act, 2004 - Value Added Tax",
+    "amount_cr": 0.99
+   },
+   {
+    "nature": "Bihar VAT Act, 2005 - Value Added Tax",
+    "amount_cr": 13.37
+   },
+   {
+    "nature": "Maharashtra VAT Act, 2002 - Value Added Tax",
+    "amount_cr": 90.6
+   },
+   {
+    "nature": "Maharashtra VAT Act, 2002 - Value Added Tax",
+    "amount_cr": 127.8
+   },
+   {
+    "nature": "Income Tax Act, 1961 - Income Tax",
+    "amount_cr": 11184.87
+   },
+   {
+    "nature": "Sales Tax / Goods and Service tax demands disputed in appeal",
+    "amount_cr": 139.31
+   },
+   {
+    "nature": "Income Tax demands disputed in appeal",
+    "amount_cr": 893.14
+   },
+   {
+    "nature": "Other matters - Supply of Goods",
+    "amount_cr": 0.09
+   },
+   {
+    "nature": "Other matters - In relation to CCI",
+    "amount_cr": 74.63
+   },
+   {
+    "nature": "Other matters - Legal Matters",
+    "amount_cr": 0
+   },
+   {
+    "nature": "Corporate guarantee to subsidiaries/step down subsidiaries",
+    "amount_cr": null
+   },
+   {
+    "nature": "Possible but not probable obligations, or present obligations that may but probably will not require outflow, or present obligations whose amount cannot be estimated reliably",
+    "amount_cr": null
    }
   ],
   "litigation": [
@@ -3221,7 +4500,19 @@
    "Income Tax demand disputed in appeal: Rs 8,932.5 Million",
    "Other matters - Supply of Goods: Rs 0.9 Million",
    "Other matters - In relation to CCI: Rs 746.3 Million",
-   "Parent Company received order for Assessment Year 2023-24 amounting to Rs 3,333.3 Million from Income Tax Department, adjusted against MAT credit, appeal filed before CIT(A)"
+   "Parent Company received order for Assessment Year 2023-24 amounting to Rs 3,333.3 Million from Income Tax Department, adjusted against MAT credit, appeal filed before CIT(A)",
+   "GST disputes pending at various appellate forums across multiple states for periods 2017-18 to 2024-25",
+   "Service Tax disputes pending at CESTAT Mumbai for April 2014 to June 2017",
+   "VAT disputes pending at various appellate forums in multiple states for periods 2006-07 to 2016-17",
+   "Income Tax disputes pending at Commissioner of Income Tax (Appeals) for AY 2010-11 to AY 2023-24",
+   "Claims against the Company not acknowledged as debt: (i) Sales Tax / Goods and Service tax demands disputed in appeal \u20b91,393.1 Million (31 March 2025: \u20b91,393.1 Million); (ii) Income Tax demands disputed in appeal \u20b98,931.4 Million (31 March 2025: \u20b96,613.8 Million); (iii) Other matters: a. Supply of Goods: \u20b90.9 Million (31 March 2025: \u20b91.4 Million); b. In relation to CCI: \u20b9746.3 Million (31 March 2025: \u20b9746.3 Million); c. Legal Matters: NIL (31 March 2025: \u20b90.4 Million). Total contingent liabilities \u20b911,071.7 Million (31 March 2025: \u20b98,755.0 Million). During the year, the Company received an order amounting to \u20b93,333.3 Million for Assessment Year 2023\u201324 from the Income Tax Department. The demand raised has been adjusted against the available MAT credit balance by the Income Tax Department. The Company has thereafter filed an appeal before the Commissioner of Income Tax (Appeals) [CIT(A)], as its contentions were not accepted in the said order.",
+   "Pending litigations disclosed in Note 3.26 to the consolidated financial statements",
+   "Parent Company received an order amounting to \u20b93,333.3 Million for Assessment Year 2023\u201324 from the Income Tax Department; demand adjusted against available MAT credit balance; appeal filed before Commissioner of Income Tax (Appeals) [CIT(A)]",
+   "Sales Tax / GST demands disputed in appeal: \u20b9 1,451.7 Million",
+   "Income Tax demands disputed in appeal: \u20b9 8,932.5 Million",
+   "CCI matter: \u20b9 746.3 Million",
+   "Supply of Goods disputes: \u20b9 0.9 Million",
+   "Parent Company received income tax order of \u20b9 3,333.3 Million for AY 2023-24, appeal filed before CIT(A)"
   ]
  }
 }
