@@ -3,7 +3,7 @@ python3 scripts/small_facts.py  ->  store/facts/small.jsonl.gz  (and store/cover
 One line: isin, code (BSE), name, sym, m (market value), only_bse, kind (company / fund), lender (interest income is the business), since (first day of trading when we know it)
   q    {"2026-09": {basis C or S, rev, ebitda, pbt, pat, eps, src}}      profit of the quarter; "half": 1 when the company reports only half-years, "odd": 1 = sales far out of line, perhaps filed in a wrong unit: open the filing before use
   bal  {"2026-09": {basis, equity, debt, cash, receivables, inventories, assets, ...}}
-  cf   {"2026-03": {cfo, cfi, cff, capex, months}}      cash from operations since 1 April: 12 months at March, 6 at September
+  cf   {"2026-03": {cfo, cfi, cff, capex, months}}      cash from operations since 1 April: 12 months at March, 6 at September; no basis = the document does not say which account; "odd": 1 = far larger than sales, check the document
   own  {"2026-09": {prom, fii, dii, pub, pl, holders}}  % of all shares; pl = % of the PROMOTERS' shares that is pledged or encumbered
   missing {what: why}"""
 import json, glob, gzip, re, collections, os
@@ -78,6 +78,10 @@ def main(need=("2026-09", "2026-06", "2026-03", "2025-12"), lo=50, hi=700, glo=8
         rv = sorted(x["rev"] for x in q.values() if x["rev"] > 0); mid = rv[len(rv) // 2] if rv else 0
         for x in q.values():
             if x["rev"] > 6 * v["m"] or len(rv) > 4 and x["rev"] > 40 * mid: x["odd"] = 1      # perhaps filed in a wrong unit: check the filing before use
+        year = sum(x["rev"] for x in list(q.values())[:4] if x["rev"] > 0) or 0
+        for x in cf.values():
+            if x.get("basis") is None and q and not any(y["basis"] == "C" for y in list(q.values())[:6]): x["basis"] = "S"      # files only one kind of account
+            if abs(x["cfo"]) > max(3 * year, v["m"]): x["odd"] = 1      # perhaps a wrong unit in the document
         row = dict(isin=i, code=c, name=nm, sym=sym.get(i), m=v["m"], only_bse=i in only, kind="fund" if fund else "company", lender=i in lender, new=bool(new), q=q, bal=b, cf=cf, own=h, missing=miss)
         if fund: C["funds left out"] += glo <= v["m"] <= ghi; continue
         O.append(row)
