@@ -14,7 +14,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: cashflow-pdf-${{ startsWith(github.event.inputs.args, 'check') && 'check' || 'live' }}
+  group: cashflow-pdf-${{ startsWith(github.event.inputs.args, 'check') && 'check' || startsWith(github.event.inputs.args, 'show') && 'show' || 'live' }}
   cancel-in-progress: false
 jobs:
   r:
@@ -23,7 +23,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: ${{ fromJSON(startsWith(github.event.inputs.args, 'check') && '["0/1"]' || '["0/4","1/4","2/4","3/4"]') }}
+        part: ${{ fromJSON((startsWith(github.event.inputs.args, 'check') || startsWith(github.event.inputs.args, 'show')) && '["0/1"]' || '["0/4","1/4","2/4","3/4"]') }}
     steps:
       - uses: actions/checkout@v4
         with:

@@ -1,6 +1,7 @@
 """Cash flow statement out of the March and September result PDFs, for companies whose cash flow no data file gives us (mostly BSE-only). Plain rules, free, no AI.
 Kept only when the statement adds up: operations + investing + financing = change in cash (or closing minus opening cash). Values in Rs crore, from April up to the quarter end.
 python3 scripts/cashflow_pdf.py 129 131          result quarters by BSE number (129 = March 2026, 131 = September 2026) -> store/cashflow_pdf/numbers_<part>.jsonl, state _done_<part>.json (four parts, by the last digits of the code)
+python3 scripts/cashflow_pdf.py show FILE.pdf     prints the statement as read, for a check by eye
 python3 scripts/cashflow_pdf.py check 120        reads companies whose cash flow we already know from NSE, and compares. Stores nothing.
 Env MAXN, BUDGET_MIN, SIZE (80-350 first), ONLY (codes)."""
 import os, sys, re, json, time, collections, random, requests
@@ -147,7 +148,18 @@ def dump(fo, rows, fn, st):
     with open(fo + ".t", "w") as f: [f.write(json.dumps(H[k], ensure_ascii=False) + "\n") for k in sorted(H, key=str)]
     os.replace(fo + ".t", fo); json.dump(st, open(fn, "w")); return len(H)
 def main():
-    arg = sys.argv[1:]; mc = json.load(open(f"{ROOT}/mcap/mcap.json")); known = collections.defaultdict(dict); check = arg[0] == "check"
+    arg = sys.argv[1:]
+    if arg[0] == "show":      # show ATTACHMENT: the lines of the statement as read, for a check by eye
+        import fitz
+        d = fitz.open(stream=pdf(arg[1]), filetype="pdf"); T1[0] = time.time()
+        for i, pg in enumerate(d):
+            t = pg.get_text("text"); ws = None
+            if len(t.strip()) < 250: ws = rr._ocr_words(pg)[0]; t = " ".join(w[4] for w in ws)
+            if not is_cf(t): continue
+            print("PAGE", i + 1, "unit", units(t))
+            for r in (rr.rows_of(rr.OcrPage(ws)) if ws else rows(pg)): print("  ", " ".join(w[4] for w in r)[:170])
+        return
+    mc = json.load(open(f"{ROOT}/mcap/mcap.json")); known = collections.defaultdict(dict); check = arg[0] == "check"
     for l in open(f"{ROOT}/balance/numbers.jsonl"):
         r = json.loads(l); q = {"31-MAR-2026": 129, "30-SEP-2026": 131, "31-MAR-2025": 125, "30-SEP-2025": 127, "31-MAR-2027": 133}.get(r.get("to")); n = r.get("n") or {}
         if q and n.get("cfo_ytd") is not None: known[(str((mc.get(r["isin"]) or {}).get("s")), q)][r["cons"]] = n
