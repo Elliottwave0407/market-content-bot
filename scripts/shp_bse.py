@@ -26,7 +26,7 @@ def rows(t):
             p = next((num(x) for x in v if "." in x), None); o.append((C[i], int(num(v[0])) if "." not in v[0] else 0, p)); i = j
         else: i += 1
     return o
-LAB = [("mf", r"Mutual Funds"), ("aif", r"Alternate Investment Funds"), ("vc", r"Venture Capital Funds"), ("bank", r"Banks$|Financial Institutions ?/ ?Banks|Other Financial Institutions"), ("ins", r"Insurance Companies"), ("pf", r"Provident Funds"), ("s", r"Sovereign Wealth Funds"), ("nbfc", r"NBFCs"), ("arc", r"Asset reconstruction"), ("fdi", r"Foreign Direct Investment"), ("fvci", r"Foreign Venture Capital"), ("fpi", r"Foreign Portfolio Investors?|Foreign Institutional"), ("odr", r"Overseas Depositories"), ("anyi", r"Any Other ?\(Institutions"), ("B1", r"Sub Total B1"), ("B2", r"Sub Total B2"), ("B3", r"Sub Total B3"), ("B4", r"Sub Total B4"), ("small", r".*nominal share capital up ?to"), ("big", r".*nominal share capital in excess"), ("nri", r"Non.?Resident Indian"), ("corp", r"Bodies Corporate"), ("pub", r"B ?= ?B1")]
+LAB = [("mf", r"Mutual Funds"), ("aif", r"Alternate Investment Funds"), ("vc", r"Venture Capital Funds"), ("bank", r"Banks$|Financial Institutions ?/ ?Banks|Other Financial Institutions"), ("ins", r"Insurance Companies"), ("pf", r"Provident Funds"), ("s", r"Sovereign Wealth Funds"), ("nbfc", r"NBFCs"), ("arc", r"Asset reconstruction"), ("fdi", r"Foreign Direct Investment"), ("fvci", r"Foreign Venture Capital"), ("fpi", r"Foreign Portfolio Investors?|Foreign Institutional"), ("odr", r"Overseas Depositories"), ("anyi", r"Any Other ?\(Institutions"), ("B1", r"Sub Total B1"), ("B2", r"Sub Total B2"), ("B3", r"Sub Total B3"), ("B4", r"Sub Total B4"), ("small", r".*share capital up ?to"), ("big", r".*share capital in excess"), ("nri", r"Non.?Resident Indian"), ("corp", r"Bodies Corporate"), ("pub", r"B ?= ?B1")]
 KIND = dict(mf="m", aif="a", vc="v", bank="b", ins="i", pf="p", s="s", nbfc="b", fdi="c", fvci="v", fpi="f")
 def parse(a, b):
     o = {}; h = []
@@ -51,7 +51,7 @@ def qid(q): y, m = int(q[:4]), int(q[5:7]); return 131 + (y - 2026) * 4 + (m - 9
 def main(Q):
     os.makedirs(OUT, exist_ok=True); U = json.load(open(f"{OUT}/universe.json"))["codes"]; U = [(c, None) for c in os.environ["CODES"].split(",")] if os.environ.get("CODES") else U; n = 0
     for q in Q:
-        fn = f"{OUT}/{q}.jsonl.gz"; D = [json.loads(l) for l in gzip.open(fn, "rt")] if os.path.exists(fn) else []; D = [r for r in D if not r.get("part")]; seen = {r["code"] for r in D}; todo = [x for x in U if x[0] not in seen]; stop = None; k = e = 0; print(q, "companies", len(U), "already read", len(seen), flush=True)
+        fn = f"{OUT}/{q}.jsonl.gz"; D = [json.loads(l) for l in gzip.open(fn, "rt")] if os.path.exists(fn) else []; D = [r for r in D if not r.get("part") and not (r.get("none") and os.environ.get("AGAIN"))]; seen = {r["code"] for r in D}; todo = [x for x in U if x[0] not in seen]; stop = None; k = e = 0; print(q, "companies", len(U), "already read", len(seen), flush=True)
         for c, isin in todo:
             if time.time() - T0 > BUD or (MAXN and n >= MAXN): stop = "budget"; break
             try: a = get("shpSecurities.aspx", c, qid(q)); ok = a and "Quarter ending" in a and re.search(r"\(A\) ?Promoter", a); b = get("shpPublicShareholder.aspx", c, qid(q)) if ok else None
