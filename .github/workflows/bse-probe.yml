@@ -1,29 +1,35 @@
 name: bse-probe
-# A few small questions to BSE, to see whether its public pages answer us, and how it gives a shareholding pattern. Nothing is stored.
+# A few small questions to BSE: does its data address answer us, and do the public feed and pages it offers to everyone. We say who we are. Nothing is stored.
 on: workflow_dispatch
 permissions:
   contents: read
 jobs:
   p:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 6
     steps:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install -q bse
+      - run: pip install -q requests
       - run: |
           cat > t.py <<'P'
-          import datetime as dt,time
-          from bse import BSE
-          n=dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)+dt.timedelta(hours=5,minutes=30)
-          with BSE(download_folder='/tmp') as b:
-              try:d=b.announcements(page_no=1,from_date=n,to_date=n);print('filing list rows',len(d.get('Table') or []))
-              except Exception as e:print('filing list',type(e).__name__,str(e)[:120])
-              A=b.api_url
-              for nm,u in (('company header',A+'/ComHeadernew/w?quotetype=EQ&scripcode=544310&seriesid='),('shareholding 1',A+'/SHPQNewFormat/w?scripcode=544310'),('shareholding 2',A+'/shpSecSummery_New/w?qtrid=&scripcode=544310'),('shareholding 3',A+'/CorpShareHoldingPattern_New/w?scripcode=544310'),('shareholding page','https://www.bseindia.com/corporates/shpSecurities.aspx?scripcd=544310&qtrid=131.00')):
-                  time.sleep(2)
-                  try:r=b.session.get(u,timeout=20);print('##',nm,r.status_code,len(r.text),' '.join(r.text[:1500].split())[:900])
-                  except Exception as e:print('##',nm,type(e).__name__,str(e)[:120])
+          import requests,time,re
+          S=requests.Session();S.headers.update({'User-Agent':'FinGod-research/1.0 (personal research; github.com/Elliottwave0407)','Accept':'*/*'})
+          def q(nm,u,n=700):
+              time.sleep(3)
+              try:r=S.get(u,timeout=30);b=r.content;print('##',nm,r.status_code,r.headers.get('content-type'),len(b),' '.join(b[:n].decode('utf-8','replace').split()) if b[:4]!=b'%PDF' else 'a PDF');return r
+              except Exception as e:print('##',nm,type(e).__name__,str(e)[:120])
+          q('robots www','https://www.bseindia.com/robots.txt',1500);q('robots beta','https://beta.bseindia.com/robots.txt',1500)
+          r=q('feed of announcements','https://www.bseindia.com/data/xml/announcements.xml',200)
+          if r is not None and r.ok:
+              I=re.findall(r'(?s)<item>.*?</item>',r.text);print('## items',len(I))
+              for i in I[:2]+I[-1:]:print('## item',' '.join(i.split())[:900])
+              m=re.search(r'https?://[^<"\s]+\.pdf',r.text)
+              if m:q('one attachment',m[0])
+          q('old site bulk deals','https://beta.bseindia.com/markets/equity/EQReports/bulk_deals.aspx',300)
+          q('old site shareholding Yash','https://beta.bseindia.com/corporates/shpSecurities.aspx?scripcd=544310&qtrid=131.00',300)
+          q('old site shareholding list','https://beta.bseindia.com/corporates/Sharehold_Searchnew.aspx',300)
+          q('old site announcements','https://beta.bseindia.com/corporates/ann.aspx',300)
           P
           python t.py
