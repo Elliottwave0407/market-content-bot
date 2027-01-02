@@ -1,10 +1,13 @@
 {
- "at": "2027-01-02T16:14",
+ "at": "2027-01-02T16:24",
  "counts": {
   "ok": 42,
   "paused": 1
  },
- "started": [],
+ "started": [
+  "watchdog",
+  "bse-pdf-balance"
+ ],
  "errors": [],
  "robots": {
   "results-poll": {
@@ -86,7 +89,8 @@
    "name": "Starts the next reading engine",
    "dept": "Operations",
    "state": "ok",
-   "last_ok": "2027-01-02T15:46"
+   "last_ok": "2027-01-02T15:46",
+   "started": "2027-01-02T16:24"
   },
   "news-hist@05:50": {
    "name": "Price-moving filings",
@@ -191,7 +195,8 @@
    "dept": "Data",
    "state": "ok",
    "last_ok": "2027-01-02T00:05",
-   "slot": "2027-01-01T16:20"
+   "slot": "2027-01-02T16:20",
+   "started": "2027-01-02T16:24"
   },
   "bse-balance-hist@03:50": {
    "name": "Older balance sheets since 2023",
