@@ -1,16 +1,32 @@
 name: bse-check
 # Dry check of the shared BSE reader (scripts/bse): what every robot would get now. Posts nothing, stores nothing.
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      what:
+        description: 'empty = the reader itself, posts = the robots that post, dry'
+        default: ''
 permissions:
   contents: read
 jobs:
   p:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - uses: actions/checkout@v4
       - run: pip install -q -r requirements.txt
-      - run: python -u scripts/bse_check.py
+      - if: ${{ github.event.inputs.what != 'posts' }}
+        run: python -u scripts/bse_check.py
+      # the robots that post, as a dry run: nothing is sent, this job may not write anywhere
+      - if: ${{ github.event.inputs.what == 'posts' }}
+        env:
+          BSE_NEW: '1'
+          POLL_SEND: '0'
+          POLL_LOOP_MINUTES: '5'
+          EARLY_MAX_MIN: '900'
+        run: |
+          timeout 900 python -u scripts/poll_loop.py || true
+          echo "=== RECAP"; timeout 500 python -u scripts/recap_post.py today 0 daily || true
