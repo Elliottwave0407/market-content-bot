@@ -1,10 +1,13 @@
 {
- "at": "2027-01-02T12:34",
+ "at": "2027-01-02T13:24",
  "counts": {
   "ok": 42,
   "paused": 1
  },
- "started": [],
+ "started": [
+  "watchdog",
+  "concall-audit"
+ ],
  "errors": [],
  "robots": {
   "results-poll": {
@@ -17,7 +20,7 @@
    "name": "World markets, crude, metals",
    "dept": "Data",
    "state": "ok",
-   "last_ok": "2027-01-02T08:04",
+   "last_ok": "2027-01-02T12:36",
    "slot": "2027-01-02T08:00",
    "fresh": "2027-01-02T08:06"
   },
@@ -86,7 +89,8 @@
    "name": "Starts the next reading engine",
    "dept": "Operations",
    "state": "ok",
-   "last_ok": "2027-01-02T12:14"
+   "last_ok": "2027-01-02T12:54",
+   "started": "2027-01-02T13:24"
   },
   "news-hist@05:50": {
    "name": "Price-moving filings",
@@ -228,7 +232,8 @@
    "dept": "Checking",
    "state": "ok",
    "last_ok": "2027-01-02T08:27",
-   "slot": "2027-01-02T07:20"
+   "slot": "2027-01-02T13:20",
+   "started": "2027-01-02T13:24"
   },
   "ppt-daily@22:10": {
    "name": "New investor presentations",
