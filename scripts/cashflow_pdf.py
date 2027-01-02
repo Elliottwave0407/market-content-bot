@@ -96,6 +96,9 @@ def read(pdf):
             P[j] = (T[j], r)
         go(P, C, False)
     if out: return out, why
+    if os.environ.get("NOOCR"): 
+        for i in C[:1]: why.append("LINES " + " / ".join(rr.split_row(r)[0][-70:] + " " + str(rr.split_row(r)[1][:3]) for j in (i, i + 1) if j < n and P[j] for r in P[j][1] if re.search(r"cash|net |activit|opening|closing", " ".join(w[4] for w in r).lower()))[:1800])
+        return out, why + ([] if C else [f"no text page with a cash flow; {sum(len(t.strip()) < 250 for t in T)} of {n} pages are pictures"])
     S = [i for i, t in enumerate(T) if len(t.strip()) < 250][:45] or (C if C else [])      # pictures only: a quick look finds the page, then it is read properly
     if not S: return out, why or ["no cash flow statement in the document"]
     low = {}; hit = []
@@ -156,7 +159,7 @@ def main():
             st[f"{c}|{q}"] = "ok" if o else why[-1][:90] if why else "nothing"
             for v in o: rows.append({"code": c, "isin": isin[c][0], "q": f"{2026 + (q - 128) // 4}-{[12, 3, 6, 9][(q - 128) % 4]:02d}" if (q - 128) % 4 else f"{2025 + (q - 128) // 4}-12", "filed": x["filed"][:10], "att": x["att"], **v})
             W[re.sub(r"[\d.\-]+", "#", st[f"{c}|{q}"])[:60]] += 1; return
-        if not o: W[re.sub(r"[\d.\-]+", "#", why[-1] if why else "nothing")[:70]] += 1; BAD.append((isin[c][1].get("sym") or c, q, why[:3])); return
+        if not o: W[re.sub(r"[\d.\-]+", "#", why[-1] if why else "nothing")[:70]] += 1; BAD.append((isin[c][1].get("n") or c, q, why[:4])); return
         for v in o:
             kk = known[(c, q)]; z = kk.get(v["cons"]) or (next(iter(kk.values())) if len(kk) == 1 and not v["cons"] else None)
             if not z: W["read, but other basis than ours"] += 1; continue
@@ -178,7 +181,7 @@ def main():
     for a, n in W.most_common(25): print("  ", n, a)
     if check:
         print("RIGHT", good, "WRONG", bad, "| capital spending right", capok, "of", capn)
-        for b in BAD[:40]: print("   not read", *b)
+        for b in [b for b in BAD if "LINES" in str(b)][:22]: print("   not read", *b)
         return
     fo = f"{OUT}/numbers.jsonl"; H = {(r["code"], r["q"], r["cons"]): r for r in map(json.loads, open(fo))} if os.path.exists(fo) else {}
     for r in rows: H[(r["code"], r["q"], r["cons"])] = r

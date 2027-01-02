@@ -8,6 +8,9 @@ on:
         default: '129 131'
       maxn:
         default: '0'
+      noocr:
+        description: '1 = documents with text only (fast check)'
+        default: ''
 permissions:
   contents: write
 concurrency:
@@ -33,6 +36,7 @@ jobs:
       - run: sudo apt-get -qq install -y tesseract-ocr > /dev/null; pip install -q requests pymupdf pillow numpy rapidocr_onnxruntime
       - env:
           MAXN: ${{ github.event.inputs.maxn || '0' }}
+          NOOCR: ${{ github.event.inputs.noocr }}
           PYTHONWARNINGS: ignore
         run: python -u scripts/cashflow_pdf.py ${{ github.event.inputs.args || '129 131' }}
       - name: Save
