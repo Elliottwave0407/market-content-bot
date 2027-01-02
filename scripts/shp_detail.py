@@ -70,7 +70,8 @@ def day(u, x):
 def main(arg):
     now = dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5, minutes=30)
     a, b = (now - dt.timedelta(days=12), now) if arg == "new" else (dt.datetime(int(arg), 1, 1), min(dt.datetime(int(arg), 12, 31), now.replace(tzinfo=None))); y = b.year; fn = f"store/shp/{y}.jsonl.gz"; os.makedirs("store/shp", exist_ok=True)
-    old = [json.loads(l) for l in gzip.open(fn, "rt")] if os.path.exists(fn) else []; old = [r for r in old if "h" in r and ("fii" in r or r["q"] < "2022-09") and ("pl" in r or r["q"] < PLQ)]; seen = {r["u"] for r in old}; warm(); L = {}; d = a; rows = 0
+    old = [json.loads(l) for l in gzip.open(fn, "rt")] if os.path.exists(fn) else []; seen = {r["u"] for r in old if "h" in r and ("fii" in r or r["q"] < "2022-09") and ("pl" in r or r["q"] < PLQ)}      # rows to be read again stay in the file until the new one is there (on 2 Jan 2027, 4,100 rows were lost for an hour)
+    warm(); L = {}; d = a; rows = 0
     while d.date() <= b.date():
         e = min(d + dt.timedelta(days=9), b)
         for ix in ("equities", "sme"):
@@ -90,12 +91,13 @@ def main(arg):
         try: q = dt.datetime.strptime(x["date"].title(), "%d-%b-%Y").strftime("%Y-%m-%d")
         except Exception: return 0
         return {"sym": x.get("symbol"), "isin": x.get("isin"), "q": q, "at": day(u, x), "u": u, "ix": ix, **o}
-    with ThreadPoolExecutor(6) as ex:
+    with ThreadPoolExecutor(int(os.environ.get("W") or 4)) as ex:
         for k, r in enumerate(ex.map(one, todo)):
             if r: out.append(r)
             elif r == 0: bad += 1
             if k % 1000 == 999: print(k + 1, "read", len(out), "without figures", bad, round(time.time() - T0), "s", flush=True)
     if out:
+        new = {r["u"] for r in out}; old = [r for r in old if r["u"] not in new]
         with gzip.open(fn + ".t", "wt") as f:
             for r in sorted(old + out, key=lambda r: (r["isin"] or "", r["q"], r["at"] or "")): f.write(json.dumps(r, separators=(",", ":")) + "\n")
         os.replace(fn + ".t", fn)
