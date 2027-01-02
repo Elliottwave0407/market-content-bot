@@ -15,7 +15,7 @@ OUT = os.environ.get("OUT_DIR", "out")
 SEND = os.environ.get("POST_SEND", "0") == "1"
 TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
 CHAT = os.environ.get("MARKET_CHAT_ID", "").strip()
-MAX_AGE_H = 3          # never post an item older than this (e.g. after a long outage)
+MAX_AGE_H = float(os.environ.get('NEWS_MAX_AGE_H') or 3)          # never post an item older than this (e.g. after a long outage)
 MAX_PER_TICK = 8       # flood guard per check
 DISC = "For educational purpose only. Not an investment advice."
 

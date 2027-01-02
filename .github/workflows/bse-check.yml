@@ -17,7 +17,7 @@ jobs:
         with:
           python-version: '3.12'
       - uses: actions/checkout@v4
-      - run: pip install -q -r requirements.txt
+      - run: pip install -q -r requirements.txt rapidocr-onnxruntime
       - if: ${{ github.event.inputs.what != 'posts' }}
         run: python -u scripts/bse_check.py
       # the robots that post, as a dry run: nothing is sent, this job may not write anywhere
@@ -27,6 +27,16 @@ jobs:
           POLL_SEND: '0'
           POLL_LOOP_MINUTES: '5'
           EARLY_MAX_MIN: '900'
+          NEWS_MAX_AGE_H: '20'
+          TELEGRAM_BOT_TOKEN: 'dry'      # no real token: even a mistake could not send anything
+          TELEGRAM_CHAT_ID: '0'
+          MARKET_CHAT_ID: '0'
+          NEWS_LIVE: '1'
+          SME_LIVE: '1'
+          FIN_LIVE: '1'
+          RULE_OCR: '1'
+          RULE_OCR_ENGINE: 'rapid'
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY_VISION }}
         run: |
           timeout 900 python -u scripts/poll_loop.py || true
           echo "=== RECAP"; timeout 500 python -u scripts/recap_post.py today 0 daily || true
