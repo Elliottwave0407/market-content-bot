@@ -47,7 +47,9 @@ def read(z):
     if "inst" in o: o["dii"] = round(o["inst"] - o.get("fii", 0) - o.pop("fvci", 0), 3); o.pop("inst")
     for a, t in (("n", "ShareholdingPattern"), ("n_small", M["small"]), ("n_mf", M["mf"]), ("n_fii", M["fii"])):
         if t in N: o[a] = int(N[t])
-    o["h"] = names(z, new); return o
+    o["h"] = names(z, new)
+    if "pub" in o and not o.get("mf") and not any(k in "maifbpvs" for k, _, _ in o["h"]): o.setdefault("fii", 0.); o.setdefault("dii", 0.)      # no fund of any kind is named: truly none. Otherwise the gap stays visible and the filing is read again
+    return o
 SHOW = []
 def day(u, x):
     m = re.search(r"_(\d{2})(\d{2})(20\d{2})(\d{2})\d{4}_", u)      # the time stamp in the file name = when it reached the exchange
