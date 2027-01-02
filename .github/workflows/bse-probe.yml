@@ -1,0 +1,26 @@
+name: bse-probe
+# One small question to BSE, to see whether its public filing list answers us at all. Nothing is stored.
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q bse
+      - run: |
+          cat > t.py <<'P'
+          import datetime as dt,time
+          from bse import BSE
+          n=dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)+dt.timedelta(hours=5,minutes=30)
+          with BSE(download_folder='/tmp') as b:
+              for nm,k in (('all companies today',dict(from_date=n,to_date=n)),('one large company',dict(from_date=n-dt.timedelta(days=3),to_date=n,scripcode='500325'))):
+                  try:d=b.announcements(page_no=1,**k);print(nm,'rows',len(d.get('Table') or []))
+                  except Exception as e:print(nm,type(e).__name__,str(e)[:160])
+                  time.sleep(2)
+          P
+          python t.py
