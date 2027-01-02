@@ -28,6 +28,8 @@ for r in led:
     if r["d"]["balance"][0] == "gap" and (b.startswith(("bse_only", "no_nse_integrated", "sme_half")) or (b.startswith("no_result_filing_yet") and False)):
         s = mc.get(r["isin"], {}).get("s")
         if s: tgt[str(s)] = (r["isin"], r["name"])
+if os.environ.get("ONLY") == "gaps":      # the small companies without a balance sheet since September 2025
+    tgt = {x["code"]: (x["isin"], x["name"]) for x in json.load(open(os.path.join(ROOT, "coverage", "small_gaps.json"))) if x["bal"]}; os.environ["ONLY"] = ""; done = {c: w for c, w in done.items() if c not in tgt}; ALLDONE = json.load(open(STATE)) if os.path.exists(STATE) else {}
 ev = {}
 for l in open(os.path.join(ROOT, "result_events", "bse_raw.jsonl"), encoding="utf-8"):
     try: x = json.loads(l)
@@ -94,7 +96,7 @@ with ThreadPoolExecutor(W) as ex:
         if row: ok += 1; rows.append(row)
         if n % 20 == 0:
             p("progress", n, "ok", ok, round((time.time() - t0) / 60), "min")
-            json.dump(done, open(STATE + ".tmp", "w")); os.replace(STATE + ".tmp", STATE)
+            json.dump({**globals().get("ALLDONE", {}), **done}, open(STATE + ".tmp", "w")); os.replace(STATE + ".tmp", STATE)
 have = {}
 if os.path.exists(DATA):
     for l in open(DATA, encoding="utf-8"):
@@ -102,7 +104,7 @@ if os.path.exists(DATA):
 for r in rows: have[(r["code"], r["to"], r["cons"])] = json.dumps(r) + "\n"
 with open(DATA + ".tmp", "w", encoding="utf-8") as f: f.writelines(have.values())
 os.replace(DATA + ".tmp", DATA)
-json.dump(done, open(STATE + ".tmp", "w")); os.replace(STATE + ".tmp", STATE)
+json.dump({**globals().get("ALLDONE", {}), **done}, open(STATE + ".tmp", "w")); os.replace(STATE + ".tmp", STATE)
 import collections
 p("end: read", n, "ok", ok, "rows total", len(have))
 for k, v in collections.Counter(w if w == "ok" else w[:60] for w in done.values()).most_common(10): p("  ", v, k)

@@ -1,0 +1,43 @@
+name: small-facts
+# Joins everything we hold on the small companies (Rs 80 to 350 crore) into one ready table, and lists what is missing.
+on: workflow_dispatch
+permissions:
+  contents: write
+concurrency:
+  group: small-facts
+  cancel-in-progress: false
+jobs:
+  r:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            store/mcap
+            store/coverage
+            store/shp
+            store/shp_bse
+            store/results_full
+            store/results_hist
+            store/results_if
+            store/results_bse
+            store/results_bse_old
+            store/results_bse_pdf
+            store/result_events
+            store/balance
+            store/balance_hist
+            store/balance_pdf
+            store/balance_hist_pdf
+            store/cashflow_pdf
+            store/facts
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/small_facts.py
+      - name: Save
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add store/facts store/coverage/small_gaps.json; git diff --cached --quiet && exit 0
+          git commit -qm "Ready table of the small companies"; for i in 1 2 3 4 5 6; do git pull -q --rebase -X theirs --autostash && git push -q && exit 0; sleep $((RANDOM % 9 + 3)); done; exit 1
