@@ -12,6 +12,7 @@ with BSE(download_folder="/tmp") as b:
     for t in T:
         if t["SUBCATNAME"] in ("Financial Results", "Outcome of Board Meeting", "Award of Order / Receipt of Order", "Press Release / Media Release", "General", "Acquisition", "Earnings Call Transcript", "Investor Presentation"): print("ROW", t["NEWS_DT"][11:16], t["SCRIP_CD"], "|", t["SUBCATNAME"], "|", t["NEWSSUB"].split(" - ", 2)[-1][:90], "|", t["HEADLINE"][:110])
     print("one company", len(b.announcements(page_no=1, from_date=n - dt.timedelta(days=5), to_date=n, scripcode="530843")["Table"]), "by kind", b.announcements(page_no=1, from_date=n, to_date=n, category="Board Meeting")["Table1"])
+    for c in ("500325", "513262"): print("FIELDS", c, bse._results(c, 131, True))
     for c, nm in (("543920", "CFF"), ("532540", "TCS"), ("500325", "RELIANCE"), ("500180", "HDFCBANK"), ("513262", "SSWL")):
         for ba in ("standalone", "consolidated"):
             try: r = rf.fetch(b, c, nm, ba, 131); print("RES", nm, ba, r)

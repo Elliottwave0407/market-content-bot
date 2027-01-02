@@ -102,18 +102,23 @@ def _filings(p):
     if sub not in ("-1", ""): T = [t for t in T if n(t["SUBCATNAME"]) == n(sub)]
     k = max(1, int(g("pageno", "1") or 1)); return {"Table": T[(k - 1) * 50:k * 50], "Table1": [{"ROWCNT": len(T)}]}
 # ---- results of one quarter
-def _results(code, q, cons):
-    r = _S.get(f"{OLD}corporates/Results.aspx?Code={code}&qtr={float(q):.2f}" + ("&RType=D" if cons else ""), timeout=40); time.sleep(.5)
-    if not r.ok: return []
+def _page(code, q, d):
+    r = _S.get(f"{OLD}corporates/Results.aspx?Code={code}&qtr={float(q):.2f}" + ("&RType=D" if d else ""), timeout=40); time.sleep(.5)
+    if not r.ok: return "", []
     R = [[_tx(c) for c in re.findall(r"(?s)<t[dh][^>]*>((?:(?!<t[dh]\b).)*?)</t[dh]>", x)] for x in re.findall(r"(?s)<tr[^>]*>((?:(?!<tr\b).)*?)</tr>", r.text)]; t = next((x[-1] for x in R if x and x[0].startswith("Result Type")), "")
-    if cons and t != "Consolidated" or not cons and t == "Consolidated": return []
-    i = next((i for i, x in enumerate(R) if x and x[0] == "Description"), None)
-    if i is None or "million" not in " ".join(R[i]): return []
-    o = []
+    i = next((i for i, x in enumerate(R) if x and x[0] == "Description"), None); o = []
+    if i is None or "million" not in " ".join(R[i]): return t, []
     for x in R[:i] + R[i + 1:]:
-        if x and x[-1] == "Notes" or x and x[0].startswith("Note"): break
+        if x and (x[-1] == "Notes" or x[0].startswith("Note")): break
         if len(x) >= 2 and x[0] and x[1]: o.append((x[0], x[1]))
-    return o if len(o) > 8 else []
+    return t, o if len(o) > 8 else []
+def _results(code, q, cons):
+    """The page's 'Result Type' names the OTHER view one can switch to, not the one shown (checked on TCS, Reliance, HDFC Bank, 2 Jan 2027). Nothing named = the company files only standalone."""
+    k = ("res", str(code), f"{float(q):.2f}")
+    if k not in _C or time.time() - _C[k][0] > 60: _C[k] = (time.time(), *_page(code, q, False))
+    _, t, o = _C[k]; shown = "consolidated" if t == "Standalone" else "standalone"
+    if shown == ("consolidated" if cons else "standalone"): return o
+    return _page(code, q, True)[1] if t else []
 # ---- companies and prices
 def _prices():
     if "px" in _C: return _C["px"]
