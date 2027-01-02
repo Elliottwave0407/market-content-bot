@@ -63,14 +63,14 @@ def parse(a, b):
     o.update(mf=g("mf"), aif=g("aif"), ins=g("ins"), bank=g("bank"), pf=g("pf"), fii=g("B2") if new else fo, dii=g("B1") if new else round(max(0, g("B1") - fo), 3), gov=g("B3") if new else g("B2"), small=g("small"), big=g("big"), nri=g("nri"), corp=g("corp"), n_small=V.get("small", [0])[0], n_mf=V.get("mf", [0])[0], n_fii=V.get("fpi", [0])[0], n=o.get("n_tot") or o.get("n_prom", 0) + o.get("n_pub", 0), h=h)
     return {k: v for k, v in o.items() if k not in ("n_c1", "n_c2", "tot", "n_tot")}
 def qid(q): y, m = int(q[:4]), int(q[5:7]); return 131 + (y - 2026) * 4 + (m - 9) // 3
+try: FIRST = {x["code"] for x in json.load(open("store/coverage/small_gaps.json"))}      # the small companies of the Multibagger book come first
+except Exception: FIRST = set()
 def save(fn, D):
     with gzip.open(fn + ".t", "wt") as f: [f.write(json.dumps(r, separators=(",", ":")) + "\n") for r in D]
     os.replace(fn + ".t", fn)
-def fill(D, q):
-    """Rows read before 2 Jan 2027 21:30 have no pledge figure: first page only, companies worth 80 to 350 crore first."""
-    try: first = {x["code"] for x in json.load(open("store/coverage/small_gaps.json"))}
-    except Exception: first = set()
-    L = sorted((r for r in D if "pl" not in r and not r.get("none")), key=lambda r: r["code"] not in first); L = L[:MAXN] if MAXN else L; k = 0
+def fill(D, q, small):
+    """Rows read before 2 Jan 2027 21:30 have no pledge figure: the first page only."""
+    L = [r for r in D if "pl" not in r and not r.get("none") and (not small or r["code"] in FIRST)]; L = L[:MAXN] if MAXN else L; k = 0
     for r in L:
         if time.time() - T0 > BUD: return "budget"
         try: a = get("shpSecurities.aspx", r["code"], qid(q))
@@ -78,21 +78,23 @@ def fill(D, q):
         v = pledge(a) if a else None
         if v is not None: r["pl"] = v; k += 1
     if L: print(q, "pledge added to", k, "of", len(L), "with pledged shares", sum(bool(r.get("pl")) for r in L), round(time.time() - T0), "s", flush=True)
+N = [0]
+def quarter(q, U, small):
+    fn = f"{OUT}/{q}.jsonl.gz"; D = [json.loads(l) for l in gzip.open(fn, "rt")] if os.path.exists(fn) else []; P = [r for r in D if r.get("part")]; D = [r for r in D if not r.get("part") and not (r.get("none") and os.environ.get("AGAIN"))]
+    U = [x for x in U if not small or x[0] in FIRST]; stop = fill(D, q, small); seen = {r["code"] for r in D}; todo = [x for x in U if x[0] not in seen]; k = e = 0
+    for c, isin in todo if not stop else []:
+        if time.time() - T0 > BUD or (MAXN and N[0] >= MAXN): stop = "budget"; break
+        try: a = get("shpSecurities.aspx", c, qid(q)); ok = a and "Quarter ending" in a and re.search(r"\(A\) ?Promoter", a); b = get("shpPublicShareholder.aspx", c, qid(q)) if ok else None
+        except Refused as x: stop = f"refused {x}"; break
+        N[0] += 1
+        if a is None: continue
+        r = parse(a, b or "") if ok else None; D.append({"code": c, "isin": isin, "q": q, **(r or {"none": 1})}); k += bool(r); e += not r
+        if N[0] % 250 == 0: print(N[0], "asked", k, "read", e, "no filing", "slow", SLOW[0], round(time.time() - T0), "s", flush=True)
+    seen = {r["code"] for r in D}; D += [r for r in P if r["code"] not in seen]      # half-read rows stay until they are read in full
+    save(fn, D); print(q, "small companies" if small else "all", len(U), "read", k, "no filing", e, "file now", len(D), "left", len(todo) - k - e, "only promoter and public", sum(bool(r.get("part")) for r in D), "slow answers", SLOW[0], "asked again", SLOW[1], "stopped:", stop, flush=True)
+    if stop: sys.exit(1 if "refused" in stop else 0)
 def main(Q):
-    os.makedirs(OUT, exist_ok=True); U = json.load(open(f"{OUT}/universe.json"))["codes"]; U = [(c, None) for c in os.environ["CODES"].split(",")] if os.environ.get("CODES") else U; n = 0
-    for q in Q:
-        fn = f"{OUT}/{q}.jsonl.gz"; D = [json.loads(l) for l in gzip.open(fn, "rt")] if os.path.exists(fn) else []; D = [r for r in D if not r.get("part") and not (r.get("none") and os.environ.get("AGAIN"))]; seen = {r["code"] for r in D}; stop = fill(D, q) if n == 0 or not MAXN else None
-        if stop:
-            save(fn, D); print("stopped:", stop); sys.exit(1 if "refused" in stop else 0)
-        todo = [x for x in U if x[0] not in seen]; stop = None; k = e = 0; print(q, "companies", len(U), "already read", len(seen), flush=True)
-        for c, isin in todo:
-            if time.time() - T0 > BUD or (MAXN and n >= MAXN): stop = "budget"; break
-            try: a = get("shpSecurities.aspx", c, qid(q)); ok = a and "Quarter ending" in a and re.search(r"\(A\) ?Promoter", a); b = get("shpPublicShareholder.aspx", c, qid(q)) if ok else None
-            except Refused as x: stop = f"refused {x}"; break
-            n += 1
-            if a is None: continue
-            r = parse(a, b or "") if ok else None; D.append({"code": c, "isin": isin, "q": q, **(r or {"none": 1})}); k += bool(r); e += not r
-            if n % 250 == 0: print(n, "asked", k, "read", e, "no filing", "slow", SLOW[0], round(time.time() - T0), "s", flush=True)
-        save(fn, D); print(q, "read", k, "no filing", e, "file now", len(D), "left", len(todo) - k - e, "only promoter and public", sum(bool(r.get("part")) for r in D), "slow answers", SLOW[0], "asked again", SLOW[1], "stopped:", stop, flush=True)
-        if stop: sys.exit(1 if "refused" in stop else 0)
+    os.makedirs(OUT, exist_ok=True); U = json.load(open(f"{OUT}/universe.json"))["codes"]; only = os.environ.get("CODES"); U = [(c, None) for c in only.split(",")] if only else U
+    for q in ([] if only or MAXN else Q[:9]): quarter(q, U, True)      # two years of the small companies first
+    for q in Q: quarter(q, U, False)
 if __name__ == "__main__": main(sys.argv[1:])
