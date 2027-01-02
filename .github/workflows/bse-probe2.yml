@@ -21,14 +21,13 @@ jobs:
               time.sleep(2)
               try:r=S.get(u,timeout=40);t=re.search(r'(?s)<title>(.*?)</title>',r.text[:5000]);print('##',nm,r.status_code,r.headers.get('content-type'),len(r.content),tx(t[1])[:60] if t else '',repr(r.text[:120]) if '<' not in r.text[:50] else '');return r
               except Exception as e:print('##',nm,type(e).__name__,str(e)[:100])
-          q('bhavcopy 1 Jan','https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_20270101_F_0000.CSV');q('delivery','https://www.bseindia.com/BSEDATA/gross/2027/SCBSEALL0101.zip')
-          B='https://beta.bseindia.com/'
-          r=q('results list',B+'corporates/Comp_Resultsnew.aspx');print('## hrefs',re.findall(r'href=["\']([^"\']*(?:esult|xbrl|XBRL)[^"\']*)["\']',r.text)[:10])
-          for u in ('corporates/results.aspx?Code=544310&Company=x&qtr=131.00&RType=D','corporates/Results.aspx?Code=543920&qtr=131.00','corporates/Results.aspx?Code=500325&Company=RELIANCE&qtr=131.00&RType=C'):
-              r=q(u,B+u);R=[[tx(c) for c in re.findall(r'(?s)<t[dh][^>]*>((?:(?!<t[dh]\b).)*?)</t[dh]>',x)] for x in re.findall(r'(?s)<tr[^>]*>((?:(?!<tr\b).)*?)</tr>',r.text)] if r is not None else [];R=[x for x in R if any(x)];print('## rows',len(R),R[:9])
-          for u in ('markets/equity/EQReports/bulk_deals.aspx','markets/equity/EQReports/block_deals.aspx','corporates/Pledge.aspx','corporates/pledge.aspx?scripcd=544310','corporates/Shareholding_Searchnew.aspx','corporates/AnnualReport.aspx?scripcode=544310','stockinfo/AnnPdfOpen.aspx?Pname=47bf051a-7f66-4d23-9395-c5ab802ac2e7.pdf','corporates/Sast.aspx','markets/MarketInfo/BhavCopy.aspx','corporates/List_Scrips.html','corporates/Sub_Share.aspx'):
-              r=q(u,B+u)
-              if r is not None and 'deals' in u:
-                  R=[[tx(c) for c in re.findall(r'(?s)<t[dh][^>]*>((?:(?!<t[dh]\b).)*?)</t[dh]>',x)] for x in re.findall(r'(?s)<tr[^>]*>((?:(?!<tr\b).)*?)</tr>',r.text)];R=[x for x in R if len(x)>5];print('## rows',len(R),[['(name)' if k==3 else c for k,c in enumerate(x)] for x in R[:3]])
+          B='https://beta.bseindia.com/corporates/'
+          def rw(r):R=[[tx(c) for c in re.findall(r'(?s)<t[dh][^>]*>((?:(?!<t[dh]\b).)*?)</t[dh]>',x)] for x in re.findall(r'(?s)<tr[^>]*>((?:(?!<tr\b).)*?)</tr>',r.text)];return [x for x in R if any(x)]
+          r=S.get(B+'Results.aspx?Code=543920&qtr=131.00',timeout=40);R=rw(r);print('## CFF full');[print('## r',x) for x in R];print('## links',sorted(set(re.findall(r'[\w./]*\.aspx\?[^"\'<> ]+',r.text)))[:12])
+          for c,qs in (('500325',('131.50','131.00&RType=D','130.50','127.50')),('500180',('131.50',)),('532540',('131.50','131.00')),('543920',('131.50','129.00','127.00')),('507685',('131.50',))):
+              for qt in qs:
+                  time.sleep(1.5)
+                  for pg in ('Results.aspx','results.aspx'):
+                      r=S.get(B+pg+'?Code='+c+'&qtr='+qt,timeout=40);R=rw(r);print('##',pg,c,qt,len(R),R[0][-1:] if R else '',[x for x in R if len(x)>1 and re.search('Date End|Net Sales|Revenue|Net Profit|Total Income|EPS',x[0])][:5])
           P
           python t.py
