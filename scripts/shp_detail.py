@@ -33,8 +33,9 @@ def names(z, new):
         q = pc.get(c[2:] if c.startswith("D_") else c[:-1] + "I")
         if k and q is not None: o.append([k, re.sub(r"\s+", " ", html.unescape(v)).strip().upper()[:90], round(q * (100 if new else 1), 3)])
     return o
+MID = {**NEW, "mf": "MutualFundsOrUti", "gov": "Goverments"}      # filings of September 2022 to mid 2025: today's groups, old way of writing (found 2 Jan 2027: 17,000 filings had no fund totals)
 def read(z):
-    new = "_ContextI" in z; M = NEW if new else OLD; o = {}; P = {}; N = {}
+    new = "_ContextI" in z; mid = not new and 'contextRef="InstitutionsDomesticI"' in z; M = NEW if new else MID if mid else OLD; o = {}; P = {}; N = {}
     for tag, c, v in re.findall(r'<[\w-]+:(ShareholdingAsAPercentageOfTotalNumberOfShares|NumberOfShareholders)\b[^>]*contextRef="([^"]+)"[^>]*>([^<]+)<', z):
         c = c[:-9] if c.endswith("_ContextI") else c[:-1] if not new and c.endswith("I") else None
         if c is None: continue
@@ -43,8 +44,8 @@ def read(z):
     k = 100. if new else 1.
     for a, t in M.items():
         if t in P: o[a] = round(P[t] * k, 3)
-    if not new and "inst" in o: o["dii"] = round(o["inst"] - o.get("fii", 0) - o.pop("fvci", 0), 3); o.pop("inst")
-    for a, t in (("n", "ShareholdingPattern"), ("n_small", M["small"]), ("n_mf", M["mf"]), ("n_fii", "InstitutionsForeign" if new else M["fii"])):
+    if "inst" in o: o["dii"] = round(o["inst"] - o.get("fii", 0) - o.pop("fvci", 0), 3); o.pop("inst")
+    for a, t in (("n", "ShareholdingPattern"), ("n_small", M["small"]), ("n_mf", M["mf"]), ("n_fii", M["fii"])):
         if t in N: o[a] = int(N[t])
     o["h"] = names(z, new); return o
 SHOW = []
@@ -57,7 +58,7 @@ def day(u, x):
 def main(arg):
     now = dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5, minutes=30)
     a, b = (now - dt.timedelta(days=12), now) if arg == "new" else (dt.datetime(int(arg), 1, 1), min(dt.datetime(int(arg), 12, 31), now.replace(tzinfo=None))); y = b.year; fn = f"store/shp/{y}.jsonl.gz"; os.makedirs("store/shp", exist_ok=True)
-    old = [json.loads(l) for l in gzip.open(fn, "rt")] if os.path.exists(fn) else []; old = [r for r in old if "h" in r]; seen = {r["u"] for r in old}; warm(); L = {}; d = a; rows = 0
+    old = [json.loads(l) for l in gzip.open(fn, "rt")] if os.path.exists(fn) else []; old = [r for r in old if "h" in r and ("fii" in r or r["q"] < "2022-09")]; seen = {r["u"] for r in old}; warm(); L = {}; d = a; rows = 0
     while d.date() <= b.date():
         e = min(d + dt.timedelta(days=9), b)
         for ix in ("equities", "sme"):
