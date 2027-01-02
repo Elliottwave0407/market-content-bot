@@ -68,12 +68,45 @@ def sweep(L):
 def last(isin):
     try: return json.load(open(os.path.join(PD, isin + ".json")))["to"]
     except Exception: return ""
+def from_exchange(L):
+    """2 Jan 2027: the newest days come from the exchanges' own daily files in store/prices/d (no questions to anyone). A day is added only if the file's previous close is our last close (0.3%) and the opening is within 10% of it;
+    anything else may be a split, a bonus or a gap in our data and goes to the source that adjusts history. Days added here are listed in "x"; the next overlap with that source checks them."""
+    import csv, glob
+    D = {}; days = sorted({os.path.basename(f)[:10] for f in glob.glob("store/prices/d/*.csv.gz")})[-8:]
+    for d in days:
+        for e in "NB":
+            try:
+                for r in csv.reader(gzip.open(f"store/prices/d/{d}_{e}.csv.gz", "rt", encoding="utf-8")):
+                    k = (d, e, r[2])
+                    if k not in D or float(r[10] or 0) > D[k][5]: D[k] = [float(x or 0) for x in r[5:11]]
+            except (OSError, ValueError, IndexError): pass
+    n = added = 0
+    for i in L:
+        f = os.path.join(PD, i + ".json")
+        try: o = json.load(open(f))
+        except Exception: continue
+        if o.get("n", 0) < 60: continue
+        e = "N" if str(o.get("key")).startswith("NSE") else "B"; hit = 0
+        for d in days:
+            r = D.get((d, e, i))
+            if d <= o["to"] or not r: continue
+            op, hi, lo, cl, pc, vo = r; c0 = o["c"][-1]
+            if min(op, hi, lo, cl, pc, c0) <= 0 or not .9 <= op / pc <= 1.1: break
+            y = D.get((o["to"], e, i)); same = y and abs(y[3] / pc - 1) < .0006      # the exchange's own close of our last day: if it agrees, our last close only differs because the source takes the last trade, not the official close (up to 3%)
+            if abs(pc / c0 - 1) > (.04 if same else .003): break
+            for k, v in zip("tohlcv", (d, round(op, 2), round(hi, 2), round(lo, 2), round(cl, 2), int(vo))): o[k].append(v)
+            o["to"] = d; o["n"] = len(o["t"]); o["x"] = (o.get("x") or [])[-20:] + [d]; hit += 1
+        if hit: json.dump(o, open(f, "w"), separators=(",", ":")); n += 1; added += hit
+    p("from the exchange files: companies", n, "days", added)
 if want == "ALL":      # only what is missing, the largest companies first: the source refuses a second round of 5,600 questions in one night
     try: mc_ = {k: float(v.get("m") or 0) for k, v in json.load(open("store/mcap/mcap.json")).items()}
     except Exception: mc_ = {}
     ist = dt.datetime.utcnow() + dt.timedelta(hours=5, minutes=30); e = ist.date() - dt.timedelta(days=1)
     while e.weekday() > 4: e -= dt.timedelta(days=1)
-    full = isins; isins = sorted([i for i in full if last(i) < e.isoformat()], key=lambda i: -mc_.get(i, 0)); p("day wanted", e, "already there", len(full) - len(isins), "to ask", len(isins))
+    from_exchange(isins)
+    import zlib
+    full = isins; audit = {i for i in full if zlib.crc32(i.encode()) % 5 == ist.weekday() % 5}      # a fifth of all companies is compared with the source every night, so each one is checked weekly
+    isins = sorted([i for i in full if last(i) < e.isoformat() or i in audit], key=lambda i: (last(i) >= e.isoformat(), -mc_.get(i, 0))); p("day wanted", e, "already there", len(full) - len(isins), "to ask", len(isins))
 sweep(isins)
 # 2 Jan 2027: the source publishes a day's candles over some minutes. At 03:05 it had none for 520 stocks, among them 267 of the largest, and the scores lost them. So: ask again for the ones left behind, up to three times.
 for rnd in range(3):
