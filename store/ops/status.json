@@ -1,12 +1,12 @@
 {
- "at": "2027-01-02T22:31",
+ "at": "2027-01-02T23:04",
  "counts": {
-  "ok": 48,
-  "paused": 1
+  "ok": 47,
+  "paused": 1,
+  "stale": 1
  },
  "started": [
-  "bse-feed",
-  "call-links"
+  "ann-all"
  ],
  "errors": [],
  "robots": {
@@ -43,7 +43,8 @@
    "dept": "Data",
    "state": "ok",
    "last_ok": "2027-01-02T19:54",
-   "slot": "2027-01-01T23:00",
+   "slot": "2027-01-02T23:00",
+   "started": "2027-01-02T23:04",
    "fresh": "2027-01-02T19:56"
   },
   "flows-collect@22:40": {
@@ -89,7 +90,7 @@
    "name": "Starts the next reading engine",
    "dept": "Operations",
    "state": "ok",
-   "last_ok": "2027-01-02T22:04"
+   "last_ok": "2027-01-02T22:35"
   },
   "news-hist@05:50": {
    "name": "Price-moving filings",
@@ -111,10 +112,9 @@
    "name": "BSE public announcement feed",
    "dept": "Data",
    "state": "ok",
-   "last_ok": "2027-01-02T19:34",
+   "last_ok": "2027-01-02T22:31",
    "slot": "2027-01-02T22:30",
-   "started": "2027-01-02T22:31",
-   "fresh": "2027-01-02T19:34"
+   "fresh": "2027-01-02T22:32"
   },
   "pit-bse@23:25": {
    "name": "Insider trades reported to BSE",
@@ -210,7 +210,7 @@
    "name": "Balance sheets that exist only as PDF",
    "dept": "Data",
    "state": "ok",
-   "last_ok": "2027-01-02T22:26",
+   "last_ok": "2027-01-02T22:39",
    "slot": "2027-01-02T16:20"
   },
   "bse-balance-hist@03:50": {
@@ -277,7 +277,7 @@
    "state": "ok",
    "last_ok": "2027-01-02T22:14",
    "slot": "2027-01-02T22:10",
-   "fresh": "2027-01-02T03:58"
+   "fresh": "2027-01-02T22:16"
   },
   "number-audit@22:20": {
    "name": "Page numbers against filings",
@@ -291,7 +291,7 @@
    "name": "Results filed but not shown",
    "dept": "Checking",
    "state": "ok",
-   "last_ok": "2027-01-02T22:14"
+   "last_ok": "2027-01-02T22:38"
   },
   "sector-map@03:17": {
    "name": "Sector of every company",
@@ -341,17 +341,16 @@
    "name": "Call transcripts on company websites",
    "dept": "Reading",
    "state": "ok",
-   "last_ok": "2027-01-02T04:14",
-   "slot": "2027-01-02T22:25",
-   "started": "2027-01-02T22:31"
+   "last_ok": "2027-01-02T22:32",
+   "slot": "2027-01-02T22:25"
   },
   "shp-detail@21:52": {
    "name": "Who owns each company",
    "dept": "Data",
    "state": "ok",
-   "last_ok": "2027-01-02T16:48",
+   "last_ok": "2027-01-02T18:50",
    "slot": "2027-01-02T21:52",
-   "fresh": "2027-01-02T21:30"
+   "fresh": "2027-01-02T22:47"
   },
   "shp-bse@23:35": {
    "name": "Shareholding of BSE-only companies",
@@ -364,10 +363,11 @@
   "cashflow-pdf@01:10": {
    "name": "Cash flow out of result PDFs",
    "dept": "Data",
-   "state": "ok",
+   "state": "stale",
    "last_ok": "2027-01-02T22:10",
    "slot": "2027-01-02T01:10",
-   "fresh": "2027-01-02T22:13"
+   "fresh": null,
+   "why": "its data file is older than allowed"
   },
   "small-facts@06:10": {
    "name": "Ready table of the small companies",
@@ -375,7 +375,7 @@
    "state": "ok",
    "last_ok": "2027-01-02T22:24",
    "slot": "2027-01-02T21:20",
-   "fresh": "2027-01-02T22:13"
+   "fresh": "2027-01-02T22:25"
   }
  }
 }
