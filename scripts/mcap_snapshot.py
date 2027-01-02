@@ -36,6 +36,11 @@ try:
     if failed: p("WARNING groups failed, kept previous rows:", failed, kept)
     if OLD and len(out) < 0.9 * len(OLD): p("ERROR new snapshot much smaller than previous, not overwriting:", len(out), len(OLD)); publish(); sys.exit(1)
     json.dump(out, open("store/mcap/mcap.json", "w"), separators=(",", ":"))
+    # the closing prices these values belong to: when BSE's list refuses, the next values are these moved with the price (scripts/bse)
+    try:
+        import bse as _b
+        _d, _X = _b._prices(); json.dump({"date": _d, "refused": _b.refused(), "close": {x["ISIN"]: float(x["ClsPric"]) for x in _X.values() if x["ClsPric"]}}, open("store/mcap/asof.json", "w"), separators=(",", ":")); p("prices of", _d, len(_X), "BSE list refused" if _b.refused() else "BSE list answered")
+    except Exception as e: p("asof not written", type(e).__name__, str(e)[:80])
     p("isins:", len(out), "with mcap:", sum(1 for v in out.values() if v["m"]))
     ms = sorted(v["m"] for v in out.values() if v["m"])
     if ms: p("mcap quantiles (as given):", [ms[int(len(ms) * q)] for q in (0.1, 0.5, 0.9)], "max", ms[-1])
