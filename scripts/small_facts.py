@@ -1,7 +1,7 @@
-"""One line per small company (main board, market value Rs 80 to 350 crore) with everything we hold, already joined and in Rs crore: quarters, balance sheets, cash flow, who owns it, pledged shares, and what is missing and why.
-python3 scripts/small_facts.py  ->  store/facts/small.jsonl.gz  (and store/coverage/small_gaps.json, the list the collecting robots work from)
+"""One line per small company (main board, market value Rs 50 to 700 crore) with everything we hold, already joined and in Rs crore: quarters, balance sheets, cash flow, who owns it, pledged shares, and what is missing and why.
+python3 scripts/small_facts.py  ->  store/facts/small.jsonl.gz  (and store/coverage/small_gaps.json, the list the collecting robots work from: only those worth 80 to 350 crore)
 One line: isin, code (BSE), name, sym, m (market value), only_bse, kind (company / fund), lender (interest income is the business), since (first day of trading when we know it)
-  q    {"2026-09": {basis C or S, rev, ebitda, pbt, pat, eps, src}}      profit of the quarter; "half": 1 when the company reports only half-years
+  q    {"2026-09": {basis C or S, rev, ebitda, pbt, pat, eps, src}}      profit of the quarter; "half": 1 when the company reports only half-years, "odd": 1 = sales far out of line, perhaps filed in a wrong unit: open the filing before use
   bal  {"2026-09": {basis, equity, debt, cash, receivables, inventories, assets, ...}}
   cf   {"2026-03": {cfo, cfi, cff, capex, months}}      cash from operations since 1 April: 12 months at March, 6 at September
   own  {"2026-09": {prom, fii, dii, pub, pl, holders}}  % of all shares; pl = % of the PROMOTERS' shares that is pledged or encumbered
@@ -21,7 +21,7 @@ def ym(t):
     m = re.search(r"([A-Z]{3})[A-Z]*[ .]*\d{1,2}(?:ST|ND|RD|TH)?[ ,.]+(20\d\d)", t) or re.search(r"([A-Z]{3})[A-Z]*[ ,.'-]*(20\d\d)", t) or re.search(r"([A-Z]{3})[A-Z]*[ ,.'-]*(\d\d)$", t)
     if m and m[1] in MO: return f"{m[2] if len(m[2]) == 4 else '20' + m[2]}-{MO[m[1]]:02d}"
 FUND = re.compile(r"BEES|ETF|^MON100|^MAFANG|IETF|LIQUID|GOLD ?SHARE", re.I); r2 = lambda v, k=1.: None if v is None else round(v * k, 2)
-def main(need=("2026-09", "2026-06", "2026-03", "2025-12"), lo=80, hi=350):
+def main(need=("2026-09", "2026-06", "2026-03", "2025-12"), lo=50, hi=700, glo=80, ghi=350):
     M = json.load(open(S + "mcap/mcap.json")); M = {k: v for k, v in M.items() if isinstance(v, dict)}; U = {k: v for k, v in M.items() if v["m"] and lo <= v["m"] <= hi and v["g"] not in ("M", "MT", "MS")}; code = {str(v["s"]): k for k, v in M.items()}
     LG = json.load(open(S + "coverage/ledger.json"))["rows"]; only = {r["isin"] for r in LG if not r.get("sym")}; sy = {r["sym"]: r["isin"] for r in LG if r.get("sym")}; sym = {r["isin"]: r.get("sym") for r in LG}
     key = lambda r: r.get("isin") if r.get("isin") in M else code.get(str(r.get("code"))) or sy.get(r.get("sym")) or r.get("isin")      # some filings carry an old ISIN: then code or symbol decides
@@ -75,12 +75,17 @@ def main(need=("2026-09", "2026-06", "2026-03", "2025-12"), lo=80, hi=350):
         if not any(x >= "2026-06" for x in h): miss["owners"] = "no filing found for June or September 2026"
         if sum(x >= "2025-06" for x in h) < 6 and not new: miss["owners_history"] = "older quarters are being collected every night"
         if not any("pl" in x for x in h.values()): miss["pledge"] = "being collected"
+        rv = sorted(x["rev"] for x in q.values() if x["rev"] > 0); mid = rv[len(rv) // 2] if rv else 0
+        for x in q.values():
+            if x["rev"] > 6 * v["m"] or len(rv) > 4 and x["rev"] > 40 * mid: x["odd"] = 1      # perhaps filed in a wrong unit: check the filing before use
         row = dict(isin=i, code=c, name=nm, sym=sym.get(i), m=v["m"], only_bse=i in only, kind="fund" if fund else "company", lender=i in lender, new=bool(new), q=q, bal=b, cf=cf, own=h, missing=miss)
-        if fund: C["funds left out"] += 1; continue
-        O.append(row); G.append(dict(isin=i, code=c, name=nm, m=v["m"], bse=i in only, q=z if "quarters" in miss else [], bal="balance" in miss, cfo="cash" in miss, shp="owners" in miss, hist="owners_history" in miss, pledge="pledge" in miss))
+        if fund: C["funds left out"] += glo <= v["m"] <= ghi; continue
+        O.append(row)
+        if not glo <= v["m"] <= ghi: continue
+        G.append(dict(isin=i, code=c, name=nm, m=v["m"], bse=i in only, q=z if "quarters" in miss else [], bal="balance" in miss, cfo="cash" in miss, shp="owners" in miss, hist="owners_history" in miss, pledge="pledge" in miss))
         for k in miss: C[k] += 1; CB[k] += i in only
         C["newly listed"] += bool(new); C["nothing missing but history"] += not set(miss) - {"owners_history"}
     with gzip.GzipFile(S + "facts/small.jsonl.gz.t", "wb", mtime=0) as f: [f.write((json.dumps(r, ensure_ascii=False, separators=(",", ":")) + "\n").encode()) for r in sorted(O, key=lambda r: -r["m"])]
     os.replace(S + "facts/small.jsonl.gz.t", S + "facts/small.jsonl.gz"); json.dump(G, open(S + "coverage/small_gaps.json", "w"), ensure_ascii=False, separators=(",", ":"))
-    print("companies", len(O), "of them only on BSE", sum(r["only_bse"] for r in O)); [print(f"  {k:32s} {n:4d}   only on BSE {CB[k]:4d}") for k, n in C.most_common()]; return O
+    print("companies in the table", len(O), "| worth 80 to 350 crore", len(G), "of them only on BSE", sum(g["bse"] for g in G)); [print(f"  {k:32s} {n:4d}   only on BSE {CB[k]:4d}") for k, n in C.most_common()]; return O
 if __name__ == "__main__": main()
