@@ -1,14 +1,11 @@
 {
- "at": "2027-01-02T05:24",
+ "at": "2027-01-02T05:34",
  "counts": {
   "ok": 41,
-  "retry": 1,
+  "down": 1,
   "paused": 1
  },
- "started": [
-  "watchdog",
-  "universe-coverage"
- ],
+ "started": [],
  "errors": [],
  "robots": {
   "results-poll": {
@@ -83,15 +80,14 @@
    "name": "Publishes the company pages",
    "dept": "Publishing",
    "state": "ok",
-   "last_ok": "2027-01-02T03:11",
+   "last_ok": "2027-01-02T05:23",
    "slot": "2027-01-01T21:10"
   },
   "watchdog": {
    "name": "Starts the next reading engine",
    "dept": "Operations",
    "state": "ok",
-   "last_ok": "2027-01-02T04:54",
-   "started": "2027-01-02T05:24"
+   "last_ok": "2027-01-02T05:24"
   },
   "news-hist@05:50": {
    "name": "Price-moving filings",
@@ -217,7 +213,7 @@
    "name": "New call transcripts",
    "dept": "Reading",
    "state": "ok",
-   "last_ok": "2027-01-02T00:07",
+   "last_ok": "2027-01-02T05:26",
    "slot": "2027-01-02T00:07",
    "fresh": "2027-01-02T00:09"
   },
@@ -252,11 +248,10 @@
   "universe-coverage@05:23": {
    "name": "Coverage of every listed company",
    "dept": "Checking",
-   "state": "retry",
+   "state": "down",
    "last_ok": "2027-01-01T09:36",
-   "why": "failed 1 time(s) since 02 Jan 05:23",
-   "slot": "2027-01-02T05:23",
-   "started": "2027-01-02T05:24"
+   "why": "failed 2 time(s) since 02 Jan 05:23",
+   "slot": "2027-01-02T05:23"
   },
   "ledger-v2@22:10": {
    "name": "Gaps per company with reasons",
