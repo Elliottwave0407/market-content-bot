@@ -1,0 +1,36 @@
+name: page-look
+# Prints what BSE's public result page shows for a few companies (to find out why a quarter is missing). Stores nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      codes:
+        default: '531390 539875 532708'
+      quarters:
+        default: '131 130'
+permissions:
+  contents: read
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q requests bse
+      - env:
+          C: ${{ github.event.inputs.codes }}
+          Q: ${{ github.event.inputs.quarters }}
+          BSE_NEW: '1'
+        run: |
+          cd scripts && python - <<'P'
+          import os, bse, requests, re, html
+          for c in os.environ['C'].split():
+              for q in os.environ['Q'].split():
+                  r = bse._S.get(f"{bse.OLD}corporates/Results.aspx?Code={c}&qtr={float(q):.2f}", timeout=40)
+                  t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "|", re.sub(r"(?s)<(script|style).*?</\1>", "", r.text)))); t = re.sub(r"(\| ?)+", "|", t); i = t.find("Type")
+                  print("##", c, q, r.status_code, len(r.text), t[max(0, t.find("Result Type") - 300):][:1700])
+          P
