@@ -1,0 +1,16 @@
+name: bse-check
+# Dry check of the shared BSE reader (scripts/bse): what every robot would get now. Posts nothing, stores nothing.
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/checkout@v4
+      - run: pip install -q -r requirements.txt
+      - run: python -u scripts/bse_check.py
