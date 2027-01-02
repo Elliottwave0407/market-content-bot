@@ -15,24 +15,26 @@ def ask(data=None):
 def form(t): return {m[1]: html.unescape(v[1]) if (v := re.search(r'value="([^"]*)"', m[0])) else "" for m in re.finditer(r'<input[^>]*name="([^"]+)"[^>]*>', t) if not re.search(r'type="(submit|button|image|reset|checkbox|radio)"', m[0], re.I)}
 def num(c):
     m = re.search(r"-?[\d,]*\.?\d+", c or ""); return float(m[0].replace(",", "")) if m else None
-pct = lambda c: float(m[1]) if (m := re.search(r"\(\s*([\d.]+)\s*\)", c or "")) else None
-day = lambda c: [f"{m[2]}-{m[1]}-{m[0]}" for m in re.findall(r"(\d{2})/(\d{2})/(\d{4})", c or "")]
+def day(c):
+    for f in ("%d %b %Y", "%d/%m/%Y", "%d-%b-%Y"):
+        try: return dt.datetime.strptime((c or "").strip(), f).strftime("%Y-%m-%d")
+        except ValueError: pass
 def rows(t):
-    o = []
-    for x in re.findall(r"(?s)<tr[^>]*>((?:(?!<tr\b).)*?)</tr>", t):
-        c = [tx(y) for y in re.findall(r"(?s)<t[dh][^>]*>((?:(?!<t[dh]\b).)*?)</t[dh]>", x)]
-        if len(c) < 15 or not re.fullmatch(r"\d{6}", c[0]): continue
-        d = day(c[10]); at = day(c[-1]); o.append(dict(code=c[0], name=c[1].rstrip("-$ "), cat=c[3], b=pct(c[4]), a=pct(c[9]), sec=c[5], q=num(c[6]), val=num(c[7]), typ=c[8], mode=c[11], d=d[0] if d else None, d2=d[-1] if d else None, at=at[0] if at else None))
+    X = list(csv.reader(io.StringIO(t))); H = [h.lower() for h in X[0]] if X else []; c = lambda *w: next(i for i, h in enumerate(H) if all(x in h for x in w)); o = []
+    K = dict(code=c("security code"), name=c("security name"), cat=c("category"), sec=c("type of securities acq"), q=c("number of securities acq"), val=c("value", "of securities acq"), typ=c("transaction type"), b=c("%", "prior"), a=c("post-transaction"), mode=c("mode of"), d=c("from date"), d2=c("to date"), at=c("reported to"))
+    for x in X[1:]:
+        if len(x) < len(H): continue
+        r = {k: x[i].strip() for k, i in K.items()}; r.update({k: num(r[k]) for k in ("q", "val", "b", "a")}); r.update({k: day(r[k]) for k in ("d", "d2", "at")}); r["name"] = r["name"].rstrip("-$ "); o.append(r)
     return o
 def span(a, b, code=""):
     t = ask(); f = form(t); f.update({P + "txtDate": a.strftime("%d/%m/%Y"), P + "txtTodate": b.strftime("%d/%m/%Y"), P + "fmdate": a.strftime("%Y%m%d"), P + "eddate": b.strftime("%Y%m%d"), P + "btnSubmit": "Submit"})
     if code: f.update({P + "hf_scripcode": code, P + "SmartSearch$hdnCode": code, P + "ctl00_ContentPlaceHolder1_hdnCode": code})
-    t = ask(f); R = rows(t); g = form(t); g.update({"__EVENTTARGET": P + "lnkDownload", "__EVENTARGUMENT": ""}); c = ask(g)      # the page shows 25 rows; its own Download link gives all of them
-    if os.environ.get("SHOW"):
-        print("on the page", len(R), "download", len(c), "is a page" if "<html" in c[:3000].lower() else "is a file"); X = list(csv.reader(io.StringIO(c)))[:3] if "<html" not in c[:3000].lower() else []; print("HEAD", X[0] if X else c[:200]); [print("LINE", [v if k != 2 else "(name)" for k, v in enumerate(x)]) for x in X[1:]]
-    return R
+    t = ask(f); g = form(t); g.update({"__EVENTTARGET": P + "lnkDownload", "__EVENTARGUMENT": ""}); c = ask(g) if "lnkDownload" in t else ""      # the page shows 25 rows; its own Download link gives all of them
+    return rows(c) if c and "<html" not in c[:3000].lower() else []
 def main(a):
-    now = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5, minutes=30)).date(); A, B = (dt.date.fromisoformat(a[0]), dt.date.fromisoformat(a[1])) if len(a) > 1 else (now - dt.timedelta(days=10), now); R = span(A, B, os.environ.get("CODE") or "")
+    now = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5, minutes=30)).date(); A, B = (dt.date.fromisoformat(a[0]), dt.date.fromisoformat(a[1])) if len(a) > 1 else (now - dt.timedelta(days=10), now)
+    R = []; z = B
+    while z >= A: y = max(A, z - dt.timedelta(days=30)); n = span(y, z, os.environ.get("CODE") or ""); R += n; print(y, z, len(n), flush=True); z = y - dt.timedelta(days=1)
     if os.environ.get("SHOW"):
         print("rows", len(R)); [print("ROW", json.dumps(r)) for r in R[:int(os.environ.get("N") or 12)]]; return
     k = lambda r: (r["code"], r["at"], r["d"], r["q"], r["val"], r["cat"], r["b"], r["a"], r["typ"]); old = [json.loads(l) for l in open(F)] if os.path.exists(F) else []; seen = {k(r) for r in old}; new = []
