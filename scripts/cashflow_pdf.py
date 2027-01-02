@@ -157,7 +157,7 @@ def main():
             if len(t.strip()) < 250: ws = rr._ocr_words(pg)[0]; t = " ".join(w[4] for w in ws)
             if not is_cf(t): continue
             print("PAGE", i + 1, "unit", units(t))
-            for r in (rr.rows_of(rr.OcrPage(ws)) if ws else rows(pg)): print("  ", " ".join(w[4] for w in r)[:170])
+            for r in (rr.rows_of(rr.OcrPage(ws)) if ws else globals()["rows"](pg)): print("  ", " ".join(w[4] for w in r)[:170])
         return
     mc = json.load(open(f"{ROOT}/mcap/mcap.json")); known = collections.defaultdict(dict); check = arg[0] == "check"
     for l in open(f"{ROOT}/balance/numbers.jsonl"):
