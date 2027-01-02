@@ -83,6 +83,7 @@ def results_thread(end):
     """BSE results get their own loop and their own BSE session, so market/news/NSE/SME/bank ticks can never slow a result card down."""
     known = set()
     n = 0
+    refused = 0      # BSE answers 403: ask less and less often (at most every 2 minutes) instead of every 10 seconds
     while time.time() < end:
         try:
             with BSE(download_folder="./") as bse:      # fresh session every 60 polls
@@ -98,6 +99,13 @@ def results_thread(end):
                     except Exception as e:
                         ci_out.p("Caught error:", rp.redact(repr(e))[:300])
                         posted = -1
+                    said = " ".join(str(x) for x in ci_out.OUT)
+                    was = refused
+                    refused = refused + 1 if posted == -1 and "403: Forbidden" in said else 0      # the list itself refused, not one PDF
+                    if was and not refused:
+                        KEEP.append(f"[poll {n} {time.strftime('%H:%M:%S')}] BSE answers again after {was} refusals")
+                    if refused > 1 and refused % 20:
+                        ci_out.OUT.clear()
                     interesting = any(not x.startswith(("mode=", "done:")) for x in ci_out.OUT)
                     if posted != 0 or interesting:
                         COUNT["sent"] += max(posted, 0)
@@ -109,7 +117,7 @@ def results_thread(end):
                         KEEP.append(f"[loop] results: last 40 passes avg {sum(LOOPT)/len(LOOPT):.0f}s, max {max(LOOPT):.0f}s per pass")
                         LOOPT.clear()
                     del KEEP[:-150]
-                    time.sleep(max(1, RES_INTERVAL - (time.time() - t0)))
+                    time.sleep(max(1, (RES_INTERVAL if refused < 3 else min(120, 15 * refused)) - (time.time() - t0)))
         except Exception as e:
             KEEP.append("results session error: " + rp.redact(repr(e))[:200])
             time.sleep(10)
