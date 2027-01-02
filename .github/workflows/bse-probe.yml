@@ -1,5 +1,5 @@
 name: bse-probe
-# One small question to BSE, to see whether its public filing list answers us at all. Nothing is stored.
+# A few small questions to BSE, to see whether its public pages answer us, and how it gives a shareholding pattern. Nothing is stored.
 on: workflow_dispatch
 permissions:
   contents: read
@@ -18,9 +18,12 @@ jobs:
           from bse import BSE
           n=dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)+dt.timedelta(hours=5,minutes=30)
           with BSE(download_folder='/tmp') as b:
-              for nm,k in (('all companies today',dict(from_date=n,to_date=n)),('one large company',dict(from_date=n-dt.timedelta(days=3),to_date=n,scripcode='500325'))):
-                  try:d=b.announcements(page_no=1,**k);print(nm,'rows',len(d.get('Table') or []))
-                  except Exception as e:print(nm,type(e).__name__,str(e)[:160])
+              try:d=b.announcements(page_no=1,from_date=n,to_date=n);print('filing list rows',len(d.get('Table') or []))
+              except Exception as e:print('filing list',type(e).__name__,str(e)[:120])
+              A=b.api_url
+              for nm,u in (('company header',A+'/ComHeadernew/w?quotetype=EQ&scripcode=544310&seriesid='),('shareholding 1',A+'/SHPQNewFormat/w?scripcode=544310'),('shareholding 2',A+'/shpSecSummery_New/w?qtrid=&scripcode=544310'),('shareholding 3',A+'/CorpShareHoldingPattern_New/w?scripcode=544310'),('shareholding page','https://www.bseindia.com/corporates/shpSecurities.aspx?scripcd=544310&qtrid=131.00')):
                   time.sleep(2)
+                  try:r=b.session.get(u,timeout=20);print('##',nm,r.status_code,len(r.text),' '.join(r.text[:1500].split())[:900])
+                  except Exception as e:print('##',nm,type(e).__name__,str(e)[:120])
           P
           python t.py
