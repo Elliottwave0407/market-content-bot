@@ -1,7 +1,7 @@
-"""Who owns each company, quarter by quarter since June 2018 (foreign funds, Indian funds, insurers, small holders, number of holders), from NSE's shareholding filings. Free, no AI.
+"""Who owns each company, quarter by quarter since June 2018 (foreign funds, Indian funds, insurers, small holders, number of holders, and every institution above 1% by name: h = [kind, name, %]), from NSE's shareholding filings. Free, no AI.
 python3 scripts/shp_detail.py 2021        one calendar year of filing dates -> store/shp/2021.jsonl.gz      python3 scripts/shp_detail.py new   the last 12 days, added to the year's file
 Only the first filing for a quarter counts as the day it was known; a later correction is left out. Resumable: filings already read are skipped. Env MAXN, BUDGET_MIN."""
-import requests, re, json, gzip, os, sys, time, datetime as dt
+import requests, re, json, gzip, os, sys, time, html, datetime as dt
 from concurrent.futures import ThreadPoolExecutor
 H = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36", "Accept": "*/*", "Accept-Language": "en-US,en;q=0.9", "Referer": "https://www.nseindia.com/companies-listing/corporate-filings-shareholding-pattern"}
 S = requests.Session(); S.mount("https://", requests.adapters.HTTPAdapter(pool_maxsize=12)); T0 = time.time(); BUD = float(os.environ.get("BUDGET_MIN") or 150) * 60; MAXN = int(os.environ.get("MAXN") or 0)
@@ -21,6 +21,18 @@ def get(u, js=False):
     return None
 NEW = {"prom": "ShareholdingOfPromoterAndPromoterGroup", "mf": "MutualFundsOrUTI", "aif": "AlternativeInvestmentFunds", "bank": "Banks", "ins": "InsuranceCompanies", "pf": "ProvidentFundsOrPensionFunds", "dii": "InstitutionsDomestic", "fii": "InstitutionsForeign", "gov": "Governments", "small": "ResidentIndividualShareholdersHoldingNominalShareCapitalUpToRsTwoLakh", "big": "ResidentIndividualShareholdersHoldingNominalShareCapitalInExcessOfRsTwoLakh", "nri": "NonResidentIndians", "corp": "BodiesCorporate", "pub": "PublicShareholding"}
 OLD = {"prom": "ShareholdingOfPromoterAndPromoterGroup", "mf": "MutualFundsOrUti", "aif": "AlternativeInvestmentFunds", "bank": "FinancialInstitutionOrBanks", "ins": "InsuranceCompanies", "pf": "ProvidentFundsOrPensionFunds", "inst": "Institutions", "fii": "InstitutionsForeignPortfolioInvestor", "fvci": "ForeignVentureCapitalInvestors", "gov": "Goverments", "small": "IndividualShareholdersHoldingNominalShareCapitalUpToRsTwoLakh", "big": "IndividualShareholdersHoldingNominalShareCapitalInExcessOfRsTwoLakh", "pub": "PublicShareholding"}
+KIND = [(r"MutualFundsOrU[Tt][Ii]", "m"), (r"AlternativeInvestmentFunds", "a"), (r"InsuranceCompanies", "i"), (r"(Institutions)?ForeignPortfolioInvestor(One|Two|CategoryI+)?", "f"), (r"(FinancialInstitutionOr|Other)?Banks|OtherFinancialInstitutions?", "b"), (r"ProvidentFundsOrPensionFunds", "p"), (r"(Foreign)?VentureCapital(Funds|Investors)", "v"), (r"SovereignWealthFunds?(Domestic|Foreign)?", "s"), (r"ForeignDirectInvestment|ForeignCompanies|OverseasDepositories", "c")]
+def names(z, new):
+    """The institutions above 1% by name: [kind, name, %]. Persons and private companies are never kept."""
+    pc = {}; o = []
+    for c, v in re.findall(r'<[\w-]+:ShareholdingAsAPercentageOfTotalNumberOfShares\b[^>]*contextRef="([^"]+)"[^>]*>([^<]+)<', z):
+        try: pc.setdefault(c, float(v))
+        except ValueError: pass
+    for c, v in re.findall(r'<[\w-]+:NameOfTheShareholder\b[^>]*contextRef="([^"]+)"[^>]*>([^<]+)<', z):
+        b = re.sub(r"^D_|^DetailsOfSharesHeldBy", "", re.sub(r"_Context\d+$|\d+[DI]$", "", c)); b = re.sub(r"^DetailsOfSharesHeldBy", "", b); k = next((k for p, k in KIND if re.fullmatch(p, b)), None)
+        q = pc.get(c[2:] if c.startswith("D_") else c[:-1] + "I")
+        if k and q is not None: o.append([k, re.sub(r"\s+", " ", html.unescape(v)).strip().upper()[:90], round(q * (100 if new else 1), 3)])
+    return o
 def read(z):
     new = "_ContextI" in z; M = NEW if new else OLD; o = {}; P = {}; N = {}
     for tag, c, v in re.findall(r'<[\w-]+:(ShareholdingAsAPercentageOfTotalNumberOfShares|NumberOfShareholders)\b[^>]*contextRef="([^"]+)"[^>]*>([^<]+)<', z):
@@ -34,7 +46,7 @@ def read(z):
     if not new and "inst" in o: o["dii"] = round(o["inst"] - o.get("fii", 0) - o.pop("fvci", 0), 3); o.pop("inst")
     for a, t in (("n", "ShareholdingPattern"), ("n_small", M["small"]), ("n_mf", M["mf"]), ("n_fii", "InstitutionsForeign" if new else M["fii"])):
         if t in N: o[a] = int(N[t])
-    return o
+    o["h"] = names(z, new); return o
 SHOW = []
 def day(u, x):
     m = re.search(r"_(\d{2})(\d{2})(20\d{2})(\d{2})\d{4}_", u)      # the time stamp in the file name = when it reached the exchange
@@ -45,7 +57,7 @@ def day(u, x):
 def main(arg):
     now = dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5, minutes=30)
     a, b = (now - dt.timedelta(days=12), now) if arg == "new" else (dt.datetime(int(arg), 1, 1), min(dt.datetime(int(arg), 12, 31), now.replace(tzinfo=None))); y = b.year; fn = f"store/shp/{y}.jsonl.gz"; os.makedirs("store/shp", exist_ok=True)
-    old = [json.loads(l) for l in gzip.open(fn, "rt")] if os.path.exists(fn) else []; seen = {r["u"] for r in old}; warm(); L = {}; d = a; rows = 0
+    old = [json.loads(l) for l in gzip.open(fn, "rt")] if os.path.exists(fn) else []; old = [r for r in old if "h" in r]; seen = {r["u"] for r in old}; warm(); L = {}; d = a; rows = 0
     while d.date() <= b.date():
         e = min(d + dt.timedelta(days=9), b)
         for ix in ("equities", "sme"):
@@ -75,6 +87,6 @@ def main(arg):
             for r in sorted(old + out, key=lambda r: (r["isin"] or "", r["q"], r["at"] or "")): f.write(json.dumps(r, separators=(",", ":")) + "\n")
         os.replace(fn + ".t", fn)
     print("answers", WHY); [print("  no figures:", *q) for q in SHOW]
-    print("added", len(out), "without figures", bad, "left", len(todo) - len(out) - bad, "file now", len(old) + len(out), "with foreign funds", sum("fii" in r for r in out), "with Indian funds", sum("dii" in r for r in out)); 
+    print("added", len(out), "without figures", bad, "left", len(todo) - len(out) - bad, "file now", len(old) + len(out), "with foreign funds", sum("fii" in r for r in out), "with Indian funds", sum("dii" in r for r in out), "with named institutions", sum(bool(r["h"]) for r in out), "names", sum(len(r["h"]) for r in out))
     if len(todo) > 50 and len(out) < .6 * len(todo) and time.time() - T0 < BUD: sys.exit(1)
 if __name__ == "__main__": main(sys.argv[1])
