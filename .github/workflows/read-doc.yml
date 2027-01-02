@@ -1,0 +1,37 @@
+name: read-doc
+# Prints the text of one exchange filing (document name as input). Nothing is stored.
+on:
+  workflow_dispatch:
+    inputs:
+      att:
+        required: true
+      pages:
+        default: '12'
+permissions:
+  contents: read
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -q requests pymupdf
+      - env:
+          ATT: ${{ github.event.inputs.att }}
+          PAGES: ${{ github.event.inputs.pages }}
+        run: |
+          cat > t.py <<'P'
+          import os,requests,pymupdf
+          H={'User-Agent':'FinGod-research/1.0 (personal research; github.com/Elliottwave0407)'}
+          for a in os.environ['ATT'].split(','):
+              for d in ('AttachLive','AttachHis'):
+                  r=requests.get(f'https://www.bseindia.com/xml-data/corpfiling/{d}/{a}',headers=H,timeout=60)
+                  if r.content[:4]==b'%PDF':break
+              x=pymupdf.open(stream=r.content,filetype='pdf') if r.content[:4]==b'%PDF' else [];print('DOC',a,r.status_code,len(x),'pages')
+              for i in range(min(len(x),int(os.environ['PAGES']))):
+                  for l in x[i].get_text().splitlines():
+                      if l.strip():print(f'P{i+1}|',l.strip())
+          P
+          python t.py
