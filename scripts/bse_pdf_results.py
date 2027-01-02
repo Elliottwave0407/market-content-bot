@@ -44,6 +44,14 @@ import season
 if os.environ.get("SEASON_GUARD", "1") == "1" and season.is_peak():
     p("results season peak: this bulk reader leaves the Gemini keys to the live result cards; exiting"); publish(); sys.exit(0)
 only = set((os.environ.get("ONLY") or "").split(",")) - {""}
+if only == {"gaps"}:      # companies of store/coverage/small_gaps.json with a recent quarter missing: the newest filing (this quarter and the one before) and the March filing (March and December), each read once
+    only = set(); tgt = {}; ev = {}; G = {x["code"]: x for x in json.load(open(os.path.join(ROOT, "coverage", "small_gaps.json"))) if x["q"]}
+    for l in open(os.path.join(ROOT, "result_events", "bse_raw.jsonl"), encoding="utf-8"):
+        x = json.loads(l); c = str(x.get("code"))
+        if c not in G or not x.get("att") or x["filed"] < "2026-04": continue
+        mar = x.get("qcode") == 129 or not x.get("qcode") and x["filed"][5:7] in ("04", "05", "06"); k = c + ("|mar" if mar else "|new")
+        if not any(q in G[c]["q"] for q in (("2026-03", "2025-12") if mar else ("2026-09", "2026-06"))): continue
+        if k not in ev or x["filed"] > ev[k]["filed"]: ev[k] = x; tgt[k] = (G[c]["isin"], G[c]["name"])
 todo = [c for c in ev if (not only or c in only) and (c not in done or (os.environ.get("RETRY") == "1" and retryable(done[c])))]
 no_filing = [c for c in tgt if c not in ev]
 p("targets", len(tgt), "with a result PDF", len(ev), "without any result filing since Apr-2024", len(no_filing), "| todo", len(todo), "dry" if DRY else "live")
@@ -84,7 +92,7 @@ def read_quarterly(content, x, c, isin, name):
             if not ok: continue
             m = pc.to_m(d, i, k)
             if m["revenue"] is None: continue
-            rows.append({"code": c, "name": name, "isin": isin, "q": rf.qlabel(rf.qcode(qe[i][0], qe[i][1])), "basis": basis, "period": "Q", **{kk: m.get(kk) for kk in ("revenue", "ebitda", "pbt", "pat", "eps")}, "filed": x["filed"][:10], "src": "bse_pdf_qtr"})
+            rows.append({"code": c.split("|")[0], "name": name, "isin": isin, "q": rf.qlabel(rf.qcode(qe[i][0], qe[i][1])), "basis": basis, "period": "Q", **{kk: m.get(kk) for kk in ("revenue", "ebitda", "pbt", "pat", "eps")}, "filed": x["filed"][:10], "src": "bse_pdf_qtr"})
         if rows and basis == "consolidated": break
     return (rows or None), "no column passed the arithmetic check" if not rows else "ok"
 
@@ -103,7 +111,7 @@ def one(c):
         for q in res["quarters"]:
             m = q["m"]
             if q["q"].strip() and m.get("revenue") is not None:
-                out.append({"code": c, "name": name, "isin": isin, "q": q["q"], "basis": res["basis"], "period": "H", **{k: m.get(k) for k in ("revenue", "ebitda", "pbt", "pat", "eps")}, "filed": x["filed"][:10], "src": "bse_pdf_half"})
+                out.append({"code": c.split("|")[0], "name": name, "isin": isin, "q": q["q"], "basis": res["basis"], "period": "H", **{k: m.get(k) for k in ("revenue", "ebitda", "pbt", "pat", "eps")}, "filed": x["filed"][:10], "src": "bse_pdf_half"})
         return c, out, "ok" if out else "no rows"
     except Exception as e:
         return c, None, "error " + type(e).__name__
