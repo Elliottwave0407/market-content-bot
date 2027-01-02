@@ -1,13 +1,12 @@
 {
- "at": "2027-01-02T22:14",
+ "at": "2027-01-02T22:24",
  "counts": {
-  "ok": 47,
+  "ok": 48,
   "paused": 1
  },
  "started": [
-  "ppt-daily",
-  "ledger-v2",
-  "coverage-audit"
+  "esm-snapshot",
+  "small-facts"
  ],
  "errors": [],
  "robots": {
@@ -169,6 +168,7 @@
    "dept": "Data",
    "state": "ok",
    "last_ok": "2027-01-02T19:22",
+   "started": "2027-01-02T22:24",
    "fresh": "2027-01-02T18:05"
   },
   "esm-history@20:10": {
@@ -254,9 +254,8 @@
    "name": "New investor presentations",
    "dept": "Reading",
    "state": "ok",
-   "last_ok": "2027-01-02T19:54",
-   "slot": "2027-01-02T22:10",
-   "started": "2027-01-02T22:14"
+   "last_ok": "2027-01-02T22:14",
+   "slot": "2027-01-02T22:10"
   },
   "ppt-audit@02:50": {
    "name": "Checks presentation facts",
@@ -276,9 +275,8 @@
    "name": "Gaps per company with reasons",
    "dept": "Checking",
    "state": "ok",
-   "last_ok": "2027-01-02T03:56",
+   "last_ok": "2027-01-02T22:14",
    "slot": "2027-01-02T22:10",
-   "started": "2027-01-02T22:14",
    "fresh": "2027-01-02T03:58"
   },
   "number-audit@22:20": {
@@ -293,8 +291,7 @@
    "name": "Results filed but not shown",
    "dept": "Checking",
    "state": "ok",
-   "last_ok": "2027-01-02T19:04",
-   "started": "2027-01-02T22:14"
+   "last_ok": "2027-01-02T22:14"
   },
   "sector-map@03:17": {
    "name": "Sector of every company",
@@ -367,8 +364,17 @@
    "name": "Cash flow out of result PDFs",
    "dept": "Data",
    "state": "ok",
-   "last_ok": "2027-01-02T22:06",
+   "last_ok": "2027-01-02T22:10",
    "slot": "2027-01-02T01:10",
+   "fresh": "2027-01-02T22:13"
+  },
+  "small-facts@06:10": {
+   "name": "Ready table of the small companies",
+   "dept": "Data",
+   "state": "ok",
+   "last_ok": null,
+   "slot": "2027-01-02T21:20",
+   "started": "2027-01-02T22:24",
    "fresh": "2027-01-02T22:13"
   }
  }
