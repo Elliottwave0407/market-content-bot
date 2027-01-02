@@ -5,8 +5,8 @@
  "src": "https://nsearchives.nseindia.com/annual_reports/AR_29274_LLOYDSME_2025_2026_A_105568464_25052026212404.pdf",
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 1693072,
- "chunks": 25,
- "chunks_ok": 24,
+ "chunks": 58,
+ "chunks_ok": 57,
  "reread": 0,
  "facts": {
   "business": {
@@ -206,6 +206,76 @@
      "name": "Power Sales",
      "share_of_revenue_pct": null,
      "note": "Revenue from power sales was Rs 68.42 crore in FY2026 and Rs 98.13 crore in FY2025"
+    },
+    {
+     "name": "Sponge Iron Manufacturing (DRI)",
+     "share_of_revenue_pct": 9.36,
+     "note": "NIC Code 24102"
+    },
+    {
+     "name": "DRI",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Iron Ore Pellets",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Iron Ore (from Surjagarh mine)",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Power (Captive)",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Finished Goods (Iron Ore Pellets, Sponge Iron)",
+     "share_of_revenue_pct": null,
+     "note": "Sale of Finished Goods: Rs 13,052.66 crore (FY2026), Rs 6,264.86 crore (FY2025)"
+    },
+    {
+     "name": "Sponge Iron",
+     "share_of_revenue_pct": null,
+     "note": "Steel and related value added products segment"
+    },
+    {
+     "name": "Electricity",
+     "share_of_revenue_pct": null,
+     "note": "Cost audit applicable"
+    },
+    {
+     "name": "Iron and Steel",
+     "share_of_revenue_pct": null,
+     "note": "Cost audit applicable"
+    },
+    {
+     "name": "Ores and Mineral Products",
+     "share_of_revenue_pct": null,
+     "note": "Cost audit applicable"
+    },
+    {
+     "name": "Mining contract services",
+     "share_of_revenue_pct": null,
+     "note": "Provided by TEIL including exploration, excavation, transportation of minerals and associated waste materials, early-stage mine development, licensing, bulk material extraction and transportation, and refurbishing equipment"
+    },
+    {
+     "name": "Infrastructure development and EPC services",
+     "share_of_revenue_pct": null,
+     "note": "Provided by LICL including design, engineering, construction, fabrication, erection, commissioning, and project execution under PPP/BOOT/BOO/BOLT models, along with related support services"
+    },
+    {
+     "name": "Heavy equipment, machinery, and systems",
+     "share_of_revenue_pct": null,
+     "note": "LEWL's expertise spans Hydrocarbon, Oil & Gas, Steel Plants, Power Generation, Nuclear Plant Boilers, and Turnkey Projects"
+    },
+    {
+     "name": "Iron & Steel",
+     "share_of_revenue_pct": null,
+     "note": ""
     }
    ],
    "customers": [
@@ -227,7 +297,11 @@
     "Electric Arc Furnace (EAF) operators",
     "Integrated steel mills",
     "Iron ore pellets are supplied to iron and steel producers",
-    "Power distribution companies"
+    "Power distribution companies",
+    "Iron ore mining",
+    "Steel manufacturing facilities: Electric Arc Furnace (EAF) operators, Integrated steel mills",
+    "Iron ore pellets supplied to iron and steel producers",
+    "Brahmani River Pellets Limited"
    ],
    "geographies": [
     {
@@ -312,6 +386,10 @@
     },
     {
      "name": "International",
+     "share_pct": null
+    },
+    {
+     "name": "Democratic Republic of the Congo",
      "share_pct": null
     }
    ],
@@ -523,6 +601,66 @@
     {
      "location": "Surjagarh Mining Complex",
      "capacity": ""
+    },
+    {
+     "location": "Ghugus Plant (Registered Office), Plot No: A 1-2, MIDC Area, Ghugus, District Chandrapur \u2013 442505, Maharashtra, India",
+     "capacity": ""
+    },
+    {
+     "location": "Surjagarh Iron Ore Mines, Wooria Hills, Near Bande Village, Etapalli, Gadchiroli \u2013 442704, Maharashtra, India",
+     "capacity": ""
+    },
+    {
+     "location": "Konsari Plant, Plot No. A-1, Chamorshi Industrial Area, Konsari \u2013 442707, Gadchiroli, Maharashtra, India",
+     "capacity": ""
+    },
+    {
+     "location": "National (4 plants, 2 offices)",
+     "capacity": ""
+    },
+    {
+     "location": "Ghugus (Unit-1)",
+     "capacity": "DRI plant, Captive Power Plant, ZLD implemented"
+    },
+    {
+     "location": "Surjagarh Iron Ore Mine, Gadchiroli, Maharashtra",
+     "capacity": "Expanding from 10 MTPA to 26 MTPA Hematite, 45 MTPA BHQ"
+    },
+    {
+     "location": "Konsari (Unit-2)",
+     "capacity": "Tertiary wastewater treatment"
+    },
+    {
+     "location": "Hedri (Unit-3)",
+     "capacity": "ZLD implemented, Beneficiation Plant (3x15 MTPA)"
+    },
+    {
+     "location": "Pellet Plant 1",
+     "capacity": ""
+    },
+    {
+     "location": "Pellet Plant 2",
+     "capacity": ""
+    },
+    {
+     "location": "Konsari Project",
+     "capacity": ""
+    },
+    {
+     "location": "Transmission line",
+     "capacity": ""
+    },
+    {
+     "location": "Ghugus, Chandrapur, Maharashtra",
+     "capacity": ""
+    },
+    {
+     "location": "Konsari, Gadchiroli, Maharashtra",
+     "capacity": ""
+    },
+    {
+     "location": "Hedri, Etapalli, Gadchiroli, Maharashtra",
+     "capacity": ""
     }
    ],
    "raw_materials": [
@@ -551,7 +689,11 @@
     "Coal (for DRI and power)",
     "key raw materials (prices denominated in foreign currency)",
     "bamboo dust",
-    "biomass"
+    "biomass",
+    "Dolochar",
+    "Coal washery rejects",
+    "Coal (high-grade, low-ash)",
+    "Water"
    ],
    "value_chain_position": "manufacturer",
    "end_markets": [
@@ -578,7 +720,15 @@
     "Global copper/cobalt markets (via DRC assets)",
     "Energy",
     "Steel production",
-    "Power distribution"
+    "Power distribution",
+    "Power",
+    "Hydrocarbon",
+    "Oil & Gas",
+    "Steel Plants",
+    "Power Generation",
+    "Nuclear Plant Boilers",
+    "Turnkey Projects",
+    "Steel manufacturing"
    ],
    "brands_or_certifications": [
     "ISO 50001:2018 (Energy Management, Ghugus plant)",
@@ -609,7 +759,9 @@
     "ISO 45001:2018",
     "ISO 14064",
     "BEE PAT scheme",
-    "ISO 14001:2015"
+    "ISO 14001:2015",
+    "ISO 14001:2015 (EMS)",
+    "BEE PAT Scheme (Iron & Steel - Sponge Iron sub-sector)"
    ],
    "competitors_named": [
     "Tata Steel (MoU partner, also a major steel player)",
@@ -756,6 +908,58 @@
    {
     "statement": "Setting up 3x15 (45) MTPA Low Grade Iron Ore / BHQ Beneficiation Plant at Villages Hedri, Bande and Pursalgundi, Tehsil Etapalli, Gadchiroli district, Maharashtra.",
     "period": "Current financial year"
+   },
+   {
+    "statement": "Transition from a compliance-driven approach to a performance-driven ESG culture\u2014ensuring that Lloyds Metals and Energy Limited continues to grow as a responsible, resilient, and future-ready organisation.",
+    "period": "Going forward"
+   },
+   {
+    "statement": "Key initiatives include the deployment of electric and battery-operated heavy equipment in mining operations to reduce emissions and enhance operational efficiency, as well as advancing beneficiation practices such as BHQ utilisation to convert waste into valuable resources.",
+    "period": "Going forward"
+   },
+   {
+    "statement": "Will continue to focus on high-impact, outcome-driven CSR programmes aligned with both community needs and business priorities.",
+    "period": "Going forward"
+   },
+   {
+    "statement": "Capacity expansion of Surjagarh iron ore mine, commissioning of Iron ore grinding unit, Slurry pipeline, Pellet Plant-1 & New DRI kilns.",
+    "period": "FY 2025-26"
+   },
+   {
+    "statement": "Target to increase renewable energy share in overall consumption, particularly for Konsari and Unit-3 Hedri.",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "Progressively replacing diesel-operated vehicles and machinery with Electric Vehicles (EVs) and battery-operated equipment.",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "Exploring and investing in cleaner technologies to align with national climate goals and global best practices for emissions reduction.",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "As per the tax laws, business loss can be carried forward for a maximum period of eight assessment years immediately succeeding the assessment year to which the loss pertains. Unabsorbed depreciation can be carried forward for an indefinite period.",
+    "period": ""
+   },
+   {
+    "statement": "The company is closely monitoring the progress of the implementing regulations and will consider the impact on its operations, if any, in the future.",
+    "period": "future"
+   },
+   {
+    "statement": "The Group is closely monitoring the quantity of DMO year-to-date and will ensure that the Group fulfilled the DMO requirement.",
+    "period": "ongoing"
+   },
+   {
+    "statement": "The Group will assess the impact of the Code and will give appropriate impact in the financial statements in the period in which, the Code becomes effective and the related rules to determine the financial impact are published.",
+    "period": "future"
+   },
+   {
+    "statement": "In line with the expanding business activities, its future plans, and to support its long-term strategic and operational objectives, the Company may require to borrow additional funds and create security on its assets.",
+    "period": "FY2026-27"
+   },
+   {
+    "statement": "The Company may pursue investments in other corporate entities, grant loans, provide guarantees, or offer security to other persons or bodies corporate, including its subsidiary and group companies, to address short-term funding requirements and ensure financial stability.",
+    "period": "FY2026-27"
    }
   ],
   "capex_plans": [
@@ -1023,6 +1227,41 @@
     "item": "Capital Work-in-Progress (CWIP) investment during FY 2025-26",
     "amount_cr": 6846.08,
     "timeline": "FY 2025-26"
+   },
+   {
+    "item": "Expansion and Modification of existing plant facilities (62,700 TPA DRI to 92,400 TPA DRI, 4MW WHRB to 5 MW WHRB), 2X4.5 MTPA Iron Ore Grinding Unit, 10.0 MTPA Thickening & Filtration Unit and 2X4.0 MTPA Iron Ore Pellet Plant by setting an additional Integrated Steel Plant (ISP) of 4.5 MTPA Capacity with 483 MW (488MW total) Captive Power Plant and 5.0 MTPA Filtration Unit (Brown Field Project)",
+    "amount_cr": null,
+    "timeline": "Notification Date: May 2025"
+   },
+   {
+    "item": "Expansion of Iron Ore production capacity from 10 MTPA to 26 MTPA Hematite, 45 MTPA BHQ, 5 MTPA Waste (Total Excavation: 60.0 MTPA) along with crushing and screening plant at Surjagarh Iron Ore Mine lease area of 348.09 Ha.",
+    "amount_cr": null,
+    "timeline": "Notification Date: June 2025"
+   },
+   {
+    "item": "3x15 (45) MTPA Low Grade Iron Ore / BHQ Beneficiation Plant at Villages Hedri, Bande and Pursalgundi, Tehsil Etapalli, Gadchiroli district, Maharashtra",
+    "amount_cr": null,
+    "timeline": "Notification Date: September 2025"
+   },
+   {
+    "item": "Capital Work-in-Progress (CWIP) investment",
+    "amount_cr": 6846.08,
+    "timeline": "FY 2025-26"
+   },
+   {
+    "item": "Capital work-in-progress investment during FY 2025-26",
+    "amount_cr": 7939.47,
+    "timeline": "FY 2025-26"
+   },
+   {
+    "item": "Capital work-in-progress",
+    "amount_cr": 13946.08,
+    "timeline": "As at 31st March 2026"
+   },
+   {
+    "item": "Capital Expenditure with LEWL",
+    "amount_cr": 667.2,
+    "timeline": "FY26"
    }
   ],
   "orders_or_contracts": [
@@ -1093,6 +1332,54 @@
    {
     "statement": "Approval for the issuance of 19,57,458 equity shares of the Company on a preferential basis for consideration other than cash, towards the acquisition of stake in Thriveni Pellets Private Limited by way of a share swap",
     "value_cr": null
+   },
+   {
+    "statement": "Related party transactions with Thriveni Earthmovers Private Limited (TEPL) for construction activities, mining and transportation of iron ore, supply of iron ore pellets, services, and infrastructure and resources sharing up to Rs 10,000 Crore per financial year",
+    "value_cr": 10000
+   },
+   {
+    "statement": "Related party transactions with Thriveni Pellets Private Limited (TPPL) for purchase/sale/supply or procurement of goods/materials/machinery, trading activities up to Rs 5,000 Crore per financial year",
+    "value_cr": 5000
+   },
+   {
+    "statement": "Related party transactions with Thriveni Earthmovers India Limited (TEIL) for sale/purchase of iron ore, pellets, fines, beneficiated iron ore concentrate, infrastructure and resources sharing up to Rs 4,000 Crore per financial year",
+    "value_cr": 4000
+   },
+   {
+    "statement": "Related party transactions with Thriveni Global Minerals Private Limited (TGMPL) for sale/purchase of iron ore, pellets, fines, beneficiated iron ore concentrate, offtake arrangement, conversion charges under tolling arrangements up to Rs 3,000 Crore per financial year",
+    "value_cr": 3000
+   },
+   {
+    "statement": "Related party transactions with Lloyds Steel Industries Limited (LSIL) for sale/purchase, establishment as energy company, infrastructure and resources sharing, inter-corporate loans/deposits/guarantees up to Rs 5,500 Crore per financial year",
+    "value_cr": 5500
+   },
+   {
+    "statement": "Related party transactions with Thriveni Global Energy Private Limited (TGEPL) for mining and transportation of iron ore, logistics services, pipeline services, infrastructure and resources sharing, inter-corporate loans/deposits/guarantees up to Rs 4,000 Crore per financial year",
+    "value_cr": 4000
+   },
+   {
+    "statement": "Related party transactions with Thriveni Mining Private Limited (TMPL) for mining and transportation of iron ore, logistics services, pipeline services, infrastructure and resources sharing, inter-corporate loans/deposits/guarantees up to Rs 1,500 Crore per financial year",
+    "value_cr": 1500
+   },
+   {
+    "statement": "Related party transactions with Baitarani Resources Private Limited (BRPL) for mining and transportation of iron ore, logistics services, pipeline services, infrastructure and resources sharing, inter-corporate loans/deposits/guarantees up to Rs 1,200 Crore per financial year",
+    "value_cr": 1200
+   },
+   {
+    "statement": "Ore Purchase Agreement (OPA) dated 02nd May, 2022 and amendment agreement dated 18th August, 2025 signed pursuant to the Arbitration Award dated 22nd April, 2022 and an Additional/Supplementary Arbitration Award dated 28th April, 2022 with Sunflag Iron and Steel Company Limited.",
+    "value_cr": null
+   },
+   {
+    "statement": "Ore Purchase Agreement (OPA) dated 02nd May, 2022 and amendment agreement dated 18th August, 2025 with Sunflag Iron & Steel Company Limited for supply/sale of iron ore at agreed pricing",
+    "value_cr": null
+   },
+   {
+    "statement": "Proposed RPTs between TEIL and TTLPL comprising purchase/sale of goods, availing/rendering services, infrastructure/resource sharing, loans/advances/inter-corporate deposits, interest, guarantees/securities/indemnities, guarantee commission/fees",
+    "value_cr": 4640
+   },
+   {
+    "statement": "Proposed RPTs between TEIL and TSMPL comprising purchase/sale of goods, availing/rendering services, infrastructure/resource sharing, loans/advances/inter-corporate deposits, interest, guarantees/securities/indemnities, consultancy services, rental income, providing specialized equipment on rental basis",
+    "value_cr": 2000
    }
   ],
   "risks": [
@@ -1187,7 +1474,47 @@
    "Credit risk refers to the risk of default on its obligation by the counter party the risk of deterioration of creditworthiness of the counterparty as well as concentration risks of financial assets, and thereby exposing the Company to potential financial losses",
    "Liquidity risk - Ultimate responsibility for liquidity risk management rests with the board of directors",
    "Interest rate risk is the risk that the fair value or future cash flows of a financial instrument will fluctuate because of changes in market interest rates",
-   "Foreign exchange risk arises on all recognised monetary assets and liabilities and on highly probable forecasted transactions which are denominated in a currency other than the functional currency of the Company"
+   "Foreign exchange risk arises on all recognised monetary assets and liabilities and on highly probable forecasted transactions which are denominated in a currency other than the functional currency of the Company",
+   "Foreign exchange risk on import of key raw materials denominated in foreign currency and export of finished products receivable in foreign currency",
+   "Commodity price risk influenced by global supply-demand dynamics, geopolitical developments, macroeconomic conditions, and currency volatility",
+   "The carbon intensive nature of iron and steel production increases exposure to rising carbon prices, stricter regulation, and potential taxes.",
+   "Mining and iron production operations involve high-risk tasks; reflected in Lost Time Injury Frequency Rate. Exposure to dust, heat, noise, and chemicals creates occupational health risks.",
+   "Non-compliance with tax and royalty obligations or financial underperformance may lead to regulatory penalties, reputational damage, and reduced investor confidence.",
+   "Over-reliance on iron ore creates exposure to price fluctuations.",
+   "Dust and water usage concerns from communities near mining and processing sites",
+   "Gaps in personal protective equipment (PPE) usage among value chain partners",
+   "Inadequate training for value chain partners",
+   "Lack of emergency preparedness among value chain partners",
+   "Increase in water consumption due to capacity expansion",
+   "Increase in energy consumption due to capacity expansion",
+   "Increase in air emissions due to capacity expansion and methodological enhancements",
+   "Waste & tailings management",
+   "Water & effluent management",
+   "Biodiversity",
+   "Mine closure & rehabilitation",
+   "Changes in bond yields - A decrease in bond yields will increase plan liability.",
+   "Salary risk - The present value of the defined benefit plans liability is calculated by reference to the future salaries of the plan participants. As such, an increase in the salary of the plan participants will increase the plan's liability.",
+   "Credit risk refers to the risk of default on its obligation by the counter party the risk of deterioration of creditworthiness of the counterparty as well as concentration risks of financial assets, and thereby exposing the Company to potential financial losses.",
+   "Liquidity risk",
+   "Foreign exchange risk arises on all recognised monetary assets and liabilities and on highly probable forecasted transactions which are denominated in a currency other than the functional currency of the Company.",
+   "Interest rate risk is the risk that the fair value or future cash flows of a financial instrument will fluctuate because of changes in market interest rates.",
+   "Capitalisation of Property, Plant and Equipment pivotal to consolidated financial statements",
+   "Substantial magnitude and strategic importance of CWIP investments with inherent challenges related to accurate recognition, measurement and disclosure",
+   "Corporate guarantees issued to various banks and financial institutions to secure credit facilities for related parties with material exposure to consolidated financial statements",
+   "Prior period error correction of CCPS classification from equity to financial liability decreasing equity by \u20b9600 crores and increasing financial liabilities by \u20b9600 crores",
+   "Regulatory changes in Indonesian mining laws and regulations",
+   "Requirement to perform reclamation activities and provide mine closure deposits guarantees",
+   "Obligation to use Indonesian flagged ships/vessels for transport",
+   "Domestic Market Obligation (DMO) requirements for coal sales",
+   "Divestment requirements for foreign shareholding",
+   "Coal Benchmark Price (HBA) mechanism for coal sales pricing",
+   "Prior period error in classification of CCPS as equity instead of liability",
+   "Social Security Code 2020 impact not yet quantified",
+   "Related party transactions with Sunflag Iron and Steel Company Limited are not at arm's length basis and not in ordinary course of business as they are in accordance with the Ore Purchase Agreement.",
+   "Terms of security for borrowings may include a right to take over control of the Company's assets and properties in case of events of default, which may be considered as sale/lease/disposal of the Company's undertaking.",
+   "Pre-determined pricing under OPA not in accordance with market conditions and not at arm's length basis",
+   "Material related party transactions requiring shareholder approval",
+   "Contingent liability of H 220.81 Crore for guarantee obligations"
   ],
   "subsidiaries": [
    {
@@ -1496,6 +1823,320 @@
     "name": "Thriveni Earthmovers & Infra Private Limited",
     "holding_pct": null,
     "business": ""
+   },
+   {
+    "name": "Thriveni Pellets Private Limited (TPPL)",
+    "holding_pct": 51,
+    "business": "Pellet manufacturing"
+   },
+   {
+    "name": "Lloyds Infinite Foundation",
+    "holding_pct": 100,
+    "business": "CSR implementation focusing on healthcare, education, livelihood generation, skill development, women empowerment, youth engagement, sports development, rural infrastructure, environmental sustainability, and community well-being in underserved and tribal regions of Maharashtra"
+   },
+   {
+    "name": "Thriveni Transport and Logistics Private Limited (Formerly known as Lloyds Surya Private Limited)",
+    "holding_pct": null,
+    "business": "Transport and Logistics"
+   },
+   {
+    "name": "Lloyds Metals and Energy Foundation",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Lloyds Steel Private Limited (Formerly known as Lloyds Logistics Private Limited)",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Thriveni Pellets Private Limited",
+    "holding_pct": null,
+    "business": "Pellets"
+   },
+   {
+    "name": "Mahaprabhu Ventures Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Thriveni Earthmovers and Infra Private Limited",
+    "holding_pct": 79.82,
+    "business": "Earthmovers and infrastructure"
+   },
+   {
+    "name": "Lloyds Global Resources Fzco",
+    "holding_pct": 100,
+    "business": "Incorporated in Dubai, paid up share capital of AED 4,99,000 (499 fully paid equity shares at AED 1000 each)"
+   },
+   {
+    "name": "Hexa Energy MH3 Private Limited",
+    "holding_pct": 17.45,
+    "business": "Subscribed 22,341 equity shares for Rs 3.15 crore on 27th June 2025"
+   },
+   {
+    "name": "HR Godavari Private Limited",
+    "holding_pct": 26.82,
+    "business": "Acquired 10,74,074 equity shares for Rs 24.50 crore on 12th June 2025"
+   },
+   {
+    "name": "Hexa Energy W2 Private Limited",
+    "holding_pct": 29.23,
+    "business": "Subscribed 10,39,500 equity shares for Rs 8.32 crore on 27th June 2025 and 21st January 2026"
+   },
+   {
+    "name": "Mandovi River Pellets Private Limited",
+    "holding_pct": 19.4,
+    "business": "Subscribed 1,64,90,000 equity shares for Rs 16.49 crore on 27th June 2025"
+   },
+   {
+    "name": "Thriveni Transport and Logistics Private Limited (Formerly Lloyds Surya Private Limited)",
+    "holding_pct": null,
+    "business": "Ceased to be a subsidiary and became step-down subsidiary after allotment of shares to Thriveni Earthmovers and Infra Private Limited on 19th July 2025"
+   },
+   {
+    "name": "Thriveni Earthmovers and Infra Private Limited",
+    "holding_pct": 75.62,
+    "business": "Acquired 70,00,00,000 equity shares for Rs 70 crore; holding diluted from 79.82% to 75.62% due to further issue"
+   },
+   {
+    "name": "Thriveni Pellets Private Limited",
+    "holding_pct": 49.99,
+    "business": "Acquired 49.99% equity stake for cash consideration of Rs 200 crore and non-cash consideration of Rs 285.89 crore via share swap on 21st October 2025"
+   },
+   {
+    "name": "LT Gondwana Skill Hub Private Limited",
+    "holding_pct": 20,
+    "business": "Subscribed 2,500 equity shares for Rs 25,000"
+   },
+   {
+    "name": "Lloyds Ferra Forge Global Private Limited",
+    "holding_pct": 100,
+    "business": "Incorporated on 28th February 2026; no capital infused yet; yet to commence commercial operations"
+   },
+   {
+    "name": "Thriveni Earthmovers and Infra Pvt. Ltd.",
+    "holding_pct": 79.82,
+    "business": ""
+   },
+   {
+    "name": "Lloyds Global Resources FZCO (LGRF)",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Lloyds Ferra Forge Global Pvt. Ltd.",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Lloyds Global Resources FZCO",
+    "holding_pct": 100,
+    "business": "Wholly owned subsidiary incorporated in Dubai"
+   },
+   {
+    "name": "Thriveni Transport and Logistics Private Limited",
+    "holding_pct": null,
+    "business": "Formerly Lloyds Surya Private Limited; became step-down subsidiary after preferential allotment to Thriveni Earthmovers and Infra Private Limited"
+   },
+   {
+    "name": "Thriveni Earthmovers and Infra Private Limited (TEIPL)",
+    "holding_pct": 75.62,
+    "business": "Acquired 79.82% stake via share subscription agreement; holding diluted to 75.62% due to further issue of equity shares to outsiders"
+   },
+   {
+    "name": "Lloyds Ferra Forge Global Private Limited",
+    "holding_pct": 100,
+    "business": "Wholly owned subsidiary incorporated on 28 February 2026; no capital infused as at 31 March 2026; yet to commence commercial operations"
+   },
+   {
+    "name": "Lloyds Steel Private Limited (Formerly know as Lloyds Logistics Private Limited)",
+    "business": ""
+   },
+   {
+    "name": "Lloyds Infinite Foundation",
+    "business": ""
+   },
+   {
+    "name": "Lloyds Global Resources FZCO",
+    "business": ""
+   },
+   {
+    "name": "Lloyds Ferra Forge Global Private Limited",
+    "business": ""
+   },
+   {
+    "name": "Thriveni Earthmovers & Infra Private Limited",
+    "business": ""
+   },
+   {
+    "name": "Thriveni Sainik Mining Private Limited (TSMPL)",
+    "holding_pct": null
+   },
+   {
+    "name": "Thriveni Earthmovers And Infra Private Limited",
+    "holding_pct": null,
+    "business": "Mining services/MDO operations"
+   },
+   {
+    "name": "Lloyds Steel Pvt. Ltd.",
+    "holding_pct": null,
+    "business": "Steel"
+   },
+   {
+    "name": "Lloyds Infinite Foundation",
+    "holding_pct": null,
+    "business": "CSR/Foundation"
+   },
+   {
+    "name": "Lloyds Global Resources FZCO",
+    "holding_pct": null,
+    "business": "Foreign subsidiary"
+   },
+   {
+    "name": "Thriveni Earthmovers and Infra Private Limited",
+    "holding_pct": null,
+    "business": "earthmoving and infrastructure"
+   },
+   {
+    "name": "Thriveni Transport and Logistics Private Limited (formerly Lloyds Surya Private Limited)",
+    "holding_pct": null,
+    "business": "transport and logistics"
+   },
+   {
+    "name": "Lloyds Infrastructure and Construction Limited",
+    "holding_pct": null,
+    "business": "infrastructure and construction"
+   },
+   {
+    "name": "Lloyds Engineering Works Limited",
+    "holding_pct": null,
+    "business": "engineering works"
+   },
+   {
+    "name": "Mahaprabhu Projects Private Limited",
+    "holding_pct": null,
+    "business": "projects"
+   },
+   {
+    "name": "Mandovi River Pellets Private Limited",
+    "holding_pct": null,
+    "business": "pellets"
+   },
+   {
+    "name": "Cloudcruze Aviation Leasing IFSC Services Private Limited",
+    "holding_pct": null,
+    "business": "aviation leasing"
+   },
+   {
+    "name": "Brahmani River Pellets Limited",
+    "holding_pct": null,
+    "business": "pellets"
+   },
+   {
+    "name": "Brahmani River Pellets Limited",
+    "holding_pct": null,
+    "business": "Related party of the Company"
+   },
+   {
+    "name": "Thriveni Earthmovers and Infra Private Limited (TEIL)",
+    "holding_pct": 75.62,
+    "business": "engaged in the business of mining and providing mining-related services"
+   },
+   {
+    "name": "Thriveni Earthmovers and Infra Private Limited (TEIL)",
+    "holding_pct": 75.62,
+    "business": "Providing mining contract services, exploration, excavation and transportation of minerals and associated waste materials with them, including early-stage mine development, licensing which may help in getting a share of mining rights, and carrying on the business of bulk material extraction and transportation and similar nature, and refurbishing equipment."
+   },
+   {
+    "name": "Thriveni Transport and Logistics Private Limited (TTLPL)",
+    "holding_pct": 99.82,
+    "business": "Providing comprehensive logistics services for excavation, handling, and transportation of minerals such as iron ore, coal, pellets, and other materials, delivering end-to-end mining logistics solutions"
+   },
+   {
+    "name": "Thriveni Earthmovers and Infra Private Limited (TEIL)",
+    "holding_pct": null,
+    "business": "Holds 99.82% in TTLPL"
+   },
+   {
+    "name": "Mahaprabhu Projects Private Limited (MPPL)",
+    "holding_pct": null,
+    "business": "The Company operates in iron and steel manufacturing and trading, mining and minerals, commodity trading, leasing, manpower services, investments and real estate development."
+   },
+   {
+    "name": "Mandovi River Pellets Private Limited (MRPPL)",
+    "holding_pct": null,
+    "business": "engaged in the business of mining and refining Iron and Steel"
+   },
+   {
+    "name": "Thriveni Earthmovers and Infra Private Limited",
+    "holding_pct": 75.62,
+    "business": "Mining and infrastructure"
+   },
+   {
+    "name": "Thriveni Resomin Pte Ltd",
+    "holding_pct": 100,
+    "business": "Holding company"
+   },
+   {
+    "name": "Cloudcruze Aviation Leasing IFSC Services Private Limited",
+    "holding_pct": 100,
+    "business": "Aircraft and aviation asset leasing, management, and advisory services"
+   },
+   {
+    "name": "Thriveni Pellets Private Limited (TPPL)",
+    "holding_pct": 49.99,
+    "business": "Holds 100% equity in Brahmani River Pellets Limited"
+   },
+   {
+    "name": "Thriveni Earthmovers and Infra Private Limited (TEIL)",
+    "holding_pct": null,
+    "business": "Mining and infrastructure"
+   },
+   {
+    "name": "Lloyds Global Resources FZCO (LGRF)",
+    "holding_pct": null,
+    "business": "Global resources"
+   },
+   {
+    "name": "Thriveni Transport and Logistics Private Limited (TTLPL)",
+    "holding_pct": 99.82,
+    "business": "Comprehensive logistics services for excavation, handling, and transportation of minerals"
+   },
+   {
+    "name": "Surya Mines SARL",
+    "holding_pct": null,
+    "business": "Mining"
+   },
+   {
+    "name": "Thriveni Earthmovers and Infra Private Limited (TEIL)",
+    "holding_pct": 75.62,
+    "business": "premier Indian coal mining Mine Developer and Operator (MDO) specializing in large-scale contract mining"
+   },
+   {
+    "name": "Thriveni Sainik Mining Private Limited (TSMPL)",
+    "holding_pct": 74,
+    "business": "joint venture of Thriveni Earthmovers and Infra Private Limited (TEIL) and Thriveni Sainik Mining and Allied Services Limited"
+   },
+   {
+    "name": "TTLPL",
+    "holding_pct": 99.8,
+    "business": ""
+   },
+   {
+    "name": "Lloyds Global Resources FZCO",
+    "holding_pct": 100,
+    "business": "Wholly owned subsidiary of LMEL; holds 50% in Nexus Holdco FZCO"
+   },
+   {
+    "name": "Nexus Holdco FZCO",
+    "holding_pct": 50,
+    "business": "Holds 90% stake in Surya Mines SARL"
+   },
+   {
+    "name": "Surya Mines SARL",
+    "holding_pct": 90,
+    "business": "Copper Mining and Processing"
    }
   ],
   "auditor": {
@@ -1535,7 +2176,23 @@
     "Financial Guarantees issued to Group Companies",
     "Issuance of Non-Convertible Debentures (NCDs)",
     "Conversion of Convertible Warrants into Equity Shares",
-    "Acquisition of Thriveni Earthmovers and Infra Private Limited (TEIPL)"
+    "Acquisition of Thriveni Earthmovers and Infra Private Limited (TEIPL)",
+    "Total water consumption, water consumption intensity and water discharge by destination and levels of treatment",
+    "Energy consumption",
+    "Water withdrawal and consumption",
+    "Water discharge",
+    "Air emissions (other than GHG)",
+    "Greenhouse gas emissions (Scope 1 and Scope 2)",
+    "Waste management",
+    "Financial Guarantees issued to group companies",
+    "Capitalisation of Property, Plant and Equipment (Refer Note No. 4 of the consolidated financial statements)",
+    "Capital Work-in-Progress (Refer Note no. 5 of the consolidated financial statement)",
+    "Corporate Guarantees Issued to Group Companies (Refer Note No. 51 of Consolidated Financial Statements)",
+    "Acquisition of Thriveni Earthmovers and Infra Private Limited (TEIPL) by the Company",
+    "The Consolidated Financial Statements disclose the impact of pending litigations on the consolidated financial position of the Holding Company, its Subsidiaries and its Associates\u2013 Refer Note 51 to the Consolidated Financial Statements.",
+    "Acquisition of Chemaf Group and assumption of USD 500 million principal debt with accrued interest, default interest, and penalties totalling approximately USD 804 million",
+    "Structured resolution of legacy debt at Chemaf level with settlement agreements executed with creditors representing more than 90% of aggregate outstanding debt",
+    "Non-recourse nature of Chemaf debt to LMEL and restriction of financial exposure to investment value in joint venture vehicle"
    ],
    "qualifications_or_emphasis": [
     "Assurance scope excludes: Any disclosures beyond those specified in the Scope section, Data and information falling outside the defined reporting period, Data pertaining to the Company's financial performance, strategy, and associated linkages, Assertions made by the Company encompassing expressions of opinion, belief, aspiration, expectation, forward-looking statements, and claims related to Intellectual Property Rights and other competitive issues",
@@ -1546,7 +2203,46 @@
     "The assurance scope excludes: Any disclosures beyond those specified in the Scope section above; Data and information falling outside the defined reporting period; Data pertaining to the Company's financial performance, strategy, and associated linkages articulated in the Report; Assertions made by the Company encompassing expressions of opinion, belief, aspiration, expectation, forward-looking statements, and claims related to Intellectual Property Rights and other competitive issues; While we considered the effectiveness of management's internal controls when determining the nature and extent of our procedures, our assurance engagement was not designed to provide assurance on internal controls; The procedures did not include testing controls or performing procedures relating to checking aggregation or calculation of data within software/IT systems.",
     "No qualifications or adverse remarks",
     "Emphasis on material financial guarantees to related parties totaling \u20b96,757.80 crore",
-    "The Company has used accounting software for maintaining its books of account for the financial year ended March 31, 2026 which has a feature of recording audit trail (edit log) facility and the same has operated throughout the year for all relevant transactions recorded in the software. Further, during the course of our audit we did not come across any instance of the audit trail feature being tampered with."
+    "The Company has used accounting software for maintaining its books of account for the financial year ended March 31, 2026 which has a feature of recording audit trail (edit log) facility and the same has operated throughout the year for all relevant transactions recorded in the software. Further, during the course of our audit we did not come across any instance of the audit trail feature being tampered with.",
+    "This certificate is issued solely for the purpose of complying with the aforesaid Regulations and may not be suitable for any other purpose.",
+    "We further state that such compliance is neither any assurance as to future viability of the Company nor the efficiency or effectiveness with which the management has conducted the affairs of the company.",
+    "The assurance scope excludes: Any disclosures beyond those specified in the Scope section above; Data and information falling outside the defined reporting period; Data pertaining to the Company's financial performance, strategy, and associated linkages articulated in the Report; Assertions made by the Company encompassing expressions of opinion, belief, aspiration, expectation, forward-looking statements, and claims related to Intellectual Property Rights and other competitive issues.",
+    "While we considered the effectiveness of management's internal controls when determining the nature and extent of our procedures, our assurance engagement was not designed to provide assurance on internal controls.",
+    "The procedures did not include testing controls or performing procedures relating to checking aggregation or calculation of data within software/IT systems.",
+    "No qualifications, reservations or adverse remarks",
+    "Adequate internal financial controls over financial reporting",
+    "No material discrepancy noticed during verification of Property, Plant and Equipment",
+    "Title deeds of immovable properties held in name of Company",
+    "No revaluation of Property, Plant and Equipment or Intangible assets during the year",
+    "No benami property held",
+    "No deposits accepted",
+    "Cost records maintained prima facie",
+    "Statutory dues generally regularly deposited except disputed Excise Duty cases",
+    "No transactions surrendered or disclosed as income in tax assessments",
+    "No default in repayment of dues to any lender",
+    "Not declared as willful defaulter",
+    "Term loan of Rs 2,220.24 crores applied for purpose for which taken",
+    "Funds raised for short term not used for long term purposes",
+    "No funds taken to meet obligations of subsidiaries/associates/joint ventures",
+    "Loans raised on pledge of securities held in subsidiaries/joint ventures/associates",
+    "Private placement of shares/fully or partly convertible debentures complied with Section 42 and 62",
+    "No fraud noticed or reported",
+    "No non-cash transactions with directors",
+    "Not a Nidhi Company",
+    "Related party transactions in compliance with Sections 177 and 188",
+    "No unspent CSR amount under Section 135(5)",
+    "Internal audit system commensurate with size and nature of business",
+    "No non-cash transactions with directors under Section 192",
+    "Not required to register under Section 45-IA of RBI Act",
+    "No report filed under Section 143(12) in Form ADT-4",
+    "No whistle blower complaints received",
+    "No cash losses in current and immediately preceding financial year",
+    "No resignation of statutory auditors",
+    "Emphasis of Matter: Correction of prior period error of Thriveni Earthmovers and Infra Private Limited - CCPS amounting to \u20b9600 crores reclassified from equity to financial liability, decreasing equity by \u20b9600 crores and increasing financial liabilities by \u20b9600 crores",
+    "Our opinion on the consolidated financial statements, and our report on Other Legal and Regulatory Requirements below, is not modified in respect of the above matters based on the financial information certified by the Management. We do not form any opinion with respect to our reliance on the work done and the reports of the Subsidiaries auditors as the Subsidiaries Financial Statements.",
+    "During our audit we did not come across any financial transaction or matters which might have an adverse effect on the functioning of the company.",
+    "The Holding Company, its Subsidiaries and its Associates did not have any material foreseeable representations under subclause (a) and (b) contain any material misstatement.",
+    "Prior period error \u2013 Reclassification of Compulsorily Convertible Preference Shares (CCPS) from equity to liability"
    ]
   },
   "governance": {
@@ -1615,6 +2311,26 @@
     {
      "name": "Lloyds Metals and Minerals Trading LLP",
      "pct": 6.35
+    },
+    {
+     "name": "Mr. Mukesh Rajnarayan Gupta",
+     "pct": null
+    },
+    {
+     "name": "Mr. Rajesh Rajnarayan Gupta",
+     "pct": null
+    },
+    {
+     "name": "Mr. Madhur Rajesh Gupta",
+     "pct": 1.71
+    },
+    {
+     "name": "Mr. Venkateswaran Soundrarajan",
+     "pct": null
+    },
+    {
+     "name": "Mr. Balasubramanian Prabhakaran (Managing Director & Promoter)",
+     "pct": 30.04
     }
    ],
    "director_changes": [
@@ -1669,7 +2385,42 @@
     "Mr. Jagannath Dange retired with effect from close of business hours of 26-05-2024",
     "Mrs. Bhagyam Ramani retired with effect from close of business hours of 26-10-2024",
     "Mr. Dinesh Kumar Jain was appointed as Independent Director with effect from 23-10-2024",
-    "Mr. Sujit kumar verma and Mrs. Anita Rahul Shantaram was appointed as Independent director with effect from 12-08-2025"
+    "Mr. Sujit kumar verma and Mrs. Anita Rahul Shantaram was appointed as Independent director with effect from 12-08-2025",
+    "Mr. Shabbir Khandwawala and Mr. Dinesh Kumar Jain were appointed during FY 2024-25, sitting fees paid from FY 2025-26",
+    "Mr. Akshay Vora, Company Secretary, was appointed with effect from 19th December, 2024",
+    "Mr. Shabbirhusein Shaikhadam Khandwawala (DIN: 10821717) changed designation from Non-executive Independent Director to Non-executive Non-Independent Director with effect from 12th August, 2025",
+    "Re-appointment of Directors details set out in the Notice convening the Annual General Meeting",
+    "Mr. Balasubramanian Prabhakaran and Mr. Soundrarajan Venkateswaran appointed as Members of ESG & CSR Committee with effect from 12th November, 2025",
+    "Mr. Shabbirhusein Shaikhadam Khandwawala re-designated from Non-executive Independent Director to Non-executive Non-Independent Director with effect from 12th August, 2025",
+    "Mr. Sujit Kumar Varma and Dr. Anita Rahul Shantaram appointed as Independent Directors with effect from 12th August, 2025",
+    "Appointment of Mr. Sujit Kumar Varma (DIN: 09075212) as Non-executive Independent Director",
+    "Appointment of Dr. Anita Shantaram (DIN: 00786517) as Non-executive Independent Director",
+    "Change in designation of Mr. Shabbirhusein Shaikhadam Khandwawala (DIN: 10821717) from Non-executive Independent Director to Non-executive Non-Independent Director",
+    "Re-appointment of Mr. Ramesh Luharuka (DIN: 00001380) as Non-executive Independent Director for second term of 5 years from 7th October 2026 to 6th October 2031",
+    "Re-appointment of Ms. Seema Saini (DIN: 09539941) as Non-executive Independent Director for second term of 5 years from 30th March 2027 to 29th March 2032",
+    "Re-classification of Senior Management Personnel approved by Board on 12th August 2025",
+    "Dinesh Kumar Jain appointed on 23/10/2024",
+    "Shabbirhusein Shaikhadam Khandwawala appointed on 18/12/2024",
+    "Sujit Kumar Varma appointed on 12/08/2025",
+    "Anita Rahul Shantaram appointed on 12/08/2025",
+    "Ms. Trushali Shah resigned from the position of Company Secretary and Compliance officer of the Company w.e.f. close of business hours on 18th December, 2024.",
+    "Mr. Balasubramanian Prabhakaran (DIN: 01428366) appointed as Managing Director",
+    "Mr. Venkateswaran Soundrarajan (DIN: 08035383) appointed as Executive Director",
+    "Mr. Ramesh Luharuka (DIN: 00001380) re-appointed as Non-executive Independent Director for second term of 5 years from 07th October 2026 to 06th October 2031",
+    "Dr. Seema Saini (DIN: 09539941) re-appointed as Non-executive Independent Director for second term of 5 years from 30th March 2027 to 29th March 2032",
+    "Dr. Seema Saini (DIN: 09539941) re-appointed as Non-executive Independent Director till 29th March 2027",
+    "Mr. Shabbirhusein Shaikhadam Khandwawala (DIN: 10821717) appointed as Non-executive Non-Independent Director",
+    "Re-appointment of Mr. Ramesh Luharuka (DIN: 00001380) as Non-executive Independent Director for second term of 5 years from 07th October, 2026 to 06th October, 2031, notwithstanding attaining age of 75 on 14th October, 2029",
+    "Re-appointment of Dr. Seema Saini as Non-executive Independent Director for second term of 5 years from 30th March, 2027 to 29th March, 2032",
+    "Appointment of Mr. Shabbirhusein Shaikhadam Khandwawala (DIN: 10821717) as Non-executive Director with remuneration not exceeding Rs 2 Crore for FY2026-27 and grant of 32,000 Stock Options over 5 years",
+    "Mr. Madhur Gupta, Director of the Company is the Director of TTLPL",
+    "Balasubramanian Prabhakaran, Chairman and Director of TEIL is also a director in TSMPL",
+    "Mr. Balasubramanian Prabhakaran re-appointment as Managing Director",
+    "Mr. Venkateswaran Soundrarajan re-appointment as Executive Director",
+    "Mr. Ramesh Luharuka re-appointment as Non-executive Independent Director for 5 years (2026-2032)",
+    "Dr. Seema Saini continuation as Non-executive Independent Director",
+    "Mr. Shabbirhusein Shaikhadam Khandwawala appointed as Non-executive Non-Independent Director (change in designation approved 11th September 2025)",
+    "Re-appointment of Dr. Seema Saini as Independent Director for 5 years from 30th March 2027 to 29th March 2032"
    ],
    "auditor_change": "No change in Auditors during the year"
   },
@@ -2034,6 +2785,238 @@
     {
      "name": "Ms. Trushali Shah",
      "role": "Company Secretary"
+    },
+    {
+     "name": "Mr. Balasubramanian Prabhakaran",
+     "role": "Promoter, Executive Director, Managing Director"
+    },
+    {
+     "name": "Mr. Venkateswaran Soundrarajan",
+     "role": "Non-executive Non-Independent Director"
+    },
+    {
+     "name": "Mr. Soundrarajan Venkateswaran",
+     "role": "Executive Director"
+    },
+    {
+     "name": "Mr. Rajesh Rajnarayan Gupta",
+     "role": "Executive Director"
+    },
+    {
+     "name": "Mr. Balasubramanian Prabhakaran",
+     "role": "Executive Director"
+    },
+    {
+     "name": "Mr. Mukesh Rajnarayan Gupta",
+     "role": "Non-executive Director"
+    },
+    {
+     "name": "Mr. Babulal Agarwal",
+     "role": "Independent Director"
+    },
+    {
+     "name": "A. Sachidhanandham",
+     "role": "Senior Vice President"
+    },
+    {
+     "name": "Mr. Rajesh Gupta",
+     "role": "Managing Director, Member of ESG & CSR Committee"
+    },
+    {
+     "name": "Mr. Ajay Kamble",
+     "role": "Contact person for BRSR report"
+    },
+    {
+     "name": "Board of Directors (BoD)",
+     "role": "13 members, median remuneration Rs 1,200,000 (Male), Rs 550,000 (Female)"
+    },
+    {
+     "name": "Key Managerial Personnel",
+     "role": "4 members, median remuneration Rs 5,401,812 (Male)"
+    },
+    {
+     "name": "Ravi Agarwal",
+     "role": "Promoter"
+    },
+    {
+     "name": "Mukesh R Gupta",
+     "role": "Promoter"
+    },
+    {
+     "name": "Renu R Gupta",
+     "role": "Promoter"
+    },
+    {
+     "name": "Abha M Gupta",
+     "role": "Promoter"
+    },
+    {
+     "name": "Rajesh R Gupta",
+     "role": "Promoter"
+    },
+    {
+     "name": "Madhur Rajesh Gupta",
+     "role": "Promoter"
+    },
+    {
+     "name": "Priyanka Rajesh Gupta",
+     "role": "Promoter"
+    },
+    {
+     "name": "Shreekrishna M Gupta",
+     "role": "Promoter"
+    },
+    {
+     "name": "Mr. Soundrarajan Venkateswaran",
+     "role": "Key Managerial Personnel"
+    },
+    {
+     "name": "Mr. Mukesh Gupta",
+     "role": "Key Managerial Personnel"
+    },
+    {
+     "name": "Mr. Ramesh Luharuka",
+     "role": "Key Managerial Personnel"
+    },
+    {
+     "name": "Mr. Babulal Agarwal",
+     "role": "Key Managerial Personnel"
+    },
+    {
+     "name": "Subbarao Venkata Munnangi",
+     "role": "Key Managerial Personnel"
+    },
+    {
+     "name": "Mr. Mahendra Singh Mehta",
+     "role": "Key Managerial Personnel"
+    },
+    {
+     "name": "Mr. Rajesh Gupta",
+     "role": "Key Managerial Personnel"
+    },
+    {
+     "name": "Mr. Balasubramanian Prabhakaran",
+     "role": "Key Managerial Personnel"
+    },
+    {
+     "name": "Mr. Riyaz Shaikh",
+     "role": "Key Managerial Personnel"
+    },
+    {
+     "name": "Ms. Trushali Shah",
+     "role": "Company Secretary (ceased w.e.f 18th December 2024)"
+    },
+    {
+     "name": "Mr. Akshay Vora",
+     "role": "Company Secretary (appointed 19th December 2024)"
+    },
+    {
+     "name": "Balasubramanian Prabhakaran",
+     "role": "Managing Director (appointed)"
+    },
+    {
+     "name": "Venkateswaran Soundrarajan",
+     "role": "Executive Director (appointed)"
+    },
+    {
+     "name": "Ramesh Luharuka",
+     "role": "Non-executive Independent Director"
+    },
+    {
+     "name": "Seema Saini",
+     "role": "Non-executive Independent Director"
+    },
+    {
+     "name": "Mr. Ramesh Luharuka",
+     "role": "Non-executive Independent Director, Chairperson of Audit Committee"
+    },
+    {
+     "name": "Dr. Seema Saini",
+     "role": "Non-executive Independent Director, Chief Executive Officer of N. L. Dalmia Educational Society, Principal of N. L. Dalmia High School, Acting Director of N. L. Dalmia Institute of Management Studies & Research"
+    },
+    {
+     "name": "Mr. Shabbirhusein Shaikhadam Khandwawala",
+     "role": "Non-executive Director (DIN: 10821717)"
+    },
+    {
+     "name": "Mr. Balasubramanian Prabhakaran",
+     "role": "Managing Director of the Company; Chairman & Director of TEIL"
+    },
+    {
+     "name": "Mr. Shabbirhusein Shaikhadam Khandwawala",
+     "role": "Non-executive Director"
+    },
+    {
+     "name": "Mr. Madhur Gupta",
+     "role": "Director of the Company; promoter and Director of LICL"
+    },
+    {
+     "name": "Mr. Venkateswaran Soundrarajan",
+     "role": "Director of the Company; promoter and Director of LICL"
+    },
+    {
+     "name": "Mr. Shreekrishna Mukesh Gupta",
+     "role": "Son of Mr. Mukesh Rajnarayan Gupta (Chairman); promoter and Director of LICL"
+    },
+    {
+     "name": "Mr. Mukesh Gupta",
+     "role": "Chairman, Non-executive Director and Promoter of LMEL; Whole-time Director and Promoter of LEWL"
+    },
+    {
+     "name": "Mr. Rajesh Gupta",
+     "role": "Managing Director and Promoter of LMEL; Promoter of LEWL"
+    },
+    {
+     "name": "Mr. Balasubramanian Prabhakaran",
+     "role": "Managing Director and Promoter of LMEL; Non-executive Director of LEWL"
+    },
+    {
+     "name": "Mr. Madhur Gupta",
+     "role": "Executive Promoter Director of LMEL; Director of LICL"
+    },
+    {
+     "name": "Mr. Soundararajan Venkateswaran",
+     "role": "Executive Director of LMEL; Director of LICL"
+    },
+    {
+     "name": "Shreekrishna Mukesh Gupta",
+     "role": "Promoter of LMEL; Director of LICL"
+    },
+    {
+     "name": "Mr. Balasubramanian Prabhakaran",
+     "role": "Managing Director and Promoter"
+    },
+    {
+     "name": "Mr. Balasubramanian Prabhakaran",
+     "role": "Managing Director & Promoter"
+    },
+    {
+     "name": "Mr. Prabhakaran Sooryanarayanan",
+     "role": "Director of BRPL (son of MD)"
+    },
+    {
+     "name": "Mr. Venkateswaran Soundrarajan",
+     "role": "Executive Director"
+    },
+    {
+     "name": "Mr. Mukesh Rajnarayan Gupta",
+     "role": "Chairman & Non-executive Director"
+    },
+    {
+     "name": "Mr. Riyaz Shaikh",
+     "role": "Company Secretary & Compliance Officer"
+    },
+    {
+     "name": "Mr. Babulal Agarwal",
+     "role": "Vice Chairman"
+    },
+    {
+     "name": "Mr. Akshay Vora",
+     "role": "Non-executive Director"
+    },
+    {
+     "name": "Mr. Shabbirhusein M Khandwawala",
+     "role": "Non-executive Director"
     }
    ],
    "employees": 4866
@@ -2396,6 +3379,1211 @@
     "party": "Mr. Akshay Vora",
     "nature": "Remuneration",
     "amount_cr": 0.18
+   },
+   {
+    "party": "Thriveni Earthmovers Private Limited (TEPL)",
+    "nature": "Construction activities, mining and transportation of iron ore, supply of iron ore pellets, services, infrastructure and resources sharing",
+    "amount_cr": 10000
+   },
+   {
+    "party": "Thriveni Pellets Private Limited (TPPL)",
+    "nature": "Purchase/sale/supply or procurement of goods/materials/machinery, trading activities",
+    "amount_cr": 5000
+   },
+   {
+    "party": "Thriveni Earthmovers India Limited (TEIL)",
+    "nature": "Sale/purchase of iron ore, pellets, fines, beneficiated iron ore concentrate, infrastructure and resources sharing",
+    "amount_cr": 4000
+   },
+   {
+    "party": "Thriveni Global Minerals Private Limited (TGMPL)",
+    "nature": "Sale/purchase of iron ore, pellets, fines, beneficiated iron ore concentrate, offtake arrangement, conversion charges under tolling arrangements",
+    "amount_cr": 3000
+   },
+   {
+    "party": "Lloyds Steel Industries Limited (LSIL)",
+    "nature": "Sale/purchase, establishment as energy company, infrastructure and resources sharing, inter-corporate loans/deposits/guarantees",
+    "amount_cr": 5500
+   },
+   {
+    "party": "Thriveni Global Energy Private Limited (TGEPL)",
+    "nature": "Mining and transportation of iron ore, logistics services, pipeline services, infrastructure and resources sharing, inter-corporate loans/deposits/guarantees",
+    "amount_cr": 4000
+   },
+   {
+    "party": "Thriveni Mining Private Limited (TMPL)",
+    "nature": "Mining and transportation of iron ore, logistics services, pipeline services, infrastructure and resources sharing, inter-corporate loans/deposits/guarantees",
+    "amount_cr": 1500
+   },
+   {
+    "party": "Baitarani Resources Private Limited (BRPL)",
+    "nature": "Mining and transportation of iron ore, logistics services, pipeline services, infrastructure and resources sharing, inter-corporate loans/deposits/guarantees",
+    "amount_cr": 1200
+   },
+   {
+    "party": "Thriveni Transport and Logistics Private Limited (Formerly known as Lloyds Surya Private Limited)",
+    "nature": "Loans and Advances",
+    "amount_cr": 94.4
+   },
+   {
+    "party": "Lloyds Metals and Energy Foundation",
+    "nature": "Loans and Advances",
+    "amount_cr": 111.76
+   },
+   {
+    "party": "Lloyds Steel Private Limited (Formerly known as Lloyds Logistics Private Limited)",
+    "nature": "Loans and Advances",
+    "amount_cr": 2.4
+   },
+   {
+    "party": "Lloyds Global Resources FZCO",
+    "nature": "Loans and Advances",
+    "amount_cr": 1812.1
+   },
+   {
+    "party": "Thriveni Earthmovers and Infra Private Limited",
+    "nature": "Loans and Advances",
+    "amount_cr": 173.66
+   },
+   {
+    "party": "Mahaprabhu Ventures Private Limited",
+    "nature": "Loans and Advances",
+    "amount_cr": 150.0
+   },
+   {
+    "party": "Thriveni Pellets Private Limited",
+    "nature": "Loans and Advances",
+    "amount_cr": 461.18
+   },
+   {
+    "party": "Thriveni Sainik Mining Private Limited",
+    "nature": "Loans and Advances",
+    "amount_cr": 77.23
+   },
+   {
+    "party": "Related parties",
+    "nature": "Loans & advances",
+    "amount_cr": null
+   },
+   {
+    "party": "Related parties",
+    "nature": "Investments",
+    "amount_cr": null
+   },
+   {
+    "party": "Others (Related Parties)",
+    "nature": "Loans granted/provided during the year",
+    "amount_cr": 678.0
+   },
+   {
+    "party": "Others (Related Parties)",
+    "nature": "Balance outstanding (including interest) as at balance sheet date",
+    "amount_cr": 510.82
+   },
+   {
+    "party": "Nexus Holdco FZCO",
+    "nature": "Term Loan from Bank (USD 181.49 crore) - 50% shares of Nexus Holdco FZCO held by Lloyds Global Resources FZCO pledged",
+    "amount_cr": 181.49
+   },
+   {
+    "party": "Nexus Holdco FZCO",
+    "nature": "Term Loan from Bank (USD 363.75 crore) - Entire Shareholding of Lloyds Global Resources FZCO in Nexus Holdco FZCO pledged",
+    "amount_cr": 363.75
+   },
+   {
+    "party": "Related Parties (as defined under Companies Act, 2013)",
+    "nature": "Loans and advances granted",
+    "amount_cr": 1958.75
+   },
+   {
+    "party": "Cloudcruze Aviation Services IFSC Private Limited",
+    "nature": "Guarantee Issued",
+    "amount_cr": 220.81
+   },
+   {
+    "party": "Cloudcruze Aviation Services IFSC Private Limited",
+    "nature": "Guarantee Charges",
+    "amount_cr": 5.28
+   },
+   {
+    "party": "Mahaprabhu Projects Private Limited",
+    "nature": "Guarantee Issued",
+    "amount_cr": 1745.0
+   },
+   {
+    "party": "Mahaprabhu Projects Private Limited",
+    "nature": "Other Charges",
+    "amount_cr": 5.08
+   },
+   {
+    "party": "Lloyds Engineering & Works Ltd (Formerly known as Lloyds Steels Industries Limited)",
+    "nature": "Capital Expenditure",
+    "amount_cr": 667.2
+   },
+   {
+    "party": "Trofi Chain Factory Private Limited",
+    "nature": "Other Services",
+    "amount_cr": 0.42
+   },
+   {
+    "party": "Techno Industries Private Limited",
+    "nature": "Purchase of goods and Servcies",
+    "amount_cr": 5.91
+   },
+   {
+    "party": "Metalfab Hightech Private Limited",
+    "nature": "Purchase of goods and Servcies",
+    "amount_cr": 82.58
+   },
+   {
+    "party": "Thriveni Logistics Servic Llp",
+    "nature": "Purchase of goods and Servcies",
+    "amount_cr": 0.33
+   },
+   {
+    "party": "Thriveni Logistics Servic Llp",
+    "nature": "Sale of Goods and Services",
+    "amount_cr": 0.98
+   },
+   {
+    "party": "Thriveni Logistics Servic Llp",
+    "nature": "Loan",
+    "amount_cr": 1.45
+   },
+   {
+    "party": "Lloyds steel Private Limited (Formerly know as Lloyds logistics Private Limited)",
+    "nature": "Loan",
+    "amount_cr": 36.8
+   },
+   {
+    "party": "Lloyds steel Private Limited (Formerly know as Lloyds logistics Private Limited)",
+    "nature": "Interest Received",
+    "amount_cr": 8.07
+   },
+   {
+    "party": "Lloyds steel Private Limited (Formerly know as Lloyds logistics Private Limited)",
+    "nature": "Sales of Asset",
+    "amount_cr": 0.41
+   },
+   {
+    "party": "Lloyds Infinite Foundation",
+    "nature": "Reimbursement of Expenses",
+    "amount_cr": 0.22
+   },
+   {
+    "party": "Lloyds Infinite Foundation",
+    "nature": "Other Expenses",
+    "amount_cr": 1.83
+   },
+   {
+    "party": "Lloyds Infinite Foundation",
+    "nature": "CSR",
+    "amount_cr": 162.35
+   },
+   {
+    "party": "Lloyds Infinite Foundation",
+    "nature": "Sale of Goods",
+    "amount_cr": 183.18
+   },
+   {
+    "party": "Mandovi River Pellets Private Limited",
+    "nature": "Purchases",
+    "amount_cr": 105.35
+   },
+   {
+    "party": "Sunflag Iron & Steel Co. Ltd",
+    "nature": "Sale of Goods",
+    "amount_cr": 403.36
+   },
+   {
+    "party": "Lloyds Infrastructure & Construction Pvt. Ltd.",
+    "nature": "Reimbursement of Expenses",
+    "amount_cr": 7.98
+   },
+   {
+    "party": "Lloyds Infrastructure & Construction Pvt. Ltd.",
+    "nature": "Sale of Asset",
+    "amount_cr": 760.92
+   },
+   {
+    "party": "Lloyds Infrastructure & Construction Pvt. Ltd.",
+    "nature": "Other Charges",
+    "amount_cr": 54.03
+   },
+   {
+    "party": "Lloyds Infrastructure & Construction Pvt. Ltd.",
+    "nature": "Investment",
+    "amount_cr": 1.21
+   },
+   {
+    "party": "Thriveni Earthmovers and Infra Private Limited",
+    "nature": "Reimbursement of expenses",
+    "amount_cr": 70.84
+   },
+   {
+    "party": "Thriveni Earthmovers and Infra Private Limited",
+    "nature": "Loan given",
+    "amount_cr": 1789.09
+   },
+   {
+    "party": "Thriveni Earthmovers and Infra Private Limited",
+    "nature": "Loan Taken",
+    "amount_cr": 445.0
+   },
+   {
+    "party": "Thriveni Earthmovers and Infra Private Limited",
+    "nature": "Interest charges",
+    "amount_cr": 16.18
+   },
+   {
+    "party": "Lloyds Global Resources FZCO",
+    "nature": "Gurantee Charges",
+    "amount_cr": 11.69
+   },
+   {
+    "party": "Lloyds Global Resources FZCO",
+    "nature": "Gurantee Issued",
+    "amount_cr": 847.46
+   },
+   {
+    "party": "Lloyds Global Resources FZCO",
+    "nature": "Investment",
+    "amount_cr": 70.0
+   },
+   {
+    "party": "Lloyds Global Resources FZCO",
+    "nature": "Guarantee issued",
+    "amount_cr": 3475.82
+   },
+   {
+    "party": "LT Gondwana Skill Hub Private Limited",
+    "nature": "Investment",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Thriveni Earthmovers Private Limited",
+    "nature": "Dividend",
+    "amount_cr": 10.0
+   },
+   {
+    "party": "Thriveni Sainik Mining Private Limited",
+    "nature": "Purchases",
+    "amount_cr": 0.05
+   },
+   {
+    "party": "Thriveni Earthmovers and Infra Limited - PNG",
+    "nature": "Sale of Asset",
+    "amount_cr": 3.28
+   },
+   {
+    "party": "Thriveni Apparels & Textiles P Ltd",
+    "nature": "Advance",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Thriveni Pellets Private Limited",
+    "nature": "Investment",
+    "amount_cr": 495.7
+   },
+   {
+    "party": "Thriveni Pellets Private Limited",
+    "nature": "Loan given",
+    "amount_cr": 32.31
+   },
+   {
+    "party": "Thriveni Pellets Private Limited",
+    "nature": "Interest receivables",
+    "amount_cr": 0.1
+   },
+   {
+    "party": "Thriveni Pellets Private Limited",
+    "nature": "Other Services",
+    "amount_cr": 11.06
+   },
+   {
+    "party": "Indrajit Properties Pvt. Ltd.",
+    "nature": "Reimbursement of Expenses",
+    "amount_cr": 0.06
+   },
+   {
+    "party": "Indrajit Properties Pvt. Ltd.",
+    "nature": "Loan",
+    "amount_cr": 70.52
+   },
+   {
+    "party": "Indrajit Properties Pvt. Ltd.",
+    "nature": "Interest Received",
+    "amount_cr": 0.44
+   },
+   {
+    "party": "Indrajit Properties Pvt. Ltd.",
+    "nature": "Advances",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Thriveni Transport and Logistics Private Limited (Lloyds Surya Private Ltd)",
+    "nature": "Purchase of Services",
+    "amount_cr": 730.64
+   },
+   {
+    "party": "Thriveni Transport and Logistics Private Limited (Lloyds Surya Private Ltd)",
+    "nature": "Gurantee Issued",
+    "amount_cr": 459.15
+   },
+   {
+    "party": "Thriveni Transport and Logistics Private Limited (Lloyds Surya Private Ltd)",
+    "nature": "Other Charges",
+    "amount_cr": 7.12
+   },
+   {
+    "party": "Thriveni Transport and Logistics Private Limited (Lloyds Surya Private Ltd)",
+    "nature": "Investment in Subsidiary",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Lloyds Employees Welfare Trust",
+    "nature": "ESOP Allotment",
+    "amount_cr": 0.32
+   },
+   {
+    "party": "Lloyds Realty Pvt. Ltd.",
+    "nature": "Purchase of Fixed Assets",
+    "amount_cr": 25.45
+   },
+   {
+    "party": "Lloyds Realty Pvt. Ltd.",
+    "nature": "Reimbursement of Expenses",
+    "amount_cr": 0.27
+   },
+   {
+    "party": "Mahaprabhu Projects Private Limited",
+    "nature": "Related Party",
+    "amount_cr": 1745.0
+   },
+   {
+    "party": "Thriveni Earthmovers and Infra Pvt. Ltd.",
+    "nature": "Subsidiary",
+    "amount_cr": 3475.82
+   },
+   {
+    "party": "Thriveni Transport and Logistics Pvt. Ltd. (Formerly known as Lloyds Surya Pvt. Ltd.)",
+    "nature": "Step Down Subsidiary",
+    "amount_cr": 468.71
+   },
+   {
+    "party": "Cloudcruze Aviation Leasing Services IFSC Pvt. Ltd.",
+    "nature": "Step Down Subsidiary",
+    "amount_cr": 220.81
+   },
+   {
+    "party": "Lloyds Global Resources FZCO",
+    "nature": "Subsidiary",
+    "amount_cr": 847.46
+   },
+   {
+    "party": "Related parties and others",
+    "nature": "Loans made",
+    "amount_cr": 320.91
+   },
+   {
+    "party": "Related Parties (as defined under Companies Act, 2013)",
+    "nature": "Loans and advances granted during the year",
+    "amount_cr": 391.06
+   },
+   {
+    "party": "Adler Industrial Services Private Limited (AISPL)",
+    "nature": "Purchase of 49.99% equity stake in Thriveni Pellets Private Limited",
+    "amount_cr": 485.89
+   },
+   {
+    "party": "Thriveni Earthmovers Private Limited (TEMPL)",
+    "nature": "Purchase of 0.99% equity stake in Thriveni Pellets Private Limited",
+    "amount_cr": 9.82
+   },
+   {
+    "party": "Thriveni Earthmovers and Infra Private Limited",
+    "nature": "Corporate Guarantee for borrowings",
+    "amount_cr": 8.37
+   },
+   {
+    "party": "Lloyds Metals and Energy Limited (LMEL)",
+    "nature": "Corporate Guarantee for various borrowings of subsidiaries",
+    "amount_cr": null
+   },
+   {
+    "party": "Lloyds Engineering Works Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Amwak Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "BBV Forum",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Lloyds Enterprises Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Lloyds Infrastructure and Construction Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Trofi Chain Factory Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Lloyds Luxuries Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Lloyds Advance Defence Systems Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Amparo Ventures Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Cunni Realty and Developers Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Hemdil Estates Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Growaxis Trading LLP",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Visiofy Trading LLP",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Prosperplus Trading LLP",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Teamwork Properties Developments LLP",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Snowwhite Realty Developers LLP",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Aeon Trading LLP",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Naaval Prakar Farms LLP",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Tinseltown Gardens LLP",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Sky United LLP",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Shree Naval Infra Holdings LLP",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Srii Kaizen Infraa and Holding LLP",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Srii Persistent Infra and Business LLP",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Thriveni And Company",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Sri Navaladiyan Engineers",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Greenfield Creations Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Mahaprabhu Natural Resources Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Mahaprabhu Services Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Shri Jagannath Pipeline Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Thriveni Car Company Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Altrade Iron and Power Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Geomysore Services India Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Mahaprabhu Projects Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Nariman Point Finance Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "L K J and Associates LLP",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "EM EM Electricals (OPC) Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "SMS Water Grace BMW Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Suntech Infraestate Nagpur Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Allygram Systems and Technologies Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Tata Asset Management Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Centre For Leadership and OD Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Ethics Research and Consulting Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Grid Consultants Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Rajkamal Entertainment Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Sunflag Iron and Steel Co Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Lloyds Employees Welfare Trust",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Techno Industries Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Hexa Energy MH3 Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Metalfab Hightech Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Hexa Energy W2 Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "HR Godavari Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "ICASA Trading Company Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Crosslink Food and Farms Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Babhari Properties Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Simon Developers and Infrastructure Private Limited",
+    "nature": "Other related parties (Includes entities controlled by / under significant influence of Promoter Group / Relatives of Promoter Group and entities in which Directors/ relatives of directors have significant influence / control)",
+    "amount_cr": null
+   },
+   {
+    "party": "Mr. Soundrarajan Venkateswaran",
+    "nature": "Short-term employee benefits",
+    "amount_cr": 5.67
+   },
+   {
+    "party": "Mr. Soundrarajan Venkateswaran",
+    "nature": "Remuneration",
+    "amount_cr": 1.94
+   },
+   {
+    "party": "Mr. Soundrarajan Venkateswaran",
+    "nature": "Other Long-term benefits",
+    "amount_cr": 1.2
+   },
+   {
+    "party": "Mr. Soundrarajan Venkateswaran",
+    "nature": "Sitting Fees",
+    "amount_cr": 0.12
+   },
+   {
+    "party": "Mr. Soundrarajan Venkateswaran",
+    "nature": "Dividend",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Mr. Mukesh Gupta",
+    "nature": "Dividend",
+    "amount_cr": 0.11
+   },
+   {
+    "party": "Mr. Ramesh Luharuka",
+    "nature": "Sitting Fees",
+    "amount_cr": 0.12
+   },
+   {
+    "party": "Mr. Babulal Agarwal",
+    "nature": "Sitting Fees",
+    "amount_cr": 0.08
+   },
+   {
+    "party": "Subbarao Venkata Munnangi",
+    "nature": "Sitting Fees",
+    "amount_cr": 0.12
+   },
+   {
+    "party": "Mr. Mahendra Singh Mehta",
+    "nature": "Sitting Fees",
+    "amount_cr": 0.1
+   },
+   {
+    "party": "Mr. Balasubramanian Prabhakaran",
+    "nature": "Remuneration",
+    "amount_cr": 0.91
+   },
+   {
+    "party": "Mr. Riyaz Shaikh",
+    "nature": "Remuneration",
+    "amount_cr": 0.09
+   },
+   {
+    "party": "Mrs. Bhagyam Ramani",
+    "nature": "Sitting Fees",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Ms. Anita Shantaram",
+    "nature": "Sitting Fees",
+    "amount_cr": 0.05
+   },
+   {
+    "party": "Mr. Sujit Verma",
+    "nature": "Sitting Fees",
+    "amount_cr": 0.05
+   },
+   {
+    "party": "Dr. Satish Wate",
+    "nature": "Sitting Fees",
+    "amount_cr": 0.11
+   },
+   {
+    "party": "Dr. Seema Saini",
+    "nature": "Sitting Fees",
+    "amount_cr": 0.06
+   },
+   {
+    "party": "Mr. Jagannath Dange",
+    "nature": "Sitting Fees",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Mr. Shabbir H. Khandwawala",
+    "nature": "Sitting Fees",
+    "amount_cr": 0.07
+   },
+   {
+    "party": "Mr. Dinesh Kumar Jain",
+    "nature": "Sitting Fees",
+    "amount_cr": 0.07
+   },
+   {
+    "party": "Mr. Madhur Gupta",
+    "nature": "Dividend",
+    "amount_cr": 0.06
+   },
+   {
+    "party": "Mr. Madhur Gupta",
+    "nature": "Remuneration",
+    "amount_cr": 2.03
+   },
+   {
+    "party": "Thriveni Earthmovers Private Limited",
+    "nature": "ESOP",
+    "amount_cr": 1.2
+   },
+   {
+    "party": "Techno Industries Private Limited",
+    "nature": "Purchase of goods and Services",
+    "amount_cr": 1.48
+   },
+   {
+    "party": "Metalfab Hightech Private Limited",
+    "nature": "Purchase of goods and Services",
+    "amount_cr": 82.58
+   },
+   {
+    "party": "Mandovi River Pellets Private Limited",
+    "nature": "Sale of Goods",
+    "amount_cr": 183.18
+   },
+   {
+    "party": "Sunflag Iron & Steel Co. Ltd",
+    "nature": "Capital Expenditure",
+    "amount_cr": 1569.04
+   },
+   {
+    "party": "Lloyds Infrastructure & Construction Pvt. Ltd.",
+    "nature": "Sale of related Product",
+    "amount_cr": 2.96
+   },
+   {
+    "party": "Thriveni Apparels & Textiles P Ltd",
+    "nature": "Investment",
+    "amount_cr": 495.7
+   },
+   {
+    "party": "Lloyds ESOP Employees Welfare Trust",
+    "nature": "ESOP Allotment",
+    "amount_cr": 0.32
+   },
+   {
+    "party": "Thriveni Earthmovers and Infra Private Limited",
+    "nature": "subsidiary",
+    "amount_cr": 16000
+   },
+   {
+    "party": "Lloyds Engineering Works Limited",
+    "nature": "related party",
+    "amount_cr": 6010
+   },
+   {
+    "party": "Lloyds Infrastructure and Construction Limited",
+    "nature": "related party",
+    "amount_cr": 10460
+   },
+   {
+    "party": "Thriveni Transport and Logistics Private Limited",
+    "nature": "step down subsidiary",
+    "amount_cr": 4840
+   },
+   {
+    "party": "Mahaprabhu Projects Private Limited",
+    "nature": "related party",
+    "amount_cr": 2910
+   },
+   {
+    "party": "Mandovi River Pellets Private Limited",
+    "nature": "related party",
+    "amount_cr": 2160
+   },
+   {
+    "party": "Cloudcruze Aviation Leasing IFSC Services Private Limited",
+    "nature": "related party",
+    "amount_cr": 2120
+   },
+   {
+    "party": "Brahmani River Pellets Limited",
+    "nature": "related party",
+    "amount_cr": 1100
+   },
+   {
+    "party": "Sunflag Iron and Steel Co Limited",
+    "nature": "related party",
+    "amount_cr": 1100
+   },
+   {
+    "party": "Sunflag Iron and Steel Co Limited",
+    "nature": "Material Related Party Transaction",
+    "amount_cr": null
+   },
+   {
+    "party": "Brahmani River Pellets Limited",
+    "nature": "Material Related Party Transaction",
+    "amount_cr": 2060
+   },
+   {
+    "party": "Sunflag Iron and Steel Company Limited",
+    "nature": "Ore Purchase Agreement (OPA) dated 02nd May, 2022 and amendment agreement dated 18th August, 2025 signed pursuant to Arbitration Award dated 22nd April, 2022 and Additional/Supplementary Arbitration Award dated 28th April, 2022; transactions not at arm's length basis and not in ordinary course of business",
+    "amount_cr": null
+   },
+   {
+    "party": "Thriveni Earthmovers and Infra Private Limited (TEIL)",
+    "nature": "Subsidiary (75.62% holding); Purchase of Goods, Sale of Goods, Availing of Services, Rendering of Services, Infrastructure and Resource Sharing Arrangements, Purchase of Assets, Sale/Transfer of Assets, Loans and Advances, Interest on Loans and Advances, Providing/Giving of Guarantees/Securities/Indemnities, Guarantee Commission/Fees",
+    "amount_cr": 16000
+   },
+   {
+    "party": "Lloyds Infrastructure and Construction Limited (LICL)",
+    "nature": "Related party (promoters and directors common); Purchase of Goods, Sale of Goods, Availing of Services, Rendering of Services, Infrastructure and Resource Sharing Arrangements, Purchase of Assets, Sale/Transfer of Assets, Loans and Advances, Interest on Loans and Advances, Providing/Giving of Guarantees/Securities/Indemnities, Guarantee Commission/Fees",
+    "amount_cr": 10460
+   },
+   {
+    "party": "Lloyds Engineering Works Limited (LEWL)",
+    "nature": "Purchase of Goods, including raw materials, finished goods, and consumables (including work contract)",
+    "amount_cr": 4500
+   },
+   {
+    "party": "Lloyds Engineering Works Limited (LEWL)",
+    "nature": "Sale of Goods, including manufactured and traded products",
+    "amount_cr": 200
+   },
+   {
+    "party": "Lloyds Engineering Works Limited (LEWL)",
+    "nature": "Availing of Services, including technical, professional, administrative, and support services",
+    "amount_cr": 100
+   },
+   {
+    "party": "Lloyds Engineering Works Limited (LEWL)",
+    "nature": "Rendering of Services, including technical, professional, administrative, and support services",
+    "amount_cr": 100
+   },
+   {
+    "party": "Lloyds Engineering Works Limited (LEWL)",
+    "nature": "Infrastructure and Resource Sharing Arrangements, including cost allocation, recovery and reimbursement of shared expenses",
+    "amount_cr": 50
+   },
+   {
+    "party": "Lloyds Engineering Works Limited (LEWL)",
+    "nature": "Purchase of Assets, including tangible and intangible assets",
+    "amount_cr": 100
+   },
+   {
+    "party": "Lloyds Engineering Works Limited (LEWL)",
+    "nature": "Sale / Transfer of Assets, including tangible and intangible assets",
+    "amount_cr": 200
+   },
+   {
+    "party": "Lloyds Engineering Works Limited (LEWL)",
+    "nature": "Loans and Advances, including inter-corporate deposits",
+    "amount_cr": 500
+   },
+   {
+    "party": "Lloyds Engineering Works Limited (LEWL)",
+    "nature": "Interest on Loans and Advances",
+    "amount_cr": 50
+   },
+   {
+    "party": "Lloyds Engineering Works Limited (LEWL)",
+    "nature": "Providing / Giving of Guarantees, Securities or Indemnities",
+    "amount_cr": 200
+   },
+   {
+    "party": "Lloyds Engineering Works Limited (LEWL)",
+    "nature": "Guarantee Commission / Fees",
+    "amount_cr": 10
+   },
+   {
+    "party": "LICL",
+    "nature": "Purchase of Goods, including raw materials, finished goods, and consumables (including work contract)",
+    "amount_cr": 8500
+   },
+   {
+    "party": "LICL",
+    "nature": "Sale of Goods, including manufactured and traded products",
+    "amount_cr": 200
+   },
+   {
+    "party": "LICL",
+    "nature": "Availing of Services, including technical, professional, administrative, and support services",
+    "amount_cr": 200
+   },
+   {
+    "party": "LICL",
+    "nature": "Rendering of Services, including technical, professional, administrative, and support services",
+    "amount_cr": 200
+   },
+   {
+    "party": "LICL",
+    "nature": "Infrastructure and Resource Sharing Arrangements, including cost allocation, recovery and reimbursement of shared expenses",
+    "amount_cr": 100
+   },
+   {
+    "party": "LICL",
+    "nature": "Purchase of Assets, including tangible and intangible assets",
+    "amount_cr": 100
+   },
+   {
+    "party": "LICL",
+    "nature": "Sale / Transfer of Assets, including tangible and intangible assets",
+    "amount_cr": 100
+   },
+   {
+    "party": "LICL",
+    "nature": "Loans and Advances, including inter-corporate deposits",
+    "amount_cr": 500
+   },
+   {
+    "party": "LICL",
+    "nature": "Interest on Loans and Advances",
+    "amount_cr": 50
+   },
+   {
+    "party": "LICL",
+    "nature": "Providing / Giving of Guarantees, Securities or Indemnities",
+    "amount_cr": 500
+   },
+   {
+    "party": "LICL",
+    "nature": "Guarantee Commission / Fees",
+    "amount_cr": 10
+   },
+   {
+    "party": "Lloyds Engineering Works Limited (LEWL)",
+    "nature": "Proposed Related Party Transactions (RPTs) including purchase/sale of goods, availing/rendering of services, infrastructure and resource sharing, purchase/sale/transfer of assets, loans and advances, interest on loans, providing guarantees/securities/indemnities, guarantee commission/fees",
+    "amount_cr": null
+   },
+   {
+    "party": "Thriveni Transport and Logistics Private Limited (TTLPL)",
+    "nature": "Proposed RPTs for FY 2026-27 including purchase/sale of goods, availing/rendering of services, infrastructure and resource sharing, purchase/sale/transfer of assets, loans and advances, interest on loans, providing guarantees/securities/indemnities, guarantee commission/fees",
+    "amount_cr": 4840
+   },
+   {
+    "party": "Mahaprabhu Projects Private Limited (MPPL)",
+    "nature": "Purchase of Goods, including raw materials, finished goods, and consumables; Sale of Goods, including manufactured and traded products; Availing of Services, including technical, professional, administrative, and support services; Rendering of Services, including technical, professional, administrative, and support services; Infrastructure and Resource Sharing Arrangements, including cost allocation, recovery and reimbursement of shared expenses; Loans and Advances, including inter-corporate deposits; Interest on Loans and Advances; Providing / Giving of Guarantees, Securities or Indemnities; Guarantee Commission / Fees",
+    "amount_cr": 2910
+   },
+   {
+    "party": "Mandovi River Pellets Private Limited (MRPPL)",
+    "nature": "Purchase of Goods, including raw materials, finished goods, and consumables; Sale of Goods, including manufactured and traded products; Availing of Services, including technical, professional, administrative, and support services; Rendering of Services, including technical, professional, administrative, and support services; Infrastructure and Resource Sharing Arrangements, including cost allocation, recovery and reimbursement of shared expenses; Loans and Advances, including inter-corporate deposits; Interest on Loans and Advances; Providing / Giving of Guarantees, Securities or Indemnities; Guarantee Commission / Fees",
+    "amount_cr": 2160
+   },
+   {
+    "party": "Mandovi River Pellets Private Limited",
+    "nature": "Purchase of Goods, including raw materials, finished goods, and consumables",
+    "amount_cr": 1000
+   },
+   {
+    "party": "Mandovi River Pellets Private Limited",
+    "nature": "Sale of Goods, including manufactured and traded products",
+    "amount_cr": 800
+   },
+   {
+    "party": "Mandovi River Pellets Private Limited",
+    "nature": "Availing of Services, including technical, professional, administrative, and support services",
+    "amount_cr": 100
+   },
+   {
+    "party": "Mandovi River Pellets Private Limited",
+    "nature": "Rendering of Services, including technical, professional, administrative, and support services",
+    "amount_cr": 100
+   },
+   {
+    "party": "Mandovi River Pellets Private Limited",
+    "nature": "Infrastructure and Resource Sharing Arrangements, including cost allocation, recovery and reimbursement of shared expenses",
+    "amount_cr": 50
+   },
+   {
+    "party": "Mandovi River Pellets Private Limited",
+    "nature": "Loans and Advances, including inter-corporate deposits",
+    "amount_cr": 100
+   },
+   {
+    "party": "Mandovi River Pellets Private Limited",
+    "nature": "Interest on Loans and Advances",
+    "amount_cr": 10
+   },
+   {
+    "party": "Cloudcruze Aviation Leasing IFSC Services Private Limited",
+    "nature": "Availing of Services, including technical, professional, administrative, and support services",
+    "amount_cr": 500
+   },
+   {
+    "party": "Cloudcruze Aviation Leasing IFSC Services Private Limited",
+    "nature": "Infrastructure and Resource Sharing Arrangements, including cost allocation, recovery and reimbursement of shared expenses",
+    "amount_cr": 50
+   },
+   {
+    "party": "Cloudcruze Aviation Leasing IFSC Services Private Limited",
+    "nature": "Loans and Advances, including inter-corporate deposits",
+    "amount_cr": 500
+   },
+   {
+    "party": "Cloudcruze Aviation Leasing IFSC Services Private Limited",
+    "nature": "Interest on Loans and Advances",
+    "amount_cr": 50
+   },
+   {
+    "party": "Cloudcruze Aviation Leasing IFSC Services Private Limited",
+    "nature": "Providing / Giving of Guarantees, Securities or Indemnities",
+    "amount_cr": 1000
+   },
+   {
+    "party": "Cloudcruze Aviation Leasing IFSC Services Private Limited",
+    "nature": "Guarantee Commission / Fees",
+    "amount_cr": 20
+   },
+   {
+    "party": "Brahmani River Pellets Limited (BRPL)",
+    "nature": "Indirect associate (49.99% via TPPL); Director's son relationship",
+    "amount_cr": 2060
+   },
+   {
+    "party": "Sunflag Iron and Steel Company Limited",
+    "nature": "Holds 10.66% equity in LMEL; Arbitration-driven OPA for iron ore supply",
+    "amount_cr": 1100
+   },
+   {
+    "party": "Thriveni Transport and Logistics Private Limited (TTLPL)",
+    "nature": "Step-down subsidiary (0.18% direct, 99.82% via TEIL)",
+    "amount_cr": null
+   },
+   {
+    "party": "Thriveni Sainik Mining Private Limited",
+    "nature": "Related party of TEIL",
+    "amount_cr": null
+   },
+   {
+    "party": "Surya Mines SARL",
+    "nature": "Related party of LGRF",
+    "amount_cr": null
+   },
+   {
+    "party": "Thriveni Earthmovers and Infra Private Limited (TEIL)",
+    "nature": "subsidiary",
+    "amount_cr": 4640
+   },
+   {
+    "party": "Thriveni Sainik Mining Private Limited (TSMPL)",
+    "nature": "subsidiary's related party (joint venture of TEIL)",
+    "amount_cr": 2000
+   },
+   {
+    "party": "TTLPL",
+    "nature": "subsidiary of TEIL (99.8%)",
+    "amount_cr": null
+   },
+   {
+    "party": "Surya Mines SARL",
+    "nature": "Purchase of Goods, including raw materials, finished goods, and consumables",
+    "amount_cr": 2500
+   },
+   {
+    "party": "Surya Mines SARL",
+    "nature": "Sale of Goods, including manufactured and traded products",
+    "amount_cr": 500
+   },
+   {
+    "party": "Surya Mines SARL",
+    "nature": "Availing of Services, including technical, professional, administrative, and support services",
+    "amount_cr": 200
+   },
+   {
+    "party": "Surya Mines SARL",
+    "nature": "Rendering of Services, including technical, professional, administrative, and support services",
+    "amount_cr": 500
+   },
+   {
+    "party": "Surya Mines SARL",
+    "nature": "Infrastructure and Resource Sharing Arrangements, including cost allocation, recovery and reimbursement of shared expenses",
+    "amount_cr": 100
+   },
+   {
+    "party": "Surya Mines SARL",
+    "nature": "Loans and Advances, including inter-corporate deposits",
+    "amount_cr": 1500
+   },
+   {
+    "party": "Surya Mines SARL",
+    "nature": "Interest on Loans and Advances",
+    "amount_cr": 200
+   },
+   {
+    "party": "Surya Mines SARL",
+    "nature": "Providing / Giving of Guarantees, Securities or Indemnities",
+    "amount_cr": 500
+   },
+   {
+    "party": "Surya Mines SARL",
+    "nature": "Guarantee Commission / Fees",
+    "amount_cr": 5
    }
   ],
   "borrowings": [
@@ -2583,6 +4771,321 @@
     "lender_or_type": "Inter-corporate deposits (Unsecured)",
     "amount_cr": 421.52,
     "note": "Maturity: Within 1 year Rs 421.52 crore"
+   },
+   {
+    "lender_or_type": "Long Term Borrowings",
+    "amount_cr": 2096.0,
+    "note": "As at 31st March, 2026"
+   },
+   {
+    "lender_or_type": "Short Term Borrowings",
+    "amount_cr": 3323.39,
+    "note": "As at 31st March, 2026"
+   },
+   {
+    "lender_or_type": "Term Loan from Bank (USD)",
+    "amount_cr": 181.49,
+    "note": "Nexus Holdco FZCO - 50% shares of Nexus Holdco FZCO held by Lloyds Global Resources FZCO pledged"
+   },
+   {
+    "lender_or_type": "Term Loan from Bank (USD)",
+    "amount_cr": 363.75,
+    "note": "Nexus Holdco FZCO - Entire Shareholding of Lloyds Global Resources FZCO in Nexus Holdco FZCO pledged"
+   },
+   {
+    "lender_or_type": "Axis Bank and EXIM Bank",
+    "amount_cr": null,
+    "note": "Term loans secured by first ranking pari-passu charge over all movable and immovable Property, Plant, and Equipment (including land, buildings, and plant and machinery) situated at Pellet Plant No. 2, Konsari, Gadchiroli, and all movable and immovable Property, Plant, and Equipment (including plant and machinery, spares, and fixtures) at Pellet Plant No. 1, Konsari, Gadchiroli."
+   },
+   {
+    "lender_or_type": "Non-Convertible Debentures (NCDs)",
+    "amount_cr": null,
+    "note": "Secured by way of hypothecation of the entire movable Property, Plant, and Equipment (including plant and machinery, spares, and fixtures), both present and future, situated at Pellet Plant No. 1, Konsari, Gadchiroli."
+   },
+   {
+    "lender_or_type": "Secured Term Loan from Banks",
+    "amount_cr": 1224.78,
+    "note": "Non-current portion as at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Non-convertible Debentures (9.2%)",
+    "amount_cr": 604.14,
+    "note": "Non-current portion as at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Secured Vehicle Loan from Banks",
+    "amount_cr": 4.6,
+    "note": "Non-current portion as at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Unsecured Term Loan from Banks",
+    "amount_cr": 1717.18,
+    "note": "Non-current portion as at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Working Capital Loan from Banks (including Bank Overdraft)",
+    "amount_cr": 987.6,
+    "note": "Current portion as at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Inter-corporate Deposits - Related Party",
+    "amount_cr": 459.56,
+    "note": "Current portion as at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Inter-corporate Deposits - Others",
+    "amount_cr": 421.52,
+    "note": "Current portion as at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Current Maturities of Long-term Borrowings (Secured)",
+    "amount_cr": 117.07,
+    "note": "As at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Current Maturities of Long-term Borrowings (Unsecured)",
+    "amount_cr": 1337.63,
+    "note": "As at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Term Loan from Banks (Secured)",
+    "amount_cr": 1239.96,
+    "note": "Maturity: Within 1 year 145.72, 1-5 Years 1094.24"
+   },
+   {
+    "lender_or_type": "Non-convertible debentures (Secured)",
+    "amount_cr": 600.0,
+    "note": "Maturity: 1-5 Years 600.00"
+   },
+   {
+    "lender_or_type": "Vehicle Loan from banks (Secured)",
+    "amount_cr": 4.6,
+    "note": "Maturity: Within 1 year 3.32, 1-5 Years 1.28"
+   },
+   {
+    "lender_or_type": "Bank Overdrafts (Secured)",
+    "amount_cr": 987.6,
+    "note": "Maturity: Within 1 year 987.60"
+   },
+   {
+    "lender_or_type": "Term Loan from Banks (Unsecured)",
+    "amount_cr": 1722.14,
+    "note": "Maturity: Within 1 year 1360.77, 1-5 Years 361.37"
+   },
+   {
+    "lender_or_type": "Related Party (Unsecured)",
+    "amount_cr": 459.56,
+    "note": "Maturity: Within 1 year 459.56"
+   },
+   {
+    "lender_or_type": "Inter-corporate deposits (Unsecured)",
+    "amount_cr": 421.52,
+    "note": "Maturity: Within 1 year 421.52"
+   },
+   {
+    "lender_or_type": "Lease Liabilities",
+    "amount_cr": 127.08,
+    "note": "Maturity: Within 1 year 15.81, 1-5 Years 40.79, Above 5 Years 70.47"
+   },
+   {
+    "lender_or_type": "Non-current borrowings",
+    "amount_cr": 13849.25,
+    "note": "As at 31st March, 2026"
+   },
+   {
+    "lender_or_type": "Current borrowings",
+    "amount_cr": 6531.18,
+    "note": "As at 31st March, 2026"
+   },
+   {
+    "lender_or_type": "Redeemable, Non-Convertible Debentures - Privately Placed",
+    "amount_cr": 669.14,
+    "note": "Secured; includes 10.50% NCDs (\u20b965 cr) and 9.2% NCDs (\u20b9604.14 cr)"
+   },
+   {
+    "lender_or_type": "Optionally Convertible Debentures - Privately Placed",
+    "amount_cr": 23.2,
+    "note": "Secured; issued to TEMPL, SMASL, Sainik Mining and Allied Service"
+   },
+   {
+    "lender_or_type": "Term Loans from Banks (Secured)",
+    "amount_cr": 3166.28,
+    "note": "Includes loans for transmission line, pellet plants, mining equipment, and vehicles; interest rates 8.40%-11.30%"
+   },
+   {
+    "lender_or_type": "Term Loans from Others (Secured)",
+    "amount_cr": 886.53,
+    "note": "Includes equipment financing from NBFCs; interest rates 8.10%-10.54%"
+   },
+   {
+    "lender_or_type": "Vehicle Loans from Banks (Secured)",
+    "amount_cr": 4.6,
+    "note": "Hypothecation of vehicles"
+   },
+   {
+    "lender_or_type": "Redeemable Preference Shares - Privately Placed (Unsecured)",
+    "amount_cr": 2157.22,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Term Loans from Banks (Unsecured)",
+    "amount_cr": 1852.41,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Term Loans from Others (Unsecured)",
+    "amount_cr": 8928.18,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Compulsory Convertible Preference Shares - Privately Placed (FVTPL)",
+    "amount_cr": 664.3,
+    "note": ""
+   },
+   {
+    "lender_or_type": "9% Unsecured Unrated Unlisted Optionally Convertible Debentures",
+    "amount_cr": 0.29,
+    "note": "Issued to TEMPL"
+   },
+   {
+    "lender_or_type": "9% Unsecured Unrated Unlisted Optionally Convertible Debentures",
+    "amount_cr": 7.66,
+    "note": "Issued to SMASL"
+   },
+   {
+    "lender_or_type": "Optionally Convertible Debentures issued to TEMPL",
+    "amount_cr": 15.24,
+    "note": "\u20b917 cr issued to TEMPL; 1.62 cr OCDs of \u20b910 each aggregating \u20b916.20 cr; 8 lakh OCDs of \u20b910 each aggregating \u20b90.80 cr"
+   },
+   {
+    "lender_or_type": "Term loan from Bank-Secured",
+    "amount_cr": 3166.28,
+    "note": "Various secured term loans with interest rates ranging from 6.45% to 9.90% p.a., repayable in monthly/quarterly instalments, secured by hypothecation of movable fixed assets, equipment, vehicles, aircraft, and corporate guarantee of LMEL"
+   },
+   {
+    "lender_or_type": "Term loan from Others-Secured",
+    "amount_cr": 886.53,
+    "note": "Secured loans from others including REC, equipment finance, vehicle loans with interest rates ranging from 9% to 13% p.a., repayable in monthly instalments, secured by hypothecation of specific equipment, vehicles, and corporate guarantee of LMEL"
+   },
+   {
+    "lender_or_type": "Vehicle loan from Bank-Secured",
+    "amount_cr": 4.6,
+    "note": "Vehicle loans secured against financed vehicles at interest rates of 8.00% and 9.35% p.a., repayable in 51 and 83 monthly instalments"
+   },
+   {
+    "lender_or_type": "Term loan from Bank-Unsecured",
+    "amount_cr": 1852.41,
+    "note": "Unsecured term loans from banks with interest rates ranging from 8.00% to 9.10% p.a., repayable in monthly instalments"
+   },
+   {
+    "lender_or_type": "Term loan from Others-Unsecured",
+    "amount_cr": 8928.18,
+    "note": "Unsecured loans from others including KPMG Trust at 12.68% p.a. (SOFR+9%), and other loans at SOFR+5% and SOFR+9% with quarterly repayment starting Q1 2029, maturity 31 Dec 2033"
+   },
+   {
+    "lender_or_type": "Compulsory Convertible Preference shares (CCPS) - Privately placed",
+    "amount_cr": 664.3,
+    "note": "60,000 CCPS of face value \u20b91,00,000 each, 0.01% dividend, mandatorily convertible into equity shares, classified as financial liability"
+   },
+   {
+    "lender_or_type": "Redeemable Preference Shares (RPS)",
+    "amount_cr": 2157.22,
+    "note": "9.5% non-cumulative dividend, 6 years tenure, redeemable at par, early redemption option, non-convertible, non-participating, transferable"
+   },
+   {
+    "lender_or_type": "Short-term Secured Loan from Banks (Working Capital)",
+    "amount_cr": 1476.66,
+    "note": "Working capital demand loans secured by pari-passu charge on current assets, fixed deposits, and movable fixed assets, interest rates ranging from 6.25% to 10.25% p.a."
+   },
+   {
+    "lender_or_type": "Short-term Unsecured Loan - Current maturities of long-term debt",
+    "amount_cr": 3579.87,
+    "note": "Current maturities of long-term unsecured debt"
+   },
+   {
+    "lender_or_type": "Inter-corporate deposit from Related Parties",
+    "amount_cr": 1.22,
+    "note": "Repayable on demand"
+   },
+   {
+    "lender_or_type": "Inter-corporate deposit from Others",
+    "amount_cr": 550.7,
+    "note": "Repayable on demand"
+   },
+   {
+    "lender_or_type": "Overall borrowing limit approved",
+    "amount_cr": 30000,
+    "note": "Aggregate of paid up capital, free reserves and securities premium or Rs 30,000 Crore, whichever is higher"
+   },
+   {
+    "lender_or_type": "Banks, financial institutions, bodies corporate, companies, firms or any one or more persons",
+    "amount_cr": 15000,
+    "note": "Borrowing limit under Section 180(1)(c) up to aggregate of paid-up capital, free reserves and securities premium of the Company or Rs 15,000 Crore, whichever is higher"
+   },
+   {
+    "lender_or_type": "Banks, financial institutions, bodies corporate, companies, firms or any one or more persons",
+    "amount_cr": 30000,
+    "note": "Limit for creation of security under Section 180(1)(a) up to aggregate of paid-up capital, free reserves and securities premium of the Company or Rs 30,000 Crore, whichever is higher"
+   },
+   {
+    "lender_or_type": "Inter-corporate deposits/Loans to/from related parties",
+    "amount_cr": null,
+    "note": "Interest rate range 8.50% to 16.00% per annum; repayable on demand; unsecured"
+   },
+   {
+    "lender_or_type": "Internal Accruals",
+    "amount_cr": null,
+    "note": "Source of funds for proposed transactions with LICL"
+   },
+   {
+    "lender_or_type": "Loans and Advances to LICL",
+    "amount_cr": 500,
+    "note": "Inter-corporate deposits, repayable on demand, unsecured, interest rate 8.50% to 16.00% per annum"
+   },
+   {
+    "lender_or_type": "Loans and Advances to LEWL",
+    "amount_cr": 500,
+    "note": "Inter-corporate deposits, repayable on demand, unsecured, interest rate 8.50% to 16.00% per annum"
+   },
+   {
+    "lender_or_type": "Bankers/other lenders (LEWL)",
+    "amount_cr": null,
+    "note": "Interest rate of borrowing is in the range of 6.50 to 12.00% per annum as on 31st March, 2026"
+   },
+   {
+    "lender_or_type": "Bankers/other lenders (TTLPL)",
+    "amount_cr": null,
+    "note": "Interest rate of borrowing is in the range of 6.50 to 12.00% per annum as on 31st March, 2026"
+   },
+   {
+    "lender_or_type": "Bankers/ other lenders",
+    "amount_cr": null,
+    "note": "Interest rate of borrowing is in the range of 6.50 to 12.00% per annum as on 31st December, 2025."
+   },
+   {
+    "lender_or_type": "Bankers/other lenders",
+    "amount_cr": null,
+    "note": "Interest rate of borrowing is in the range of 6.50 to 12.00% per annum as on 31st December, 2025 (for MRPPL) and 31st March, 2026 (for Cloudcruze)"
+   },
+   {
+    "lender_or_type": "Cloudcruze (related party)",
+    "amount_cr": null,
+    "note": "Unsecured, interest rate 8.50%-16.00% p.a., repayable on demand, no material covenants, for general business/operational requirements"
+   },
+   {
+    "lender_or_type": "Internal Accruals (source of funds for loans/advances to related parties)",
+    "amount_cr": null,
+    "note": "No financial indebtedness incurred at present for extending loans, inter-corporate deposits, or investments to related parties"
+   },
+   {
+    "lender_or_type": "Bankers/other lenders (borrowing rate for TEIL)",
+    "amount_cr": null,
+    "note": "Interest rate of borrowing in range of 6.50% to 12.00% per annum as on 31st March 2026"
+   },
+   {
+    "lender_or_type": "Related party loans from LGRF to Surya Mines SARL",
+    "amount_cr": 1500,
+    "note": "Interest rate 8.50% to 16.00% per annum; repayable on demand; unsecured; for general business and operational requirements"
    }
   ],
   "litigation": [
@@ -2592,7 +5095,34 @@
    "Fines/penalties levied by BSE Limited, National Stock Exchange of India Limited, and Metropolitan Stock Exchange of India Limited for non-compliance of Regulation 17(1)(A) of SEBI (LODR) Regulations, 2015 for quarters ended September 2023 and December 2023",
    "Fine/penalty levied by BSE Limited for non-compliance of Regulation 43A of SEBI (LODR) Regulations, 2015",
    "No pending litigations with material impact disclosed; Note 40 of Standalone Financial Statements discloses impact of pending litigations on financial position",
-   "Excise Duty disputes pending at Add. Commissioner Nagpur (Rs 0.57 crore and Rs 1.32 crore) and CESTAT (Rs 5.84 crore and Rs 8.43 crore) under The Central Excise Act, 1944"
+   "Excise Duty disputes pending at Add. Commissioner Nagpur (Rs 0.57 crore and Rs 1.32 crore) and CESTAT (Rs 5.84 crore and Rs 8.43 crore) under The Central Excise Act, 1944",
+   "Impact of pending litigations disclosed in Note 40 of Standalone Financial Statements",
+   "Excise Duty disputes pending at Add. Commissioner Nagpur (Rs 0.57 crore and Rs 1.32 crore)",
+   "Excise Duty disputes pending at CESTAT (Rs 5.84 crore and Rs 8.43 crore)",
+   "Pending litigations on the consolidated financial position of the Holding Company, its Subsidiaries and its Associates\u2013 Refer Note 51 to the Consolidated Financial Statements.",
+   "Settlement agreements executed with creditors representing more than 90% of Chemaf Group's aggregate outstanding debt",
+   "Discussions with remaining creditors representing less than 10% of outstanding debt at advanced stage",
+   "Validation and reconciliation exercise in respect of residual balances of Chemaf Group debt",
+   "Thriveni Sainik Mining Private Limited (TSMPL) - Dispute with NTPC Ltd. regarding unilateral commencement of operations stage, Fixed Infrastructure Facilities (FIF) development, and HPC wages reimbursement. Arbitral Tribunal award dated 23 August 2023. Petition filed before Hon'ble Delhi High Court, matter pending. Next hearing scheduled on 12 May 2026.",
+   "TSMPL - Claim for HPC wages receivable from NTPC as on 31 March 2026 is \u20b9 29228.20 Lakhs (\u20b9 23079.71 Lakhs as at 31 March 2025), shown as disputed trade receivables. Next hearing scheduled on 21 April 2026.",
+   "TSMPL - Arbitral Tribunal claim of \u20b9 878.24 Crores for financial losses and extra costs due to non-adherence to contractual obligations by NTPC. Award dated 18 April 2024 granted \u20b9 87.29 Crores with interest @ 10% per annum. NTPC challenged award before Hon'ble High Court of Delhi. Ad-interim stay granted on 8 August 2024, NTPC directed to deposit \u20b9 87.29 Crores plus interest \u20b9 27.65 Crores. Next hearing scheduled on 05 May 2026.",
+   "TSMPL - Conciliation Committee of Independent Experts (CCIE) process initiated, settlement proposed via mail dated 15 April 2024. NTPC did not agree, conciliation terminated on 14 June 2024. Comprehensive civil suit filed before Hon'ble Delhi High Court seeking reimbursement of differential HPC wages.",
+   "TSMPL - HSD procurement differential rate issue due to abolition of C Form facility under GST regime. Matter taken up with CCIE.",
+   "TSMPL - Appeal before Appellate Authority under CGST Act, 2017 against order under Section 73(9) for FY 2019-20. Partial relief of \u20b9 45.05 lakhs granted, liability of \u20b9 150.08 lakhs with penalty \u20b9 15.01 lakhs confirmed. Liability discharged on 15.11.2025. Matter disposed of.",
+   "TSMPL - Appeal before Appellate Authority under CGST Act, 2017 against order under Section 74(9) for FY 2018-19 to FY 2020-21 involving tax demand of \u20b9 308.01 lakhs with equivalent penalty. Vide order dated 30.03.2026, entire tax demand deleted. Matter disposed of.",
+   "TSMPL - Appeal before Commissioner of Income-tax (Appeals) against order dated 31.10.2022 under Section 201 for A.Y. 2019-20 for alleged non-deduction of tax at source on foreign remittance. Appeal pending adjudication.",
+   "TSMPL - Appeal before ITAT against order dated 14.11.2024 by CIT(A) for A.Y. 2020-21 upholding disallowance of \u20b9 122.10 lakhs for delayed deposit of employees' PF contribution. ITAT order dated 21.11.2025 set aside to AO for verification. Matter pending.",
+   "TSMPL - DGGI search and inspection proceedings under Section 67 of CGST Act, 2017 at Pakri Barwadih site on 6th December 2024. Company actively responding to show-cause notices, summons, and queries.",
+   "TSMPL - Appeal before CIT(A) against order dated 30.12.2022 under Section 143(3) for A.Y. 2021-22 with addition of \u20b9 758.89 lakhs for alleged bogus purchases. CIT(A) order dated 05.02.2026 directed AO to delete addition. Revised order awaited.",
+   "TSMPL - Appeal before CIT(A) against order dated 27.03.2025 under Section 143(3) for A.Y. 2023-24 with additions aggregating \u20b9 1,027.98 lakhs for disallowance of certain expenditures. CIT(A) order dated 05.02.2026 allowed appeal and deleted entire additions. Matter concluded in favour of Company.",
+   "Thriveni International Limited subsidiary PT Thriveni - Reclamation guarantees of Rp 8,349,419,014 (as of 31 December 2025) and Rp 6,988,542,145 (as of 31 December 2024) valid until end of 2029. Ministerial Regulation No. 28/2009 requires reclamation guarantees for Mining Business Licenses.",
+   "PT Thriveni - Ministerial Decree No. 909.K/30/DJB/2012 regarding Domestic Market Obligation (DMO) percentage for 2012 revised to 24.72%. Ministerial Decree No. 1991.K/30/MEM/2011 revised minimum DMO percentage for 2012.",
+   "The Group is of the opinion that the above demands are not sustainable and expects to succeed in its appeals / defence.",
+   "It is not practicable for the Group to estimate the timings of the cashflows, if any, in respect of the above pending resolution of the respective proceedings.",
+   "The Group does not expect any reimbursement in respect of the above contingent liabilities.",
+   "Arbitration Award dated 22nd April 2022 and Additional/Supplementary Arbitration Award dated 28th April 2022 related to Ore Purchase Agreement with Sunflag Iron and Steel Co Limited",
+   "Arbitration Award dated 22nd April, 2022 and Additional/Supplementary Arbitration Award dated 28th April, 2022 with Sunflag Iron and Steel Company Limited leading to Ore Purchase Agreement dated 02nd May, 2022 and amendment agreement dated 18th August, 2025",
+   "Arbitration between Sunflag Iron & Steel Company Limited and Lloyds Metals and Energy Limited - Sole Arbitrator Mr. Justice A.R. Joshi (Retd.) awarded on 22nd April, 2022 leading to Ore Purchase Agreement"
   ],
   "contingent_liabilities": [
    {
@@ -2614,6 +5144,90 @@
    {
     "nature": "Excise Duty under The Central Excise Act, 1944",
     "amount_cr": 8.43
+   },
+   {
+    "nature": "Financial guarantees to related parties",
+    "amount_cr": 6757.8
+   },
+   {
+    "nature": "Letter of Credit/Guarantees issued by Banks",
+    "amount_cr": 118.63
+   },
+   {
+    "nature": "Disputed claims of Excise",
+    "amount_cr": 16.16
+   },
+   {
+    "nature": "Demand notice by Income tax",
+    "amount_cr": 0.0
+   },
+   {
+    "nature": "Claims against the Company not acknowledged as Debts",
+    "amount_cr": 1.83
+   },
+   {
+    "nature": "Guarantees issued to Related companies",
+    "amount_cr": 6758.0
+   },
+   {
+    "nature": "Chemaf Group legacy debt (non-recourse to LMEL)",
+    "amount_cr": null
+   },
+   {
+    "nature": "Letter of Credit/Guarantees issued by Banks",
+    "amount_cr": 211.74
+   },
+   {
+    "nature": "Other money for which the group is contingently liable-Indirect tax",
+    "amount_cr": 260.61
+   },
+   {
+    "nature": "Other money for which the group is contingently liable-Income tax",
+    "amount_cr": 0.0
+   },
+   {
+    "nature": "Claims against the Group not acknowledged as Debts",
+    "amount_cr": 3.66
+   },
+   {
+    "nature": "Guarantees issued to related parties",
+    "amount_cr": 6757.8
+   },
+   {
+    "nature": "Mine closure deposit guarantees",
+    "amount_cr": 52.87
+   },
+   {
+    "nature": "Mine closure deposit guarantees (previous year)",
+    "amount_cr": 48.79
+   },
+   {
+    "nature": "Corporate guarantee provided to TEIL",
+    "amount_cr": 3475.28
+   },
+   {
+    "nature": "Corporate guarantee issued by the Company for borrowings of LEWL",
+    "amount_cr": null
+   },
+   {
+    "nature": "Corporate guarantee issued by the Company for borrowings of TTLPL",
+    "amount_cr": null
+   },
+   {
+    "nature": "Guarantee, surety, indemnity or comfort letter provided for MPPL",
+    "amount_cr": 1745
+   },
+   {
+    "nature": "Guarantee issued to Cloudcruze Aviation Leasing IFSC Services Private Limited",
+    "amount_cr": 220.81
+   },
+   {
+    "nature": "Guarantee/performance guarantee/surety/indemnity/comfort letter for Cloudcruze",
+    "amount_cr": 220.81
+   },
+   {
+    "nature": "Guarantees/securities/indemnities proposed to be provided by TEIL for TTLPL and TSMPL",
+    "amount_cr": null
    }
   ]
  }

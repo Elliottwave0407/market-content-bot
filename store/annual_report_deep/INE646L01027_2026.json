@@ -5,8 +5,8 @@
  "src": "https://nsearchives.nseindia.com/annual_reports/AR_30032_INDIGO_2025_2026_A_16514151_28072026132713.pdf",
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 1033180,
- "chunks": 25,
- "chunks_ok": 25,
+ "chunks": 36,
+ "chunks_ok": 36,
  "reread": 0,
  "facts": {
   "business": {
@@ -131,6 +131,16 @@
      "name": "In-flight sales (traded goods)",
      "share_of_revenue_pct": null,
      "note": "Revenue of Rs. 13,226 million for year ended 31 March 2026"
+    },
+    {
+     "name": "Passenger Revenue",
+     "share_of_revenue_pct": null,
+     "note": "Recognised on flown basis i.e. when the service is rendered; fees charged for cancellation of flight tickets recognised as revenue on rendering of the said service."
+    },
+    {
+     "name": "Other income",
+     "share_of_revenue_pct": null,
+     "note": "Revenue of Rs 45,515 million for year ended 31 March 2026 and Rs 32,953 million for year ended 31 March 2025"
     }
    ],
    "customers": [
@@ -167,7 +177,11 @@
     "Primarily located in India and certain parts of Middle East and South Asia",
     "Sales agents",
     "Online channels",
-    "Government departments"
+    "Government departments",
+    "Agents / customers",
+    "Domestic customers (fragmented)",
+    "Agents",
+    "No single external customer amounts to 10% or more of the Group's revenue"
    ],
    "geographies": [
     {
@@ -274,7 +288,12 @@
     "Sustainable Aviation Fuel",
     "Aircraft fuel",
     "Aircraft on lease",
-    "Engine maintenance services"
+    "Engine maintenance services",
+    "Stores and spares",
+    "Loose tools",
+    "In-flight inventory (merchandise, food and beverages)",
+    "Aircraft and engines (leased)",
+    "In-flight retail goods"
    ],
    "value_chain_position": "manufacturer",
    "end_markets": [
@@ -300,7 +319,11 @@
     "Cargo logistics",
     "Air transportation",
     "Travel loyalty programs",
-    "Air cargo transportation"
+    "Air cargo transportation",
+    "Passenger services",
+    "Cargo services",
+    "Loyalty programs",
+    "Cargo"
    ],
    "brands_or_certifications": [
     "IndiGo",
@@ -349,7 +372,8 @@
     "GDPR compliance",
     "IATA member",
     "Supplier Code of Conduct",
-    "6E Rewards (migrated to IndiGo BluChip)"
+    "6E Rewards (migrated to IndiGo BluChip)",
+    "IndiGo (implied from context)"
    ],
    "competitors_named": [
     "International Aero Engines, LLC (IAE)",
@@ -443,6 +467,14 @@
    },
    {
     "statement": "IndiGo has implemented various measures for reducing greenhouse gas emissions including adoption of next generation aircraft, optimization of flying SOPs, and on-ground initiatives.",
+    "period": "Ongoing"
+   },
+   {
+    "statement": "These amended standards and interpretations are not expected to have a significant impact on the Group's financial statements.",
+    "period": "Annual reporting periods beginning on or after 1 April 2026"
+   },
+   {
+    "statement": "The Group continues to monitor the developments and clarifications from the Government pertaining to other aspects of the New Labour Codes and would provide appropriate accounting effect on the basis of such developments, if required.",
     "period": "Ongoing"
    }
   ],
@@ -561,6 +593,21 @@
     "item": "Estimated amount of contracts remaining to be executed on capital account and other commitments, net of advances",
     "amount_cr": 74460.59,
     "timeline": "As at 31 March 2026"
+   },
+   {
+    "item": "Capital commitments for aircraft and other assets",
+    "amount_cr": 74456.06,
+    "timeline": "As at 31 March 2026, estimated amount of contracts remaining to be executed on capital account"
+   },
+   {
+    "item": "Future cash outflows for leases not yet commenced",
+    "amount_cr": 16165.8,
+    "timeline": "Not specified"
+   },
+   {
+    "item": "Estimated amount of contracts remaining to be executed on capital account and other commitments",
+    "amount_cr": 74460.59,
+    "timeline": "As at 31 March 2026"
    }
   ],
   "orders_or_contracts": [
@@ -623,6 +670,18 @@
    {
     "statement": "Future cash outflows for leases not yet commenced amounts to Rs. 161,658 (previous year Rs. 61,251).",
     "value_cr": 1616.58
+   },
+   {
+    "statement": "Future cash outflows for leases not yet commenced amounts to Rs. 161,658 (previous year Rs. 61,251)",
+    "value_cr": 16165.8
+   },
+   {
+    "statement": "Customized compensation plan from International Aero Engines, LLC (IAE) to mitigate impact of Aircraft on Ground due to unavailability of engines",
+    "value_cr": null
+   },
+   {
+    "statement": "Amendment to existing agreement with International Aero Engines, LLC (IAE), an affiliate of Pratt & Whitney, for customized compensation plan to mitigate impact of Aircraft on Ground due to unavailability of engines",
+    "value_cr": null
    }
   ],
   "risks": [
@@ -726,7 +785,40 @@
    "Taxation disputes and legal claims not acknowledged as debt",
    "Competition Commission of India investigation into domestic operations",
    "Regulatory compliance risks including DGCA directives and potential penalties",
-   "Impact of New Labour Codes on employee benefit obligations"
+   "Impact of New Labour Codes on employee benefit obligations",
+   "Market Risk - Foreign currency",
+   "Market Risk - Interest rate",
+   "Uncertainty around stabilisation of macro-economic environment impacting international travel, fuel costs, foreign exchange fluctuation",
+   "Regulatory changes including New Labour Codes",
+   "Liquidity risk from lease liabilities and borrowings",
+   "Market risk including interest rate risk on floating rate lease liabilities and bank deposits",
+   "Currency risk primarily from USD exposure on lease liabilities and other financial instruments",
+   "Regulatory risk from tax disputes (Income tax, Service Tax, VAT, IGST, Customs)",
+   "Legal risk from Competition Commission of India proceedings",
+   "Operational risk from flight cancellations and delays (December 2025)",
+   "Regulatory compliance risk from DGCA directives and CCI investigation",
+   "Aircraft on Ground due to unavailability of engines",
+   "Revenue recognition involves complex IT systems, high volume of transactions, exchange of information with industry systems and partner airlines, and judgement in determining unexercised rights of passengers, giving rise to inherent risk that revenue could be recorded in incorrect period or at incorrect amount.",
+   "Lease accounting involves significant judgement in assumptions and estimates to determine Right of Use (ROU) asset and lease liability, including assessment of lease term, incremental borrowing rate, treatment of non-refundable incentives, componentisation of ROU asset, and tax treatment of incentives.",
+   "Aircraft maintenance provisions involve inherent management judgement due to complex and subjective variable factors including likely utilisation of aircraft, expected cost of heavy maintenance checks, condition of aircraft engine, and contractual return conditions.",
+   "Redelivery obligations for leased aircraft at end of lease term under stipulated contractual return conditions",
+   "Uncertain tax treatments subject to interpretation of tax regulations",
+   "Probability of deferred tax asset realisation dependent on future taxable profits",
+   "Technological obsolescence and actual usage of assets affecting useful lives",
+   "Variable lease payments dependent on index or rate changes",
+   "Floating interest rate changes affecting lease liabilities remeasurement",
+   "Breach of loan covenants may require reclassification of long-term liabilities as current if not waived by reporting date",
+   "Foreign currency exposure on bank deposits and cash equivalents held in foreign jurisdictions",
+   "IGST paid under protest on re-import of repaired aircraft, engines, and parts (Rs. 22,028 million as at 31 March 2026)",
+   "Security deposits and bank balances under lien for non-fund based credit lines (Rs. 130,715 million as at 31 March 2026)",
+   "Foreign exchange loss (Rs. 89,757 million in FY2026)",
+   "Unrecognised deferred tax assets on carry forward losses (Rs. 130,236 million as of 31 March 2026)",
+   "Liquidity risk from financial liabilities including lease liabilities of Rs. 759,429 million",
+   "Market risk - Foreign currency risk with significant USD exposure (net liability position of Rs. 842,961 million)",
+   "Market risk - Interest rate risk from variable rate lease liabilities of Rs. 224,821 million",
+   "Regulatory risk from taxation disputes (Income tax exposure Rs. 24,185 million, IGST on re-imports Rs. 22,028 million)",
+   "Legal risk from Competition Commission of India investigation",
+   "Regulatory risk from New Labour Codes implementation (Rs. 12,705 million exceptional item)"
   ],
   "borrowings": [
    {
@@ -852,6 +944,71 @@
     "lender_or_type": "Lease liabilities",
     "amount_cr": 7594.29,
     "note": "As at 31 March 2026 (Refer Note 18.b)"
+   },
+   {
+    "lender_or_type": "Banks - Working capital loans (Indian rupee loan)",
+    "amount_cr": 1800,
+    "note": "Secured, repayable in 2-7 days, interest rate 7.90% p.a., secured by first pari passu charge on current assets (excluding cash, bank balances, investments) and credit/debit card receivables along with deposits under lien"
+   },
+   {
+    "lender_or_type": "Banks - Bank Overdraft",
+    "amount_cr": 6.3,
+    "note": "Secured, revolving, interest rate 6.35%-6.85% p.a., secured with bank deposits under lien"
+   },
+   {
+    "lender_or_type": "Lease liabilities",
+    "amount_cr": 83440,
+    "note": "Non-current Rs. 711,649 million, Current Rs. 122,751 million as at 31 March 2026. Includes lease liabilities with related parties Rs. 326,101 million. Certain lease liabilities secured against respective aircraft."
+   },
+   {
+    "lender_or_type": "Working capital loan (revolving fund based credit facilities)",
+    "amount_cr": 180.63,
+    "note": "Drawn amount as at 31 March 2026; sanctioned limit Rs. 441.26 crore, undrawn Rs. 260.63 crore"
+   },
+   {
+    "lender_or_type": "Lease liabilities",
+    "amount_cr": 8344.0,
+    "note": "Carrying amount as at 31 March 2026; includes variable rate lease liabilities of Rs. 2,894.89 crore"
+   },
+   {
+    "lender_or_type": "Non fund based credit facilities",
+    "amount_cr": 898.21,
+    "note": "Undrawn amount as at 31 March 2026"
+   },
+   {
+    "lender_or_type": "secured loans",
+    "amount_cr": 180.63,
+    "note": "Closing balance of secured loans as at 31 March 2026"
+   },
+   {
+    "lender_or_type": "lease liabilities",
+    "amount_cr": 7594.29,
+    "note": "Closing balance of lease liabilities as at 31 March 2026"
+   },
+   {
+    "lender_or_type": "Long-term foreign currency monetary loans used for acquisition of depreciable capital assets",
+    "amount_cr": null,
+    "note": "Foreign currency loss on re-statement amounted to Rs. 99 million in 2026 (Rs. 129 million in 2025); lease modifications amounted to Rs. 8,740 million in 2026 (Rs. 15,485 million in 2025)"
+   },
+   {
+    "lender_or_type": "Banks - Working capital loans (Indian rupee loan)",
+    "amount_cr": 1800,
+    "note": "Secured, repayable in 2-7 days, interest rate 7.90% p.a., secured by first pari passu charge on current assets and credit/debit card receivables"
+   },
+   {
+    "lender_or_type": "Banks - Bank Overdraft",
+    "amount_cr": 6.3,
+    "note": "Secured with bank deposits under lien, interest rate 6.35%-6.85% p.a."
+   },
+   {
+    "lender_or_type": "Working capital loan (revolving fund based credit facilities)",
+    "amount_cr": 180.63,
+    "note": "Drawn amount out of sanctioned Rs. 44,126 million; undrawn Rs. 26,063 million"
+   },
+   {
+    "lender_or_type": "Lease liabilities",
+    "amount_cr": 7594.29,
+    "note": "Includes variable rate lease liabilities of Rs. 224,821 million where Company has purchase option"
    }
   ],
   "auditor": {
@@ -897,7 +1054,10 @@
     "Aircraft Maintenance Obligations (refer note 19 to the standalone financial statements)",
     "Recognition of Passenger Revenue",
     "Lease accounting, incentives, and corresponding tax implications",
-    "Aircraft Maintenance Obligations"
+    "Aircraft Maintenance Obligations",
+    "Recognition of Passenger Revenue (refer note 23 to the consolidated financial statements)",
+    "Lease accounting, incentives, and corresponding tax implications (refer note 4 and 18.b to the consolidated financial statements)",
+    "Aircraft Maintenance Obligations (refer note 19 to the consolidated financial statements)"
    ]
   },
   "governance": {
@@ -928,7 +1088,14 @@
     "Mr. Michael Gordon Whitaker appointed as Independent Non-Executive Director (with effect from 14 July 2025)",
     "Mr. Amitabh Kant appointed as Independent Non-Executive Director (with effect from 15 September 2025)",
     "Dr. Venkataramani Sumantran ceased as Independent Director and Chairman of the Board (upto 27 May 2025)",
-    "Mr. Vikram Singh Mehta appointed as Chairman of the Board (with effect from 28 May 2025) and Independent Non-Executive Director"
+    "Mr. Vikram Singh Mehta appointed as Chairman of the Board (with effect from 28 May 2025) and Independent Non-Executive Director",
+    "Mr. Vikram Singh Mehta - Chairman of the Board (with effect from 28 May 2025) and Independent Non-Executive Director",
+    "Mr. Michael Gordon Whitaker Independent Non-Executive Director (with effect from 14 July 2025)",
+    "Mr. Amitabh Kant Independent Non-Executive Director (with effect from 15 September 2025)",
+    "Mr. Petrus Johannes Theodorus Elbers - Chief Executive Officer (upto 10 March 2026)",
+    "Dr. Venkataramani Sumantran - Independent Director and Chairman of the Board (upto 27 May 2025)",
+    "Mr. Michael Gordon Whitaker - Independent Non-Executive Director (with effect from 14 July 2025)",
+    "Mr. Amitabh Kant - Independent Non-Executive Director (with effect from 15 September 2025)"
    ],
    "auditor_change": "M/s S.R. Batliboi & Co. LLP re-appointed at 21st AGM for second term of five years until 26th AGM",
    "top_shareholders": [
@@ -1247,7 +1414,27 @@
    "Competition Appellate Tribunal/NCLAT proceedings on CCI penalty for cartelization in cargo fuel surcharge",
    "Various tax litigations for AY 2022-23, 2023-24, 2024-25 on taxability of lease rentals earned by non-resident lessors",
    "Writ petitions before Hon'ble Delhi High Court challenging reassessment notices for AY 2012-13 to 2018-19",
-   "Legal proceedings on Payment of Bonus (Amendment) Act, 2015 retrospective application (partial stay by Karnataka and Kerala High Courts)"
+   "Legal proceedings on Payment of Bonus (Amendment) Act, 2015 retrospective application (partial stay by Karnataka and Kerala High Courts)",
+   "DGCA imposed penalty of Rs. 222 million in connection with operational disruptions during December 2025",
+   "Income tax disputes up to AY 2022-23 with tax exposure of Rs. 24,185 million",
+   "Service Tax, VAT, Octroi, IGST disputes totaling Rs. 22,188 million",
+   "Competition Commission of India penalty case (Rs. 95 million penalty, stayed by NCLAT)",
+   "Payment of Bonus Amendment Act retrospective application (Rs. 19 million)",
+   "DGCA directed bank guarantees for systematic reforms (Rs. 500 million)",
+   "CCI investigation into domestic operations following December 2025 flight cancellations",
+   "Various other legal proceedings in normal course of business",
+   "The consolidated financial statements disclose the impact of pending litigations on its consolidated financial position of the Group, in its consolidated financial statements \u2013 Refer Note 33 to the consolidated financial statements.",
+   "IGST dispute on re-import of repaired aircraft, engines and parts (Rs. 22,028 million paid under protest)",
+   "Various tax authority disputes (Rs. 392 million paid under protest)",
+   "Income tax appeals pending before Hon'ble High Court of Delhi for AY 2012-13 to 2015-16",
+   "Customs/IGST appeals pending before Hon'ble Supreme Court and CESTAT",
+   "Writ petition before Hon'ble High Court of Delhi challenging IGST Amendment Notification (department appeal pending before Supreme Court)",
+   "CCI investigation directed on 4 February 2026 for domestic operations",
+   "DGCA directed bank guarantees for systematic reforms after December 2025 flight disruptions",
+   "Various taxation disputes (Service Tax, VAT, Octroi, IGST)",
+   "Ongoing tax litigations for lease rentals of non-resident lessors (AY 2022-23 to 2024-25)",
+   "Payment of Bonus Amendment Act retrospective applicability challenge (Karnataka and Kerala High Court partial stay)",
+   "Employees Provident Fund Act retrospective applicability interpretative challenges"
   ],
   "subsidiaries": [
    {
@@ -1429,6 +1616,31 @@
     "name": "Hunger Inc Hospitality Private Limited",
     "holding_pct": null,
     "business": ""
+   },
+   {
+    "name": "InterGlobe Aviation Financial Services IFSC Private Limited",
+    "holding_pct": null,
+    "business": "Financial services in IFSC"
+   },
+   {
+    "name": "InterGlobe Aviation Ventures LLP",
+    "holding_pct": null,
+    "business": "Aviation ventures"
+   },
+   {
+    "name": "Movin Express Private Limited (formerly known as IRIS Transportation Services Private Limited)",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Controlled trust (non-controlling interest)",
+    "holding_pct": null,
+    "business": "Not specified"
+   },
+   {
+    "name": "InterGlobe Aviation Ventures LLP",
+    "holding_pct": 100,
+    "business": "Ventures"
    }
   ],
   "related_party": [
@@ -1665,6 +1877,371 @@
    {
     "party": "Mr. Amitabh Kant",
     "nature": "Independent Non-Executive Director (with effect from 15 September 2025)",
+    "amount_cr": null
+   },
+   {
+    "party": "Related parties",
+    "nature": "Lease liabilities",
+    "amount_cr": 32610.1
+   },
+   {
+    "party": "Related parties",
+    "nature": "Supplementary rentals payable",
+    "amount_cr": 461.5
+   },
+   {
+    "party": "Employees of group companies",
+    "nature": "Share based payments expense (net off)",
+    "amount_cr": 2.5
+   },
+   {
+    "party": "InterGlobe Enterprises Private Limited",
+    "nature": "Entity with direct or indirect significant influence over the Company",
+    "amount_cr": null
+   },
+   {
+    "party": "Agile Airport Services Private Limited",
+    "nature": "Wholly owned subsidiary",
+    "amount_cr": null
+   },
+   {
+    "party": "InterGlobe Aviation Financial Services IFSC Private Limited",
+    "nature": "Wholly owned subsidiary",
+    "amount_cr": null
+   },
+   {
+    "party": "InterGlobe Aviation Ventures LLP",
+    "nature": "Subsidiary",
+    "amount_cr": null
+   },
+   {
+    "party": "IndiGo Ventures Fund-I",
+    "nature": "Controlled Trust",
+    "amount_cr": null
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Revenue from operations - Cargo services",
+    "amount_cr": 2.75
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Interest income from financial assets at amortised cost",
+    "amount_cr": 2.14
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Miscellaneous Income",
+    "amount_cr": 0.47
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Supplementary rentals and aircraft repair and maintenance (net)",
+    "amount_cr": 39.83
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Interest on lease liabilities",
+    "amount_cr": 134.17
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Interest accretion on provisions and other financial liabilities measured at amortised cost (net)",
+    "amount_cr": 0.91
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Depreciation and amortisation expenses - Right of use assets",
+    "amount_cr": 187.5
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Ground handling charges",
+    "amount_cr": 102.67
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Legal and professional",
+    "amount_cr": 1.01
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Security deposit paid",
+    "amount_cr": 8.22
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Unsecured loan given",
+    "amount_cr": 8.3
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Repayment of unsecured loan",
+    "amount_cr": 2.29
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Investment in subsidiary and controlled trust",
+    "amount_cr": 738.02
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Reimbursement for expenses received",
+    "amount_cr": 0.08
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Reimbursement for expenses paid",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Sale of property, plant and equipment",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Transfer of Employee related liabilities and provisions",
+    "amount_cr": 0.44
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Capital advance given",
+    "amount_cr": 18.51
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Right to use asset - Upfront fees paid",
+    "amount_cr": 12.53
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Corporate guarantees given",
+    "amount_cr": 134.52
+   },
+   {
+    "party": "Key Managerial Personnel",
+    "nature": "Salaries, wages and bonus",
+    "amount_cr": 3.51
+   },
+   {
+    "party": "Key Managerial Personnel",
+    "nature": "Share based payments",
+    "amount_cr": -3.02
+   },
+   {
+    "party": "Key Managerial Personnel",
+    "nature": "Sitting fees and commission",
+    "amount_cr": 0.3
+   },
+   {
+    "party": "Key Managerial Personnel",
+    "nature": "Dividend Paid",
+    "amount_cr": 13.8
+   },
+   {
+    "party": "Other related parties",
+    "nature": "Revenue from operations - Cargo services",
+    "amount_cr": 2.75
+   },
+   {
+    "party": "Other related parties",
+    "nature": "Miscellaneous Income",
+    "amount_cr": 0.03
+   },
+   {
+    "party": "Other related parties",
+    "nature": "Interest on lease liabilities",
+    "amount_cr": 3.1
+   },
+   {
+    "party": "Other related parties",
+    "nature": "Depreciation and amortisation expenses - Right of use assets",
+    "amount_cr": 8.03
+   },
+   {
+    "party": "Other related parties",
+    "nature": "Repairs and maintenance",
+    "amount_cr": 0.22
+   },
+   {
+    "party": "Other related parties",
+    "nature": "Reservation cost",
+    "amount_cr": 1.07
+   },
+   {
+    "party": "Other related parties",
+    "nature": "Commission",
+    "amount_cr": 1.31
+   },
+   {
+    "party": "Other related parties",
+    "nature": "In-flight and passenger cost",
+    "amount_cr": 0
+   },
+   {
+    "party": "Other related parties",
+    "nature": "Crew accommodation and transportation",
+    "amount_cr": 3.49
+   },
+   {
+    "party": "Other related parties",
+    "nature": "Operating cost of software",
+    "amount_cr": 0.34
+   },
+   {
+    "party": "Other related parties",
+    "nature": "Training",
+    "amount_cr": 10.24
+   },
+   {
+    "party": "Other related parties",
+    "nature": "Legal and professional",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Other related parties",
+    "nature": "Rent",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Other related parties",
+    "nature": "Miscellaneous expenses",
+    "amount_cr": 0.13
+   },
+   {
+    "party": "Other related parties",
+    "nature": "Reimbursement for expenses paid",
+    "amount_cr": 0.6
+   },
+   {
+    "party": "Other related parties",
+    "nature": "Purchase of Intangible assets",
+    "amount_cr": 0.08
+   },
+   {
+    "party": "Controlled trust",
+    "nature": "Interest on lease liabilities",
+    "amount_cr": 0.11
+   },
+   {
+    "party": "Controlled trust",
+    "nature": "Staff welfare expenses",
+    "amount_cr": 0.02
+   },
+   {
+    "party": "Controlled trust",
+    "nature": "Depreciation and amortisation expenses - Right of use assets",
+    "amount_cr": 0.28
+   },
+   {
+    "party": "Controlled trust",
+    "nature": "Dividend Paid",
+    "amount_cr": 0.02
+   },
+   {
+    "party": "InterGlobe Enterprises Private Limited",
+    "nature": "Promoter shareholder; security deposits given amounting to Rs. 51 million (both years)",
+    "amount_cr": 0.051
+   },
+   {
+    "party": "The Chinkerpoo Family Trust",
+    "nature": "Promoter group shareholder",
+    "amount_cr": null
+   },
+   {
+    "party": "Kapil Bhatia, Rahul Bhatia, Rohini Bhatia, Alok Mehta",
+    "nature": "Promoter group shareholders",
+    "amount_cr": null
+   },
+   {
+    "party": "Related parties",
+    "nature": "Trade payables",
+    "amount_cr": 23.7
+   },
+   {
+    "party": "Related parties",
+    "nature": "Lease liabilities",
+    "amount_cr": 405.8
+   },
+   {
+    "party": "InterGlobe Air Transport Limited",
+    "nature": "Other related party - Entity which is joint venture or subsidiary or where control/significant influence exists",
+    "amount_cr": null
+   },
+   {
+    "party": "InterGlobe Hotels Private Limited",
+    "nature": "Other related party - Entity which is joint venture or subsidiary or where control/significant influence exists",
+    "amount_cr": null
+   },
+   {
+    "party": "CAE Simulation Training Private Limited",
+    "nature": "Other related party - Entity which is joint venture or subsidiary or where control/significant influence exists",
+    "amount_cr": null
+   },
+   {
+    "party": "Caddie Hotels Private Limited",
+    "nature": "Other related party - Entity which is joint venture or subsidiary or where control/significant influence exists",
+    "amount_cr": null
+   },
+   {
+    "party": "InterGlobe Real Estate Ventures Private Limited",
+    "nature": "Other related party - Entity which is joint venture or subsidiary or where control/significant influence exists",
+    "amount_cr": null
+   },
+   {
+    "party": "InterGlobe Air Transport Limited W.L.L.",
+    "nature": "Other related party - Entity which is joint venture or subsidiary or where control/significant influence exists",
+    "amount_cr": null
+   },
+   {
+    "party": "InterGlobe Education Services Limited",
+    "nature": "Other related party - Entity which is joint venture or subsidiary or where control/significant influence exists",
+    "amount_cr": null
+   },
+   {
+    "party": "Shardul Amarchand Mangaldas & Co.",
+    "nature": "Other related party - Entity which is joint venture or subsidiary or where control/significant influence exists",
+    "amount_cr": null
+   },
+   {
+    "party": "Movin Express Private Limited (previously known as IRIS Transportation Services Private Limited)",
+    "nature": "Other related party - Entity which is joint venture or subsidiary or where control/significant influence exists",
+    "amount_cr": null
+   },
+   {
+    "party": "Luchthaven Hotel Beleggingsmaatschappij B.V. (Sheraton Amsterdam)",
+    "nature": "Other related party - Entity which is joint venture or subsidiary or where control/significant influence exists",
+    "amount_cr": null
+   },
+   {
+    "party": "Aionos India Private Limited",
+    "nature": "Other related party - Entity which is joint venture or subsidiary or where control/significant influence exists",
+    "amount_cr": null
+   },
+   {
+    "party": "Milagro Infrastructure Private Limited",
+    "nature": "Other related party - Entity which is joint venture or subsidiary or where control/significant influence exists",
+    "amount_cr": null
+   },
+   {
+    "party": "Srilanand Mansions Private Limited",
+    "nature": "Other related party - Entity which is joint venture or subsidiary or where control/significant influence exists",
+    "amount_cr": null
+   },
+   {
+    "party": "Hotel Templeton Garden Limited",
+    "nature": "Other related party - Entity which is joint venture or subsidiary or where control/significant influence exists",
+    "amount_cr": null
+   },
+   {
+    "party": "InterGlobe Enterprises (Gstaad) AG",
+    "nature": "Other related party - Entity which is joint venture or subsidiary or where control/significant influence exists",
+    "amount_cr": null
+   },
+   {
+    "party": "Hunger Inc Hospitality Private Limited",
+    "nature": "Other related party - Entity which is joint venture or subsidiary or where control/significant influence exists",
     "amount_cr": null
    }
   ],
@@ -2000,6 +2577,86 @@
    {
     "nature": "Payment of Bonus (Amendment) Act, 2015 retrospective impact for period 1 April 2014 to 31 March 2015",
     "amount_cr": 0.019
+   },
+   {
+    "nature": "IGST on re-imports (cumulative amount paid under protest)",
+    "amount_cr": 220.28
+   },
+   {
+    "nature": "Competition Commission of India penalty (reduced to Rs. 95, stayed by NCLAT)",
+    "amount_cr": 0.95
+   },
+   {
+    "nature": "Payment of Bonus (Amendment) Act retrospective impact (1 April 2014 to 31 March 2015)",
+    "amount_cr": 0.19
+   },
+   {
+    "nature": "Corporate guarantees issued on behalf of wholly owned subsidiary for aircraft under lease",
+    "amount_cr": 133.96
+   },
+   {
+    "nature": "Outstanding balance of Corporate guarantees issued by the Company on behalf of its subsidiaries",
+    "amount_cr": 133.96
+   },
+   {
+    "nature": "IGST paid under protest to custom authorities on re-import of repaired aircraft, aircraft engines and certain aircraft parts",
+    "amount_cr": 2202.8
+   },
+   {
+    "nature": "Amounts paid under protest to various tax authorities",
+    "amount_cr": 39.2
+   },
+   {
+    "nature": "Income tax disputes up to AY 2022-23 (tax exposure excluding interest and penalty)",
+    "amount_cr": 2418.5
+   },
+   {
+    "nature": "Service Tax disputes",
+    "amount_cr": 5.5
+   },
+   {
+    "nature": "Value Added Tax disputes",
+    "amount_cr": 3.1
+   },
+   {
+    "nature": "Octroi disputes",
+    "amount_cr": 7.4
+   },
+   {
+    "nature": "IGST on re-imports (cumulative amount paid under protest)",
+    "amount_cr": 2202.8
+   },
+   {
+    "nature": "Competition Commission of India penalty (reduced to Rs. 95 million, stayed upon deposit of Rs. 9 million)",
+    "amount_cr": 9.5
+   },
+   {
+    "nature": "Payment of Bonus (Amendment) Act, 2015 retrospective applicability (1 April 2014 to 31 March 2015)",
+    "amount_cr": 1.9
+   },
+   {
+    "nature": "Bank guarantees furnished to DGCA for systematic reforms",
+    "amount_cr": 50
+   },
+   {
+    "nature": "CCI investigation directed on 4 February 2026 for alleged unfair conditions and service restrictions",
+    "amount_cr": null
+   },
+   {
+    "nature": "Ongoing tax litigations for AY 2022-23, 2023-24, 2024-25 relating to lease rentals of non-resident lessors",
+    "amount_cr": null
+   },
+   {
+    "nature": "Withholding tax obligations on past transactions",
+    "amount_cr": null
+   },
+   {
+    "nature": "Employees Provident Fund Act retrospective applicability",
+    "amount_cr": null
+   },
+   {
+    "nature": "Other legal proceedings in normal course of business",
+    "amount_cr": null
    }
   ],
   "dividend_per_share": 0

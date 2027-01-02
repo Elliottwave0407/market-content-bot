@@ -5,8 +5,8 @@
  "src": "https://nsearchives.nseindia.com/annual_reports/AR_29722_LODHA_2025_2026_A_12143464_10072026180609.pdf",
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 1168252,
- "chunks": 25,
- "chunks_ok": 24,
+ "chunks": 44,
+ "chunks_ok": 43,
  "reread": 0,
  "facts": {
   "business": {
@@ -186,6 +186,11 @@
      "name": "Other Operating Revenue",
      "share_of_revenue_pct": 2.3,
      "note": ""
+    },
+    {
+     "name": "Sale of materials, land and development rights",
+     "share_of_revenue_pct": null,
+     "note": "Revenue recognised at point in time when control passes to customers"
     }
    ],
    "customers": [
@@ -298,6 +303,25 @@
     {
      "name": "Bangalore",
      "share_pct": null
+    },
+    {
+     "name": "Maharashtra (Mumbai, Pune, Thane)",
+     "share_pct": null
+    },
+    {
+     "name": "India"
+    },
+    {
+     "name": "Global locations",
+     "share_pct": null
+    },
+    {
+     "name": "Mumbai, Maharashtra",
+     "share_pct": null
+    },
+    {
+     "name": "Pune, Maharashtra",
+     "share_pct": null
     }
    ],
    "value_chain_position": "manufacturer",
@@ -333,7 +357,11 @@
     "real estate",
     "Rental property market",
     "Property Development",
-    "Commercial Leasing"
+    "Commercial Leasing",
+    "Facility management services",
+    "real estate development",
+    "rental assets",
+    "industrial parks"
    ],
    "brands_or_certifications": [
     "Lodha",
@@ -429,7 +457,16 @@
     "Indian Green Building Council (IGBC) \u2013 Founding Member",
     "Confederation of Real Estate Developers' Associations of India (CREDAI) \u2013 Pune Chapter",
     "ECBC/ECBC+ compliance",
-    "NISST green steel certification"
+    "NISST green steel certification",
+    "CREDAI Pune Chapter",
+    "BEE 5-star appliances",
+    "ECBC/ECBC+ compliant design",
+    "NISST certified green steel",
+    "BRSR Core",
+    "GRI Standards",
+    "Greenhouse Gas Protocol",
+    "ISO 14064-3",
+    "AA1000AS v3"
    ],
    "raw_materials": [
     "Construction materials (domestic supply chain)",
@@ -471,7 +508,10 @@
     "Transferrable Development Rights",
     "Construction/development materials",
     "Shares with occupancy rights",
-    "Construction / development cost"
+    "Construction / development cost",
+    "concrete (with GGBS, fly ash, LC3)",
+    "five-star air conditioners",
+    "high-performance glass facade"
    ],
    "plants": [
     {
@@ -672,6 +712,10 @@
    {
     "statement": "The Company has acquired land in NCR and will commence operations in FY27.",
     "period": "FY27"
+   },
+   {
+    "statement": "Near-term targets mandate a 97.9% reduction in absolute Scope 1 and 2 emissions by FY28 (from a FY22 base year) and a 51.6% reduction in Scope 3 intensity per square metre by FY30, aiming for full net-zero status by FY50.",
+    "period": "FY28, FY30, FY50"
    }
   ],
   "capex_plans": [
@@ -994,7 +1038,17 @@
    "Liquidity risk",
    "Disputed Demands of Customers excluding amounts not ascertainable",
    "Disputed Taxation Matters",
-   "Disputed Land and other Legal cases"
+   "Disputed Land and other Legal cases",
+   "Embodied carbon emissions outweigh overall emissions in the near-term (Scope 3 upstream emissions)",
+   "Significant social or environmental concerns from production/disposal identified via LCA",
+   "Goodwill impairment risk",
+   "Deferred tax asset recoverability risk",
+   "Significant judgments involved in estimating budgeted profits for advance tax and provision for income taxes including uncertain tax positions",
+   "Fair value measurement of financial instruments involves judgements and assumptions when quoted prices not available",
+   "Valuation of inventories includes estimates based on prevailing market conditions, current prices, expected project dates, future selling prices, cost to complete and selling costs",
+   "Revenue recognition for property development based on proportion of actual project cost incurred vs total estimated project cost",
+   "Lease liability measurement uses incremental borrowing rate which involves estimation",
+   "Impact of new Labour Codes implemented from 21-November-2025 being evaluated"
   ],
   "subsidiaries": [
    {
@@ -1566,6 +1620,291 @@
     "name": "V Hotels Limited",
     "holding_pct": 100.0,
     "business": "Real Estate"
+   },
+   {
+    "name": "Subhedar Ramji Ambedkar Nagar CHS Ltd",
+    "holding_pct": null,
+    "business": "Slum rehabilitation"
+   },
+   {
+    "name": "Yadav Nagar CHS (Prop)",
+    "holding_pct": null,
+    "business": "Slum rehabilitation"
+   },
+   {
+    "name": "Om Shree Geetanjali Nagar CHSL",
+    "holding_pct": null,
+    "business": "Slum rehabilitation"
+   },
+   {
+    "name": "Cowtown Infotech Services Limited",
+    "holding_pct": null,
+    "business": "material subsidiary of the Company"
+   },
+   {
+    "name": "certain subsidiaries",
+    "holding_pct": null,
+    "business": "in losses and dependent on Parent Company for meeting cash requirements"
+   },
+   {
+    "name": "Palava Induslogic 2 Limited",
+    "holding_pct": null,
+    "business": "Joint Venture"
+   },
+   {
+    "name": "G Corp Homes Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary"
+   },
+   {
+    "name": "Cowtown Infotech Services Limited",
+    "holding_pct": null,
+    "business": "Subsidiary"
+   },
+   {
+    "name": "Bellissimo Digital Infrastructure Development Management Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary"
+   },
+   {
+    "name": "Siddhivinayak Realties Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary"
+   },
+   {
+    "name": "One Box Warehouse Private Limited",
+    "holding_pct": null,
+    "business": "Joint Venture"
+   },
+   {
+    "name": "Digirealty Technologies Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary"
+   },
+   {
+    "name": "Goel Ganga Ventures India Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary"
+   },
+   {
+    "name": "Bellissimo Infratech Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary"
+   },
+   {
+    "name": "National Standard (India) Limited",
+    "holding_pct": null,
+    "business": "Subsidiary"
+   },
+   {
+    "name": "Noverra Hospitality Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary"
+   },
+   {
+    "name": "Palava Induslogic 4 Limited",
+    "holding_pct": null,
+    "business": "Subsidiary"
+   },
+   {
+    "name": "Janus Logistics and Industrial Parks Private Limited",
+    "holding_pct": null,
+    "business": "Joint Venture"
+   },
+   {
+    "name": "Odeon Constructions And Developers Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary of Holding Company"
+   },
+   {
+    "name": "Sambhavnath Infrabuild and Farms Private Limited",
+    "holding_pct": null,
+    "business": "Holding Company"
+   },
+   {
+    "name": "Hightown Constructions Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary of Holding Company"
+   },
+   {
+    "name": "Homecraft Developers and Farms Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary of Holding Company"
+   },
+   {
+    "name": "Lodha Philanthropy Foundation",
+    "holding_pct": null,
+    "business": "Subsidiary of Holding Company"
+   },
+   {
+    "name": "Brickmart Constructions And Developers Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary"
+   },
+   {
+    "name": "Bellissimo Developers Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary"
+   },
+   {
+    "name": "Bellissimo infratech Private limited (Formerly Solidrise Realty Private Limited)",
+    "holding_pct": null,
+    "business": "Subsidiary"
+   },
+   {
+    "name": "Roselabs Finance Limited",
+    "holding_pct": null,
+    "business": "Subsidiary"
+   },
+   {
+    "name": "Sanathnagar Enterprises Limited",
+    "holding_pct": null,
+    "business": "Subsidiary"
+   },
+   {
+    "name": "Simtools Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary"
+   },
+   {
+    "name": "V Hotels Limited",
+    "holding_pct": null,
+    "business": "Subsidiary"
+   },
+   {
+    "name": "Bellissimo Induslogic Bengaluru 1 Private Limited",
+    "holding_pct": null,
+    "business": "Joint Venture"
+   },
+   {
+    "name": "Opexefi Services Private Limited",
+    "holding_pct": null,
+    "business": "Subsidiary"
+   },
+   {
+    "name": "One Place Commercials Private Limited",
+    "holding_pct": null,
+    "business": "Wholly owned subsidiary"
+   },
+   {
+    "name": "Palava City Management Private Limited",
+    "holding_pct": null,
+    "business": "Wholly owned subsidiary"
+   },
+   {
+    "name": "Two subsidiaries (not named)",
+    "holding_pct": null,
+    "business": "Not specified"
+   },
+   {
+    "name": "Bellissimo Induslogic Bangaluru 1 Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Bellissimo Induslogic Bengaluru 1 Private Limited",
+    "holding_pct": 100.0,
+    "business": "Real estate development"
+   },
+   {
+    "name": "Bellissimo Developers Private Limited",
+    "holding_pct": 100.0,
+    "business": "Real estate development"
+   },
+   {
+    "name": "Cowtown Infotech Services Limited",
+    "holding_pct": 100.0,
+    "business": "Infotech services"
+   },
+   {
+    "name": "Noverra Hospitality Private Limited",
+    "holding_pct": 100.0,
+    "business": "Hospitality"
+   },
+   {
+    "name": "Digirealty Technologies Private Limited",
+    "holding_pct": 100.0,
+    "business": "Technology"
+   },
+   {
+    "name": "G Corp Homes Private Limited",
+    "holding_pct": 100.0,
+    "business": "Real estate development"
+   },
+   {
+    "name": "Goel Ganga Ventures India Private Limited",
+    "holding_pct": 100.0,
+    "business": "Real estate development"
+   },
+   {
+    "name": "National Standard (India) Limited",
+    "holding_pct": 73.94,
+    "business": "Real estate development"
+   },
+   {
+    "name": "Bellissimo Finvest Private Limited",
+    "holding_pct": 100.0,
+    "business": "Finance/investment"
+   },
+   {
+    "name": "Bellissimo Infratech Private Limited",
+    "holding_pct": 80.0,
+    "business": "Infrastructure"
+   },
+   {
+    "name": "Roselabs Finance Limited",
+    "holding_pct": 74.25,
+    "business": "Finance"
+   },
+   {
+    "name": "Sanathnagar Enterprises Limited",
+    "holding_pct": 72.7,
+    "business": "Real estate development"
+   },
+   {
+    "name": "Simtools Private Limited",
+    "holding_pct": 48.48,
+    "business": "Tools/manufacturing"
+   },
+   {
+    "name": "Palava Induslogic 4 Limited",
+    "holding_pct": 100.0,
+    "business": "Warehousing/logistics"
+   },
+   {
+    "name": "Siddhivinayak Realties Private Limited",
+    "holding_pct": 100.0,
+    "business": "Real estate development"
+   },
+   {
+    "name": "V Hotels Limited",
+    "holding_pct": 100.0,
+    "business": "Hospitality/hotels"
+   },
+   {
+    "name": "Thane Commercial Tower A Management Private Limited",
+    "holding_pct": 100.0,
+    "business": "Commercial property management"
+   },
+   {
+    "name": "Corissance Developers Private Limited",
+    "holding_pct": 100.0,
+    "business": "Real estate development"
+   },
+   {
+    "name": "Bellissimo Digital Infrastructure Investment Management Private Limited",
+    "holding_pct": 100.0,
+    "business": "Digital infrastructure investment management"
+   },
+   {
+    "name": "Bellissimo Digital Infrastructure Development Management Private Limited",
+    "holding_pct": 100.0,
+    "business": "Digital infrastructure development management"
+   },
+   {
+    "name": "Cowtown Infotech Services Limited",
+    "holding_pct": null,
+    "business": "Provides stock options to directors; remuneration source for Mr. Shaishav Dharia"
    }
   ],
   "borrowings": [
@@ -1763,6 +2102,126 @@
     "lender_or_type": "Current Maturity of non-current borrowings",
     "amount_cr": 1736.1,
     "note": "As at 31-March-2026, Current"
+   },
+   {
+    "lender_or_type": "foreign currency borrowings",
+    "amount_cr": null,
+    "note": "The Company hedges its foreign currency exposure in respect of its imports and borrowings as per its laid down policies."
+   },
+   {
+    "lender_or_type": "Non Convertible Debentures (Secured)",
+    "amount_cr": 2445.0,
+    "note": "Non-current"
+   },
+   {
+    "lender_or_type": "Term Loans from Banks (Secured)",
+    "amount_cr": 2632.9,
+    "note": "Non-current"
+   },
+   {
+    "lender_or_type": "Term Loans from Others (Secured)",
+    "amount_cr": 337.4,
+    "note": "Non-current"
+   },
+   {
+    "lender_or_type": "Vehicle Loans (Secured)",
+    "amount_cr": 2.1,
+    "note": "Non-current"
+   },
+   {
+    "lender_or_type": "Non Convertible Debentures (Secured)",
+    "amount_cr": 159.9,
+    "note": "Current"
+   },
+   {
+    "lender_or_type": "Term Loans from Banks (Secured)",
+    "amount_cr": 3843.1,
+    "note": "Current"
+   },
+   {
+    "lender_or_type": "Current maturities of non-current borrowings",
+    "amount_cr": 1736.1,
+    "note": "Current"
+   },
+   {
+    "lender_or_type": "Non Convertible Debentures (Unsecured, Related Parties)",
+    "amount_cr": 1005.5,
+    "note": "Current"
+   },
+   {
+    "lender_or_type": "Loans/ Intercorporate Deposits from Related Parties (Unsecured)",
+    "amount_cr": 298.4,
+    "note": "Current"
+   },
+   {
+    "lender_or_type": "Borrowings (amortised cost)",
+    "amount_cr": 10724.3,
+    "note": "As at 31-March-2026"
+   },
+   {
+    "lender_or_type": "Borrowings (Fixed Rate)",
+    "amount_cr": 3713.5,
+    "note": "As at 31-March-2026"
+   },
+   {
+    "lender_or_type": "Borrowings (Variable Rate)",
+    "amount_cr": 7010.8,
+    "note": "As at 31-March-2026"
+   },
+   {
+    "lender_or_type": "Borrowings (Fixed Rate)",
+    "amount_cr": 1871.3,
+    "note": "As at 31-March-2025"
+   },
+   {
+    "lender_or_type": "Borrowings (Variable Rate)",
+    "amount_cr": 5671.0,
+    "note": "As at 31-March-2025"
+   },
+   {
+    "lender_or_type": "Total Borrowings",
+    "amount_cr": 10724.3,
+    "note": "As at 31-March-2026"
+   },
+   {
+    "lender_or_type": "Total Borrowings",
+    "amount_cr": 8030.4,
+    "note": "As at 31-March-2025"
+   },
+   {
+    "lender_or_type": "Banks",
+    "amount_cr": null,
+    "note": "Buildings hypothecated against loans: Rs 1,251 million (PPE) and Rs 9,999 million (Investment Property) as at 31-March-2026"
+   },
+   {
+    "lender_or_type": "Banks",
+    "amount_cr": null,
+    "note": "Vehicles hypothecated against vehicle loans: Rs 64 million as at 31-March-2026"
+   },
+   {
+    "lender_or_type": "Term Loans from Banks (Secured)",
+    "amount_cr": 2632.9,
+    "note": "As at 31-March-2026, Non-Current"
+   },
+   {
+    "lender_or_type": "Term Loans from Others (Secured)",
+    "amount_cr": 337.4,
+    "note": "As at 31-March-2026, Non-Current"
+   },
+   {
+    "lender_or_type": "Term Loans from Banks (Secured)",
+    "amount_cr": 3844.4,
+    "note": "As at 31-March-2026, Current"
+   },
+   {
+    "lender_or_type": "Borrowings",
+    "amount_cr": 9883.9,
+    "note": "As at 31-March-2026"
+   },
+   {
+    "lender_or_type": "Borrowings",
+    "amount_cr": 7080.4,
+    "note": "As at 31-March-2025"
    }
   ],
   "auditor": {
@@ -1771,12 +2230,70 @@
    "qualifications_or_emphasis": [
     "This certificate is neither an assurance as to the future viability of the Company nor of the efficacy or effectiveness with which the management has conducted the affairs of the Company.",
     "A report under Section 143(12) of the Act has been filed by the auditor in Form ADT-4 with the Central Government during the year.",
-    "Other Matter: Did not audit financial statements of two subsidiaries (total assets \u20b923.92 million, total revenues Nil, net loss \u20b91.70 million, net cash outflows \u20b91.09 million); opinion based on reports of other auditors"
+    "Other Matter: Did not audit financial statements of two subsidiaries (total assets \u20b923.92 million, total revenues Nil, net loss \u20b91.70 million, net cash outflows \u20b91.09 million); opinion based on reports of other auditors",
+    "During the year a report under Section 143(12) of the Act, has been filed by us in Form ADT-4 as prescribed under Rule 13 of Companies (Audit and Auditors) Rules, 2014 with the Central Government.",
+    "No qualifications or adverse remarks in CARO reports",
+    "No material foreseeable losses on long-term contracts",
+    "No amounts required to be transferred to Investor Education and Protection Fund",
+    "No funds advanced/loaned/invested or received in violation of Rule 11(e)",
+    "Assurance engagement considers an uncertainty of \u00b15% based on materiality threshold for estimation/measurement errors and omissions",
+    "DNV has not been involved in evaluation or assessment of any financial data/performance",
+    "Assessment limited to data within defined Reporting Period",
+    "Data outside operations specified in assurance boundary excluded",
+    "Assurance does not cover statements expressing opinions, claims, beliefs, aspirations, expectations, aims, or future intentions",
+    "Assessment does not include review of Company's strategy or other related linkages",
+    "Assurance engagement does not include review of legal compliances",
+    "Embodied GHG emissions intensity derived by company; DNV not independently validated underlying methodology",
+    "Scope 3 Category 13 GHG emissions limited to tenants' electricity consumption; fuel consumption and fugitive sources excluded",
+    "The assurance does not extend to mapping the Report with reporting frameworks other than those specifically mentioned.",
+    "The assurance engagement does not include a review of legal compliances.",
+    "DNV has not independently validated the underlying embodied carbon methodology for Scope 3 GHG emissions Categories 1, 4, and 12; review was limited to assessing calculations, supporting documentation for key materials, and activity data.",
+    "DNV accepts no responsibility for any uncertainties, limitations, or inaccuracies associated with company-derived emission intensity factors and resulting GHG emission estimates.",
+    "Scope 3 Category 13 GHG emissions are limited to emissions associated with tenants' electricity consumption; emissions from tenants' fuel consumption and fugitive sources are excluded.",
+    "Scope 1 GHG emission factors for fuel sourced from DEFRA 2025 database; refrigerants from IPCC AR6 2024.",
+    "Scope 2 GHG emission factor for non-renewable purchased electricity is 0.710 tCO2e/MWh per CEA CO2 baseline database version 21.0; market-based emissions marked as 0 as 6628 MWh non-renewable electricity consumption offset through IRECs.",
+    "Scope 3 GHG emissions calculation methodologies detailed for Categories 1, 2, 3, 4, 5, 6, 7, 8, 11, 12, 13 per GHG Protocol."
    ],
    "key_audit_matters": [
     "Revenue Recognition for Real Estate Projects",
     "Inventory Valuation",
-    "Valuation of inventory due to significance of balance and significant judgement in estimating future selling prices and costs to complete projects"
+    "Valuation of inventory due to significance of balance and significant judgement in estimating future selling prices and costs to complete projects",
+    "Valuation of inventory due to significance of balance and involvement of significant judgement in estimating future selling prices and costs to complete projects",
+    "BRSR Core KPIs under 9 ESG attributes",
+    "GRI 302: Energy 2016 \u2013 302-1, 302-3",
+    "GRI 303: Water and Effluents 2018 \u2013 303-3, 303-4, 303-5",
+    "GRI 305: Emissions 2016 \u2013 305-1, 305-2",
+    "GRI 306: Waste 2020 \u2013 306-3, 306-4, 306-5",
+    "GRI 418: Customer Privacy 2016 \u2013 418-1",
+    "GRI 302: Energy 2016 \u2013 302-1, 302-3 (Type 1 High Level of Assurance)",
+    "GRI 303: Water and Effluents 2018 \u2013 303-3, 303-4, 303-5 (Type 1 High Level of Assurance)",
+    "GRI 305: Emissions 2016 \u2013 305-1*, 305-2** (Type 1 High Level of Assurance)",
+    "GRI 306: Waste 2020 \u2013 306-3, 306-4, 306-5 (Type 1 High Level of Assurance)",
+    "GRI 418: Customer Privacy 2016 \u2013 418-1 (Type 1 High Level of Assurance)",
+    "GRI 2: General Disclosures 2021 2-1 to 2-30 (Type 2 Moderate Level of Assurance)",
+    "GRI 3- Material Topics 3-1, 3-2 (Type 2 Moderate Level of Assurance)",
+    "GRI 201: Economic Performance 2016 201-1, 202-2, 202-3, 202-4 (Type 2 Moderate Level of Assurance)",
+    "GRI 202: Market Presence 2016 \u2013 202-1 (Type 2 Moderate Level of Assurance)",
+    "GRI 203: Indirect Economic Impacts 2016 203-1, 203-2 (Type 2 Moderate Level of Assurance)",
+    "GRI 204: Procurement Practices 2016 \u2013 204-1 (Type 2 Moderate Level of Assurance)",
+    "GRI 205: Anti-corruption 2016 \u2013 205-1, 205-2, 205-3 (Type 2 Moderate Level of Assurance)",
+    "GRI 206: Anti-competitive behaviour 2016 \u2013 206-1 (Type 2 Moderate Level of Assurance)",
+    "GRI 207: Tax 2019 207-1, 207-2, 207-3, 207-4 (Type 2 Moderate Level of Assurance)",
+    "GRI 301: Materials 2016 \u2013 301-1, 301-2, 301-3 (Type 2 Moderate Level of Assurance)",
+    "GRI 302: Energy 2016 \u2013 302-2, 302-4, 302-5 (Type 2 Moderate Level of Assurance)",
+    "GRI 303: Water and Effluents 2018 \u2013 303-1, 303-2 (Type 2 Moderate Level of Assurance)",
+    "GRI 305: Emissions 2016 \u2013 305-3***; 305-4, 305-5, 305-6, 305-7 (Type 2 Moderate Level of Assurance)",
+    "GRI 306: Waste 2020 \u2013 306-1, 306-2 (Type 2 Moderate Level of Assurance)",
+    "GRI 308: Supplier Environmental Assessment 2016 \u2013 308-1, 308-2 (Type 2 Moderate Level of Assurance)",
+    "GRI 401: Employment 2016 \u2013 401-1, 401-2, 401-3 (Type 2 Moderate Level of Assurance)",
+    "GRI 403: Occupational Health and Safety 2018 \u2013 403-1 to 403-10 (Type 2 Moderate Level of Assurance)",
+    "GRI 404: Training and Education 2016 \u2013 404-1, 404-2, 404-3 (Type 2 Moderate Level of Assurance)",
+    "GRI 405: Diversity and Equal Opportunity 2016 \u2013 405-1, 405-2 (Type 2 Moderate Level of Assurance)",
+    "GRI 406: Non-discrimination 2016 \u2013 406-1 (Type 2 Moderate Level of Assurance)",
+    "GRI 408: Child Labor 2016 \u2013 408-1 (Type 2 Moderate Level of Assurance)",
+    "GRI 409: Forced or Compulsory Labor 2016 \u2013 409-1 (Type 2 Moderate Level of Assurance)",
+    "GRI 414: Supplier Social Assessment 2016 \u2013 414-1, 414-2 (Type 2 Moderate Level of Assurance)",
+    "GRI 415: Public Policy 2016: 415-1 (Type 2 Moderate Level of Assurance)"
    ]
   },
   "governance": {
@@ -1819,7 +2336,17 @@
     "Rajeev Bakshi (Independent Director)",
     "Harita Gupta (Independent Director)",
     "Shaishav Dharia (Whole Time Director) w.e.f. 17-June-2024",
-    "Sanjay Chauhan (CFO) w.e.f. 25-January-2025"
+    "Sanjay Chauhan (CFO) w.e.f. 25-January-2025",
+    "Mr Rajendra Lodha resigned as Director with effect from August 17, 2025",
+    "Appointment of Mr Akhil Gupta (DIN: 00028728) as an Independent Director of the Company",
+    "Reappointment of Mr Lee Polisano (DIN: 09254797) as an Independent Director of the Company",
+    "Appointment / Reappointment of Independent Directors (Special Resolution) via postal ballot after FY26",
+    "During the year, the management found that one of the Company's Executive Directors had made incomplete disclosures regarding his interests outside the Company. He was consequently asked to resign from all his positions with the Company, and his conduct was referred for further investigation with the assistance of external experts.",
+    "Appointment of M/s. Walker Chandiok & Co LLP as Statutory Auditors for 5 years from 31st AGM to 36th AGM",
+    "Continuation of Mr. Rajinder Pal Singh (DIN: 02943155) as Non-Executive Non-Independent Director after age 75 for 3 years from August 14, 2026",
+    "Re-appointment of Mr. Shaishav Dharia (DIN: 06405078) who retires by rotation",
+    "Mr. Shaishav Dharia re-appointment as Whole time Director (DIN: 06405078), liable to retire by rotation",
+    "Mr. Rajinder Pal Singh continuation of directorship after attaining age of 75 years, for period of three years from August 14, 2026 to August 13, 2029, liable to retire by rotation"
    ],
    "auditor_change": "Board recommended appointment of M/s Walker Chandiok & Co. LLP as Statutory Auditors for five consecutive years from conclusion of 31st AGM till conclusion of 36th AGM, replacing MSKA & Associates LLP whose term expires at 31st AGM",
    "promoter_holding_pct": 71.57,
@@ -2152,6 +2679,69 @@
     {
      "name": "Bhavik L. Shah",
      "role": "Partner (Auditor)"
+    },
+    {
+     "name": "Sushil Kumar Modi"
+    },
+    {
+     "name": "Rajendra Lodha",
+     "role": "KMP"
+    },
+    {
+     "name": "Raunika Malhotra",
+     "role": "KMP"
+    },
+    {
+     "name": "Sushil Kumar Modi",
+     "role": "KMP"
+    },
+    {
+     "name": "Shaishav Dharia",
+     "role": "KMP"
+    },
+    {
+     "name": "Manoj Vaishya",
+     "role": "Directors of Holding Company"
+    },
+    {
+     "name": "Govind Agarwal",
+     "role": "Directors of Holding Company"
+    },
+    {
+     "name": "Rajeev Bakshi",
+     "role": "KMP"
+    },
+    {
+     "name": "Lee Anthony Polisano",
+     "role": "KMP"
+    },
+    {
+     "name": "Harita Gupta",
+     "role": "KMP"
+    },
+    {
+     "name": "Ashwani Kumar",
+     "role": "KMP"
+    },
+    {
+     "name": "Mr. Rajinder Pal Singh",
+     "role": "Non Executive, Non-Independent Director"
+    },
+    {
+     "name": "Mr. Shaishav Dharia",
+     "role": "Whole time Director"
+    },
+    {
+     "name": "Mr. Rajinder Pal Singh",
+     "role": "Director"
+    },
+    {
+     "name": "Chandan Sarkar",
+     "role": "Lead Verifier, Sustainability Services, DNV Business Assurance India Private Limited"
+    },
+    {
+     "name": "Anjana Sharma",
+     "role": "Assurance Reviewer, Sustainability Services, DNV Business Assurance India Private Limited"
     }
    ]
   },
@@ -2473,6 +3063,696 @@
     "party": "Person having control",
     "nature": "Guarantees and commitment taken",
     "amount_cr": 193.5
+   },
+   {
+    "party": "subsidiaries, associates and JVs",
+    "nature": "operational synergy, optimisation of common resources and other business exigencies",
+    "amount_cr": null
+   },
+   {
+    "party": "Related Parties",
+    "nature": "Unsecured Non Convertible Debentures",
+    "amount_cr": 1005.5
+   },
+   {
+    "party": "Related Parties",
+    "nature": "Loans/ Intercorporate Deposits from Related Parties",
+    "amount_cr": 298.4
+   },
+   {
+    "party": "Related Parties",
+    "nature": "Deposits",
+    "amount_cr": 1548.0
+   },
+   {
+    "party": "Related Parties",
+    "nature": "Other Financial Assets",
+    "amount_cr": 32.2
+   },
+   {
+    "party": "Related Parties",
+    "nature": "Advances/ Deposits to Suppliers and Contractors",
+    "amount_cr": 259.1
+   },
+   {
+    "party": "Goel Ganga Ventures India Private Limited",
+    "nature": "Sale of Building Materials",
+    "amount_cr": 0.1
+   },
+   {
+    "party": "Noverra Hospitality Private Limited",
+    "nature": "Sale of Building Materials",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Palava Induslogic 2 Limited",
+    "nature": "Sale of Building Materials",
+    "amount_cr": 0.1
+   },
+   {
+    "party": "Cowtown Infotech Services Limited",
+    "nature": "Sale of Building Materials",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Simtools Private Limited",
+    "nature": "Interest Income",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Goel Ganga Ventures India Private Limited",
+    "nature": "Interest Income",
+    "amount_cr": 1.1
+   },
+   {
+    "party": "Cowtown Infotech Services Limited",
+    "nature": "Interest Income",
+    "amount_cr": 115.0
+   },
+   {
+    "party": "National Standard (India) Limited",
+    "nature": "Salary and Wages Recovered",
+    "amount_cr": 0.1
+   },
+   {
+    "party": "Sanathnagar Enterprises Limited",
+    "nature": "Salary and Wages Recovered",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Bellissimo In City FC Mumbai 1 Private Limited",
+    "nature": "Salary and Wages Recovered",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Roselabs Finance Limited",
+    "nature": "Salary and Wages Recovered",
+    "amount_cr": 0.1
+   },
+   {
+    "party": "Palava Induslogic 4 Limited",
+    "nature": "Salary and Wages Recovered",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Bellissimo Finvest Private Limited",
+    "nature": "Salary and Wages Recovered",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Digirealty Technologies Private Limited",
+    "nature": "Other Operating Income (Rent Income)",
+    "amount_cr": 0.4
+   },
+   {
+    "party": "Noverra Hospitality Private Limited",
+    "nature": "Other Operating Income (Rent Income)",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "V Hotels Limited",
+    "nature": "Other Operating Income",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Goel Ganga Ventures India Private Limited",
+    "nature": "Other Operating Income",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Palava Induslogic 4 Limited",
+    "nature": "Other Operating Income",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Digirealty Technologies Private Limited",
+    "nature": "Brokerage and Commission expense",
+    "amount_cr": 1.5
+   },
+   {
+    "party": "V Hotel Limited",
+    "nature": "Land, Construction and Development Cost",
+    "amount_cr": 12.3
+   },
+   {
+    "party": "Brickmart Constructions and Developers Private Limited",
+    "nature": "Land, Construction and Development Cost",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Cowtown Infotech Services Limited",
+    "nature": "Land, Construction and Development Cost",
+    "amount_cr": 1757.7
+   },
+   {
+    "party": "National Standard (India) Limited",
+    "nature": "Purchase of Trading and Building Materials",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Cowtown Infotech Services Limited",
+    "nature": "Purchase of Trading and Building Materials",
+    "amount_cr": 1221.2
+   },
+   {
+    "party": "Brickmart Constructions and Developers Private Limited",
+    "nature": "Purchase of Trading and Building Materials",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Roselabs Finance Limited",
+    "nature": "Purchase of Trading and Building Materials",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Elita Developers Private Limited",
+    "nature": "Purchase of Trading and Building Materials",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Sambhavnath Infrabuild and Farms Private Limited",
+    "nature": "Purchase of Trading and Building Materials",
+    "amount_cr": 2.1
+   },
+   {
+    "party": "Noverra Hospitality Private Limited",
+    "nature": "Sale of Undertaking",
+    "amount_cr": 0.1
+   },
+   {
+    "party": "Cowtown Infotech Services Limited",
+    "nature": "Interest expenses",
+    "amount_cr": 75.0
+   },
+   {
+    "party": "National Standard (India) Limited",
+    "nature": "Interest expenses",
+    "amount_cr": 17.4
+   },
+   {
+    "party": "G Corp Homes Private Limited",
+    "nature": "Interest expenses",
+    "amount_cr": 14.7
+   },
+   {
+    "party": "Cowtown Infotech Services Limited",
+    "nature": "Infrastructure and Facility Expenses",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Noverra Hospitality Private Limited",
+    "nature": "Infrastructure and Facility Expenses",
+    "amount_cr": 44.6
+   },
+   {
+    "party": "Digirealty Technologies Private Limited",
+    "nature": "Infrastructure and Facility Expenses",
+    "amount_cr": 1.1
+   },
+   {
+    "party": "Lodha Charitable Trust",
+    "nature": "Donation/ Corporate Social Responsibility Expenses",
+    "amount_cr": 35.0
+   },
+   {
+    "party": "Bellissimo Finvest Private Limited",
+    "nature": "Investments",
+    "amount_cr": 11.0
+   },
+   {
+    "party": "Cowtown Infotech Services Limited",
+    "nature": "Investments",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "V Hotels Limited",
+    "nature": "Investments",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Pleasant Investments Management LLP",
+    "nature": "Investments",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Palava Induslogic 4 Limited",
+    "nature": "Redemption of Investments",
+    "amount_cr": 82.5
+   },
+   {
+    "party": "Pleasant Investments Management LLP",
+    "nature": "Redemption of Investments",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Bellissimo Developers Private Limited",
+    "nature": "Loan/ Advances Given/ (Returned) -Net",
+    "amount_cr": 6.7
+   },
+   {
+    "party": "Roselabs Finance Limited",
+    "nature": "Loan/ Advances Given/ (Returned) -Net",
+    "amount_cr": 0.1
+   },
+   {
+    "party": "Sanathnagar Enterprises Limited",
+    "nature": "Loan/ Advances Given/ (Returned) -Net",
+    "amount_cr": -0.7
+   },
+   {
+    "party": "Opexefi Services Private Limited",
+    "nature": "Loan/ Advances Given/ (Returned) -Net",
+    "amount_cr": -5.9
+   },
+   {
+    "party": "Simtools Private Limited",
+    "nature": "Loan/ Advances Given/ (Returned) -Net",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "V Hotels Limited",
+    "nature": "Loan/ Advances Given/ (Returned) -Net",
+    "amount_cr": -399.1
+   },
+   {
+    "party": "Brickmart Constructions and Developers Private Limited",
+    "nature": "Loan/ Advances Given/ (Returned) -Net",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Noverra Hospitality Private Limited",
+    "nature": "Loan/ Advances Given/ (Returned) -Net",
+    "amount_cr": -5.1
+   },
+   {
+    "party": "Janus Logistics and Industrial Parks Private Limited",
+    "nature": "Loan/ Advances Given/ (Returned) -Net",
+    "amount_cr": 3.7
+   },
+   {
+    "party": "Bellissimo Induslogic Bengaluru 1 Private Limited",
+    "nature": "Loan/ Advances Given/ (Returned) -Net",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Bellissimo Infratech Private Limited",
+    "nature": "Loan/ Advances Given/ (Returned) -Net",
+    "amount_cr": 70.1
+   },
+   {
+    "party": "Bellissimo Infratech Private Limited",
+    "nature": "Transfer of Building Material",
+    "amount_cr": 13.9
+   },
+   {
+    "party": "National Standard (India) Limited",
+    "nature": "Loan/ Advances Taken / (Returned)-Net",
+    "amount_cr": 0
+   },
+   {
+    "party": "Cowtown Infotech Services Limited",
+    "nature": "Loan/ Advances Taken / (Returned)-Net",
+    "amount_cr": -924.8
+   },
+   {
+    "party": "Noverra Hospitality Private Limited",
+    "nature": "Loan/ Advances Taken / (Returned)-Net",
+    "amount_cr": -2.3
+   },
+   {
+    "party": "Goel Ganga Ventures India Private Limited",
+    "nature": "Loan/ Advances Taken / (Returned)-Net",
+    "amount_cr": 47.7
+   },
+   {
+    "party": "Palava Induslogic 4 Limited",
+    "nature": "Loan/ Advances Taken / (Returned)-Net",
+    "amount_cr": 2.3
+   },
+   {
+    "party": "G Corp Homes Private Limited",
+    "nature": "Loan/ Advances Taken / (Returned)-Net",
+    "amount_cr": -154.9
+   },
+   {
+    "party": "Janus Logistics and Industrial Parks Private Limited",
+    "nature": "Management Fees",
+    "amount_cr": 0.2
+   },
+   {
+    "party": "Cowtown Infotech Services Limited",
+    "nature": "Deposit Given/ (Returned) -Net",
+    "amount_cr": -221.1
+   },
+   {
+    "party": "Digirealty Technologies Private Limited",
+    "nature": "Deposit Taken / (Refunded) -Net",
+    "amount_cr": 0
+   },
+   {
+    "party": "Cowtown Infotech Services Limited",
+    "nature": "Security cum Corporate Guarantee Given",
+    "amount_cr": 80
+   },
+   {
+    "party": "G Corp Homes Private Limited",
+    "nature": "Letter of comfort issued",
+    "amount_cr": 0
+   },
+   {
+    "party": "Sambhavnath Infrabuild and Farms Private Limited",
+    "nature": "Dividend Paid",
+    "amount_cr": 37.6
+   },
+   {
+    "party": "Sambhavnath Trust",
+    "nature": "Dividend Paid",
+    "amount_cr": 98.2
+   },
+   {
+    "party": "Hightown Constructions Private Limited",
+    "nature": "Dividend Paid",
+    "amount_cr": 82.2
+   },
+   {
+    "party": "Homecraft Developers and Farms Private Limited",
+    "nature": "Dividend Paid",
+    "amount_cr": 10.6
+   },
+   {
+    "party": "Lodha Philanthropy Foundation",
+    "nature": "Dividend Paid",
+    "amount_cr": 76.5
+   },
+   {
+    "party": "G Corp Homes Private Limited",
+    "nature": "Dividend Received",
+    "amount_cr": 128.5
+   },
+   {
+    "party": "Palava Induslogic 4 Limited",
+    "nature": "Dividend Received",
+    "amount_cr": 286.4
+   },
+   {
+    "party": "Odeon Constructions And Developers Private Limited",
+    "nature": "Amount Given towards JDA Development Right",
+    "amount_cr": 0
+   },
+   {
+    "party": "Vinti Lodha",
+    "nature": "Income from Property Development",
+    "amount_cr": 0
+   },
+   {
+    "party": "Mukund Chitale",
+    "nature": "Commission and Sitting Fees",
+    "amount_cr": 0.5
+   },
+   {
+    "party": "Rajeev Bakshi",
+    "nature": "Commission and Sitting Fees",
+    "amount_cr": 0.5
+   },
+   {
+    "party": "Lee Anthony Polisano",
+    "nature": "Commission and Sitting Fees",
+    "amount_cr": 0.4
+   },
+   {
+    "party": "Harita Gupta",
+    "nature": "Commission and Sitting Fees",
+    "amount_cr": 0.5
+   },
+   {
+    "party": "Ashwani Kumar",
+    "nature": "Commission and Sitting Fees",
+    "amount_cr": 0
+   },
+   {
+    "party": "Abhishek Lodha",
+    "nature": "Remuneration paid",
+    "amount_cr": 5
+   },
+   {
+    "party": "Vinti Lodha",
+    "nature": "Remuneration paid",
+    "amount_cr": 0.6
+   },
+   {
+    "party": "Rajendra Lodha",
+    "nature": "Remuneration paid",
+    "amount_cr": 1.8
+   },
+   {
+    "party": "Raunika Malhotra",
+    "nature": "Remuneration paid",
+    "amount_cr": 0.9
+   },
+   {
+    "party": "Sushil Kumar Modi",
+    "nature": "Remuneration paid",
+    "amount_cr": 11.1
+   },
+   {
+    "party": "Sanjay Chauhan",
+    "nature": "Remuneration paid",
+    "amount_cr": 4.7
+   },
+   {
+    "party": "Shaishav Dharia",
+    "nature": "Remuneration paid",
+    "amount_cr": 9.1
+   },
+   {
+    "party": "Manoj Vaishya",
+    "nature": "Remuneration paid",
+    "amount_cr": 1.2
+   },
+   {
+    "party": "Govind Agarwal",
+    "nature": "Remuneration paid",
+    "amount_cr": 0.8
+   },
+   {
+    "party": "PLP Architecture International Limited",
+    "nature": "Project Expenses (Consultancy)",
+    "amount_cr": 0
+   },
+   {
+    "party": "Sushil Kumar Modi",
+    "nature": "Dividend Paid",
+    "amount_cr": 0
+   },
+   {
+    "party": "Raunika Malhotra",
+    "nature": "Dividend Paid",
+    "amount_cr": 0
+   },
+   {
+    "party": "Manoj Vaishya",
+    "nature": "Dividend Paid",
+    "amount_cr": 0
+   },
+   {
+    "party": "Rajendra Lodha",
+    "nature": "Dividend Paid",
+    "amount_cr": 0
+   },
+   {
+    "party": "Mukund Chitale",
+    "nature": "Dividend Paid",
+    "amount_cr": 0
+   },
+   {
+    "party": "Harita Gupta",
+    "nature": "Dividend Paid",
+    "amount_cr": 0
+   },
+   {
+    "party": "Shaishav Dharia",
+    "nature": "Dividend Paid",
+    "amount_cr": 0.1
+   },
+   {
+    "party": "Govind Agarwal",
+    "nature": "Dividend Paid",
+    "amount_cr": 0
+   },
+   {
+    "party": "Sambhavnath Trust",
+    "nature": "Advances received / (returned) against Agreement to Sell",
+    "amount_cr": 1.8
+   },
+   {
+    "party": "Manjula Lodha",
+    "nature": "Advances received / (returned) against Agreement to Sell",
+    "amount_cr": 0
+   },
+   {
+    "party": "Vinti Lodha",
+    "nature": "Income from Property Development",
+    "amount_cr": 0.25
+   },
+   {
+    "party": "Palava Induslogic 2 Limited",
+    "nature": "Income from Construction Contracts",
+    "amount_cr": 5.2
+   },
+   {
+    "party": "Palava Induslogic 4 Limited",
+    "nature": "Income from Construction Contracts",
+    "amount_cr": 17.2
+   },
+   {
+    "party": "Bellissimo In City FC Mumbai Private Limited",
+    "nature": "Income from Construction Contracts",
+    "amount_cr": 16.7
+   },
+   {
+    "party": "Janus Logistics and Industrial Parks Private Limited",
+    "nature": "Income from Construction Contracts",
+    "amount_cr": 8.7
+   },
+   {
+    "party": "One Box Warehouse Private Limited",
+    "nature": "Income from Construction Contracts",
+    "amount_cr": 1.6
+   },
+   {
+    "party": "Bellissimo Digital Infrastructure Development Management Private Limited",
+    "nature": "Income from Construction Contracts",
+    "amount_cr": 7.7
+   },
+   {
+    "party": "Palava Induslogic 4 Limited",
+    "nature": "Sale of Building Materials",
+    "amount_cr": 15.2
+   },
+   {
+    "party": "Palava Induslogic 2 Limited",
+    "nature": "Sale of Building Materials",
+    "amount_cr": 20.9
+   },
+   {
+    "party": "Janus Logistics and Industrial Parks Private Limited",
+    "nature": "Sale of Building Materials",
+    "amount_cr": 15.5
+   },
+   {
+    "party": "One Box Warehouse Private Limited",
+    "nature": "Sale of Building Materials",
+    "amount_cr": 14.2
+   },
+   {
+    "party": "Bellissimo In City FC Mumbai 1 Private Limited",
+    "nature": "Sale of Building Materials",
+    "amount_cr": 8.5
+   },
+   {
+    "party": "Bellissimo In City FC Mumbal 1 Private Limited",
+    "nature": "Salary and Wages Recovered",
+    "amount_cr": 0
+   },
+   {
+    "party": "Sambhavnath Infrabuild and Farms Private Limited",
+    "nature": "Purchase of Trading and Building Materials",
+    "amount_cr": 49.5
+   },
+   {
+    "party": "Elita Devlopers Private Limited",
+    "nature": "Purchase of Trading and Building Materials",
+    "amount_cr": 0.6
+   },
+   {
+    "party": "Rajinder Pal Singh",
+    "nature": "Remuneration paid",
+    "amount_cr": 0.9
+   },
+   {
+    "party": "Ashwini Kumar",
+    "nature": "Commission and Sitting Fees",
+    "amount_cr": 0
+   },
+   {
+    "party": "Lodha Charitable Trust",
+    "nature": "Donation / Corporate Social Responsibility",
+    "amount_cr": 38.3
+   },
+   {
+    "party": "One Box Warehouse Private Limited",
+    "nature": "Loans / Advances given / (returned) - Net",
+    "amount_cr": 11.1
+   },
+   {
+    "party": "Palava Induslogic 2 Limited",
+    "nature": "Loans / Advances given / (returned) - Net",
+    "amount_cr": -0.1
+   },
+   {
+    "party": "Opexefi Services Private Limited",
+    "nature": "Loans / Advances given / (returned) - Net",
+    "amount_cr": -5.9
+   },
+   {
+    "party": "Janus Logistics and Industrial Parks Private Limited",
+    "nature": "Loans / Advances given / (returned) - Net",
+    "amount_cr": 3.7
+   },
+   {
+    "party": "Sambhavnath Trust",
+    "nature": "Advance Received / (Returned)",
+    "amount_cr": 1.8
+   },
+   {
+    "party": "Manjula Lodha",
+    "nature": "Advance Received / (Returned)",
+    "amount_cr": -0.1
+   },
+   {
+    "party": "Elita Developers Private Limited",
+    "nature": "Advance against Purchase of Inventory/ (Returned)",
+    "amount_cr": 0
+   },
+   {
+    "party": "Pleasant Investments Management LLP",
+    "nature": "Redemption of Investments",
+    "amount_cr": 514.3
+   },
+   {
+    "party": "Palava Induslogic 2 Limited",
+    "nature": "Other Operating Income",
+    "amount_cr": 7.4
+   },
+   {
+    "party": "Palava Induslogic 4 Limited",
+    "nature": "Other Operating Income",
+    "amount_cr": 0.2
+   },
+   {
+    "party": "Homecraft Devlelopers and Farms Private Limited",
+    "nature": "Dividend Paid",
+    "amount_cr": 10.6
+   },
+   {
+    "party": "Pleasant Investments Management LLP",
+    "nature": "Investments",
+    "amount_cr": 476.2
+   },
+   {
+    "party": "Odeon Constructions And Developers Private Limited",
+    "nature": "Cost of development rights",
+    "amount_cr": 11.2
+   },
+   {
+    "party": "Related parties",
+    "nature": "Loans & advances",
+    "amount_cr": null
+   },
+   {
+    "party": "Related parties",
+    "nature": "Investments",
+    "amount_cr": null
    }
   ],
   "litigation": [
@@ -2484,7 +3764,16 @@
    "Disputed Demands of Customers excluding amounts not ascertainable",
    "Disputed Taxation Matters",
    "Disputed Land and other Legal cases",
-   "Pending litigations impact on consolidated financial position disclosed in Note 43(c)"
+   "Pending litigations impact on consolidated financial position disclosed in Note 43(c)",
+   "No individual was denied access to the Audit Committee during the year. During FY26, 19 complaints of professional misconduct were received and resolved.",
+   "Number of complaints filed during the year (POSH): 1; Number of complaints disposed off during the year: Nil; Number of complaints pending at end of the year: 1 (Disposed off in May 2026).",
+   "Disputed Demands of Customers excluding amounts not ascertainable: Rs 229 million",
+   "Disputed Taxation Matters: Rs 585 million",
+   "Disputed Land and other Legal cases: Rs 278 million",
+   "Pending appeals filed by Income Tax Department against favourable orders - management confident of favourable outcome",
+   "Criminal proceedings arising from irregularities in certain land dealings and misuse of position by a former Executive Director are ongoing.",
+   "Pending litigations disclosed in Note 43(c) to consolidated financial statements",
+   "During the year, the management found that one of the Company's Executive Directors had made incomplete disclosures regarding his interests outside the Company. He was consequently asked to resign from all his positions with the Company, and his conduct was referred for further investigation with the assistance of external experts. The investigation indicated irregularities in certain land dealings and misuse of his position, pursuant to which the Company took action against him on both civil and criminal front. As per advise of the Board, civil actions were subsequently settled against recovery of assets from him as per consent terms, while criminal proceedings arising therefrom before the appropriate authorities are ongoing."
   ],
   "contingent_liabilities": [
    {
@@ -2670,6 +3959,30 @@
    {
     "nature": "Disputed Land and other Legal cases",
     "amount_cr": 30.1
+   },
+   {
+    "nature": "Goods & Services Tax Transition Credit - Financial Year 2017-18",
+    "amount_cr": 1.02
+   },
+   {
+    "nature": "Goods & Services Tax Transition Credit - Financial Year 2017-18",
+    "amount_cr": 0.24
+   },
+   {
+    "nature": "Goods & Services Tax Transition Credit - Financial Year 2017-18",
+    "amount_cr": 0.09
+   },
+   {
+    "nature": "Goods & Services Tax Transition Credit - Financial Year 2017-18",
+    "amount_cr": 9.39
+   },
+   {
+    "nature": "Corporate Guarantees Given (outstanding amount of loan/balances guaranteed)",
+    "amount_cr": 1200
+   },
+   {
+    "nature": "Letter of comfort issued (outstanding amount of loan/balances guaranteed)",
+    "amount_cr": 0
    }
   ]
  }

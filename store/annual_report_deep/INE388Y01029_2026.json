@@ -5,8 +5,8 @@
  "src": "https://nsearchives.nseindia.com/annual_reports/AR_30133_NYKAA_2025_2026_A_26389219_01082026194240.pdf",
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 1282476,
- "chunks": 25,
- "chunks_ok": 25,
+ "chunks": 48,
+ "chunks_ok": 48,
  "reread": 0,
  "facts": {
   "business": {
@@ -191,6 +191,41 @@
      "name": "Sale of products",
      "share_of_revenue_pct": 100,
      "note": "Revenue from sale of products via selected platforms, single line of business"
+    },
+    {
+     "name": "Marketing support and marketplace service",
+     "share_of_revenue_pct": 10,
+     "note": ""
+    },
+    {
+     "name": "B2B marketplace transaction fees",
+     "share_of_revenue_pct": null,
+     "note": "Revenue recognised when services are rendered, generally at the time underlying sales have been concluded."
+    },
+    {
+     "name": "Marketing support services",
+     "share_of_revenue_pct": null,
+     "note": "Revenue from advertisement services recognised when advertisement is displayed; visibility services provided to brands at retail outlets."
+    },
+    {
+     "name": "Advertising revenue",
+     "share_of_revenue_pct": null,
+     "note": "Derived from displaying web and application-based banner ads and sale of online advertisements; recognised based on output method and practical expedient to recognise revenue on amount to which Group has right to invoice."
+    },
+    {
+     "name": "Marketing support revenue",
+     "share_of_revenue_pct": null,
+     "note": "Advertisement services to suppliers related to sale of product business"
+    },
+    {
+     "name": "Income from marketplace services",
+     "share_of_revenue_pct": 3.7,
+     "note": "Platform services to marketplace vendors"
+    },
+    {
+     "name": "Logistics services income",
+     "share_of_revenue_pct": null,
+     "note": "Shipping and delivery charges"
     }
    ],
    "customers": [
@@ -240,7 +275,13 @@
     "tech-savvy consumers in India, with a particular focus on Gen Z and millennial demographics",
     "End consumers",
     "Value chain partners",
-    "Consumers"
+    "Consumers",
+    "tech-savvy consumers in India",
+    "Gen Z and millennial demographics",
+    "B2B dealers/distributors",
+    "Suppliers (for marketing services)",
+    "Marketplace vendors",
+    "The Group does not have revenue from transactions with a single external customer amounting to 10% or more of the total revenue."
    ],
    "geographies": [
     {
@@ -286,6 +327,14 @@
     {
      "name": "India",
      "share_pct": 100
+    },
+    {
+     "name": "Within India",
+     "share_pct": 99.5
+    },
+    {
+     "name": "Outside India",
+     "share_pct": null
     }
    ],
    "value_chain_position": "manufacturer",
@@ -320,7 +369,9 @@
     "Clean Beauty",
     "beauty, fashion and personal care (BPC) products",
     "beauty",
-    "personal care"
+    "personal care",
+    "beauty and personal care consumers",
+    "Nutraceuticals"
    ],
    "brands_or_certifications": [
     "Nykaa Cosmetics",
@@ -437,7 +488,11 @@
     "Wellspring programme",
     "cruelty-free",
     "vegan",
-    "clean"
+    "clean",
+    "LBB (content platform)",
+    "Nykaa owned brands",
+    "Nudge Wellness",
+    "Iluminar"
    ],
    "plants": [
     {
@@ -498,7 +553,9 @@
     "Packaging materials",
     "Recycled-content packaging materials",
     "Ingredients for formulations",
-    "Packaging materials (recycled paper/board, recycled plastic)"
+    "Packaging materials (recycled paper/board, recycled plastic)",
+    "Packaging materials (recycled plastic, paper, corrugated boxes)",
+    "Packing materials"
    ],
    "competitors_named": [
     "New e-commerce platforms",
@@ -671,7 +728,28 @@
     "Audit trail feature not enabled at database level for legacy accounting software; certain users have access to make direct changes not logged at application layer",
     "For new accounting software implemented from January 01, 2026, certain users have access to make direct changes not logged at application layer; SOC report does not explicitly mention if audit trail controls were enabled at database layer",
     "For one supporting software implemented w.e.f. January 01, 2026, audit trail was not enabled throughout the period",
-    "For third-party operated software applications, unable to comment on whether audit trail feature was enabled and operated throughout the year or whether there were instances of tampering"
+    "For third-party operated software applications, unable to comment on whether audit trail feature was enabled and operated throughout the year or whether there were instances of tampering",
+    "Corporate Governance Certificate states compliance except for matter stated below (matter not specified in provided text)",
+    "The assurance does not include assurance of value chain disclosures. Value chain disclosures are presently voluntary and deferred under SEBI circular dated 28 March 2025 and are therefore excluded from the scope of this assurance engagement.",
+    "TUVI did not perform any assurance procedures on the prospective information disclosed in the BRSR, including targets, expectations, and ambitions. Consequently, TUVI draws no conclusion on the prospective information.",
+    "Financial figures were not independently assured under this engagement; Nykaa remains responsible for the appropriate application and disclosure of financial data.",
+    "Modification relating to maintenance of accounts: Company migrated to new accounting software from legacy software during the year; audit trail feature not enabled at database level for legacy software and certain users have access to make direct changes not logged at application layer; for new software implemented from January 01, 2026, audit trail enabled at application layer but certain users have access to make direct changes not logged; for database layer, SOC report does not explicitly mention if audit trail controls were enabled; in respect of one supporting software implemented w.e.f. January 01, 2026, audit trail facility was not enabled throughout the period; for third-party operated software applications, unable to comment on whether audit trail feature was enabled and operated throughout the year or whether there were instances of tampering",
+    "Audit trail facility not enabled at database level in legacy ERP",
+    "Certain users have access to make direct changes not logged at application layer in legacy ERP",
+    "In new ERP (from Jan 1, 2026), audit trail enabled at application layer but certain users have access to make direct changes not logged",
+    "SOC report for new ERP database layer does not explicitly mention if audit trail controls were enabled",
+    "One procurement application (implemented Jan 1, 2026) had audit trail not enabled throughout period",
+    "Other supporting applications: audit trail enabled at database layer from Oct 1, 2025, but not accurately enabled at application layer for certain applications",
+    "Third-party payroll/procurement software: SOC report obtained confirming audit trail enabled",
+    "Third-party raw material consumption software (up to Dec 31, 2025): SOC report not obtained",
+    "Qualifications in CARO reports: FSN E-Commerce Ventures Limited (Holding) - Clause (iii)(e); Nykaa E-retail Limited (Subsidiary) - Clause (xi)(a) and (xi)(b); Dot & Key Wellness (Subsidiary) - Clause (xi)(a) and (xi)(b)",
+    "Emphasis on audit trail deficiencies: legacy accounting software audit trail not enabled at database level; certain users have access to make direct changes not logged at application layer; for new accounting software from Jan 1, 2026, certain users have access to make direct changes not logged; SOC report does not explicitly mention audit trail controls at database layer; one supporting software implemented w.e.f. Jan 1, 2026 had audit trail not enabled throughout period; for third-party operated software till Dec 31, 2025, absence of SOC report prevents comment on audit trail operation and tampering",
+    "Audit trail facility not enabled at database level for legacy accounting software",
+    "Certain users have access to make direct changes not logged at application layer in legacy software",
+    "Audit trail not enabled for one procurement application implemented January 1, 2026",
+    "Audit trail not enabled accurately for certain applications at application layer",
+    "SOC report for ERP service provider does not explicitly mention if audit trail controls were enabled at database layer",
+    "Management not in possession of SOC report for third-party raw material consumption software (up to December 31, 2025)"
    ],
    "opinion": "unmodified",
    "key_audit_matters": [
@@ -687,7 +765,15 @@
     "Impairment assessment of the Company's interest in subsidiaries including loans given",
     "Revenue recognition due to complexity of systems, significance of volumes of data processed, dynamic evolving pricing with discounts and operation in highly competitive marketplace",
     "Assessment of carrying value of inventories due to significance of balance and involvement of estimations in assessment of slow moving, obsolete, expired and damaged inventories and determination of net realizable value",
-    "Recognition of Deferred Tax Assets (net) due to significance of judgment and estimates involved in management's assessment of likelihood and magnitude of forecasting future taxable profits"
+    "Recognition of Deferred Tax Assets (net) due to significance of judgment and estimates involved in management's assessment of likelihood and magnitude of forecasting future taxable profits",
+    "GHG emissions (Scope 1, 2, 3)",
+    "Water withdrawal, consumption and discharge",
+    "Waste generation, recovery and disposal",
+    "Percentage of input material sourced from MSMEs and within India",
+    "Job creation in smaller towns (wage cost by location category)",
+    "Revenue recognition - complexity of systems, significance of volumes of data processed, dynamic evolving pricing with discounts, operation in highly competitive marketplace",
+    "Assessment of carrying value of inventories - inventories of Rs 1,642.16 crores as at March 31, 2026, significant judgment required in assessing slow moving/obsolete inventory and determination of net realizable value",
+    "Recognition of Deferred Tax Assets (net) - total deferred tax asset of Rs 268.78 crores as at March 31, 2026, significant judgments and estimates involved in forecasting future taxable profits"
    ]
   },
   "governance": {
@@ -768,6 +854,26 @@
     {
      "name": "Falguni Nayar (through family trust)",
      "pct": 21.03
+    },
+    {
+     "name": "Anchit Nayar Family Trust",
+     "pct": 3.44
+    },
+    {
+     "name": "Adwaita Nayar Family Trust",
+     "pct": 3.44
+    },
+    {
+     "name": "Adwaita Nayar - Sanjay Nayar Family Trust",
+     "pct": 1.55
+    },
+    {
+     "name": "Anchit Nayar - Sanjay Nayar Family Trust",
+     "pct": 1.55
+    },
+    {
+     "name": "Sanjay Nayar Family Trust",
+     "pct": null
     }
    ],
    "board_composition": {
@@ -847,7 +953,34 @@
     "Mr. Santosh Desai - Independent Director w.e.f July 15, 2024",
     "Mr. Neelabja Chakrabarty - Company Secretary till September 30, 2025",
     "Mr. Chetan Sharma - Company Secretary and Compliance Officer w.e.f November 26, 2025",
-    "Mr. Dipak Gupta - Independent Director w.e.f October 01, 2025"
+    "Mr. Dipak Gupta - Independent Director w.e.f October 01, 2025",
+    "Mr. Dipak Gupta (DIN: 00004771) appointed as Independent Director for first term of 5 years from October 01, 2025",
+    "Ms. Falguni Nayar (DIN: 00003633) re-appointed as Executive Chairperson, Managing Director & CEO for 5 years from February 12, 2026",
+    "Dr. Chetan Sharma (Membership No. F8352) appointed as Company Secretary, Compliance Officer and KMP from November 26, 2025",
+    "Re-appointment of Ms. Adwaita Nayar (DIN: 07931382) as Whole-Time Director for 5 years from July 01, 2026 (subject to approval)",
+    "Approval of payment of remuneration to Ms. Adwaita Nayar for 5 years (subject to approval)",
+    "Re-appointment of Mr. Anchit Nayar (DIN: 08351358) as Whole-Time Director for 5 years from July 01, 2026 (subject to approval)",
+    "Approval of payment of remuneration to Mr. Anchit Nayar for 5 years (subject to approval)",
+    "Re-appointment of Ms. Anita Ramachandran (DIN: 00118188) as Independent Director for second term of 5 years from July 15, 2026 and approval for continuation after age 75 (subject to approval)",
+    "Re-appointment of Mr. Milind Sarwate (DIN: 00109854) as Independent Director for second term of 5 years from July 15, 2026 (subject to approval)",
+    "Mr. Seshashayee Sridhara ceased to be a Member of the Audit Committee w.e.f. May 30, 2025.",
+    "Mr. Santosh Desai ceased to be a Member of the Audit Committee w.e.f. October 01, 2025.",
+    "Mr. Dipak Gupta was inducted as a Member of the Audit Committee w.e.f. October 01, 2025.",
+    "Mr. Dipak Gupta has been inducted as a Member of the Nomination and Remuneration Committee w.e.f. April 27, 2026.",
+    "Mr. Milind Sarwate ceased to be a Director of Hexaware Technologies Limited w.e.f. April 25, 2026.",
+    "Mr. Santosh Desai - Independent Director w.e.f. July 15, 2024",
+    "Mr. Dipak Gupta - Independent Director w.e.f. October 1, 2025",
+    "Mr. Chetan Sharma - Company Secretary and Compliance Officer w.e.f. November 26, 2025",
+    "Mr. Dipak Gupta appointed as Independent Director w.e.f October 01, 2025",
+    "Mr. Neelabja Chakrabarty ceased as Company Secretary on September 30, 2025",
+    "Mr. Chetan Sharma appointed as Company Secretary and Compliance Officer w.e.f November 26, 2025",
+    "Mr. Sanjay Nayar (DIN: 00002615) retires by rotation and is eligible for re-appointment",
+    "Mr. Milan Khakhar (DIN: 00394065) retires by rotation and is eligible for re-appointment",
+    "Appointment of M/s. Walker Chandiok & Co. LLP as Statutory Auditors for 5 years from 14th AGM to 19th AGM",
+    "Appointment of M/s. Walker Chandiok & Co. LLP as Statutory Auditors for five consecutive years from conclusion of 14th AGM till conclusion of 19th AGM, replacing M/s. S.R. Batliboi & Associates LLP whose term ends at 14th AGM.",
+    "Mr. Neelabja Chakrabarty ceased as Company Secretary and Compliance Officer w.e.f. September 30, 2025",
+    "Dr. Chetan Sharma appointed as Company Secretary and Compliance Officer w.e.f. November 26, 2025",
+    "Mr. Dipak Gupta appointed as Independent Director w.e.f. October 01, 2025"
    ],
    "auditor_change": "M/s. S. N. Ananthasubramanian & Co. appointed as Secretarial Auditors for 5 years from FY 2025-26 to FY 2029-30"
   },
@@ -1072,6 +1205,66 @@
     {
      "name": "Mr. Chetan Sharma",
      "role": "Company Secretary and Compliance Officer"
+    },
+    {
+     "name": "Dr. Chetan Sharma",
+     "role": "Company Secretary & Compliance Officer (from November 26, 2025)"
+    },
+    {
+     "name": "Ms. Falguni Nayar",
+     "role": "Executive Chairperson, Managing Director & CEO"
+    },
+    {
+     "name": "Chief Financial Officer (CFO)",
+     "role": "Member of ESG Core Committee"
+    },
+    {
+     "name": "Chief Human Resources Officer (CHRO)",
+     "role": "Member of ESG Core Committee"
+    },
+    {
+     "name": "Chief Information Officer (CIO)",
+     "role": "Member of ESG Core Committee"
+    },
+    {
+     "name": "ESG Lead",
+     "role": "Oversees day-to-day management and implementation of ESG initiatives"
+    },
+    {
+     "name": "Mr. Santosh Desai",
+     "role": "Independent Director (w.e.f. July 15, 2024)"
+    },
+    {
+     "name": "Mr. Dipak Gupta",
+     "role": "Independent Director (w.e.f. October 1, 2025)"
+    },
+    {
+     "name": "Mr. Chetan Sharma",
+     "role": "Company Secretary and Compliance Officer (w.e.f. November 26, 2025)"
+    },
+    {
+     "name": "Mrs. Adwaita Nayar",
+     "role": "Executive Director"
+    },
+    {
+     "name": "Mr. Dipak Gupta",
+     "role": "Independent Director (w.e.f October 01, 2025)"
+    },
+    {
+     "name": "Mr. Chetan Sharma",
+     "role": "Company Secretary and Compliance Officer (w.e.f November 26, 2025)"
+    },
+    {
+     "name": "Mr. Sanjay Nayar",
+     "role": "Non-Executive (Non-Independent) Director"
+    },
+    {
+     "name": "Mr. Milan Khakhar",
+     "role": "Non-Executive (Non-Independent) Director"
+    },
+    {
+     "name": "Ms. Falguni Nayar",
+     "role": "Executive Chairperson, Managing Director and CEO"
     }
    ],
    "employees": 4000,
@@ -1218,6 +1411,26 @@
     "item": "Capital commitments",
     "amount_cr": 8.14,
     "timeline": "As at March 31, 2026"
+   },
+   {
+    "item": "Capital commitments (contracts remaining to be executed on capital account, net of advances)",
+    "amount_cr": 41.73,
+    "timeline": "As at March 31, 2026"
+   },
+   {
+    "item": "Segment capital expenditure (Property, plant and equipment, capital work-in-progress, intangible assets)",
+    "amount_cr": 155.94,
+    "timeline": "FY2025"
+   },
+   {
+    "item": "Addition to Right of Use assets",
+    "amount_cr": 236.08,
+    "timeline": "FY2025"
+   },
+   {
+    "item": "Total Capital Expenditure",
+    "amount_cr": 392.02,
+    "timeline": "FY2025"
    }
   ],
   "orders_or_contracts": [
@@ -1324,6 +1537,10 @@
    {
     "statement": "The Board of Directors at their meeting held on 12th August, 2025 approved the acquisition of remaining 40% stake in Nudge Wellness Private Limited (Nudge), thus making Nudge a wholly-owned subsidiary of the Company. The acquisition was completed in the month of February, 2026.",
     "value_cr": null
+   },
+   {
+    "statement": "Acquisition of remaining 40% stake in Nudge Wellness Private Limited from Onesto Labs Private Limited for a total consideration of Rs 0.1426 crore through an off-market transaction.",
+    "value_cr": 0.1426
    }
   ],
   "risks": [
@@ -1399,7 +1616,37 @@
    "Credit risk",
    "Liquidity risk",
    "Credit risk from trade receivables and lease deposits with landlords",
-   "Liquidity risk from inability to meet financial obligations on a timely basis"
+   "Liquidity risk from inability to meet financial obligations on a timely basis",
+   "Product safety and quality risks linked to third-party suppliers and partner manufacturers",
+   "Customer-related risks from service delivery breakdowns, non-compliant promotional messaging, evolving legal obligations",
+   "Supply chain sensitivity to geopolitical developments, climate-related events, infrastructure limitations, sustainability expectations",
+   "Data privacy and cybersecurity risks including unauthorized access, misuse or fraud",
+   "E-waste and expired products are accumulated internally until they reach a defined threshold for disposal, which may cause variations in annual disposal volumes.",
+   "Audit trail feature not enabled at database level for legacy accounting software and certain users have access to make direct changes not logged at application layer",
+   "For new accounting software implemented from January 01, 2026, audit trail enabled at application layer but certain users have access to make direct changes not logged; for database layer, SOC report does not explicitly mention if audit trail controls were enabled",
+   "In respect of one supporting software implemented w.e.f. January 01, 2026, audit trail (edit log) facility was not enabled throughout the period",
+   "For third-party operated software applications, unable to comment on whether audit trail feature with respect to third-party operated software applications was enabled and operated throughout the year for all relevant transactions recorded in these software applications or whether there were any instances of the audit trail feature being tampered with",
+   "Regulatory risk from new Labour Codes implementation",
+   "Audit trail control deficiencies in ERP and peripheral systems",
+   "Credit risk from trade receivables, security deposits, and financial instruments/cash deposits",
+   "Liquidity risk - risk that the Company may not be able to meet its financial obligations on a timely basis",
+   "Material weakness in internal financial controls due to audit trail not enabled at database level for legacy accounting software and certain users having access to make direct changes not logged at application layer",
+   "Audit trail feature not enabled throughout the period for one supporting software implemented w.e.f. January 01, 2026",
+   "For new accounting software implemented from January 01, 2026, certain users have access to make direct changes which are not logged; SOC report from ERP service provider does not explicitly mention if audit trail controls were enabled at database layer",
+   "In absence of Service Organisation Controls report on audit trail for one third-party operated software operated till December 31, 2025, unable to comment on whether audit trail feature was enabled and operated throughout the year or whether there were instances of tampering",
+   "Foreign currency risk on trade payables and advances to vendors",
+   "Credit risk from trade receivables and security deposits",
+   "Liquidity risk in meeting financial obligations",
+   "Misappropriation of inventory at subsidiary warehouse",
+   "Regulatory changes from new Labour Codes",
+   "Disputed tax matters (direct and indirect)",
+   "Consumer litigation",
+   "Audit trail not enabled at database level for legacy ERP system",
+   "Certain users have access to make direct changes not logged at application layer in legacy ERP",
+   "Audit trail not enabled for one procurement application implemented January 1, 2026",
+   "Audit trail not enabled accurately for certain applications at application layer",
+   "Management not in possession of SOC report for third-party raw material consumption software (up to December 31, 2025)",
+   "Put option liability for Dot & Key increased from Rs 135.88 crore to Rs 271.11 crore due to fair valuation"
   ],
   "subsidiaries": [
    {
@@ -1866,6 +2113,261 @@
     "name": "Nykaa Fashion Limited",
     "holding_pct": null,
     "business": "Wholly Owned Subsidiary"
+   },
+   {
+    "name": "FSN Brands Marketing Private Limited",
+    "holding_pct": 100.0,
+    "business": "Marketing"
+   },
+   {
+    "name": "Nykaa E-Retail Limited",
+    "holding_pct": 100.0,
+    "business": "E-Retail"
+   },
+   {
+    "name": "Nykaa-KK Beauty Private Limited",
+    "holding_pct": 51.0,
+    "business": "Beauty"
+   },
+   {
+    "name": "Nykaa Fashion Limited",
+    "holding_pct": 100.0,
+    "business": "Fashion"
+   },
+   {
+    "name": "FSN International Private Limited",
+    "holding_pct": 100.0,
+    "business": "International"
+   },
+   {
+    "name": "Nykaa Foundation",
+    "holding_pct": 100.0,
+    "business": "Foundation"
+   },
+   {
+    "name": "Dot & Key Wellness Private Limited",
+    "holding_pct": 100.0,
+    "business": "Wellness"
+   },
+   {
+    "name": "Nudge Wellness Private Limited",
+    "holding_pct": 100.0,
+    "business": "Wellness"
+   },
+   {
+    "name": "Earth Rhythm Private Limited",
+    "holding_pct": 75.83,
+    "business": "Wellness"
+   },
+   {
+    "name": "Nykaa E-Retail Limited",
+    "holding_pct": null,
+    "business": "Material Subsidiary"
+   },
+   {
+    "name": "FSN Brands Marketing Private Limited",
+    "holding_pct": null,
+    "business": "Material Subsidiary"
+   },
+   {
+    "name": "Nykaa Fashion Limited",
+    "holding_pct": null,
+    "business": "100% Subsidiary"
+   },
+   {
+    "name": "Nykaa Distribution",
+    "holding_pct": null,
+    "business": "Subsidiary"
+   },
+   {
+    "name": "FSN Brands Marketing Private Limited",
+    "holding_pct": null,
+    "business": "Brand marketing"
+   },
+   {
+    "name": "FSN Brands Marketing Private Limited",
+    "holding_pct": null,
+    "business": "Beauty and personal care brand marketing"
+   },
+   {
+    "name": "Nykaa-KK Beauty Private Limited",
+    "holding_pct": null,
+    "business": "Beauty products"
+   },
+   {
+    "name": "Nykaa Fashion Limited",
+    "holding_pct": null,
+    "business": "Fashion e-commerce"
+   },
+   {
+    "name": "FSN International Limited",
+    "holding_pct": null,
+    "business": "International operations holding company"
+   },
+   {
+    "name": "Nykaa International UK Limited",
+    "holding_pct": null,
+    "business": "UK subsidiary of FSN International"
+   },
+   {
+    "name": "FSN Global FZE",
+    "holding_pct": null,
+    "business": "UAE subsidiary of FSN International"
+   },
+   {
+    "name": "Nudge Wellness Private Limited",
+    "holding_pct": null,
+    "business": "Wellness products"
+   },
+   {
+    "name": "Nykaa Foundation",
+    "holding_pct": null,
+    "business": "CSR foundation"
+   },
+   {
+    "name": "Iluminar Media Limited",
+    "holding_pct": null,
+    "business": "Media company (merged with Nykaa Fashion Limited w.e.f. April 1, 2024)"
+   },
+   {
+    "name": "Nessa International Holdings Limited",
+    "holding_pct": null,
+    "business": "Subsidiary of FSN International Limited"
+   },
+   {
+    "name": "FSN Distribution Limited",
+    "holding_pct": null,
+    "business": "Distribution business (eB2B demerged to Nykaa E-Retail)"
+   },
+   {
+    "name": "Dot & Key Wellness Limited",
+    "holding_pct": null,
+    "business": "Wellness and skincare brand"
+   },
+   {
+    "name": "Earth Rhythm Private Limited",
+    "holding_pct": null,
+    "business": "Personal care brand (associate till Nov 25, 2024, then subsidiary)"
+   },
+   {
+    "name": "Nykaa Essentials Private Limited",
+    "holding_pct": null,
+    "business": "Essential products"
+   },
+   {
+    "name": "Nykaa E-retail Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Dot & Key Wellness",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Dot & Key Wellness Limited (Formerly known as Dot & Key Wellness Private Limited)",
+    "holding_pct": null,
+    "business": "Beauty and wellness"
+   },
+   {
+    "name": "Iluminar Media Limited (Formerly Iluminar Media Private Limited)",
+    "holding_pct": null,
+    "business": "Media (merged with Nykaa Fashion Limited in current year)"
+   },
+   {
+    "name": "Earth Rhythm Private Limited (ERPL)",
+    "holding_pct": null,
+    "business": "Beauty and wellness"
+   },
+   {
+    "name": "Nykaa E-retail Limited",
+    "holding_pct": 100,
+    "business": "E-commerce retail"
+   },
+   {
+    "name": "FSN Brands Marketing Private Limited",
+    "holding_pct": 100,
+    "business": "Brand marketing"
+   },
+   {
+    "name": "Nykaa Fashion Limited",
+    "holding_pct": 100,
+    "business": "Fashion retail"
+   },
+   {
+    "name": "Nykaa KK Beauty Private Limited",
+    "holding_pct": 51,
+    "business": "Beauty products"
+   },
+   {
+    "name": "FSN International Limited",
+    "holding_pct": 100,
+    "business": "International operations"
+   },
+   {
+    "name": "FSN Distribution Limited",
+    "holding_pct": 100,
+    "business": "Distribution"
+   },
+   {
+    "name": "Dot & Key Wellness Limited",
+    "holding_pct": 90.06,
+    "business": "Skincare, personal care and nutraceuticals"
+   },
+   {
+    "name": "Earth Rhythm Private Limited",
+    "holding_pct": 75.83,
+    "business": "Skincare backed by scientific research"
+   },
+   {
+    "name": "Nykaa Essentials Private Limited",
+    "holding_pct": 100,
+    "business": "Essential products"
+   },
+   {
+    "name": "Nykaa International UK Limited",
+    "holding_pct": 100,
+    "business": "UK operations"
+   },
+   {
+    "name": "FSN Global FZE",
+    "holding_pct": 100,
+    "business": "UAE operations"
+   },
+   {
+    "name": "Nessa International Holdings Limited and its subsidiaries",
+    "holding_pct": 55,
+    "business": "Middle East operations (UAE, Oman, Kuwait, Saudi Arabia, Qatar)"
+   },
+   {
+    "name": "Epimoney Private Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Nykaa International UK Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Nessa International Holdings Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Nysaa Beauty LLC",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Nysaa Distribution FZE",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Nysaa Beauty Bahrain WLL",
+    "holding_pct": null,
+    "business": ""
    }
   ],
   "borrowings": [
@@ -1943,6 +2445,91 @@
     "lender_or_type": "Lease liabilities",
     "amount_cr": 26.0,
     "note": "Carrying value as at March 31, 2026; maturity: Less than 1 year Rs 9.56 cr, 1 to 5 years Rs 22.06 cr"
+   },
+   {
+    "lender_or_type": "Loan from related party",
+    "amount_cr": 95.0,
+    "note": "Interest rate 8.00%-9.00% p.a.; tenure 3 years"
+   },
+   {
+    "lender_or_type": "Banks (working capital demand loans)",
+    "amount_cr": 182.0,
+    "note": "Floating interest rates, part of financial liabilities at amortised cost"
+   },
+   {
+    "lender_or_type": "Lease liabilities",
+    "amount_cr": 26.0,
+    "note": "Effective interest rate 9.45% to 10.50%, premises for offices and warehouses, lease terms 2-5 years"
+   },
+   {
+    "lender_or_type": "Borrowings",
+    "amount_cr": 182.0,
+    "note": "As at March 31, 2026; Carrying value 182.00 crore (Less than 1 year: 87.00 crore, 1 to 5 years: 95.00 crore)"
+   },
+   {
+    "lender_or_type": "Borrowings",
+    "amount_cr": 75.74,
+    "note": "As at March 31, 2025; Carrying value 75.74 crore (Less than 1 year: 75.74 crore)"
+   },
+   {
+    "lender_or_type": "Non-current borrowings",
+    "amount_cr": 18.33,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Current borrowings",
+    "amount_cr": 728.88,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Term loan from Bank",
+    "amount_cr": 18.33,
+    "note": "Secured by first pari passu charge on current assets and movable fixed assets; weighted average rate 7.9%-9.1% p.a."
+   },
+   {
+    "lender_or_type": "9.25% non-convertible debentures (unsecured)",
+    "amount_cr": 62.5,
+    "note": "Repayable in one final installment of Rs 62.50 crore on August 12, 2026"
+   },
+   {
+    "lender_or_type": "Working capital loan from banks (secured)",
+    "amount_cr": 627.74,
+    "note": "Secured by hypothecation of book debts, current assets and movable PPE; payable on demand"
+   },
+   {
+    "lender_or_type": "Working capital loan from banks (unsecured)",
+    "amount_cr": 10.0,
+    "note": "Payable on demand"
+   },
+   {
+    "lender_or_type": "Current maturities of term loan from bank",
+    "amount_cr": 28.89,
+    "note": "Includes loans repayable in 6 equal quarterly installments (next due July 8, 2026) and 7 equal quarterly installments (next due October 11, 2026)"
+   },
+   {
+    "lender_or_type": "Current maturities of unsecured debentures",
+    "amount_cr": 62.5,
+    "note": "9.25% debentures due August 12, 2026"
+   },
+   {
+    "lender_or_type": "Borrowings (banks)",
+    "amount_cr": 747.21,
+    "note": "Carrying value as at March 31, 2026; includes short-term working capital demand loans with floating interest rates"
+   },
+   {
+    "lender_or_type": "Lease liabilities",
+    "amount_cr": 490.6,
+    "note": "Effective interest rate ranges between 9.36%-11.50% as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Gross debt",
+    "amount_cr": 747.21,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Gross debt",
+    "amount_cr": 961.36,
+    "note": "As at March 31, 2025"
    }
   ],
   "litigation": [
@@ -1961,7 +2548,23 @@
    "Provision for litigation of Rs 2.69 crore as at March 31, 2026 (Rs 0.47 crore as at March 31, 2025)",
    "VAT assessment order for FY 2016-17 with demand of Rs 1.15 crore (Rs 0.54 crore paid, Rs 0.61 crore disputed)",
    "Order for FY 2018-19 on ITC availment from cancelled suppliers demanding Rs 0.10 crore",
-   "Order for FY 2020-21 imposing tax on commission on financial guarantee amounting to Rs 2.23 crore"
+   "Order for FY 2020-21 imposing tax on commission on financial guarantee amounting to Rs 2.23 crore",
+   "No such cases observed in the reporting period (anti-competitive conduct).",
+   "No adverse orders in intellectual property related disputes involving traditional knowledge.",
+   "Maharashtra Goods and Services Tax, 2017 - GST (SGST) - Rs 0.04 crore - FY 2017-18 - Joint Commissioner of Sales Tax (Appeal)-I",
+   "VAT assessment order for FY 2016-17 with demand of Rs 1.15 crore (Rs 0.54 crore paid, balance Rs 0.61 crore disputed)",
+   "Adjudicating authority order for FY 2018-19 on ITC availment from cancelled supplier registrations demanding Rs 0.10 crore",
+   "Adjudicating authority order for FY 2020-21 imposing tax on commission on financial guarantee amounting to Rs 2.23 crore",
+   "Pending litigations disclosed in Note 48B to consolidated financial statements",
+   "Provision for litigation of Rs 8.69 crore as at March 31, 2026 (Rs 0.46 crore as at March 31, 2025); provision of Rs 8.23 crore made during the year",
+   "VAT assessment order for FY 2016-17 with demand of Rs 1.15 crore",
+   "Order for FY 2018-19 on availing ITC from cancelled suppliers demanding Rs 0.10 crore",
+   "GST order for FY 2018-19 & FY 2019-20 with demand of Rs 1.03 crore",
+   "GST order for FY 2019-20 to FY 2024-25 demanding tax on misclassification of goods under incorrect HSN category of Rs 0.65 crore plus interest and penalty",
+   "Income tax assessment order for FY 2017-18 for Nykaa E-Retail Limited with demand of Rs 7.44 crore",
+   "Income tax assessment order for AY 2024-25 disallowing benefit under section 115BAA",
+   "Arbitration award received dated August 5, 2025 for breach of employment contract obligations",
+   "Consumer cases litigation"
   ],
   "contingent_liabilities": [
    {
@@ -2007,6 +2610,18 @@
    {
     "nature": "Corporate guarantees given to banks for subsidiary borrowings",
     "amount_cr": 1010.0
+   },
+   {
+    "nature": "Disputed Indirect tax matters (including interest up to the date of demand)",
+    "amount_cr": 4.62
+   },
+   {
+    "nature": "Disputed Direct tax matters (including interest up to the date of demand)",
+    "amount_cr": 8.76
+   },
+   {
+    "nature": "Litigations pertaining to consumer cases",
+    "amount_cr": 0.2
    }
   ],
   "related_party": [
@@ -2304,6 +2919,271 @@
     "party": "Nykaa E-retail Limited",
     "nature": "Ultimate beneficiary of funds from intermediary",
     "amount_cr": 8.0
+   },
+   {
+    "party": "Nykaa E-Retail Limited",
+    "nature": "Remuneration to Executive Directors from subsidiary",
+    "amount_cr": null
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Aggregate amount of loans repayable on demand",
+    "amount_cr": 29.4
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Loans provided during the year",
+    "amount_cr": 1256.21
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Guarantees outstanding as at March 31, 2026",
+    "amount_cr": 1010.0
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Loans outstanding as at March 31, 2026",
+    "amount_cr": 714.87
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Loan given",
+    "amount_cr": null
+   },
+   {
+    "party": "FSN Brands Marketing Private Limited",
+    "nature": "Subsidiary - Net loan given, interest income, sales, marketing expense, brand usage fees, expense reimbursement, financial guarantee commission, equity contribution, investment",
+    "amount_cr": 274.34
+   },
+   {
+    "party": "Nykaa E-Retail Limited",
+    "nature": "Subsidiary - Net loan given, interest income, sales, marketing expense, expense reimbursement, share based expense recharge, equity contribution, brand usage fees, investment",
+    "amount_cr": 173.5
+   },
+   {
+    "party": "Nykaa Fashion Limited",
+    "nature": "Subsidiary - Net loan given, interest income, discount expense, marketing expense, expense reimbursement, sales, rent expense, sublease income, financial guarantee commission, share based expense recharge, equity contribution, brand usage fees, investment",
+    "amount_cr": 202.07
+   },
+   {
+    "party": "Nykaa-KK Beauty Private Limited",
+    "nature": "Subsidiary - Net loan given, interest income, expense reimbursement, sales, financial guarantee commission, share based expense recharge, equity contribution, investment, royalty",
+    "amount_cr": 64.06
+   },
+   {
+    "party": "FSN International Limited",
+    "nature": "Subsidiary - Net loan given, interest income, marketing expense, financial guarantee commission, equity contribution, investment",
+    "amount_cr": 64.06
+   },
+   {
+    "party": "FSN Global FZE",
+    "nature": "Subsidiary - Net loan given, interest income, expense reimbursement",
+    "amount_cr": 0.1
+   },
+   {
+    "party": "FSN Distribution Limited",
+    "nature": "Subsidiary - Net loan repaid, interest income, brand usage fees, sales, financial guarantee commission, marketing expense, expense reimbursement, share based expense recharge, equity contribution, investment",
+    "amount_cr": 0.1
+   },
+   {
+    "party": "Iluminar Media Limited",
+    "nature": "Subsidiary - Share based expense recharge, equity contribution, investment (merged with Nykaa Fashion)",
+    "amount_cr": null
+   },
+   {
+    "party": "Nykaa Foundation",
+    "nature": "Subsidiary - CSR donation, expense reimbursement",
+    "amount_cr": 2.31
+   },
+   {
+    "party": "Dot & Key Wellness Limited",
+    "nature": "Subsidiary - Net loan taken, interest expense, investment",
+    "amount_cr": 95.0
+   },
+   {
+    "party": "Nykaa Essentials Private Limited",
+    "nature": "Subsidiary - Investment, financial guarantee commission, expense reimbursement",
+    "amount_cr": 5.0
+   },
+   {
+    "party": "Earth Rhythm Private Limited",
+    "nature": "Subsidiary (w.e.f. Nov 26, 2024) - Investment, financial guarantee commission, expense reimbursement, equity infusion",
+    "amount_cr": 0.05
+   },
+   {
+    "party": "Nudge Wellness Private Limited",
+    "nature": "Subsidiary - Investment",
+    "amount_cr": null
+   },
+   {
+    "party": "Mrs. Falguni Nayar",
+    "nature": "KMP - Remuneration & reimbursements",
+    "amount_cr": 0.74
+   },
+   {
+    "party": "Mr. Anchit Nayar",
+    "nature": "KMP - Remuneration & reimbursements",
+    "amount_cr": 0.15
+   },
+   {
+    "party": "Ms. Adwaita Nayar",
+    "nature": "KMP - Remuneration & reimbursements",
+    "amount_cr": 3.91
+   },
+   {
+    "party": "Mr. Milan Khakhar",
+    "nature": "Director - Sitting fees",
+    "amount_cr": 0.06
+   },
+   {
+    "party": "Ms. Anita Ramachandran",
+    "nature": "Independent Director - Sitting fees, Commission",
+    "amount_cr": 0.45
+   },
+   {
+    "party": "Mr. Milind Sarwate",
+    "nature": "Independent Director - Sitting fees, Commission",
+    "amount_cr": 0.5
+   },
+   {
+    "party": "Mr. Seshashayee Sridhara",
+    "nature": "Independent Director - Sitting fees, Commission",
+    "amount_cr": 0.13
+   },
+   {
+    "party": "Mr. Pradeep Parameswaran",
+    "nature": "Independent Director - Sitting fees, Commission",
+    "amount_cr": 0.05
+   },
+   {
+    "party": "Mr. Santosh Desai",
+    "nature": "Independent Director - Sitting fees, Commission",
+    "amount_cr": 0.09
+   },
+   {
+    "party": "Mr. P Ganesh",
+    "nature": "CFO - Remuneration & reimbursements",
+    "amount_cr": 5.12
+   },
+   {
+    "party": "Mr. Neelabja Chakrabarty",
+    "nature": "Company Secretary - Remuneration & reimbursements",
+    "amount_cr": 1.0
+   },
+   {
+    "party": "Mr. Chetan Sharma",
+    "nature": "Company Secretary - Remuneration & reimbursements",
+    "amount_cr": 0.35
+   },
+   {
+    "party": "Mrs. Rashmi Mehta",
+    "nature": "Relative of KMP - Rent and maintenance expenses, security deposit",
+    "amount_cr": 0.35
+   },
+   {
+    "party": "Sealink View Probuild Private Limited",
+    "nature": "Company in which KMP have significant influence - Rent, maintenance, electricity & other expenses, security deposit",
+    "amount_cr": 4.71
+   },
+   {
+    "party": "FSN International Limited",
+    "nature": "Investment in subsidiary",
+    "amount_cr": null
+   },
+   {
+    "party": "Nessa International Holdings Limited",
+    "nature": "Investment by subsidiary",
+    "amount_cr": null
+   },
+   {
+    "party": "Nysaa Beauty LLC",
+    "nature": "Investment by subsidiary",
+    "amount_cr": null
+   },
+   {
+    "party": "Dot & Key Wellness Limited",
+    "nature": "Funds received and advanced to subsidiaries",
+    "amount_cr": 27.0
+   },
+   {
+    "party": "Mrs. Falguni Nayar",
+    "nature": "Remuneration & reimbursements",
+    "amount_cr": 16.49
+   },
+   {
+    "party": "Mrs. Adwaita Nayar",
+    "nature": "Remuneration & reimbursements",
+    "amount_cr": 7.84
+   },
+   {
+    "party": "Mr. Anchit Nayar",
+    "nature": "Remuneration & reimbursements",
+    "amount_cr": 7.84
+   },
+   {
+    "party": "Mr. Sanjay Nayar",
+    "nature": "Remuneration & reimbursements",
+    "amount_cr": 1.03
+   },
+   {
+    "party": "Mr. Milan Khakhar",
+    "nature": "Sitting Fees",
+    "amount_cr": 0.07
+   },
+   {
+    "party": "Ms. Anita Ramachandran",
+    "nature": "Sitting Fees and Commission",
+    "amount_cr": 0.45
+   },
+   {
+    "party": "Mr. Pradeep Parameswaran",
+    "nature": "Sitting Fees and Commission",
+    "amount_cr": 0.38
+   },
+   {
+    "party": "Mr. Milind Sarwate",
+    "nature": "Sitting Fees and Commission",
+    "amount_cr": 0.5
+   },
+   {
+    "party": "Mr. Seshashayee Sridhara",
+    "nature": "Sitting Fees and Commission",
+    "amount_cr": 0.42
+   },
+   {
+    "party": "Mr. Santosh Desai",
+    "nature": "Sitting Fees and Commission",
+    "amount_cr": 0.37
+   },
+   {
+    "party": "Mr. Chetan Sharma",
+    "nature": "Remuneration & reimbursements",
+    "amount_cr": 0.35
+   },
+   {
+    "party": "Earth Rhythm Private Limited",
+    "nature": "Purchases, Marketing Income, Discount Income",
+    "amount_cr": null
+   },
+   {
+    "party": "Mrs. Rashmi Mehta",
+    "nature": "Rent and maintenance expenses, Security deposit",
+    "amount_cr": 0.35
+   },
+   {
+    "party": "Sealink View Probuild Private Limited",
+    "nature": "Rent, maintenance, electricity & other expenses, Security deposit",
+    "amount_cr": 4.71
+   },
+   {
+    "party": "Golfland Developers Private Limited",
+    "nature": "Rent and maintenance expenses, Security deposit",
+    "amount_cr": 3.09
+   },
+   {
+    "party": "Cerebus Consultants Private Limited",
+    "nature": "Human resource Service Cost",
+    "amount_cr": null
    }
   ],
   "dividend_per_share": 0

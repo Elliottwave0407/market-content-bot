@@ -5,8 +5,8 @@
  "src": "https://nsearchives.nseindia.com/annual_reports/AR_30216_INDUSINDBK_2025_2026_A_9505621_05082026211258.pdf",
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 1357066,
- "chunks": 25,
- "chunks_ok": 25,
+ "chunks": 44,
+ "chunks_ok": 44,
  "reread": 0,
  "facts": {
   "business": {
@@ -401,6 +401,51 @@
      "name": "Services",
      "share_of_revenue_pct": null,
      "note": "Priority sector: Rs 60,946.55 cr outstanding, 2.88% GNPA; Non-priority: Rs 79,324.33 cr outstanding, 1.48% GNPA"
+    },
+    {
+     "name": "Treasury operations",
+     "share_of_revenue_pct": null,
+     "note": "Includes investment portfolios, profit/loss on sale of investments, foreign exchange transactions, equities, income from derivatives and money market operations"
+    },
+    {
+     "name": "Corporate/Wholesale Banking",
+     "share_of_revenue_pct": null,
+     "note": "Lending to and deposits from corporate customers"
+    },
+    {
+     "name": "Retail Banking",
+     "share_of_revenue_pct": null,
+     "note": "Lending to and deposits from retail customers"
+    },
+    {
+     "name": "Loans and advances",
+     "share_of_revenue_pct": null,
+     "note": "Total Loans and Advances (Net of Provision) as at 31 March 2026 \u2013 INR 3,15,87,13,876 thousand"
+    },
+    {
+     "name": "Co-lending Arrangements (CLAs)",
+     "share_of_revenue_pct": null,
+     "note": "Quantum of CLAs: 4 CLA partners, 70,933 outstanding cases, gross outstanding \u20b9470.521 crore"
+    },
+    {
+     "name": "Foreign exchange and derivative contracts",
+     "share_of_revenue_pct": null,
+     "note": "Currency options, forward rate agreements, currency swaps, interest rate options, interest rate swaps"
+    },
+    {
+     "name": "Guarantees and documentary credits",
+     "share_of_revenue_pct": null,
+     "note": "Letters of credit, guarantees on behalf of customers"
+    },
+    {
+     "name": "Priority Sector Lending Certificates (PSLC)",
+     "share_of_revenue_pct": null,
+     "note": "Fee paid for purchase treated as Other Expenditure; fee received from sale treated as Other Income amortised over certificate period"
+    },
+    {
+     "name": "Credit Card and Debit Card reward points",
+     "share_of_revenue_pct": null,
+     "note": "Liability computed based on actuarial valuation (credit card) and management estimates (debit card)"
     }
    ],
    "customers": [
@@ -491,7 +536,12 @@
     "Vehicle loan borrowers",
     "Credit card customers",
     "Housing loan borrowers",
-    "Loans against property borrowers"
+    "Loans against property borrowers",
+    "Corporate customers",
+    "Bullion customers",
+    "Inter-bank participants",
+    "Customers",
+    "Business correspondent clients (BFIL)"
    ],
    "geographies": [
     {
@@ -577,6 +627,14 @@
     {
      "name": "Overseas (IFSC Banking Unit at GIFT City)",
      "share_pct": null
+    },
+    {
+     "name": "India (home country)",
+     "share_pct": null
+    },
+    {
+     "name": "Foreign countries (individual country exposures >=1% of total assets)",
+     "share_pct": null
     }
    ],
    "value_chain_position": "service",
@@ -625,7 +683,12 @@
     "Education and employability",
     "Sports inclusion",
     "SME lending",
-    "government banking"
+    "government banking",
+    "Micro Finance",
+    "Gold Loans",
+    "Priority sector lending",
+    "Bullion trading",
+    "Card payment services"
    ],
    "brands_or_certifications": [
     "IndusInd Bank",
@@ -688,7 +751,9 @@
     "LEED certification for 17 PIONEER Branches/Lobbies",
     "ISO 20400 \u2013 Sustainable Procurement",
     "ISO 27001:2013 (Information Security Management System)",
-    "LEED / IGBC certification for 17 PIONEER Branches / Lobbies"
+    "LEED / IGBC certification for 17 PIONEER Branches / Lobbies",
+    "ISO 27001:2013",
+    "IGBC certification"
    ],
    "plants": [
     {
@@ -710,6 +775,14 @@
     {
      "location": "International (GIFT City Gujarat, London, Abu Dhabi, Dubai)",
      "capacity": "1 IBU IFSC unit, 3 representative offices"
+    },
+    {
+     "location": "National (3,136 branches, 71 offices)",
+     "capacity": ""
+    },
+    {
+     "location": "International (1 IBU IFSC unit at GIFT City Gujarat, 3 representative offices at London, Abu Dhabi, Dubai)",
+     "capacity": ""
     }
    ]
   },
@@ -849,6 +922,10 @@
    {
     "statement": "The Bank has actively pursued opportunities to expand our ESG-linked business across various business units to foster sustainability and social equity. These include IndusWE, which supports women entrepreneurs; Indus Solar for promoting solar rooftop installations for our MSE clients; and green, social, and sustainability linked loans for our corporate clients to assist them in their decarbonization journey towards building a better and eco-friendly India.",
     "period": "FY 2025-26"
+   },
+   {
+    "statement": "The Bank's decarbonization plan is focused on energy-saving measures and switching to green power, wherever feasible. The Bank is actively implementing measures to reduce carbon emissions and ensure energy efficiency across its operations.",
+    "period": "ongoing"
    }
   ],
   "risks": [
@@ -965,7 +1042,40 @@
    "Concentration risk in real estate sector (Rs 60,152.51 cr exposure)",
    "Capital market exposure risk (Rs 6,900.16 cr exposure)",
    "currency risk",
-   "un-hedged foreign currency exposures (UFCE)"
+   "un-hedged foreign currency exposures (UFCE)",
+   "Climate Change - Acute Physical: Extreme weather events posing physical risk of disruption to operations and safety of employees",
+   "Operational Risk - Health and Safety: Health and safety issues related to air quality, physical commute infrastructure, diseases and their spread",
+   "Management override of controls identified in previous financial year with control gaps and material accounting adjustments",
+   "Identification and provisioning of non-performing advances (NPA) subject to RBI guidelines and management assessment",
+   "Identification of NPA and provisioning requires considerable management estimation and application of regulatory requirements",
+   "IT systems and controls framework is complex with high level of automation and significant number of systems, directly impacting financial reporting",
+   "Changes in market interest rates and currency rates",
+   "Settlement risk with counterparties",
+   "Credit risk arising from derivative transactions",
+   "Impairment of assets",
+   "Non-performing investments",
+   "Currency induced credit risk from unhedged foreign currency exposures of borrowers",
+   "Concentration risk in deposits, advances, exposures and NPAs",
+   "Regulatory penalties for non-compliance with RBI guidelines",
+   "Management override of controls",
+   "Identification and provisioning of non-performing advances",
+   "Information Technology systems and controls complexity",
+   "Operational losses/fraud in subsidiary",
+   "Unapproved practices and fraudulent invoices by service provider",
+   "Governance lapses and management override of controls in subsidiary",
+   "Unhedged Foreign Currency Exposures (UFCE) of clients subject to incremental provisions",
+   "Country risk exposures where net funded exposure >=1% of total assets",
+   "Fraud loans requiring provision over up to four quarters",
+   "Derivative receivables overdue >90 days reversed through P&L",
+   "Non-performing investments and advances",
+   "Stressed sector exposures",
+   "Step-down subsidiary exposures",
+   "Restructuring scheme provision requirements",
+   "Viable resolution plan not implemented within RBI timeline",
+   "pending litigations and proceedings with tax authorities",
+   "claims against the Bank not acknowledged as debts",
+   "irregular vendor payments identified in subsidiary",
+   "interpretative challenges on retrospective application of Supreme Court judgement on provident fund"
   ],
   "auditor": {
    "name": "Joint Statutory Auditors",
@@ -991,7 +1101,8 @@
     "Going concern assessment",
     "Audit trail feature in accounting software",
     "Pending litigations impact on financial position",
-    "Provisions for material foreseeable losses on long-term contracts including derivative contracts"
+    "Provisions for material foreseeable losses on long-term contracts including derivative contracts",
+    "Identification of Non-Performing Assets (NPA) and provisioning thereon"
    ],
    "qualifications_or_emphasis": [
     "Emphasis of matters with respect to the matters mentioned in Standalone and Consolidated Financial Statements for year ended March 31, 2026",
@@ -1002,7 +1113,15 @@
     "Emphasis of Matter: Note 21.1 regarding accounting of derivatives, interest and fee income and other assets and other liabilities and subsequent steps to strengthen systems, process and related controls and necessary steps to fix accountability and disciplinary action against concerned officials",
     "Audit trail feature not enabled for full year in two accounting software",
     "Database level audit trail logs retained only from April 1, 2024",
-    "Prior year audit conducted by predecessor joint statutory auditors"
+    "Prior year audit conducted by predecessor joint statutory auditors",
+    "Compliance is neither an assurance as to the future viability of the Bank nor the efficiency or effectiveness with which the management has conducted the affairs of the Bank.",
+    "Emphasis of Matter on note 21.1 regarding accounting of derivatives, interest and fee income and other assets and other liabilities and subsequent steps to strengthen systems, process and related controls and necessary steps to fix accountability and disciplinary action against concerned officials",
+    "Audit trail feature enabled at database level for one accounting software from June 13, 2025 and another from June 17, 2025",
+    "Logs related to database level changes retained from April 1, 2024",
+    "Emphasis of Matter: Status of matters related to accounting of derivatives, interest and fee income and other assets/liabilities and steps to strengthen systems and fix accountability",
+    "Emphasis of Matter: Qualified opinion by subsidiary auditor on operational losses/fraud, unapproved practices, fraudulent invoices, governance lapses and management override of controls - no impact on consolidated financial statements as financial impact already accounted for",
+    "The auditor of the subsidiary has issued a qualified opinion vide their audit report dated April 21, 2026 on the internal financial controls with reference to the financial statements. We have considered the said qualification and, in our view, the matter reported therein does not constitute a material weakness in the context of the consolidated financial statements of the Group as a whole, given that its financial impact on the consolidated financial statements is not material.",
+    "Statutory Auditor of Bharat Financial Inclusion Limited has given a qualified opinion in its audit report and Internal Financial Control report dated April 21, 2026 on the financial statements for the year ended March 31, 2026, pending further investigation and closure of matter by the said subsidiary."
    ]
   },
   "governance": {
@@ -1152,7 +1271,29 @@
     "Mr. Viral Rajnikant Damania became part of Senior Management Personnel w.e.f. September 22, 2025",
     "Mr. Jagdeep Mallareddy became part of Senior Management Personnel w.e.f. April 9, 2026; Board approved appointment as Additional Director (Executive Director - Designate) on April 24, 2026; RBI approved appointment as Executive Director effective August 4, 2026",
     "Mr. Niraj Shah ceased to be part of Senior Management Personnel w.e.f. January 28, 2026 due to change in reporting hierarchy",
-    "Mr. Sunil Singh became part of Senior Management Personnel w.e.f. April 30, 2026"
+    "Mr. Sunil Singh became part of Senior Management Personnel w.e.f. April 30, 2026",
+    "Mr. Rajiv Anand appointed w.e.f. August 25, 2025",
+    "Mr. Sumant Kathpalia ceased as Managing Director & CEO w.e.f. April 29, 2025",
+    "Mr. Arun Khurana ceased as Whole Time Director & Deputy CEO w.e.f. April 28, 2025",
+    "Erstwhile Whole Time Director & Deputy CEO resigned on April 28, 2025",
+    "Managing Director & CEO resigned on April 29, 2025",
+    "New Managing Director & CEO appointed with effect from August 25, 2025",
+    "Committee of Executives constituted on April 29, 2025 and dissolved upon new MD & CEO appointment",
+    "Mr. Sumant Kathpalia - Managing Director & CEO ceased w.e.f. April 29, 2025",
+    "Mr. Arun Khurana \u2013 Whole Time Director & Deputy CEO ceased w.e.f. April 28, 2025",
+    "Erstwhile Whole Time Director & Deputy CEO (Mr. Arun Khurana) resigned on April 28, 2025",
+    "Managing Director & CEO (Mr. Sumant Kathpalia) resigned on April 29, 2025",
+    "Mr. Sudip Basu (DIN: 09743986) retires by rotation and is eligible for re-appointment at the 32nd AGM",
+    "Revision in remuneration of Mr. Rajiv Anand (DIN: 02541753), Managing Director & CEO, effective April 1, 2026",
+    "Appointment of Mr. Ganesh Sankaran (DIN: 07580955) as Executive Director (Whole-time Director) for 3 years from August 4, 2026 to August 3, 2029",
+    "Appointment of Mr. Jagdeep Mallareddy (DIN: 07492539) as Executive Director (Whole-time Director) for 3 years from August 4, 2026 to August 3, 2029",
+    "Appointment of Mrs. Mini Ipe (DIN: 07791184) as Non-Executive Independent Director for 4 years from August 3, 2026 to August 2, 2030",
+    "Mr. Sudip Basu (DIN: 09743986) appointed as Additional Director in the category of Non-Executive Non Independent Director on May 30, 2024; approved by shareholders on July 4, 2024; liable to retire by rotation at the 32nd AGM.",
+    "Re-appointment of Mr. Sudip Basu (DIN: 09743986) as Non-Executive Non Independent Director",
+    "Appointment of Mr. Ganesh Sankaran (DIN: 07580955) as Executive Director (Whole-time Director) for 3 years effective August 4, 2026 to August 3, 2029, approved by RBI on August 4, 2026",
+    "Appointment of Mr. Jagdeep Mallareddy (DIN: 07492539) as Executive Director (Whole-time Director) for 3 years effective August 4, 2026 to August 3, 2029, approved by RBI on August 4, 2026",
+    "Appointment of Mrs. Mini Ipe (DIN: 07791184) as Non-Executive Independent Woman Director for 4 years effective August 3, 2026 to August 2, 2030",
+    "Mrs. Mini Ipe appointed as Director with effect from August 3, 2026"
    ],
    "auditor_change": "M/s Chokshi & Chokshi LLP appointed at 30th AGM (August 27, 2024) for 3 years until 33rd AGM (FY 2027-28); M/s Borkar & Muzumdar appointed at 31st AGM (August 29, 2025) for 3 years until 34th AGM (FY 2028-29); both subject to annual RBI approval. Both proposed for reappointment for FY 2026-27.",
    "promoter_holding_pct": 15.08,
@@ -1220,6 +1361,10 @@
     {
      "name": "UTI NIFTY BANK ETF",
      "pct": 1.07
+    },
+    {
+     "name": "Mrs. Mini Ipe",
+     "pct": 0
     }
    ]
   },
@@ -1620,6 +1765,58 @@
     {
      "name": "Viral Damania",
      "role": "Chief Financial Officer"
+    },
+    {
+     "name": "Mr. Pravin Jadhav",
+     "role": "Contact person for BRSR report"
+    },
+    {
+     "name": "Mr. Rajiv Anand",
+     "role": "Managing Director & CEO (appointed w.e.f. August 25, 2025)"
+    },
+    {
+     "name": "Mr. Sumant Kathpalia",
+     "role": "Managing Director & CEO (ceased w.e.f. April 29, 2025)"
+    },
+    {
+     "name": "Mr. Arun Khurana",
+     "role": "Whole Time Director & Deputy CEO (ceased w.e.f. April 28, 2025)"
+    },
+    {
+     "name": "Mr. Sumant Kathpalia",
+     "role": "Managing Director & CEO (upto April 29, 2025)"
+    },
+    {
+     "name": "Mr. Arun Khurana",
+     "role": "Whole Time Director & Deputy CEO (upto April 28, 2025)"
+    },
+    {
+     "name": "Rajiv Anand",
+     "role": "Managing Director & CEO (appointed effective August 25, 2025)"
+    },
+    {
+     "name": "Mr. Rajiv Anand",
+     "role": "Managing Director & Chief Executive Officer (MD & CEO)"
+    },
+    {
+     "name": "Mr. Ganesh Sankaran",
+     "role": "Executive Director (Whole-time Director)"
+    },
+    {
+     "name": "Mr. Jagdeep Mallareddy",
+     "role": "Executive Director (Whole-time Director)"
+    },
+    {
+     "name": "Mrs. Mini Ipe",
+     "role": "Non-Executive Independent Director"
+    },
+    {
+     "name": "Mr. Sudip Basu",
+     "role": "Non-Executive Non Independent Director"
+    },
+    {
+     "name": "Mrs. Mini Ipe",
+     "role": "Director"
     }
    ],
    "employees": 46694
@@ -1757,6 +1954,66 @@
     "name": "Bharat Financial Inclusion Limited",
     "holding_pct": null,
     "business": "Wholly owned Business Correspondent subsidiary"
+   },
+   {
+    "name": "IndusInd Marketing and Financial Services Private Limited (IMFS)",
+    "holding_pct": null,
+    "business": "Associate company engaged in providing manpower services"
+   },
+   {
+    "name": "Bharat Financial Inclusion Limited",
+    "holding_pct": 100,
+    "business": ""
+   },
+   {
+    "name": "Subsidiaries and / or Joint Ventures",
+    "holding_pct": null,
+    "business": "Investments in Subsidiaries, Associates and Joint Ventures"
+   },
+   {
+    "name": "Subsidiaries, associates and joint ventures",
+    "holding_pct": null,
+    "business": "Investments in subsidiaries, associates and joint ventures"
+   },
+   {
+    "name": "Bharat Financial Inclusion Limited",
+    "holding_pct": null,
+    "business": "wholly owned Business Correspondent subsidiary"
+   },
+   {
+    "name": "Bharat Financial Inclusion Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Not explicitly named",
+    "holding_pct": null,
+    "business": "Subsidiary with total assets of Rs.1,02,463,71 thousand, total revenues of Rs.2,21,829,00 thousand, net loss after tax of Rs.(4,415,43) thousand, net cash outflow of Rs.(3,978,34) thousand for year ended March 31, 2026"
+   },
+   {
+    "name": "Bharat Financial Inclusion Limited (formerly known as IndusInd Financial Inclusion Limited)",
+    "holding_pct": 100,
+    "business": ""
+   },
+   {
+    "name": "IndusInd Marketing & Financial Services Private Limited",
+    "holding_pct": 30,
+    "business": ""
+   },
+   {
+    "name": "Bharat Financial Inclusion Ltd (BFIL)",
+    "holding_pct": null,
+    "business": "Business correspondent for IndusInd Bank; leasehold improvements; retirement benefits (provident fund, gratuity); compensated absences; termination benefits; employee stock options"
+   },
+   {
+    "name": "Bharat Financial Inclusion Ltd",
+    "holding_pct": null,
+    "business": "microfinance loans"
+   },
+   {
+    "name": "Bharat Financial Inclusion Limited",
+    "holding_pct": 100,
+    "business": "Business Correspondent subsidiary of the Bank"
    }
   ],
   "borrowings": [
@@ -1809,6 +2066,116 @@
     "lender_or_type": "IBPC Borrowing",
     "amount_cr": 2111,
     "note": "As of March 31, 2026"
+   },
+   {
+    "lender_or_type": "Borrowings in India - Other banks",
+    "amount_cr": 25.68,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Borrowings in India - Other institutions and agencies",
+    "amount_cr": 26641.47,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Borrowings in India - Bonds and debentures (excluding subordinated debt)",
+    "amount_cr": 1500.0,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Borrowings in India - Subordinated debt tier 2 bonds",
+    "amount_cr": 2800.0,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Borrowings outside India",
+    "amount_cr": 11822.04,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Refinance borrowing",
+    "amount_cr": 24642.0,
+    "note": "Included in total borrowings as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Market repurchase transactions (including tri-party repo)",
+    "amount_cr": 1999.0,
+    "note": "With banks and financial institutions as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "BRDS Borrowing",
+    "amount_cr": 2500,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "IBPC Borrowing",
+    "amount_cr": 2111,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Other banks (India)",
+    "amount_cr": 25.682,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Other institutions and agencies (India)",
+    "amount_cr": 26641.468,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Borrowing in form of bonds and debentures (excluding subordinated Debt)",
+    "amount_cr": 1500.0,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Unsecured non-convertible redeemable debentures/bonds (Subordinated debt tier 2 bond)",
+    "amount_cr": 2800.0,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Borrowings outside India",
+    "amount_cr": 11822.0352,
+    "note": ""
+   },
+   {
+    "lender_or_type": "Funds borrowed from external sources",
+    "amount_cr": null,
+    "note": "Interest expenses included in Treasury segment expenses"
+   },
+   {
+    "lender_or_type": "Internal sources",
+    "amount_cr": null,
+    "note": "Interest expenses included in Treasury segment expenses"
+   },
+   {
+    "lender_or_type": "Foreign currency swap contracts",
+    "amount_cr": null,
+    "note": "Swap cost amortised over life of contracts under Interest Expended\u2013Others"
+   },
+   {
+    "lender_or_type": "Inter-bank participation without risk",
+    "amount_cr": null,
+    "note": "Aggregate participation issued by Bank classified under borrowings"
+   },
+   {
+    "lender_or_type": "Repurchase (Repo) transactions with Banks/other institutions",
+    "amount_cr": null,
+    "note": "Accounted as collateralised borrowing; lending above 14 days tenor classified under advances"
+   },
+   {
+    "lender_or_type": "Standing Deposit Facility (SDF) with RBI",
+    "amount_cr": null,
+    "note": "Balances reported under Cash and Balances with RBI"
+   },
+   {
+    "lender_or_type": "Debt Securities (Long-Term Bonds, Infrastructure Bonds, NCDs, Medium Term Notes, Green Bonds, Tier 2 Capital Bonds, Perpetual Debt Instruments, AT 1 Bonds)",
+    "amount_cr": null,
+    "note": "Approved for issuance on Private Placement basis in one or more tranches, up to Rs 20,000 crores, valid for one year from AGM date (Aug 29, 2025 or Aug 27, 2026 whichever earlier). Part of overall borrowing limit under Section 180(1)(c)."
+   },
+   {
+    "lender_or_type": "Equity instruments / convertible debt securities (ADR, GDR, QIP, etc.)",
+    "amount_cr": null,
+    "note": "Approved for issuance on Private Placement basis in one or more tranches, up to Rs 10,000 crores, valid until one year from date of AGM (Aug 27, 2026)."
    }
   ],
   "orders_or_contracts": [
@@ -1924,7 +2291,21 @@
    "Claims against the bank not acknowledged as debts - Refer schedule 12, 17(17) and 18(15.3)",
    "Pending litigations impact disclosed in standalone financial statements",
    "tax demands of Rs 521.61 crores in appeal",
-   "legal cases sub judice of Rs 145.39 crores"
+   "legal cases sub judice of Rs 145.39 crores",
+   "Pending litigations disclosed in standalone financial statements - Refer schedule 12, 17(17) and 18(15.3)",
+   "Tax demands of Rs 521.61 crores in respect of which the Bank is in appeal",
+   "Legal cases sub judice of Rs 145.39 crores",
+   "Suit filed for property with written down value of Rs 1.19 crores for which full possession not obtained",
+   "Various legal proceedings in normal course of business",
+   "Claims & litigations against the Bank by clients",
+   "Proceedings pending with Income tax authorities",
+   "claims against the Group by clients and counterparties",
+   "proceedings pending with tax authorities",
+   "suit for property possession with written down value of Rs 1.19 crores",
+   "Write Petition before Hon'ble High Court at Telangana against EPF demand order",
+   "legal notice issued against service provider for fraudulent invoicing of Rs 34.17 crores",
+   "police complaint filed regarding irregular vendor payments",
+   "The Bank is a party to various legal proceedings in the normal course of business, comprising claims & litigations against the Bank by clients and proceedings pending with Income tax authorities, which are disputed by the bank and possible to be held against the bank."
   ],
   "related_party": [
    {
@@ -1956,6 +2337,126 @@
     "party": "Bharat Financial Inclusion Limited",
     "nature": "Wholly owned Business Correspondent subsidiary; intra-group exposures of Rs 468.63 cr (0.07% of total exposure)",
     "amount_cr": 468.63
+   },
+   {
+    "party": "Intra-group entities",
+    "nature": "Intra-group exposures including non credit receivable for business correspondents operations",
+    "amount_cr": 468.63
+   },
+   {
+    "party": "Key Management Personnel",
+    "nature": "Interest paid",
+    "amount_cr": 0.08
+   },
+   {
+    "party": "Key Management Personnel",
+    "nature": "Interest received",
+    "amount_cr": 0.01
+   },
+   {
+    "party": "Key Management Personnel",
+    "nature": "Receiving of services",
+    "amount_cr": 4.34
+   },
+   {
+    "party": "Relatives of Key Management Personnel",
+    "nature": "Interest paid",
+    "amount_cr": 0.04
+   },
+   {
+    "party": "Relatives of Key Management Personnel",
+    "nature": "Interest received",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Related parties (transactions)",
+    "nature": "Acquisition cost of investments presumed at fair value except transactions between related parties",
+    "amount_cr": null
+   },
+   {
+    "party": "IndusInd Bank Limited",
+    "nature": "Services fee from BFIL in capacity of business correspondent",
+    "amount_cr": null
+   },
+   {
+    "party": "Associates",
+    "nature": "Rendering of services",
+    "amount_cr": null
+   },
+   {
+    "party": "Associates",
+    "nature": "Receiving of services",
+    "amount_cr": null
+   },
+   {
+    "party": "Mr. Sumant Kathpalia",
+    "nature": "Managing Director & CEO (upto April 29, 2025)",
+    "amount_cr": null
+   },
+   {
+    "party": "Mr. Arun Khurana",
+    "nature": "Whole Time Director & Deputy CEO (upto April 28, 2025)",
+    "amount_cr": null
+   },
+   {
+    "party": "Mrs. Ira Kathpalia",
+    "nature": "Relative of KMP",
+    "amount_cr": null
+   },
+   {
+    "party": "Mr. Karan Kathpalia",
+    "nature": "Relative of KMP",
+    "amount_cr": null
+   },
+   {
+    "party": "Mr. Arvind Kathpalia",
+    "nature": "Relative of KMP",
+    "amount_cr": null
+   },
+   {
+    "party": "Mr. Ranjeet Kathpalia",
+    "nature": "Relative of KMP",
+    "amount_cr": null
+   },
+   {
+    "party": "Dr. Krishan Kumar Khurana",
+    "nature": "Relative of KMP",
+    "amount_cr": null
+   },
+   {
+    "party": "Mrs. Padma Khurana",
+    "nature": "Relative of KMP",
+    "amount_cr": null
+   },
+   {
+    "party": "Mrs. Nisha Khurana",
+    "nature": "Relative of KMP",
+    "amount_cr": null
+   },
+   {
+    "party": "Mr. Karan Khurana",
+    "nature": "Relative of KMP",
+    "amount_cr": null
+   },
+   {
+    "party": "Mr. Krish Khurana",
+    "nature": "Relative of KMP",
+    "amount_cr": null
+   },
+   {
+    "party": "Dr. Rohit Khurana",
+    "nature": "Relative of KMP",
+    "amount_cr": null
+   },
+   {
+    "party": "Ms. Tanu Mehtani",
+    "nature": "Relative of KMP",
+    "amount_cr": null
+   },
+   {
+    "party": "IndusInd Marketing and Financial Services Private Limited",
+    "nature": "Associate",
+    "amount_cr": null
    }
   ],
   "contingent_liabilities": [
@@ -1998,6 +2499,102 @@
    {
     "nature": "legal cases sub judice",
     "amount_cr": 145.39
+   },
+   {
+    "nature": "Contingent Liabilities",
+    "amount_cr": 1172712.68
+   },
+   {
+    "nature": "Claims against the bank not acknowledged as debts",
+    "amount_cr": 6669.998
+   },
+   {
+    "nature": "Liability on account of outstanding forward exchange contracts",
+    "amount_cr": 4843551.087
+   },
+   {
+    "nature": "Liability on account of outstanding Derivative Contracts",
+    "amount_cr": 6063013.416
+   },
+   {
+    "nature": "Guarantees given on behalf of constituents - In India",
+    "amount_cr": 637915.218
+   },
+   {
+    "nature": "Guarantees given on behalf of constituents - Outside India",
+    "amount_cr": null
+   },
+   {
+    "nature": "Acceptances, Endorsements and Other Obligations",
+    "amount_cr": 146713.373
+   },
+   {
+    "nature": "Depositor Education and Awareness Fund",
+    "amount_cr": 2039.947
+   },
+   {
+    "nature": "BRDS Borrowing",
+    "amount_cr": null
+   },
+   {
+    "nature": "Tax demands in appeal",
+    "amount_cr": 521.61
+   },
+   {
+    "nature": "Legal cases sub judice",
+    "amount_cr": 145.39
+   },
+   {
+    "nature": "Amounts transferred to Depositor Education and Awareness Fund (DEAF)",
+    "amount_cr": 203.99
+   },
+   {
+    "nature": "Claims against the Bank not acknowledged as debts",
+    "amount_cr": null
+   },
+   {
+    "nature": "Liability on account of foreign exchange and derivative contracts",
+    "amount_cr": null
+   },
+   {
+    "nature": "Guarantees given on behalf of constituents, acceptances, endorsements and other obligations",
+    "amount_cr": null
+   },
+   {
+    "nature": "Other items - amount transferred to RBI under DEAF, BRDS borrowing",
+    "amount_cr": null
+   },
+   {
+    "nature": "Others",
+    "amount_cr": 9.6991
+   },
+   {
+    "nature": "Outstanding forward foreign exchange contracts, guarantees, acceptances, endorsements and other obligations denominated in foreign currency",
+    "amount_cr": null
+   },
+   {
+    "nature": "Possible obligation arising from past event, confirmed by uncertain future events not within Group's control",
+    "amount_cr": null
+   },
+   {
+    "nature": "Present obligation from past event not recognized due to improbability of outflow or unreliable estimate",
+    "amount_cr": null
+   },
+   {
+    "nature": "tax demands in respect of which the Bank is in appeal",
+    "amount_cr": 521.61
+   },
+   {
+    "nature": "Provident Fund demand (subsidiary)",
+    "amount_cr": 6.25
+   },
+   {
+    "nature": "disputed matter with Telecalling vendor (subsidiary)",
+    "amount_cr": 3.45
+   },
+   {
+    "nature": "Other items for which the Bank is contingently liable - Others (DEAF, BRDS borrowing)",
+    "amount_cr": null
    }
   ]
  }

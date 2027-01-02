@@ -5,8 +5,8 @@
  "src": "https://nsearchives.nseindia.com/annual_reports/AR_30201_GAIL_2025_2026_A_22390811_05082026133824.pdf",
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 1420337,
- "chunks": 25,
- "chunks_ok": 22,
+ "chunks": 47,
+ "chunks_ok": 44,
  "reread": 0,
  "facts": {
   "business": {
@@ -62,7 +62,20 @@
     "City Gas Distribution customers",
     "CGD customers",
     "Gas Sales Agreement customers",
-    "No single customer represents 10% or more of total revenue"
+    "No single customer represents 10% or more of total revenue",
+    "Natural Gas customers",
+    "Petrochemical customers",
+    "City Gas Distribution (CGD) customers",
+    "Priority sectors as per Government of India's Natural Gas (Supply Regulation) Order",
+    "Nagarjuna Fertilizers and Chemicals Limited (NFCL)",
+    "Fertilizer companies using APM gas",
+    "CGD customers in six Geographical Areas",
+    "Priority sectors (per Government of India's Natural Gas Supply Regulation Order)",
+    "Goodluck India Limited",
+    "Gulbrandsen Chemicals Pvt. Ltd",
+    "industries",
+    "households",
+    "emerging sectors"
    ],
    "geographies": [
     {
@@ -128,6 +141,94 @@
     {
      "name": "Myanmar",
      "share_pct": null
+    },
+    {
+     "name": "Andhra Pradesh",
+     "share_pct": null
+    },
+    {
+     "name": "Assam",
+     "share_pct": null
+    },
+    {
+     "name": "Bihar",
+     "share_pct": null
+    },
+    {
+     "name": "Gujarat",
+     "share_pct": null
+    },
+    {
+     "name": "Haryana",
+     "share_pct": null
+    },
+    {
+     "name": "Jharkhand",
+     "share_pct": null
+    },
+    {
+     "name": "Madhya Pradesh",
+     "share_pct": null
+    },
+    {
+     "name": "Maharashtra",
+     "share_pct": null
+    },
+    {
+     "name": "Odisha",
+     "share_pct": null
+    },
+    {
+     "name": "Rajasthan",
+     "share_pct": null
+    },
+    {
+     "name": "Uttar Pradesh",
+     "share_pct": null
+    },
+    {
+     "name": "Uttarakhand",
+     "share_pct": null
+    },
+    {
+     "name": "Overseas",
+     "share_pct": null
+    },
+    {
+     "name": "Singapore",
+     "share_pct": null
+    },
+    {
+     "name": "Domestic",
+     "share_pct": 90.2
+    },
+    {
+     "name": "International (LNG imports)",
+     "share_pct": null
+    },
+    {
+     "name": "Egypt",
+     "share_pct": null
+    },
+    {
+     "name": "Bermuda",
+     "share_pct": null
+    },
+    {
+     "name": "Cyprus",
+     "share_pct": null
+    },
+    {
+     "name": "Isle of Man",
+     "share_pct": null
+    },
+    {
+     "name": "Domestic Sales",
+     "share_pct": null
+    },
+    {
+     "name": "International Sales",
+     "share_pct": null
     }
    ],
    "raw_materials": [
@@ -160,7 +261,12 @@
     "Residue Gas from GCU-1 & 2",
     "recycled fuel",
     "Hydrocarbons",
-    "Liquefied Natural Gas (LNG)"
+    "Liquefied Natural Gas (LNG)",
+    "Gas used as Fuel",
+    "Crude Oil",
+    "Natural Gas (including LNG and RLNG)",
+    "Gas (stock of gas after adjustment of calorific value)",
+    "Liquefied Petroleum Gas"
    ],
    "end_markets": [
     "fertilizer",
@@ -201,7 +307,24 @@
     "Residential",
     "power plants",
     "domestic",
-    "oil and gas"
+    "oil and gas",
+    "Natural Gas Marketing",
+    "Liquid Hydrocarbons",
+    "City Gas Distribution (CGD)",
+    "Natural Gas Transmission",
+    "Transport (CNG/PNG)",
+    "Oil & Gas exploration and production",
+    "Natural gas/LPG transportation",
+    "Fertilizers",
+    "LNG Trading",
+    "Gas Transmission",
+    "Fertilizer sector",
+    "Power sector",
+    "Industrial consumers",
+    "Telecom",
+    "industries",
+    "households",
+    "emerging sectors"
    ],
    "brands_or_certifications": [
     "ISO-9001:2015 certified Vigilance Department",
@@ -249,7 +372,12 @@
     "ISO 27001:2022 (Information Security Management System)",
     "ISO 9001:2015 (SR Asia assurance provider)",
     "AA1000v3 AccountAbility Standards",
-    "ISAE 3000 (Revised) assurance engagement"
+    "ISAE 3000 (Revised) assurance engagement",
+    "ISO 27001:2022 (ISMS)",
+    "BIS Standard Mark for polyethylene grades (IS-7328)",
+    "FDA",
+    "RoHS",
+    "REACH"
    ],
    "products": [
     {
@@ -531,6 +659,136 @@
      "name": "Crude Oil",
      "share_of_revenue_pct": null,
      "note": "Produced from blocks CB-ONN-2000/1, CB-ONN-2003/2, CB-ONN-2010/11"
+    },
+    {
+     "name": "Natural Gas (NG)",
+     "share_of_revenue_pct": null,
+     "note": "Part of physical output (Total NG+ LHC+PC) sold"
+    },
+    {
+     "name": "Liquid Hydrocarbon (LHC)",
+     "share_of_revenue_pct": null,
+     "note": "Part of physical output (Total NG+ LHC+PC) sold"
+    },
+    {
+     "name": "Petrochemicals (PC)",
+     "share_of_revenue_pct": null,
+     "note": "Part of physical output (Total NG+ LHC+PC) sold"
+    },
+    {
+     "name": "SBP Solvent",
+     "share_of_revenue_pct": null,
+     "note": "Measured via Tank Level Gauge with density and temperature correction"
+    },
+    {
+     "name": "LPG Transportation",
+     "share_of_revenue_pct": null,
+     "note": "Minimum charges accounted on receipt basis"
+    },
+    {
+     "name": "Hooking up facility for CGD customers",
+     "share_of_revenue_pct": null,
+     "note": "Amount received in advance shown under contract liabilities and amortized as income over contract period"
+    },
+    {
+     "name": "Petrochemicals (Polymers, LPG)",
+     "share_of_revenue_pct": null,
+     "note": "Finished goods include Polymers, LPG and Other Products"
+    },
+    {
+     "name": "LNG Marketing",
+     "share_of_revenue_pct": null,
+     "note": "Stock-in-trade includes Liquefied Natural Gas"
+    },
+    {
+     "name": "Gas",
+     "share_of_revenue_pct": null,
+     "note": "Sale of Products: Rs 121,566.17 crore (FY2026)"
+    },
+    {
+     "name": "Propane/Pentane/SBPS/Naphtha",
+     "share_of_revenue_pct": null,
+     "note": "Sale of Products: Rs 733.22 crore (FY2026)"
+    },
+    {
+     "name": "CNG & PNG",
+     "share_of_revenue_pct": null,
+     "note": "Sale of Products: Rs 944.26 crore (FY2026)"
+    },
+    {
+     "name": "Power",
+     "share_of_revenue_pct": null,
+     "note": "Sale of Products: Rs 53.37 crore (FY2026)"
+    },
+    {
+     "name": "LPG/ Natural Gas Transmission",
+     "share_of_revenue_pct": null,
+     "note": "Sale of Service: Rs 4,266.95 crore (FY2026)"
+    },
+    {
+     "name": "Other Segment (CGD, E&P, CBG, Power)",
+     "share_of_revenue_pct": null,
+     "note": "External revenue Rs 2,183.41 crore in FY2026"
+    },
+    {
+     "name": "Exploration & Production (Crude Oil and Natural Gas)",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "CBG",
+     "share_of_revenue_pct": null,
+     "note": "Compressed Biogas production"
+    },
+    {
+     "name": "C2/C3",
+     "share_of_revenue_pct": null,
+     "note": "Internally consumed"
+    },
+    {
+     "name": "Butene-1",
+     "share_of_revenue_pct": null,
+     "note": "Internally consumed"
+    },
+    {
+     "name": "Liquefied Natural Gas (LNG)",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "City Gas",
+     "share_of_revenue_pct": null,
+     "note": "Sale of Products: Rs 7,310.38 crore in FY2026"
+    },
+    {
+     "name": "LPG / Natural Gas Transmission",
+     "share_of_revenue_pct": null,
+     "note": "Sale of Service: Rs 4,146.97 crore in FY2026"
+    },
+    {
+     "name": "City Gas Distribution",
+     "share_of_revenue_pct": null,
+     "note": "Revenue from operations: Rs 7,399.84 crore (FY2026)"
+    },
+    {
+     "name": "Other Segments (GAILTEL, E&P, Power Generation)",
+     "share_of_revenue_pct": null,
+     "note": "Revenue from operations: Rs 1,210.85 crore (FY2026)"
+    },
+    {
+     "name": "Liquefied Petroleum Gas (LPG)",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Polyethylene",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Telecom Optical Fibre Cables",
+     "share_of_revenue_pct": null,
+     "note": ""
     }
    ],
    "plants": [
@@ -853,6 +1111,162 @@
     {
      "location": "Various locations across India",
      "capacity": "Pipeline network, compressor stations, despatch/receiving terminals, petrochemical plants, E&P assets"
+    },
+    {
+     "location": "Vijaipur",
+     "capacity": "ZLD plant; 10 MWp and 1.8 MWp solar projects"
+    },
+    {
+     "location": "Pata",
+     "capacity": "8.4 MWp rooftop solar; ZLD project costing INR 352 crore under implementation"
+    },
+    {
+     "location": "Bhubaneshwar",
+     "capacity": "131.72 kWp rooftop solar"
+    },
+    {
+     "location": "KG Basin",
+     "capacity": "222 kWp rooftop solar at 19 terminals; water chiller replacement with inverter technology VRF AC"
+    },
+    {
+     "location": "Abu Road",
+     "capacity": "200 kWp rooftop solar"
+    },
+    {
+     "location": "Hazira",
+     "capacity": "HVAC system replacement with split AC in Technical Building"
+    },
+    {
+     "location": "Kailaras",
+     "capacity": "GTC Vent Gas Recovery project"
+    },
+    {
+     "location": "Pata (Uttar Pradesh)",
+     "capacity": "Polymer: 870 TMT; LPG: 913 TMT; SBP Solvent/Naphtha: 115 TMT; Pentane: 58 TMT; Propane: 257 TMT"
+    },
+    {
+     "location": "Vijaipur (Madhya Pradesh)",
+     "capacity": "Natural Gas Transmission; LPG Transmission"
+    },
+    {
+     "location": "Kailaras Compressor Station (Madhya Pradesh)",
+     "capacity": ""
+    },
+    {
+     "location": "Mansarampura (Rajasthan)",
+     "capacity": ""
+    },
+    {
+     "location": "KG Basin Rajahmundry (Andhra Pradesh)",
+     "capacity": ""
+    },
+    {
+     "location": "JLPL Jamnagar (Gujarat)",
+     "capacity": ""
+    },
+    {
+     "location": "GTI Noida (Uttar Pradesh)",
+     "capacity": ""
+    },
+    {
+     "location": "GTI Jaipur (Rajasthan)",
+     "capacity": ""
+    },
+    {
+     "location": "Usar",
+     "capacity": ""
+    },
+    {
+     "location": "Consumer premises",
+     "capacity": "Capital assets facilities installed at consumers' premises on land whose ownership is not with the company"
+    },
+    {
+     "location": "Dahej \u2013 Vijaipur Pipeline Phase II (DVPL-II)",
+     "capacity": ""
+    },
+    {
+     "location": "Jagdishpur Haldia Bokaro Dhamra Pipeline (Sections 1, 2B, 3A)",
+     "capacity": ""
+    },
+    {
+     "location": "Vijaypur Kota Main Pipeline, Ambevadi Usar Pipeline, VDPL-Vijaipur-Chhainsa Pipeline Part-I, Vijaipur Auraiya Pipeline",
+     "capacity": ""
+    },
+    {
+     "location": "Kochi Koottanad Bangalore Mangalore Pipeline",
+     "capacity": ""
+    },
+    {
+     "location": "Srikakulam Angul Pipeline",
+     "capacity": ""
+    },
+    {
+     "location": "Mumbai-Nagpur Main Line, Gondia-Raigarh Main Line, Raigarh-Jharsuguda Main Line",
+     "capacity": ""
+    },
+    {
+     "location": "LPG Plant",
+     "capacity": ""
+    },
+    {
+     "location": "Pata",
+     "capacity": "Ethylene 8,96,000 MT, Polymer 8,70,000 MT, C2/C3 21,94,594 MT, Butene-1 30,000 MT"
+    },
+    {
+     "location": "Usar",
+     "capacity": "PDHPP Plant (capacity not specified in licensed/installed table)"
+    },
+    {
+     "location": "Various pipeline networks",
+     "capacity": "Natural Gas 225 MMSCMD, LPG 9,13,276 MT"
+    },
+    {
+     "location": "Jagdishpur Haldia Bokaro Dhamra Pipeline (Section 2B, Section 1, Section 3A)",
+     "capacity": ""
+    },
+    {
+     "location": "Vijaypur Kota Main Pipeline, Ambevadi Usar Pipeline, VDPL-Vijaipur-Chhainsa Pipeline Part-I, Vijaipur Auraiya Pipe line-UP Section NDV019, Main Line-MP Main Line-36\"X27.40 KM VAPL NDV017, Main Line (Odisha), DAPL, NHJ/005",
+     "capacity": ""
+    },
+    {
+     "location": "Srikakulam Angul Pipeline Asset",
+     "capacity": ""
+    },
+    {
+     "location": "Mumbai-Nagpur Main Line, Gondia-Raigarh Main Line and Raigarh-Jharsuguda Main Line",
+     "capacity": ""
+    },
+    {
+     "location": "Bengaluru Projects (GAIL Gas)",
+     "capacity": ""
+    },
+    {
+     "location": "All geographical areas of CGD bidding (GAIL Gas)",
+     "capacity": ""
+    },
+    {
+     "location": "CB-ONN-2010-11 Block (India)",
+     "capacity": "Not specified"
+    },
+    {
+     "location": "A-1 and A-3 Blocks (Myanmar)",
+     "capacity": "Not specified"
+    },
+    {
+     "location": "Jagdishpur-Haldia-Bokaro-Dhamra Pipeline (JHBDPL)",
+     "capacity": "Not specified"
+    },
+    {
+     "location": "Vizag-Secunderabad LPG Pipeline (VSPL)",
+     "capacity": "Not specified"
+    },
+    {
+     "location": "Jamnagar-Loni LPG Pipeline (JLPL)",
+     "capacity": "Not specified"
+    },
+    {
+     "location": "Integrated Natural Gas Pipeline (INGPL)",
+     "capacity": "Not specified"
     }
    ],
    "competitors_named": [
@@ -1157,6 +1571,296 @@
     "party": "Petronet LNG Ltd. (PLL)",
     "nature": "Interest free advance for regasification capacity booking",
     "amount_cr": 561.8
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Guarantees provided and loans given",
+    "amount_cr": 1059.11
+   },
+   {
+    "party": "Joint Ventures",
+    "nature": "Loans given",
+    "amount_cr": 990.0
+   },
+   {
+    "party": "Associates",
+    "nature": "Guarantees provided",
+    "amount_cr": 0
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Loan to Subsidiaries (Non-Current)",
+    "amount_cr": 6606.86
+   },
+   {
+    "party": "Subsidiaries",
+    "nature": "Loan to Subsidiaries (Current)",
+    "amount_cr": 35.0
+   },
+   {
+    "party": "Associate",
+    "nature": "Advance to Associate",
+    "amount_cr": 38.2
+   },
+   {
+    "party": "Related Parties",
+    "nature": "Trade Receivables",
+    "amount_cr": 2234.24
+   },
+   {
+    "party": "Directors and Officers",
+    "nature": "Employee Loans (Non-Current)",
+    "amount_cr": 0.81
+   },
+   {
+    "party": "Directors and Officers",
+    "nature": "Employee Loans (Current)",
+    "amount_cr": 0.07
+   },
+   {
+    "party": "Related parties",
+    "nature": "Trade Payables",
+    "amount_cr": 2791.07
+   },
+   {
+    "party": "Related parties",
+    "nature": "Dividend Income",
+    "amount_cr": 740.0
+   },
+   {
+    "party": "Joint Ventures, Subsidiaries, and Associates",
+    "nature": "Interest Income on Loans",
+    "amount_cr": 715.89
+   },
+   {
+    "party": "Related parties",
+    "nature": "Corporate Guarantees for raising Loans",
+    "amount_cr": 5163.51
+   },
+   {
+    "party": "Related parties",
+    "nature": "Corporate Guarantees for Non fund based facilities",
+    "amount_cr": 11743.57
+   },
+   {
+    "party": "Related parties",
+    "nature": "Loan outstanding against Corporate Guarantees",
+    "amount_cr": 2650.35
+   },
+   {
+    "party": "Related parties",
+    "nature": "Financial Guarantee Obligations recognised",
+    "amount_cr": 362.88
+   },
+   {
+    "party": "Employees on deputation",
+    "nature": "Reimbursements",
+    "amount_cr": 236.14
+   },
+   {
+    "party": "Trust controlled by the company",
+    "nature": "CSR expenditure contribution",
+    "amount_cr": 0
+   },
+   {
+    "party": "Subsidiary Companies",
+    "nature": "Purchases of Goods / Services",
+    "amount_cr": 13293.9
+   },
+   {
+    "party": "Subsidiary Companies",
+    "nature": "Sales/ Operating Income",
+    "amount_cr": 9514.33
+   },
+   {
+    "party": "Subsidiary Companies",
+    "nature": "Regasification Service / Purchase of Gas",
+    "amount_cr": 722.85
+   },
+   {
+    "party": "Joint Venture/Associates",
+    "nature": "Purchases of Goods / Services",
+    "amount_cr": 26367.9
+   },
+   {
+    "party": "Joint Venture/Associates",
+    "nature": "Sales/ Operating Income",
+    "amount_cr": 21641.3
+   },
+   {
+    "party": "GAIL (India) Ltd. Employees Provident Fund Trust",
+    "nature": "Contributions",
+    "amount_cr": 112.6
+   },
+   {
+    "party": "GAIL Employees Superannuation Benefit Fund",
+    "nature": "Contributions",
+    "amount_cr": 65.25
+   },
+   {
+    "party": "GAIL (India) Ltd. Employees Death-cum-Superannuation Gratuity Scheme",
+    "nature": "Contributions",
+    "amount_cr": 17.29
+   },
+   {
+    "party": "GAIL Post Retirement Medical Scheme Trust",
+    "nature": "Contributions",
+    "amount_cr": 29.29
+   },
+   {
+    "party": "SDI Society Rae Bareli",
+    "nature": "Contributions",
+    "amount_cr": 0.0
+   },
+   {
+    "party": "Key Management Personnel (Whole-time Directors)",
+    "nature": "Short Term Employee Benefits",
+    "amount_cr": 6.19
+   },
+   {
+    "party": "Key Management Personnel (Whole-time Directors)",
+    "nature": "Post Employment Benefits",
+    "amount_cr": 0.78
+   },
+   {
+    "party": "Key Management Personnel (Whole-time Directors)",
+    "nature": "Other Long Term Benefits",
+    "amount_cr": 1.84
+   },
+   {
+    "party": "Key Management Personnel (Independent Directors)",
+    "nature": "Sitting Fees",
+    "amount_cr": 0.3
+   },
+   {
+    "party": "GAIL Global (USA) Inc.",
+    "nature": "Inter-corporate loan with interest moratorium deferred from March 2026 to March 2027, interest payable from December 2027 in 8 quarterly instalments. Interest rate basis changed from SBI 1 Year MCLR + 0.20% to RBI Repo Rate + 1.20% w.e.f. January 2026.",
+    "amount_cr": null
+   },
+   {
+    "party": "Konkan LNG Limited (KLL)",
+    "nature": "Two Inter Corporate Loans - interest rate basis changed from SBI 1 Year MCLR + 0.20% to RBI Repo Rate + 1.20% w.e.f. January 2026.",
+    "amount_cr": null
+   },
+   {
+    "party": "Another subsidiary (unnamed)",
+    "nature": "Principal repayment deferred for 9 months (June 2027 to March 2028), loan tenure reduced from 40 to 36 quarterly instalments. Monthly interest payment deferred by 11 months (Oct 2025 to Sep 2026), interest accrued till Aug 2026 payable from March 2027 in 12 quarterly instalments.",
+    "amount_cr": null
+   },
+   {
+    "party": "Joint Ventures",
+    "nature": "Loan to Joint Ventures",
+    "amount_cr": 3.75
+   },
+   {
+    "party": "Associates",
+    "nature": "Other Receivable",
+    "amount_cr": 1.36
+   },
+   {
+    "party": "Joint ventures",
+    "nature": "Other Receivable",
+    "amount_cr": 70.12
+   },
+   {
+    "party": "Directors and Officers",
+    "nature": "Employee loans",
+    "amount_cr": 0.81
+   },
+   {
+    "party": "Advance to Associate",
+    "nature": "Advances to Related Parties (Non-Current)",
+    "amount_cr": 171.82
+   },
+   {
+    "party": "Advance to an associate",
+    "nature": "Other advances (Current)",
+    "amount_cr": 38.2
+   },
+   {
+    "party": "Trade payables to Related Parties",
+    "nature": "Trade Payables",
+    "amount_cr": 400.17
+   },
+   {
+    "party": "Related parties (for corporate guarantees)",
+    "nature": "Corporate Guarantees for raising loans",
+    "amount_cr": 518.8
+   },
+   {
+    "party": "Related parties (for non-fund based facilities)",
+    "nature": "Corporate Guarantees for Non Fund based facilities",
+    "amount_cr": 404.96
+   },
+   {
+    "party": "Joint Ventures/Associates",
+    "nature": "Purchases of Goods / Services",
+    "amount_cr": 26367.9
+   },
+   {
+    "party": "Joint Ventures/Associates",
+    "nature": "Sales/ Operating Income",
+    "amount_cr": 21885.23
+   },
+   {
+    "party": "Joint Ventures/Associates",
+    "nature": "Dividend Received",
+    "amount_cr": 590.34
+   },
+   {
+    "party": "Joint Ventures/Associates",
+    "nature": "Investment Made",
+    "amount_cr": 1341.22
+   },
+   {
+    "party": "Joint Ventures/Associates",
+    "nature": "Interest Income",
+    "amount_cr": 43.96
+   },
+   {
+    "party": "Joint Ventures/Associates",
+    "nature": "Depreciation on Right of Use Assets",
+    "amount_cr": 180.72
+   },
+   {
+    "party": "Employee Benefit Trusts",
+    "nature": "Employers Contribution",
+    "amount_cr": 224.43
+   },
+   {
+    "party": "SDI Society Raebareli",
+    "nature": "CSR Expense",
+    "amount_cr": 0
+   },
+   {
+    "party": "Government of India (Central and State Government)",
+    "nature": "Sale of Products and Services, Purchase of Products, Purchase of Raw Materials, Handling and Freight Charges, Dividend, Loans & Advances, Guarantees",
+    "amount_cr": null
+   },
+   {
+    "party": "Whole-time Directors",
+    "nature": "Short Term Employee Benefits, Post Employment Benefits, Other Long Term Benefits, Outstanding Loans and Advances",
+    "amount_cr": 8.81
+   },
+   {
+    "party": "Independent Directors",
+    "nature": "Sitting Fees",
+    "amount_cr": 0.3
+   },
+   {
+    "party": "KLL",
+    "nature": "Inter Corporate Loans - interest rate basis changed from 'SBI 1 Year MCLR + 0.20% p.a.' to 'RBI Repo Rate +1.20% p.a.' w.e.f. January 2026",
+    "amount_cr": null
+   },
+   {
+    "party": "One subsidiary (unnamed)",
+    "nature": "Interest moratorium deferred for one year (March 2026 to March 2027); interest accrued till March 2027 payable from December 2027 in eight equal quarterly instalments",
+    "amount_cr": null
+   },
+   {
+    "party": "Another subsidiary (unnamed)",
+    "nature": "Principal repayment deferred for 9 months (June 2027 to March 2028); loan tenure reduced from 40 to 36 quarterly instalments; monthly interest payment deferred by 11 months (October 2025 to September 2026); interest accrued till August 2026 payable from March 2027 in twelve equal quarterly instalments",
+    "amount_cr": null
    }
   ],
   "auditor": {
@@ -1186,7 +1890,33 @@
     "Ongoing CBI enquiry against an ex Executive Director and other officials on charges of criminal conspiracy, demand and obtaining undue advantage, bribing public servant, abetment etc.; proceedings under progress; no estimated financial impact or amount can be ascertained at this stage.",
     "Internal financial controls adequate except timely closure of contracts needs strengthening",
     "Company not in compliance with Companies Act, 2013 and SEBI LODR regarding board composition and independent directors",
-    "Audit committee, nomination and remuneration committee, stakeholders relationship committee compositions not compliant"
+    "Audit committee, nomination and remuneration committee, stakeholders relationship committee compositions not compliant",
+    "Mitigation measures and action reports related to Mktg-PC Customer Satisfaction Index (CSI) survey findings for FY2025-26 not available for review across multiple sites",
+    "Social impact assessments and SROI data could not be verified, with impact assessment reports subsequent to FY2021-22 not found on website",
+    "Standardized GHG accounting process not being followed at several sites, contrary to ISO 14064-1/2/3 requirements",
+    "Measurement of certain BRSR Core metrics involves estimates with considerable inherent uncertainty (water footprint, rainwater harvesting volumes)",
+    "Scope 3 emissions data not accessible at plant and Zonal Office levels, with limited coverage beyond contract vehicles",
+    "Standardized customer complaint tracking mechanism not uniformly implemented across all sites",
+    "Note No. 29 (a) (iii) regarding CESTAT order confirming demand of Rs 2,889 crore including applicable penalty and interest on classification of 'Naphtha' (estimated interest up to March 31, 2026 Rs 3,768 crore); appeal filed before Supreme Court; disclosed as contingent liability",
+    "Note No. 32 (III) regarding two provisional tariff orders issued by PNGRB for petroleum and petroleum product pipelines contested at APTEL; adjustment to be recognized when finally decided",
+    "Note No. 36 regarding management's estimation of recoverability of Rs 163.46 crore (net of provision) from Nagarjuna Fertilizers and Chemicals Limited by subsidy release from Department of Fertilizers through escrow arrangements; reliance on letter dated May 11, 2026 from Department of Fertilizers",
+    "Other Matters: 1) Inclusion of proportionate share in Jointly Controlled Blocks based on management certified accounts (assets Rs 1,632.27 crore, liabilities Rs 396.48 crore, revenue Rs 1,161.01 crore, profit including OCI Rs 447.04 crore); 2) Company does not have requisite number of Independent Directors for Audit Committee w.e.f. March 28, 2026; Audit Committee comprises 3 Whole Time Functional Directors; financial statements reviewed and recommended by said Audit Committee and approved by Board",
+    "Title deeds of certain immovable properties not held in the name of the Company (details in Appendix A)",
+    "Ongoing CBI enquiry against ex Executive Director and officials; financial impact not ascertainable",
+    "Deferment of interest and principal repayments and reduction in interest rate for loans to subsidiaries Konkan LNG Limited and GAIL Mangalore Petrochemicals Limited",
+    "Company not in compliance with certain provisions of Companies Act, 2013 and SEBI LODR relating to composition of Board of Directors primarily due to non-appointment/non-availability of requisite number of Independent Directors throughout the year and no Independent Directors w.e.f. March 28, 2026",
+    "Instances during the year where composition of Audit Committee, Nomination and Remuneration Committee, Stakeholders Relationship Committee and other applicable committees were not in compliance with statutory and regulatory requirements",
+    "Internal financial controls: adequate in all material respects except timely closure of contracts",
+    "Note No. 30 I (a) (iii): CESTAT order confirming demand for differential amount by Central Excise Department in matter pertaining to classification of 'Naphtha' amounting to Rs 2,889 crore including applicable penalty and interest (estimated interest up to March 31, 2026 Rs 3,768 crore); appeal filed before Supreme Court; disclosed as contingent liability",
+    "Note No. 32 (III): Two provisional tariff orders issued by PNGRB in respect of Petroleum and Petroleum Product Pipelines, contested at APTEL; adjustment to be recognized when finally decided",
+    "Note No. 36: Management's estimation of recoverability of balance amount of Rs 163.46 crore (net of provision) from Nagarjuna Fertilizers and Chemicals Limited by subsidy release through Escrow Arrangements, relying on letter dated May 11, 2026 from Department of Fertilizers",
+    "Internal financial controls with reference to consolidated financial statements except timely closure of contracts in case of Holding Company",
+    "Audit trail feature not activated in respect of DPNG billing system for Aavantika Gas Limited",
+    "Audit trail not activated in GGL Engage (separate Software for PNG Segment) for Green Gas Limited",
+    "Transactions from April 01, 2025 to April 23, 2025 were not recorded in Audit Trail (edit Log) for Tripura Natural Gas Company Limited",
+    "The edit log system is not operated or activated nor been preserved in respect of subsidiary of OTPC and no transaction can be checked in respect of joint venture audit trail for ONGC Tripura Power Company Limited",
+    "Company has used accounting software for maintaining its BOA for FY ended March 31, 2026 except where certain transactions which are processed on manual basis, has feature of recording audit trail for ONGC Petro additions Limited",
+    "CARO report qualifications for multiple subsidiaries, associates and joint ventures including clauses (i)(c), (iii)(e), (xi)(c), (xvii), (i)(a), (i)(b), (ii)(a), (xx)(a), (vi), (xiv)(b), (xi)(a), (i)(d)"
    ],
    "key_audit_matters": [
     "Energy Consumption",
@@ -1211,7 +1941,13 @@
     "IT system controls and cyber security review",
     "Government grants/subsidies accounting and utilization",
     "Risk management policy and data asset valuation",
-    "SEBI LODR and other regulatory compliance including board composition"
+    "SEBI LODR and other regulatory compliance including board composition",
+    "Technical parameters and voluminous transactions of Natural Gas trading and transmission captured to measure Revenue and Inventory through integrated system and complexities involved therein",
+    "IT system (SAP) controls and cyber security review by Cert-In empaneled auditor",
+    "Accounting of government grants/subsidies",
+    "Recognition and measurement of revenues in view of Ind AS 115",
+    "Technical parameters and voluminous transactions of Natural Gas trading and transmission",
+    "Evaluation of the recoverable amounts of investments in certain Associates/JVs/Other Entities"
    ]
   },
   "governance": {
@@ -1275,7 +2011,19 @@
     "Shri Yajurvendra Anil Mahajan ceased as Independent Director on 27.03.2026",
     "Shri Asheesh Joshi ceased as Government Nominee Director on 19.06.2025",
     "Ms. Kamini Chauhan Ratan appointed as Government Nominee Director from 19.06.2025 to 21.11.2025",
-    "Shri Mahesh Kumar Agarwal ceased as Company Secretary on 05.03.2026"
+    "Shri Mahesh Kumar Agarwal ceased as Company Secretary on 05.03.2026",
+    "Holding Company does not have requisite number of Independent Directors as required under Companies Act, 2013 and Regulation 18(1) of Listing Regulations; constituted Audit Committee comprising 3 Whole Time Functional Directors w.e.f. March 28, 2026",
+    "Shri Deepak Gupta appointed as Chairman and Managing Director (From 01.03.2026)",
+    "Shri Sandeep Kumar Gupta ceased as Chairman and Managing Director (Till 28.02.2026)",
+    "Shri Rohit Mathur appointed as Government Nominee Director (Appointed on 09.03.2026)",
+    "Shri Deepak Asija appointed as Company Secretary (Appointed on 06.03.2026)",
+    "Shri Mahesh Kumar Agarwal ceased as Company Secretary (Till 05.03.2026)",
+    "Shri Akhilesh Jain ceased as Independent Director (Till 27.03.2026)",
+    "Shri Sanjay Kashyap ceased as Independent Director (Till 27.03.2026)",
+    "Smt. Kangabam Inaocha Devi ceased as Independent Director (Till 27.03.2026)",
+    "Shri Yajurvendra Anil Mahajan ceased as Independent Director (Till 27.03.2026)",
+    "Shri Asheesh Joshi ceased as Government Nominee Director (Till 19.06.2025)",
+    "Ms. Kamini Chauhan Ratan ceased as Government Nominee Director (From 19.06.2025 to 21.11.2025)"
    ],
    "promoter_holding_pct": 51.52,
    "top_shareholders": [
@@ -1334,6 +2082,34 @@
     {
      "name": "LIC ULIP Growth Fund",
      "pct": 7.69
+    },
+    {
+     "name": "Manbhawani Investment Ltd.",
+     "pct": null
+    },
+    {
+     "name": "Astral Auto Parts Pvt Ltd",
+     "pct": null
+    },
+    {
+     "name": "Shivam Securities (P) Ltd.",
+     "pct": null
+    },
+    {
+     "name": "Rajdeep Automation Private Limited",
+     "pct": null
+    },
+    {
+     "name": "Vikram Textiles Pvt. Ltd.",
+     "pct": null
+    },
+    {
+     "name": "Arihants Securities Limited",
+     "pct": null
+    },
+    {
+     "name": "Jagat Trading Enterprises Limited",
+     "pct": null
     }
    ],
    "auditor_change": "Ravi Rajan & Co. LLP, New Delhi and Arun K Agarwal & Associates, New Delhi were appointed as Joint Statutory Auditors for the FY 2025-26. M/s Agarwal S. & Associates, New Delhi appointed as Secretarial Auditor for FY 2025-26 for five consecutive years starting from Financial Year 2025-26."
@@ -1543,6 +2319,34 @@
     {
      "name": "Shri Deepak Asija",
      "role": "Company Secretary (Appointed on 06.03.2026)"
+    },
+    {
+     "name": "Birendra Raturi",
+     "role": "Director / Team Lead at SR Asia (assurance provider)"
+    },
+    {
+     "name": "Deepak Gupta",
+     "role": "Chairman & Managing Director"
+    },
+    {
+     "name": "R K Jain",
+     "role": "Director (Finance)"
+    },
+    {
+     "name": "Shri Deepak Gupta",
+     "role": "Chairman and Managing Director & Director (Projects) (from 01.03.2026)"
+    },
+    {
+     "name": "Shri Rohit Mathur",
+     "role": "Government Nominee Director (from 09.03.2026)"
+    },
+    {
+     "name": "Shri Deepak Asija",
+     "role": "Company Secretary (from 06.03.2026)"
+    },
+    {
+     "name": "Shri Deepak Gupta",
+     "role": "Chairman and Managing Director (From 01.03.2026) & Director (Projects)"
     }
    ],
    "employees": 5356
@@ -1714,6 +2518,46 @@
    {
     "statement": "Management expects that 49% of the transaction price i.e. Rs 685.79 crore allocated to unsatisfied performance obligations as on 31st March 2026 will be recognized as revenue during FY 2026-27 and the balance 51% i.e. Rs 713.06 crore will be recognised from FY 2027-28 onwards.",
     "period": "FY 2026-27 onwards"
+   },
+   {
+    "statement": "GAIL is carrying out measurable, strategically aligned efforts toward achieving Net Zero Emissions by 2035, embedded within broader corporate decision-making processes.",
+    "period": "by 2035"
+   },
+   {
+    "statement": "Significant progress toward energy transition demonstrated through Renewable Energy capacity additions including 8.4 MWp solar rooftop at Pata, 10 MW ground-mounted at Vijaipur, and approved 17.5 MW floating solar project at Pata.",
+    "period": ""
+   },
+   {
+    "statement": "GAIL and TUSCO signed an MoU to set up 600 MW Solar Power Project in Uttar Pradesh.",
+    "period": ""
+   },
+   {
+    "statement": "GAIL (India) Limited, Greater Bengaluru Authority (GBA) and Bengaluru Solid Waste Management Limited (BSWML) signed a Tripartite Concession Agreement for setting up a Compressed Bio Gas (CBG) plant in Bengaluru.",
+    "period": ""
+   },
+   {
+    "statement": "Commitments made by the Company towards the Minimum Work Programme in respect of Jointly Controlled Assets under various Production Sharing Contracts / Revenue Sharing Contracts in respect of E&P Joint Ventures is ` 10 crore (Previous Year ` 44.88 crore)",
+    "period": "FY 2025-26"
+   },
+   {
+    "statement": "Management expects that 49% of the transaction price i.e. Rs 685.79 crore allocated to unsatisfied (or partially satisfied) performance obligations as on 31st March 2026 will be recognized as revenue during FY 2026-27 and the balance 51% i.e. Rs 713.06 crore will be recognised from FY 2027-28 onwards.",
+    "period": "FY 2026-27 and FY 2027-28 onwards"
+   },
+   {
+    "statement": "The ongoing geopolitical situation in West Asia during March 2026 disrupted LNG supplies from Middle East, resulting in higher LNG prices and foreign exchange volatility. Force majeure declared by Petronet LNG Limited under its supply contract with Qatar Energy reduced RLNG allocation to zero. Four LNG cargoes scheduled for March 2026 under other contracts were also impacted. This affected operations, including reduction in natural gas sales and transmission volumes by around 21 MMSCMD and 30 MMSCMD respectively during March 2026 vs February 2026. LPG pipeline transmission impacted by 39 TMT. Supplies from other sources continued, and mitigation measures including spot LNG procurement and alternative sources were taken to manage impact and ensure supply to priority sectors.",
+    "period": "March 2026"
+   },
+   {
+    "statement": "The Management is confident of achieving the cumulative MWP targets in subsequent periods.",
+    "period": "Future periods"
+   },
+   {
+    "statement": "Subsidy payment against NFCL's bills will be released amounting to Rs 163.46 crore through Escrow mechanism.",
+    "period": "As per latest communication dated 11 May 2026"
+   },
+   {
+    "statement": "Management expects that 49% of the transaction price i.e. Rs 697.1 crore allocated to unsatisfied (or partially satisfied) performance obligations as on 31st March 2026 will be recognized as revenue during FY 2026-27 and the balance 51% i.e. Rs 725.67 crore will be recognised from FY 2027-28 onwards.",
+    "period": "FY 2026-27 and FY 2027-28 onwards"
    }
   ],
   "risks": [
@@ -1837,7 +2681,93 @@
    "Statutory clearance delays affecting development in blocks like AA-ONN-2002/1",
    "Impairment risk on E&P producing properties, LPG plant, and other assets",
    "Expected credit loss on financial guarantees (e.g., GAIL Global USA Inc.)",
-   "Unhedged foreign currency exposure"
+   "Unhedged foreign currency exposure",
+   "Pending legal cases related to alleged restrictive trade practices and anti-competitive conduct before PNGRB, APTEL, and Supreme Court",
+   "Sale of Natural Gas and Liquid Hydrocarbon results in Scope-3 GHG emissions",
+   "Potential disruption/discontinuation of essential services (natural gas supply)",
+   "Product safety issues (though no recalls reported)",
+   "Regulatory penalties on safety of products/services (none reported)",
+   "Data breaches (zero instances reported)",
+   "Inherent uncertainty in measurement of certain BRSR Core metrics (water footprint, rainwater harvesting volumes)",
+   "Standardized GHG accounting process not followed at several sites",
+   "Limited Scope 3 emissions data accessibility",
+   "Working-level employees lack awareness of BRSR requirements",
+   "CESTAT order confirming demand of Rs 2,889 crore (including penalty and interest) on classification of Naphtha; estimated interest up to March 31, 2026 is Rs 3,768 crore; appeal filed before Supreme Court",
+   "Two provisional tariff orders issued by PNGRB for petroleum and petroleum product pipelines contested at APTEL; adjustment to be recognized when finally decided",
+   "Recoverability of Rs 163.46 crore (net of provision) from Nagarjuna Fertilizers and Chemicals Limited via subsidy release from Department of Fertilizers through escrow arrangements",
+   "Uncertain tax positions and regulatory matters across multiple jurisdictions including direct taxes, indirect taxes, and PNGRB matters",
+   "Complexity in derivative transactions and hedge accounting with significant impact on financial statements",
+   "Technical parameters and voluminous transactions in natural gas trading and transmission involving pressure, temperature measurements from pipeline devices",
+   "Evaluation of recoverable amounts of investments in and advances to certain subsidiaries/associates/JVs involving significant management judgment in discounted cash flow models",
+   "Provision for Performance Related Pay based on DPE guidelines and self-evaluation of MOU",
+   "Significant judgment in property, plant & equipment and intangible assets accounting including capitalization decisions, useful lives, residual values, and derecognition",
+   "Ongoing CBI enquiry against an ex Executive Director and other officials on charges of criminal conspiracy, demand and obtaining undue advantage by public servant, taking undue advantage to influence public servant, bribing public servant by commercial organization, abetment etc. Proceedings are under progress. No estimated financial impact or amount can be ascertained at this stage.",
+   "Instances during the year where composition of Audit Committee, Nomination and Remuneration Committee, Stakeholders Relationship Committee and other applicable committees were not in compliance with statutory and regulatory requirements",
+   "Timely closure of contracts identified as area needing improvement in internal financial controls",
+   "Uncertainty in actuarial assumptions for defined benefit plans (discount rate, future salary increases, mortality rates, future pension increases)",
+   "Fair value measurement of financial instruments involving judgment on liquidity risk, credit risk and volatility",
+   "Income tax estimates and judgements based on relevant facts, circumstances, rulings and new pronouncements",
+   "Shortfall in achievement of Minimum Work Programme (MWP) targets for CGD projects due to delays in pipeline connectivity and pending statutory approvals",
+   "Contingent liability of Rs 33.20 crore towards possible penalty for non-achievement of MWP targets",
+   "Legal cases for claim of Rs 2,967.14 crore by Suppliers/Contractors on account of Liquidated Damages/Price Reduction Schedule and by Customers for Natural Gas Price Differential and Natural Gas Transmission Charges",
+   "Income Tax Demands of Rs 0.28 crore pending",
+   "Disputed Indirect Tax Demands totalling Rs 4,550.56 crore (Custom Duty, Excise Duty, Sales Tax/VAT, Entry Tax, GST, Goa Green Cess)",
+   "Corporate Guarantees issued for Rs 5,163.51 crore on behalf of related parties for raising loans",
+   "Corporate Guarantees for Non fund based facilities on behalf of related parties for Rs 11,743.57 crore",
+   "In respect of certain customers towards Ship or Pay charges, matter being sub-judice / under dispute, the Company has been issuing claim letters, aggregate amount of which as on 31st March 2026 is ` 1,744.84 crore (Previous Year: ` 1,744.84 crore). Income in respect of the same shall be recognized as and when the matter is finally decided. The amount includes ` 816.71 crore pertaining to customers who are under liquidation and CIRP proceedings and there is remote chance of recovery of the said amount.",
+   "Pending court cases in respect of certain customers for recovery towards invoices raised by the Company for use of APM gas for non-specified purposes.",
+   "Few customers have submitted counter claims amounting to ` 36,152 crore (Previous Year: ` 34,361 crore) against Ship or Pay charges / Consequential Losses for not supplying gas. The company does not expect any probable outflow against the stated claims.",
+   "LPG prices have been de-regulated and decided on the basis of import parity prices fixed by the Oil Marketing Companies. However, the pricing mechanism is provisional and is subject to finalization by the Ministry of Petroleum and Natural Gas (MoPNG). Impact on pricing, if any, will be recognized as and when the matter is finalized.",
+   "Natural Gas Pipeline Tariff and Petroleum Products Pipeline Transportation Tariff are subject to various Regulations issued by Petroleum and Natural Gas Regulatory Board (PNGRB) from time to time. Impact on profits, if any, is being recognized consistently as and when the tariff is revised by orders of PNGRB.",
+   "The Company has filed appeals before Appellate Tribunal for Electricity (APTEL) against two provisional tariff orders issued by Petroleum and Natural Gas Regulatory Board (PNGRB) in respect of Petroleum and Petroleum Product Pipelines. Adjustment, if any, will be recognized as and when the matter is finally decided.",
+   "The Company has challenged the said PNGRB Regulation before Hon'ble Delhi High Court by way of a Writ Petition and the same is pending for final adjudication.",
+   "The Company has filed Review Petition in respect of declaration of capacity by PNGRB for GAIL's KG Basin Network for the period from 2015-16 to 2023-24 and the same is pending before PNGRB.",
+   "Title deeds of Land pending for execution in the name of the Company as on 31st March 2026 (multiple properties listed with reasons such as registration under process, matter pending with authorities, high price demand by land owner, mutation pending, etc.)",
+   "Title deeds for multiple land parcels not held in company's name, matters pending with various government authorities (KIADB, Government of Goa, Government of Gujarat, Forest Department, Nagar Nigam, BIADA, JIADA, Ranchi Smart City Corporation, State Governments, MIDC, ONGC, DDA)",
+   "Ground rent revision matter pending with Delhi Development Authority (DDA) since 2018",
+   "Balance land allotment matter pending with GIDC and Government of Gujarat for Vaghodia plant",
+   "Labour Codes notified effective 21st November 2025, rules recently notified",
+   "Commodity price risk on LNG and crude oil indices",
+   "Foreign currency exchange risk (primarily USD)",
+   "Interest rate risk on floating rate borrowings",
+   "Credit risk from trade receivables and guarantees",
+   "Liquidity risk",
+   "Equity price risk on listed and unlisted investments",
+   "Regulatory and statutory clearance delays in E&P blocks",
+   "Arbitration and litigation risks (e.g., CY-OS/2 block)",
+   "Impairment risk on E&P producing properties and LPG plant assets",
+   "Geopolitical disruptions in West Asia affecting LNG supplies and prices",
+   "Force majeure events by suppliers (e.g., Petronet LNG, Gunvor Singapore)",
+   "Foreign exchange volatility",
+   "Counterparty credit risk in derivative valuations",
+   "Unconfirmed trade receivables and payables balances",
+   "Regulatory changes in natural gas supply allocation",
+   "Pending statutory clearances (PEL extension, Forest Diversion, Environmental Clearance) delaying E&P block development",
+   "Arbitration and litigation risks in E&P blocks (e.g., CY-OS/2, AA-ONN-2002/1)",
+   "Shortfall in Minimum Work Programme (MWP) targets for CGD projects leading to possible penalties",
+   "Uncertainty in LPG pricing mechanism pending finalization by MoPNG",
+   "Pipeline tariff revisions by PNGRB subject to appeal and final orders",
+   "Counter claims by customers amounting to Rs 36,152 crore",
+   "Recovery risk from customers under liquidation/CIRP (Rs 816.71 crore)",
+   "Title deed disputes for land parcels across multiple states",
+   "Pending lease executions and government approvals for land parcels",
+   "Gas pool money liabilities and provisional pricing reconciliations",
+   "Ground rent revision disputes with Delhi Development Authority",
+   "Leasehold to freehold conversion uncertainties",
+   "Unhedged foreign currency exposure on borrowings, trade payables, trade receivables, and unexecuted contracts",
+   "Legal and arbitration cases including tax disputes",
+   "Employee benefit obligations",
+   "Abandonment costs",
+   "Impairment risks on assets of LPG Plant, Producing Property of Exploration and Production, Plant and Machinery and Right of Use (RoU) for Pipelines",
+   "Geopolitical disruptions in Strait of Hormuz affecting LNG supply",
+   "Force Majeure declared by Petronet LNG Limited (PLL) under supply contract with Qatar Energy",
+   "Reduction in RLNG allocation to zero from 4 March 2026",
+   "Four LNG cargoes scheduled for March 2026 impacted",
+   "Reduction in natural gas sales and transmission volumes by ~21 MMSCMD and ~30 MMSCMD respectively in March 2026 vs February 2026",
+   "LPG pipeline transmission impacted by 39 TMT in March 2026 vs February 2026",
+   "Higher LNG prices",
+   "Counterparty non-performance on derivative contracts",
+   "Struck-off companies with outstanding payables/receivables"
   ],
   "subsidiaries": [
    {
@@ -2244,6 +3174,331 @@
     "name": "GAIL Global IFSC Limited",
     "holding_pct": null,
     "business": ""
+   },
+   {
+    "name": "Konkan LNG Limited",
+    "holding_pct": null,
+    "business": "Subsidiary receiving inter-corporate loans"
+   },
+   {
+    "name": "GAIL Mangalore Petrochemicals Limited",
+    "holding_pct": null,
+    "business": "Subsidiary receiving inter-corporate loans"
+   },
+   {
+    "name": "GAIL Global (Singapore) Pte Ltd",
+    "holding_pct": null,
+    "business": "Overseas subsidiary"
+   },
+   {
+    "name": "GAIL Gas Limited",
+    "holding_pct": null,
+    "business": "City gas distribution"
+   },
+   {
+    "name": "GAIL Global USA Inc.",
+    "holding_pct": null,
+    "business": "Overseas subsidiary"
+   },
+   {
+    "name": "Tripura Natural Gas Company Limited",
+    "holding_pct": null,
+    "business": "City gas distribution"
+   },
+   {
+    "name": "Bengal Gas Company Limited",
+    "holding_pct": null,
+    "business": "City gas distribution"
+   },
+   {
+    "name": "Konkan LNG Limited",
+    "holding_pct": null,
+    "business": "LNG terminal"
+   },
+   {
+    "name": "GAIL Global IFSC Limited",
+    "holding_pct": null,
+    "business": "IFSC entity"
+   },
+   {
+    "name": "GAIL Gas Limited",
+    "holding_pct": 100.0,
+    "business": "City Gas Distribution"
+   },
+   {
+    "name": "GAIL Global (USA) Inc.",
+    "holding_pct": 100.0,
+    "business": "Overseas investment and trading"
+   },
+   {
+    "name": "GAIL Global (Singapore) Pte. Limited",
+    "holding_pct": 100.0,
+    "business": "Overseas investment and trading"
+   },
+   {
+    "name": "Tripura Natural Gas Company Limited",
+    "holding_pct": 48.98,
+    "business": "City Gas Distribution"
+   },
+   {
+    "name": "Bengal Gas Company Limited",
+    "holding_pct": 88.13,
+    "business": "City Gas Distribution"
+   },
+   {
+    "name": "Konkan LNG Limited",
+    "holding_pct": 93.5,
+    "business": "LNG Terminal"
+   },
+   {
+    "name": "GAIL Mangalore Petrochemicals Limited",
+    "holding_pct": 100.0,
+    "business": "Petrochemicals"
+   },
+   {
+    "name": "GAIL Global IFSC Limited",
+    "holding_pct": 100.0,
+    "business": "IFSC unit"
+   },
+   {
+    "name": "GAIL Global (USA) Inc.",
+    "holding_pct": 100,
+    "business": "Natural gas/LNG trading and marketing"
+   },
+   {
+    "name": "GAIL Global Singapore Pte. Ltd.",
+    "holding_pct": 100,
+    "business": "LNG trading and shipping"
+   },
+   {
+    "name": "Konkan LNG Limited",
+    "holding_pct": 100,
+    "business": "LNG terminal operations"
+   },
+   {
+    "name": "Bengal Gas Company Limited",
+    "holding_pct": 49,
+    "business": "City gas distribution"
+   },
+   {
+    "name": "Tripura Natural Gas Company Limited",
+    "holding_pct": 93,
+    "business": "City gas distribution"
+   },
+   {
+    "name": "GAIL Mangalore Petrochemicals Ltd.",
+    "holding_pct": 88,
+    "business": "Petrochemicals (yet to commence operations)"
+   },
+   {
+    "name": "GAIL (India) International Singapore Pte. Ltd. (IFSC)",
+    "holding_pct": 100,
+    "business": "International trading"
+   },
+   {
+    "name": "GAIL Gas Limited",
+    "holding_pct": null,
+    "business": null
+   },
+   {
+    "name": "GAIL Global (Singapore) Pte. Limited",
+    "holding_pct": null,
+    "business": null
+   },
+   {
+    "name": "GAIL Global (USA) Inc.",
+    "holding_pct": null,
+    "business": null
+   },
+   {
+    "name": "Bengal Gas Company Limited",
+    "holding_pct": null,
+    "business": null
+   },
+   {
+    "name": "Konkan LNG Limited",
+    "holding_pct": null,
+    "business": null
+   },
+   {
+    "name": "Tripura Natural Gas Company Limited",
+    "holding_pct": null,
+    "business": null
+   },
+   {
+    "name": "GAIL Mangalore Petrochemicals Limited",
+    "holding_pct": null,
+    "business": null
+   },
+   {
+    "name": "GAIL Global IFSC Limited",
+    "holding_pct": null,
+    "business": null
+   },
+   {
+    "name": "Konkan LNG Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "GAIL Global IFSC",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "GAIL Mangalore Petrochemicals Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Tripura Natural Gas Company Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Bengal Gas Company Limited",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "GAIL Gas Ltd",
+    "holding_pct": null,
+    "business": "City gas distribution through joint ventures"
+   },
+   {
+    "name": "GAIL Gas Limited",
+    "holding_pct": 100.0,
+    "business": "City Gas"
+   },
+   {
+    "name": "GAIL Global (USA) Inc.",
+    "holding_pct": 100.0,
+    "business": "E&P"
+   },
+   {
+    "name": "GAIL Global (Singapore) Pte. Ltd.",
+    "holding_pct": 100.0,
+    "business": "LNG Trading"
+   },
+   {
+    "name": "Tripura Natural Gas Company Limited",
+    "holding_pct": 48.98,
+    "business": "City Gas"
+   },
+   {
+    "name": "Bengal Gas Company Limited",
+    "holding_pct": 88.13,
+    "business": "City Gas"
+   },
+   {
+    "name": "Konkan LNG Limited",
+    "holding_pct": 93.5,
+    "business": "LNG terminal"
+   },
+   {
+    "name": "GAIL Mangalore Petrochemicals Ltd.",
+    "holding_pct": 100.0,
+    "business": "Petrochemicals"
+   },
+   {
+    "name": "GAIL Global IFSC Limited",
+    "holding_pct": 100.0,
+    "business": "Financial Services"
+   },
+   {
+    "name": "Tripura Natural Gas Company Limited (TNGCL)",
+    "holding_pct": 48.98,
+    "business": "Natural Gas Company"
+   },
+   {
+    "name": "Bengal Gas Company Limited (BGCL)",
+    "holding_pct": 88.13,
+    "business": "Gas Company"
+   },
+   {
+    "name": "Bengal Gas Company Limited",
+    "holding_pct": null,
+    "business": "City Gas Distribution"
+   },
+   {
+    "name": "Konkan LNG Limited",
+    "holding_pct": null,
+    "business": "LNG Terminal"
+   },
+   {
+    "name": "Tripura Natural Gas Company Limited",
+    "holding_pct": null,
+    "business": "City Gas Distribution"
+   },
+   {
+    "name": "GAIL Global (Singapore) Pte. Limited",
+    "holding_pct": null,
+    "business": "International Trading"
+   },
+   {
+    "name": "GAIL Global (USA) Inc.",
+    "holding_pct": null,
+    "business": "International Trading"
+   },
+   {
+    "name": "GAIL Global USA LNG LLC",
+    "holding_pct": null,
+    "business": "LNG Trading"
+   },
+   {
+    "name": "GAIL Global IFSC Limited",
+    "holding_pct": null,
+    "business": "International Financial Services"
+   },
+   {
+    "name": "Tripura Natural Gas Company Limited",
+    "holding_pct": 48.98,
+    "business": "City gas distribution"
+   },
+   {
+    "name": "Bengal Gas Company Limited",
+    "holding_pct": 88.13,
+    "business": "City gas distribution"
+   },
+   {
+    "name": "Konkan LNG Limited",
+    "holding_pct": 93.5,
+    "business": "LNG terminal operations"
+   },
+   {
+    "name": "GAIL Mangalore Petrochemicals Ltd",
+    "holding_pct": 100.0,
+    "business": "Petrochemicals"
+   },
+   {
+    "name": "GAIL Global IFSC Limited",
+    "holding_pct": 100.0,
+    "business": "International trading"
+   },
+   {
+    "name": "GAIL Global (Singapore) Pte. Ltd.",
+    "holding_pct": 100.0,
+    "business": "International trading"
+   },
+   {
+    "name": "GAIL Global (USA) Inc.",
+    "holding_pct": 100.0,
+    "business": "International trading and shale gas operations"
+   },
+   {
+    "name": "KLL",
+    "holding_pct": null,
+    "business": "Recipient of Inter Corporate Loans"
+   },
+   {
+    "name": "GAIL Mangalore Petrochemicals Ltd",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "GAIL Global (Singapore) Pte. Ltd.",
+    "holding_pct": null,
+    "business": ""
    }
   ],
   "capex_plans": [
@@ -2566,6 +3821,231 @@
     "item": "Others",
     "amount_cr": 1049.15,
     "timeline": "FY 2025-26"
+   },
+   {
+    "item": "600 MW Solar Power Project with TUSCO in Uttar Pradesh",
+    "amount_cr": null,
+    "timeline": ""
+   },
+   {
+    "item": "Compressed Bio Gas (CBG) plant in Bengaluru with GBA and BSWML",
+    "amount_cr": null,
+    "timeline": ""
+   },
+   {
+    "item": "8.4 MWp solar rooftop at Pata",
+    "amount_cr": null,
+    "timeline": ""
+   },
+   {
+    "item": "10 MW ground-mounted solar at Vijaipur",
+    "amount_cr": null,
+    "timeline": ""
+   },
+   {
+    "item": "Capital Commitments (Estimated amount of contracts remaining to be executed on Capital account)",
+    "amount_cr": 8463.88,
+    "timeline": "As at 31st March 2026"
+   },
+   {
+    "item": "Integrated JHBDPL (including BGPL)",
+    "amount_cr": null,
+    "timeline": "To be completed in phases: <1 yr 183 cr, 1-2 yr 100 cr, 2-3 yr 20 cr, >3 yr 550.19 cr"
+   },
+   {
+    "item": "Dhamra-Haldia Pipeline (DHPL)",
+    "amount_cr": 207.92,
+    "timeline": "To be completed in phases: <1 yr 100 cr, 1-2 yr 70 cr, 2-3 yr 37.92 cr"
+   },
+   {
+    "item": "Srikakulam Angul Pipeline (SAPL)",
+    "amount_cr": 495.12,
+    "timeline": "To be completed in phases: <1 yr 100 cr, 1-2 yr 70 cr, 2-3 yr 103.40 cr, >3 yr 221.72 cr"
+   },
+   {
+    "item": "KKBMPL II",
+    "amount_cr": 1118.7,
+    "timeline": "To be completed in phases: <1 yr 300 cr, 1-2 yr 300 cr, 2-3 yr 260 cr, >3 yr 258.70 cr"
+   },
+   {
+    "item": "PDHPP Plant at Usar",
+    "amount_cr": 3079.0,
+    "timeline": "To be completed in phases: <1 yr 1997 cr, 1-2 yr 1082 cr"
+   },
+   {
+    "item": "Mumbai Nagpur Jharsuguda Pipeline (MNJPL)",
+    "amount_cr": null,
+    "timeline": "To be completed in phases: <1 yr 150 cr, 1-2 yr 50 cr, 2-3 yr 146.68 cr, >3 yr 303.12 cr"
+   },
+   {
+    "item": "Capital Commitments (Parent Company)",
+    "amount_cr": 8463.88,
+    "timeline": "As at 31st March 2026"
+   },
+   {
+    "item": "Group Companies Capital Commitments - Subsidiaries",
+    "amount_cr": 3419.8,
+    "timeline": "As at 31st March 2026"
+   },
+   {
+    "item": "Group Companies Capital Commitments - Joint Ventures",
+    "amount_cr": 4087,
+    "timeline": "As at 31st March 2026"
+   },
+   {
+    "item": "Group Companies Capital Commitments - Associates",
+    "amount_cr": 1805.12,
+    "timeline": "As at 31st March 2026"
+   },
+   {
+    "item": "Further investment and disbursement of loans in Subsidiaries, JVs, Associates and Other Companies",
+    "amount_cr": 3120.68,
+    "timeline": "As at 31st March 2026"
+   },
+   {
+    "item": "Cost to acquire fixed assets",
+    "amount_cr": 10333.33,
+    "timeline": "FY 2025-26"
+   },
+   {
+    "item": "GAIL (India) Limited Capex FY 2025-26",
+    "amount_cr": 7999.91,
+    "timeline": "FY 2025-26"
+   },
+   {
+    "item": "GAIL Gas Ltd Capex FY 2025-26",
+    "amount_cr": 675.93,
+    "timeline": "FY 2025-26"
+   },
+   {
+    "item": "GAIL Mangalore Petrochemical Limited Capex FY 2025-26",
+    "amount_cr": 871.28,
+    "timeline": "FY 2025-26"
+   },
+   {
+    "item": "Konkan LNG Limited Capex FY 2025-26",
+    "amount_cr": 196.48,
+    "timeline": "FY 2025-26"
+   },
+   {
+    "item": "Bengal Gas Company Limited Capex FY 2025-26",
+    "amount_cr": 207.85,
+    "timeline": "FY 2025-26"
+   },
+   {
+    "item": "Tripura Natural Gas Company Limited Capex FY 2025-26",
+    "amount_cr": 40.71,
+    "timeline": "FY 2025-26"
+   },
+   {
+    "item": "Brahmaputra Cracker and Polymer Ltd Capex FY 2025-26",
+    "amount_cr": 332.92,
+    "timeline": "FY 2025-26"
+   },
+   {
+    "item": "Aavantika Gas Limited Capex FY 2025-26",
+    "amount_cr": 24.72,
+    "timeline": "FY 2025-26"
+   },
+   {
+    "item": "Bhagyanagar Gas Limited Capex FY 2025-26",
+    "amount_cr": 36.9,
+    "timeline": "FY 2025-26"
+   },
+   {
+    "item": "Central U.P. Gas Limited Capex FY 2025-26",
+    "amount_cr": 19.04,
+    "timeline": "FY 2025-26"
+   },
+   {
+    "item": "Green Gas Limited Capex FY 2025-26",
+    "amount_cr": 15.21,
+    "timeline": "FY 2025-26"
+   },
+   {
+    "item": "Indradhanush Gas Grid Ltd Capex FY 2025-26",
+    "amount_cr": 126.4,
+    "timeline": "FY 2025-26"
+   },
+   {
+    "item": "Maharashtra Natural Gas Limited Capex FY 2025-26",
+    "amount_cr": 142.35,
+    "timeline": "FY 2025-26"
+   },
+   {
+    "item": "Talcher Fertilizers Limited Capex FY 2025-26",
+    "amount_cr": 1217.93,
+    "timeline": "FY 2025-26"
+   },
+   {
+    "item": "Vadodara Gas Limited Capex FY 2025-26",
+    "amount_cr": 21.88,
+    "timeline": "FY 2025-26"
+   },
+   {
+    "item": "Indraprastha Gas Limited Capex FY 2025-26",
+    "amount_cr": 276.78,
+    "timeline": "FY 2025-26"
+   },
+   {
+    "item": "Mahanagar Gas Limited Capex FY 2025-26",
+    "amount_cr": 381.4,
+    "timeline": "FY 2025-26"
+   },
+   {
+    "item": "Petronet LNG Ltd Capex FY 2025-26",
+    "amount_cr": 328.09,
+    "timeline": "FY 2025-26"
+   },
+   {
+    "item": "ONGC Petro additions Ltd Capex FY 2025-26",
+    "amount_cr": 7.71,
+    "timeline": "FY 2025-26"
+   },
+   {
+    "item": "ONGC Tripura Power Company (India) Capex FY 2025-26",
+    "amount_cr": 9.11,
+    "timeline": "FY 2025-26"
+   },
+   {
+    "item": "Ramagundam Fertilizers Company Ltd Capex FY 2025-26",
+    "amount_cr": 7.13,
+    "timeline": "FY 2025-26"
+   },
+   {
+    "item": "Integrated JHBDPL (including BGPL)",
+    "amount_cr": null,
+    "timeline": "Less than 1 year: 183 cr, 1-2 years: 100 cr, 2-3 years: 20 cr, More than 3 years: 550.19 cr"
+   },
+   {
+    "item": "Dhamra-Haldia Pipeline (DHPL)",
+    "amount_cr": 207.92,
+    "timeline": "Less than 1 year: 100 cr, 1-2 years: 70 cr, 2-3 years: 37.92 cr"
+   },
+   {
+    "item": "Srikakulam Angul Pipeline (SAPL)",
+    "amount_cr": 495.12,
+    "timeline": "Less than 1 year: 100 cr, 1-2 years: 70 cr, 2-3 years: 103.40 cr, More than 3 years: 221.72 cr"
+   },
+   {
+    "item": "KKBMPL II",
+    "amount_cr": null,
+    "timeline": "Less than 1 year: 300 cr, 1-2 years: 300 cr, 2-3 years: 260 cr, More than 3 years: 258.70 cr"
+   },
+   {
+    "item": "PDHPP Plant at Usar",
+    "amount_cr": null,
+    "timeline": "Less than 1 year: 1997 cr, 1-2 years: 1082 cr"
+   },
+   {
+    "item": "Mumbai Nagpur Jharsuguda Pipeline (MNJPL)",
+    "amount_cr": null,
+    "timeline": "Less than 1 year: 150 cr, 1-2 years: 50 cr, 2-3 years: 146.68 cr, More than 3 years: 303.12 cr"
+   },
+   {
+    "item": "GMPL PTA project",
+    "amount_cr": 7199.65,
+    "timeline": "Less than 1 year: 7199.65 cr"
    }
   ],
   "contingent_liabilities": [
@@ -2640,6 +4120,210 @@
    {
     "nature": "Royalty for Blocks A-1 and A-3 Myanmar",
     "amount_cr": 206.41
+   },
+   {
+    "nature": "Estimated interest on above CESTAT demand up to March 31, 2026",
+    "amount_cr": 3768
+   },
+   {
+    "nature": "Two provisional tariff orders issued by PNGRB for petroleum and petroleum product pipelines contested at APTEL",
+    "amount_cr": null
+   },
+   {
+    "nature": "Recoverability of balance amount from Nagarjuna Fertilizers and Chemicals Limited by subsidy release from Department of Fertilizers through escrow arrangements",
+    "amount_cr": 163.46
+   },
+   {
+    "nature": "Entry Tax / Penalty / Interest under Entry Tax Act of respective States",
+    "amount_cr": 132.2
+   },
+   {
+    "nature": "CST / Sales Tax / VAT / Penalty / Interest under Central Sales Tax Act, 1956 and respective State Sales Tax / VAT Act",
+    "amount_cr": 238.49
+   },
+   {
+    "nature": "Central Excise Duty / Interest / Penalty under Central Excise Act 1944",
+    "amount_cr": 3834.92
+   },
+   {
+    "nature": "Customs Duty / Interest / Penalty under Customs Act, 1962",
+    "amount_cr": 2.19
+   },
+   {
+    "nature": "GST / Interest / Penalty under Goods & Service Tax",
+    "amount_cr": 373.48
+   },
+   {
+    "nature": "Income Tax / Interest / Penalty under Income Tax Act, 1961",
+    "amount_cr": 95.72
+   },
+   {
+    "nature": "Notified Area Tax / GIDC Tax / Interest under Gujarat Municipalities Act, 1963",
+    "amount_cr": 1.04
+   },
+   {
+    "nature": "Goa Green Cess / Interest under The Goa Cess Products and Substances Causing Pollution Act, 2013",
+    "amount_cr": 19.49
+   },
+   {
+    "nature": "Contingent liabilities and assets which may arise from the ordinary course of business in relation to claims against the Company, including legal, contractor, land access and other claims",
+    "amount_cr": null
+   },
+   {
+    "nature": "Show Cause Notices (SCNs) issued by various Government authorities - when demand notices are raised against the SCNs and disputed by the Company, they are classified as disputed obligations",
+    "amount_cr": null
+   },
+   {
+    "nature": "Contingent liabilities/assets exceeding \u20b95 Lacs in each case are disclosed by way of notes to accounts except when there is remote possibility of settlement/realization",
+    "amount_cr": null
+   },
+   {
+    "nature": "Legal cases for claim by Suppliers/Contractors (Liquidated Damages/Price Reduction Schedule) and Customers (Natural Gas Price Differential and Transmission Charges)",
+    "amount_cr": 2967.14
+   },
+   {
+    "nature": "Income Tax Demands",
+    "amount_cr": 0.28
+   },
+   {
+    "nature": "Disputed Indirect Tax Demands (Custom Duty, Excise Duty, Sales Tax/VAT, Entry Tax, GST, Goa Green Cess)",
+    "amount_cr": 4550.56
+   },
+   {
+    "nature": "Miscellaneous claims (arbitration cases by vendors for delayed payments and losses)",
+    "amount_cr": 26.58
+   },
+   {
+    "nature": "Corporate Guarantees for raising Loans on behalf of related parties",
+    "amount_cr": 5163.51
+   },
+   {
+    "nature": "Corporate Guarantees for Non fund based facilities on behalf of related parties",
+    "amount_cr": 11743.57
+   },
+   {
+    "nature": "Possible penalty for non-achievement of MWP targets for CGD projects",
+    "amount_cr": 33.2
+   },
+   {
+    "nature": "Claim of Rs 3,768 crore (including interest and penalty) pending before Supreme Court regarding classification of 'Naphtha'",
+    "amount_cr": 3768
+   },
+   {
+    "nature": "Claim letters issued for Ship or Pay charges (sub-judice/under dispute)",
+    "amount_cr": 1744.84
+   },
+   {
+    "nature": "Counter claims by customers for Ship or Pay charges / Consequential Losses",
+    "amount_cr": 36152
+   },
+   {
+    "nature": "Commitments towards Minimum Work Programme in E&P Joint Ventures",
+    "amount_cr": 10
+   },
+   {
+    "nature": "Contingent Liabilities of Subsidiaries/JVs/Associates (to the extent of information available)",
+    "amount_cr": 1136.58
+   },
+   {
+    "nature": "Arbitration and legal cases (CY-OS/2 block dispute)",
+    "amount_cr": null
+   },
+   {
+    "nature": "CESTAT order confirming demand for differential amount by Central Excise Department in matter pertaining to classification of 'Naphtha' amounting to Rs 2,889 crore including applicable penalty and interest (estimated interest up to March 31, 2026 Rs 3,768 crore); appeal filed before Supreme Court",
+    "amount_cr": 3768
+   },
+   {
+    "nature": "Two provisional tariff orders issued by PNGRB in respect of Petroleum and Petroleum Product Pipelines, contested at APTEL",
+    "amount_cr": null
+   },
+   {
+    "nature": "Recoverability of balance amount of Rs 163.46 crore (net of provision) from Nagarjuna Fertilizers and Chemicals Limited by subsidy release through Escrow Arrangements",
+    "amount_cr": 163.46
+   },
+   {
+    "nature": "Legal cases by Suppliers/Contractors for Liquidated Damages/Price Reduction Schedule and by Customers for Natural Gas Price Differential and Transmission Charges",
+    "amount_cr": 2967.14
+   },
+   {
+    "nature": "Disputed Indirect Tax Demands - Custom Duty",
+    "amount_cr": 1.66
+   },
+   {
+    "nature": "Disputed Indirect Tax Demands - Excise Duty (includes Rs 2,889 crore confirmed by CESTAT)",
+    "amount_cr": 3834.92
+   },
+   {
+    "nature": "Disputed Indirect Tax Demands - Sales Tax / VAT",
+    "amount_cr": 210.24
+   },
+   {
+    "nature": "Disputed Indirect Tax Demands - Entry Tax",
+    "amount_cr": 130.26
+   },
+   {
+    "nature": "Disputed Indirect Tax Demands - GST",
+    "amount_cr": 373.48
+   },
+   {
+    "nature": "Disputed Indirect Tax Demands - Goa Green Cess",
+    "amount_cr": 0
+   },
+   {
+    "nature": "Total Disputed Indirect Tax Demands",
+    "amount_cr": 4550.56
+   },
+   {
+    "nature": "Miscellaneous claims (arbitration cases by vendors)",
+    "amount_cr": 26.58
+   },
+   {
+    "nature": "Share in Contingent Liabilities of Subsidiaries",
+    "amount_cr": 128.32
+   },
+   {
+    "nature": "Share in Contingent Liabilities of Joint Ventures",
+    "amount_cr": 116.48
+   },
+   {
+    "nature": "Share in Contingent Liabilities of Associates",
+    "amount_cr": 891.78
+   },
+   {
+    "nature": "Corporate Guarantees for loans - Outstanding amount",
+    "amount_cr": 245
+   },
+   {
+    "nature": "Possible penalty for non-achievement of MWP targets in CGD projects",
+    "amount_cr": 33.2
+   },
+   {
+    "nature": "Gas Pool Money (Provisional) - payable to power plants and/or Government of India",
+    "amount_cr": 91.21
+   },
+   {
+    "nature": "Liability on account of Gas Pool Account (kept as custodian as per directions of MoPNG)",
+    "amount_cr": 104.4
+   },
+   {
+    "nature": "Corporate Guarantees given on behalf of JVs/Associates for loans",
+    "amount_cr": 518.8
+   },
+   {
+    "nature": "Corporate Guarantees given on behalf of JVs/Associates for non-fund based facilities",
+    "amount_cr": 404.96
+   },
+   {
+    "nature": "Legal & Arbitration Cases (including taxes)",
+    "amount_cr": 893.4
+   },
+   {
+    "nature": "Employee Benefit Liability for Abandonment Costs",
+    "amount_cr": 14.47
+   },
+   {
+    "nature": "Force Majeure claim by counterparty (Gunvor Singapore Pte Ltd.) on Destination Swap Agreement; company examining claim and evaluating alternatives; minimum contractual relief of Rs 135.40 crore accounted for",
+    "amount_cr": 135.4
    }
   ],
   "borrowings": [
@@ -2721,6 +4405,316 @@
     "lender_or_type": "Borrowing costs capitalized",
     "amount_cr": 351.67,
     "note": "Borrowing costs capitalized in assets including amount allocated towards Capital Work in Progress during the year was Rs 351.67 crore (Previous Year: Rs 504.75 crore)"
+   },
+   {
+    "lender_or_type": "Secured Loans",
+    "amount_cr": 12684.29,
+    "note": "As of 31st March 2026"
+   },
+   {
+    "lender_or_type": "Unsecured Loans",
+    "amount_cr": 4730.0,
+    "note": "As of 31st March 2026"
+   },
+   {
+    "lender_or_type": "Borrowings, Lease Liabilities and other Financial Liabilities (Non-current)",
+    "amount_cr": 17835,
+    "note": "As of 31st March 2026"
+   },
+   {
+    "lender_or_type": "Borrowings and Lease Liabilities (Current)",
+    "amount_cr": 74074,
+    "note": "As of 31st March 2026 - appears to be total liabilities figure"
+   },
+   {
+    "lender_or_type": "Non-Current Borrowings",
+    "amount_cr": 12265.62,
+    "note": "As at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Current Borrowings",
+    "amount_cr": 5148.67,
+    "note": "As at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Total Borrowings (Non-Current + Current)",
+    "amount_cr": 17414.29,
+    "note": "Closing balance as on 31st March 2026 per cash flow reconciliation"
+   },
+   {
+    "lender_or_type": "Oil Industry Development Board (OIDB)",
+    "amount_cr": 1006.25,
+    "note": "Secured term loan, repayable in 8 equal annual instalments after 2-year moratorium; first hypothecation charge on movable fixed assets of Section 2B of JHBDPL"
+   },
+   {
+    "lender_or_type": "HDFC Bank",
+    "amount_cr": 1000.0,
+    "note": "Secured term loan, repayable in 48 equal quarterly instalments from June 2021; first pari-passu charge on movable assets of DVPL-II"
+   },
+   {
+    "lender_or_type": "Punjab National Bank",
+    "amount_cr": 2843.75,
+    "note": "Secured term loan, repayable in 32 equal quarterly instalments from December 2025; first pari-passu charge on multiple pipeline assets"
+   },
+   {
+    "lender_or_type": "Central Bank of India",
+    "amount_cr": 1153.12,
+    "note": "Secured term loan, repayable in 32 equal quarterly instalments from August 2025; first pari-passu charge on KKBMPL assets"
+   },
+   {
+    "lender_or_type": "Jammu and Kashmir Bank",
+    "amount_cr": 937.5,
+    "note": "Secured term loan, repayable in 16 equal quarterly instalments from March 2027; first pari-passu charge on Srikakulam Angul Pipeline assets"
+   },
+   {
+    "lender_or_type": "State Bank of India",
+    "amount_cr": 3750.0,
+    "note": "Secured term loan, repayable in 16 equal quarterly instalments from March 2027; first pari-passu charge on Mumbai-Nagpur, Gondia-Raigarh, Raigarh-Jharsuguda pipelines"
+   },
+   {
+    "lender_or_type": "Unsecured Bonds - Series 2027",
+    "amount_cr": 1575.0,
+    "note": "Bullet repayment in December 2027, fixed interest rate"
+   },
+   {
+    "lender_or_type": "Working Capital Demand Loan",
+    "amount_cr": 1155.0,
+    "note": "Unsecured, current borrowing"
+   },
+   {
+    "lender_or_type": "Short term loan from Bank of India",
+    "amount_cr": 2000.0,
+    "note": "Unsecured, current borrowing"
+   },
+   {
+    "lender_or_type": "HDFC Bank (Current Maturity)",
+    "amount_cr": 166.67,
+    "note": "Current maturity of long-term secured loan"
+   },
+   {
+    "lender_or_type": "Central Bank of India (Current Maturity)",
+    "amount_cr": 184.5,
+    "note": "Current maturity of long-term secured loan"
+   },
+   {
+    "lender_or_type": "Oil Industry Development Board (OIDB) (Current Maturity)",
+    "amount_cr": 212.5,
+    "note": "Current maturity of long-term secured loan"
+   },
+   {
+    "lender_or_type": "Bank of India (Current Maturity)",
+    "amount_cr": 680.0,
+    "note": "Current maturity of long-term secured loan"
+   },
+   {
+    "lender_or_type": "Jammu and Kashmir Bank (Current Maturity)",
+    "amount_cr": 62.5,
+    "note": "Current maturity of long-term secured loan"
+   },
+   {
+    "lender_or_type": "State Bank of India (Current Maturity)",
+    "amount_cr": 250.0,
+    "note": "Current maturity of long-term secured loan"
+   },
+   {
+    "lender_or_type": "Punjab National Bank (Current Maturity)",
+    "amount_cr": 437.5,
+    "note": "Current maturity of long-term secured loan"
+   },
+   {
+    "lender_or_type": "Term Loans",
+    "amount_cr": null,
+    "note": "Interest expense: Rs 663.07 crore (FY2026)"
+   },
+   {
+    "lender_or_type": "Bonds",
+    "amount_cr": null,
+    "note": "Interest expense: Rs 115.61 crore (FY2026)"
+   },
+   {
+    "lender_or_type": "Lease Liability",
+    "amount_cr": null,
+    "note": "Interest expense: Rs 313.31 crore (FY2026)"
+   },
+   {
+    "lender_or_type": "Others",
+    "amount_cr": null,
+    "note": "Interest expense: Rs 200.56 crore (FY2026)"
+   },
+   {
+    "lender_or_type": "Nagarjuna Fertilizers and Chemicals Limited (NFCL) - gas supply outstanding",
+    "amount_cr": 838.11,
+    "note": "Outstanding amount from NFCL towards gas supplies as on 31st March 2026. Payment secured through Escrow Arrangement. Estimated subsidy payment of ` 163.46 crore to be released through Escrow mechanism; provision of ` 674.65 crore made for remaining amount."
+   },
+   {
+    "lender_or_type": "Domestic Rupee Term Loans (Floating Rate)",
+    "amount_cr": null,
+    "note": "Interest rate sensitivity: +/-100 BPS impact on PBT of Rs -121.66/+121.66 crore (2026)"
+   },
+   {
+    "lender_or_type": "Corporate Linked Term Deposit Scheme (CLTD) linked to MIBOR",
+    "amount_cr": null,
+    "note": "Interest rate sensitivity: +/-100 BPS impact on PBT of Rs +0.05/-0.05 crore (2026)"
+   },
+   {
+    "lender_or_type": "Loans to Related Parties linked to RBI Repo Rate/SBI MCLR",
+    "amount_cr": null,
+    "note": "Interest rate sensitivity: +/-100 BPS impact on PBT of Rs 72.92/-72.92 crore (2026)"
+   },
+   {
+    "lender_or_type": "Borrowings (Non-current) Maturity Profile",
+    "amount_cr": 12265.62,
+    "note": "As at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Borrowings (Current) Maturity Profile",
+    "amount_cr": 5148.67,
+    "note": "As at 31st March 2026"
+   },
+   {
+    "lender_or_type": "Interest-bearing loans and borrowings - Fixed (Non-current)",
+    "amount_cr": 1968.74,
+    "note": "Carrying amount approx equal to fair value; Level 3 fair value hierarchy"
+   },
+   {
+    "lender_or_type": "Interest-bearing loans and borrowings - Floating (Non-current)",
+    "amount_cr": 10296.88,
+    "note": "Carrying amount approx equal to fair value; Level 3 fair value hierarchy"
+   },
+   {
+    "lender_or_type": "Interest-bearing loans and borrowings - Fixed (Current)",
+    "amount_cr": 1280.0,
+    "note": "Carrying amount approx equal to fair value; Level 3 fair value hierarchy"
+   },
+   {
+    "lender_or_type": "Interest-bearing loans and borrowings - Floating (Current)",
+    "amount_cr": 3868.67,
+    "note": "Carrying amount approx equal to fair value; Level 3 fair value hierarchy"
+   },
+   {
+    "lender_or_type": "Oil Industry Development Board (OIDB)",
+    "amount_cr": 1006.25,
+    "note": "Secured Term Loan, repayable in 8 equal annual instalments after 2 years moratorium"
+   },
+   {
+    "lender_or_type": "Oil Industry Development Board (OIDB) - by GAIL Gas",
+    "amount_cr": 115.83,
+    "note": "Secured against all assets of Bengaluru Projects, repayable after 3 years moratorium, interest 6.44%-7.20%"
+   },
+   {
+    "lender_or_type": "HDFC Bank",
+    "amount_cr": 1000.0,
+    "note": "Secured Term Loan, repayable in 48 equal quarterly instalments, floating rate"
+   },
+   {
+    "lender_or_type": "HDFC Bank - by GAIL Gas",
+    "amount_cr": 951.91,
+    "note": "Secured, Corporate Guarantee of Holding Company, Door to Door tenor 11 years, 32 quarterly instalments from Dec 2024, rate 0.95 bps above RBI Repo (6.20% as on 31.03.2026)"
+   },
+   {
+    "lender_or_type": "Punjab National Bank",
+    "amount_cr": 2843.75,
+    "note": "Secured Term Loan, repayable in 32 equal quarterly instalments after 2 years moratorium from Dec 2025, floating rate"
+   },
+   {
+    "lender_or_type": "Central Bank of India",
+    "amount_cr": 1153.13,
+    "note": "Secured Term Loan, repayable in 32 equal quarterly instalments after 2 years moratorium from Aug 2025, floating rate"
+   },
+   {
+    "lender_or_type": "Jammu and Kashmir Bank",
+    "amount_cr": 937.5,
+    "note": "Secured Term Loan, repayable in 16 equal quarterly installments from Mar 2027, floating rate"
+   },
+   {
+    "lender_or_type": "State Bank of India",
+    "amount_cr": 3750.0,
+    "note": "Secured Term Loan, repayable in 16 equal quarterly installments from Mar 2027, floating rate"
+   },
+   {
+    "lender_or_type": "Unsecured Bonds - Bond Series 2027",
+    "amount_cr": 1575.0,
+    "note": "Bullet repayment in Dec 2027, fixed interest rate"
+   },
+   {
+    "lender_or_type": "Axis Bank Limited, IBU - by GAIL Global IFSC Ltd",
+    "amount_cr": 295.1,
+    "note": "Unsecured Term Loan, drawn 28-01-2026, bullet repayment Apr 2033, floating rate"
+   },
+   {
+    "lender_or_type": "Working Capital Demand Loan (Banks)",
+    "amount_cr": 1155.0,
+    "note": "Unsecured, Loans Repayable on Demand"
+   },
+   {
+    "lender_or_type": "Short Term Loan from HDFC Bank",
+    "amount_cr": 2000.0,
+    "note": "Unsecured Term Loan"
+   },
+   {
+    "lender_or_type": "Other Short Term Borrowings by Group Companies",
+    "amount_cr": 968.5,
+    "note": "Unsecured"
+   },
+   {
+    "lender_or_type": "Current maturity of long term loans - HDFC Bank",
+    "amount_cr": 339.74,
+    "note": "Secured"
+   },
+   {
+    "lender_or_type": "Current maturity of long term loans - Central Bank of India",
+    "amount_cr": 184.5,
+    "note": "Secured"
+   },
+   {
+    "lender_or_type": "Current maturity of long term loans - Oil Industry Development Board (OIDB)",
+    "amount_cr": 258.0,
+    "note": "Secured"
+   },
+   {
+    "lender_or_type": "Current maturity of long term loans - Bank of India",
+    "amount_cr": 680.0,
+    "note": "Secured"
+   },
+   {
+    "lender_or_type": "Current maturity of long term loans - Jammu and Kashmir Bank",
+    "amount_cr": 62.5,
+    "note": "Secured"
+   },
+   {
+    "lender_or_type": "Current maturity of long term loans - State Bank of India",
+    "amount_cr": 250.0,
+    "note": "Secured"
+   },
+   {
+    "lender_or_type": "Current maturity of long term loans - Punjab National Bank",
+    "amount_cr": 437.5,
+    "note": "Secured"
+   },
+   {
+    "lender_or_type": "Lease Liabilities",
+    "amount_cr": 4867.28,
+    "note": "Current: Rs 964.64 crore, Non-current: Rs 3,902.64 crore (as at 31st March 2026)"
+   },
+   {
+    "lender_or_type": "GAIL Global (USA) Inc. - New Line of Credit",
+    "amount_cr": null,
+    "note": "$63.75 million at 1-month SOFR (3.68%) plus 0.90%, matures December 9, 2026, guaranteed by Parent for annual fee of 0.10%"
+   },
+   {
+    "lender_or_type": "GAIL Global (USA) Inc. - Working Capital Line of Credit",
+    "amount_cr": 320.35,
+    "note": "$38.41 million"
+   },
+   {
+    "lender_or_type": "Long-term domestic rupee term loans with floating interest rates",
+    "amount_cr": null,
+    "note": "Primary exposure to interest rate risk"
+   },
+   {
+    "lender_or_type": "Banks/Financial Institutions (secured against current assets)",
+    "amount_cr": 0,
+    "note": "No borrowings availed during FY 2025-26 against security of current assets; no quarterly return/statement filing required"
    }
   ],
   "orders_or_contracts": [
@@ -2823,6 +4817,26 @@
    {
     "statement": "A long\u2011term Power Purchase Agreement (PPA) for 25 years (with a lock-in period of 10 years) was signed with M/s Continuum MP Windfarm Development Pvt. Ltd. for supplying renewable power. Under this agreement, 7.58 million units per month are being supplied at a levelized tariff of Rs 4.17/unit.",
     "value_cr": null
+   },
+   {
+    "statement": "GAIL and TUSCO signed an MoU to set up 600 MW Solar Power Project in Uttar Pradesh",
+    "value_cr": null
+   },
+   {
+    "statement": "GAIL (India) Limited, Greater Bengaluru Authority (GBA) and Bengaluru Solid Waste Management Limited (BSWML) signed a Tripartite Concession Agreement for setting up a Compressed Bio Gas (CBG) plant in Bengaluru",
+    "value_cr": null
+   },
+   {
+    "statement": "Under Destination Swap Agreements with M/s Gunvor Singapore Pte Ltd., the company fulfilled its FOB Leg obligation. Counterparty did not perform DES Leg obligation (delivery window from 10th March 2026), invoked Force Majeure due to geopolitical disruptions in Strait of Hormuz. Minimum contractual relief of `135.40 crore for 3393310 MMBTU @ $4.209/MMBTU accounted for as on 31st March 2026.",
+    "value_cr": 135.4
+   },
+   {
+    "statement": "Destination Swap Agreements with M/s Gunvor Singapore Pte Ltd. for FOB Leg obligation; counterparty invoked Force Majeure on DES Leg obligation",
+    "value_cr": 135.4
+   },
+   {
+    "statement": "Settlement agreement with LNG supplier for non-supply of LNG cargos during FY 2022-23",
+    "value_cr": 2440.03
    }
   ],
   "litigation": [
@@ -2857,7 +4871,58 @@
    "Ground rent revision dispute with Delhi Development Authority (DDA)",
    "CY-OS/2 block: Arbitration awarded in favor of operator (02.02.2013), MOPNG appealed (08.08.2013), pending in Delhi High Court with next hearing scheduled September 2026",
    "AA-ONN-2002/1: Development delayed due to pending statutory clearances (PEL extension, Forest Diversion, Environmental Clearance)",
-   "GK-OSN-2010/1: Block relinquishment initiated after discoveries found economically unviable and included in DSF-IV bid round"
+   "GK-OSN-2010/1: Block relinquishment initiated after discoveries found economically unviable and included in DSF-IV bid round",
+   "GSPCL vs. GAIL (CA Nos. 2473\u20132476 of 2016): Alleged restrictive trade practice for not permitting change of connectivity; pending before Supreme Court",
+   "GSPC Gas vs. GAIL (CA No. 11304 of 2016): Alleged restrictive trade practice; appeal admitted by Supreme Court, stay on APTEL order",
+   "GSPCL vs. GAIL (CA No. 4989 of 2019): Alleged restrictive practice in pipeline capacity booking; remanded by Supreme Court, pending",
+   "Sravanthi Energy Pvt. Ltd., Beta Infratech Pvt. Ltd. and Gamma Infraprop Pvt. Ltd. vs. GAIL (Appeal Nos. 131, 132 & 133 of 2016): Alleged restrictive trade practices; Special Leave Petitions pending before Supreme Court",
+   "CESTAT order confirming demand of Rs 2,889 crore including applicable penalty and interest on classification of 'Naphtha' manufactured by the Company (estimated interest up to March 31, 2026 Rs 3,768 crore); appeal filed before Hon'ble Supreme Court",
+   "Two provisional tariff orders issued by PNGRB for petroleum and petroleum product pipelines contested at Appellate Tribunal for Electricity (APTEL)",
+   "Recovery of Rs 163.46 crore (net of provision) from Nagarjuna Fertilizers and Chemicals Limited via subsidy release from Department of Fertilizers through escrow arrangements",
+   "Disputed statutory dues totaling Rs 4,697.53 crore (Rs 60.94 crore deposited, Rs 4,636.59 crore not deposited) across Entry Tax, Sales Tax/VAT, Central Excise, Customs, GST, Income Tax, and other local levies, pending at various forums including High Courts, Tribunals, and Appellate Authorities.",
+   "Ongoing CBI enquiry against an ex Executive Director and other officials on charges of criminal conspiracy, corruption, and abetment; proceedings under progress; no estimated financial impact ascertainable.",
+   "Claims against the Company, including legal, contractor, land access and other claims",
+   "Show Cause Notices (SCNs) issued by various Government authorities - when demand notices are raised against the SCNs and disputed by the Company, they are classified as disputed obligations",
+   "Legal cases for claim of Rs 2,967.14 crore by Suppliers/Contractors on account of Liquidated Damages/Price Reduction Schedule and by Customers for Natural Gas Price Differential and Natural Gas Transmission Charges",
+   "Income Tax Demands of Rs 0.28 crore pending",
+   "Disputed Indirect Tax Demands totalling Rs 4,550.56 crore (Custom Duty, Excise Duty, Sales Tax/VAT, Entry Tax, GST, Goa Green Cess)",
+   "Miscellaneous claims of Rs 26.58 crore includes mainly arbitration cases filed by vendors for delayed payments and losses",
+   "Appeal filed before Hon'ble Supreme Court against CESTAT order confirming differential Central Excise Duty demand of Rs 2,889 crore (including interest and penalty) on classification of 'Naphtha'; stay granted by Supreme Court",
+   "Multiple land title disputes with KIADB, Government of Goa, Government of Gujarat, Forest Department, Nagar Nigam Varanasi, BIADA, JIADA, Ranchi Smart City Corporation, State Governments of Jharkhand and Odisha, MIDC, ONGC, DDA",
+   "Gas pool money reconciliation matters with power plants and Government of India (Rs 91.21 crore)",
+   "Ground rent revision dispute with Delhi Development Authority",
+   "CY-OS/2 block: Arbitration awarded in favour of operator (02.02.2013); MOPNG appealed; hearing before Delhi High Court scheduled for September 2026",
+   "AA-ONN-2002/1 block: Development delayed due to pending statutory clearances (PEL extension, Forest Diversion, Environmental Clearance)",
+   "GK-OSN-2010/1 block: Discoveries found economically unviable; block offered under DSF-IV; relinquishment initiated",
+   "Settlement agreement dated 15th January 2025 with LNG supplier for non-supply of LNG cargos during FY 2022-23: US$ 285 million (`2,440.03 crore) recognized as exceptional income in FY 2025-26",
+   "Force Majeure claim by Gunvor Singapore Pte Ltd. under Destination Swap Agreement for non-performance of DES Leg obligation (delivery window from 10th March 2026), attributed to geopolitical disruptions in Strait of Hormuz. Company examining claim and evaluating alternatives.",
+   "Force Majeure declared by Petronet LNG Limited (PLL) under supply contract with Qatar Energy on 3 March 2026, reducing RLNG allocation to zero from 4 March 2026",
+   "Writ Petition before Hon'ble Delhi High Court challenging PNGRB Regulation 5A (Affiliate Code of Conduct)",
+   "Appeal before Hon'ble Supreme Court against CESTAT order on Excise Duty classification of Naphtha (Rs 3,768 crore including interest and penalty)",
+   "Arbitration in CY-OS/2 block - Tribunal ruled in favour of operator; MOPNG appealed; pending before Delhi High Court (next hearing September 2026)",
+   "Review Petition before PNGRB on INGPL Tariff Order (27.11.2025)",
+   "Review Petition before PNGRB on KG Basin Network capacity declaration (2015-16 to 2023-24)",
+   "Appeals before APTEL against two provisional tariff orders by PNGRB for Petroleum and Petroleum Product Pipelines",
+   "Multiple land title disputes pending with various authorities (Haryana, Gujarat, Uttar Pradesh, Rajasthan, Madhya Pradesh, Odisha, Jharkhand)",
+   "Multiple land title disputes pending with various state governments, revenue authorities, and tribunals across Gujarat, Maharashtra, Goa, Karnataka, Jharkhand, West Bengal, Tripura, Odisha, Bihar, Haryana, and Uttar Pradesh",
+   "Ground rent revision dispute with Delhi Development Authority (DDA) since 2018",
+   "Leasehold to freehold conversion matters pending with DDA",
+   "Mutation pending for multiple land parcels acquired in FY 2024-25",
+   "Lease deed execution pending for multiple KIADB land parcels in Karnataka",
+   "Title deeds standing in name of erstwhile JBF Petrochemicals Limited for multiple land parcels",
+   "GAIL (India) Limited vs ONGC/PNGRB/APTEL/High Court of Delhi regarding transportation tariff for ONGC's Uran Trombay Natural Gas Pipeline (UTNGPL) - demand of Rs 331.80 crore disputed",
+   "Andhra Pradesh Gas Distribution Corporation Limited (APGDC) - KSPL project surrender, rebidding annulled, Chief Minister requested revival, GAIL requested MOPNG to authorize ESPL under Section 42 of PNGRB Act",
+   "GAIL Gas Limited vs M/S Taurant Projects Limited - arbitration award of Rs 10.31 crore in favor of GGL, contractor filed appeals under Section 34, execution petitions under Section 36 pending",
+   "Bhagyanagar Gas Limited - PNGRB invoked PBG claiming Rs 1.34 crore for non-achievement of milestones in Kakinada, writ petition filed, stay granted, matter sub judice",
+   "Bhagyanagar Gas Limited - Suo moto writ petitions against PNGRB to stay invocation of PBGs amounting to Rs 10 crore and Rs 4 crore for Hyderabad and Vijayawada GAs on force majeure grounds",
+   "Konkan LNG Limited vs MSEDCL - live arrears of Rs 4.56 crore, Rs 1.35 crore paid, dispute related to PPA for power charges of Shiral pump house",
+   "Konkan LNG Limited vs MIDC - demands for land subdivision: Rs 0.80 crore differential premium, Rs 9.09 crore for previous transfer, annual lease rent 2013-2020, Rs 3.50 crore paid, deed of assignment pending",
+   "Konkan LNG Limited - ITC on Breakwater construction: AAR, AAAR, Bombay High Court disallowed eligibility, SLP filed in Supreme Court, final order dated 17.02.2025 set aside judgment and restored writ petition, appeal before AAAR pending",
+   "Green Gas Limited - Building and Other Construction Workers (BOCW) Dept demand for Labour Cess Rs 10 crore, writ petition filed, interim stay granted, matter sub judice",
+   "ONGC Petro additions Limited - Going concern issues: net loss after tax Rs 1697.8 crore, cumulative loss Rs 22173.6 crore, negative working capital Rs 4733.9 crore, Rs 1750 crore long-term loans due within 12 months",
+   "Settlement agreement dated 15th January 2025 with LNG supplier for non-supply of LNG cargos during FY 2022-23; US$ 285 million (Rs 2,440.03 crore) recognised as exceptional income in FY 2024-25",
+   "Force Majeure invoked by Gunvor Singapore Pte Ltd. on Destination Swap Agreement; company examining claim",
+   "Force Majeure declared by Petronet LNG Limited (PLL) under supply contract with Qatar Energy on 3 March 2026"
   ]
  }
 }

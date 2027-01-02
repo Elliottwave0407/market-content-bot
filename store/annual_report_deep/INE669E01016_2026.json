@@ -5,8 +5,8 @@
  "src": "https://nsearchives.nseindia.com/annual_reports/AR_30194_IDEA_2025_2026_A_7288659_04082026202915.pdf",
  "model": "nvidia/nemotron-3-ultra-550b-a55b",
  "chars": 1066820,
- "chunks": 25,
- "chunks_ok": 24,
+ "chunks": 37,
+ "chunks_ok": 36,
  "reread": 0,
  "facts": {
   "business": {
@@ -207,6 +207,31 @@
      "name": "Mobile voice and data services",
      "share_of_revenue_pct": null,
      "note": "Core telecom services"
+    },
+    {
+     "name": "Telephony services (post-paid and prepaid categories, roaming, interconnect and long distance services)",
+     "share_of_revenue_pct": null,
+     "note": "Revenue recognised on rendering of services"
+    },
+    {
+     "name": "Fixed line voice",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Fibre infrastructure",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Interconnect services",
+     "share_of_revenue_pct": null,
+     "note": ""
+    },
+    {
+     "name": "Roaming services",
+     "share_of_revenue_pct": null,
+     "note": ""
     }
    ],
    "geographies": [
@@ -411,7 +436,8 @@
     "GreenPro",
     "BIFMA",
     "CRI certified carpets",
-    "Vi (Vodafone Idea brand)"
+    "Vi (Vodafone Idea brand)",
+    "Vi (myvi.in)"
    ],
    "raw_materials": [
     "Spectrum (4G/5G)",
@@ -450,7 +476,9 @@
     "Borrowings, interest and debt covenant testing (as described in note 23, 24, 27 and 29 of the Standalone financial statements) has been identified as a key audit matter due to change in credit ratings and various correspondences received from Department of Telecommunications, banks and financial institutions, resulting in recognition, presentation and measurement complexities.",
     "Revenue recognition (note 6(a)) - Service revenue Rs 44,782 Cr; complexity of IT systems, data volumes, evolving pricing",
     "Assessment of claims related to regulatory, taxation and legal matters (notes 3, 42(viii), 44) - Contingent liabilities Rs 12,842 Cr; AGR liability revision; OTSC Rs 8,780 Cr",
-    "Borrowings, interest and debt covenant testing (notes 22, 23, 26, 28) - Total borrowings Rs 156,741 Cr; credit rating changes; DoT/bank correspondences"
+    "Borrowings, interest and debt covenant testing (notes 22, 23, 26, 28) - Total borrowings Rs 156,741 Cr; credit rating changes; DoT/bank correspondences",
+    "Revenue recognition",
+    "Borrowings, interest and debt covenant testing"
    ],
    "qualifications_or_emphasis": [
     "proper books of account as required by law have been kept by the Company so far as it appears from our examination of those books except for the matters stated in the paragraph 2(i)(vi) below on reporting under Rule 11 (g)",
@@ -461,7 +489,12 @@
     "Nothing has come to our attention, which causes us to believe that any material uncertainty exists as on date of the audit report that Company is not capable of meeting its liabilities existing at the date of balance sheet as and when they fall due within a period of one year from the balance sheet date. However, this is not an assurance as to the future viability of the Company.",
     "Audit trail not enabled at application and database level in respect of one supporting software and not enabled at database level in respect of two supporting softwares for Holding Company",
     "Unable to comment on audit trail for third-party operated software applications for Holding Company and three subsidiaries due to absence of comprehensive SOC report",
-    "CARO qualifications: Holding Company clauses 3(i)(a)(A) and 3(ix)(d); all subsidiaries clause 3(ix)(d); associate Aditya Birla Renewables SPV 3 Limited clause 3(ix)(d)"
+    "CARO qualifications: Holding Company clauses 3(i)(a)(A) and 3(ix)(d); all subsidiaries clause 3(ix)(d); associate Aditya Birla Renewables SPV 3 Limited clause 3(ix)(d)",
+    "Audit trail feature not enabled at application and database level in respect of one supporting software and not enabled at database level in respect of two supporting softwares for Holding Company",
+    "Unable to comment on audit trail for third-party operated software applications in case of Holding Company and three subsidiaries due to absence of comprehensive Service Organisation Controls report",
+    "CARO qualifications/adverse remarks for Holding Company: clauses 3(i)(a)(A) and 3(ix)(d); for subsidiaries and associate: clause 3(ix)(d)",
+    "Audit trail feature not enabled at application level & database level for one peripheral software application, and not enabled at database level for two other peripheral software applications",
+    "Group is in process of obtaining revised SOC report from roaming revenue accounting service provider covering audit trail feature"
    ]
   },
   "governance": {
@@ -819,6 +852,18 @@
     {
      "name": "Himanshu Kapania",
      "role": "Non-Executive Director (DIN: 03387441)"
+    },
+    {
+     "name": "Mr. Tejas Mahendra Mehta",
+     "role": "CFO (Appointed w.e.f October 6, 2025)"
+    },
+    {
+     "name": "Mr. Ravinder Takkar",
+     "role": "Non-Executive Chairman"
+    },
+    {
+     "name": "Mrs. Neena Gupta",
+     "role": "Independent Director"
     }
    ],
    "employees": 9500
@@ -1068,6 +1113,16 @@
     "item": "Purchase of equipment for the expansion of network infrastructure by: (a) setting up new 4G sites; (b) expanding the capacity of existing 4G Sites and new 4G sites; and (c) setting up new 5G sites",
     "amount_cr": 10492,
     "timeline": "FPO proceeds utilised as of March 31, 2026"
+   },
+   {
+    "item": "Purchase of equipment for the expansion of network infrastructure (setting up new 4G sites, expanding capacity of existing 4G sites and new 4G sites, setting up new 5G sites)",
+    "amount_cr": 10492,
+    "timeline": "FPO proceeds utilised as of March 31, 2026"
+   },
+   {
+    "item": "Purchase of equipment for the expansion of our network infrastructure by: (a) setting up new 4G sites; (b) expanding the capacity of existing 4G Sites and new 4G sites; and (c) setting up new 5G sites",
+    "amount_cr": 10492,
+    "timeline": "FPO proceeds utilised as of March 31, 2026"
    }
   ],
   "orders_or_contracts": [
@@ -1256,7 +1311,58 @@
    "Contingent liabilities and litigation",
    "Some of the Company's loans are subjected to covenant clauses, whereby the Company is required to meet certain specified financial ratios. The Company has not met certain financial ratios for some of these arrangements, the gross outstanding amount for which as at March 31, 2026 was Rs 726 Cr (March 31, 2025: Rs 2,326 Cr).",
    "The Company has recognised a charge for spectrum holding beyond 6.2 MHz in line with the TDSAT order. The amount has been calculated basis the demand computation that was raised by the DoT in July 2018 for Bank Guarantees to be given for OTSC in line with the M&A guidelines at the time of merger.",
-   "The Company has not provided the said undertaking or signed the agreement being against the express and binding confirmations under NIA. Further TDSAT vide its order dated March 13, 2019 set aside the Impugned guidelines and stated 2006 rates hold to be valid, which should be applied from future date as and when notified by DoT as per the judgement. Both DoT and Company challenged the TDSAT judgement dated March 13, 2019 before the Supreme Court. The Hon'ble SC vide its order dated November 8, 2019 stayed the TDSAT judgement and directed the Company to furnish bank guarantee till the next date of hearing. VIL complied with the court directives and submitted bank guarantee with DoT."
+   "The Company has not provided the said undertaking or signed the agreement being against the express and binding confirmations under NIA. Further TDSAT vide its order dated March 13, 2019 set aside the Impugned guidelines and stated 2006 rates hold to be valid, which should be applied from future date as and when notified by DoT as per the judgement. Both DoT and Company challenged the TDSAT judgement dated March 13, 2019 before the Supreme Court. The Hon'ble SC vide its order dated November 8, 2019 stayed the TDSAT judgement and directed the Company to furnish bank guarantee till the next date of hearing. VIL complied with the court directives and submitted bank guarantee with DoT.",
+   "Uncertainty about assumptions and estimates could result in outcomes that require an adjustment to the carrying amount of assets or liabilities in future periods.",
+   "Deferred tax asset (DTA) is recognized only when and to the extent there is convincing evidence that the company will have sufficient taxable profits in future against which such assets can be utilized.",
+   "Minimum alternative tax (MAT) is recognized as an asset only when and to the extent there is convincing evidence that the Company will pay normal income tax and will be able to utilize such credit during the specified period.",
+   "The Company's obligation on account of gratuity is determined based on actuarial valuations. Due to the complexities involved in the valuation and its long-term nature, these liabilities are highly sensitive to changes in these assumptions.",
+   "Provisions and contingent liabilities are reviewed at each balance sheet date and adjusted to reflect the current best estimates. Evaluations of uncertain provisions and contingent liabilities and assets requires judgement and assumptions regarding the probability of realization and the timing and amount, or range of amounts, that may ultimately be incurred. Such estimates may vary from the ultimate outcome as a result of differing interpretations of laws and facts.",
+   "Some of the Company's loans are subjected to covenant clauses, whereby the Company is required to meet certain specified financial ratios. The Company has not met certain financial ratios for some of these arrangements.",
+   "Ongoing litigation and disputes with DoT regarding One Time Spectrum Charges (OTSC), AGR reassessment, licensing conditions, and other regulatory matters.",
+   "Contingent liabilities related to income tax, sales tax, service tax/GST, entry tax, customs, and other claims.",
+   "The Company has not provided undertaking or signed agreement for Microwave Spectrum pricing as per DoT guidelines, which is against express and binding confirmations under NIA.",
+   "Consumer forum cases",
+   "Disputed matters with local Municipal Corporation",
+   "Disputed matters with Regional Provident Fund Commission",
+   "Disputes with Electricity Boards on classification of Mobility Towers into Industrial vs commercial",
+   "Other miscellaneous sub-judiced disputes",
+   "Market risk comprising interest rate risk, currency risk and other price risk",
+   "Credit risk from operating activities (primarily trade and other receivables) and financing activities",
+   "Liquidity risk - risk that the Company may not be able to meet its present and future cash and collateral obligations without incurring unacceptable losses",
+   "Material uncertainty related to going concern due to losses and negative net worth",
+   "Audit trail not enabled at application and database level for one supporting software and not enabled at database level for two supporting softwares",
+   "Third-party operated software applications without comprehensive Service Organisation Controls report",
+   "AGR dues and spectrum instalments payable",
+   "Negative net worth of Rs 35,758 Cr as at March 31, 2026",
+   "Loss of Rs 24,059 Cr before tax and exceptional items for the year ended March 31, 2026",
+   "Dependence on government policy for AGR reassessment",
+   "Need to raise additional funds from banks",
+   "The Group has not met certain financial ratios for some loan arrangements; gross outstanding amount for which as at March 31, 2026 was Rs 726 Cr (March 31, 2025: Rs 2,326 Cr).",
+   "Deferred tax asset recognition depends on convincing evidence of future taxable profits.",
+   "Defined benefit obligations are highly sensitive to changes in assumptions such as discount rate, salary increases, attrition and mortality rates.",
+   "Allowance for trade receivables based on ageing and historical experience; actual results may differ.",
+   "Useful life of property, plant and equipment and intangible assets based on estimates of technical obsolescence, usage, operating conditions and warranties.",
+   "Lease term and incremental borrowing rate estimates involve judgement.",
+   "Provisions and contingent liabilities require judgement regarding probability, timing and amount; estimates may vary from ultimate outcome.",
+   "Deferred payment obligation for AGR discounted using interest rate considered by DoT.",
+   "AGR reassessment exercise finalized dues at Rs 64,046 Cr as on December 31, 2025",
+   "OTSC demands challenged in courts (Bombay High Court, TDSAT, Supreme Court)",
+   "Licensing disputes including AGR, OTSC, and other DoT demands",
+   "Tax matters including income tax, sales tax, service tax/GST, entry tax and customs",
+   "Labour Code implementation impact of Rs 101 Cr",
+   "Settlement with Vodafone Group Promoters involving recoverable assets",
+   "Significant change in salary growth or demographic experience or inadequate returns on underlying plan assets can result in an increase in cost of providing gratuity benefits to employees in future",
+   "Interest rate risk on floating rate borrowings",
+   "Foreign currency risk in USD, EURO and GBP on operating activities and payables for capital expenditure",
+   "Price risk on settlement assets linked to market price of equity shares of the Company",
+   "Credit risk from trade receivables and financing activities",
+   "Credit risk on trade receivables from billing disputes and delayed payments",
+   "Liquidity risk in meeting cash and collateral obligations",
+   "Concentration risk with banks and counterparties",
+   "AGR (Adjusted Gross Revenue) dues and spectrum payment obligations",
+   "High net debt-equity ratio indicating financial leverage risk",
+   "Audit trail not fully enabled in certain peripheral software applications",
+   "Dependence on third-party software service providers for payroll and roaming revenue accounting"
   ],
   "contingent_liabilities": [
    {
@@ -1406,6 +1512,34 @@
    {
     "nature": "Other claims",
     "amount_cr": 3246
+   },
+   {
+    "nature": "Other claims",
+    "amount_cr": 3169
+   },
+   {
+    "nature": "Corporate Guarantee to Debenture Trustee for NCDs issued by VITIL",
+    "amount_cr": 3415
+   },
+   {
+    "nature": "Consumer forum cases, disputed matters with local Municipal Corporation, Regional Provident Fund Commission and other miscellaneous sub-judiced disputes",
+    "amount_cr": null
+   },
+   {
+    "nature": "Disputes with Electricity Boards on classification of Mobility Towers into Industrial vs commercial",
+    "amount_cr": null
+   },
+   {
+    "nature": "Regulatory, taxation and legal disputes",
+    "amount_cr": 12842
+   },
+   {
+    "nature": "Pending litigations impact disclosed in Note 44 to consolidated financial statements",
+    "amount_cr": null
+   },
+   {
+    "nature": "Contingent liabilities reviewed at each balance sheet date; evaluations require judgement regarding probability of realization and timing/amount. Refer note 44 for details.",
+    "amount_cr": null
    }
   ],
   "borrowings": [
@@ -1678,6 +1812,241 @@
     "lender_or_type": "Bank Guarantee and Letter of Credit (Secured)",
     "amount_cr": 7351,
     "note": "Outstanding facility amount as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Rupee Loan",
+    "amount_cr": 726,
+    "note": "First Ranking pari passu charge on all the movable assets (including current / non current assets), immovable assets and intangible assets of the Company excluding: a) Spectrum and Telecom Licenses b) Vehicles upto ` 250 Cr and c) Passive Telecom Infrastructure"
+   },
+   {
+    "lender_or_type": "Secured Rupee Loan from banks",
+    "amount_cr": 726,
+    "note": "Current maturities as at March 31, 2026; repayable quarterly installments of 5% in June 2026, 2.5% in September 2026, balance in December 2026"
+   },
+   {
+    "lender_or_type": "Secured Rupee Loan from banks",
+    "amount_cr": 265,
+    "note": "Current maturities as at March 31, 2026; repayable in June 2026"
+   },
+   {
+    "lender_or_type": "Unsecured short term loan from Subsidiary Companies",
+    "amount_cr": 125,
+    "note": "Repayable on demand; interest rate 6.25% p.a to 6.80% p.a."
+   },
+   {
+    "lender_or_type": "Deferred Payment obligation towards spectrum",
+    "amount_cr": 2897,
+    "note": "Current maturities as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Deferred Payment obligation pursuant to AGR judgement",
+    "amount_cr": 84,
+    "note": "Current maturities as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Deferred Payment obligation towards spectrum (total)",
+    "amount_cr": 120200,
+    "note": "Total including non-current as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Deferred Payment obligation pursuant to AGR judgement (total)",
+    "amount_cr": 25254,
+    "note": "Total including non-current as at March 31, 2026; present value of AGR obligation is Rs 64,655 Cr"
+   },
+   {
+    "lender_or_type": "Deferred Payment obligations towards spectrum and interest accrued thereon",
+    "amount_cr": 127360,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Deferred Payment obligations towards AGR",
+    "amount_cr": 25254,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Floating Rate loans from banks and others including Interest accrued but not due",
+    "amount_cr": 863,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Fixed rate Deferred Payment Obligations including Interest accrued but not due",
+    "amount_cr": 152614,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Deferred Payment Obligations towards Spectrum",
+    "amount_cr": 127360,
+    "note": "As at March 31, 2026 (Consolidated)"
+   },
+   {
+    "lender_or_type": "AGR liability",
+    "amount_cr": 25254,
+    "note": "As at March 31, 2026 (Consolidated)"
+   },
+   {
+    "lender_or_type": "Loan from banks and others",
+    "amount_cr": 4127,
+    "note": "As at March 31, 2026 (Consolidated)"
+   },
+   {
+    "lender_or_type": "Non-Fund based borrowings (bank guarantees and letter of credit)",
+    "amount_cr": 7534,
+    "note": "As at March 31, 2026 (Consolidated)"
+   },
+   {
+    "lender_or_type": "Loans from banks and others (Long term)",
+    "amount_cr": 3275,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Deferred Payment obligations (Long term)",
+    "amount_cr": 142473,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Lease Liabilities (Long term)",
+    "amount_cr": 36221,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Loans from banks and others (Short term)",
+    "amount_cr": 726,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Deferred Payment obligations (Short term)",
+    "amount_cr": 2981,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Lease Liabilities (Short term)",
+    "amount_cr": 6852,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Banks and others (including interest accrued but not due)",
+    "amount_cr": 4126,
+    "note": "Outstanding debt as at March 31, 2026; instalments payable by March 2027 is Rs 726 Cr and interest thereon"
+   },
+   {
+    "lender_or_type": "Deferred Payment obligation towards AGR (including interest accrued but not due)",
+    "amount_cr": 25254,
+    "note": "As at March 31, 2026; instalments payable by March 2027 is Rs 7,076 Cr (combined with spectrum)"
+   },
+   {
+    "lender_or_type": "Non-convertible debentures",
+    "amount_cr": 3271,
+    "note": "Proceeds from issue (net of issue expenses of Rs 29 Cr) in FY 2025-26"
+   },
+   {
+    "lender_or_type": "Lease liabilities",
+    "amount_cr": 43073,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Rupee Loan (Secured)",
+    "amount_cr": 726,
+    "note": "Outstanding as at March 31, 2026; repayable in quarterly installments of 5% each starting June 2026, 2.5% in September 2026, balance in December 2026. Some loans subject to covenant clauses; company has not met certain financial ratios."
+   },
+   {
+    "lender_or_type": "Rupee Loan (Secured)",
+    "amount_cr": 265,
+    "note": "Outstanding as at March 31, 2026; repayable in June 2026."
+   },
+   {
+    "lender_or_type": "Redeemable Non-Convertible Debentures (NCDs) (Secured)",
+    "amount_cr": 3300,
+    "note": "Outstanding as at March 31, 2026; Rs 3,000 Cr repayable in September 2027, Rs 300 Cr repayable in September 2028. Secured by pledge of 100% shareholding of VITIL, charge over VITIL assets, corporate guarantee from Company and VICSL, charge over fiber infrastructure leasing contracts."
+   },
+   {
+    "lender_or_type": "Deferred Payment Obligation towards Spectrum (Unsecured)",
+    "amount_cr": 117303,
+    "note": "Outstanding as at March 31, 2026; includes spectrum acquired in auctions from 2012 to 2024. Repayable in annual installments over periods ranging from 5 to 18 years starting from 2026 to 2028."
+   },
+   {
+    "lender_or_type": "Deferred Payment Obligation pursuant to AGR Judgement (Unsecured)",
+    "amount_cr": 25170,
+    "note": "Outstanding as at March 31, 2026; present value of obligation is Rs 64,655 Cr. Repayment terms: Rs 124 Cr annually over 5 years (2027-2031), Rs 100 Cr annually over 4 years (FY2032-2035), Rs 10,608 Cr in 6 equal annual installments (FY2036-2041)."
+   },
+   {
+    "lender_or_type": "Bank Guarantees and Letters of Credit (Secured and Unsecured)",
+    "amount_cr": 7351,
+    "note": "Outstanding facility amount as at March 31, 2026; secured by various charges on movable assets, current assets, fixed deposits. Unsecured bank guarantees and letters of credit of Rs 207 Cr (March 31, 2025: Rs 277 Cr)."
+   },
+   {
+    "lender_or_type": "Deferred Payment Obligation towards spectrum acquired in auctions",
+    "amount_cr": 118025,
+    "note": "Sub-total (A) as at March 31, 2025: Current maturities Rs 850 Cr, Deferred Payment Rs 1,17,175 Cr"
+   },
+   {
+    "lender_or_type": "Deferred Payment Obligation pursuant to AGR judgement",
+    "amount_cr": 75945,
+    "note": "(B) as at March 31, 2025: Current maturities Rs 10,352 Cr, Deferred Payment Rs 65,593 Cr"
+   },
+   {
+    "lender_or_type": "Rupee Term Loan",
+    "amount_cr": null,
+    "note": "Interest rate ranges from 11.25% to 12.40% (March 31, 2025: 11.45% to 12.70%)"
+   },
+   {
+    "lender_or_type": "Deferred Payment obligations",
+    "amount_cr": null,
+    "note": "Interest rate ranges from 7.20% to 10% (March 31, 2025: 7.20% to 10%)"
+   },
+   {
+    "lender_or_type": "Loan from banks (secured)",
+    "amount_cr": 726,
+    "note": "Current maturities as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Deferred Payment Obligations (unsecured) - Spectrum",
+    "amount_cr": 2897,
+    "note": "Current maturities as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Deferred Payment Obligations (unsecured) - AGR judgement",
+    "amount_cr": 84,
+    "note": "Current maturities as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Deferred Payment obligations towards spectrum and interest accrued",
+    "amount_cr": 127360,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Fixed Rate loans from banks and others including Interest accrued but not due",
+    "amount_cr": 3390,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Floating Rate loans from banks and others including Interest accrued but not due",
+    "amount_cr": 737,
+    "note": "As at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Loans from banks and others",
+    "amount_cr": 4127,
+    "note": "Carrying value as at March 31, 2026; includes interest accrued but not due of Rs 126 Cr"
+   },
+   {
+    "lender_or_type": "Deferred Payment Obligations",
+    "amount_cr": 152614,
+    "note": "Carrying value as at March 31, 2026; includes interest accrued but not due of Rs 7,160 Cr; primarily spectrum and AGR dues"
+   },
+   {
+    "lender_or_type": "Lease liabilities",
+    "amount_cr": 43073,
+    "note": "Carrying value as at March 31, 2026"
+   },
+   {
+    "lender_or_type": "Trade and other payables",
+    "amount_cr": 20654,
+    "note": "Carrying value as at March 31, 2026; includes payable for capital expenditure of Rs 3,048 Cr and accrual towards one-time spectrum charges (OTSC) of Rs 8,780 Cr"
+   },
+   {
+    "lender_or_type": "Other financial liabilities",
+    "amount_cr": 610,
+    "note": "Carrying value as at March 31, 2026"
    }
   ],
   "litigation": [
@@ -1725,7 +2094,42 @@
    "Sales Tax and Entertainment Tax \u2013 Rs 83 Cr: Demands on broadband connectivity, SIM cards, and value added services.",
    "Service Tax / GST \u2013 Rs 410 Cr: Disallowance of Cenvat credit, SMS termination charges, reversal of input credit, transitional credit, GST on revenue difference.",
    "Entry Tax and Customs \u2013 Rs 444 Cr: Classification/valuation disputes and customs/anti-dumping duty.",
-   "Other claims \u2013 Rs 3,246 Cr: Consumer forum cases, municipal corporation disputes, provident fund, electricity board classification of towers."
+   "Other claims \u2013 Rs 3,246 Cr: Consumer forum cases, municipal corporation disputes, provident fund, electricity board classification of towers.",
+   "OTSC demands challenged before Bombay High Court and TDSAT; appeals pending before Supreme Court.",
+   "AGR reassessment by DoT finalized at Rs 64,046 Cr as on December 31, 2025.",
+   "DoT demand notice for financial penalty of Rs 2,000 Cr for violation of license agreements and QoS standards; petition filed before TDSAT, interim relief granted.",
+   "Disputes relating to alleged non-compliance of licensing conditions, CAF Audit, EMF pending before Supreme Court/TDSAT.",
+   "Demands on account of alleged violations in license conditions relating to amalgamation of erstwhile Spice Communications Limited sub-judice before TDSAT.",
+   "Demand with respect to upfront spectrum amounts for continuation of services in service areas where licenses were quashed.",
+   "Microwave Spectrum pricing dispute: DoT guidelines challenged, TDSAT order set aside guidelines, Supreme Court stayed TDSAT judgement and directed furnishing bank guarantee.",
+   "Income tax appeals on deduction under section 80IA.",
+   "Sales tax demands on SIM cards, entertainment tax on value added services.",
+   "Service tax/GST disputes on Cenvat credit, SMS termination charges, transitional credit, input tax credit, GST on revenue difference.",
+   "Entry tax and customs disputes on classification/valuation of goods, anti-dumping duty.",
+   "Consumer forum cases",
+   "Disputed matters with local Municipal Corporation",
+   "Disputed matters with Regional Provident Fund Commission",
+   "Disputes with Electricity Boards on classification of Mobility Towers into Industrial vs commercial",
+   "Other miscellaneous sub-judiced disputes",
+   "Regulatory, taxation and legal disputes with contingent liabilities of Rs 12,842 Cr",
+   "AGR matter - liability revised from Rs 80,502 Cr to Rs 64,655 Cr based on DoT communication",
+   "One Time Spectrum Charges (OTSC) liability of Rs 8,780 Cr for more than 6.2 MHz Spectrum",
+   "SUC demands post FY 2018-19",
+   "AGR Matter: Supreme Court judgement on definition of Adjusted Gross Revenue (AGR) upholding principal demand, interest, penalty and interest on penalty as per DoT demands. Writ petition filed in September 2025 seeking quashing of additional AGR demands and comprehensive reassessment. Supreme Court orders dated October 27, 2025 and November 3, 2025 stated comprehensive reassessment/reconciliation of all AGR dues falls within policy domain of GoI. DoT communication dated January 27, 2026 confirmed AGR dues frozen as on December 31, 2025 amount to Rs 87,695 Cr. DoT communication dated April 30, 2026 stated Committee finalized AGR dues at Rs 64,046 Cr for FY 2006-07 to 2018-19 as on December 31, 2025.",
+   "Deposits against demands which are appealed against / subjudice included in Other Non-Current Assets (Rs 4,344 Cr as at March 31, 2026).",
+   "GST recoverable considered doubtful (Rs 5 Cr as at March 31, 2026).",
+   "Trade receivables include disputed amounts (Rs 28 Cr considered good as at March 31, 2026).",
+   "AGR judgement related deferred payment obligations (Rs 25,170 Cr as at March 31, 2026).",
+   "OTSC demands challenged in Bombay High Court, TDSAT, and Supreme Court",
+   "AGR reassessment and demands pending with DoT and courts",
+   "Licensing disputes with DoT pending before TDSAT and Supreme Court",
+   "Income tax appeals on section 80IA deductions",
+   "Sales tax demands on broadband connectivity and SIM cards",
+   "Service tax/GST disputes on Cenvat credit, SMS termination, transitional credit",
+   "Entry tax and customs classification disputes",
+   "Consumer forum cases, municipal corporation disputes, provident fund matters",
+   "Electricity board disputes on tower classification",
+   "AGR (Adjusted Gross Revenue) matter referenced in Note 3"
   ],
   "related_party": [
    {
@@ -2082,6 +2486,131 @@
     "party": "ATC Telecom Infrastructure Private Limited",
     "nature": "Conversion of OCDs into equity shares",
     "amount_cr": 1600
+   },
+   {
+    "party": "Subsidiary Companies",
+    "nature": "Payable for capital expenditure",
+    "amount_cr": null
+   },
+   {
+    "party": "Subsidiary Companies",
+    "nature": "Lease line and connectivity charges",
+    "amount_cr": null
+   },
+   {
+    "party": "Subsidiary Companies",
+    "nature": "Power and fuel",
+    "amount_cr": null
+   },
+   {
+    "party": "Subsidiary Companies",
+    "nature": "Other network operating expenses",
+    "amount_cr": null
+   },
+   {
+    "party": "Subsidiary Companies",
+    "nature": "Interest accrued but not due on Loans from banks and others",
+    "amount_cr": null
+   },
+   {
+    "party": "Subsidiary Companies",
+    "nature": "Support service charges",
+    "amount_cr": null
+   },
+   {
+    "party": "Vodafone Idea Business Services Limited",
+    "nature": "Loans and advances",
+    "amount_cr": 288
+   },
+   {
+    "party": "Vodafone Foundation",
+    "nature": "Loans and advances",
+    "amount_cr": 1
+   },
+   {
+    "party": "Vodafone Idea Next-Gen Solutions Limited",
+    "nature": "Loans and advances",
+    "amount_cr": 0
+   },
+   {
+    "party": "Vodafone Idea Technology Solutions Limited",
+    "nature": "Loans and advances",
+    "amount_cr": 0
+   },
+   {
+    "party": "Suryaja Investments Pte. Ltd.",
+    "nature": "Preferential Issue of warrants",
+    "amount_cr": 4730
+   },
+   {
+    "party": "Vodafone Group Promoters",
+    "nature": "Settlement of recoverable assets under Implementation Agreement",
+    "amount_cr": 6394
+   },
+   {
+    "party": "Vodafone Roaming Services S.\u00e0 r.l.",
+    "nature": "Sale of services",
+    "amount_cr": 21
+   },
+   {
+    "party": "Vodafone Enterprise Global Limited",
+    "nature": "Sale of services",
+    "amount_cr": 98
+   },
+   {
+    "party": "Vodafone Enterprise Global Limited",
+    "nature": "Purchase of services",
+    "amount_cr": 94
+   },
+   {
+    "party": "Vodafone Group Services Limited",
+    "nature": "Purchase of services",
+    "amount_cr": 79
+   },
+   {
+    "party": "Aditya Birla Sun Life Insurance Company Limited",
+    "nature": "Insurance premium (including advance given)",
+    "amount_cr": 4
+   },
+   {
+    "party": "Vodafone India Services Private Limited",
+    "nature": "Donations Received",
+    "amount_cr": 12
+   },
+   {
+    "party": "Usha Martin Telematics Private Limited",
+    "nature": "Proceeds from allotment of equity shares",
+    "amount_cr": 0
+   },
+   {
+    "party": "Vodafone Idea Manpower Services Limited Employees Group Gratuity Scheme",
+    "nature": "Contribution to Gratuity fund",
+    "amount_cr": 1
+   },
+   {
+    "party": "Vodafone Idea Telecom Infrastructure Limited Employees Group Gratuity Scheme",
+    "nature": "Contribution to Gratuity fund",
+    "amount_cr": 1
+   },
+   {
+    "party": "Vodafone Idea Shared Services Limited Employees Group Gratuity Scheme",
+    "nature": "Contribution to Gratuity fund",
+    "amount_cr": 1
+   },
+   {
+    "party": "Government of India",
+    "nature": "License fees",
+    "amount_cr": 3239
+   },
+   {
+    "party": "Government of India",
+    "nature": "Spectrum usage charges",
+    "amount_cr": 612
+   },
+   {
+    "party": "Government of India",
+    "nature": "Interest on Deferred Payment obligations",
+    "amount_cr": 15715
    }
   ],
   "subsidiaries": [
@@ -2264,6 +2793,31 @@
     "name": "VITIL",
     "holding_pct": null,
     "business": "Group company owning Fiber Assets"
+   },
+   {
+    "name": "Vodafone Foundation",
+    "holding_pct": null,
+    "business": ""
+   },
+   {
+    "name": "Vodafone Idea Next-Gen Solutions Limited (VINGSL) (Formerly known as Vodafone m-pesa Limited (VMPL))",
+    "holding_pct": 100.0,
+    "business": ""
+   },
+   {
+    "name": "Vodafone Idea Telecom Infrastructure Limited (VITIL)",
+    "holding_pct": null,
+    "business": "Passive telecom infrastructure"
+   },
+   {
+    "name": "Vodafone Idea Communication Systems Limited (VICSL)",
+    "holding_pct": null,
+    "business": "Not specified"
+   },
+   {
+    "name": "Vodafone Idea Next-Gen Solutions Limited (Formerly known as Vodafone m-pesa Limited)",
+    "holding_pct": null,
+    "business": ""
    }
   ],
   "dividend_per_share": 0
