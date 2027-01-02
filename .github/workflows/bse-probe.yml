@@ -20,16 +20,14 @@ jobs:
               time.sleep(3)
               try:r=S.get(u,timeout=30);b=r.content;print('##',nm,r.status_code,r.headers.get('content-type'),len(b),' '.join(b[:n].decode('utf-8','replace').split()) if b[:4]!=b'%PDF' else 'a PDF');return r
               except Exception as e:print('##',nm,type(e).__name__,str(e)[:120])
-          q('robots www','https://www.bseindia.com/robots.txt',1500);q('robots beta','https://beta.bseindia.com/robots.txt',1500)
-          r=q('feed of announcements','https://www.bseindia.com/data/xml/announcements.xml',200)
-          if r is not None and r.ok:
-              I=re.findall(r'(?s)<item>.*?</item>',r.text);print('## items',len(I))
-              for i in I[:2]+I[-1:]:print('## item',' '.join(i.split())[:900])
-              m=re.search(r'https?://[^<"\s]+\.pdf',r.text)
-              if m:q('one attachment',m[0])
-          q('old site bulk deals','https://beta.bseindia.com/markets/equity/EQReports/bulk_deals.aspx',300)
-          q('old site shareholding Yash','https://beta.bseindia.com/corporates/shpSecurities.aspx?scripcd=544310&qtrid=131.00',300)
-          q('old site shareholding list','https://beta.bseindia.com/corporates/Sharehold_Searchnew.aspx',300)
-          q('old site announcements','https://beta.bseindia.com/corporates/ann.aspx',300)
+          import html
+          def tx(b):return [' | '.join(c for c in (re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',c))).strip() for c in re.findall(r'(?s)<t[dh][^>]*>(.*?)</t[dh]>',r)) if c) for r in re.findall(r'(?s)<tr[^>]*>(.*?)</tr>',b)]
+          B='https://beta.bseindia.com/corporates/'
+          for qt in ('131.00','130.00'):
+              r=q('Yash '+qt,B+'shpSecurities.aspx?scripcd=544310&qtrid='+qt,10)
+              for l in [l for l in tx(r.text) if l][:30]:print('## row',l[:330])
+              print('## links',sorted(set(re.findall(r'href="([^"]*(?:xbrl|qtrid|shp)[^"]*)"',r.text,re.I)))[:14])
+          r=q('list page',B+'Sharehold_Searchnew.aspx',10);print('## inputs',re.findall(r'<(?:input|select)[^>]*name="([^"]+)"',r.text)[:40]);print('## options',re.findall(r'<option[^>]*value="([^"]*)"[^>]*>([^<]*)',r.text)[:30]);print('## links',sorted(set(re.findall(r'href="([^"]*(?:xbrl|qtrid|shp)[^"]*)"',r.text,re.I)))[:10])
+          r=q('feed','https://www.bseindia.com/data/xml/announcements.xml',515);print('## feed headers',{k:v for k,v in r.headers.items() if k in('Last-Modified','Date','ETag')})
           P
           python t.py
