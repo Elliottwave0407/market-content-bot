@@ -8,13 +8,14 @@ S = requests.Session(); S.mount("https://", requests.adapters.HTTPAdapter(pool_m
 def warm():
     try: S.get(H["Referer"], headers={**H, "Accept": "text/html"}, timeout=40)
     except Exception: pass
+WHY = {}
 def get(u, js=False):
     for i in range(4):
         try:
-            r = S.get(u, headers=H, timeout=60)
+            r = S.get(u, headers=H, timeout=60); WHY[r.status_code] = WHY.get(r.status_code, 0) + 1
             if r.status_code == 200: return r.json() if js else r.text
             if r.status_code == 404: return None
-        except Exception: pass
+        except Exception as e: WHY[type(e).__name__] = WHY.get(type(e).__name__, 0) + 1
         time.sleep(2 + 3 * i)
         if js: warm()
     return None
@@ -34,6 +35,7 @@ def read(z):
     for a, t in (("n", "ShareholdingPattern"), ("n_small", M["small"]), ("n_mf", M["mf"]), ("n_fii", "InstitutionsForeign" if new else M["fii"])):
         if t in N: o[a] = int(N[t])
     return o
+SHOW = []
 def day(u, x):
     m = re.search(r"_(\d{2})(\d{2})(20\d{2})(\d{2})\d{4}_", u)      # the time stamp in the file name = when it reached the exchange
     if m: return f"{m[3]}-{m[2]}-{m[1]} {m[4]}"
@@ -57,7 +59,9 @@ def main(arg):
         u, x, ix = t
         if time.time() - T0 > BUD: return None
         z = get(x["xbrl"]); o = read(z) if z else {}
-        if "prom" not in o and "pub" not in o and "small" not in o: return 0
+        if "prom" not in o and "pub" not in o and "small" not in o:
+            if len(SHOW) < 6: SHOW.append((u, len(z or ""), re.findall(r'contextRef="([^"]+)"', z or "")[30:34], re.findall(r"<([\w-]+:\w+)", z or "")[20:24]))
+            return 0
         try: q = dt.datetime.strptime(x["date"].title(), "%d-%b-%Y").strftime("%Y-%m-%d")
         except Exception: return 0
         return {"sym": x.get("symbol"), "isin": x.get("isin"), "q": q, "at": day(u, x), "u": u, "ix": ix, **o}
@@ -70,6 +74,7 @@ def main(arg):
         with gzip.open(fn + ".t", "wt") as f:
             for r in sorted(old + out, key=lambda r: (r["isin"] or "", r["q"], r["at"] or "")): f.write(json.dumps(r, separators=(",", ":")) + "\n")
         os.replace(fn + ".t", fn)
+    print("answers", WHY); [print("  no figures:", *q) for q in SHOW]
     print("added", len(out), "without figures", bad, "left", len(todo) - len(out) - bad, "file now", len(old) + len(out), "with foreign funds", sum("fii" in r for r in out), "with Indian funds", sum("dii" in r for r in out)); 
     if len(todo) > 50 and len(out) < .6 * len(todo) and time.time() - T0 < BUD: sys.exit(1)
 if __name__ == "__main__": main(sys.argv[1])
