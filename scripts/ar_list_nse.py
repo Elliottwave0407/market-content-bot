@@ -18,12 +18,12 @@ warm()
 syms = {}
 for u, kind in (("https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv", "equities"), ("https://nsearchives.nseindia.com/content/equities/SME_EQUITY_L.csv", "sme")):
     try:
-        r = S.get(u, headers=H, timeout=45)
-        for row in csv.DictReader(io.StringIO(r.text)):
+        import nse_lists as NL; t_ = NL.text(kind, S, p)
+        for row in csv.DictReader(io.StringIO(t_)):
             row = {k.strip(): (v or "").strip() for k, v in row.items() if k}
             s = row.get("SYMBOL")
             if s: syms[s] = {"isin": row.get("ISIN NUMBER"), "name": row.get("NAME OF COMPANY"), "idx": kind}
-        p("list", kind, "http", r.status_code, "symbols so far", len(syms))
+        p("list", kind, NL.FROM.get(kind), "symbols so far", len(syms))
     except Exception as e: p("list", kind, "error", repr(e)[:80])
 for f in glob.glob(os.path.join(store.ROOT, "concall_coverage", "nse_filings.jsonl")) + glob.glob(os.path.join(store.ROOT, "ppt_listing", "nse_ppt.jsonl")):
     for l in open(f, encoding="utf-8"):

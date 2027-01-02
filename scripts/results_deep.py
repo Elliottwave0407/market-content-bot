@@ -100,7 +100,7 @@ if os.environ.get("SRC") == "sme":      # SME companies report half-yearly: the 
                     if n in v and q not in o: o[q] = round(v[n] / 1e7, 3); break
         if o.get("assets"): out["b"] = o
         return out
-    t = get("https://nsearchives.nseindia.com/emerge/corporates/content/SME_EQUITY_L.csv") or ""; S_ = []
+    import nse_lists as NL; t = NL.text("sme"); S_ = []
     for row in csv.DictReader(io.StringIO(t)):
         row = {(k or "").strip(): (v or "").strip() for k, v in row.items()}
         if row.get("SYMBOL"): S_.append((row["SYMBOL"], row.get("ISIN NUMBER", "")))
@@ -155,7 +155,7 @@ if os.environ.get("SRC") == "if":      # integrated filings (2025 on) already li
     p("end integrated shard", SH, "rows", len(old) + len(new), "failed", bad, "with quarter column", sum(1 for x in new if json.loads(x)["n"])); publish(); sys.exit(0)
 syms = []
 for idx, url in (("equities", "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv"), ("sme", "https://nsearchives.nseindia.com/emerge/corporates/content/SME_EQUITY_L.csv")):
-    t = get(url) or ""
+    import nse_lists as NL; t = NL.text(idx)
     for row in csv.DictReader(io.StringIO(t)):
         row = {(k or "").strip(): (v or "").strip() for k, v in row.items()}
         if row.get("SYMBOL"): syms.append((idx, row["SYMBOL"], row.get("ISIN NUMBER", "")))

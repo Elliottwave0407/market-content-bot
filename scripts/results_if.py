@@ -14,15 +14,16 @@ def warm():
     try: S.get(H["Referer"], headers={**H, "Accept": "text/html"}, timeout=40)
     except Exception: pass
 warm()
+import nse_lists as NL
 def symbols():
     out = []
     for idx, url in (("equities", "https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv"), ("sme", "https://nsearchives.nseindia.com/emerge/corporates/content/SME_EQUITY_L.csv")):
         try:
-            r = S.get(url, headers=H, timeout=60); n0 = len(out)
-            for row in csv.DictReader(io.StringIO(r.text)):
+            t_ = NL.text(idx, S, p); n0 = len(out)
+            for row in csv.DictReader(io.StringIO(t_)):
                 row = {k.strip(): (v or "").strip() for k, v in row.items() if k}
                 if row.get("SYMBOL"): out.append((idx, row["SYMBOL"], row.get("ISIN NUMBER") or row.get("ISIN_NUMBER") or ""))
-            p("symbol list", idx, r.status_code, len(out) - n0)
+            p("symbol list", idx, NL.FROM.get(idx), len(out) - n0)
         except Exception as e: p("symbol list failed", idx, type(e).__name__)
     return out
 try: SYM2ISIN = json.load(open(os.path.join(store.ROOT, "coverage", "nse_symbol_isin.json")))

@@ -24,8 +24,11 @@ def isin_of(r):
     for k, v in r.items():
         if "ISIN" in k: return v
     return ""
-nse = get("https://nsearchives.nseindia.com/content/equities/EQUITY_L.csv")
-sme = get("https://nsearchives.nseindia.com/emerge/corporates/content/SME_EQUITY_L.csv")
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import nse_lists as NL
+nse, sme = NL.text("equities"), NL.text("sme")
+for k_, t_ in (("equities", nse), ("sme", sme)):
+    if NL.FROM.get(k_) == "nse": NL.save(k_, t_)
+print("lists from:", NL.FROM)
 if not nse or not sme: print("PROBLEM: could not fetch the NSE lists (nse=%s sme=%s)" % (bool(nse), bool(sme))); sys.exit(1)
 U = {}   # isin -> {name, sym, seg set}
 def add(i, name, sym, seg):
