@@ -57,7 +57,7 @@ def kind(t):
     return "Company Update", "General"
 def subject(c, s, t=""):
     """A subject line as BSE writes it, from the sub-category"""
-    if c == "Result": return "Financial Results"
+    if c == "Result": return (t[:230] or "Financial Results")      # the quarter is read from the subject line
     if s == "Outcome of Board Meeting": return "Board Meeting Outcome"
     if c.strip().startswith("Corp"): return f"Corporate Action-{s}"
     return f"Announcement under Regulation 30 (LODR)-{s}" if s and s != "General" else (t[:120] or "General")
