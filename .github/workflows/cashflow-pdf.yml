@@ -14,12 +14,16 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: cashflow-pdf
+  group: cashflow-pdf-${{ startsWith(github.event.inputs.args, 'check') && 'check' || 'live' }}
   cancel-in-progress: false
 jobs:
   r:
     runs-on: ubuntu-latest
     timeout-minutes: 175
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJSON(startsWith(github.event.inputs.args, 'check') && '["0/1"]' || '["0/4","1/4","2/4","3/4"]') }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -36,6 +40,7 @@ jobs:
       - run: sudo apt-get -qq install -y tesseract-ocr > /dev/null; pip install -q requests pymupdf pillow numpy rapidocr_onnxruntime
       - env:
           MAXN: ${{ github.event.inputs.maxn || '0' }}
+          SHARD: ${{ matrix.part }}
           NOOCR: ${{ github.event.inputs.noocr }}
           PYTHONWARNINGS: ignore
         run: python -u scripts/cashflow_pdf.py ${{ github.event.inputs.args || '129 131' }}

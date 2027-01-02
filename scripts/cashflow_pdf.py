@@ -1,6 +1,6 @@
 """Cash flow statement out of the March and September result PDFs, for companies whose cash flow no data file gives us (mostly BSE-only). Plain rules, free, no AI.
 Kept only when the statement adds up: operations + investing + financing = change in cash (or closing minus opening cash). Values in Rs crore, from April up to the quarter end.
-python3 scripts/cashflow_pdf.py 129 131          result quarters by BSE number (129 = March 2026, 131 = September 2026) -> store/cashflow_pdf/numbers.jsonl, state _done.json
+python3 scripts/cashflow_pdf.py 129 131          result quarters by BSE number (129 = March 2026, 131 = September 2026) -> store/cashflow_pdf/numbers_<part>.jsonl, state _done_<part>.json (four parts, by the last digits of the code)
 python3 scripts/cashflow_pdf.py check 120        reads companies whose cash flow we already know from NSE, and compares. Stores nothing.
 Env MAXN, BUDGET_MIN, SIZE (80-350 first), ONLY (codes)."""
 import os, sys, re, json, time, collections, random, requests
@@ -141,6 +141,11 @@ def pdf(att):
             if r.content[:4] == b"%PDF": return r.content
         except requests.RequestException: pass
     return None
+def dump(fo, rows, fn, st):
+    H = {(r["code"], r["q"], r["cons"]): r for r in map(json.loads, open(fo))} if os.path.exists(fo) else {}
+    for r in rows: H[(r["code"], r["q"], r["cons"])] = r
+    with open(fo + ".t", "w") as f: [f.write(json.dumps(H[k], ensure_ascii=False) + "\n") for k in sorted(H, key=str)]
+    os.replace(fo + ".t", fo); json.dump(st, open(fn, "w")); return len(H)
 def main():
     arg = sys.argv[1:]; mc = json.load(open(f"{ROOT}/mcap/mcap.json")); known = collections.defaultdict(dict); check = arg[0] == "check"
     for l in open(f"{ROOT}/balance/numbers.jsonl"):
@@ -154,14 +159,14 @@ def main():
     Q = [129, 131] if check else [int(a) for a in arg]; isin = {str(v.get("s")): (k, v) for k, v in mc.items() if isinstance(v, dict) and v.get("s")}
     L = [(c, q) for c, q in raw if q in Q and c in isin and ((c, q) in known) == check]; random.seed(7)
     if check: random.shuffle(L); L = L[:int(arg[1])]
-    st = {}; fn = f"{OUT}/_done.json"
+    sh = os.environ.get("SHARD") or "0/1"; st = {}; fn = f"{OUT}/_done_{sh.split('/')[0]}.json"
     if not check:
         os.makedirs(OUT, exist_ok=True); st = json.load(open(fn)) if os.path.exists(fn) else {}; only = set((os.environ.get("ONLY") or "").split(",")) - {""}
         try: first = {x["code"] for x in json.load(open(f"{ROOT}/coverage/small_gaps.json"))}
         except Exception: first = set()
         L = sorted((t for t in L if f"{t[0]}|{t[1]}" not in st and (not only or t[0] in only)), key=lambda t: (t[0] not in first, -(t[1] == 129), t[0])); L = L[:MAXN] if MAXN else L
-    if os.environ.get("SHARD"): a, b = map(int, os.environ["SHARD"].split("/")); L = [t for t in L if int(t[0]) % b == a]
-    print("documents to read", len(L), flush=True); rows = []; W = collections.Counter(); good = bad = capok = capn = 0; BAD = []
+    a, b = map(int, sh.split("/")); L = [t for t in L if int(t[0]) % b == a]
+    print("documents to read", len(L), flush=True); rows = []; fo = f"{OUT}/numbers_{sh.split('/')[0]}.jsonl"; W = collections.Counter(); good = bad = capok = capn = 0; BAD = []
     def take(c, q, o, why, x):
         nonlocal good, bad, capok, capn
         if not check:
@@ -187,14 +192,12 @@ def main():
                 F[ex.submit(work, (t, b, t[1]))] = (t, x)
             if not F: break
             f = next(as_completed(F)); t, x = F.pop(f); _, o, why = f.result(); take(*t, o, why, x); k += 1
+            if k % 25 == 0 and not check: dump(fo, rows, fn, st)
             if k % 50 == 0: print(k, "documents", good, "right", bad, "wrong", len(rows), "rows", round(time.time() - T0), "s", flush=True)
     for a, n in W.most_common(25): print("  ", n, a)
     if check:
         print("RIGHT", good, "WRONG", bad, "| capital spending right", capok, "of", capn)
-        for b in [b for b in BAD if "LINES" in str(b)][:22]: print("   not read", *b)
+        for b in [b for b in BAD if "LINES" in str(b)][:10]: print("   not read", str(b)[:700])
         return
-    fo = f"{OUT}/numbers.jsonl"; H = {(r["code"], r["q"], r["cons"]): r for r in map(json.loads, open(fo))} if os.path.exists(fo) else {}
-    for r in rows: H[(r["code"], r["q"], r["cons"])] = r
-    with open(fo + ".t", "w") as f: [f.write(json.dumps(H[k], ensure_ascii=False) + "\n") for k in sorted(H, key=str)]
-    os.replace(fo + ".t", fo); json.dump(st, open(fn, "w")); print("rows now", len(H), "documents done", len(st))
+    print("rows now", dump(fo, rows, fn, st), "documents done", len(st))
 if __name__ == "__main__": main()
