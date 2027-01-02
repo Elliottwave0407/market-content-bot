@@ -20,6 +20,12 @@ on:
       events:
         description: "1 = run the result-event filing-date pull (BSE announcements, category Result) instead of the numbers history"
         default: "0"
+      only:
+        description: 'only these BSE codes (comma list), or "gaps"'
+        default: ""
+      qfrom:
+        description: 'first quarter by BSE number (128 = December 2025)'
+        default: ""
       start:
         description: "events pull: first day (YYYY-MM-DD)"
         default: "2024-04-01"
@@ -45,6 +51,8 @@ jobs:
           BUDGET_MIN: ${{ github.event.inputs.budget_min || '150' }}
           ALL: ${{ github.event.inputs.all }}
           REFRESH: ${{ github.event_name == 'schedule' && '1' || github.event.inputs.refresh }}
+          ONLY: ${{ github.event.inputs.only }}
+          QFROM: ${{ github.event.inputs.qfrom }}
           START: ${{ github.event.inputs.start }}
           MAX_DAYS: ${{ github.event.inputs.maxn || '0' }}
         run: |
