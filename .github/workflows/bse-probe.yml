@@ -22,13 +22,12 @@ jobs:
               except Exception as e:print('##',nm,type(e).__name__,str(e)[:120])
           import html
           def tx(b):return [' | '.join(c for c in (re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',c))).strip() for c in re.findall(r'(?s)<t[dh][^>]*>(.*?)</t[dh]>',r)) if c) for r in re.findall(r'(?s)<tr[^>]*>(.*?)</tr>',b)]
-          U='https://www.bseindia.com/data/xml/announcements.xml';seen={};t0=time.time();last=None
-          while time.time()-t0<50*60:
-              try:r=S.get(U,timeout=30);I=re.findall(r'(?s)<item>(.*?)</item>',r.text)
-              except Exception as e:print('##',type(e).__name__);time.sleep(60);continue
-              nw=[x for x in I if x not in seen]
-              for x in nw:seen[x]=1;len(seen)<=6 and print('## item',time.strftime('%H:%M'),' '.join(x.split())[:900],flush=True)
-              if (r.status_code,len(I))!=last:last=(r.status_code,len(I));print('## at',time.strftime('%H:%M'),r.status_code,'items',len(I),'seen so far',len(seen),flush=True)
-              time.sleep(60)
+          B='https://beta.bseindia.com/'
+          r=q('menu',B+'corporates/Sharehold_Searchnew.aspx',10);L=sorted(set(re.findall(r'href=["\']([^"\']+)["\']',r.text)));print('## links',[l for l in L if re.search(r'(?i)ann|corp|filing|news|insider|sast|result|deal|pledge',l)][:90])
+          for u in ('corporates/ann.aspx?scrip=544310','corporates/ann.aspx?expandable=0','corporates/Announcements.aspx','corporates/anndet_new.aspx','corporates/Ann_Sub.aspx','corporates/corporate_act.aspx','corporates/Insider_Trading_new.aspx','corporates/Insider_Trading_new.aspx?expandable=2','corporates/sast.aspx','corporates/Comp_Resultsnew.aspx','corporates/Board_Meeting.aspx','corporates/Forth_Results.aspx','corporates/List_Scrips.aspx'):
+              r=q(u,B+u,10)
+              if r is None:continue
+              t=re.search(r'(?s)<title>(.*?)</title>',r.text);old='__VIEWSTATE' in r.text
+              print('##   ',' '.join((t[1] if t else '').split())[:80],'| old page' if old else '| new app or none','| fields',re.findall(r'<(?:input|select)[^>]*name="([^"]+)"',r.text)[4:24] if old else '')
           P
           python t.py
