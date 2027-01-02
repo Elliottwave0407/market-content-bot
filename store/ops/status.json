@@ -1,10 +1,14 @@
 {
- "at": "2027-01-02T21:54",
+ "at": "2027-01-02T22:14",
  "counts": {
-  "ok": 46,
+  "ok": 47,
   "paused": 1
  },
- "started": [],
+ "started": [
+  "ppt-daily",
+  "ledger-v2",
+  "coverage-audit"
+ ],
  "errors": [],
  "robots": {
   "results-poll": {
@@ -41,7 +45,7 @@
    "state": "ok",
    "last_ok": "2027-01-02T19:54",
    "slot": "2027-01-01T23:00",
-   "fresh": "2027-01-02T04:23"
+   "fresh": "2027-01-02T19:56"
   },
   "flows-collect@22:40": {
    "name": "Bulk, block, pledge and shareholding",
@@ -86,7 +90,7 @@
    "name": "Starts the next reading engine",
    "dept": "Operations",
    "state": "ok",
-   "last_ok": "2027-01-02T21:34"
+   "last_ok": "2027-01-02T22:04"
   },
   "news-hist@05:50": {
    "name": "Price-moving filings",
@@ -94,7 +98,7 @@
    "state": "ok",
    "last_ok": "2027-01-02T20:54",
    "slot": "2027-01-02T20:50",
-   "fresh": "2027-01-02T11:58"
+   "fresh": "2027-01-02T20:55"
   },
   "ann-watch@06:40": {
    "name": "Filings of the 49 watchlist companies",
@@ -110,7 +114,7 @@
    "state": "ok",
    "last_ok": "2027-01-02T19:34",
    "slot": "2027-01-02T19:30",
-   "fresh": "2027-01-02T18:29"
+   "fresh": "2027-01-02T19:34"
   },
   "pit-bse@23:25": {
    "name": "Insider trades reported to BSE",
@@ -134,7 +138,7 @@
    "state": "ok",
    "last_ok": "2027-01-02T19:51",
    "slot": "2027-01-01T19:43",
-   "fresh": "2027-01-01T19:45"
+   "fresh": "2027-01-02T19:53"
   },
   "prices-store@19:10": {
    "name": "Price store for result reactions",
@@ -185,7 +189,7 @@
    "name": "BSE results history",
    "dept": "Data",
    "state": "ok",
-   "last_ok": "2027-01-02T06:43",
+   "last_ok": "2027-01-02T21:48",
    "slot": "2027-01-02T01:47"
   },
   "bse-result-events@01:20": {
@@ -199,7 +203,7 @@
    "name": "Results that exist only as PDF",
    "dept": "Data",
    "state": "ok",
-   "last_ok": "2027-01-02T15:14",
+   "last_ok": "2027-01-02T22:03",
    "slot": "2027-01-02T15:10"
   },
   "bse-pdf-balance@16:20": {
@@ -215,7 +219,7 @@
    "state": "ok",
    "last_ok": "2027-01-02T20:59",
    "slot": "2027-01-02T19:50",
-   "fresh": "2027-01-02T14:26"
+   "fresh": "2027-01-02T21:32"
   },
   "ar-daily@23:13": {
    "name": "New annual reports",
@@ -251,7 +255,8 @@
    "dept": "Reading",
    "state": "ok",
    "last_ok": "2027-01-02T19:54",
-   "slot": "2027-01-01T22:10"
+   "slot": "2027-01-02T22:10",
+   "started": "2027-01-02T22:14"
   },
   "ppt-audit@02:50": {
    "name": "Checks presentation facts",
@@ -272,7 +277,8 @@
    "dept": "Checking",
    "state": "ok",
    "last_ok": "2027-01-02T03:56",
-   "slot": "2027-01-01T22:10",
+   "slot": "2027-01-02T22:10",
+   "started": "2027-01-02T22:14",
    "fresh": "2027-01-02T03:58"
   },
   "number-audit@22:20": {
@@ -287,7 +293,8 @@
    "name": "Results filed but not shown",
    "dept": "Checking",
    "state": "ok",
-   "last_ok": "2027-01-02T19:04"
+   "last_ok": "2027-01-02T19:04",
+   "started": "2027-01-02T22:14"
   },
   "sector-map@03:17": {
    "name": "Sector of every company",
@@ -346,7 +353,7 @@
    "state": "ok",
    "last_ok": "2027-01-02T16:48",
    "slot": "2027-01-02T21:52",
-   "fresh": "2027-01-02T18:19"
+   "fresh": "2027-01-02T21:30"
   },
   "shp-bse@23:35": {
    "name": "Shareholding of BSE-only companies",
@@ -354,7 +361,15 @@
    "state": "ok",
    "last_ok": "2027-01-02T17:36",
    "slot": "2027-01-01T23:35",
-   "fresh": "2027-01-02T17:29"
+   "fresh": "2027-01-02T22:13"
+  },
+  "cashflow-pdf@01:10": {
+   "name": "Cash flow out of result PDFs",
+   "dept": "Data",
+   "state": "ok",
+   "last_ok": "2027-01-02T22:06",
+   "slot": "2027-01-02T01:10",
+   "fresh": "2027-01-02T22:13"
   }
  }
 }
