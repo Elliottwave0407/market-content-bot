@@ -14,7 +14,7 @@ jobs:
       - run: pip install -q requests
       - run: |
           cat > t.py <<'P'
-          import requests,time,re
+          import requests,time,re,html
           S=requests.Session();S.headers.update({'User-Agent':'FinGod-research/1.0 (personal research; github.com/Elliottwave0407)','Accept':'*/*'})
           def q(nm,u,n=700):
               time.sleep(3)
@@ -22,12 +22,19 @@ jobs:
               except Exception as e:print('##',nm,type(e).__name__,str(e)[:120])
           import html
           def tx(b):return [' | '.join(c for c in (re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',c))).strip() for c in re.findall(r'(?s)<t[dh][^>]*>(.*?)</t[dh]>',r)) if c) for r in re.findall(r'(?s)<tr[^>]*>(.*?)</tr>',b)]
-          B='https://beta.bseindia.com/'
-          r=q('menu',B+'corporates/Sharehold_Searchnew.aspx',10);L=sorted(set(re.findall(r'href=["\']([^"\']+)["\']',r.text)));print('## links',[l for l in L if re.search(r'(?i)ann|corp|filing|news|insider|sast|result|deal|pledge',l)][:90])
-          for u in ('corporates/ann.aspx?scrip=544310','corporates/ann.aspx?expandable=0','corporates/Announcements.aspx','corporates/anndet_new.aspx','corporates/Ann_Sub.aspx','corporates/corporate_act.aspx','corporates/Insider_Trading_new.aspx','corporates/Insider_Trading_new.aspx?expandable=2','corporates/sast.aspx','corporates/Comp_Resultsnew.aspx','corporates/Board_Meeting.aspx','corporates/Forth_Results.aspx','corporates/List_Scrips.aspx'):
-              r=q(u,B+u,10)
-              if r is None:continue
-              t=re.search(r'(?s)<title>(.*?)</title>',r.text);old='__VIEWSTATE' in r.text
-              print('##   ',' '.join((t[1] if t else '').split())[:80],'| old page' if old else '| new app or none','| fields',re.findall(r'<(?:input|select)[^>]*name="([^"]+)"',r.text)[4:24] if old else '')
+          B='https://beta.bseindia.com/';W='https://www.bseindia.com/'
+          ok=[0,0,0]
+          for at,code,nid,att,hd in [('2026-12-26T13:22', '531550', 'd1b26fb2-a43e-4393-abcd-77d3f5d10967', 'd92b2d07-a97b-4f34-9179-ab63e56fdd1b.pdf', 'Jhaveri Credits & Capital Ltd - 531550 - Board Meeting Outco'), ('2026-12-28T11:17', '544205', 'cc3d1bf4-ea9e-4257-b883-ce11e4229e7e', 'b70eceaa-347b-4821-8356-898aea7eb9bf.pdf', 'National Peroxide Ltd - 544205 - Intimation Of Resumption Of'), ('2026-12-28T16:33', '544823', '0801e69f-a3d8-4099-9a08-3c480c04bb2d', 'f2188ab6-eb98-4ee0-bc32-917d1e9571ab.pdf', 'Devson Catalyst Ltd - 544823 - Announcement Under Regulation'), ('2026-12-29T12:08', '521068', 'ad97c048-43ee-46d2-9e68-a2bd0cbfa35c', 'e550affc-37dc-4b2e-8dc8-aca289d97130.pdf', 'Hisar Spinning Mills Ltd - 521068 - Board Meeting Outcome fo'), ('2026-12-29T17:18', '544711', 'f40b8d2a-4b00-4f55-b071-ef79ba157559', '7411f510-b635-4a3c-b399-81ba00a93cbf.pdf', 'Kiaasa Retail Ltd - 544711 - Announcement under Regulation 3'), ('2026-12-29T18:22', '544975', '499d3c78-065a-4d64-a062-9a0338f99abb', 'b9d3194a-0c52-4cfc-891a-77b24f41aed2.pdf', 'Dove Soft Ltd - 544975 - Clarification Sought From Dove Soft'), ('2026-12-30T12:28', '504084', '2bc7fe90-9475-46a2-b621-830df1fc0534', '3d628517-1e3b-4c84-b972-ad898012e296.pdf', 'Kaycee Industries Ltd - 504084 - Announcement under Regulati'), ('2026-12-30T17:24', '531157', '4d8d107e-821d-4661-a976-a9231875254f', '206364ce-9b03-495f-b3de-9f4bf033266c.pdf', 'Organic Coatings Ltd - 531157 - Announcement under Regulatio'), ('2026-12-30T19:11', '544091', 'ffed3341-db88-49c8-9a08-ab19b5827efe', 'b1b3aa38-99b3-4c7b-8c4e-053e868c49e8.pdf', 'Qualitek Labs Ltd - 544091 - Board Meeting Outcome for Outco'), ('2026-12-31T15:13', '543520', '55b43f7c-717c-4213-9529-42554f33f94f', '0026ef84-5780-4e3a-9804-b071a212f847.pdf', 'Global Longlife Hospital and Research Ltd - 543520 - Announc'), ('2026-12-31T17:47', '544324', '1776425a-028c-4e16-acd6-093448f153f4', '2d4ebdb1-12aa-4b0c-9f09-6446b896fb01.pdf', 'Citichem India Ltd - 544324 - Announcement under Regulation '), ('2026-12-31T23:00', '517356', '9795f927-ff6f-4ba0-aa8a-6af613fc8fbf', '96bf771e-fe02-4008-9bef-d77a55e83ace.pdf', 'ACI Infocom Ltd - 517356 - Announcement under Regulation 30 ')]:
+              a=[]
+              for u in (W+'xml-data/corpfiling/AttachLive/'+att,W+'xml-data/corpfiling/AttachHis/'+att):
+                  time.sleep(2);r=S.get(u,timeout=40);g=r.content[:4]==b'%PDF';a.append((r.status_code,g))
+                  if g:break
+              time.sleep(2);r=S.get(B+'corporates/anndet_new.aspx?newsid='+str(nid),timeout=40);tx=' '.join(html.unescape(re.sub(r'<[^>]+>',' ',re.sub(r'(?s)<(script|style).*?</\1>',' ',r.text))).split());f=hd[:25].lower() in tx.lower() or code in tx
+              ok[0]+=1;ok[1]+=any(x[1] for x in a);ok[2]+=f;print('## filing',at,code,'document',a,'| its page',r.status_code,f,tx[:160] if ok[0]<3 else '')
+          print('## asked',ok[0],'documents opened',ok[1],'pages found',ok[2])
+          r=S.get(B+'corporates/Insider_Trading_new.aspx?expandable=2',timeout=60);R=[[re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',c))).strip() for c in re.findall(r'(?s)<t[dh][^>]*>((?:(?!<t[dh]\b).)*?)</t[dh]>',x)] for x in re.findall(r'(?s)<tr[^>]*>((?:(?!<tr\b).)*?)</tr>',r.text)]
+          R=[x for x in R if len(x)>6];print('## insider rows',len(R))
+          for x in R[:5]+R[-2:]:print('## ins',[c if k!=2 else '(name)' for k,c in enumerate(x)])
+          r=S.get(B+'corporates/Comp_Resultsnew.aspx',timeout=60);R=[[re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',c))).strip() for c in re.findall(r'(?s)<t[dh][^>]*>((?:(?!<t[dh]\b).)*?)</t[dh]>',x)] for x in re.findall(r'(?s)<tr[^>]*>((?:(?!<tr\b).)*?)</tr>',r.text)];R=[x for x in R if len(x)>3];print('## result rows',len(R));[print('## res',x[:8]) for x in R[:4]+R[-1:]]
           P
           python t.py
