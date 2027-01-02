@@ -23,11 +23,10 @@ jobs:
           import html
           def tx(b):return [' | '.join(c for c in (re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',c))).strip() for c in re.findall(r'(?s)<t[dh][^>]*>(.*?)</t[dh]>',r)) if c) for r in re.findall(r'(?s)<tr[^>]*>(.*?)</tr>',b)]
           B='https://beta.bseindia.com/corporates/'
-          for qt in ('131.00','130.00'):
-              r=q('Yash '+qt,B+'shpSecurities.aspx?scripcd=544310&qtrid='+qt,10)
-              for l in [l for l in tx(r.text) if l][:30]:print('## row',l[:330])
-              print('## links',sorted(set(re.findall(r'href="([^"]*(?:xbrl|qtrid|shp)[^"]*)"',r.text,re.I)))[:14])
-          r=q('list page',B+'Sharehold_Searchnew.aspx',10);print('## inputs',re.findall(r'<(?:input|select)[^>]*name="([^"]+)"',r.text)[:40]);print('## options',re.findall(r'<option[^>]*value="([^"]*)"[^>]*>([^<]*)',r.text)[:30]);print('## links',sorted(set(re.findall(r'href="([^"]*(?:xbrl|qtrid|shp)[^"]*)"',r.text,re.I)))[:10])
-          r=q('feed','https://www.bseindia.com/data/xml/announcements.xml',515);print('## feed headers',{k:v for k,v in r.headers.items() if k in('Last-Modified','Date','ETag')})
+          r=q('Yash',B+'shpSecurities.aspx?scripcd=544310&qtrid=131.00&Flag=New',10)
+          print('## onclicks',[x[:200] for x in re.findall(r'(?:onclick|href)="([^"]*(?:shp|open|javascript)[^"]*)"',r.text,re.I)][:14]);print('## aspx',sorted(set(re.findall(r'[\w/]*\.aspx[^"\'\s<>]*',r.text)))[:30])
+          for nm in sorted(set(re.findall(r'[\w]*(?:[Pp]ublic|PromoterNGroup|Promoter)[\w]*\.aspx',r.text)))[:3]:
+              r2=q('page '+nm,B+nm+'?scripcd=544310&qtrid=131.00&QtrName=September%202026',10)
+              for l in [l for l in tx(r2.text) if l][:45]:print('## row',re.sub(r'(?i)(individual|huf)[^|]*\|','(person) |',l)[:260] if 'romoter' in nm else '## row '+l[:260])
           P
           python t.py
