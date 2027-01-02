@@ -1,10 +1,13 @@
 {
- "at": "2027-01-02T09:54",
+ "at": "2027-01-02T10:14",
  "counts": {
   "ok": 42,
   "paused": 1
  },
- "started": [],
+ "started": [
+  "watchdog",
+  "sme-halves"
+ ],
  "errors": [],
  "robots": {
   "results-poll": {
@@ -65,7 +68,7 @@
    "state": "ok",
    "last_ok": "2027-01-02T08:24",
    "slot": "2027-01-02T04:13",
-   "fresh": "2027-01-02T05:10"
+   "fresh": "2027-01-02T09:21"
   },
   "data-integrity@04:07": {
    "name": "Stops if any data shrinks or goes stale",
@@ -73,7 +76,7 @@
    "state": "ok",
    "last_ok": "2027-01-02T08:19",
    "slot": "2027-01-02T04:07",
-   "fresh": "2027-01-02T04:08"
+   "fresh": "2027-01-02T08:20"
   },
   "site-publish@21:10": {
    "name": "Publishes the company pages",
@@ -86,7 +89,8 @@
    "name": "Starts the next reading engine",
    "dept": "Operations",
    "state": "ok",
-   "last_ok": "2027-01-02T09:34"
+   "last_ok": "2027-01-02T09:34",
+   "started": "2027-01-02T10:14"
   },
   "news-hist@05:50": {
    "name": "Price-moving filings",
@@ -199,7 +203,7 @@
    "state": "ok",
    "last_ok": "2027-01-02T08:14",
    "slot": "2027-01-02T03:50",
-   "fresh": "2027-01-02T04:25"
+   "fresh": "2027-01-02T08:50"
   },
   "ar-daily@23:13": {
    "name": "New annual reports",
@@ -315,7 +319,8 @@
    "dept": "Reading",
    "state": "ok",
    "last_ok": "2027-01-02T07:14",
-   "slot": "2027-01-02T04:10"
+   "slot": "2027-01-02T10:10",
+   "started": "2027-01-02T10:14"
   },
   "call-links@22:25": {
    "name": "Call transcripts on company websites",
