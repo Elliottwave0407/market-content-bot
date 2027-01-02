@@ -86,6 +86,7 @@ def chunks(t):
             k = t.rfind("\n", i + CHUNK - 3000, j); j = k if k > i else j
         out.append(t[i:j]); i = j
     return out, len(t)
+import threading
 _st = {}; MAXTOK = int(os.environ.get("MAXTOK", "4000")); _tm = {}; HARD = time.time() + BUDGET + 1800      # no new question after this moment: the job has a limit of 150 minutes and a report cut short is not saved
 def _n(k): _st[k] = _st.get(k, 0) + 1
 def mend(s):
