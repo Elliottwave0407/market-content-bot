@@ -30,4 +30,9 @@ def store(R):
         if new: open(f, "a").writelines(json.dumps(r, ensure_ascii=False, separators=(",", ":")) + "\n" for r in sorted(new, key=lambda r: r["at"]))
     return n
 if __name__ == "__main__":
-    R = items(); print("feed", len(R), "filings", min((r["at"] for r in R), default="-"), "to", max((r["at"] for r in R), default="-"), "new", store(R)); sys.exit(0 if R else 1)
+    ist = lambda: dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=5, minutes=30); d0 = ist().date(); ok = 0
+    while True:      # started late in the evening: stay until midnight, because the feed starts empty again at 00:00
+        R = items(); ok += bool(R); n = store(R); print(f"{ist():%H:%M:%S}", "feed", len(R), "filings", min((r["at"] for r in R), default="-"), "to", max((r["at"] for r in R), default="-"), "new", n, flush=True)
+        if ist().date() != d0 or ist().strftime("%H:%M") < "23:40": break
+        time.sleep(20)
+    sys.exit(0 if ok else 1)
