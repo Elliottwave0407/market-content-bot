@@ -23,7 +23,8 @@ PLAN = [  # title, workflow file, hour, minute (IST), weekdays (0=Sun..6=Sat, [-
 ]
 # Jobs of the private repo: the header is copied from that repo's own job; the address is never printed.
 PRIVATE = [("Desk watch day", "holdings-watch.yml", [9, 10, 11, 12, 13, 14, 15], [7, 37], [1, 2, 3, 4, 5], D),
-           ("Desk watch edge", "holdings-watch.yml", [8, 16, 18, 20, 22], [22], [1, 2, 3, 4, 5], D)]
+           ("Desk watch edge", "holdings-watch.yml", [8, 16, 18, 20, 22], [22], [1, 2, 3, 4, 5], D),
+           ("Desk watch weekend", "holdings-watch.yml", [10, 14, 18, 22], [22], [0, 6], D)]
 def call(m, path, **kw):
     for i in range(3):
         r = requests.request(m, API + path, headers=H, timeout=30, **kw)
