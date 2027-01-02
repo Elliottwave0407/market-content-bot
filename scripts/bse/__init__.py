@@ -135,6 +135,7 @@ def _companies(p):
     if "cos" not in _C:
         d, X = _prices(); rd = lambda f: json.loads(open(_os.path.join(_root(), f)).read()) if _os.path.exists(_os.path.join(_root(), f)) else {}; M = rd("store/mcap/mcap.json"); A = rd("store/mcap/asof.json").get("close", {}); o = []
         for c, x in X.items():
+            if x["SctySrs"].strip() in ("F", "G", "IF", "E"): continue      # bonds, gold bonds, trusts and funds: not in BSE's list of shares
             i = x["ISIN"]; v = M.get(i) or {}; m = v.get("m"); p0 = A.get(i); p1 = float(x["ClsPric"] or 0); q = p1 / p0 if p0 and p1 else 1.; m = round(m * (q if .6 < q < 1.6 else 1.), 2) if m else None
             o.append({"SCRIP_CD": c, "Scrip_Name": x["FinInstrmNm"].strip(), "Issuer_Name": x["FinInstrmNm"].strip(), "scrip_id": x["TckrSymb"].strip(), "Status": "Active", "GROUP": x["SctySrs"].strip(), "FACE_VALUE": None, "ISIN_NUMBER": i, "INDUSTRY": None, "Segment": "Equity", "NSURL": "", "Mktcap": m if m is not None else ""})
         h = {r["SCRIP_CD"] for r in o}      # listed but not traded that day: kept from our own list, as it was
