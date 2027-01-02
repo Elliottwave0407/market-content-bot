@@ -34,95 +34,103 @@ def units(txt):
     u = rr._units_in(txt)
     if not u and re.search(r"(amount|figures?|all).{0,20}in (rs\.?|inr|rupees|₹)|\((rs\.?|₹|in rs\.?|in ₹|in rupees|inr)\)", txt.lower()): u = {"rupee"}
     return u
-def statement(pages, i, ocr):
-    """The cash flow statement that starts on page i. pages: list of (text, rows)."""
-    R = []; J = list(joined(pages[i][1]))
+def column(pages, i, q):
+    """Which column is the period we want: normally the first; the heading decides when it prints the dates side by side."""
+    want = rr._qdates_from_code(q)[0][3:] if q else None
+    for r in pages[i][1][:16]:
+        d = rr._dates(" ".join(x[4] for x in r)); d = [x[3:] for x in d]
+        if len(d) >= 2 and want in d: return d.index(want)
+    return 0
+def statement(pages, i, ocr, q=None):
+    """The cash flow statement that starts on page i. pages: list of (text, rows). Every line that could be meant is a candidate; the set that adds up is the statement."""
+    J = list(joined(pages[i][1])); col = column(pages, i, q)
     for j in range(i + 1, min(i + 3, len(pages))):
         if pages[j] and not re.search(r"auditor|limited review", pages[j][0][:300].lower()): J += joined(pages[j][1])
-    V = {}; cap = None
-    for l, p, n in J:
-        for s in (l, p + " " + l):
-            k = kind(s)
-            if k and k not in V: V[k] = (s, n); break
-            if k == "net" and "close" not in V: V.setdefault("net", (s, n)); break
-        if cap is None and re.search(CAP, (l if len(l) > 14 else p + " " + l).lower()) and not re.search("sale|proceed", l.lower()[:12]): cap = n
-        if "close" in V and len(V) >= 5: break
-    if not all(k in V for k in ("cfo", "cfi")): return None, "lines not found " + ",".join(sorted(V))
-    g = lambda k: (V[k][1][0] if V[k][1][0] is not None else 0.) if k in V and V[k][1] else None
-    a, b, c, n, op, cl = (g(k) for k in ("cfo", "cfi", "cff", "net", "open", "close")); c = 0. if c is None else c
-    want = [x for x in (n, round(cl - op, 4) if None not in (cl, op) else None) if x is not None]
-    if not want: return None, "no change in cash printed"
-    dec = any(v is not None and v != int(v) for k in V for v in V[k][1]); tol = lambda w: (.06 if dec else 3.01) + 2e-5 * max(abs(a), abs(b), abs(c)); ok = None
-    for w in want:
-        if abs(a + b + c - w) <= tol(w) or abs(a + b + c + w) <= tol(w) and w == n and w > 0: ok = (a, b, c, a + b + c, "as printed"); break
-    if not ok and ocr:      # a bracket lost in the picture: investing or financing may turn its sign, never the operating line
-        for sb, sc in ((-1, 1), (1, -1), (-1, -1)):
-            for w in want:
-                if abs(a + sb * b + sc * c - w) <= tol(w): ok = (a, sb * b, sc * c, w, "sign of a bracket repaired")
-            if ok: break
-    if not ok: return None, f"does not add up {a} {b} {c} -> {want}"
-    if abs(a) + abs(b) + abs(c) == 0: return None, "all zero"
-    return dict(cfo=a, cfi=ok[1], cff=ok[2], net=ok[3], how=ok[4], capex=abs(cap[0]) if cap and cap[0] is not None else None, label=V["cfo"][0][:80]), "ok"
+    V = collections.defaultdict(list); cap = None; g = lambda n: (n[col] if len(n) > col else None)
+    for at, (l, p, n) in enumerate(J):
+        for t in (l, p + " " + l):
+            k = kind(t)
+            if k: V[k].append((at, t, n)); break
+            if re.search(r"exchange|fluctuation|translation|overdraft", t.lower()) and "cash" in t.lower(): V["fx"].append((at, t, n)); break
+        if cap is None and re.search(CAP, (l if len(l) > 14 else p + " " + l).lower()) and not re.search("sale|proceed|profit|loss", l.lower()[:22]): cap = g(n)
+    if not V["cfo"]: return None, "lines not found " + ",".join(sorted(k for k in V if V[k]))
+    num = lambda L, n=6: [(at, t, g(x) if g(x) is not None else 0.) for at, t, x in L[:n]]
+    A, B, C, N, O, E, X = (num(V[k]) for k in ("cfo", "cfi", "cff", "net", "open", "close", "fx")); A.sort(key=lambda x: (not re.search(r"activ|acti", x[1].lower()), -x[0]))
+    if not N and not (O and E): return None, "no change in cash printed"
+    vals = [v for L in (A, B, C, N) for _, _, v in L]; dec = any(v != int(v) for v in vals); W = [(at, v) for at, _, v in N] + [(99999, round(e - o, 4)) for oa, _, o in O[:2] for ea, _, e in E[:2] if ea > oa]
+    fx = [0.] + [v for _, _, v in X if v]; B = B or [(-1, "", 0.)]; C = C or [(99998, "", 0.)]
+    for signs in (((1, 1),) if not ocr else ((1, 1), (-1, 1), (1, -1), (-1, -1))):      # a bracket lost in the picture: investing or financing may turn its sign, never the operating line
+        for n, (ia, ta, a) in enumerate(A):
+            for m, (ib, tb, b) in enumerate(sorted(B, key=lambda x: -x[0])):
+                if ib != -1 and ib < ia and not re.search("activ", ta.lower()): continue
+                for o, (ic, tc, c) in enumerate(sorted(C, key=lambda x: -x[0])):
+                    if b == c == 0 and len(vals) < 4: continue
+                    for z, f in enumerate(fx):
+                        for iw, w in W:
+                            big = max(abs(a), abs(b), abs(c)); first = n == m == o == z == 0; tol = (.035 if dec else 2.01 if first else 1.01) + 1e-6 * big
+                            if big == 0 or (not first or signs != (1, 1)) and big < (50 if not dec else .5): continue
+                            x = a + signs[0] * b + signs[1] * c + f
+                            if abs(x - w) <= tol or (w > 0 and x < 0 and iw != 99999 and re.search("decrease", "".join(t for at, t, _ in N if at == iw).lower()) and abs(x + w) <= tol):
+                                return dict(cfo=a, cfi=signs[0] * b, cff=signs[1] * c, net=round(x, 4), how="as printed" if signs == (1, 1) else "sign of a bracket repaired", capex=abs(cap) if cap is not None else None, label=ta.strip()[-80:], col=col), "ok"
+    return None, f"does not add up {[x[2] for x in A][:3]} {[x[2] for x in B][:3]} {[x[2] for x in C][:3]} -> {[w for _, w in W][:3]}"
 def is_cf(t): t = re.sub(r"\s+", " ", t.lower()); return ("operating activit" in t or "operating activ" in t or "operations" in t) and ("investing activ" in t or "financing activ" in t) and "cash" in t and not re.search(r"(we have|our) (audited|reviewed)", t)
 def base(pages, i):
-    for j in range(i, max(-1, i - 3), -1):
-        t = (pages[j][0] if pages[j] else "")[:900 if j == i else 4000].lower(); c, s = "consolidated" in t, "standalone" in t
+    t = " ".join(" ".join(x[4] for x in r) for r in pages[i][1][:10]).lower() or pages[i][0][:700].lower()
+    for j, u in [(i, t)] + [(j, (pages[j][0] or "")[:2500].lower()) for j in range(i, max(-1, i - 4), -1) if pages[j]]:
+        c, s = "consolidated" in u, "standalone" in u
         if c != s: return "Consolidated" if c else "Standalone"
     return None
-def read(pdf):
+def rows(pg):
+    r = rr.rows_of(pg); hit = lambda a: sum(bool(kind(rr.split_row(x)[0])) for x in a)
+    if hit(r) >= 3: return r
+    w = pg.get_text("words"); flip = rr.rows_of(rr.OcrPage([(-x[2], -x[3], -x[0], -x[1]) + tuple(x[4:]) for x in w])) if w else []
+    return max((r, rr.rows_of(pg, 90), rr.rows_of(pg, 270), flip), key=hit)
+def read(pdf, q=None):
     import fitz
     d = fitz.open(stream=pdf, filetype="pdf"); n = len(d); T = [pg.get_text("text") for pg in d]; why = []; out = []
     def go(pages, cand, ocr):
         last = -9
         for i in cand:
             if i - last < 2 and out: continue
-            v, w = statement(pages, i, ocr)
+            v, w = statement(pages, i, ocr, q)
             if not v: why.append(f"page {i + 1}: {w}"); continue
             u = units("\n".join(" ".join(x[4] for x in r) for r in pages[i][1][:14]))
-            for s in (pages[i][0], *(pages[j][0] for j in range(i - 1, max(-1, i - 4), -1) if pages[j])):
+            for s in (pages[i][0], *(pages[j][0] for j in range(i - 1, max(-1, i - 5), -1) if pages[j])):
                 if len(u) == 1: break
                 u = units(s)
             if len(u) != 1: why.append(f"page {i + 1}: unit unclear {sorted(u)}"); continue
             k = K[next(iter(u))]; out.append({**{a: round(b * k, 4) if isinstance(b, float) else b for a, b in v.items()}, "unit": next(iter(u)), "cons": base(pages, i), "page": i + 1, "via": "ocr" if ocr else "text"}); last = i
     C = [i for i, t in enumerate(T) if is_cf(t)]
     if C:
-        need = sorted({j for i in C for j in (i - 3, i - 2, i - 1, i, i + 1, i + 2) if 0 <= j < n}); P = [None] * n
-        for j in need:
-            r = rr.rows_of(d[j])
-            if j in C and not rr._looks_like_table(r) and not any(kind(rr.split_row(x)[0]) for x in r):
-                for rot in (90, 270):
-                    a = rr.rows_of(d[j], rot)
-                    if any(kind(rr.split_row(x)[0]) for x in a): r = a; break
-            P[j] = (T[j], r)
+        P = [None] * n
+        for j in sorted({j for i in C for j in range(i - 4, i + 3) if 0 <= j < n}): P[j] = (T[j], rows(d[j]) if any(0 <= j - i < 3 for i in C) else [])
         go(P, C, False)
-    if out: return out, why
-    if os.environ.get("NOOCR"): 
+    if not out and os.environ.get("NOOCR"):
         for i in C[:1]: why.append("LINES " + " / ".join(rr.split_row(r)[0][-70:] + " " + str(rr.split_row(r)[1][:3]) for j in (i, i + 1) if j < n and P[j] for r in P[j][1] if re.search(r"cash|net |activit|opening|closing", " ".join(w[4] for w in r).lower()))[:1800])
         return out, why + ([] if C else [f"no text page with a cash flow; {sum(len(t.strip()) < 250 for t in T)} of {n} pages are pictures"])
-    S = [i for i, t in enumerate(T) if len(t.strip()) < 250][:45] or (C if C else [])      # pictures only: a quick look finds the page, then it is read properly
-    if not S: return out, why or ["no cash flow statement in the document"]
-    low = {}; hit = []
-    for i in S:
-        if time.time() - T1[0] > 240: why.append("took too long"); break
-        try: ws, cf = rr._ocr_words(d[i], 0, 130)
-        except Exception: continue
-        low[i] = " ".join(w[4] for w in ws)
-        if is_cf(low[i]): hit.append(i)
-        elif hit and i > hit[-1] + 1 and len(hit) > 1: break
-    if not hit: return out, why + ["scanned: no cash flow page found"]
-    for eng in ("tess", "rapid"):
-        os.environ["RULE_OCR_ENGINE"] = eng; P = [None] * n
-        for i in low: P[i] = (low[i], [])
-        for i in sorted({j for h in hit for j in (h, h + 1) if j < n}):
-            try: ws, cf = rr._ocr_words(d[i]); op = rr.OcrPage(ws); P[i] = (op.get_text("text"), rr.rows_of(op))
-            except Exception as e: why.append(type(e).__name__)
-        go(P, hit, True)
-        if out: break
+    if not out:
+        S = C or [i for i, t in enumerate(T) if len(t.strip()) < 250][:45]; low = {i: T[i] for i in C}; hit = list(C)      # pictures only: a quick look finds the page, then it is read properly
+        for i in ([] if C else S):
+            if time.time() - T1[0] > 200: why.append("took too long"); break
+            try: low[i] = " ".join(w[4] for w in rr._ocr_words(d[i], 0, 130)[0])
+            except Exception: continue
+            if is_cf(low[i]): hit.append(i)
+        if not hit: return out, why + ["no cash flow page found" + (" (pictures)" if S else "")]
+        for eng in ("tess", "rapid"):
+            os.environ["RULE_OCR_ENGINE"] = eng; P = [None] * n
+            for i in low: P[i] = (low[i], [])
+            for i in sorted({j for h in hit[:3] for j in (h, h + 1) if j < n}):
+                if time.time() - T1[0] > 300: why.append("took too long"); break
+                try: ws, cf = rr._ocr_words(d[i]); op = rr.OcrPage(ws); P[i] = (op.get_text("text"), rr.rows_of(op))
+                except Exception as e: why.append(type(e).__name__)
+            go(P, [h for h in hit[:3] if P[h] and P[h][1]], True)
+            if out: break
+    if len(out) == 2 and [v["cons"] for v in out].count(None) == 1: k = next(v["cons"] for v in out if v["cons"]); next(v for v in out if not v["cons"])["cons"] = "Standalone" if k == "Consolidated" else "Consolidated"
     return out, why
 T1 = [0]
 def work(t):
-    k, pdf = t; T1[0] = time.time()
-    try: return k, *read(pdf)
+    k, pdf, q = t; T1[0] = time.time()
+    try: return k, *read(pdf, q)
     except Exception as e: return k, [], ["error " + type(e).__name__ + " " + str(e)[:80]]
 S = requests.Session(); S.headers.update(UA)
 def pdf(att):
@@ -152,6 +160,7 @@ def main():
         try: first = {x["code"] for x in json.load(open(f"{ROOT}/coverage/small_gaps.json"))}
         except Exception: first = set()
         L = sorted((t for t in L if f"{t[0]}|{t[1]}" not in st and (not only or t[0] in only)), key=lambda t: (t[0] not in first, -(t[1] == 129), t[0])); L = L[:MAXN] if MAXN else L
+    if os.environ.get("SHARD"): a, b = map(int, os.environ["SHARD"].split("/")); L = [t for t in L if int(t[0]) % b == a]
     print("documents to read", len(L), flush=True); rows = []; W = collections.Counter(); good = bad = capok = capn = 0; BAD = []
     def take(c, q, o, why, x):
         nonlocal good, bad, capok, capn
@@ -162,6 +171,7 @@ def main():
         if not o: W[re.sub(r"[\d.\-]+", "#", why[-1] if why else "nothing")[:70]] += 1; BAD.append((isin[c][1].get("n") or c, q, why[:4])); return
         for v in o:
             kk = known[(c, q)]; z = kk.get(v["cons"]) or (next(iter(kk.values())) if len(kk) == 1 and not v["cons"] else None)
+            if not v["cons"]: W["statement does not say standalone or consolidated"] += 1; z = next((y for y in kk.values() if abs(v["cfo"] - y["cfo_ytd"]) <= .02 + .005 * abs(y["cfo_ytd"])), None)
             if not z: W["read, but other basis than ours"] += 1; continue
             e = abs(v["cfo"] - z["cfo_ytd"]) <= .02 + .005 * abs(z["cfo_ytd"]); good += e; bad += not e; W["read " + v["via"] + (" right" if e else " WRONG")] += 1
             if z.get("capex_ytd") is not None and v.get("capex") is not None: capn += 1; capok += abs(v["capex"] - abs(z["capex_ytd"])) <= .02 + .01 * abs(z["capex_ytd"])
@@ -174,7 +184,7 @@ def main():
                 if t is None or time.time() - T0 > BUD: end = True; break
                 x = sorted(raw[t], key=lambda x: x["filed"])[0]; b = pdf(x["att"])
                 if not b: take(*t, [], ["pdf not downloadable"], x); continue
-                F[ex.submit(work, (t, b))] = (t, x)
+                F[ex.submit(work, (t, b, t[1]))] = (t, x)
             if not F: break
             f = next(as_completed(F)); t, x = F.pop(f); _, o, why = f.result(); take(*t, o, why, x); k += 1
             if k % 50 == 0: print(k, "documents", good, "right", bad, "wrong", len(rows), "rows", round(time.time() - T0), "s", flush=True)
