@@ -6,7 +6,7 @@ permissions:
 jobs:
   p:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 60
     steps:
       - uses: actions/setup-python@v5
         with:
@@ -22,11 +22,13 @@ jobs:
               except Exception as e:print('##',nm,type(e).__name__,str(e)[:120])
           import html
           def tx(b):return [' | '.join(c for c in (re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',c))).strip() for c in re.findall(r'(?s)<t[dh][^>]*>(.*?)</t[dh]>',r)) if c) for r in re.findall(r'(?s)<tr[^>]*>(.*?)</tr>',b)]
-          B='https://beta.bseindia.com/corporates/'
-          r=q('Yash',B+'shpSecurities.aspx?scripcd=544310&qtrid=131.00&Flag=New',10)
-          print('## onclicks',[x[:200] for x in re.findall(r'(?:onclick|href)="([^"]*(?:shp|open|javascript)[^"]*)"',r.text,re.I)][:14]);print('## aspx',sorted(set(re.findall(r'[\w/]*\.aspx[^"\'\s<>]*',r.text)))[:30])
-          for nm in sorted(set(re.findall(r'[\w]*(?:[Pp]ublic|PromoterNGroup|Promoter)[\w]*\.aspx',r.text)))[:3]:
-              r2=q('page '+nm,B+nm+'?scripcd=544310&qtrid=131.00&QtrName=September%202026',10)
-              for l in [l for l in tx(r2.text) if l][:45]:print('## row',re.sub(r'(?i)(individual|huf)[^|]*\|','(person) |',l)[:260] if 'romoter' in nm else '## row '+l[:260])
+          U='https://www.bseindia.com/data/xml/announcements.xml';seen={};t0=time.time();last=None
+          while time.time()-t0<50*60:
+              try:r=S.get(U,timeout=30);I=re.findall(r'(?s)<item>(.*?)</item>',r.text)
+              except Exception as e:print('##',type(e).__name__);time.sleep(60);continue
+              nw=[x for x in I if x not in seen]
+              for x in nw:seen[x]=1;len(seen)<=6 and print('## item',time.strftime('%H:%M'),' '.join(x.split())[:900],flush=True)
+              if (r.status_code,len(I))!=last:last=(r.status_code,len(I));print('## at',time.strftime('%H:%M'),r.status_code,'items',len(I),'seen so far',len(seen),flush=True)
+              time.sleep(60)
           P
           python t.py
